@@ -1,6 +1,6 @@
 # ethics-check-skill-creator
 
-A Claude meta-skill that scaffolds state-specific legal-ethics analyst skills (`ethics-check-<state>`) from primary-source materials supplied by the user. Each generated skill mirrors the architecture of `ethics-check-nv` and is grounded in its target state's own rules, supreme-court / bar rules, disciplinary procedure rules, and formal ethics opinions — not the ABA Model Rules.
+A meta-skill that scaffolds state-specific legal-ethics analyst skills (`ethics-check-<state>`) from primary-source materials supplied by the user. Each generated skill mirrors the architecture of `ethics-check-nv` and is grounded in its target state's own rules, supreme-court / bar rules, disciplinary procedure rules, and formal ethics opinions — not the ABA Model Rules.
 
 ---
 
@@ -48,7 +48,7 @@ The full workflow lives in `SKILL.md`.
 
 ---
 
-## Recommended Deployment: Run Locally as a Claude Code Skill
+## Recommended Deployment: Run Locally
 
 The strongly recommended deployment model is to run this meta-skill **locally**, installed as a Claude Code skill on a workstation you control, against a Claude model accessed under terms that meet your firm's confidentiality and data-handling requirements (for example, an enterprise tier with a no-training agreement, or a deployment that runs entirely within your organization's environment).
 

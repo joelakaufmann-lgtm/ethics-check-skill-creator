@@ -2,6 +2,39 @@
 
 A meta-skill that scaffolds state-specific legal-ethics analyst skills (`ethics-check-<state>`) from primary-source materials supplied by the user. Each generated skill mirrors the architecture of `ethics-check-nv` and is grounded in its target state's own rules, supreme-court / bar rules, disciplinary procedure rules, and formal ethics opinions — not the ABA Model Rules.
 
+This tool produces a skill folder that is natively compatible with **Gemini Antigravity** and can also be packaged as a **Claude Code** skill.
+
+---
+
+## Start Here
+
+**The base skill is the starting point.** `SKILL.md` and `references/` in this repository's root are the meta-skill. Whatever jurisdiction you practice in, run the base skill against that jurisdiction's current official materials and you get an `ethics-check-<xx>` skill you can verify yourself.
+
+**`example-skills/` shows what comes out.** It holds one folder for each of the 56 U.S. jurisdictions (50 states, D.C., and five territories):
+
+| Status | Count | Jurisdictions |
+|---|---|---|
+| Complete | 8 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine |
+| Partial | 36 | See the table in `example-skills/README.md` |
+| Stub (starting points only) | 12 | D.C., Hawaii, Maryland, Massachusetts, Mississippi, Missouri, New Hampshire, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands, Northern Mariana Islands |
+
+The complete and partial skills can be installed as they are, but they are snapshots. Treat them as worked examples and as a head start, not as a substitute for building from current sources. Details and per-jurisdiction notes are in [`example-skills/README.md`](example-skills/README.md).
+
+**Where this is going.** [`ROADMAP.md`](ROADMAP.md) lays out the build order for the remaining U.S. jurisdictions, federal practice regimes (USPTO, immigration, tax, securities), and major legal markets outside the United States, starting with England and Wales, Singapore, Hong Kong, and Canada.
+
+### Help Keep This Current
+
+Rules are amended. Opinions are issued, revised, and withdrawn. A skill that was right in May can be wrong in December, and no single maintainer can watch every jurisdiction.
+
+If you practice in a jurisdiction covered here, you are the person best placed to notice when something is stale. Please:
+
+- open an issue or pull request when a rule or opinion has changed, citing the primary source;
+- finish a partial skill (each folder's `BUILD-NOTES.md` lists what is missing);
+- build your own jurisdiction from a stub and contribute it back; or
+- improve the base skill's templates and guidance.
+
+[`CONTRIBUTING.md`](CONTRIBUTING.md) has the ground rules. The short version: primary sources only, verbatim text, declared gaps, no client information.
+
 ---
 
 ## Important: Read Before Use
@@ -20,7 +53,7 @@ This project is published for research and development purposes only. It is not 
 
 ## What the Meta-Skill Does
 
-Given a target U.S. state and a set of primary-source materials for that state, the meta-skill produces an installable Claude skill named `ethics-check-<state>` (e.g., `ethics-check-ca`, `ethics-check-ut`, `ethics-check-ny`) with the following structure:
+Given a target U.S. state and a set of primary-source materials for that state, the meta-skill produces an installable Claude or Gemini skill named `ethics-check-<state>` (e.g., `ethics-check-ca`, `ethics-check-ut`, `ethics-check-ny`) with the following structure:
 
 ```
 ethics-check-<xx>/
@@ -33,7 +66,7 @@ ethics-check-<xx>/
     └── opinions-full.md          # Full text of the opinions
 ```
 
-The meta-skill walks through scoping the jurisdiction, ingesting and normalizing the user's source materials, building a topical index of formal ethics opinions, generating the per-state `SKILL.md` from a placeholder template, validating the output, and packaging the result as an installable `.skill` file.
+The meta-skill walks through scoping the jurisdiction, ingesting and normalizing the user's source materials, building a topical index of formal ethics opinions, generating the per-state `SKILL.md` from a placeholder template, and validating the output. For Claude users, it optionally packages the result as an installable `.skill` file. For Gemini users, the raw folder serves as the skill directly.
 
 The full workflow lives in `SKILL.md`.
 
@@ -50,9 +83,20 @@ The full workflow lives in `SKILL.md`.
 
 ## Recommended Deployment: Run Locally
 
-The strongly recommended deployment model is to run this meta-skill **locally**, installed as a Claude Code skill on a workstation you control, against a Claude model accessed under terms that meet your firm's confidentiality and data-handling requirements (for example, an enterprise tier with a no-training agreement, or a deployment that runs entirely within your organization's environment).
+The strongly recommended deployment model is to run this meta-skill **locally**, installed as a Claude Code or Gemini IDE skill on a workstation you control, against an LLM model accessed under terms that meet your firm's confidentiality and data-handling requirements (for example, an enterprise tier with a no-training agreement, or a deployment that runs entirely within your organization's environment).
 
 Local execution keeps prompt assembly, source-material extraction, and intermediate files on the user's machine. The same recommendation applies to any skill produced by this meta-skill.
+
+### Installing for Gemini vs. Claude
+
+**For Gemini Antigravity:**
+The generated `ethics-check-<xx>` directory is already perfectly formatted for Gemini. Simply copy or move the folder into one of your Gemini customization roots:
+- **Workspace-specific**: `.agents/skills/ethics-check-<xx>/`
+- **Global**: `~/.gemini/config/skills/ethics-check-<xx>/`
+
+**For Claude Code:**
+Copy the generated folder into `~/.claude/skills/ethics-check-<xx>/` (or a project's `.claude/skills/`). To produce a single installable `.skill` file instead, use the packager that ships with Anthropic's `skill-creator` skill, run from that skill's directory. It is not part of this repository:
+`python -m scripts.package_skill path/to/ethics-check-<xx> output-directory`
 
 ### Do Not Enter Personal, Client, or Privileged Information
 
@@ -80,7 +124,7 @@ When supplying source materials to the meta-skill, the user is responsible for:
 1. **Officiality.** Using the state supreme court's or state bar's official publication of the rules and opinions, not law-firm summaries, treatise excerpts, or third-party reproductions.
 2. **Currency.** Confirming the materials reflect the latest amendments and any recent renumbering (e.g., California's 2018 RPC overhaul) and that superseded opinions are marked.
 3. **Completeness.** Confirming that all five reference categories listed in `references/source-materials-checklist.md` are present (or that any missing category is consciously flagged in the generated skill).
-4. **Redistribution rights.** Confirming that the materials may be redistributed under the license attached to the generated skill. State rules and opinions sometimes carry copyright, terms of use, or attribution requirements that survive bundling.
+4. **Redistribution rights.** Confirming that the materials may be redistributed under the license attached to the generated skill. State rules and opinions sometimes carry copyright, terms of use, or attribution requirements that survive bundling. In building the example skills, court-adopted rules were reproducible everywhere, but several bar associations' terms restricted reuse of their ethics opinions; those skills carry opinion identifiers and links instead of text.
 
 The meta-skill flags OCR uncertainty and missing categories where it can detect them, but final responsibility for the integrity of the inputs sits with the user.
 
@@ -88,9 +132,9 @@ The meta-skill flags OCR uncertainty and missing categories where it can detect 
 
 ## Scope and Limitations
 
-The meta-skill's templates, extraction guidance, and state-specific notes are current as of **Sunday, May 3, 2026**. Bug-fixes, template improvements, and new state-specific notes will follow as needed. The meta-skill itself cannot tell you whether your target state's rules or opinions have changed — that is the user's responsibility.
+The meta-skill's templates and extraction guidance are current as of **May 3, 2026**; the example-skills library, roadmap, and state-specific notes were last updated **December 9, 2026**. Each example skill carries its own snapshot date in its `BUILD-NOTES.md`. Bug-fixes, template improvements, and new state-specific notes will follow as needed. The meta-skill itself cannot tell you whether your target state's rules or opinions have changed — that is the user's responsibility.
 
-The meta-skill is calibrated to U.S. state-bar regimes. It does not currently scaffold ethics skills for federal administrative tribunals (e.g., USPTO, SEC, immigration courts), foreign jurisdictions, or non-bar regulatory regimes. Some adaptations are possible by hand-editing the output template; the user should not expect the meta-skill to handle those out of the box.
+The meta-skill is calibrated to U.S. state-bar regimes. It does not yet scaffold ethics skills for federal administrative tribunals (e.g., USPTO, SEC, immigration courts), jurisdictions outside the United States, or non-bar regulatory regimes. Those are on the roadmap, together with the template changes they require (split professions, regulator handbooks, tribunal decisions in place of bar opinions, naming). See [`ROADMAP.md`](ROADMAP.md). Until then, some adaptations are possible by hand-editing the output template; the user should not expect the meta-skill to handle those out of the box.
 
 ---
 
@@ -99,6 +143,8 @@ The meta-skill is calibrated to U.S. state-bar regimes. It does not currently sc
 This meta-skill is distributed under the **MIT License**. See `LICENSE.md`.
 
 The MIT license applies to the meta-skill itself — its `SKILL.md`, reference templates, and helper scripts. **It does not automatically attach to skills produced by running the meta-skill.** When you generate an `ethics-check-<state>` skill, you choose the license for the generated skill, and you are responsible for confirming that any source materials bundled into it may be redistributed under that license.
+
+**The skills in `example-skills/` are not MIT-licensed.** They are distributed under the **Kaufmann Law Ethics Tool License v1.0**, a non-commercial public-benefit license that prohibits monetization. See `example-skills/LICENSE.md`. That license covers the original instructions, structure, and indexes; the rule and opinion text reproduced in the reference files belongs to its publishers or is public regulatory text.
 
 ---
 
@@ -116,4 +162,4 @@ If you are not sure whether a particular set of source materials, a particular t
 
 ## Version
 
-**v1** — Templates and guidance current as of Sunday, May 3, 2026.
+**v2** — December 9, 2026. Adds `example-skills/` (8 complete, 36 partial, 12 stubs), `ROADMAP.md`, and `CONTRIBUTING.md`. Templates and extraction guidance are unchanged from v1 (May 3, 2026).

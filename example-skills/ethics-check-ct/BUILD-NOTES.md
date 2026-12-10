@@ -1,0 +1,37 @@
+# ethics-check-ct — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ct.py`, `tools/jurisdictions/ct.py`). **Status: Partial.** Conduct rules with commentaries and all of Practice Book Chapter 2 (admission and discipline) are on file in full. No ethics opinions.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | Official 2026 Connecticut Practice Book, https://www.jud.ct.gov/Publications/PracticeBook/PB.pdf (linked from https://www.jud.ct.gov/pb.htm), printed pages 4 to 68 | Preamble, Scope, 60 rule headings (Rule 2.2 repealed), history notes, official Commentaries |
+| `references/admission-discipline.md` | Same book, Chapter 2 (Attorneys), printed pages 117 onward | Chapter section list; Secs. 2-1 through 2-28B (37 sections) |
+| `references/disciplinary-procedure.md` | Same book, Chapter 2, through printed page 169 | Secs. 2-29 through 2-83 (61 sections) |
+
+Edition: the title page reads "OFFICIAL 2026 CONNECTICUT PRACTICE BOOK (Revision of 1998)". The Explanatory Notes say this edition contains amendments published in the Connecticut Law Journals dated June 24, 2025, and August 12, 2025.
+
+Method: the Practice Book is printed in two columns. `pdftotext`'s reading-order mode misplaced some passages and removed line-end hyphens (turning "Section 1-" / "9 (c)" into "Section 19 (c)"), and cropping by column cut letters, so the text was rebuilt from word positions (`pdftotext -tsv`): left column, then right column, one line per printed line, hyphens kept. The build checks that no word is lost or repeated and that no left-column word crosses into the right column. Running headers and page numbers were removed. Paragraph spacing is not preserved; indented lines get three leading spaces.
+
+## Rights check (2026-12-09)
+
+- https://www.jud.ct.gov/robots.txt does not disallow the Practice Book.
+- The book carries the notice "© 2026 by the Secretary of the State, State of Connecticut" and is published by The Commission on Official Legal Publications. The rules and commentaries are court-adopted rules and are bundled on that basis. No licence terms for the book were found on the Practice Book page.
+- **Not taken from the book:** the "Lawyers' Principles of Professionalism", which the Explanatory Notes say were "adapted here, with the permission of the Connecticut Bar Association".
+- **Connecticut Bar Association opinions are not bundled.** The association's robots file sets "Crawl-delay: 120". Three requests were made (robots file and home page close together, before the delay was read; the opinions page 2 minutes later); a fourth, for the privacy policy page, was sent too soon and returned 403. No terms-of-use page was read, so the reuse position is unclear, and nothing more was requested. The opinions are written by the association's Committee on Professional Ethics, not a court body.
+- **Statewide Grievance Committee advertising advisory opinions** (Sec. 2-28B): not located in this build.
+
+## Known gaps and cautions
+
+1. **No ethics opinions.**
+2. **Amendments effective January 1, 2027 are not included.** The Connecticut Law Journal notice of June 23, 2026 (https://www.jud.ct.gov/legalresources/Docs/LJDocs/Misc/2026/26/pblj_8752.pdf) lists amendments to Secs. 2-36, 2-38 and 2-47, adopted June 11, 2026. It lists no amendment to the Rules of Professional Conduct. Other 2026 notices on the Practice Book page (appellate rules) were not read.
+3. Source oddities kept as printed: the heading of Rule 5.5 has no period after the number; Sec. 2-83 prints "af-ter" and "pur-suant" (confirmed against a rendered page image).
+4. Not on file: Bar Examining Committee regulations, the rest of the Practice Book (including the Code of Judicial Conduct), the General Statutes, case law.
+5. The division of Chapter 2 into two files at Sec. 2-29 is this skill's.
+
+## Verification
+
+- All 60 rules in the list printed before Rule 1.0 were matched, in order, to a heading whose words agree with the listed title; all 98 sections in Chapter 2's list likewise (the build fails otherwise).
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against the Connecticut Law Journal publications of the amendments; any check of ethics opinions.

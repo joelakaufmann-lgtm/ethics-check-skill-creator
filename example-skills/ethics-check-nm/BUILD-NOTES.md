@@ -1,0 +1,38 @@
+# ethics-check-nm — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_nm.py`, `tools/jurisdictions/nm.py`). **Status: Partial.** Conduct rules, discipline rules and admission rules are on file (rule text and committee commentary, without the publisher's annotations). No ethics advisory opinions.
+
+## Sources
+
+All from NMOneSource.com, the New Mexico Compilation Commission's site, collection "Current New Mexico Rules Annotated" (https://nmonesource.com/nmos/nmra/en/nav_date.do), retrieved 2026-12-09 with `curl`, one request at a time. Each rule set is served as one PDF at `https://nmonesource.com/nmos/nmra/en/<item>/1/document.do`.
+
+| Reference file | Source | PDF created | Contents |
+|---|---|---|---|
+| `references/rpc.md` | Rule Set 16 - Rules of Professional Conduct, item 5699 | July 7, 2026 | Preamble, scope, 62 rule headings (16-100 to 16-805 NMRA; six headed "Withdrawn"), committee commentary, history notes |
+| `references/disciplinary-procedure.md` | Rule Set 17 - Rules Governing Discipline, item 5705 | November 18, 2024 | Preface, 37 rules (17-101 to 17-317 NMRA) |
+| `references/admission-discipline.md` | Rule Set 15 - Rules Governing Admission to the Bar, item 5693; Rule Set 17A - Client Protection Fund, item 5723; Rule Set 17B - Unauthorized Practice of Law, item 5749 | December 31, 2025; December 6, 2021; December 5, 2019 | 49 rule headings (nine headed Withdrawn or Recompiled); 19; 9 |
+
+Edition: the collection prints no "current through" date. The "PDF created" dates are the files' own creation dates read with `pdfinfo`; they are not effective dates. Each rule ends with a history note naming the Supreme Court order and effective date; the latest effective date printed in Rule Set 16 is January 1, 2025. The Supreme Court's recent rule orders were not checked.
+
+Method: embedded PDF text via `pdftotext -layout`; `## Rule` markers added; nothing reworded.
+
+## Rights check (2026-12-09)
+
+- nmonesource.com `robots.txt` read first: it bars one named crawler entirely and, for all others, only a list of individual documents in another collection; the rules collection is not restricted. The site sits behind a bot-detection script but served the pages and PDFs to a plain request.
+- nmcompcomm.us (the Compilation Commission's own site): `robots.txt` allows the pages read; "Scope of Coverage" and "About Us" carry "© Copyright New Mexico Compilation Commission All Rights Reserved". No terms-of-use page was found on either site.
+- Decision: the rules, committee commentary and history notes are the Supreme Court's and are bundled. The blocks headed "ANNOTATIONS" (compiler's notes and case annotations written by the Commission) are **left out** because of that notice: 60 blocks in Rule Set 16, 34 in 17, 30 in 15, 4 in 17A, 3 in 17B, plus the "Table Of Corresponding Rules" at the end of Rule Set 17.
+- sbnm.org (State Bar of New Mexico): `robots.txt` does not block the opinion pages. The footer reads "Copyright © 2026 by State Bar of New Mexico". The "Terms Of Use" page returned no terms text to a plain request, so reuse terms could not be read. The ethics advisory opinions are bar-committee work; they were not downloaded. `opinions-index.md` is a pointer.
+
+## Known gaps and cautions
+
+1. **No ethics advisory opinions.** The State Bar's opinions page linked about 275 PDFs on the build date. See the browser-save note reported with this build.
+2. **No annotations.** Withdrawn rules (16-202, 16-300, 16-704 to 16-707) appear as a bare heading, because the explanation sat in the annotation. Compiler's notes on amendments are likewise absent.
+3. The removal rule is mechanical: an annotation block runs from a line reading "ANNOTATIONS" to the next rule heading or "ARTICLE" line. A rule heading is recognized only when its number is higher than the last one, so that a wrapped citation at the start of a line is not mistaken for a heading.
+4. Not on file: Rule Sets 18 (MCLE), 19, 20, 24; statutes; case law.
+5. Bare numeric lines are removed as page numbers by the shared cleanup.
+
+## Verification
+
+- Rule headings in each output are unique and in ascending order; Rule Set 16 runs 16-100 to 16-805 with no gap inside any article other than numbers New Mexico does not use; the word "ANNOTATIONS" does not occur in any output file.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison of rule headings against a separate table of contents (the PDFs print none); comparison with Supreme Court rule orders.

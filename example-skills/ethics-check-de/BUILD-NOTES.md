@@ -1,0 +1,52 @@
+# ethics-check-de — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_de.py`, `tools/jurisdictions/de.py`). **Status: Partial.** Conduct rules with comments, disciplinary procedure, and admission and related rules are on file. No ethics opinion text is bundled; the Delaware State Bar Association's opinions are listed by number with links.
+
+## Sources
+
+Rules: Delaware Judiciary, `https://courts.delaware.gov/rules/` and `https://courts.delaware.gov/bbe/rules.aspx`; each file is `https://courts.delaware.gov/forms/download.aspx?id=<id>`. Retrieved 2026-12-09 with `curl`, one request at a time, client name `Mozilla/5.0 (compatible; research-client)`.
+
+| Reference file | Document (id) | Edition information | Contents |
+|---|---|---|---|
+| `references/rpc.md` | Delaware Lawyers' Rules of Professional Conduct with comments (160568) | No date printed. Embedded file title "Microsoft Word - Lawyersˇ Rules of Professional Conduct_as amended through 11-18-25". Latest history note in the text: "effective Nov. 20, 2025" (Rule 1.15) | Preamble, 62 rule headings (2.2 and 3.10 deleted), 59 comment sections |
+| `references/disciplinary-procedure.md` | Delaware Lawyers' Rules of Disciplinary Procedure (160798) | Printed "Effective March 9, 2000, as amended through October 8, 2025" | Rules 1 to 28 and 22.1 |
+| `references/admission-discipline.md` | Rules of the Supreme Court (174928), Part V only | No date printed. Embedded file title "Microsoft Word - SC Rules_as amended through 2-2-26.docx" | Rules 51 to 74 (26 headings) with forms |
+| same | Board of Bar Examiners Rules (182618) | Printed "(As amended through September 12, 2023)" | 45 rule headings |
+| same | Delaware Rules for Continuing Legal Education (160618) | File title "...as amended through 10-8-25" | Rules 1 to 11 |
+| same | Lawyers' Fund for Client Protection Rules (32698) | File title "...as adopted 11-18-25" | Rules 1 to 8 |
+| same | Rules of the Unauthorized Practice of Law Subcommittee (160788) | Printed "Revised, effective Sept. 12, 2017." | Rules 1 to 28 |
+| same | Principles of Professionalism for Delaware Lawyers (39428) | Text says adopted "effective November 1, 2003" | Full text |
+| `references/opinions-index.md` | Delaware State Bar Association, "Ethics Index", https://www.dsba.org/publications/ethics-opinions-index/ | Page as of 2026-12-09 | 80 opinion numbers (78 with links); no text |
+
+Method: embedded PDF text via `pdftotext -layout`; page numbers, running page headers and the conduct rules' previous/next navigation lines removed; markers added.
+
+## Rights check (2026-12-09)
+
+- `https://courts.delaware.gov/robots.txt` disallows a short list of individual files under `/opinions/` and one Superior Court PDF; nothing fetched is on it.
+- `https://courts.delaware.gov/terms.aspx` (Terms of Use) is a disclaimer and privacy statement. It contains no restriction on reuse or on automated access. It notes that rules are updated and the site may lag.
+- The rules are rules of the Delaware Supreme Court and its arms, published by the court.
+- **Case annotations omitted.** The court's copy of the conduct rules prints "NOTES TO DECISIONS" (case annotations) after 39 rules and a subject index at the end. The document does not say who wrote them. Because they look like publisher-written editorial matter rather than court-adopted text, they were left out (4,876 lines). Rule text, history notes, comments, and the short "Cross references" and "Revisor's note" lines are kept.
+- **Opinions.** The Committee on Professional Ethics is a standing committee of the Delaware State Bar Association, a bar association; its page states "The DSBA Ethics Committee is NOT an arm of the Supreme Court of Delaware". `https://www.dsba.org/robots.txt` allows general access. The site's footer reads "Copyright © 2025 Delaware State Bar Association, All Rights Reserved"; its policies page (https://www.dsba.org/about-the-dsba/privacy-policy/) has a privacy policy and no reuse terms. The opinion PDFs sit on `media.dsba.org` and `media1.dsba.org`, whose robots files answered 403, so their rules for automated access could not be read. Result: no opinion file was downloaded; the index bundles opinion numbers, the rule references the publisher prints beside them, and the publisher's links. The publisher's summaries are not copied.
+
+## Known gaps and cautions
+
+1. **No ethics opinion text.** 80 opinion numbers are listed (1979-3 to 2021-1); two of them (1983-2, 1998-2) have no link on the publisher's page. For eight rows (those two and six others) the rule references could not be separated from the summary, and the row says "see the index page". The links were not tested.
+2. The index page says the Committee issued no opinions for 2002, 2005 and 2012 to 2020.
+3. **No case annotations**, as explained above. Delaware disciplinary decisions are not on file.
+4. The conduct rules print no edition date; the "as amended through 11-18-25" label comes from the file's embedded title.
+5. In the CLE Rules, the PDF text runs the heading "Rule 5. Compliance." onto the end of the preceding paragraph; the marker sits above that line and the line is left as extracted.
+6. The Board of Bar Examiners Rules print "Rule 20-22. Deleted." and "Rule 23-27. Deleted."; those numbers have no markers.
+7. Not on file: Supreme Court Rules outside Part V, the Delaware Code, the Supreme Court's amendment orders, the Code of Judicial Conduct, the Office of Disciplinary Counsel's digest of lawyer discipline.
+
+## Verification
+
+- Conduct rules: the 62 rule numbers in the list at the front of the document matched the 62 rule headings in the text, in the same order.
+- The court's rules page lists two orders under the conduct rules (ids 311788 and 297268). Both were downloaded and read for their dates: the first is dated November 18, 2025 with amendments "effective November 20, 2025"; the second is dated July 14, 2025. The bundled text carries history notes with both effective dates (Rules 1.15 and 5.5).
+- Disciplinary Procedure: Rules 1 to 28 found in order, plus 22.1. The October 8, 2025 order (id 308138) was read for its date only.
+- Other rule sets: headings found in rising order as listed in the table above.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: line-by-line comparison of any rule against the amendment orders.
+
+## Needed to complete
+
+A browser-saved copy of the DSBA opinion PDFs would not by itself allow bundling: the Association's permission or a stated reuse licence is also needed.

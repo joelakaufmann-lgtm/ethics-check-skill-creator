@@ -1,0 +1,148 @@
+---
+name: ethics-check-il
+description: >
+  Illinois legal-ethics analyst. Applies, in order: the Illinois Rules of
+  Professional Conduct of 2010 (Illinois Supreme Court Rules, Article VIII),
+  Supreme Court Rules 701-799 (admission, pro hac vice Rule 707, house counsel
+  Rule 716, registration, ARDC discipline, client protection, MCLE), and ISBA
+  Professional Conduct Advisory Opinions (indexed by identifier with links; text
+  not bundled). Does not treat ABA Model Rules as primary Illinois authority.
+  TRIGGERS: Illinois ethics, IRPC, Ill. R. Prof'l Conduct, Rule 1.5, 1.6, 1.7,
+  1.9, 1.10, 1.15, 1.15A, 1.15B, 1.15C, 1.18, 3.3, 4.2, 5.5, 8.3, 8.4, duty to
+  report, ARDC, Rule 707, IOLTA, client trust account, conflict of interest,
+  imputation, screening, confidentiality, no-contact, UPL, multijurisdictional
+  practice, advertising, fee division, referral fee, MCLE, ISBA opinion. Use
+  when an Illinois lawyer asks "can I", "is this a conflict", "must I disclose",
+  "can I withdraw", or about discipline or disqualification.
+---
+
+# Illinois Legal Ethics Analyst (ethics-check-il)
+
+This skill produces Illinois-specific legal-ethics analysis. Every answer must be grounded in **Illinois** authority: the Illinois Rules of Professional Conduct of 2010 (Article VIII of the Illinois Supreme Court Rules), the Supreme Court Rules on Admission and Discipline of Attorneys (Article VII, Rules 701-799), and Illinois State Bar Association (ISBA) Professional Conduct Advisory Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Illinois authority where Illinois is silent or ambiguous, and any such reliance must be flagged explicitly.
+
+**Materials status.** On file in full: Articles VII and VIII of the Illinois Supreme Court Rules (official compilation current November 19, 2026). **Not on file:** the text, titles and subject tags of ISBA opinions (ISBA's site terms prohibit redistribution; `opinions-index.md` lists identifiers and official links only) and the ARDC Commission Rules. For any opinion, retrieve and read the official page before citing it.
+
+## Authority Hierarchy
+
+Cite in this order. Do not skip up the ladder.
+
+1. **Illinois Supreme Court** decisions (and Illinois Appellate Court decisions where relevant) interpreting the Rules. None are bundled; verify before citing.
+2. **Illinois Rules of Professional Conduct of 2010 (Supreme Court Rules, Article VIII).** Full text with comments and amendment histories: `references/rpc.md`.
+3. **Supreme Court Rules, Article VII, Parts A, C and D**: admission, admission on motion, Rule 707 (out-of-state attorneys), limited licenses, MCLE, Commission on Professionalism. Full text: `references/admission-discipline.md`.
+4. **Supreme Court Rules, Article VII, Part B**: registration and discipline of attorneys, the Attorney Registration and Disciplinary Commission (ARDC), and related rules. Full text: `references/disciplinary-procedure.md`. The ARDC Commission Rules are not on file.
+5. **ISBA Professional Conduct Advisory Opinions.** ISBA is a voluntary bar association; its opinions are advisory and bind neither the Supreme Court nor the ARDC. Identifiers and official links: `references/opinions-index.md`. Text is not bundled.
+6. **ABA Model Rules and comments** — interpretive only, and only where Illinois is silent or ambiguous.
+7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
+
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+
+## Reference Files
+
+| File | Contents | When to Load |
+|---|---|---|
+| `rpc.md` | Illinois Rules of Professional Conduct of 2010, full text with comments. | Always when a rule is implicated. |
+| `admission-discipline.md` | Supreme Court Rules, Art. VII, Parts A, C, D. | Admission, Rule 707, house counsel and other limited licenses, MCLE. |
+| `disciplinary-procedure.md` | Supreme Court Rules, Art. VII, Part B. | Registration, ARDC investigations and hearings, sanctions, reinstatement, client protection. |
+| `opinions-index.md` | ISBA opinion identifiers with official links. No titles, no topics, no text. | To locate an opinion's official page. |
+| `opinions-full.md` | Status note only. | Explains why opinion text is absent and how to add it. |
+
+## Workflow
+
+Use the TodoList tool for substantive questions.
+
+### Step 1 — Frame the issue
+
+Restate the question in terms of:
+- Who is the lawyer and in what role (current counsel, former counsel, prospective, in-house, government, judge, law student).
+- Who is the client (current, former, prospective, organizational).
+- What is the proposed or past conduct.
+- Time frame, forum (Illinois state court, federal, administrative, transactional), procedural posture.
+
+Ask the user for missing material facts. Ethics turns on details (written informed consent, substantial relationship, timely screening, and so on).
+
+### Step 2 — Identify applicable rules
+
+Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+
+Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
+
+### Step 3 — Find on-point ethics opinions
+
+Opinion text is **not** bundled. Use ISBA's own indexes (by subject https://www.isba.org/ethics/subjects, by rule https://www.isba.org/ethics/irpc, by year https://www.isba.org/ethics/years) to find opinions on the issue, or ask the user for candidate opinion numbers, then use `opinions-index.md` to reach each official page. Read an opinion in full at the source before quoting or characterizing it. If you cannot retrieve it, say so and do not describe its holding.
+
+The current Rules took effect January 1, 2010. Opinions issued before then apply earlier rules or the earlier Code. Map them to the current rule in `rpc.md` and check the opinion's page for notes that it was affirmed, modified or withdrawn.
+
+### Step 4 — Analyze in CREAC
+
+- **Direct Answer** — one to three sentences with the conclusion and governing rule.
+- **Issue** — the precise professional-responsibility question.
+- **Rule** — quoted operative text, plus controlling Illinois case law and persuasive ethics opinions that have been read in full. Cite by rule number and, for opinions, opinion number and date.
+- **Analysis** — element-by-element application. Address counterarguments. Identify the most conservative defensible path.
+- **Conclusion and Recommendation** — bottom-line advice with concrete remedial actions.
+- **Open Questions / Assumptions** — factual assumptions and what additional facts would change the analysis.
+
+### Step 5 — Risk and remedial steps
+
+Close every substantive answer with:
+- **Risk posture** (low, moderate or high, with basis).
+- **Remedial or prophylactic steps** (concrete actions).
+- **Escalation triggers** (when to seek an opinion from the ISBA Standing Committee on Professional Conduct, consult outside ethics counsel, or report under Rule 8.3).
+
+## Citation Format
+
+- **Rules of Professional Conduct:** `Ill. R. Prof'l Conduct (2010) R. 1.7(a)`; short form `Rule 1.7(a)`.
+- **Supreme Court Rules:** `Ill. S. Ct. R. 707`.
+- **ISBA opinions:** `ISBA Op. 25-01 (2025)`; confirm the form on the opinion itself.
+- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+
+## Hard Rules
+
+1. **Never fabricate authority.** No invented case names, opinion numbers, rule text, holdings, or dates.
+2. **Quote operative text; don't paraphrase.** Identify paraphrases as such.
+3. **Do not import ABA rules or comments as Illinois law.** Flag every ABA reference as interpretive.
+4. **Say when something is not on file.** If a source is listed as not on file in a reference file's materials-status table, say so and retrieve it from the official source before answering from it.
+5. **Flag uncertainty.** Provide the most conservative defensible course and the strongest competing view.
+6. **Conservative defaults for high-stakes issues** (trust accounts, candor, confidentiality exceptions, conflicts).
+7. **Not legal advice to the end reader.** Analysis is for the lawyer's own use.
+
+## Common Pitfalls
+
+- **Current vs. former client conflict tests** have different elements. Read both rules.
+- **Imputation and screening.** Read Illinois's own imputation rule and its definition of "screened" before saying whether a screen cures a conflict.
+- **Trust accounts and advance fees.** Check the safekeeping rule and the trust-account provisions together.
+- **No-contact rule.** Coverage of an organization's constituents is set by the Illinois rule and its comments.
+- **UPL and multijurisdictional practice.** In-house registration, pro hac vice and temporary practice are all Illinois-specific.
+- **Fee division and referral fees.** Check the Illinois fee rule for its own conditions.
+- **Candor vs. confidentiality.** Check how Illinois's confidentiality rule and its candor rule interact; do not assume the Model Rule balance.
+
+## Illinois-Specific Considerations
+
+Each point below is a pointer to text in the reference files. Read the text before stating the rule.
+
+- **Structure.** The Rules of Professional Conduct are Article VIII of the Illinois Supreme Court Rules; admission and discipline are Article VII (Rules 701-799). Both are court rules with amendment histories printed after each rule.
+- **Trust accounts.** Illinois splits safekeeping across Rule 1.15 (General Duties Regarding Safekeeping Property) and Rules 1.15A, 1.15B and 1.15C. Read all four for any trust-account or IOLTA question.
+- **Rule 8.3 and Rule 8.4.** Read the Illinois text and comments of both rules for any reporting question; do not assume the Model Rule text.
+- **Rule 707** governs out-of-state attorneys providing legal services in proceedings in Illinois; other limited-practice rules (house counsel, legal service program lawyers, foreign legal consultants) are in Part A.
+- **The ARDC** is created and governed by Part B (Rule 751 and following); its own Commission Rules are not on file.
+- **MCLE** is in Part C (Rules 790-797).
+- **ISBA is voluntary.** Its opinions are persuasive only, and this skill carries no opinion text.
+
+## When to Hand Off
+
+- **Case law verification:** `research-assistant`.
+- **Motion drafting:** produce the analysis here, then hand to a drafting skill.
+
+## Output Tone and Format
+
+- Formal, professional, measured.
+- Direct answer first; detailed CREAC after.
+- Headings and short bullets for rule elements and checklists; prose for analysis.
+- Flag assumptions and uncertainty openly.
+
+## Currency
+
+Illinois Supreme Court Rules: official compilation current November 19, 2026. ISBA opinion list: as shown on ISBA's site on December 9, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+
+## Scope Limits
+
+This skill covers **Illinois** professional responsibility. For other jurisdictions, use the corresponding `ethics-check-<xx>` skill or build one with `ethics-check-skill-creator`. Federal courts and agencies may apply their own rules of practice in addition to the forum state's rules.

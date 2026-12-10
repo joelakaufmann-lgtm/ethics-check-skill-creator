@@ -2,9 +2,9 @@
 # build_ethics_skill.sh
 #
 # Helper that scaffolds a new ethics-check-<xx> skill directory from a
-# pre-extracted markdown bundle. Splits the bundle by section markers,
-# then leaves placeholder files for SKILL.md and opinions-index.md that
-# Claude must fill in.
+# pre-extracted markdown bundle. It scaffolds the directory structure, splits the text into the 5 reference files,
+# and creates empty placeholders for `SKILL.md` and `opinions-index.md` that
+# the AI agent must fill in.
 #
 # Usage:
 #   ./build_ethics_skill.sh <state_abbr> <bundle_path> <output_parent_dir> \
@@ -19,15 +19,15 @@
 #
 # The generated folder is:
 #   <output_parent_dir>/ethics-check-<xx>/
-#     ├── SKILL.md                 (stub — Claude fills from the template)
+#     ├── SKILL.md                 (stub — the AI agent fills from the template)
 #     ├── references/
 #     │   ├── rpc.md               (sliced from bundle)
 #     │   ├── admission-discipline.md
 #     │   ├── disciplinary-procedure.md
 #     │   ├── opinions-full.md
-#     │   └── opinions-index.md    (stub — Claude hand-builds)
+#     │   └── opinions-index.md    (stub — the AI agent hand-builds)
 #
-# After running this script, invoke Claude with the ethics-check-skill-creator
+# After running this script, invoke your AI agent with the ethics-check-skill-creator
 # skill to fill in SKILL.md and opinions-index.md from the references and the
 # state-specific notes.
 
@@ -63,7 +63,7 @@ sed -n "${ADMIN_START},${ADMIN_END}p" "$BUNDLE" > "$REF_DIR/admission-discipline
 sed -n "${DISC_START},${DISC_END}p"   "$BUNDLE" > "$REF_DIR/disciplinary-procedure.md"
 sed -n "${OP_START},${OP_END}p"       "$BUNDLE" > "$REF_DIR/opinions-full.md"
 
-# Create a stub opinions-index.md that Claude will fill in
+# Create a stub opinions-index.md that the AI agent will fill in
 cat > "$REF_DIR/opinions-index.md" <<'EOF'
 # TODO — Ethics Opinions Index
 
@@ -76,7 +76,7 @@ This file is a stub. The ethics-check-skill-creator must populate it by:
 See `ethics-check-skill-creator/references/output-skill-template.md` for the structure.
 EOF
 
-# Create a stub SKILL.md that Claude will fill in
+# Create a stub SKILL.md that the AI agent will fill in
 cat > "$SKILL_DIR/SKILL.md" <<EOF
 ---
 name: ethics-check-$STATE
@@ -103,7 +103,7 @@ find "$SKILL_DIR" -type f -printf "  %p (%s bytes)\n" | sort
 
 echo ""
 echo "Next steps:"
-echo "  1. Invoke Claude with the ethics-check-skill-creator skill."
+echo "  1. Invoke Claude or Gemini with the ethics-check-skill-creator skill."
 echo "  2. Have it fill in SKILL.md from output-skill-template.md."
 echo "  3. Have it build opinions-index.md from opinions-full.md."
 echo "  4. Run the skill-creator packager:"

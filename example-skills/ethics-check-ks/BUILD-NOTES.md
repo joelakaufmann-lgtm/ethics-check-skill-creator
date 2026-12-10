@@ -1,0 +1,40 @@
+# ethics-check-ks — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ks.py`, `tools/jurisdictions/ks.py`). **Status: Partial.** Conduct rules, discipline rules and admission rules are on file in full as of January 1, 2026. No ethics opinions are bundled, and amendments after January 1, 2026 were not checked.
+
+## Sources
+
+One source: Kansas Supreme Court, "Reports of Rules Adopted by the Supreme Court of the State of Kansas", 2026 Edition, published by the Official Reporter, https://www.kscourts.gov/KSCourts/media/KsCourts/Rules/2026-RuleBook.pdf (712 pages). Its title page states: "Rules include historical notes, supplemental Supreme Court orders and guidelines, and amendments through January 1, 2026."
+
+| Reference file | Part of the rule book | Rule headings |
+|---|---|---|
+| `references/rpc.md` | Rule 240, Kansas Rules of Professional Conduct, with Prefatory Rule, Preamble, Scope and comments | 57 (KRPC 1.0 to 8.5) |
+| `references/disciplinary-procedure.md` | Rules Relating to Discipline of Attorneys, Rules 200 to 239 (including repealed 208A and 216A as printed), and the Internal Operating Rules of the Kansas Board for Discipline of Attorneys | 42 |
+| `references/admission-discipline.md` | Rules Relating to Admission of Attorneys, Rules 700 to 726 | 27 |
+| | Rules Relating to Continuing Legal Education, Rules 800 to 812 | 13 |
+| | Rule 241, Lawyers' Fund for Client Protection | 1 |
+| `references/opinions-index.md`, `opinions-full.md` | Pointer and status note only | |
+
+Method: direct download of the PDF with `curl` (generic client name); embedded text via `pdftotext -layout`; each page's running header and page numbers removed; `##` markers added. End-of-line hyphenation is left as printed.
+
+**How the address was found.** The court's web pages (https://kscourts.gov/ , https://kscourts.gov/Rules-Orders/Rules , the sitemap) returned 403 with a bot-check page to scripted requests. A single search of the Descrybe research connector for the Kansas conduct rules returned a result whose source address was the rule book PDF above; that PDF downloaded normally. **No rule text was taken from the connector**; it was used only to learn the official address.
+
+## Rights check (2026-12-09)
+
+- The rule book is the Supreme Court's own publication ("Published annually under authority of law by direction of the Supreme Court of Kansas"); it carries no copyright notice.
+- The court site's terms of use could not be read (pages refused scripted access). Its robots file allows all paths for general clients, disallows a list of named AI-training crawlers, and carries a content signal "search=yes,ai-train=no,use=reference". This build fetched one document with a generic client name and uses it as reference text, not for model training.
+- **Ethics opinions.** The Kansas Bar Association's site (https://www.ksbar.org/) was checked: home page, "Legal Resources" and "Member Benefits" pages. None links a public collection of ethics opinions. The site shows "© 2013-2026 Kansas Bar Association" and a privacy policy; no terms of use were found. Nothing was bundled. Whether the Association issues ethics opinions, and who may read them, was not confirmed.
+
+## Known gaps and cautions
+
+1. **Currency.** Text is current through January 1, 2026 by the book's own statement. Rule changes ordered during 2026 are not reflected and could not be checked because the court's rules and orders pages refused scripted access.
+2. **No ethics opinions**, and the issuing body is not confirmed.
+3. Not on file: the rest of the rule book (appellate, eCourt, district court rules, including the rules on out-of-state attorneys that Rule 202 refers to), judicial conduct rules, Kansas statutes, case law, and the case annotations the book's preface says are published online.
+4. Words hyphenated at the end of a printed line stay split in the text, which can defeat an exact-phrase search.
+5. The STATUS stub said rule numbers were reorganized: confirmed in the text. Rule 200 says the discipline rules are numbered 200 through 240 effective January 1, 2021, and the Rule 240 history note says former Rule 226 was renumbered to Rule 240.
+
+## Verification
+
+- Rule numbers in the book's table of contents were matched to headings in the body: 57 of 57 KRPC rules, 42 of 42 discipline rules, 40 of 40 admission and CLE rules; none missing, none extra.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against the per-rule web pages on the court's site; any check of 2026 orders.

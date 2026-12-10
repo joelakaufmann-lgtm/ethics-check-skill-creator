@@ -15,8 +15,8 @@ This tool produces a skill folder that is natively compatible with **Gemini Anti
 | Status | Count | Jurisdictions |
 |---|---|---|
 | Complete | 8 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine |
-| Partial | 37 | See the table in `example-skills/README.md` |
-| Stub (starting points only) | 11 | D.C., Hawaii, Maryland, Massachusetts, Mississippi, New Hampshire, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands, Northern Mariana Islands |
+| Partial | 41 | See the table in `example-skills/README.md` |
+| Stub (starting points only) | 7 | Hawaii, Maryland, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands, Northern Mariana Islands |
 
 The complete and partial skills can be installed as they are, but they are snapshots. Treat them as worked examples and as a head start, not as a substitute for building from current sources. Details and per-jurisdiction notes are in [`example-skills/README.md`](example-skills/README.md).
 
@@ -162,4 +162,4 @@ If you are not sure whether a particular set of source materials, a particular t
 
 ## Version
 
-**v2** — December 9, 2026. Adds `example-skills/` (8 complete, 37 partial, 11 stubs), `ROADMAP.md`, and `CONTRIBUTING.md`. Templates and extraction guidance are unchanged from v1 (May 3, 2026).
+**v2** — December 10, 2026. Adds `example-skills/` (8 complete, 41 partial, 7 stubs), `ROADMAP.md`, and `CONTRIBUTING.md`. Templates and extraction guidance are unchanged from v1 (May 3, 2026).

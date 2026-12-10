@@ -45,3 +45,7 @@ Not built. What was tried and found:
 - The Descrybe research connector was tried for the conduct rules ten times over about forty minutes, one call at a time with waits between; every call was refused as rate-limited (HTTP 429), so it is not known whether the connector holds the Vermont rules.
 
 What a build needs: a browser save of the Vermont Rules of Professional Conduct from the LexisNexis-hosted Vermont court rules (reached from https://www.vtcourts.gov/attorneys/rules), or a retry of the research connector when its limit has cleared. The same applies to Administrative Order 9 (the discipline rules named in the Judiciary's promulgated orders) and the Rules of Admission.
+
+## Update (2026-12-10): research connector does not cover Vermont court rules
+
+The Descrybe research connector answered a court-rule search for Vermont with "unsupported coverage" (the jurisdiction and source type are not in its catalog). Nothing was retrieved. This folder stays a stub until the rules are saved by hand from the official publication.

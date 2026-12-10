@@ -1,0 +1,44 @@
+# ethics-check-ma — Build Notes
+
+Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ma.py`, `tools/jurisdictions/ma.py`). **Status: Partial.** Conduct rules with comments, the bar discipline rule and the admission, registration and client-protection rules are on file in full. No Rules of the Board of Bar Overseers. No ethics opinions.
+
+## Sources
+
+One file supplies all rule text: the Massachusetts Trial Court Law Libraries' compilation "Massachusetts Rules and Orders of the Supreme Judicial Court", cover line "Including rule amendments effective August 1, 2026" (PDF title "Massachusetts Supreme Judicial Court Rules and Orders (Effective August 1, 2026)", author "Massachusetts Trial Court Law Libraries", 470 pages, file modified July 8, 2026). It is offered under "Downloads" on the court's Rule 3:07 page and on the rules list page, and is served at https://www.mass.gov/doc/massachusetts-supreme-judicial-court-rules-and-orders/download . Saved through the Chrome browser on 2026-12-10: 4,693,959 bytes, SHA-256 `9fbdc423414039eae62c95bde5ad40fe38e4bf05eea62ff224d42c3ae4193d45`. The hash computed in the page before saving and the hash of the saved file (`shasum -a 256`) are the same, and the build script refuses to run on a different file.
+
+| Reference file | Contents | Characters of rule text |
+|---|---|---|
+| `references/rpc.md` | S.J.C. Rule 3:07: Preamble, Scope, 59 rule headings (Rules 1.0 to 8.5, with 1.15A; 2.2 reserved; 7.4 and 7.5 repealed), comments, each rule's "Rule History"; then the one-line repealed Rule 3:08 | 497,833 |
+| `references/disciplinary-procedure.md` | S.J.C. Rule 4:01 (Sections 1 to 24 and 12A) and Rule 2:23 | 76,449 |
+| `references/admission-discipline.md` | S.J.C. Rules 3:01, 3:02, 3:03, 3:04, 3:05, 3:06, 3:15, 3:16 (repealed), 4:02, 4:03, 4:04, 4:05, 4:06, 4:07, 4:08, 4:09 | 109,669 |
+| `references/opinions-index.md`, `opinions-full.md` | status notes | no opinions |
+
+Method: `pdftotext -layout`; the form feed at each page end removed (the PDF has no running headers, footers or page numbers in its text); the PDF's single-character "fi" and "fl" ligature glyphs (2,811 in the whole file) written out as the two letters so the text can be searched; `##` markers added at each S.J.C. rule, each Rule 3:07 rule and each "Section N." heading. Line breaks are the PDF's. Nothing reworded.
+
+Dates shown on the court's web pages on 2026-12-10: Rule 3:07 page, "Effective date: 06/01/2025"; Rule 4:01 page, "Effective date: 12/01/2024", updates "Amended October 3, 2024, effective December 1, 2024"; Rule 8.4 page, "Effective date: 07/01/2015"; the rules list page (https://www.mass.gov/law-library/massachusetts-supreme-judicial-court-rules), "Last updated: September 3, 2026". The latest dates in the bundled Rule Histories agree with the first two (Rule 3:07: effective June 1, 2025; Rule 4:01: effective December 1, 2024).
+
+## Rights check (2026-12-10, read in the browser)
+
+- `https://www.mass.gov/robots.txt` was read in full. For all agents it disallows `/core/`, `/profiles/`, `/admin/`, `/search/`, `/user/...`, `/media/*`, `/taxonomy/term/*`, `/node/*`, `/doc/courts-dwnld-*` and any address containing `?auHash=`; it disallows SemrushBot entirely. It names no AI agent. The rule pages and the address `/doc/massachusetts-supreme-judicial-court-rules-and-orders/download` are not disallowed; that address answered directly with the PDF, without redirecting. No disallowed address was opened.
+- Mass.gov Terms of Use (https://www.mass.gov/massgov-terms-of-use) were read in full. They say that all material posted without a password "is public record", that "Most of the public record posted on Commonwealth websites can be copied and used for any purpose. For example, all judicial opinions and all laws and regulations are public record", and also that for material in which the Commonwealth holds copyright, "including the design, layout, and other features of Mass.gov, and most of the content on Mass.gov, the Commonwealth forbids any copying or use other than 'fair use'". They say nothing about automated access. This build treats rules adopted by the Supreme Judicial Court, with the comments printed with them, as law within the first statement. **That is a judgment, not something the terms say in so many words about court rules; a reviewer who reads the terms differently should replace the rule files with pointers.**
+- The same page says "the Massachusetts Judicial Branch has its own Terms of Use and Site Policies that apply to its pages on Mass.gov". **That document was not found and so was not read.** No link to it appears on the terms page, the site policies page, the Rule 3:07 page, the Massachusetts Court System page, the court policies page or the Trial Court Law Libraries policies page; the site's search is disallowed by robots and was not used; two guessed addresses returned "Not found". The Trial Court Law Libraries' "Legal reference overview and disclaimers" page was read: it disclaims accuracy and completeness and says nothing on reuse.
+- The compilation's own first page: the Law Libraries "make every effort to provide a current, accurate copy of the rules of court. However, this is not an official source for the rules".
+- `https://www.massbbo.org/robots.txt` was read in full: "Allow: /" with one disallowed password path. The Board of Bar Overseers site carries "© 2026 Board of Bar Overseers & Office of Bar Counsel. All rights reserved." and shows no terms-of-use link on its Rules page. Its Rules page links the Rules of the Board of Bar Overseers as a PDF; the browser tool refused to return the result of fetching that address (three tries), nothing was saved, and the attempt was dropped. Nothing from that site is bundled.
+- No bar-association site was opened. No opinion is listed or bundled.
+
+## Known gaps and cautions
+
+1. **Rules of the Board of Bar Overseers: not on file.** Published by the Board; linked from https://www.massbbo.org/s/rules (the link reads "Rules of the Board of Bar Overseers"). Board policies, also linked there, are not on file.
+2. **No ethics opinions**, not even an index, and no bar-association terms were read.
+3. **IOLTA Guidelines: not on file.** The compilation prints only the line "IOLTA Guidelines (updated July 1, 2009)" at the end of Rule 3:07.
+4. Not on file: Rules of the Board of Bar Examiners; S.J.C. Rules 3:09 to 3:14 (Code of Judicial Conduct, assignment of counsel, clerks' code and committees); Chapters One and Two of the S.J.C. rules except Rule 2:23; the Orders of the Supreme Judicial Court printed at the end of the compilation; the General Laws; case law.
+5. The edition is "amendments effective August 1, 2026". The rules list page was last updated September 3, 2026, after the PDF was made. **Amendment orders after the edition date were not checked.**
+6. The source is a law-library compilation that calls itself unofficial. The court's per-rule web pages (about 60 for Rule 3:07) were not read one by one; one page (Rule 8.4) was read and compared by eye with the bundled text, and its black-letter rule and seven comments matched.
+7. Rule titles that the PDF sets on two lines (for example Rule 7.2) stay on two lines.
+
+## Verification
+
+- Rule 3:07: the 59 rule headings found were checked in the build against the table of contents on the court's Rule 3:07 page (57 rules) plus the repealed Rules 7.4 and 7.5; 57 "Comment" headings. Rule 4:01: Sections 1 to 24 and 12A all found, in order (the build asserts both).
+- Every bundled rule block, with markers removed and white space ignored, was found as one unbroken run in the raw `pdftotext` output of the saved PDF (20 blocks, 0 failures).
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison with Supreme Judicial Court rule orders; page-by-page comparison with the court's web pages; any opinion review.

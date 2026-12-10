@@ -71,6 +71,8 @@ If a state publishes its rules online (e.g., on the state supreme court or state
 
 See `references/extraction-guide.md` for the state-by-state bundle-splitting procedure, including heuristics for each section break.
 
+For a build from official websites rather than a user bundle, follow the procedure in `tools/README.md` ("Adding a jurisdiction"). `tools/` holds the downloader, the text-cleanup helpers, the SKILL.md generator, the library check (`tools/verify.py`) and one build script per jurisdiction as worked examples. Three points from that procedure apply to every build: read each site's robots file in full and its terms of use before the first request; if a court site refuses scripted requests but its robots file and terms allow access, read it through the user's browser and check the copied text against a hash computed in the page; and if neither route is allowed, stop and list the official address for the user to save by hand (see `example-skills/DOWNLOADS-NEEDED.md`). Text taken from a research connector instead of the official page must be labelled as unconfirmed in the generated skill.
+
 ### Step 3 — Build the opinions index
 
 Open each opinion (or the pre-extracted opinions file) and build `opinions-index.md` with:
@@ -153,4 +155,5 @@ If the user wants multiple states at once (e.g., "do this for UT, AZ, and ID"), 
 | `references/output-skill-template.md` | The full `SKILL.md` template for the generated skill, with placeholders. |
 | `references/state-specific-notes.md` | Adjustments for jurisdictions that diverge from the ABA/Nevada pattern (California, New York, Texas, D.C., federal admin tribunals). |
 | `scripts/build_ethics_skill.sh` | Optional helper script that wraps the extraction + packaging steps for a provided bundle. |
+| `tools/` | Build tooling used for the example library: `README.md` (procedure), `fetch.sh`, `common.py`, `build_skillmd.py`, `verify.py`, and a `build_<xx>.py` per jurisdiction. |
 | `example-skills/` | Built, partial, and stub skills for every U.S. jurisdiction; `ROADMAP.md` and `CONTRIBUTING.md` in the repository root explain what is next and how to add to it. |

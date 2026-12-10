@@ -7,7 +7,9 @@ Each file: citation, title, url (the connector's stated source address), version
 chunks (the passages in order, exactly as returned). See BUILD-NOTES."""
 import re, sys, os, json, glob
 src, out = sys.argv[1], sys.argv[2]
-RET = '2026-12-09'
+RET = '2026-12-09'                                   # the day the official site refused scripted requests; first connector run
+RET2 = '2026-12-10'                                  # second connector run: SCR 3.130(8.4) and (8.5) read, (1.15) searched again
+READ = f'{RET} (all records except SCR 3.130(8.4) and (8.5)) and {RET2} (SCR 3.130(8.4) and (8.5))'
 OFFICIAL = 'https://govt.westlaw.com/kyrules/Index'
 
 def load(pattern):
@@ -42,13 +44,14 @@ cites = [d['citation'] for d in rpc]
 # What the retrieval run did not get (see BUILD-NOTES). Only numbers that are still absent from <src dir> are listed.
 have = {c[len('SCR 3.130('):-1] for c in cites if '(' in c}
 NOT_RETURNED = [n for n in ('1.15', '2.2') if n not in have]          # searched for by citation; the connector returned no such record
-NOT_READ = [n for n in ('8.4',) if n not in have]                     # record found, but reading it was refused by the connector's rate limit
-NOT_TRIED = [n for n in ('8.5',) if n not in have]                    # never searched: the rate limit ended the run
+NOT_READ = [n for n in ('8.4',) if n not in have]                     # read on the second run; listed only if the file is absent
+NOT_TRIED = [n for n in ('8.5',) if n not in have]                    # read on the second run; listed only if the file is absent
 PROBED_ABSENT = ['2.5', '3.10', '4.7', '7.05', '7.30']                # one-past-the-end and gap probes that returned no record
-missing = []
-if NOT_RETURNED: missing.append('SCR 3.130(' + '), ('.join(NOT_RETURNED) + ') (searched for by citation; the connector returned no such record, so ' + ('they are' if len(NOT_RETURNED) > 1 else 'it is') + ' either not held by the connector or not a rule number Kentucky uses)')
-if NOT_READ: missing.append('SCR 3.130(' + '), ('.join(NOT_READ) + ') (the connector holds a record, titled "Misconduct", but reading it was refused by the connector\'s rate limit)')
-if NOT_TRIED: missing.append('SCR 3.130(' + '), ('.join(NOT_TRIED) + ') and any later 8.x number (never searched; whether such a rule exists was not confirmed)')
+WHY = {'1.15': f'searched for on {RET} (three searches) and again on {RET2} (two searches); the connector returned no such record (on {RET2} it returned SCR 3.830 and SCR 3.130(1.19) instead). Other rules on file refer to client trust accounts, so a safekeeping-property rule very likely exists officially, but **nothing about safekeeping of client property or trust accounts can be answered from this file**',
+       '2.2': f'searched for by citation on {RET}; the connector returned no such record, so it is either not held by the connector or not a rule number Kentucky uses'}
+missing = [f'SCR 3.130({n}): {WHY[n]}' for n in NOT_RETURNED]
+if NOT_READ: missing.append('SCR 3.130(' + '), ('.join(NOT_READ) + ') (the connector holds a record, but it was not read)')
+if NOT_TRIED: missing.append('SCR 3.130(' + '), ('.join(NOT_TRIED) + ') (not read)')
 MISSING = '; '.join(missing) if missing else 'none known'
 n_rules = len(have)
 assert len(set(cites)) == len(cites), 'duplicate rule'
@@ -56,9 +59,9 @@ print('rpc rules', len(rpc), cites[0], cites[-1], 'passages', sum(d['total_chunk
 print(' '.join(c[len('SCR 3.130'):] or '(plain)' for c in cites))
 open(f'{out}/rpc.md', 'w').write(f"""# Kentucky Rules of Professional Conduct (Supreme Court Rule 3.130)
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: rule text of {n_rules} rules (SCR 3.130(1.0) through {cites[-1]}, with gaps) plus the Preamble and Scope, WITHOUT the Supreme Court Commentary, history notes or effective dates, obtained through a legal research connector, NOT from the official page, and NOT compared against the official page. No effective-date check was run. MISSING OR UNCONFIRMED: {MISSING}; other 7.x numbers may exist. Confirm at {OFFICIAL} before quoting. -->
+<!-- MATERIALS STATUS ({RET2}): ON FILE: rule text of {n_rules} rules (SCR 3.130(1.0) through {cites[-1]}, with gaps) plus the Preamble and Scope, WITHOUT the Supreme Court Commentary, history notes or effective dates, obtained through the Descrybe legal research connector, NOT from the official page, and UNCONFIRMED: NOT compared against the official page. No effective-date check was run. MISSING OR UNCONFIRMED: {'SCR 3.130(' + '), ('.join(NOT_RETURNED + NOT_READ + NOT_TRIED) + ')' if missing else 'none known'}; other 7.x numbers may exist. Confirm at {OFFICIAL} before quoting. -->
 
-**Source:** Kentucky Supreme Court Rule 3.130, Kentucky Rules of Professional Conduct. The official publication that the Kentucky Court of Justice and the Kentucky Bar Association link to is {OFFICIAL} (hosted by Thomson Reuters). That site refused scripted requests on {RET} (HTTP 403 with a script challenge), so the text below was obtained through the Descrybe legal research connector on {RET}. The connector holds one record per rule, cited "SCR 3.130(n.n)"; each record was read in document order, every passage, and each section below gives the source address the connector states for that record (a page under https://govt.westlaw.com/kyrules/Document/). **The text was not compared against the official page. No effective-date check was run:** the connector gave no effective or amendment date for these records, and Supreme Court orders amending SCR 3.130 were not checked. Confirm at {OFFICIAL} before quoting.
+**Source:** Kentucky Supreme Court Rule 3.130, Kentucky Rules of Professional Conduct. The official publication that the Kentucky Court of Justice and the Kentucky Bar Association link to is {OFFICIAL} (hosted by Thomson Reuters). That site refused scripted requests on {RET} (HTTP 403 with a script challenge), so the text below was obtained through the Descrybe legal research connector on {READ}. The connector holds one record per rule, cited "SCR 3.130(n.n)"; each record was read in document order, every passage, and each section below gives the source address the connector states for that record (a page under https://govt.westlaw.com/kyrules/Document/). **The text was not compared against the official page. No effective-date check was run:** the connector gave no effective or amendment date for these records, and Supreme Court orders amending SCR 3.130 were not checked. Confirm at {OFFICIAL} before quoting.
 
 **What is and is not here.** The connector held black-letter rule text only: no Supreme Court Commentary, no history notes and no effective dates. None of those is on file. (The Scope below says "The Comment accompanying each Rule explains and illustrates the meaning and purpose of the Rule", so comments exist officially.) The list of rules was built from the connector's search results and cross-references, not from the official table of contents.
 
@@ -68,7 +71,7 @@ open(f'{out}/rpc.md', 'w').write(f"""# Kentucky Rules of Professional Conduct (S
 
 - {(chr(10) + '- ').join(missing) if missing else 'none known'}
 - 7.x series: the records found are 7.01, 7.02, 7.03, 7.04, 7.10, 7.15, 7.20, 7.40, 7.50 and 7.60. Searches by citation for 7.05 and 7.30 returned no record. Other 7.x numbers may exist and not be on file.
-- Searches by citation for {', '.join(PROBED_ABSENT[:3])} returned no record. No search was made past 5.7 or 6.5.
+- Searches by citation for {', '.join(PROBED_ABSENT[:3])} returned no record. No search was made past 1.19, 5.7, 6.5 or 8.5.
 
 Do not state the content of a rule that is not on file. Read it at {OFFICIAL}.
 

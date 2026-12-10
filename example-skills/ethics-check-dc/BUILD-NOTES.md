@@ -1,0 +1,41 @@
+# ethics-check-dc — Build Notes
+
+Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_dc.py`, `tools/jurisdictions/dc.py`). **Status: Partial.** On file: the Court of Appeals rules on admission and unauthorized practice, and 17 of the 24 opinions of the court's Committee on Unauthorized Practice of Law. **Not on file: the D.C. Rules of Professional Conduct, D.C. Bar Rule XI, and every D.C. Bar Legal Ethics Committee opinion.** The skill says in its own text that it cannot answer conduct-rule questions from bundled material.
+
+## Sources
+
+Everything came from `www.dccourts.gov`, read through a Chrome browser on 2026-12-10 (the site answered scripted requests with HTTP 403 on 2026-12-09, so no script fetched from it). PDFs were saved by the browser, one at a time.
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/admission-discipline.md` | "Rules of the DC Court of Appeals", https://www.dccourts.gov/court-of-appeals/court-of-appeals-resources/rules-of-the-dc-court-of-appeals (page marked "Last Updated : 02/04/2026"), one PDF per rule | D.C. App. R. 46 (12 pages, 30,670 characters), 46-A (2 pages, 3,267), 46-B (3 pages, 6,751), 48 (5 pages, 15,142), 49 with Commentary (31 pages, 91,789). No edition date is printed; file properties show Apr 7, 2026 (Rule 46), Nov 16, 2020 (46-A), Jun 12, 2024 (46-B and 48), Apr 3, 2026 (Rule 49) |
+| `references/opinions-full.md` | "Committee on Unauthorized Practice of Law", https://www.dccourts.gov/court-of-appeals/dc-bar-admissions/committee-on-unauthorized-practice-of-law (page marked "Last Updated : 02/09/2026") | 17 opinions with a text layer: 1-98 to 13-04 and 21-12 to 24-20 |
+| `references/opinions-index.md` | same page; link labels and addresses copied through the browser (4,449 characters, SHA-256 check passed) | all 24 opinions and the advisory letter, with which are on file; addresses only for D.C. Bar Legal Ethics Committee opinions |
+| `references/rpc.md`, `references/disciplinary-procedure.md` | "Court of Appeals Orders and Notices", https://www.dccourts.gov/court-of-appeals/court-of-appeals-orders-and-notices , all 37 list pages (367 rows) read in the browser, one page at a time with a 3-second pause; the 25 rows naming the conduct rules, Rule XI or the Rules Governing the Bar copied through the browser (5,302 characters, SHA-256 check passed) | status notes, the court's list of its own orders, and the one-page order No. M-223-05 of August 1, 2006 in full |
+
+Method for PDFs: embedded text via `pdftotext -layout`; bare page numbers removed; `##` markers added. For the two lists: the page's text was hashed in the page (SHA-256 of the UTF-8 text), copied out, written to a scratch file and the file's hash compared; the only difference was the trailing newline the editor adds, which the build strips.
+
+## Rights check (2026-12-10)
+
+- `https://www.dccourts.gov/robots.txt` was read in full. It applies to all user agents, disallows `/core/`, `/profiles/`, `/admin/`, `/search/`, `/user/...`, `/media/oembed` and some README files, and names no AI agent. The paths used here (`/court-of-appeals/...`, `/sites/default/files/...`) are not disallowed. No crawl delay is given.
+- The site's "Disclaimer" page (https://www.dccourts.gov/dc-courts/policies/disclaimer, "Last Updated : 01/14/2026") disclaims accuracy and liability and says official statutes, court rules and orders should be consulted; it does not restrict reuse or automated access. The "Privacy Policy" page is about visitor data only. No terms-of-use page was found.
+- The rules are court rules. The Committee on Unauthorized Practice of Law is appointed by the court under D.C. App. R. 49(d), so its opinions are a court body's.
+- `dcbar.org`: not visited in this build. Its Terms & Conditions (read 2026-12-09, see the earlier stub notes) limit use to personal, noncommercial viewing and bar copying into another work without written consent. Nothing from it is bundled; only addresses are given.
+
+## Known gaps and cautions
+
+1. **No Rules of Professional Conduct.** The court's site has no compiled copy. Its orders amend single rules; the orders of Apr 08, 2025, May 14, 2025 and Jul 21, 2025 were opened (their first pages have no text layer) and not bundled, because piecemeal amendments are not the current rules. The compiled text is at https://www.dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct .
+2. **No Rule XI.** The court's "Attorney Discipline" page links to the D.C. Bar's site for it. The only compiled copy on the court's site is the 2008 one ("M-230-07 D.C. Rule XI as amended"), which later listed orders amend; it was not bundled.
+3. **No D.C. Bar Legal Ethics Committee opinions,** not even an index.
+4. **Eight Committee on Unauthorized Practice of Law documents are scanned images** with no text layer: Opinions 14-04, 15-05, 16-05, 17-06, 18-06, 19-07, 20-08 and the Advisory Letter Concerning Executive Branch Lobbying. They are listed with addresses and were not retyped from the images.
+5. The opinions quote Rule 49 as it read when each was issued (for example a "360 day" period and earlier subsection numbers). The court's page gives no status for any opinion.
+6. The copy of Rule 49 has a Rule 49(c)(14) (Community Justice Worker Programs), while Rule 49(a)(2) reads "Rules 49(c)(1)-(13)". The text is left as the court published it.
+7. The rule PDFs print no edition or effective date. The court's amendment orders were not compared against the rule text.
+8. The orders list reaches back to 2001 and is not a complete amendment history.
+9. Not on file: the other Court of Appeals rules, the Rules Governing the District of Columbia Bar, Board on Professional Responsibility rules, the D.C. Code, case law, the Committee's article "How Lawyers Can Avoid the Unauthorized Practice of Law" linked on its page. The court's admissions site (admissions.dcappeals.gov) and any site of the Board on Professional Responsibility were not visited.
+
+## Verification
+
+- The build asserts: each rule PDF begins with the expected rule heading; Rule 49 has sections (a) to (e), items (c)(1) to (c)(14) and one "COMMENTARY" heading (20 "Commentary to Rule 49(...)" headings follow); 25 opinion links, each with its saved file; each text-layer opinion's first lines carry the opinion number its link gives; 25 order rows.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison of rule text against amendment orders; reading of the scanned opinions; any check of the D.C. Bar's current pages.

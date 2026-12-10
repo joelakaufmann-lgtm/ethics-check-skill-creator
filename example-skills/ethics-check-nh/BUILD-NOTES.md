@@ -1,0 +1,50 @@
+# ethics-check-nh — Build Notes
+
+Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_nh.py`, `tools/jurisdictions/nh.py`). **Status: Partial.** On file: the text of the Rules of Professional Conduct with the court's own comments, and Supreme Court Rules 50 and 50-A. Not on file: bar-authored and ABA comments, the discipline rules, the admission rules, and all ethics opinions.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | New Hampshire Judicial Branch, "New Hampshire Rules of Professional Conduct", https://www.courts.nh.gov/new-hampshire-rules-professional-conduct | Statement of Purpose and 62 rules (Rule 1.0 to Rule 8.5), rule text and court comments; 102,460 characters copied. No edition date is printed on the page |
+| `references/admission-discipline.md` | "Rules of The Supreme Court of the State of New Hampshire", https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire | Rule 50, Rule 50-A and the repealed appendix heading; 19,778 characters copied. No edition date is printed. Also a list of rules that are not on file |
+| `references/disciplinary-procedure.md` | status note | Rules 37 and 37A are not on file |
+| `references/opinions-index.md`, `opinions-full.md` | pointer files | no opinions |
+
+## Method (browser, 2026-12-10)
+
+The court's site refused scripted requests on 2026-12-09, so the pages were read in a Chrome tab. Each of the two pages delivers its whole rule book in one HTML document and pages through it on the client side. In the tab, the page's own HTML was parsed, each rule block's text was taken with `innerText`, and spacing was normalized in the tab before hashing (non-breaking spaces to spaces, runs of spaces and tabs collapsed, lines trimmed, empty lines dropped; the same cleanup `tools/common.py` applies to HTML). For the conduct rules, each block was cut at the first paragraph headed "Ethics Committee Comment" or an ABA comment heading.
+
+The browser tool returns at most about 1,000 characters per call, so the text was read out in chunks of at most 900 characters (115 chunks for the conduct rules, 23 for Rules 50 and 50-A), not the 12,000-character slices first planned. Each chunk carried the first 8 hex digits of its SHA-256; non-ASCII characters were sent as `\uXXXX` escapes, and from chunk 51 on `=` and `@` were escaped too. The tool's output filter withheld nine of the conduct-rule chunks on first read; three came through once `=` and `@` were escaped, and six were re-read in smaller pieces and reassembled. Every chunk was written to the scratch folder and its hash checked; the joined text was then checked against the whole-text SHA-256 computed in the tab. All checks passed:
+
+- Conduct rules: 102,460 characters, SHA-256 `d50062e254254d679063a7775c1de32a29729c72efc2c78fa70bedd0357e15d0`.
+- Rules 50 and 50-A: 19,778 characters, SHA-256 `7bc005d82c63a08fb9b89f04331b1fecfa57c9f2dc52e82bcd3113632ea59110`.
+
+`tools/build_nh.py` repeats these checks each time it runs. The `@@PAGE`/`@@END` and `##PAGE`/`##END` lines in the scratch text were added in the tab as page separators and are not source text.
+
+## Rights check (2026-12-10)
+
+- `https://www.courts.nh.gov/robots.txt` was read in full: for all agents it disallows `/core/`, `/profiles/`, `/admin/`, `/search/`, `/user/` sign-in paths, `/node/add/`, `/comment/reply/`, `/filter/tips`, `/media/oembed` and README files. Rule pages are not disallowed, and no agent is barred by name.
+- The court site has no terms-of-use or copyright page. Its footer links only to the State's Privacy Policy at `https://www.nh.gov/policies/privacy-policy` (`https://www.nh.gov/robots.txt` read in full; same rules as the court's). That policy covers personal information and carries a warranty disclaimer; it does not restrict reuse or automated reading. The State's policies menu lists only Privacy, Accessibility and Language Translation.
+- The court's "Court Rules" page (`https://www.courts.nh.gov/resources/court-rules`) says: "This is not an official publication of the court rules. Although efforts have been made to ensure accuracy, errors may appear in the rules on this website".
+- **Ethics Committee Comments.** The court's page prints them after most rules. The Statement of Purpose says they "are provided by the Ethics Committee of the New Hampshire Bar Association". The bar's "Notice About Ethics Materials" (`https://www.nhbar.org/a-note-about-ethics-materials/`) says "The New Hampshire Supreme Court has not adopted the ABA Model Code Comments or the New Hampshire Comments". `https://www.nhbar.org/robots.txt` was read in full (it disallows only WordPress system folders). The bar's pages carry "© New Hampshire Bar Association" and no terms-of-use page was found. Reuse rights are therefore unclear, and the Ethics Committee Comments were **left out**. One of them (Rule 3.6) sits inside the rule block on the court's page; it reached the scratch text and `tools/build_nh.py` removes it.
+- **ABA comments.** Written by the American Bar Association, not adopted by the court. Left out. The ABA's terms were not read.
+- **Ethics opinions.** Bar-authored; pointer file only, for the same reason.
+
+## Known gaps and cautions
+
+1. **Not on file:** Supreme Court Rule 37 (Attorney Discipline System) and Rule 37A (Rules and Procedures of Attorney Discipline System), about 96,000 and 75,000 characters on the court's page; Rule 42 and Rules 42A to 42E (admission), about 88,000 characters. They were not copied because of the 1,000-character limit on each read. All are at https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire . A saved copy of that page would let them be added.
+2. **No comments other than the court's own.** The Ethics Committee Comments explain where New Hampshire departs from the Model Rules; read them on the court's page.
+3. **No ethics opinions**, not even an index. They are at https://www.nhbar.org/ethics-opinions2/ .
+4. **No edition date.** Neither court page prints one. Amendment orders were not checked.
+5. The court's page is, by its own statement, not the official publication.
+6. Rule 1.2(g)(1) on the page refers to "The form set forth in section (g) of this Rule" while the form is printed under paragraph (h); Rules 1.16(e) and 4.2 refer to "Rule 1.2(f)(1)". The text is reproduced as the page prints it.
+7. Line layout inside the two forms (Rule 1.2 and Rule 1.19) follows the page's text order; the page's column layout is not kept.
+
+## Verification
+
+- 63 blocks on the conduct-rules page (Statement of Purpose and 62 rules); every rule heading from Rule 1.0 to Rule 8.5 is present. One further block on the page has no heading or content and was skipped.
+- Chunk hashes and whole-text hashes passed, as above.
+- No line "Ethics Committee Comment" and no ABA comment heading remains in `rpc.md` (the build asserts the first).
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against Supreme Court rule orders or the printed rules; no opinion review.

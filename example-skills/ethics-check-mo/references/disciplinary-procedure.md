@@ -1,6 +1,6 @@
 # Missouri Disciplinary Procedure (Supreme Court Rule 5)
 
-<!-- MATERIALS STATUS (2026-12-09): NOT ON FILE. -->
+<!-- MATERIALS STATUS (2026-12-10): NOT ON FILE. -->
 
 Nothing in this category is on file. Do not quote or characterize Rule 5 from memory.
 

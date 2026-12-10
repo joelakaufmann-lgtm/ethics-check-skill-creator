@@ -1,20 +1,19 @@
 # Kentucky Rules of Professional Conduct (Supreme Court Rule 3.130)
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE: rule text of 62 rules (SCR 3.130(1.0) through SCR 3.130(8.3), with gaps) plus the Preamble and Scope, WITHOUT the Supreme Court Commentary, history notes or effective dates, obtained through a legal research connector, NOT from the official page, and NOT compared against the official page. No effective-date check was run. MISSING OR UNCONFIRMED: SCR 3.130(1.15), (2.2) (searched for by citation; the connector returned no such record, so they are either not held by the connector or not a rule number Kentucky uses); SCR 3.130(8.4) (the connector holds a record, titled "Misconduct", but reading it was refused by the connector's rate limit); SCR 3.130(8.5) and any later 8.x number (never searched; whether such a rule exists was not confirmed); other 7.x numbers may exist. Confirm at https://govt.westlaw.com/kyrules/Index before quoting. -->
+<!-- MATERIALS STATUS (2026-12-10): ON FILE: rule text of 64 rules (SCR 3.130(1.0) through SCR 3.130(8.5), with gaps) plus the Preamble and Scope, WITHOUT the Supreme Court Commentary, history notes or effective dates, obtained through the Descrybe legal research connector, NOT from the official page, and UNCONFIRMED: NOT compared against the official page. No effective-date check was run. MISSING OR UNCONFIRMED: SCR 3.130(1.15), (2.2); other 7.x numbers may exist. Confirm at https://govt.westlaw.com/kyrules/Index before quoting. -->
 
-**Source:** Kentucky Supreme Court Rule 3.130, Kentucky Rules of Professional Conduct. The official publication that the Kentucky Court of Justice and the Kentucky Bar Association link to is https://govt.westlaw.com/kyrules/Index (hosted by Thomson Reuters). That site refused scripted requests on 2026-12-09 (HTTP 403 with a script challenge), so the text below was obtained through the Descrybe legal research connector on 2026-12-09. The connector holds one record per rule, cited "SCR 3.130(n.n)"; each record was read in document order, every passage, and each section below gives the source address the connector states for that record (a page under https://govt.westlaw.com/kyrules/Document/). **The text was not compared against the official page. No effective-date check was run:** the connector gave no effective or amendment date for these records, and Supreme Court orders amending SCR 3.130 were not checked. Confirm at https://govt.westlaw.com/kyrules/Index before quoting.
+**Source:** Kentucky Supreme Court Rule 3.130, Kentucky Rules of Professional Conduct. The official publication that the Kentucky Court of Justice and the Kentucky Bar Association link to is https://govt.westlaw.com/kyrules/Index (hosted by Thomson Reuters). That site refused scripted requests on 2026-12-09 (HTTP 403 with a script challenge), so the text below was obtained through the Descrybe legal research connector on 2026-12-09 (all records except SCR 3.130(8.4) and (8.5)) and 2026-12-10 (SCR 3.130(8.4) and (8.5)). The connector holds one record per rule, cited "SCR 3.130(n.n)"; each record was read in document order, every passage, and each section below gives the source address the connector states for that record (a page under https://govt.westlaw.com/kyrules/Document/). **The text was not compared against the official page. No effective-date check was run:** the connector gave no effective or amendment date for these records, and Supreme Court orders amending SCR 3.130 were not checked. Confirm at https://govt.westlaw.com/kyrules/Index before quoting.
 
 **What is and is not here.** The connector held black-letter rule text only: no Supreme Court Commentary, no history notes and no effective dates. None of those is on file. (The Scope below says "The Comment accompanying each Rule explains and illustrates the meaning and purpose of the Rule", so comments exist officially.) The list of rules was built from the connector's search results and cross-references, not from the official table of contents.
 
-**Rules on file (62, plus the Preamble and Scope record cited "SCR 3.130"):** 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.16, 1.17, 1.18, 1.19, 2.1, 2.3, 2.4, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 6.1, 6.2, 6.3, 6.4, 6.5, 7.01, 7.02, 7.03, 7.04, 7.10, 7.15, 7.20, 7.40, 7.50, 7.60, 8.1, 8.2, 8.3.
+**Rules on file (64, plus the Preamble and Scope record cited "SCR 3.130"):** 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.16, 1.17, 1.18, 1.19, 2.1, 2.3, 2.4, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 6.1, 6.2, 6.3, 6.4, 6.5, 7.01, 7.02, 7.03, 7.04, 7.10, 7.15, 7.20, 7.40, 7.50, 7.60, 8.1, 8.2, 8.3, 8.4, 8.5.
 
 **Missing or unconfirmed:**
 
-- SCR 3.130(1.15), (2.2) (searched for by citation; the connector returned no such record, so they are either not held by the connector or not a rule number Kentucky uses)
-- SCR 3.130(8.4) (the connector holds a record, titled "Misconduct", but reading it was refused by the connector's rate limit)
-- SCR 3.130(8.5) and any later 8.x number (never searched; whether such a rule exists was not confirmed)
+- SCR 3.130(1.15): searched for on 2026-12-09 (three searches) and again on 2026-12-10 (two searches); the connector returned no such record (on 2026-12-10 it returned SCR 3.830 and SCR 3.130(1.19) instead). Other rules on file refer to client trust accounts, so a safekeeping-property rule very likely exists officially, but **nothing about safekeeping of client property or trust accounts can be answered from this file**
+- SCR 3.130(2.2): searched for by citation on 2026-12-09; the connector returned no such record, so it is either not held by the connector or not a rule number Kentucky uses
 - 7.x series: the records found are 7.01, 7.02, 7.03, 7.04, 7.10, 7.15, 7.20, 7.40, 7.50 and 7.60. Searches by citation for 7.05 and 7.30 returned no record. Other 7.x numbers may exist and not be on file.
-- Searches by citation for 2.5, 3.10, 4.7 returned no record. No search was made past 5.7 or 6.5.
+- Searches by citation for 2.5, 3.10, 4.7 returned no record. No search was made past 1.19, 5.7, 6.5 or 8.5.
 
 Do not state the content of a rule that is not on file. Read it at https://govt.westlaw.com/kyrules/Index.
 
@@ -1263,3 +1262,35 @@ Connector's stated source address: https://govt.westlaw.com/kyrules/Document/NFC
 (f) A lawyer prosecuting any member of the Association who has been arrested for or who has been charged by way of indictment, information, or complaint with a felony or Class A misdemeanor shall immediately notify Bar Counsel of such event.
 
 (g) As provided in SCR 3.166(2), a lawyer prosecuting a case against any member of the Association to a plea of guilty, conviction by judge or jury or entry of judgment, shall immediately notify Bar Counsel of such event.
+
+## SCR 3.130(8.4)
+
+**SCR 3.130(8.4). Misconduct**
+
+Connector's stated source address: https://govt.westlaw.com/kyrules/Document/N856DDD20BB6A11EC82A4A2E461636868?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)
+
+It is professional misconduct for a lawyer to:
+
+(a) violate or attempt to violate the Rules of Professional Conduct, knowingly assist or induce another to do so, or do so through the acts of another;
+
+(b) commit a criminal act that reflects adversely on the lawyer's honesty, trustworthiness or fitness as a lawyer in other respects;
+
+(c) engage in conduct involving dishonesty, fraud, deceit or misrepresentation;
+
+(d) state or imply an ability to influence improperly a government agency or official or to achieve results by means that violate the Rules of Professional Conduct or other law; or
+
+(e) knowingly assist a judge or judicial officer in conduct that is a violation of applicable Rules of Judicial Conduct or other law.
+
+## SCR 3.130(8.5)
+
+**SCR 3.130(8.5). Disciplinary authority; choice of law**
+
+Connector's stated source address: https://govt.westlaw.com/kyrules/Document/N7D9DCFD0BB6811ECAB66E9A92653DD7C?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)
+
+(a) Disciplinary Authority. A lawyer admitted to practice in this jurisdiction is subject to the disciplinary authority of this jurisdiction, regardless of where the lawyer's conduct occurs. A lawyer not admitted in this jurisdiction is also subject to the disciplinary authority of this jurisdiction if the lawyer provides or offers to provide any legal services in this jurisdiction. A lawyer may be subject to the disciplinary authority of both this jurisdiction and another jurisdiction for the same conduct.
+
+(b) Choice of Law. In any exercise of the disciplinary authority of this jurisdiction, the Rules of Professional Conduct to be applied shall be as follows:
+
+(1) for conduct in connection with a matter pending before a tribunal, the rules of the jurisdiction in which the tribunal sits, unless the rules of the tribunal provide otherwise; and
+
+(2) for any other conduct, the rules of the jurisdiction in which the lawyer's conduct occurred, or, if the predominant effect of the conduct is in a different jurisdiction, the rules of that jurisdiction shall be applied to the conduct. A lawyer shall not be subject to discipline if the lawyer's conduct conforms to the rules of a jurisdiction in which the lawyer reasonably believes the predominant effect of the lawyer's conduct will occur.

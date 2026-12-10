@@ -85,6 +85,17 @@ Before generating the skill, scan this file for your target state. These are not
 - **Browser retrieval has limits.** A site that refuses scripted downloads may load in a browser, but the browser can still block saving more than one file per site. Plan for the user to save PDFs by hand, or to allow multiple downloads for that site.
 - **A table-of-contents link is not proof a rule is public.** California's Title 9 lists rule 9.24, but its page returned "Access Denied"; record that and move on.
 
+## Lessons from the third pass (December 2026, 40 more jurisdictions)
+
+- **Robots file and terms first, every host, in full.** Several builders fetched pages before reading the robots file and had to discard the work (Missouri, Oklahoma, Hawaii). Some court sites prohibit automated collection outright (Missouri, Oklahoma, South Carolina, Hawaii, Northern Mariana Islands); some bars name AI agents in their robots file (Mississippi) or set a long crawl delay (Connecticut, 120 seconds).
+- **A 403 to a script is not a prohibition.** New Hampshire, Massachusetts, Maryland and Mississippi court sites refuse scripted requests but their robots files, read in a browser, allow the rule pages. Read the robots file in the browser before deciding.
+- **The compiled rules may live only on a commercial host.** Maryland, Kentucky and Vermont publish their compiled court rules through Westlaw or LexisNexis sites whose terms forbid copying. Look for a court-hosted PDF or adopting order; otherwise it is a browser save by the user.
+- **Research connectors are a fallback, with a label.** Descrybe holds some rule sets one rule per record (Kentucky, Missouri, New Jersey, Tennessee) and lacks others (Massachusetts, Maryland, Mississippi, New Hampshire, Oklahoma, South Carolina, Vermont; territories unsupported). It rate-limits hard: one call at a time, save each record before the next call. Text from it is a working copy: say so in the skill and tell the reader to confirm against the official page.
+- **Two-column and scanned PDFs.** Idaho's opinions needed a column-aware extractor (`tools/build_id_twocol.py`); West Virginia's opinions are image scans and were indexed, not bundled.
+- **Reprints carry other people's typesetting.** A rule set reprinted with a commercial publisher's footer or annotations (Montana discipline rules, Wyoming annotations) is not the same as the court's order; omit annotations and flag the reprint.
+- **Adoption by reference.** American Samoa adopts the ABA Model Rules by reference; the skill bundles the adopting rule and says the model text is not bundled.
+- **Language.** Puerto Rico's rules are in Spanish and stay in Spanish; the skill answers from the Spanish text.
+
 ## D.C.
 
 - **D.C. Rules of Professional Conduct** diverge from ABA Model Rules in several notable respects (e.g., Rule 5.4 permits certain nonlawyer ownership of law firms). Confirm the current scope.

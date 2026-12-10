@@ -1,12 +1,12 @@
 # ethics-check-mo — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_mo.py`, `tools/jurisdictions/mo.py`). **Status: Partial, and the conduct rules themselves are incomplete.** On file: the Preamble and Rules 4-1.0 through 4-1.8 of Supreme Court Rule 4 with comments, through a research connector, unconfirmed. Not on file: the rest of Rule 4, Rule 5, Rule 8, all ethics opinions.
+First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_mo.py`, `tools/jurisdictions/mo.py`). **Status: Partial.** On file: Supreme Court Rule 4 (Rules of Professional Conduct) with comments, Preamble and Rules 4-1.0 through 4-9.1, **from the Descrybe research connector, unconfirmed: confirm against the official text at https://www.courts.mo.gov/page.jsp?id=46 before relying on it.** Not on file: discipline and admission rules (Rules 5, 6, 8 and the Court's other rules), all Missouri ethics opinions.
 
 ## Sources
 
 | Reference file | Source | Contents |
 |---|---|---|
-| `references/rpc.md` | **Not from the official page.** Read through the Descrybe legal research connector on 2026-12-09, one record per rule (citations "Mo. Sup. Ct. R. 4-preamble", "Mo. Sup. Ct. R. 4-1.0" ...), each in document order. The connector names a Missouri Courts page as each record's source (printed under each rule heading); its stated address for the rule set is https://www.courts.mo.gov/page.jsp?id=198902. Official rules index: https://www.courts.mo.gov/page.jsp?id=46 | 10 records: Preamble, Rules 4-1.0 through 4-1.8, with comments; 58 passages, 136,207 characters as counted by the connector |
+| `references/rpc.md` | **Not from the official page.** Read through the Descrybe legal research connector, one record per rule (citations "Mo. Sup. Ct. R. 4-preamble", "Mo. Sup. Ct. R. 4-1.0" ...), each in document order. Preamble and Rules 4-1.0 to 4-1.8 on 2026-12-09; everything else on 2026-12-10. The connector names a Missouri Courts page as each record's source (printed under each rule heading); its stated address for the rule set is https://www.courts.mo.gov/page.jsp?id=198902. Official rules index: https://www.courts.mo.gov/page.jsp?id=46 | 68 connector records: the Preamble; 64 rule records (4-1.0 to 4-1.18, 4-1.145, 4-1.155, 4-1.22; 4-2.1 to 4-2.4, with 4-2.2 shown as reserved; 4-3.1 to 4-3.9; 4-4.1 to 4-4.4; 4-5.1 to 4-5.7; 4-6.1 to 4-6.6; 4-7.1 to 4-7.6; 4-8.1 to 4-8.5; 4-9.1), with comments; and 3 heading records ("4-3", "4-4", "4-8.1 to 4-9.1"). 214 passages, 472,156 characters as counted by the connector. `rpc.md` is 455,793 characters. |
 | the other four reference files | none | status notes and pointers only |
 
 ## Why the connector was used, and what was not used
@@ -17,27 +17,32 @@ An earlier build attempt had saved scripted copies of the rule pages before that
 
 ## How the connector text was captured
 
-- The build session's tool-result log could not be read (the permission system refused), so the passages were **copied into files by the model from the tool results in front of it**, not captured byte for byte. As a check, the connector reports a character count for each record (passage lengths plus two characters between passages); all 10 saved records match their count exactly. A matching count does not prove every character is right.
-- The connector's summaries were not saved. Its closing lines ("First adopted", "Most recently effective", "Rule family") are shown in a "[Connector data: ...]" line; its "Official linked materials" lists are left out. Passages are joined with a blank line. `##` markers added.
-- Connector use: 31 calls attempted, 23 answered, 8 refused with a rate limit (status 429, no retry time given). After the last answered call, six attempts over about 35 minutes, with waits of 1, 2.5, 6, 10 and 10 minutes, were all refused, and retrieval stopped there. The limit was never worked around.
-- **Call discipline lapse:** one helper agent sent two searches in the same step (for 4-1.3 and 4-1.5) instead of one at a time. All other calls were made singly.
+- The passages were **copied into files by the model from the tool results in front of it**, not captured byte for byte (on the first day the session's tool-result log could not be read). As a check, the connector reports a character count for each record (passage lengths plus two characters between passages); **all 68 saved records match their count exactly**. A matching count does not prove every character is right.
+- The connector's summaries were not saved. Its closing lines ("First adopted", "Most recently effective", "Rule family") are shown in a "[Connector data: ...]" line; its "Official linked materials" lists are left out. Passages are joined with a blank line. `##` markers added. Heading records are printed as `#` lines before the first rule of their part.
+- **History of the retrieval.**
+  - 2026-12-09: 31 calls attempted, 23 answered, 8 refused with a rate limit (status 429, no retry time given). After the last answered call, six attempts over about 35 minutes, with waits of 1, 2.5, 6, 10 and 10 minutes, were all refused, and retrieval stopped at Rule 4-1.8. The limit was never worked around. The skill was first published with only the Preamble and Rules 4-1.0 to 4-1.8.
+  - 2026-12-10: the rest was read in three runs of 34, 37 and 38 connector calls, with no rate-limit events.
+- **Call discipline lapse (2026-12-09):** one helper agent sent two searches in the same step (for 4-1.3 and 4-1.5) instead of one at a time. All other calls that day were made singly.
 
 ## Rights check (2026-12-09)
 
-The rules are rules of the Supreme Court of Missouri (court-adopted). The comments were returned as part of each rule record. No bar-authored material is bundled. Opinions: an earlier attempt recorded an "All Rights Reserved" notice on the opinions site; no opinion and no opinion identifier is bundled, and the earlier attempt's opinion list (taken from the scripted copy) was not used.
+The rules are rules of the Supreme Court of Missouri (court-adopted). The comments were returned as part of each rule record, as was the "Overdraft Reporting" advisory committee regulation printed in the Rule 4-1.15 record. No bar-authored material is bundled. Opinions: an earlier attempt recorded an "All Rights Reserved" notice on the opinions site; no opinion and no opinion identifier is bundled, and the earlier attempt's opinion list (taken from the scripted copy) was not used.
 
 ## Known gaps and cautions
 
-1. **Rule 4 is incomplete.** Retrieval stopped after Rule 4-1.8 because the connector kept refusing calls. Rule numbers named in the text on file or shown by the connector, and not on file: 4-1.9, 4-1.10, 4-1.11, 4-1.12, 4-1.13, 4-1.14, 4-1.145, 4-1.155, 4-1.16, 4-1.17, 4-1.18, 4-1.22, 4-2.1, 4-2.2, 4-2.4, 4-3.3, 4-3.4, 4-4.1, 4-4.2, 4-4.3, 4-4.4, 4-5.1, 4-5.3, 4-5.4, 4-5.5, 4-5.7, 4-6.2, 4-8.1, 4-8.3, 4-8.4, 4-8.5. Other rules may exist; no table of contents was obtained, so the full list of Rule 4 rule numbers is not known from this build. Records the connector showed in searches but which were not read: 4-1.9, 4-1.13, 4-1.22, 4-2.1, 4-2.2 (shown as reserved), 4-4.4, 4-5.7, 4-8.4, 4-8.5, and part-heading records "4-3", "4-4" and "4-8.1 to 4-9.1".
-2. **Unverified.** Not compared against the official page. No effective-date check; the latest "Most recently effective" date the connector shows for a rule on file is November 23, 2021.
-3. Rule 4-1.2: the body of the "Notice and Consent to Limited Representation" form is not in the connector's record (heading only, plus a link to a file on the court site). Nothing was added.
-4. Oddities kept as returned: Rule 4-1.5 "determination.." and "Rule 4-1..8(a)"; Rule 4-1.7 comment [23] "co plaintiffs" and a doubled full stop; Rule 4-1.8 comment [13] "fee- shifting"; a mix of curly and straight quotation marks.
-5. Paragraph breaks follow the connector's passages and may fall where the official page has none.
-6. Rule 5 (discipline), Rule 8 (admission), other Supreme Court Rules, statutes and case law: not on file. "Rule 5" and "Rule 8" as the discipline and admission rules come from the build instructions, not from bundled text.
-7. To finish: read the remaining records through the connector when it answers again (same file format, see `tools/build_mo.py`), or save the rule pages in a browser.
+1. **Unconfirmed text.** Not compared against the official page (the site prohibits automated collection). **No amendment check was run.** The latest "Most recently effective" date the connector shows for a rule on file is December 1, 2021 (Rule 4-4.4); whether the Court has amended any rule since is not known from this build.
+2. **Completeness is believed, not confirmed.** Every rule number cited in the text on file is on file. For each part the next number in sequence was searched: 4-3.10, 4-4.5, 4-5.8, 4-6.7, 4-7.7, 4-8.6 and 4-9.2 returned no record; 4-1.19 and 4-2.5 were not tried. No official table of contents was obtained, so a rule the connector does not hold would not be noticed. Nothing between 4-1.18 and 4-1.22 is on file.
+3. No heading records came back for parts 4-1, 4-2, 4-5, 4-6 and 4-7; their part titles are not in `rpc.md`.
+4. Rule 4-1.2: the body of the "Notice and Consent to Limited Representation" form is not in the connector's record (heading only, plus a link to a file on the court site). Nothing was added.
+5. Oddities kept as returned: Rule 4-1.5 "determination.." and "Rule 4-1..8(a)"; Rule 4-1.7 comment [23] "co plaintiffs" and a doubled full stop; Rule 4-1.8 comment [13] "fee- shifting"; Rule 4-1.11(b) "Rule 4-11(a)"; Rule 4-1.15 "adversary committee", "thee are", "maybe held"; Rule 4-6.5 "Rule family" line cut short; Rule 4-7.2 "in a which" and "lanquage"; Rule 4-8.4 comment [1] missing full stop before "Rule 4-8.4(a)"; a mix of curly and straight quotation marks.
+6. Paragraph breaks follow the connector's passages and may fall where the official page has none.
+7. Discipline and admission rules, other Supreme Court Rules, statutes and case law: not on file. The conduct rules on file name "Rule 5" (Rules 4-1.15 and 4-1.22), "Rule 5.26", "Rule 6.01(m)", "Rule 8" and "Rule 8.105", "Rule 9" and "Rule 15"; what each of those rules covers beyond what Rule 4 says of it is not confirmed from bundled text. The labels "discipline" for Rule 5 and "admission" for Rule 8 in the status-note files come from the build instructions.
+8. Missouri ethics opinions: none bundled or listed; the issuing body was not confirmed in this build.
+9. To finish: compare `rpc.md` against the official pages in a browser, check for amendments, and save the discipline and admission rules.
 
 ## Verification
 
-- All 10 records: passages numbered without gaps, passage count and character count equal to the connector's figures.
-- Every jurisdiction-specific statement in `SKILL.md` about a rule on file was checked by grep against `references/rpc.md`.
-- Not done: comparison against the official page; effective-date check; completeness against a table of contents.
+- All 68 records: passages numbered without gaps, passage count and character count equal to the connector's figures (checked again by `tools/build_mo.py` on each run).
+- Document order: Preamble, then rules by part and number (4-1.145 after 4-1.14, 4-1.155 after 4-1.15), heading records before the first rule of their part.
+- Every jurisdiction-specific statement in `SKILL.md` was checked by search against `references/rpc.md`.
+- Not done: comparison against the official page; amendment or effective-date check; completeness against an official table of contents.

@@ -2,26 +2,26 @@
 name: ethics-check-ky
 description: >
   Kentucky legal-ethics analyst. Applies the rule text of the Kentucky Rules of
-  Professional Conduct (Supreme Court Rule 3.130), 62 rules plus Preamble and
-  Scope. CAUTION: the text came through the Descrybe connector on 2026-12-09,
-  not from the official publication, and is unconfirmed: not compared against
-  the official page, no effective-date check, no Supreme Court Commentary, and
-  SCR 3.130(1.15), (2.2), (8.4) and (8.5) are not on file. Discipline and
-  admission rules and Kentucky Bar Association ethics opinions are not bundled;
-  the skill points to them. Does not treat ABA Model Rules as primary Kentucky
-  authority. TRIGGERS: Kentucky ethics, Kentucky Rules of Professional Conduct,
-  SCR 3.130, Kentucky Bar Association, KBA, Bar Counsel, Inquiry Commission,
-  Attorneys' Advertising Commission, Rule 1.5 advance fee, 1.6, 1.7, 1.8, 1.9,
-  1.10, 1.17, 1.18, 3.3, 4.2, 4.5 solicitation, 5.5, 5.7 suspended lawyer, 7.10,
-  7.20 advertising, 8.3, confidentiality, conflict of interest, fee agreement,
-  reporting misconduct.
+  Professional Conduct (Supreme Court Rule 3.130), 64 rules plus Preamble and
+  Scope. CAUTION: the text came through the Descrybe connector on 2026-12-09 and
+  2026-12-10, and is unconfirmed: not compared against the official text, no
+  effective-date check, no Commentary. SCR 3.130(1.15) (safekeeping property) is
+  not on file, so trust-account questions cannot be answered from bundled text;
+  (2.2) is also missing. Discipline and admission rules and Kentucky Bar
+  Association ethics opinions are not bundled; the skill points to them. Does
+  not treat ABA Model Rules as primary Kentucky authority. TRIGGERS: Kentucky
+  ethics, SCR 3.130, Kentucky Bar Association, KBA, Bar Counsel, Inquiry
+  Commission, Attorneys' Advertising Commission, Rule 1.5 advance fee, 1.6, 1.7,
+  1.8, 1.9, 3.3, 4.2, 4.5 solicitation, 5.5, 5.7 suspended lawyer, 7.20
+  advertising, 8.3, 8.4 misconduct, confidentiality, conflict of interest, fee
+  agreement, reporting misconduct.
 ---
 
 # Kentucky Legal Ethics Analyst (ethics-check-ky)
 
 This skill produces Kentucky-specific legal-ethics analysis. Every answer must be grounded in **Kentucky** authority: the Kentucky Rules of Professional Conduct, Supreme Court Rule 3.130 (SCR 3.130). ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Kentucky authority where Kentucky is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file: the rule text of 62 rules of SCR 3.130 plus the Preamble and Scope, **obtained through the Descrybe legal research connector on 2026-12-09, not from the official publication, and not compared against it. No effective-date check was run.** Tell the user this whenever you quote a rule, and tell them to confirm the text at https://govt.westlaw.com/kyrules/Index before relying on it. **Not on file:** the Supreme Court Commentary to every rule; SCR 3.130(1.15), (2.2), (8.4) and (8.5) (the connector did not return them; whether (2.2) and (8.5) exist was not confirmed); possibly other rules in the 7.x series; all other Supreme Court Rules (discipline, admission, membership); every Kentucky Bar Association ethics opinion; statutes and case law. If a question turns on a rule that is not on file (for example safekeeping of client property or trust accounts, or the general misconduct rule), say it is not on file, do not state its content from memory, and send the user to the official site.
+**Materials status.** On file: the rule text of 64 rules of SCR 3.130 plus the Preamble and Scope, **obtained through the Descrybe legal research connector on 2026-12-09 and 2026-12-10, not from the official publication, and not compared against it. No effective-date check was run.** Tell the user this whenever you quote a rule, and tell them to confirm the text at https://govt.westlaw.com/kyrules/Index before relying on it. **Not on file:** the Supreme Court Commentary to every rule; SCR 3.130(1.15) (safekeeping property; searched for on both days, no record returned) and SCR 3.130(2.2) (no record returned; whether Kentucky uses that number was not confirmed); possibly other rules in the 7.x series; all other Supreme Court Rules (discipline, admission, membership); every Kentucky Bar Association ethics opinion; statutes and case law. **Trust accounts: SCR 3.130(1.15) is not on file, so this skill cannot answer a question about safekeeping of client property or client trust accounts from the bundled text.** Say so, do not state the rule's content from memory, and send the user to the official site. Do the same for any other rule that is not on file.
 
 ## Authority Hierarchy
 
@@ -40,7 +40,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
-| `rpc.md` | SCR 3.130 rule text (62 rules, Preamble and Scope), through the Descrybe research connector; no Commentary; some rules missing. Read its header first. | Always when a rule is implicated. |
+| `rpc.md` | SCR 3.130 rule text (64 rules, Preamble and Scope), through the Descrybe research connector, unconfirmed; no Commentary; SCR 3.130(1.15) (safekeeping property) and (2.2) missing. Read its header first. | Always when a rule is implicated. |
 | `admission-discipline.md` | Status note: nothing on file; where the rules are published. | Admission, membership, CLE questions. |
 | `disciplinary-procedure.md` | Status note: nothing on file; where the rules are published. | Complaints, Inquiry Commission, Board of Governors, reinstatement. |
 | `opinions-index.md` | Where Kentucky Bar Association ethics opinions are listed. No opinion list. | When an opinion might exist. |
@@ -117,7 +117,9 @@ Close every substantive answer with:
 
 Each point below is a pointer to text in `rpc.md`. Read the text before stating the rule, and remember the text is unconfirmed and has no Commentary.
 
-- **Not on file:** SCR 3.130(1.15), (2.2), (8.4) and (8.5). Do not describe them; send the user to https://govt.westlaw.com/kyrules/Index . Paragraph IV of the Preamble cites Rule 8.4, which is not on file.
+- **Not on file:** SCR 3.130(1.15) (safekeeping property; searched for on both days, no record returned) and SCR 3.130(2.2) (no record returned; whether Kentucky uses that number was not confirmed). Do not describe them; send the user to https://govt.westlaw.com/kyrules/Index .
+- **Trust accounts and client property.** Because SCR 3.130(1.15) is not on file, do not answer a trust-account or safekeeping question from the bundled text. SCR 3.130(1.17)(g) (trust account records on sale of a practice) and SCR 3.130(1.19) (client trust account on dissolution of a firm) touch trust accounts only for those situations and do not stand in for the missing rule.
+- **SCR 3.130(8.4)** (Misconduct) is on file with paragraphs (a) to (e) as the connector returned them; paragraph IV of the Preamble cites it. **SCR 3.130(8.5)** covers disciplinary authority and choice of law.
 - **Preamble and Scope** are numbered I to XXII in Roman numerals.
 - **SCR 3.130(1.5)(f)** covers a fee "designated as an advance fee" and requires a writing signed by the client.
 - **SCR 3.130(1.17)** (sale of law practice) has Kentucky notice provisions, including a ninety (90) day presumption of consent and a circuit court order where a client cannot be given notice.
@@ -143,7 +145,7 @@ Each point below is a pointer to text in `rpc.md`. Read the text before stating 
 
 ## Currency
 
-Rule text read through the Descrybe research connector on 2026-12-09; the connector gave no effective or amendment dates and none were checked. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rule text read through the Descrybe research connector on 2026-12-09 (SCR 3.130(8.4) and (8.5) on 2026-12-10), unconfirmed against the official publication; the connector gave no effective or amendment dates and none were checked. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

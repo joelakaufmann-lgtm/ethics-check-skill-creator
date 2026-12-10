@@ -1,0 +1,47 @@
+"""Data for example-skills/ethics-check-nh/SKILL.md. Every statement here must be found in the bundled reference text."""
+
+DATA = dict(
+    STATE='New Hampshire',
+    xx='nh',
+    desc='New Hampshire legal-ethics analyst (partial materials). Applies the New Hampshire Rules of Professional Conduct (rule text and the court\'s own comments, read from the New Hampshire Judicial Branch page on 2026-12-10; the page prints no edition date) and Supreme Court Rules 50 and 50-A on trust accounts. Not bundled: the Ethics Committee Comments and ABA comments printed with the rules, Supreme Court Rules 37 and 37A (attorney discipline), Rule 42 and 42A to 42E (admission), and New Hampshire Bar Association Ethics Committee opinions; the skill points to them. Does not treat ABA Model Rules as primary New Hampshire authority. TRIGGERS: New Hampshire ethics, New Hampshire Rules of Professional Conduct, NHBA Ethics Committee, Attorney Discipline Office, Professional Conduct Committee, Rule 1.2 limited representation, 1.5, 1.6, 1.7, 1.10 screening, 1.11A lawyer-officials, 1.15, 1.19 malpractice insurance notice, 4.2, 5.5, 7.3, 8.3, 8.4, Rule 50 IOLTA, Rule 50-A certification, trust account, conflicts.',
+    grounding='the New Hampshire Rules of Professional Conduct and New Hampshire Supreme Court Rules 50 and 50-A',
+    status="**Materials status: partial.** On file, from the New Hampshire Judicial Branch rule pages read 2026-12-10: the Statement of Purpose and the text of all 62 Rules of Professional Conduct (Rule 1.0 to Rule 8.5) with the court's own comments, and Supreme Court Rules 50 and 50-A (trust accounts). The court's page prints no edition date and says it \"is not an official publication of the court rules.\" **Not on file:** the Ethics Committee Comments and ABA comments printed after the rules on the court's page, Supreme Court Rules 37 and 37A (attorney discipline), Rule 42 and Rules 42A to 42E (admission), every other Supreme Court rule, every ethics opinion, New Hampshire statutes, and case law.",
+    hierarchy="""1. **New Hampshire Supreme Court** decisions interpreting the rules. None are bundled; verify before citing.
+2. **New Hampshire Rules of Professional Conduct.** Rule text with the court's own comments: `references/rpc.md`. The Statement of Purpose says the Ethics Committee Comments and ABA comments published with the rules "are intended to be interpretive, not mandatory"; they are **not bundled**.
+3. **Supreme Court Rules 50 and 50-A** (trust accounts and the annual certification). Full text: `references/admission-discipline.md`.
+4. **Supreme Court Rules 37 and 37A (attorney discipline) and Rule 42 and 42A to 42E (admission).** **Not on file**; see `references/disciplinary-procedure.md` and `references/admission-discipline.md` for where they are published.
+5. **New Hampshire Bar Association Ethics Committee opinions and articles.** **None are bundled**; see `references/opinions-index.md`. The bar's own notice says they are not binding upon the Court.
+6. **ABA Model Rules and comments** — interpretive only, and only where New Hampshire is silent or ambiguous. New Hampshire has rules with no Model Rule number (1.11A, 1.12A, 1.19, 4.5) and its own text for Rule 1.1 and others.
+7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
+    files="""| `rpc.md` | New Hampshire Rules of Professional Conduct: Statement of Purpose and Rules 1.0 to 8.5, rule text and court comments only. | Always when a rule is implicated. |
+| `admission-discipline.md` | Supreme Court Rules 50 (Trust Accounts) and 50-A (Trust Accounting Certification Requirement), full text; a list of admission and related rules that are not on file. | Trust accounts, IOLTA, record keeping, annual certification. For admission questions it only says where to look. |
+| `disciplinary-procedure.md` | Status note: Rules 37 and 37A are not on file; where they are published. | Any grievance or disciplinary-procedure question. |
+| `opinions-index.md` | Where the bar's Ethics Committee opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
+    opinions_step="""No ethics opinions are bundled. Open `opinions-index.md` for where the New Hampshire Bar Association Ethics Committee publishes them. Say plainly that an opinion or an Ethics Committee Comment may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    committee_short='the New Hampshire Bar Association Ethics Committee',
+    report_rule='Rule 8.3',
+    citations="""- **Rules:** the bundled court text does not prescribe a citation form. Use a descriptive form such as `N.H. Rules of Professional Conduct, Rule 1.7(a)`; short form `Rule 1.7(a)`. Confirm the form a court expects before filing.
+- **Supreme Court rules:** `N.H. Supreme Court Rule 50(2)(B)`; `N.H. Supreme Court Rule 50-A(1)(A)`.
+- **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.""",
+    specific="""Each point below is a pointer to text in the reference files. Read the text before stating the rule.
+
+- **Statement of Purpose** replaces a preamble and scope. It says the rules "constitute the disciplinary standard for New Hampshire lawyers" and that the published comments are interpretive, not mandatory.
+- **Rule 1.0** is titled "Definitions".
+- **Rule 1.1 (Competence)** has New Hampshire's own text: paragraphs (b) and (c) list minimum requirements of legal competence and of client service.
+- **Rule 1.2** covers limited representation in paragraphs (c) and (g) and prints a sample "CONSENT TO LIMITED REPRESENTATION" form in paragraph (h); paragraph (e) addresses conduct permitted by state or local law that conflicts with federal law.
+- **Rule 1.7(c)** has an arraignment exception for lawyers contracted with or assigned by the New Hampshire Judicial Council and the New Hampshire Public Defender Program, with court comments including "Comment – 2025 Amendments".
+- **Rule 1.10(c)** allows screening of a newly associated lawyer and sets affidavit requirements; read paragraph (c)(3) for when screening is not available.
+- **Rule 1.11A (Conduct of Lawyer-Officials)** and **Rule 1.12A (Part-Time Judge)** are New Hampshire rules.
+- **Rule 1.15 (Safekeeping Property)** refers to the New Hampshire Supreme Court Rules for trust accounts and records: read it with Supreme Court Rules 50 and 50-A in `admission-discipline.md`.
+- **Rule 1.19 (Disclosure of Information to the Client)** requires notice to the client when the lawyer does not maintain professional liability insurance in the stated amounts, and prints the notice form.
+- **Rule 2.2 (Intermediary)** is marked "[Repealed]".
+- **Rule 4.2** says how a person receiving limited representation is treated; **Rule 4.5** is titled "Subpoenas".
+- **Rule 6.5** and **Rule 8.4** each carry a "New Hampshire Supreme Court Comment"; Rule 8.4(g) is New Hampshire's own text.
+- **Rule 7.3(c)** requires the word "Advertising" on certain communications; **Rule 7.2(c)** requires a name and office address.
+- **Rule 8.3** is titled "Reporting Professional Misconduct"; paragraph (c) excludes certain information, including information received in work for the New Hampshire Bar Association Ethics Committee or the New Hampshire Lawyers Assistance Program.
+- **Rule 8.5(c)** applies listed rules to nonlawyer representatives.
+- **Trust accounts.** Supreme Court Rule 50(1) covers IOLTA accounts and exemptions; Rule 50(2) covers financial records, safeguards and monthly reconciliation; Rule 50-A requires an annual Trust Accounting Compliance Certification by July 1 and sets the consequences of not filing.
+- **Discipline bodies.** Rules 50 and 50-A name the Attorney Discipline Office and the Professional Conduct Committee. The rules that govern them (Supreme Court Rules 37 and 37A) are not on file; do not describe the procedure from memory.""",
+    currency='Rules of Professional Conduct and Supreme Court Rules 50 and 50-A: New Hampshire Judicial Branch pages read 2026-12-10; the pages print no edition date, and amendment orders were not checked. Opinions: none bundled.',
+)

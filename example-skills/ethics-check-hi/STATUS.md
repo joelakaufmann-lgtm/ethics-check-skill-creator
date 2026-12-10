@@ -51,3 +51,7 @@ To finish (about ten minutes of hand work):
 4. Write `tools/jurisdictions/hi.py`, the three documents every built skill carries, and delete this file.
 
 The conduct-rules PDF prints the ʻokina as "#" in its text layer ("Hawai#i"); the script restores it. Several rule headings are letter-spaced in the source ("S P E C I A L CONFLICTS ...") and are left as extracted.
+
+## Update (2026-12-10): research connector does not hold the conduct rules
+
+Two searches of the Descrybe research connector (court rules, Hawaii), one by subject ("Hawaii Rules of Professional Conduct Rule 1.6 confidentiality of information") and one by citation ("Haw. R. Prof. Conduct 1.15"), returned only the Hawaiʻi Rules of Civil Procedure, Rules of Appellate Procedure and Intermediate Court of Appeals rules. Those rules cite the Hawaiʻi Rules of Professional Conduct (for example HRCP 11.1 and 25.1), but no record of the conduct rules themselves came back, so the rule set is treated as not held. This folder stays a stub until the three PDFs named above are saved by hand; `tools/build_hi.py` and `tools/build_hi_opinions.py` are ready for them.

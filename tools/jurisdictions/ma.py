@@ -1,0 +1,44 @@
+"""Data for example-skills/ethics-check-ma/SKILL.md. Every statement here must be found in the bundled reference text."""
+
+DATA = dict(
+    STATE='Massachusetts',
+    xx='ma',
+    desc='Massachusetts legal-ethics analyst. Applies, in order: the Massachusetts Rules of Professional Conduct with comments (S.J.C. Rule 3:07, Mass. R. Prof. C.), S.J.C. Rule 4:01 (Bar Discipline) and Rule 2:23, and the Supreme Judicial Court rules on admission, practice, registration and client protection (Rules 3:01 to 3:06, 3:15, 4:02 to 4:09), all from the Trial Court Law Libraries compilation "Including rule amendments effective August 1, 2026". Rules of the Board of Bar Overseers and all ethics opinions are not bundled; the skill points to them. Does not treat ABA Model Rules as primary Massachusetts authority. TRIGGERS: Massachusetts ethics, Mass. R. Prof. C., S.J.C. Rule 3:07, S.J.C. Rule 4:01, Board of Bar Overseers, BBO, Bar Counsel, Clients\' Security Board, IOLTA, Rule 1.5, 1.6, 1.7, 1.9, 1.10, 1.15, 1.15A client files, 4.2, 5.5, 7.3, 8.3, 8.4, confidentiality, conflict of interest, trust account, contingent fee, advertising, pro hac vice, admission by motion, reinstatement, reciprocal discipline.',
+    grounding='the Massachusetts Rules of Professional Conduct (S.J.C. Rule 3:07), S.J.C. Rule 4:01 (Bar Discipline) and the other Supreme Judicial Court rules on admission, registration and client protection',
+    status="**Materials status.** On file in full, from the Massachusetts Trial Court Law Libraries' compiled PDF \"Massachusetts Rules and Orders of the Supreme Judicial Court\" (cover line \"Including rule amendments effective August 1, 2026\"; saved 2026-12-10): S.J.C. Rule 3:07 with comments, Rule 4:01, Rule 2:23, Rules 3:01 to 3:06, 3:15, 3:16 and 4:02 to 4:09. The compilation says of itself that it \"is not an official source for the rules\". Amendments made after that edition were not checked. **Not on file:** the Rules of the Board of Bar Overseers, the IOLTA Guidelines, the Rules of the Board of Bar Examiners, every ethics opinion, the Code of Judicial Conduct (Rule 3:09), the General Laws, and case law.",
+    hierarchy="""1. **Supreme Judicial Court** decisions interpreting the rules. None are bundled; verify before citing.
+2. **Massachusetts Rules of Professional Conduct (S.J.C. Rule 3:07).** Full text with comments: `references/rpc.md`.
+3. **S.J.C. Rule 4:01 (Bar Discipline)** and **Rule 2:23 (Appeals in Bar Discipline Cases).** Full text: `references/disciplinary-procedure.md`. The Rules of the Board of Bar Overseers are **not bundled**.
+4. **S.J.C. Rules 3:01 to 3:06, 3:15, 3:16 and 4:02 to 4:09** (admission, practice, registration, assessment, Clients' Security Board). Full text: `references/admission-discipline.md`.
+5. **Ethics opinions.** **None are bundled**; see `references/opinions-index.md`.
+6. **ABA Model Rules and comments** — interpretive only, and only where Massachusetts is silent or ambiguous. Massachusetts text differs from the Model Rules in places.
+7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
+    files="""| `rpc.md` | S.J.C. Rule 3:07, Massachusetts Rules of Professional Conduct: Preamble, Scope and Rules 1.0 to 8.5, with comments and each rule's "Rule History". | Always when a rule is implicated. |
+| `admission-discipline.md` | S.J.C. Rules 3:01 (Attorneys: admission, bar examination, admission by motion), 3:02, 3:03 (law students), 3:04, 3:05 (foreign legal consultants), 3:06 (limited liability entities), 3:15 (pro hac vice registration fee), 3:16 (repealed), 4:02 (registration), 4:03 (assessment), 4:04 to 4:07 (Clients' Security Board; Lawyers Concerned for Lawyers Fund), 4:08, 4:09. | Admission, pro hac vice fee, registration, law-firm entities, client reimbursement claims. |
+| `disciplinary-procedure.md` | S.J.C. Rule 4:01, Bar Discipline (Sections 1 to 24, including 12A), and Rule 2:23, Appeals in Bar Discipline Cases. | Complaints, Bar Counsel, hearing committees, the Board, sanctions, reciprocal discipline, reinstatement, confidentiality of proceedings. |
+| `opinions-index.md` | Status note: no opinion list. | When an opinion might exist. |
+| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
+    opinions_step="""No ethics opinions are bundled, and no opinion list. Open `opinions-index.md`. Say plainly that an opinion may address the question and must be read at its publisher's site. Never state the number, date or holding of an opinion from memory.""",
+    committee_short='a bar association-sponsored ethics advisory committee or the Office of Bar Counsel (both are mentioned in Rule 1.6(d))',
+    report_rule='Rule 8.3',
+    citations="""- **Rules of Professional Conduct:** Rule 1.0(t) says "These Rules shall be known and cited as the Massachusetts Rules of Professional Conduct (Mass. R. Prof. C.)": `Mass. R. Prof. C. 1.7(a)`; short form `Rule 1.7(a)`. The rules as a whole are S.J.C. Rule 3:07.
+- **Other Supreme Judicial Court rules:** the bundled text itself uses the form "S.J.C. Rule 4:01, § 3" (in Rule 8.4(g)): `S.J.C. Rule 4:01, § 8`.
+- **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.""",
+    specific="""Each point below is a pointer to text in the reference files. Read the text before stating the rule.
+
+- **Rule 1.0** is titled "Terminology" and holds the definitions; paragraph (t) gives the title and citation form.
+- **Rule 1.15** is "Safekeeping Property" and covers IOLTA accounts. The compilation prints only the title of the "IOLTA Guidelines (updated July 1, 2009)"; the guidelines are not on file.
+- **Rule 1.15A** is a separate rule titled "Client Files".
+- **Rule 1.5** ("Fees") has its own requirements for contingent fee agreements; read the rule and the forms it sets out.
+- **Rule 1.10** is titled "Imputed Disqualification: General Rule" and sets its own screening conditions.
+- **Rule 2.2** ("Intermediary") is reserved. **Rules 7.4 and 7.5** are repealed (July 13, 2022, effective October 1, 2022); Rule 7.2 holds the "Specific Rules" on communications concerning a lawyer's services.
+- **Rule 8.3(a)** requires a report to "the Bar Counsel's office of the Board of Bar Overseers"; Rule 8.3(b) to the Commission on Judicial Conduct; Rule 8.3(c) preserves Rule 1.6.
+- **Rule 8.4** has paragraphs (a) to (h); (g) covers failure to cooperate with the Bar Counsel or the Board of Bar Overseers, and (h) other conduct that adversely reflects on fitness to practice law.
+- **Rule History.** Each rule prints its adoption and amendment dates after its text; quote them when currency matters.
+- **Discipline (Rule 4:01).** Section 3 grounds for discipline; Section 4 types of discipline; Section 5 the Board of Bar Overseers; Section 6 hearing committees; Section 7 the Bar Counsel; Section 8 procedure (investigation, admonition, formal proceedings, review); Section 12 lawyers convicted of crimes; Section 13 disability inactive status; Section 15 resignations under disciplinary investigation; Section 16 reciprocal discipline; Section 17 action by attorneys after disbarment or suspension; Section 18 reinstatement; Section 20 confidentiality and public proceedings. Rule 4:01 refers to the Rules of the Board of Bar Overseers, which are not on file.
+- **Appeals.** Rule 2:23 governs appeals to the full court in bar discipline cases.
+- **Admission (Rule 3:01).** Section 1 filing requirements (Uniform Bar Examination); Section 6 admission by motion.
+- **Pro hac vice.** Rule 3:15 sets a pro hac vice registration fee paid to the Board of Bar Overseers. **Rule 3:05** licenses foreign legal consultants; **Rule 3:03** covers law students and recent graduates; **Rule 3:06** the use of limited liability entities.
+- **Registration.** Rule 4:02 (periodic registration) and Rule 4:03 (periodic assessment). **Rule 4:04** creates the Clients' Security Board and Fund; **Rule 4:05** covers client claims for reimbursement.""",
+    currency='All rule text: Massachusetts Trial Court Law Libraries compilation "Including rule amendments effective August 1, 2026" (PDF dated July 8, 2026), saved 2026-12-10. On that day the court\'s Rule 3:07 web page showed an effective date of 06/01/2025 and its Rule 4:01 page 12/01/2024; the rules list page showed "Last updated: September 3, 2026", which is later than the PDF, and later amendments were not checked. Opinions: none bundled.',
+)

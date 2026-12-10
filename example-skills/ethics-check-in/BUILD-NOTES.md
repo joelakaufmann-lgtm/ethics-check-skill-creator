@@ -1,0 +1,40 @@
+# ethics-check-in — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_in.py`, `tools/jurisdictions/in.py`). **Status: Partial.** Conduct rules, admission and discipline rules, and the Disciplinary Commission's advisory opinions are on file in full. Indiana State Bar Association opinions are not.
+
+## Sources
+
+| Reference file | Source | Method | Contents |
+|---|---|---|---|
+| `references/rpc.md` | Indiana Rules of Court, "Indiana Rules of Professional Conduct", https://rules.incourts.gov/Content/prof-conduct/default.htm . Contents page: "Adopted, Effective January 1, 1987; Updated, Effective October 1, 2024" | One page per rule, saved by scripted download and converted to text | Preamble, Scope, 60 rules (1.0 through 8.5; Rule 6.6 reserved) with comments, and "Use Of Non-Lawyer Assistants" (63 pages) |
+| `references/disciplinary-procedure.md` | Same site, "Indiana Rules for Admission to the Bar and the Discipline of Attorneys", Rule 23, https://rules.incourts.gov/Content/admission-discipline/rule23/current.htm . Set contents page: "Updated, Effective August 1, 2026" | Same | Rule 23 contents page and its five parts, Sections 1 through 30 |
+| `references/admission-discipline.md` | Same rule set, https://rules.incourts.gov/Content/admission-discipline/default.htm | Same | Rules 1 through 22 and 24 through 31, plus the continuing legal education guidelines page and the Judges and Lawyers Assistance Program guidelines page (39 pages) |
+| `references/opinions-full.md`, `references/opinions-index.md` | Indiana Supreme Court Disciplinary Commission advisory opinions, https://www.in.gov/courts/ojar/attorney-resources/opinions | One PDF per opinion, `pdftotext -layout`; number, date and subject from the list page | 13 opinions, #1-18 through #2-25 |
+
+The rules site's home page states: "The rules published here are current as of August 1, 2026."
+
+## Rights check (2026-12-09), and one open question
+
+- The rules are rules of the Indiana Supreme Court, published by the Court.
+- The advisory opinions are issued by the Indiana Supreme Court Disciplinary Commission, an agency of the Court. The list page and the opinions carry no reuse restriction.
+- **Open question about the download method.** The rules site (rules.incourts.gov) has no robots file (the address returns "not found") and its pages show no terms or copyright notice. It also offers each rule set as a Word and a PDF download. After the pages had been saved, the Indiana courts' "Online Services Terms of Use" (https://www.in.gov/courts/policies/tou) was read. It governs "online applications" at several addresses, one of which is "incourts.gov", and it forbids automated collection of content and copying beyond ordinary use of an application. Whether those terms reach the published court rules at rules.incourts.gov is not clear from their text. The 110 rule pages were saved by script before those terms were read. **A maintainer should decide** whether to keep this copy or to rebuild it from the PDF the site offers for download through a browser (see the report for the addresses). No further scripted requests were made to that site after the terms were read.
+- The Indiana State Bar Association's site was not read (the stub recorded that it refused an automated check), so nothing from it is used.
+
+## Known gaps and cautions
+
+1. **No Indiana State Bar Association Legal Ethics Committee opinions.** A separate series from a voluntary bar; terms unknown.
+2. Judicial ethics advisory opinions and attorney disciplinary orders are not on file.
+3. The Rules of Professional Conduct contents page is dated October 1, 2024, while the site as a whole says August 1, 2026; individual rules show their own effective dates. The Court's rule-amendment orders were not checked.
+4. Three rule headings print without a period after the number ("Rule 5.7 Responsibilities ...", "Rule 6.5 ...", "Rule 6.7 ..."); they are kept as printed.
+5. Admission and Discipline Rule 25 (judicial disciplinary proceedings) and Rule 28 (judicial education) are included because they are part of the same rule set.
+6. Tables on the pages are shown with cells joined by " | ".
+7. Opinion text comes from PDF layout extraction; footnotes sit where the page puts them.
+8. Not on file: Indiana Code provisions, other rule sets, case law.
+
+## Verification
+
+- Every link on each contents page was matched to a saved page, and each page's heading was matched to the contents entry (63 conduct pages; 45 admission and discipline pages including the Rule 23 parts).
+- Rule 23: 30 section headings found in the five part pages, matching Sections 1 through 30 of its contents page.
+- 13 opinions on the list, 13 PDFs, 13 sections, 13 index rows; each PDF's text contains its own opinion number.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison with the site's PDF edition of the rules; comparison with the Court's rule orders.

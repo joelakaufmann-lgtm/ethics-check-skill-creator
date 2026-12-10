@@ -1,0 +1,63 @@
+# ethics-check-ky — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ky.py`, `tools/jurisdictions/ky.py`). **Status: Partial.** On file: the rule text of 62 rules of the Kentucky Rules of Professional Conduct (SCR 3.130) plus the Preamble and Scope, **read through a legal research connector, not from the official publication, and not compared against it**. No Supreme Court Commentary. Four rule numbers missing or unconfirmed. No discipline rules, admission rules or ethics opinions.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | Descrybe legal research connector, records cited "SCR 3.130" and "SCR 3.130(n.n)", read 2026-12-09. Each record names a page under https://govt.westlaw.com/kyrules/Document/ as its source; the address is printed with each rule. Official publication: https://govt.westlaw.com/kyrules/Index | 63 records: Preamble and Scope (paragraphs I to XXII) and 62 rules; 219 passages; 96,230 characters by the connector's count |
+| `references/disciplinary-procedure.md`, `admission-discipline.md` | Status notes only | |
+| `references/opinions-index.md`, `opinions-full.md` | Pointer and status note only | |
+
+**Why a connector.** The Kentucky Court of Justice (https://www.kycourts.gov/Courts/Supreme-Court/Pages/default.aspx) and the Kentucky Bar Association (https://kybar.org/For-Members/Rules-Ethics-Information) both link to https://govt.westlaw.com/kyrules/Index for the Supreme Court Rules. That site answered scripted requests with HTTP 403 and a script challenge, including for its robots file, and no other official copy was found (see the earlier stub's notes, now replaced by this file). The repository owner asked for the rule set to be taken through the connector in this situation; `tools/README.md` step 2 allows it with labelling.
+
+**Method.** For each rule: a connector search by citation (`SCR 3.130(n.n)`, Kentucky, court rules) to find the record, then a reading of that record in document order, all passages. Each response's passages were saved exactly as returned, one file per rule, in a scratch folder outside the repository. `tools/build_ky.py` checks every file against the passage count and character count the connector reported for the record (all 63 match; the connector counts a blank line inside a passage as one character), joins the passages in order with a line break, shows each line break as a paragraph break, and adds a `## SCR 3.130(n.n)` marker, the record's citation and title, and its source address. Nothing was reworded and nothing was filled in.
+
+**What the connector held.** Black-letter rule text only. **No Supreme Court Commentary, no history notes and no effective dates** came back for any record. The Scope text itself says "The Comment accompanying each Rule explains and illustrates the meaning and purpose of the Rule", so comments exist in the official publication and are simply absent here.
+
+## Rules on file (62)
+
+1.0 to 1.14, 1.16 to 1.19, 2.1, 2.3, 2.4, 3.1 to 3.9, 4.1 to 4.6, 5.1 to 5.7, 6.1 to 6.5, 7.01, 7.02, 7.03, 7.04, 7.10, 7.15, 7.20, 7.40, 7.50, 7.60, 8.1, 8.2, 8.3.
+
+## Missing or unconfirmed
+
+| Rule number | What happened |
+|---|---|
+| SCR 3.130(1.15) | Three searches (one by citation, two by topic) returned no such record. Other rules on file refer to client trust accounts (1.17(g), 1.19), so a safekeeping rule very likely exists officially; its number and text were not confirmed. **Needed from the official site.** |
+| SCR 3.130(2.2) | A search by citation returned no such record. Whether Kentucky has a rule with this number was not confirmed. |
+| SCR 3.130(8.4) | The connector holds a record with this citation, titled "Misconduct". Every attempt to read it was refused by the connector's rate limit (HTTP 429), so nothing was saved. The Preamble (paragraph IV) cites Rule 8.4 by number. **Needed from the official site.** |
+| SCR 3.130(8.5) and later 8.x | Never searched; the rate limit ended the run. Existence not confirmed. |
+| Other 7.x numbers | Found: 7.01, 7.02, 7.03, 7.04, 7.10, 7.15, 7.20, 7.40, 7.50, 7.60. Searches by citation for 7.05 and 7.30 returned no record. Two topical advertising searches surfaced no further numbers. Others may exist. |
+| Past the end of other series | Searches by citation for 2.5, 3.10 and 4.7 returned no record. No search was made past 1.19, 5.7 or 6.5. |
+
+The rule list was discovered from search results and cross-references, **not** from the official table of contents, which could not be read.
+
+## Rights check (2026-12-09)
+
+- The rules are rules of the Supreme Court of Kentucky. Court-adopted rule text is bundled under hard rule 4 of `tools/README.md`. The official host is a Thomson Reuters site; its terms and robots file could not be read (403). Only the rule text is reproduced; no editorial material came through the connector.
+- **Ethics opinions.** The Kentucky Bar Association lists its ethics opinions at https://kybar.org/For-Members/Rules-Ethics-Information/Ethics-Opinions . Its terms page, https://kybar.org/Terms (read 2026-12-09), states: "All contents of the Kentucky Bar Association Web Site are: Copyright 2022 by My Website and/or its suppliers. All rights reserved." Its robots file contains only comments. No opinion text or list was bundled.
+
+## Known gaps and cautions
+
+1. **Unconfirmed text.** Not compared against the official page. Oddities in the connector's text were kept as returned and may or may not be in the official text, for example "Rules 1. 6" in 1.10(b), "third-part neutral" in 1.12(b), "private public body" in 1.11(b)(2), "another lawyers violation" in 5.1(c), "salesperson-in any visual" in 5.7(a)(4), "the persons own insurers" in 7.60.
+2. **No effective-date check.** The connector gave no dates; Supreme Court amendment orders were not checked.
+3. **No Commentary.**
+4. **Missing rules** as listed above, including the safekeeping rule and the general misconduct rule. The skill tells the user to read them at the official site.
+5. **No discipline rules.** The SCR 3 rules on complaints, the Inquiry Commission, Board of Governors proceedings and reinstatement were not retrieved: the connector's rate limit ended the run before they were reached. The connector does hold SCR 3 records (for example SCR 3.150 "Access to disciplinary information" and SCR 3.450 "Recovery of Costs" appeared in search results); none was read in full or bundled.
+6. Not on file: admission and membership rules, KBA ethics opinions, Attorneys' Advertising Commission regulations and advisory opinions, statutes, case law.
+
+## Connector use
+
+110 successful calls (searches and readings), one at a time. The reading of SCR 3.130(8.4) was then refused with HTTP 429 (no retry-after value) six times over two sessions, after waits of 60 seconds, 70 seconds, 240 seconds and, in the second session, more than 150 seconds. The run stopped there. The limit was not worked around; no further search for 1.15 or 8.5 was attempted once the limit was in force.
+
+## Verification
+
+- Every saved record matches the connector's own passage count and character count (asserted by `tools/build_ky.py`).
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- `python3 -I tools/verify.py` and the skill-creator packager were run.
+- Not done: any comparison against https://govt.westlaw.com/kyrules/Index ; any check of the official table of contents; any effective-date check.
+
+## To complete this skill
+
+A browser save (or official PDF) of SCR 3.130 with Commentary from https://govt.westlaw.com/kyrules/Index , or at least of SCR 3.130(1.15) and (8.4) and the SCR 3.130 table of contents; then the SCR 3 discipline rules and SCR 2 admission rules.

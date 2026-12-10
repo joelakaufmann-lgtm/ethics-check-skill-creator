@@ -1,0 +1,38 @@
+# ethics-check-pr — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pr.py`, `tools/jurisdictions/pr.py`). **Status: Partial.** Conduct rules (with comentarios), disciplinary procedure and admission rules are on file in Spanish. No ethics opinions or decisions.
+
+## Which rules are in force (established from the Tribunal Supremo's site)
+
+- The Poder Judicial's rules list (https://poderjudicial.pr/leyes-y-reglamentos-de-la-rama-judicial/) and its page https://poderjudicial.pr/reglas-de-conducta-profesional/ link the "Reglas de Conducta Profesional de Puerto Rico" and Resolución ER-2025-02.
+- Press release of June 17, 2025 on the same site: the new rules "entrarán en vigor el 1 de enero de 2026, fecha en que quedará derogado el Código de Ética Profesional actual, aprobado en 1970."
+- Resolución ER-2025-02, page 6, says the same, adds that disciplinary proceedings for violations before that date are governed by the Cánones de Ética Profesional of 1970, and says the Regla 7.2(b)(2) provisions on the lawyer referral service do not take effect until the Tribunal approves criteria. The paragraph is quoted in the header of `references/rpc.md`.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | Tribunal Supremo de Puerto Rico, "Reglas de Conducta Profesional de Puerto Rico", https://poderjudicial.pr/Documentos/Supremo/Reglas/Reglas-Conducta-Profesional-Puerto-Rico.pdf (218 pages; file created September 22, 2025) | Fe de errata, contents, Alcance, 56 reglas (1.0 to 8.5) each with comentarios |
+| `references/disciplinary-procedure.md` | "Reglamento del Tribunal Supremo de Puerto Rico (2011)", https://poderjudicial.pr/Documentos/Supremo/Reglas/Reglamento-Tribunal-Supremo.pdf, compilation listing amendments through Resolución ER-2023-0001 (June 14, 2023) | Reglas 14 and 15 |
+| `references/admission-discipline.md` | Same Reglamento, Reglas 12 and 13; and "Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría (Revisado a octubre de 2022)", https://poderjudicial.pr/Documentos/junta/reglamento/REGLAMENTO-JUNTA-ENMENDADO.PDF | 2 reglas; 56 regla headings |
+| `references/codigo-etica-1970.md` | "Código de Ética Profesional (1970) (Según enmendado)", https://poderjudicial.pr/Documentos/Leyes-Reglamentos/Codigo-de-Etica-Profesional-de-Puerto-Rico-1970.pdf | 38 cánones (former code) |
+
+Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page running titles removed; markers added. All text is in Spanish and was not translated. The effective-date paragraph from Resolución ER-2025-02 was typed by hand from the page image, because that PDF is a scan whose text layer has recognition errors; the build script checks its key phrases against the text layer.
+
+## Rights check (2026-12-09)
+
+All bundled text is rules and regulations adopted by the Tribunal Supremo de Puerto Rico and published on the Poder Judicial's own site. The site's robots file disallows only `/wp-admin/`. The rules compilation carries the note that it is an official document of the Tribunal Supremo subject to changes and corrections in the official compilation and publication process. No bar-authored material is bundled. The Colegio de Abogados y Abogadas site was not read.
+
+## Known gaps and cautions
+
+1. **No opinions or decisions.** No advisory ethics opinions were found on the court's site. Tribunal Supremo disciplinary decisions are not bundled.
+2. Amendments after each compilation were not checked: the Reglas (after September 2025), the Reglamento del Tribunal Supremo (after June 2023), the admission regulation (after October 2022). Whether the Tribunal has approved the referral-service criteria for Regla 7.2(b)(2) or adopted separate disciplinary procedure rules is not confirmed.
+3. Not on file: the full Resolución ER-2025-02 (78 scanned pages, including separate opinions), the court's English version of the rules, the Ley Notarial and Reglamento Notarial, the continuing legal education regulation, the rest of the Reglamento del Tribunal Supremo, statutes, case law.
+4. Regla 14 of the Reglamento del Tribunal Supremo was compiled before the new Reglas and may still refer to the former code.
+5. Footnotes of the Reglamento del Tribunal Supremo appear where the page layout put them.
+
+## Verification
+
+- All 56 regla numbers in the Reglas' contents were matched to a heading in the text, in order; 56 "COMENTARIOS" headings found. All 56 admission-regulation headings and all 38 cánones matched their contents lists.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against the bound Decisiones de Puerto Rico; review of amendments after the compilation dates.

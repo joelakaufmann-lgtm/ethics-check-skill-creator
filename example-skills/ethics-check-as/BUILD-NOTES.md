@@ -1,0 +1,39 @@
+# ethics-check-as — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_as.py`, `tools/jurisdictions/as.py`). **Status: Partial.**
+
+## Adoption of model text by reference
+
+American Samoa does not publish its own rules of professional conduct. High Court Rule 104 reads: "The conduct of attorneys and legal practitioners shall be governed by the American Bar Association Model Rules of Professional Conduct. Violations of the Model Rules shall result in an appropriate disciplinary action." (marked "Effective May 17, 1993"). The adopting rule is bundled verbatim. **The ABA Model Rules themselves are NOT bundled**: they are under American Bar Association copyright and were neither fetched nor reproduced. The skill therefore cannot quote the governing conduct text; it sends the user to the ABA. The page does not say which edition of the Model Rules applies.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | American Samoa Bar Association, "High Court Rules (HCR)", https://asbar.org/court-rule/high-court-rules/ | Part I (HCR 1-5) and Part VII, Rules of Conduct (HCR 101-106) |
+| `references/admission-discipline.md` | Same page | Part IX, Rules of Admission (HCR 131-147), 17 headings |
+| `references/disciplinary-procedure.md` | Same page | Part X, Disciplinary Rules (HCR 151-183), 33 headings |
+
+Method: the page's content block converted to plain text with `tools/common.py`; navigation and the page's contents list removed; markers added. Parts II to VI and VIII of the High Court Rules (administration, clerk, marshal, law library, papers, contempt) are on the page but not bundled.
+
+## Source caution
+
+The copy is on the Bar Association's site, not a High Court site; no High Court site was found in this build. The page has no edition date; its metadata gives a last-modified date of 2020-10-05. Currency is not confirmed.
+
+## Rights check (2026-12-09)
+
+Read: the robots file of asbar.org (no path disallowed). The site footer reads "© 2020 American Samoa Bar Association. All Rights Reserved."; no terms of use page was found, and the Admissions page's "Conditions of Use" is a disclaimer about that page's accuracy. The bundled text is rules of the High Court of American Samoa. No bar-authored text is bundled.
+
+## Known gaps and cautions
+
+1. **The governing conduct rules (ABA Model Rules) are not bundled.** This is the main limit of the skill.
+2. **No ethics opinions.** The Bar's Ethics page lists none of its own and points to the ABA's ETHICSearch service.
+3. Currency of the High Court Rules copy is not confirmed.
+4. The generated `SKILL.md` template calls ABA rules "interpretive"; for American Samoa the status paragraph and the jurisdiction-specific section correct this, because HCR 104 makes the Model Rules the governing standard.
+5. Not on file: the American Samoa Code Annotated provisions on attorneys, High Court decisions.
+
+## Verification
+
+- Rule headings found: HCR 1-5 and the reserved 6-10; 101-106 and reserved 107-110; 131-147; 151-183. The page's own contents list was compared by eye; the page has no rules numbered 148-150.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against any copy held by the Clerk of the High Court.

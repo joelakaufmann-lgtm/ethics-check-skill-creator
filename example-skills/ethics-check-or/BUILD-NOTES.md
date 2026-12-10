@@ -1,0 +1,38 @@
+# ethics-check-or — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_or.py`, `tools/jurisdictions/or.py`). **Status: Partial.** Conduct rules, disciplinary procedure, admission rules and licensure rules are on file in full. No ethics opinions.
+
+## Sources
+
+All from the Oregon State Bar's rules page, https://www.osbar.org/rulesregs, retrieved 2026-12-09.
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | "OREGON RULES OF PROFESSIONAL CONDUCT (as effective September 3, 2026)", https://www.osbar.org/_docs/rulesregs/orpc.pdf | 62 rule headings (eight printed "[RESERVED]"), amendment histories, Defined Terms lists, comparison notes. Pages 33 to 36 (correlation tables) left out |
+| `references/disciplinary-procedure.md` | "OSB Rules of Procedure, January 1, 2026", https://www.osbar.org/_docs/rulesregs/RulesofProcedure.pdf | 88 rules (BR), with forms |
+| `references/admission-discipline.md` | "Rules for Admission of Attorneys, January 1, 2026", https://www.osbar.org/_docs/rulesregs/admissions.pdf; "OSB Rules of Licensure, January 1, 2026", https://www.osbar.org/_docs/rulesregs/RulesofLicensure.pdf | 73 RFA rule headings; 74 RL rule headings |
+
+Method: the conduct rules are printed in two columns. `pdftotext`'s reading-order mode put several passages in the wrong column order and removed line-end hyphens, so the text was rebuilt from word positions (`pdftotext -tsv`): left column, then right column, one line per printed line, hyphens kept. The build checks that no word is lost or repeated and that no left-column word crosses into the right column. Paragraph spacing is not preserved; indented lines get three leading spaces. The other three documents are single-column and use `pdftotext -layout`; running footers, page numbers and an invisible zero-width character (U+FEFF, inside a few words of the source) were removed.
+
+## Rights check (2026-12-09)
+
+- The robots file at https://www.osbar.org/robots.txt is empty.
+- The Oregon State Bar's Copyright Notice (https://www.osbar.org/copyright.html) reserves all rights and authorizes viewing, reproducing and distributing the site's documents only "for informational purposes" and "for non-commercial purposes", with the notice attached. The Terms of Use (https://www.osbar.org/termsofuse.html) were also read.
+- **Rules are bundled** as court-approved rules: BR 1.2 says the Rules of Procedure "are adopted by the Board and approved by the Supreme Court pursuant to ORS 9.005(8) and ORS 9.542"; RL 1.3 says no amendment to the Rules of Licensure takes effect "until approved by the Supreme Court". The Rules of Professional Conduct record adoption and amendment dates and refer to the Oregon Supreme Court; the document does not print an adoption order.
+- **Rules for Admission of Attorneys:** the document does not itself state how it was adopted. ORS 9.210 (read at https://www.oregonlegislature.gov/bills_laws/ors/ors009.html on 2026-12-09) refers to admission requirements "prescribed by law and the rules of the Supreme Court", and ORS 9.542 to rules "subject to the approval of the Supreme Court" relating to admission proceedings. On that basis the RFA is treated as a court rule set and bundled. A maintainer who reads the Copyright Notice more strictly should remove Part 1 of `admission-discipline.md`.
+- **Formal ethics opinions are not bundled.** They are bar-authored, the Copyright Notice limits reuse to non-commercial purposes, and the bar sells the collected opinions.
+
+## Known gaps and cautions
+
+1. **No ethics opinions.**
+2. The two tables at the end of the conduct rules (former Oregon Code DR numbers against the rules, pages 33 to 36) are left out; they did not extract reliably.
+3. On the contents page of `rpc.md` the entries run left column then right column.
+4. Not on file: Rules of Professional Conduct for Licensed Paralegals, Rules for Licensing Paralegals, Bylaws and Policies, Client Security Fund Rules, Fee Dispute Resolution Rules, ORS Chapter 9, court rules on out-of-state lawyers, case law.
+5. The rules page lists two Rules of Professional Conduct documents; only the lawyer rules (`orpc.pdf`) were taken.
+
+## Verification
+
+- All 62 rule numbers on the contents page were matched, in order, to a heading; 88 BR, 73 RFA and 74 RL headings were matched, in order, to their tables of contents (the build fails or reports otherwise).
+- The rebuilt conduct-rule text was compared with `pdftotext`'s own reading-order output; the differences examined were passages that tool had placed in the wrong column order.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against Oregon Supreme Court orders; any check of ethics opinions.

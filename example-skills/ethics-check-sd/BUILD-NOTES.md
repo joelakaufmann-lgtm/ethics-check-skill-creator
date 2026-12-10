@@ -1,0 +1,32 @@
+# ethics-check-sd — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_sd.py`, `tools/jurisdictions/sd.py`). **Status: Partial.** Conduct rules, discipline, admission, State Bar and attorney-duty chapters are on file in full as the Legislature publishes them. No ethics opinions.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | South Dakota Legislature, Codified Laws, Appendix to Chapter 16-18, "South Dakota Rules of Professional Conduct", https://sdlegislature.gov/Statutes/16-18-A | 58 rule headings, Rule 1.0 to Rule 8.5 (Rule 2.2 "Reserved"), Preamble, Scope. No comments printed. |
+| `references/disciplinary-procedure.md` | SDCL chapter 16-19, "Discipline of Attorneys", https://sdlegislature.gov/Statutes/16-19 | 80 section headings and Appendix A, Rules of Procedure of the Disciplinary Board of the State Bar of South Dakota. |
+| `references/admission-discipline.md` | SDCL chapters 16-16, 16-17 and 16-18 (sections), https://sdlegislature.gov/Statutes/16-16 , /16-17 , /16-18 | 46, 14 and 50 section headings; Regulations of the Board of Bar Examiners and State Bar by-laws as printed in the appendices. |
+
+Method: the Legislature's site is a script-driven page; the text was taken from the site's own data addresses (`https://sdlegislature.gov/api/Statutes/Statute/<chapter>`), one request per chapter with a generic client, and the HTML in each record converted to text with `tools/common.py`. Retrieved 2026-12-09. The State Bar of South Dakota's site links to the Legislature's page for the Rules of Professional Conduct.
+
+## Rights check (2026-12-09)
+
+- sdlegislature.gov: robots file disallows only a few image and viewer paths; the data addresses used are not among them. Statutes and court rules.
+- statebarofsouthdakota.com: robots file allows all. Terms of Service (https://www.statebarofsouthdakota.com/terms-conditions/): a user agrees "not to modify, rent, lease, loan, sell, distribute or create derivative works based on the Service" and not to access the Service "by any means other than through the interface that is provided"; footer "All Rights Reserved". The ethics opinions are written by the State Bar, so they were not bundled or indexed, and no opinion page was downloaded. The bar's home page, terms page and opinions list page were each read once; the list page was fetched in the same step as the terms and nothing from it is reproduced beyond its address and the numbering form.
+
+## Known gaps and cautions
+
+1. **No ethics opinions**, for the rights reason above. Pointer in `references/opinions-index.md`.
+2. **No edition date.** The Legislature's pages print none. The latest change seen in the rules' "Source:" notes is effective March 5, 2025 (Supreme Court Rule 25-06). The Unified Judicial System's rule orders (https://ujs.sd.gov/) were not checked for later changes.
+3. **No comments.** The Preamble and Scope mention Comments, but the appendix as published prints rule text only. Whether comments were adopted was not determined in this build.
+4. **Oddity in the source data.** The record for the appendix (16-18-A) holds the appendix, then the sections of chapter 16-18, then the appendix a second time. The first copy was kept; it was checked to be identical to the appendix inside the chapter record. One "Source:" note reads "(Supreme 06)" where others read "(Supreme Court Rule 18-06)"; that is how the source prints it.
+5. Not on file: case law; any State Bar material other than what the code prints.
+
+## Verification
+
+- All 58 rule numbers in the appendix's table of contents were matched to a heading in the text.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: section-by-section comparison of chapter tables of contents with body headings (repealed and transferred ranges are printed only in the tables of contents); comparison against Supreme Court rule orders.

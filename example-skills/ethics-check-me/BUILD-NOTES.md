@@ -1,0 +1,48 @@
+# ethics-check-me — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_me.py`, `tools/jurisdictions/me.py`). **Status: Partial** (near complete). Conduct rules, the Maine Bar Rules, the Bar Admission Rules and the Professional Ethics Commission opinions are on file. It is marked Partial because one opinion (#221) has no text at the source, the "Enduring Ethics Opinion" follow-up documents could not be fetched, and the opinion pages carry character damage.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | State of Maine Judicial Branch, https://www.courts.maine.gov/rules/text/mr_prof_conduct_plus_2023-09-28.pdf, headed "Last reviewed and edited September 28, 2023 / Including amendments effective September 28, 2023" | Preamble and 61 rule headings (Rule 1.17 abrogated, Rule 2.2 reserved), comments, reporter's notes, advisory notes |
+| `references/disciplinary-procedure.md` | https://www.courts.maine.gov/rules/text/m_bar_r_plus_2025-07-14.pdf, headed "Last reviewed and edited July 14, 2025 / Includes amendments effective July 10, 2025" | Maine Bar Rules 1 to 33 with reporter's notes |
+| `references/admission-discipline.md` | https://www.courts.maine.gov/rules/text/m_bar_admiss_r_only_2025-03-15.pdf, headed "Last reviewed and edited March 10, 2025 / Includes amendments effective March 15, 2025" | Maine Bar Admission Rules, 20 rule headings |
+| `references/opinions-index.md` | Board of Overseers of the Bar, https://www.mebaroverseers.org/attorney_services/ethics_opinions.html | 229 rows: number, title, date, status note, "Enduring Ethics Opinion" column, address |
+| `references/opinions-full.md` | https://www.mebaroverseers.org/attorney_services/opinion.html?id=<id>, one page per opinion | 229 sections; 228 with text |
+
+All retrieved 2026-12-09 with `curl`, one request at a time, client name `Mozilla/5.0 (compatible; research-client)`. PDFs: embedded text via `pdftotext -layout`; page numbers removed; markers added. Opinion pages: converted to plain text; navigation and footer removed.
+
+## Rights check (2026-12-09)
+
+- `www.courts.maine.gov` and `www.mebaroverseers.org`: neither serves a robots file (both answered 404).
+- The rules are rules of the Maine Supreme Judicial Court, published by the court.
+- The opinions are issued by the Professional Ethics Commission, which Maine Bar Rule 8 establishes within the Board of Overseers of the Bar; the Board is created by the court's rules. Each opinion page is headed "Issued by the Professional Ethics Commission". The issuer is a court body, so the opinions are bundled.
+- The Board's pages carry the footer "Copyright © 2013 All rights reserved." and link to Maine.gov's site policies (https://www.maine.gov/portal/policies/index.html). The policies read (privacy, linking, content disclaimer) contain no restriction on reuse or on automated access. The footer also says that if the site conflicts with the rules "the rules prevail".
+- `www.maine.gov/robots.txt` disallows `/tools/whatsnew/`. The "Enduring Ethics Opinion" documents are served from `https://www.maine.gov/tools/whatsnew/attach.php?id=...`, so they were **not** fetched.
+
+## Known gaps and cautions
+
+1. **Character damage in the opinions.** The Board's pages have lost many special characters. Apostrophes, quotation marks and dashes often appear as "?", some are simply missing ("Lawyer As firm"), and the section sign is missing before statute numbers. About 1,759 places show a "?" between two letters. The text is reproduced as served. A clean copy would need the Board's own files.
+2. **Opinion #221** (Lawyers on Loan to District Attorney's Offices, March 13, 2020): the Board's page has a heading and date but no text. Not on file.
+3. **Enduring Ethics Opinion documents** (54 rows in the list have an entry): not on file, for the robots reason above. The index copies the column entry so a reader knows a later note exists.
+4. **Vacated opinions.** Five opinions are marked "Vacated by Opinion #N" in their titles (#121, #126, #146, #206, #214). Their text is still bundled, with the note kept in the heading and in the index's status column.
+5. Opinions issued before August 1, 2009 apply the former Code of Professional Responsibility.
+6. Not on file: Maine statutes (Title 4 M.R.S.), Rules for the Lawyers' Fund for Client Protection, Rules for the Maine Assistance Program, Board regulations, case law.
+7. The Board's site also carries its own web copy of the conduct rules, labelled "Including amendments through November 1, 2014". It is older than the court's PDF and was not used.
+8. The conduct rules' table of contents lists Rule 1.17 but not Rule 1.17A; both are in the text.
+
+## Verification
+
+- Conduct rules: all 60 rule numbers in the table of contents matched a heading in the text; one extra heading (1.17A) is in the text only.
+- Maine Bar Rules: headings 1 to 33 found in order. Bar Admission Rules: all 20 numbers in the "Table of Rules" matched.
+- Opinions: the list is numbered #1 to #229 without a gap; every list row has a page; the title and date on each page matched the list row (229 of 229).
+- The court's rules page lists "Recent rule amendments" (2025 Me. Rules 01 to 08, 2026 Me. Rules 01 to 04); by their file names none amends the Rules of Professional Conduct. 2025 Me. Rules 07 (Maine Bar Rules, effective July 10, 2025) is the amendment the bundled Bar Rules edition names.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison of each rule against the amendment orders; any check of the opinions against PDF originals.
+
+## Catch-all questions
+
+- Issuer of opinions: Professional Ethics Commission of the Board of Overseers of the Bar (court body). Advisory; admissible under Maine Bar Rule 8(e).
+- Citation forms seen in the sources: "M.R. Prof. Conduct 8.4(c)", "M. Bar R. 5(a)", "M. Bar Admission R. 11", "Opinion #227", "Maine Professional Ethics Opinion No. 189 (2005)".

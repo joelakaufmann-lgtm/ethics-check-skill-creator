@@ -1,0 +1,43 @@
+# ethics-check-wy — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_wy.py`, `tools/jurisdictions/wy.py`). **Status: Partial.** Conduct rules, disciplinary procedure, admission rules, State Bar rules and contingent fee rules are on file. No ethics opinions.
+
+## Sources
+
+All from the Wyoming Judicial Branch court-rules pages (https://www.wyocourts.gov/court-rules/), each PDF linked from the page for its rule set.
+
+| Reference file | Source PDF (under https://www.wyocourts.gov/app/uploads/) | Contents |
+|---|---|---|
+| `references/rpc.md` | `2026/06/WY-Rules-Prof-Conduct-Eff.-9-21-26.pdf` (140 pages). Latest order listed on the court's page: Rule 1.15, signed 7/21/2026, effective 9/21/2026 | Preamble, Scope, 61 rule headings (59 rule numbers; two versions of Rules 1.15 and 6.1), comments, 60 history notes, Appendix I |
+| `references/disciplinary-procedure.md` | `2025/01/WYOMING-RULES-OF-DISCIPLINARY-PROCEDURE-1.pdf` (45 pages). Latest orders listed: effective 09/01/2019 | 37 rule headings (27 rule numbers; two versions of ten rules) |
+| `references/admission-discipline.md` Part 1 | `2025/01/Rules-and-Procedures-Governing-Admission-to-the-Practice-of-Law-eff-8.12.26.pdf` (49 pages). Latest order listed: effective 8/12/2026 | 62 rule headings (43 rule numbers; two versions of 19 rules) |
+| Part 2 | `2025/01/RULES-GOVERNING-THE-WYOMING-STATE-BAR-AND-THE-AUTHORIZED-PRACTICE-OF-LAW-Nov-2021-1.pdf` (13 pages) | 11 rule headings (two versions of Rule 8) |
+| Part 3 | `2025/01/RULES_GOVERNING_CONTINGENT_FEES_FR_MEMBERS_OF_THE_WYOMING_STATE_BAR-1.pdf` (11 pages; a printer's proof stamped 03/02/16) | 7 rules and Attachments I to IV |
+| `references/opinions-index.md`, `opinions-full.md` | pointer files | no opinions |
+
+Method: the PDFs are typeset extracts of the Wyoming Court Rules volume. Printed lines were read with `pdftotext -bbox-layout`, which gives each line's position and height. Running headers and page numbers were dropped by position. Typographic ligatures were written as plain letters. `##` markers were added at each rule heading.
+
+## Annotations left out
+
+After many rules the PDFs print, in small two-column type, a "History:" note and then case annotations, editor's notes, cross references and law-review references. Those are a publisher's editorial notes, not court-adopted text, and nothing on the court's site addresses their reuse, so they were left out. The build recognizes them by type size and keeps the "History:" paragraph. Lines left out: 1,704 in the conduct rules, 8 in the disciplinary rules, 124 in the admission rules, none in the other two.
+
+## Rights check (2026-12-09)
+
+- `https://www.wyocourts.gov/robots.txt` read in full, including comments: it disallows `/app/uploads/protected/`, `/protected-files/` and search addresses; it allows the rest. The rule PDFs are under `/app/uploads/2025/` and `/app/uploads/2026/`, not the protected folder. The site footer reads "© 2026 Wyoming Judicial Branch"; no terms of use restricting the rules were found (the only policy linked is a social media policy). The rules are court-adopted.
+- `https://www.wyomingbar.org/robots.txt` read in full (crawl delay 10 seconds; shop and admin paths disallowed). Two pages were fetched (home and "Ethics Help"). No list of formal ethics opinions was found.
+
+## Known gaps and cautions
+
+1. **No ethics opinions.** Whether the Wyoming State Bar publishes formal opinions was not confirmed.
+2. **Part 2 may be out of date for Rule 10.** The court's page lists an order amending Rule 10 of the State Bar rules, signed 11/25/2025, effective 1/26/2026; the PDF the page links is named "Nov-2021" and its text mentions neither year.
+3. **Two versions of many rules** are printed by the source (see the table). Both are kept under the same marker.
+4. **Contingent fee rules** come from a printer's proof; the forms in Attachments I to IV are flattened into lines. The court's separate scanned copy of the attachments (`2025/01/ContingentFees-1.pdf`) is not on file.
+5. Not on file: Rules of the Board of Continuing Legal Education, Rules of Procedure Governing Unauthorized Practice of Law, Wyoming Rules for Fee Arbitration, client protection fund rules, Bylaws of the Wyoming State Bar, statutes, case law.
+6. Tables inside rules (for example in Rule 1.15) are read line by line; check the source PDF for any table.
+
+## Verification
+
+- For each rule set the headings found in the text were compared with the PDF's table of contents, in order: 61 of 61, 37 of 37, 62 of 62, 11 of 11, 7 of 7 (the build asserts or prints this).
+- The first line of every left-out block was reviewed; all are case-note catchlines, editor's notes or law-review references.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against the individual amending orders; no check of the left-out annotations.

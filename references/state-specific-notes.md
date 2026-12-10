@@ -4,7 +4,7 @@ Before generating the skill, scan this file for your target state. These are not
 
 ## California
 
-- **Rules renumbering (2018).** California reorganized its RPC effective November 1, 2018 to approximate ABA numbering (1.x, 3.x, etc.). Older opinions frequently cite pre-2018 rules (e.g., Rule 3-100, Rule 3-310, Rule 4-100). The generated skill must instruct downstream Claude to map pre-2018 citations to the current numbering before quoting.
+- **Rules renumbering (2018).** California reorganized its RPC effective November 1, 2018 to approximate ABA numbering (1.x, 3.x, etc.). Older opinions frequently cite pre-2018 rules (e.g., Rule 3-100, Rule 3-310, Rule 4-100). The generated skill must instruct the downstream AI agent to map pre-2018 citations to the current numbering before quoting.
 - **State Bar Act.** The California Business and Professions Code §§ 6000–6238 ("State Bar Act") supplements the CRPC. Include relevant provisions (e.g., § 6068 duties, § 6091 trust account, § 6106 moral turpitude) in `admission-discipline.md`.
 - **Multiple opinion sources.** Include (at minimum) COPRAC opinions. Local bar opinions (LACBA, BASF, SDCBA, OCBA) are influential in their regions — note in the skill that local opinions can supplement but do not override COPRAC.
 - **Screening.** California historically disfavored screening to cure conflicts outside the government-lawyer context. Confirm current scope of Rule 1.10 and its comments in the source materials.
@@ -48,6 +48,42 @@ Before generating the skill, scan this file for your target state. These are not
 
 - **Supreme Court Rules of Professional Practice.** RPC is at Rule 14-301 et seq. (or currently at Rule 1.x — verify with source). IOLTA at Rule 14-1004 / 14-111 depending on the revision. Verify the current numbering before quoting.
 - **Ethics Advisory Opinion Committee.** Opinions numbered by year-series (e.g., "Utah Ethics Op. 19-02").
+
+## Washington
+
+- **Three rule sets.** RPC (conduct), APR (Admission and Practice Rules) and ELC (Rules for Enforcement of Lawyer Conduct) are published separately by Washington Courts, one PDF per rule. Map them to `rpc.md`, `admission-discipline.md` and `disciplinary-procedure.md`.
+- **Split trust-account rules.** RPC 1.15A and 1.15B, not a single Rule 1.15.
+- **Other license types.** LLLT and LPO rules of conduct exist alongside the lawyer RPC; keep them out of a lawyer skill unless asked.
+- **Opinions.** WSBA Advisory Opinions database (about 1,500 active opinions back to 1950); archived and unpublished records must be excluded and listed. Opinions before 2006 apply the former rules.
+- See `example-skills/ethics-check-wa/BUILD-NOTES.md` for the full build record.
+
+## Lessons from the Texas, Florida and Illinois builds (December 2026)
+
+- **Texas:** the consolidated TDRPC on the State Bar's site was stale (January 2022); the current text (after the October 1, 2024 renumbering) was on the Supreme Court's rules page. Always check the edition date against recent court orders. Opinions are hosted by the Texas Center for Legal Ethics, one page per opinion; some carry "Revised" in the address.
+- **Florida:** the Rules Regulating The Florida Bar are published per chapter; Chapters 3, 4 and 5 map to discipline, conduct and trust accounts. Rules 4-7.1 through 4-7.10 are vacant; advertising starts at Rule 4-7.11. The Bar's site restricts redistribution of its content, so opinions were indexed by number and link only.
+- **Illinois:** one official PDF holds all Supreme Court Rules; Article VII is admission and discipline, Article VIII is the Rules of Professional Conduct. Safekeeping is split across Rules 1.15, 1.15A, 1.15B and 1.15C. ISBA's terms prohibit reuse of its opinions, so they were indexed by identifier and link only.
+- **D.C.:** the D.C. Bar's terms prohibit including its content in another work without written consent. Not built.
+
+## Ohio (built December 2026)
+
+- **Sources.** The Supreme Court of Ohio publishes the Rules of Professional Conduct and the Rules for the Government of the Bar (Gov.Bar R.) as single PDFs. Gov.Bar R. V is disciplinary procedure; the rest covers admission, registration, unauthorized practice, CLE and pro hac vice.
+- **Comparison notes.** After each rule and comment the Court prints a comparison to the former Ohio Code and to the ABA Model Rule. Keep them; they are part of the official text and show Ohio's departures.
+- **Opinions carry a status.** The Board of Professional Conduct publishes a status list (Withdrawn, Modified, Not Current, CPR Opinion, Former CJC Opinion). One opinion can have several designations on separate table rows; merge the continuation rows or the second designation is lost. Put the status in the index and at the top of each opinion.
+- **Broken links.** A few links on the status list were dead; the same opinions were reachable from the Board's subject index under a slightly different file name.
+
+## Michigan (built December 2026)
+
+- **Sources.** The Michigan Supreme Court publishes the MRPC, the Rules Concerning the State Bar and the Board of Law Examiners rules as PDFs, each page stamped with the date of the last order. Chapter 9 of the Michigan Court Rules (discipline) is a web page inside the court's online rules book.
+- **Rule 1.0** is scope and applicability, not terminology; the Preamble is part of its comment.
+- **Opinions.** The State Bar's "Opinions Interpreting MRPC" page lists opinions rule by rule and is the quickest complete list of opinion identifiers for the conduct rules. R- is formal, RI- informal, J- and JI- judicial.
+
+## Lessons from the second pass (December 2026)
+
+- **Read the agency's terms too, not only the bar's.** The Illinois ARDC's site terms forbid copying its material by any means without consent, so its Commission Rules are linked, not bundled.
+- **Standards documents can be bar-authored.** Florida's sanctions standards are a Board of Governors document derived from the ABA Standards; treat them like opinions for rights purposes.
+- **Check the court's list of amending orders against the date on your rules file.** New York's list showed a Rule 1.16 amendment one month after the bundled rules' stated date.
+- **Browser retrieval has limits.** A site that refuses scripted downloads may load in a browser, but the browser can still block saving more than one file per site. Plan for the user to save PDFs by hand, or to allow multiple downloads for that site.
+- **A table-of-contents link is not proof a rule is public.** California's Title 9 lists rule 9.24, but its page returned "Access Denied"; record that and move on.
 
 ## D.C.
 

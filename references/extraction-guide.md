@@ -59,4 +59,4 @@ The bundle you receive may not line up cleanly. Use these anchors:
 - Don't paraphrase or summarize rule text during extraction. Copy verbatim.
 - Don't strip footnotes, comments, or official comment blocks — the skill user may need them.
 - Don't drop revision markers. "Rev. 2020" on an opinion is citation-critical.
-- Don't merge the five reference files. Keep them discrete so downstream Claude can load only what it needs (progressive disclosure).
+- Don't merge the five reference files. Keep them discrete so the downstream AI agent can load only what it needs (progressive disclosure).

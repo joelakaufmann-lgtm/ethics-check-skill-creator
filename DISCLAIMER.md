@@ -22,7 +22,7 @@ The user who runs the meta-skill is responsible for:
 
 ## Confidentiality and source-handling
 
-The meta-skill is intended to be run **locally** as a Claude Code skill on a workstation the user controls, against a Claude model accessed under terms that meet the user's confidentiality and data-handling requirements. Even so, the user should not feed personally identifiable information, client identifiers, matter-specific facts, privileged communications, or work product into the meta-skill at any stage. The inputs the meta-skill needs are public primary-source materials (rules and opinions) — nothing more.
+The meta-skill is intended to be run **locally** as a Claude Code or Gemini IDE skill on a workstation the user controls, against an LLM (Claude, Gemini, etc.) accessed under terms that meet the user's confidentiality and data-handling requirements. Even so, the user should not feed personally identifiable information, client identifiers, matter-specific facts, privileged communications, or work product into the meta-skill at any stage. The inputs the meta-skill needs are public primary-source materials (rules and opinions) — nothing more.
 
 If a state bar or supreme court publishes its rules or opinions under terms that restrict redistribution, the user is responsible for honoring those terms when bundling materials into a generated skill.
 

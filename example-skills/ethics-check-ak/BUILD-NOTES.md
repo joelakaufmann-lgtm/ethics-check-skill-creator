@@ -1,0 +1,38 @@
+# ethics-check-ak — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ak.py`, `tools/jurisdictions/ak.py`). **Status: Partial.** Conduct rules and the Alaska Bar Rules (admission, discipline and the other parts) are on file in full. Ethics opinions are an index of numbers, status notes and links only.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | Alaska Court System, Court Rules page (https://courts.alaska.gov/rules/index.htm), "Professional Conduct", https://courts.alaska.gov/rules/docs/prof.pdf (72 pages; file dated Oct 7, 2026) | Preamble, Scope, 58 rule headings (Rule 2.2 marked deleted), Comment and Alaska Comment sections |
+| `references/disciplinary-procedure.md` | same page, "Bar Rules", https://courts.alaska.gov/rules/docs/bar.pdf (59 pages; file dated Oct 23, 2026) | Part II, Rules of Disciplinary Enforcement: 29 rule headings (Rules 9 to 33.2) |
+| `references/admission-discipline.md` | same PDF | Table of contents; Part I (8 rules); Parts III to VI (40 rule headings) |
+| `references/opinions-index.md` | Alaska Bar Association, "Adopted Ethics Opinions: Chronological", https://alaskabar.org/ethics-discipline/ethics-opinions/adopted-ethics-opinions-chronological/ | 144 entries: number, the Bar's parenthetical notes, link to the official PDF |
+| `references/opinions-full.md` | status note | no opinion text |
+
+Method: the PDFs are set in two columns. Each page was read with `pdftotext -layout` as a left half and then a right half, with the running header and page number cropped off; pages where a word crosses the middle (the tables of contents: pages 1 to 2 of the conduct rules, 1 to 6 of the Bar Rules) were read full width. Five stray outline tags ("0B", "1B", "2B", "3B", "4B") printed beside headings in the conduct rules PDF were removed. `## Rule` markers were added in table-of-contents order.
+
+The PDFs print no edition date. The Court Rules page calls them the "Complete unannotated Alaska Rules of Court", "Including any currently effective, recent rule changes adopted after the print edition's publication deadline", and lists under "Recent Rule Changes" that Bar Rules 2, 3, 4 and 5 were amended by SCO 2054, effective October 21, 2026; the Bar Rules text on file carries SCO 2054 in its history notes.
+
+## Rights check (2026-12-09)
+
+- `https://courts.alaska.gov/robots.txt` read in full: it disallows `/cip/`, `/mediation/` and `/covid19/deleted/` only. The rules are court-adopted. The court site's "Terms of Use" link leads to a State of Alaska page (doa.alaska.gov) that refused scripted access (403, script challenge), so those terms were not read; nothing was fetched from that site.
+- `https://alaskabar.org/robots.txt` read in full: it disallows WordPress system paths, feeds, query strings and `.php` files, not the opinion pages. The Bar's pages carry "© 2025 Alaska Bar Association. All Rights Reserved." and no terms granting reuse were found. The opinions are written by the Bar's ethics committee and adopted by its Board of Governors. Opinion text and the Bar's opinion titles were therefore not bundled; only the list page was fetched (no opinion PDFs).
+
+## Known gaps and cautions
+
+1. **No opinion text and no titles or topics.** The index gives number, notes and link. Two entries (2025-1, 2025-2) carry no parenthetical note on the Bar's page.
+2. Not on file: Bylaws of the Alaska Bar Association, Alaska Statutes, Code of Judicial Conduct, case law.
+3. Bar Rules 11.1 and 43.5 are printed without the period after the rule number that the other headings have.
+4. Parts IV and VI of the Bar Rules have no title in the source; the heading "PART VI." appears only in the table of contents.
+5. Line breaks and end-of-line hyphens are as printed in the PDF columns. A paragraph that runs from one column or page to the next shows a blank line at the break.
+
+## Verification
+
+- All 58 conduct-rule numbers and all 77 Bar Rule numbers in the PDFs' tables of contents were matched to a heading in the text, in order (the build asserts this).
+- Word count of the conduct rules PDF body area against the extracted text: 65,410 against 65,409.
+- Opinion index: 144 entries, all with distinct numbers, checked against the PDF links on the Bar's list page.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against individual Supreme Court Orders; no opinion was read.

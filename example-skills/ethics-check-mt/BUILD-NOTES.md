@@ -1,0 +1,34 @@
+# ethics-check-mt — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_mt.py`, `tools/jurisdictions/mt.py`). **Status: Partial.** Conduct rules, disciplinary rules and admission rules are on file in full. No ethics opinions.
+
+## Sources
+
+| Reference file | Source | Contents |
+|---|---|---|
+| `references/rpc.md` | State Law Library of Montana, Montana Rules of Court, https://courts.mt.gov/external/rules/mtr_prof_cond.pdf (linked from https://courts.mt.gov/courts/rules) | 59 rule headings, Rule 1.0 to Rule 8.5 (Rule 7.4 marked "(eliminated)"), Preamble. Cover page: "Date of Last Amendment to these Rules: 29OCT2020", file AF 09-0688. No comments printed. |
+| `references/disciplinary-procedure.md` Part 1 | Rules for Lawyer Disciplinary Enforcement, typeset copy linked from https://courts.mt.gov/Library/mr and hosted for the Office of Disciplinary Counsel: https://img1.wsimg.com/blobby/go/0dfa798d-443a-4159-b66e-3a404e41e7a3/downloads/Rules%20for%20Lawyer%20Disciplinary%20Enforcement%20(202.pdf | 35 rules; Rule 35: effective January 1, 2021. |
+| `references/disciplinary-procedure.md` Part 2 | Commission on Practice Operating Rules, https://courts.mt.gov/external/supreme/boards/cop/240604-COP-Operating-Rules.pdf | Effective June 5, 2024. |
+| `references/admission-discipline.md` | State Law Library of Montana: `admis_st_bar.pdf` (last amendment 21NOV2024), `bar_exam_rules.pdf` (06OCT2017), `comm_char&fitness.pdf` (01JAN2016), `reg_of_prac_of_law.pdf` (01MAR2011), all under https://courts.mt.gov/external/rules/ | Four rule sets, each with the Library's cover page. |
+
+Method: PDFs downloaded directly with a generic client; embedded text via `pdftotext -layout`; page numbers removed; markers added. Retrieved 2026-12-09.
+
+## Rights check (2026-12-09)
+
+- courts.mt.gov: no robots file (the address returns the site's "404" page); no terms restricting reuse found. The rules are rules of the Montana Supreme Court.
+- montanaodc.org: robots file names no restriction. Footer: "Copyright © 2018 Office of Disciplinary Counsel - All Rights Reserved." The Office is part of the court's discipline system; only court rules were taken.
+- montanabar.org: robots file restricts administrative paths only. Terms of Use (https://www.montanabar.org/Terms): "All contents of the State Bar of Montana Web Site are: Copyright 2021 by State Bar of Montana Association and/or its suppliers. All rights reserved." and "Any rights not expressly granted herein are reserved." Bar-written opinions and annotations were therefore not bundled and the opinions page was not downloaded. The bar's page of the rules was read once, only to cross-check rule numbers.
+
+## Known gaps and cautions
+
+1. **No ethics opinions**, for the rights reason above. Pointer in `references/opinions-index.md`.
+2. **Currency of the conduct rules not confirmed.** The State Law Library cover page gives 29OCT2020 as the date of last amendment. That was not checked against the Supreme Court's later orders. The Office of Disciplinary Counsel's site labels its copy "2020 Montana Rules of Professional Conduct".
+3. **Disciplinary rules come from a reprint.** The only machine-readable copy found is a two-column reprint with the footer "©2021 Lawyers' Deskbook & Directory"; the court's own order (AF 06-0628, October 2020) is posted only as a scanned image. The reprint was read column by column and checked two ways (below). Its opening paragraph still says the rules "shall be referred to as the Rules For Lawyer Disciplinary Enforcement (2002)". The line "(The Office of Disciplinary Counsel can be reached at ...)" under the title belongs to the reprint.
+4. Not on file: Rules for Continuing Legal Education, Rules on Arbitration of Fee Disputes, Student Practice Rules, Montana Code Annotated provisions, case law.
+
+## Verification
+
+- The 59 rule numbers in `rpc.md` equal the 59 rule headings on the State Bar's page of the rules (the PDF has no table of contents).
+- Disciplinary rules: headings 1 through 35 all found in order; every word found on the PDF pages is present in the extracted text; word-level similarity to a machine reading of the scanned court order is 0.964 (the differences seen are recognition errors in the scan and heading capitalization).
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
+- Not done: comparison against the Supreme Court's rule orders after the printed dates.

@@ -1,0 +1,33 @@
+# ethics-check-pa — Build Notes
+
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pa.py`, `tools/jurisdictions/pa.py`). **Status: Partial.** Conduct, discipline, admission and CLE rules are on file in full. No ethics opinions.
+
+## Sources
+
+All from the Pennsylvania Code site, https://www.pacodeandbulletin.gov/, Title 204, one page per chapter, retrieved 2026-12-09. The site states it reflects changes effective through 56 Pa.B. 6640 (October 3, 2026).
+
+| Reference file | Chapter | Sections |
+|---|---|---|
+| `references/rpc.md` | 81, Rules of Professional Conduct (Subchapter A) plus IOLTA rules and regulations (Subchapters B to D) | 94 |
+| `references/disciplinary-procedure.md` | 83, Pennsylvania Rules of Disciplinary Enforcement | 56 |
+| `references/admission-discipline.md` | 71, Bar Admission Rules (34) and 82, Continuing Legal Education (32) | 66 |
+
+Method: the chapter page's HTML converted to plain text, one paragraph per block; section headings marked; the site's navigation and footer removed.
+
+## Rights check (2026-12-09)
+
+The site's footer states: "No part of the information on this site may be reproduced for profit or sold for profit." This library is non-commercial and its license prohibits commercial use, so the text is bundled. Anyone reusing this skill commercially would breach both that notice and the license. The site's robots file restricts only one named search crawler from the code pages.
+
+## Known gaps and cautions
+
+1. **No ethics opinions.** The publishers were not confirmed and their terms were not read. `opinions-index.md` says so.
+2. Not on file: Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, case law.
+3. Paragraph indentation from the Code is not preserved; rely on the subdivision letters and numbers.
+4. Chapter 83 has two headings numbered Rule 403 in the source (one reserved, one "Emeritus Status"); both are kept.
+5. The Pennsylvania Code can lag the Pennsylvania Bulletin. Check the Bulletin for amendments after October 3, 2026.
+
+## Verification
+
+- Section counts match the section-break markers in each source page (94, 56, 34, 32).
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text, except the names of the opinion publishers, which are labelled unconfirmed.
+- Not done: comparison against the Code's PDF edition.

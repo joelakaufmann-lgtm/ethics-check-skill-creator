@@ -5,7 +5,7 @@ description: >
   U.S. jurisdiction. Given a target state and its primary-source materials
   (Rules of Professional Conduct, Supreme Court or Bar admissions and
   disciplinary rules, disciplinary procedure rules, and state bar formal
-  ethics opinions), produces a ready-to-install Claude skill named
+  ethics opinions), produces a ready-to-install Claude or Gemini skill named
   ethics-check-STATE that mirrors the architecture of ethics-check-nv,
   grounding every answer in that state's primary authority rather than the
   ABA Model Rules. TRIGGERS: create an ethics skill for California, Utah,
@@ -39,6 +39,8 @@ ethics-check-<xx>/
 
 See `references/output-skill-template.md` for the fully detailed SKILL.md template to drop into the generated skill.
 
+Worked examples live in `example-skills/` (see its `README.md` for status). `ethics-check-wa` and `ethics-check-tx` show complete builds with `BUILD-NOTES.md`; `ethics-check-fl` and `ethics-check-il` show how to ship an index of identifiers and links when a bar's terms restrict redistribution of its opinions; folders containing only `STATUS.md` are jurisdictions not yet built. When asked for a jurisdiction that has a stub, read its `STATUS.md` for starting points, and treat every name in it as unconfirmed.
+
 ## Workflow
 
 Use the **TodoList** tool to track all six steps. Do not skip verification.
@@ -65,7 +67,7 @@ Extraction rules:
 - **Flag OCR-derived text** if confidence is low. Note at the top of each reference file which sections were OCR'd.
 - **Do not merge rules into a paraphrase.** The whole point of the generated skill is to quote primary text.
 
-If a state publishes its rules online (e.g., on the state supreme court or state bar website) but the user cannot provide a PDF, the user can paste the text or authorize use of `WebFetch` against the canonical source. Do not use secondary sources (law firm summaries, Wikipedia, blog posts) as the rules text — only the jurisdiction's official publication.
+If a state publishes its rules online (e.g., on the state supreme court or state bar website) but the user cannot provide a PDF, the user can paste the text or authorize use of `WebFetch` against the canonical source. Before retrieving or bundling anything from a bar or court website, read its terms of use and robots file. Where they restrict copying or redistribution and the user has no permission, bundle identifiers and links only and record the reason in the reference file and in `BUILD-NOTES.md`. Do not use secondary sources (law firm summaries, Wikipedia, blog posts) as the rules text — only the jurisdiction's official publication.
 
 See `references/extraction-guide.md` for the state-by-state bundle-splitting procedure, including heuristics for each section break.
 
@@ -77,7 +79,7 @@ Open each opinion (or the pre-extracted opinions file) and build `opinions-index
 - A **topic cross-reference** (confidentiality, conflicts, trust accounts, UPL, advertising, etc.) pointing at the opinion numbers.
 - **Reliability notes** warning about superseded opinions, renumbering after any major rules overhaul (e.g., California's 2018 renumbering, Nevada's 2006 transition from SCR 150–203.5), and revision markers.
 
-Do **not** paraphrase holdings in the index beyond a one-line topic tag. The skill tells the downstream Claude to always open `opinions-full.md` before quoting, so the index must not tempt reliance on summaries.
+Do **not** paraphrase holdings in the index beyond a one-line topic tag. The skill tells the downstream AI agent (Claude or Gemini) to always open `opinions-full.md` before quoting, so the index must not tempt reliance on summaries.
 
 ### Step 4 — Generate the state-specific SKILL.md
 
@@ -105,7 +107,7 @@ python -m scripts.package_skill <path/to/ethics-check-xx> <output-directory>
 
 If validation fails (description length, missing frontmatter, bad file names), fix and re-run. The packager produces `ethics-check-xx.skill`.
 
-Save the packaged file to the user's workspace folder (the one they selected) and return a `computer://` link so they can install it.
+For Claude, save the packaged file to the user's workspace folder (the one they selected) and return a `computer://` link so they can install it. For Gemini, instruct the user that they can simply copy the raw `ethics-check-<xx>` directory into their `.agents/skills/` or `~/.gemini/config/skills/` folder without needing the `.skill` file.
 
 ### Step 6 — Verification pass
 
@@ -122,10 +124,10 @@ Report the results of all six checks to the user, and only then deliver the `.sk
 ## Hard Rules
 
 1. **Never invent authority.** If source materials are missing, build only the sections you have and flag the gap — never ghostwrite rules or opinions.
-2. **Do not treat ABA Model Rules as primary.** The generated skill must instruct downstream Claude to apply the target state's rules first; ABA Model Rules (where adopted) are referenced only as background.
+2. **Do not treat ABA Model Rules as primary.** The generated skill must instruct the downstream AI agent to apply the target state's rules first; ABA Model Rules (where adopted) are referenced only as background.
 3. **Respect state-specific regimes.** California and New York in particular diverge significantly from ABA Model Rules numbering and scope. Do not cut-and-paste the Nevada authority hierarchy without adjustment — use the template's placeholder system.
-4. **Keep reference files editable.** Do not compress, minify, or reflow the source text. Downstream Claude will open these files and quote from them.
-5. **Flag OCR uncertainty.** If the user's PDFs required OCR, include a disclaimer at the top of the affected reference files so downstream Claude knows to double-check against the official source.
+4. **Keep reference files editable.** Do not compress, minify, or reflow the source text. The downstream AI agent will open these files and quote from them.
+5. **Flag OCR uncertainty.** If the user's PDFs required OCR, include a disclaimer at the top of the affected reference files so the downstream AI agent knows to double-check against the official source.
 6. **Preserve revision history.** When the state has renumbered its rules (e.g., California 2018), keep both the current numbering and a short note about the transition, so older opinions cross-reference cleanly.
 
 ## State-Specific Considerations (quick reference)
@@ -136,7 +138,7 @@ The output-skill template is state-agnostic, but a few jurisdictions require nam
 
 After the `.skill` file is delivered, suggest the user:
 
-1. Install it in Claude Code / Cowork.
+1. Install it in Claude Code, Cowork, or Gemini IDE.
 2. Run one or two ethics questions through it as a smoke test.
 3. Iterate — the `skill-creator` skill can optimize the generated skill's description and run evals if the user wants formal benchmarking.
 
@@ -151,3 +153,4 @@ If the user wants multiple states at once (e.g., "do this for UT, AZ, and ID"), 
 | `references/output-skill-template.md` | The full `SKILL.md` template for the generated skill, with placeholders. |
 | `references/state-specific-notes.md` | Adjustments for jurisdictions that diverge from the ABA/Nevada pattern (California, New York, Texas, D.C., federal admin tribunals). |
 | `scripts/build_ethics_skill.sh` | Optional helper script that wraps the extraction + packaging steps for a provided bundle. |
+| `example-skills/` | Built, partial, and stub skills for every U.S. jurisdiction; `ROADMAP.md` and `CONTRIBUTING.md` in the repository root explain what is next and how to add to it. |

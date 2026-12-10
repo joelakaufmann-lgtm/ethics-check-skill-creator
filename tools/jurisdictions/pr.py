@@ -1,0 +1,47 @@
+"""Data for example-skills/ethics-check-pr/SKILL.md. Every statement here must be found in the bundled reference text.
+Prose is English; rule titles and quotations stay in Spanish, as published by the Tribunal Supremo de Puerto Rico."""
+
+DATA = dict(
+    STATE='Puerto Rico',
+    xx='pr',
+    desc='Puerto Rico legal-ethics analyst. Applies the Reglas de Conducta Profesional de Puerto Rico (Tribunal Supremo de Puerto Rico, Resolución ER-2025-02, approved June 17, 2025; in force since January 1, 2026), bundled in Spanish with comentarios; Reglas 12 to 15 of the Reglamento del Tribunal Supremo (admission and disciplinary procedure); and the Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría. Also holds the former Código de Ética Profesional (1970) for conduct before 2026. Rules are quoted in Spanish, not translated. No ethics opinions are bundled. ABA Model Rules are not primary authority. TRIGGERS: Puerto Rico ethics, ética profesional, Reglas de Conducta Profesional, Cánones de Ética Profesional, Tribunal Supremo de Puerto Rico, abogacía, notaría, queja, querella, procedimiento disciplinario, Procurador General, admisión por cortesía, Regla 1.6, 1.7, 1.15, 1.19 competencia tecnológica, 5.5, 7.2, 8.3, 8.4, conflicto de intereses, honorarios, confidencialidad.',
+    grounding='the Reglas de Conducta Profesional de Puerto Rico adopted by the Tribunal Supremo de Puerto Rico, and the Tribunal\'s rules on admission and discipline',
+    status="**Materials status: Partial.** On file in full, in Spanish: the Reglas de Conducta Profesional de Puerto Rico with comentarios (56 reglas); Reglas 12 to 15 of the Reglamento del Tribunal Supremo; the Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría (revised to October 2022); and the former Código de Ética Profesional (1970). **Not on file:** ethics opinions, decisions of the Tribunal Supremo, the Ley Notarial and Reglamento Notarial, the Reglamento del Programa de Educación Jurídica Continua, and statutes.\n\n**Language.** The bundled sources are in Spanish and are the only authoritative text here. Answer in the user's language, but quote rules in Spanish exactly as bundled and keep rule titles in Spanish. If you offer an English rendering, label it as your own unofficial translation. Do not quote the court's English version from memory; it is not bundled.\n\n**Which code applies.** The Reglas de Conducta Profesional have been in force since January 1, 2026, when the Código de Ética Profesional of 1970 was repealed. Resolución ER-2025-02 says disciplinary proceedings for ethical violations before that date are governed by the Cánones de Ética Profesional of 1970. Always ask when the conduct happened.",
+    hierarchy="""1. **Tribunal Supremo de Puerto Rico** decisions, including disciplinary decisions. None are bundled; verify before citing. Decisions that apply the Cánones were decided under the former code.
+2. **Reglas de Conducta Profesional de Puerto Rico** (conduct on or after January 1, 2026). Full Spanish text with comentarios: `references/rpc.md`. The Alcance section says the comentarios are interpretive guides and the text of each regla is the authority.
+3. **Código de Ética Profesional (1970)** (conduct before January 1, 2026 only): `references/codigo-etica-1970.md`.
+4. **Reglamento del Tribunal Supremo, Reglas 14 and 15** (quejas, disciplinary procedure, incapacidad mental): `references/disciplinary-procedure.md`.
+5. **Admission rules**: Reglas 12 and 13 of the Reglamento del Tribunal Supremo and the Reglamento para la Admisión de Aspirantes: `references/admission-discipline.md`.
+6. **Ethics opinions.** **None are bundled**; see `references/opinions-index.md`.
+7. **ABA Model Rules and comments** — interpretive only. The Alcance section of the Reglas says that in case of doubt a lawyer "podrá utilizar como referente las Reglas Modelo de la American Bar Association", and that doing so does not by itself excuse ethical responsibility. Flag every such use.
+8. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
+    files="""| `rpc.md` | Reglas de Conducta Profesional de Puerto Rico, Spanish text with comentarios and fe de errata; header quotes the effective-date statements. | Always when a regla is implicated (conduct from January 1, 2026). |
+| `codigo-etica-1970.md` | Former Código de Ética Profesional (1970), 38 cánones, Spanish. | Only for conduct before January 1, 2026. |
+| `admission-discipline.md` | Reglas 12 and 13 of the Reglamento del Tribunal Supremo; Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría. | Admission, admisión por cortesía, notarial admission, bar examination. |
+| `disciplinary-procedure.md` | Reglas 14 and 15 of the Reglamento del Tribunal Supremo. | Quejas, querellas, Comisionado or Comisionada Especial, incapacity proceedings. |
+| `opinions-index.md` | Status note: no opinion list. | When an opinion or decision might exist. |
+| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
+    opinions_step="""No ethics opinions or decisions are bundled. Open `opinions-index.md` for where Tribunal Supremo decisions are published. Say plainly that a decision may address the question and must be read at the source, and that decisions under the Cánones of 1970 predate the current Reglas. Never state a citation, date or holding from memory.""",
+    committee_short='outside ethics counsel (no advisory-opinion body was confirmed in this build)',
+    report_rule='Regla 8.3',
+    citations="""- **Reglas:** `Regla 1.7(a) de las Reglas de Conducta Profesional de Puerto Rico`; short form `Regla 1.7(a)`. Cite the adopting resolution as `In re Reglas de Conducta Profesional de Puerto Rico, Resolución ER-2025-02 (17 de junio de 2025)`.
+- **Former code:** `Canon 21 del Código de Ética Profesional (1970)`, for conduct before January 1, 2026.
+- **Procedure:** `Regla 14 del Reglamento del Tribunal Supremo de Puerto Rico`.""",
+    specific="""Each point below is a pointer to text in the reference files. Read the Spanish text before stating the rule.
+
+- **The rules cover notaries as well as lawyers.** Many reglas address "la función notarial" and the "notario o notaria"; the Alcance section directs notaries, in case of doubt, to the Ley Notarial, the Reglamento Notarial and their case law (not bundled).
+- **Regla 1.0** is "DEFINICIONES".
+- **Regla 1.19, "COMPETENCIA Y DILIGENCIA TECNOLÓGICA"**, has no Model Rule counterpart by number; its comentarios discuss "Herramientas tecnológicas e inteligencia artificial".
+- **Regla 1.15** is "PROTECCIÓN DE LOS BIENES DE LA O EL CLIENTE".
+- **Regla 2.3** is "LA PERSONA QUE EJERCE LA ABOGACÍA COMO INTERVENTORA NEUTRAL". Chapter II has three reglas; do not assume Model Rule numbers.
+- **Regla 3.8** covers both prosecutors and defenders ("DEFENSORAS Y FISCALES").
+- **Regla 5.4** is "INDEPENDENCIA PROFESIONAL DE LA PERSONA QUE EJERCE LA ABOGACÍA"; read its incisos closely rather than assuming the Model Rule text.
+- **Regla 5.5** covers "PRÁCTICA NO AUTORIZADA DE LA ABOGACÍA; PRÁCTICA MULTIJURISDICCIONAL"; read it with Regla 12(f) of the Reglamento del Tribunal Supremo ("Admisión por cortesía").
+- **Regla 6.2** ("ACEPTACIÓN DE ASIGNACIÓN DE OFICIO") and **Regla 6.1** ("SERVICIO PRO BONO VOLUNTARIO").
+- **Chapter VII has three reglas (7.1, 7.2, 7.3).** Resolución ER-2025-02 says the Regla 7.2(b)(2) provisions on the lawyer referral service do not take effect until the Tribunal approves the criteria; whether that has happened was not confirmed in this build.
+- **Regla 8.3, "OBLIGACIÓN DE INFORMAR LA CONDUCTA PROFESIONAL IMPROPIA"**: reporting is to the Tribunal Supremo de Puerto Rico by filing a queja; read the exact triggers.
+- **Regla 8.4** is "CONDUCTA IMPROPIA".
+- **Disciplinary procedure.** Under Regla 14 of the Reglamento del Tribunal Supremo, sworn written quejas are recorded by the Secretario or Secretaria, may be referred to the Procurador or Procuradora General or the Director or Directora of the Oficina de Inspección de Notarías, and a Comisionado or Comisionada Especial may hear the evidence. The bundled compilation is dated before the new Reglas; check for later amendments.
+- **Fe de errata.** The compilation begins with a table of corrected typographical errors.""",
+    currency='Reglas de Conducta Profesional: approved June 17, 2025 (Resolución ER-2025-02), in force since January 1, 2026; compilation with fe de errata retrieved December 9, 2026. Reglamento del Tribunal Supremo: compilation including amendments through Resolución ER-2023-0001 (June 14, 2023). Admission regulation: revised to October 2022. Opinions: none bundled.',
+)

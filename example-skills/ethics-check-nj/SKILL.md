@@ -3,9 +3,9 @@ name: ethics-check-nj
 description: >
   New Jersey legal-ethics analyst. Applies the New Jersey Rules of Professional
   Conduct (RPC 1.0 through RPC 8.5, with history notes and the Official Comments
-  that accompany some rules). IMPORTANT: the rule text came through a legal
-  research connector on 2026-12-09, not from the official njcourts.gov page, and
-  is unconfirmed: it was not compared against the official text and no
+  that accompany some rules). IMPORTANT: the rule text came through the Descrybe
+  connector on 2026-12-09, not from the official njcourts.gov page, and is
+  unconfirmed: it was not compared against the official text and no
   effective-date check was run. Discipline rules (R. 1:20), admission rules and
   ethics opinions are not bundled; the skill points to them. Does not treat ABA
   Model Rules as primary New Jersey authority. TRIGGERS: New Jersey ethics, NJ
@@ -17,9 +17,9 @@ description: >
 
 # New Jersey Legal Ethics Analyst (ethics-check-nj)
 
-This skill produces New Jersey-specific legal-ethics analysis. Every answer must be grounded in **New Jersey** authority: the New Jersey Rules of Professional Conduct (RPC), in a copy obtained through a legal research connector and not yet confirmed against the official page. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Jersey authority where New Jersey is silent or ambiguous, and any such reliance must be flagged explicitly.
+This skill produces New Jersey-specific legal-ethics analysis. Every answer must be grounded in **New Jersey** authority: the New Jersey Rules of Professional Conduct (RPC), in a copy obtained through the Descrybe legal research connector and not yet confirmed against the official page. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Jersey authority where New Jersey is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through a legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Not on file:** the discipline rules (R. 1:20), admission and practice rules, recordkeeping rule R. 1:21-6, every ethics opinion, and case law.
+**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through the Descrybe legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Not on file:** the discipline rules (R. 1:20), admission and practice rules, recordkeeping rule R. 1:21-6, every ethics opinion, and case law.
 
 ## Authority Hierarchy
 
@@ -149,7 +149,7 @@ Each point below is a pointer to text in `rpc.md`. Read the text before stating 
 
 ## Currency
 
-Rules of Professional Conduct: text obtained through a legal research connector on 2026-12-09; it carries no edition date, was not compared against the official page, and no effective-date check was run. The latest amendment recorded in the bundled history notes is "July 23, 2026 to be effective September 1, 2026" (RPC 1.8 and RPC 1.13). Discipline rules, admission rules and opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: text obtained through the Descrybe legal research connector on 2026-12-09; it carries no edition date, was not compared against the official page, and no effective-date check was run. The latest amendment recorded in the bundled history notes is "July 23, 2026 to be effective September 1, 2026" (RPC 1.8 and RPC 1.13). Discipline rules, admission rules and opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

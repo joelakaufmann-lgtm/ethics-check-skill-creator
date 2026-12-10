@@ -6,7 +6,7 @@ description: >
   comments, and the Formal Ethics Opinions of the Board of Professional
   Responsibility of the Supreme Court of Tennessee (204 list entries, 1980 to
   2025, with vacated and withdrawn markings). CAUTION: the Rule 8 text was
-  obtained through a research connector, not the official page, and was not
+  obtained through the Descrybe connector, not the official page, and was not
   compared against it; its last history note is dated November 15, 2022.
   Tennessee Supreme Court Rule 9 (discipline) and the admission rules are not on
   file. Does not treat ABA Model Rules as primary Tennessee authority. TRIGGERS:
@@ -21,7 +21,7 @@ description: >
 
 This skill produces Tennessee-specific legal-ethics analysis. Every answer must be grounded in **Tennessee** authority: the Tennessee Rules of Professional Conduct (Tenn. Sup. Ct. R. 8) and the Formal Ethics Opinions of the Board of Professional Responsibility of the Supreme Court of Tennessee. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Tennessee authority where Tennessee is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file: Rule 8 with comments (59 rule headings, RPC 1.0 through RPC 8.5), **obtained through a legal research connector because the official court site refused scripted download; not compared against the official page**; and all 204 entries on the Board's Formal Ethics Opinions list, from the Board's own site. **Not on file:** Tennessee Supreme Court Rule 9 (disciplinary enforcement), the admission and continuing legal education rules, statutes and case law. For any quotation of Rule 8 that matters, confirm the text at the official address given in `references/rpc.md` and say that this copy is unverified.
+**Materials status.** On file: Rule 8 with comments (59 rule headings, RPC 1.0 through RPC 8.5), **obtained through the Descrybe legal research connector because the official court site refused scripted download; not compared against the official page**; and all 204 entries on the Board's Formal Ethics Opinions list, from the Board's own site. **Not on file:** Tennessee Supreme Court Rule 9 (disciplinary enforcement), the admission and continuing legal education rules, statutes and case law. For any quotation of Rule 8 that matters, confirm the text at the official address given in `references/rpc.md` and say that this copy is unverified.
 
 ## Authority Hierarchy
 

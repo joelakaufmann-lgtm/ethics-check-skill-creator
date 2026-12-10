@@ -34,3 +34,14 @@ Also answer the catch-all questions at the end of [`references/state-specific-no
 ## Claim this jurisdiction
 
 Run the base skill (`ethics-check-skill-creator`, the repository root) against official materials, then open a pull request that replaces this file with the finished skill and a `BUILD-NOTES.md`. See [`CONTRIBUTING.md`](../../CONTRIBUTING.md).
+
+## Update (2026-12-09 build attempt)
+
+Not built. What was tried and found:
+
+- The Vermont Judiciary's rules page (https://www.vtcourts.gov/attorneys/rules ; `www.vermontjudiciary.org` now redirects to `www.vtcourts.gov`) says "All Vermont court rules are available through LexisNexis" and links to a LexisNexis-hosted site (`advance.lexis.com`). The Judiciary's own site holds only proposed amendments and orders promulgated in the last two years (for example orders amending the Rules of Admission and A.O. 9), not the current consolidated text of the Vermont Rules of Professional Conduct, of the discipline rules or of the admission rules.
+- The LexisNexis site is a commercial, script-driven research site; nothing was fetched from it by script (its `robots.txt` address returned 404).
+- `https://www.vtcourts.gov/robots.txt` and the site's Website Policies page were read; neither restricts the rule orders. `https://www.vtbar.org/robots.txt` was read (crawl delay 10 seconds); nothing else was fetched from the Vermont Bar Association.
+- The Descrybe research connector was tried for the conduct rules ten times over about forty minutes, one call at a time with waits between; every call was refused as rate-limited (HTTP 429), so it is not known whether the connector holds the Vermont rules.
+
+What a build needs: a browser save of the Vermont Rules of Professional Conduct from the LexisNexis-hosted Vermont court rules (reached from https://www.vtcourts.gov/attorneys/rules), or a retry of the research connector when its limit has cleared. The same applies to Administrative Order 9 (the discipline rules named in the Judiciary's promulgated orders) and the Rules of Admission.

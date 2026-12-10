@@ -6,7 +6,7 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 9, 2026: 8 complete, 36 partial, 12 stubs. Sources awaiting a hand download are listed in `example-skills/DOWNLOADS-NEEDED.md`.
+As of December 9, 2026: 8 complete, 37 partial, 11 stubs. Sources awaiting a hand download are listed in `example-skills/DOWNLOADS-NEEDED.md`.
 
 ### Finish what is started
 
@@ -22,7 +22,7 @@ As of December 9, 2026: 8 complete, 36 partial, 12 stubs. Sources awaiting a han
 
 ### Build order for the stubs
 
-1. **Next:** the 12 remaining stubs, each of which needs a browser save of the official rules (see `example-skills/DOWNLOADS-NEEDED.md`), then opinions and missing rule sets for the partial skills, many of which need a bar's permission.
+1. **Next:** the 11 remaining stubs, each of which needs a browser save of the official rules (see `example-skills/DOWNLOADS-NEEDED.md`), then opinions and missing rule sets for the partial skills, many of which need a bar's permission.
 2. **Then:** Maryland, Minnesota, Missouri, Tennessee, Indiana, Wisconsin, Oregon, Connecticut, Louisiana, South Carolina, Utah.
 3. **Then:** Kentucky, Oklahoma, Alabama, Kansas, Iowa, Arkansas, Mississippi, Nebraska, New Mexico, Idaho, Hawaii, New Hampshire, Maine, Rhode Island, Delaware, Montana, West Virginia, South Dakota, North Dakota, Alaska, Vermont, Wyoming.
 4. **Territories:** Puerto Rico (Spanish-language sources), Guam, U.S. Virgin Islands, Northern Mariana Islands, American Samoa.

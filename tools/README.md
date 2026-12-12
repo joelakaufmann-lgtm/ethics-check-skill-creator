@@ -42,10 +42,21 @@ For the December layout, run `python3 -I tools/replay.py /path/to/December` in a
 | `mo-descrybe/src/` | Unconfirmed Missouri connector records |
 | `tx/src/` and `tx/ops/` | Separate rules and opinions builders |
 | `mi/src/` | Both Michigan builders use the same input |
+| `hi/src/` | Both Hawaiʻi builders use this folder. See the December 12 instructions below. |
+| `mp/src/` | The Northern Mariana Islands builder uses the three public court PDFs below. |
 | `fl/src/` and `probe/` | Florida takes the probe directory as its third argument |
 | `pkg/` | Earlier .skill archives. Check contents against the chosen revision before using them. |
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes. A recovered file for a stub does not establish that a skill was built.
+
+### December 12 inputs for Hawaiʻi and the Northern Mariana Islands
+
+For each source folder save the retrieval date as `YYYY-MM-DD` in `retrieved.txt`. These builds use a single retrieval date per jurisdiction. If collecting on different days, record dates per document and adjust the source labels. Keep the archive private. For older collections a full replay reports and skips an absent `hi/` or `mp/`. Explicitly requesting either code requires its inputs.
+
+- **Hawaiʻi.** Use manual saves of `hrpcond_ada.pdf`, `rsch_ada.pdf` and `rdb_ada.pdf`. Do not automate collection from the Judiciary. For the separate Disciplinary Board publisher, save the index as `db_fo.html` and the 19 linked documents with original basenames under `fo/`. Check the Board’s terms and request delay first. For each image-only document (31, 32, 36, 40, 44, 47 and 48), compare the transcription with each page. Put the lowercase SHA-256 of the PDF on the first line of `ocr/<number>.txt`, then the checked text from the caption onward. The builder rejects a mismatched scan. See the [edition record](../example-skills/ethics-check-hi/BUILD-NOTES.md).
+- **Northern Mariana Islands.** Use permitted manual saves of `court_rule-r07-u72.pdf` and `Rules of Admission. 2025.08.04.pdf`, plus the April 2, 2026 order as `nextgen-order.pdf`. The Title IX builder checks the 27-page edition against its contents. Keep the scoring order separate and preserve its citations. The [2015 discipline edition](../example-skills/ethics-check-mp/BUILD-NOTES.md) omits the later Rule 5(d). Review the warnings and tests when adding a new order or replacing an edition.
+
+For local sources under `outputs/us-sources/`, run `python3 -I tools/replay.py outputs/us-sources hi mp`. Generate the instructions separately using `python3 -I -B tools/build_skillmd.py outputs/staging hi mp`. Both modules supply a custom body to preserve their different authority rules.
 
 ## Generating a jurisdiction entry
 

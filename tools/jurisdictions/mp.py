@@ -1,0 +1,48 @@
+"""The NMI Rule 3 standard requires different instructions from a standalone local code."""
+
+DATA = dict(
+    xx='mp',
+    STATE='Northern Mariana Islands',
+    desc="""Use for Northern Mariana Islands (CNMI or NMI) attorney ethics and discipline,
+    grounds under NMI Rule 3, incorporated ABA Model Rules, disciplinary complaints,
+    confidentiality of proceedings, reciprocal discipline, self-reporting, suspension,
+    reinstatement, bar admission, pro hac vice, limited admission, legal intern supervision,
+    character and fitness, the MPRE and the NextGen bar examination. Includes the 2015
+    discipline rules, August 2025 Title IX Rules of Admission and April 2026 scoring order.
+    Partial coverage. Verify later amendments, especially Rule 5(d). The incorporated ABA
+    text and local ethics opinions are absent. Distinguish the Commonwealth from the
+    federal district court.""",
+    body="""**Partial coverage as of December 12, 2026.** On file are the 2015 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, local ethics opinions and case law are missing.
+
+**Known amendment.** The [Judiciary reports that Rule 5(d) took effect](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The Court issued an adoption order on February 12, 2026 concerning the Lawyer Assistance Program. The bundled Rule 5 ends at (c). Obtain the order or an updated compilation to determine the exact coverage, exceptions and effective date. Never infer a confidentiality or immunity guarantee from the announcement.
+
+## Establish the governing authority
+
+1. Identify the date, lawyer’s status, client relationship, conduct, place, forum and procedural stage. Ask for material facts using anonymous roles. Distinguish Commonwealth proceedings from federal or other jurisdictions. Check Rule 1(b) for covered persons, Rule 2 for applicability and exceptions, and Rule 3 for conduct inside or outside the Commonwealth.
+2. Verify the NMI Supreme Court’s rules, orders, applicable legislation and controlling decisions for the relevant date. Check the [Judiciary](https://www.nmijudiciary.gov/) and [Law Revision Commission](https://cnmilaw.gov/court-rules) for changes. Verify case text and subsequent history separately.
+3. Open `references/rpc.md` for the local grounds. **Rule 3(1) makes a violation of the most recent ABA Model Rules a local ground for discipline.** Identify the governing version for the conduct date, any local modifications and controlling interpretation. Read the operative provision at the ABA publication linked there or in an authenticated edition. Cite both NMI R. Att’y Disc. & P. 3(1) and the verified ABA rule, paragraph and edition. Do not assume ABA comments or opinions have the same force.
+4. Check Rule 3(2)–(9) independently. Where a substantive rule is unavailable, say what the local text establishes and what needs verification. Never fill gaps from memory, another jurisdiction’s rules or an unverified current edition.
+
+## Match the question to the files
+
+| Issue | Action |
+|---|---|
+| Client confidences, conflicts, client property | Obtain the applicable Model Rules 1.6, 1.7 or 1.15 and any additional local requirements. Rule 5 addresses disciplinary confidentiality. Rule 7(e) addresses Committee conflicts. Neither resolves the client question. |
+| Complaints and procedure | Read the status and entire applicable section of `references/disciplinary-procedure.md`. The adoption order, introduction and Rules 1–22 are from the edition effective February 14, 2015. Separate an allegation from a complaint under Rule 1. Check Rules 8–14 for the relevant procedural stage. |
+| Discipline elsewhere | Compare Rule 3(7) with Rule 16(a). Distinguish notice of a pending matter from providing a final adjudication. Verify awareness, issuance and service dates, later orders and time computation before giving any deadline. Check Rule 2 exceptions and distinguish criminal convictions under Rule 15. |
+| Suspension or return to practice | Check Rules 17–20, identify the type of action and obtain the actual order. |
+| Admission and practice | Read `references/admission-discipline.md` and follow the Title IX checks below. Cite the NMI Supreme Court rule and subsection separately from the discipline rules. |
+| Opinions | `references/opinions-index.md` and `references/opinions-full.md` are source leads only. Verify issuer, status, weight and full text before citing any opinion. An empty index says nothing about whether guidance exists. |
+
+## Check the admission route
+
+- **Eligibility and licensure.** Read Rules 70 and 71 with Rule 74-2 on ineligibility. For prior discipline or a pending complaint, distinguish admission under 74-2(b) from reciprocal discipline under Discipline Rule 16. Check 74-1 and 75 for licensure, review and the oath. Compare Discipline Rule 3(4)–(6) for oath violations, unauthorized appearances and application misrepresentations.
+- **Examinations.** Distinguish the general exam in 72-1 from the Attorney’s Exam in 72-2. Check 72-2(c)(3) together with 72-3 for the MPRE. Read the April 2, 2026 order for NextGen scoring. Its paragraph 3 cites 71-1(d)(2) for the local essays, while this edition places that provision in 72-1(d)(2). Flag the discrepancy and verify subsequent orders.
+- **Admission without examination.** For pro hac vice check every condition in 73-1, including local counsel, supporting documents, fee, duration and case limits. For limited employment check 73-2 and 74-2. For a legal intern read 73-3(a), including the affidavit, supervision, client notice, objections and appearances. Check 73-3(c) for special ethics prosecutors. Discipline Rule 1(b) defines coverage and does not itself authorize practice.
+
+Confirm current forms, fees, applicable dates and later orders with the [Judiciary](https://www.nmijudiciary.gov/rulesofadmission) before giving filing instructions.
+
+## Answer for counsel
+
+Give a short answer, the precise issue, verified quotations with subsections and dates, and an element-by-element application. Distinguish historical text from current law and flag competing readings. Never invent dates, holdings, rule language or deadlines. Give a risk assessment with reasons, immediate protective steps and any unresolved facts or sources. Refer urgent reporting, confidentiality and trust-account issues to qualified local counsel. Protect client information and support the lawyer’s independent judgment.""",
+)

@@ -6,12 +6,14 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 10, 2026: 8 complete, 41 partial, 7 stubs. Sources awaiting a hand download are listed in `example-skills/DOWNLOADS-NEEDED.md`.
+As of December 12, 2026, 9 skills are complete, 42 are partial and 5 remain stubs. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
 
 ### Finish what is started
 
 | Jurisdiction | What is missing | What is in the way |
 |---|---|---|
+| Hawaii | Separate trust accounting rules, examiner procedures and amendment checks | The three court compilations and linked Board opinions are [on file](example-skills/ethics-check-hi/BUILD-NOTES.md). Judiciary updates require browser saves. |
+| Northern Mariana Islands | **Obtain the signed February 12, 2026 Rule 5(d) amendment order** and check for local ethics opinions. | The [Judiciary confirmed adoption](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [bundled 2015 discipline rules](example-skills/ethics-check-mp/BUILD-NOTES.md) end Rule 5 at (c). |
 | California | State Bar Act, Rules of the State Bar, Rules of Procedure of the State Bar; amendments after the 2023 edition, rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions) | leginfo.legislature.ca.gov refused automated retrieval; use a browser. Title 9 and the 2026 opinions were added 2026-12-09 |
 | Nevada | Updated conduct and Supreme Court rules | The [official editions](example-skills/ethics-check-nv/BUILD-NOTES.md) postdate both bundled texts. |
 | New York | Consolidated Parts 1200 and 1240, remaining Judiciary Law sections, admission, registration, IOLA and opinions | [Court amendment links](example-skills/ethics-check-ny/BUILD-NOTES.md#source-review-on-december-11-2026) identified. Verify six connector extracts and review opinion reuse terms. |
@@ -23,7 +25,11 @@ As of December 10, 2026: 8 complete, 41 partial, 7 stubs. Sources awaiting a han
 
 ### Build order for the stubs
 
-1. **Next:** the 7 remaining stubs (Hawaii, Maryland, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands, Northern Mariana Islands), each of which needs a person to save the official rules by hand because the official host prohibits automated access or does not publish the text (see `example-skills/DOWNLOADS-NEEDED.md`), then opinions and missing rule sets for the partial skills, many of which need a bar's permission.
+Follow the [seven-jurisdiction plan and download checklist](docs/us-completion-plan.md) from December 12, 2026.
+
+1. Start with the U.S. Virgin Islands’ Rule 211. Trace Vermont and Maryland amendments against the court publications identified in the plan.
+2. Review combined files or browser saves from South Carolina and Oklahoma against the court directories.
+3. Review and release each usable skill independently. Track remaining rules, opinions and permissions in the [collection list](example-skills/DOWNLOADS-NEEDED.md).
 
 ### Lessons from the first builds
 

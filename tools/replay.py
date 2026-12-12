@@ -24,8 +24,8 @@ BROWSER = {'ms', 'ma', 'dc', 'nh'}
 def inputs(code):
     if code == 'tx':
         return [('tx_rules', 'tx/src'), ('tx_opinions', 'tx/ops')]
-    if code == 'mi':
-        return [('mi', 'mi/src'), ('mi_opinions', 'mi/src')]
+    if code in {'hi', 'mi'}:
+        return [(code, f'{code}/src'), (f'{code}_opinions', f'{code}/src')]
     if code == 'mo':
         return [('mo', 'mo-descrybe/src')]
     return [(code, code + ('/browser' if code in BROWSER else '/src'))]
@@ -69,6 +69,10 @@ def main():
         parser.error('Use the repository checkout and a supported two-letter builder code.')
     total = failed = 0
     for code in args.codes or codes:
+        # The original December recovery predates these two builds.
+        if not args.codes and code in {'hi', 'mp'} and not (args.archive / code).exists():
+            print(code, 'skipped (no local archive for December 12 build)')
+            continue
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 count, problems = compare(code, args.archive.resolve(), Path(tmp))

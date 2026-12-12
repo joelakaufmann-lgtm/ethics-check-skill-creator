@@ -22,6 +22,7 @@ def fail(msg): fails.append(msg)
 # These are checks on navigation, not a claim that every record contains usable text.
 HEADINGS = {
     'az': r'Op\. (\S+)', 'ca': r'CAL_(\d{4}-\d+)', 'dc': r'Opinion (\S+)',
+    'hi': r'Formal Opinion No\. (.+)',
     'id': r'Formal Opinion (\d+)', 'in': r'Disciplinary Commission Opinion (#\S+)',
     'la': r'Opinion (\S+)', 'me': r'Opinion (#\d+)', 'mi': r'([A-Z]+-\d+)',
     'mn': r'Opinion No\. (\d+)', 'ne': r'Opinion (.+)',
@@ -41,13 +42,24 @@ def check_opinions(d, index, full):
     table = index.split('## Archived records')[0].split('## 2. D.C. Bar')[0]
     rows = [line for line in table.splitlines() if line.startswith('| ')][1:]
     indexed = []
+    deleted = []
     for row in rows:
+        if code == 'hi' and re.match(r'^\| (35|39|49) \| Deleted\b', row) and row.endswith('| Deleted |'):
+            deleted.append(row.split('|')[1].strip())
+            continue
         if ((code == 'oh' and '**Text not on file:' in row)
                 or (code == 'ne' and ('| Not on file:' in row or '| No file linked' in row))
                 or (code == 'dc' and '| NO:' in row)):
             continue
         indexed.append(row.split('|')[1].strip(' *'))
     sections = re.findall(r'^## ' + HEADINGS[code], full, re.M)
+    if code == 'hi':
+        if sorted(deleted) != ['35', '39', '49']:
+            fail(f'{d}: reconcile deleted Board numbers {deleted}')
+        # No. 44 has a parenthetical title. Ignore continuation-page captions.
+        captions = re.findall(r'^FORMAL OPINION NOS?\. (\d+(?: and \d+)?)(?: \(.*\))?$', full, re.M)
+        if captions != sections:
+            fail(f'{d}: Board PDF captions differ from numbered sections')
     if not sections or not indexed:
         fail(f'{d}: empty or unrecognized opinion table or headings')
     for label, numbers in [('index', indexed), ('headings', sections)]:

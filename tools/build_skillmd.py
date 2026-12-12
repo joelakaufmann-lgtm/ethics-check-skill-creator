@@ -7,7 +7,7 @@ The description must stay under 1,024 characters (the skill packager enforces th
 """
 import sys, os, re, importlib.util
 
-TEMPLATE = '''---
+HEADER = '''---
 name: ethics-check-{xx}
 description: >
 {desc}
@@ -15,7 +15,8 @@ description: >
 
 # {STATE} Legal Ethics Analyst (ethics-check-{xx})
 
-This skill produces {STATE}-specific legal-ethics analysis. Every answer must be grounded in **{STATE}** authority: {grounding}. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate {STATE} authority where {STATE} is silent or ambiguous, and any such reliance must be flagged explicitly.
+'''
+TEMPLATE = HEADER + '''This skill produces {STATE}-specific legal-ethics analysis. Every answer must be grounded in **{STATE}** authority: {grounding}. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate {STATE} authority where {STATE} is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 {status}
 
@@ -140,7 +141,9 @@ if __name__ == '__main__':
         d = load(xx); raw = d['desc']
         assert len(raw) < 1024, (xx, 'description too long', len(raw))
         d['desc'] = wrap(raw)
-        out = TEMPLATE.format(**d)
+        # Local adoption by reference and Board opinion weight can conflict with
+        # the default hard rules. Allow the jurisdiction to supply its own body.
+        out = HEADER.format(**d) + d['body'].strip() + '\n' if 'body' in d else TEMPLATE.format(**d)
         assert not re.search(r'<[A-Z_]{3,}>', out), 'unresolved placeholder'
         os.makedirs(f'{E}/ethics-check-{xx}', exist_ok=True)
         open(f'{E}/ethics-check-{xx}/SKILL.md', 'w').write(out)

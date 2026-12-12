@@ -1,64 +1,109 @@
-"""Build Hawaii formal-opinion reference files.
+"""Build Hawaiʻi formal opinions from a dated Board index, linked PDFs and checked OCR.
+
 Usage: python3 -I tools/build_hi_opinions.py <src dir> <out references dir>
-<src dir> holds db_fo.html (https://dbhawaii.org/legal-ethics-advice-for-hawaii-lawyers/) and fo/<name>.pdf, the PDFs it links."""
-import re, sys, os, subprocess, html
-src, out = sys.argv[1], sys.argv[2]
-RET = '2026-12-09'
-PAGE = 'https://dbhawaii.org/legal-ethics-advice-for-hawaii-lawyers/'
-t = open(f'{src}/db_fo.html', errors='replace').read()
-a = t.index('The following formal opinions are currently in effect'); b = t.index('INFORMAL OPINIONS', a)
-def txt(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
-INTRO = txt(t[t.rindex('Formal written opinions are issued only by the Disciplinary Board', 0, a):a]) + ' The following formal opinions are currently in effect:'
-NOTE = txt(t[t.rindex('[1]', a, b):b])
-assert NOTE.startswith('[1] RSCH Rule 2.4'), NOTE
-assert '{' not in INTRO and len(INTRO) < 1200, INTRO
-rows = []
-for item in re.split(r'(?i)<br\s*/?>|</p>|(?=Number \d+(?: and \d+)?:)', t[a:b]):
-    m = re.search(r'Number ([0-9]+(?: and [0-9]+)?):\s*(.*)', item, re.S)
-    if not m: continue
-    u = re.search(r'href="([^"]+)"', item)
-    u = u.group(1) if u else ''
-    if u.startswith('/'): u = 'https://dbhawaii.org' + u
-    rows.append((m.group(1), txt(m.group(2)).split(' [1] RSCH')[0].strip(), u))
-idx, full, n, scans = [], [], 0, []
-for num, title, u in rows:
-    if not u: idx.append(f'| {num} | {title.replace("|", "/")} | none: no document linked | |'); continue
-    f = f'{src}/fo/' + u.rsplit('/', 1)[1]
-    p = subprocess.run(['pdftotext', '-layout', f, '-'], capture_output=True, text=True).stdout.replace('\f', '\n')
-    if len(p.strip()) < 100:                    # scanned image without a text layer: listed, not transcribed
-        scans.append(num); idx.append(f'| {num} | {title.replace("|", "/")} | NOT ON FILE: the PDF is a scanned image with no text layer; read it at the source | {u} |'); continue
-    idx.append(f'| {num} | {title.replace("|", "/")} | on file in opinions-full.md | {u} |')
-    p = p.replace('Hawai#i', 'Hawaiʻi').replace('HAWAI#I', 'HAWAIʻI')
-    ls = [l.rstrip() for l in p.split('\n')]
-    k = next(i for i, l in enumerate(ls) if re.match(r'^\s*FORMAL OPINION', l))     # drop the letterhead above the caption
-    body = re.sub(r'\n{4,}', '\n\n\n', '\n'.join(ls[k:])).strip('\n')
-    assert len(body) > 400, (num, len(body))
-    full += ['', f'## Formal Opinion No. {num}', '', f'List entry: Number {num}: {title}  ', f'Source: {u}', '', body, '']; n += 1
-print('list entries', len(rows), 'text on file', n, 'image-only', scans, 'no document', [r[0] for r in rows if not r[2]])
-open(f'{out}/opinions-index.md', 'w').write(f"""# Disciplinary Board of the Hawaiʻi Supreme Court: Formal Opinions in Effect (Index)
+The first line of each ocr/<number>.txt is the reviewed scan's SHA-256.
+See tools/README.md. A missing document must never be treated as a scan.
+"""
+from datetime import date
+from hashlib import sha256
+from html import unescape
+from pathlib import Path
+import re
+import subprocess
+import sys
+from urllib.parse import urljoin
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: the {len(rows)} entries on the Disciplinary Board's list of formal opinions in effect. Text of {n} documents is in opinions-full.md. NOT ON FILE: text of Nos. {', '.join(scans)} (image-only PDFs) . -->
+src, out = map(Path, sys.argv[1:])
+saved = date.fromisoformat((src / 'retrieved.txt').read_text().strip()).isoformat()
+page = 'https://dbhawaii.org/legal-ethics-advice-for-hawaii-lawyers/'
+scans = {'31', '32', '36', '40', '44', '47', '48'}
+deleted = {'35', '39', '49'}
+expected = ['18 and 22', '24', '28', '31', '32'] + [str(n) for n in range(34, 51)]
 
-**Source:** Disciplinary Board of the Hawaiʻi Supreme Court, "Legal Ethics Advice for Hawai`i Lawyers", {PAGE} , retrieved {RET}. Numbers, titles and the notes in parentheses or after the colon are copied from that page.
 
-The page introduces the list as follows (quoted):
+def entries():
+    html = (src / 'db_fo.html').read_text(encoding='utf-8')
+    start = html.index('The following formal opinions are currently in effect')
+    listing = html[start:html.index('INFORMAL OPINIONS', start)]
+    if 'Formal opinions are binding on all members of the bar' not in html:
+        raise ValueError('Review the Board statement on weight')
+    for line in re.split(r'(?i)<br\s*/?>|</p>', listing):
+        row = re.search(r'Number (\d+(?: and \d+)?):\s*(.*)', line, re.S)
+        if not row:
+            continue
+        num, item = row.groups()
+        title = ' '.join(unescape(re.sub(r'<[^>]+>', '', item)).split())
+        link = re.search(r'href="([^"]+)"', item)
+        if (num in deleted) != title.startswith('Deleted') or bool(link) == (num in deleted):
+            raise ValueError(f'Review publication status of opinion {num}')
+        url = urljoin(page, link[1]) if link else ''
+        if url and not re.fullmatch(r'https://dbhawaii\.org/wp-content/uploads/[a-zA-Z0-9_-]+\.pdf', url):
+            raise ValueError(f'Check the source of {num}: {url}')
+        yield num, title, url
 
-> {INTRO}
 
-Its footnote reads: "{NOTE}"
+def opinion(num, url):
+    pdf = src / 'fo' / url.rsplit('/', 1)[1]
+    digest = sha256(pdf.read_bytes()).hexdigest()
+    if num in scans:
+        checksum, body = (src / 'ocr' / f'{num}.txt').read_text(encoding='utf-8').split('\n', 1)
+        if checksum != digest:
+            raise ValueError(f'Review OCR for new scan of {num}')
+    else:
+        text = subprocess.run(['pdftotext', '-layout', pdf, '-'], check=True,
+                              capture_output=True, encoding='utf-8').stdout
+        if any(not p.strip() for p in text.rstrip('\f').split('\f')):
+            raise ValueError(f'Check for an image-only page in {num}')
+        body = text[text.index('FORMAL OPINION'):].replace('\f', '\n')
+        body = body.replace('Hawai#i', 'Hawaiʻi').replace('HAWAI#I', 'HAWAIʻI')
+    caption = re.match(r'FORMAL OPINION NOS?\. (\d+(?: and \d+)?)\b', body)
+    if not caption or caption[1] != num or len(body.strip()) < 250 or '\ufffd' in body:
+        raise ValueError(f'Check caption and text of {num}')
+    body = re.sub(r'\n{3,}', '\n\n', '\n'.join(line.rstrip() for line in body.splitlines())).strip()
+    return body, digest
 
-The list shows only opinions "currently in effect". The page does not explain the numbers that are absent from the list; do not infer anything about them. Entries marked "Deleted" have no document.
 
-| Number | Title and note (publisher's list) | Text in this skill | Source PDF |
-|---|---|---|---|
-""" + '\n'.join(idx) + '\n')
-open(f'{out}/opinions-full.md', 'w').write(f"""# Disciplinary Board of the Hawaiʻi Supreme Court: Formal Opinions in Effect (Full Text)
+rows = list(entries())
+if [r[0] for r in rows] != expected or len({url for _, _, url in rows if url}) != 19:
+    raise ValueError('Reconcile the Board list with this edition before rebuilding')
+index, texts = [], []
+for num, title, url in rows:
+    if num in deleted:
+        index.append(f'| {num} | {title} | — | — | Deleted |')
+        continue
+    body, digest = opinion(num, url)
+    dates = re.findall(r'(?m)^(?:\s*(?:DATED|UPDATED):)?[ \t]*Honolulu, Hawai.?(?:i|I),\s*'
+                       r'([A-Z][a-z]+ \d+, \d{4}(?: \(No\. \d+\))?)', body)
+    if not dates or ('amended March' in title and dates[-1] != 'March 19, 2015'):
+        raise ValueError(f'Check dates on {num}: {dates}')
+    numbers = sorted(set(re.findall(r'\b[1-8]\.\d+\b', body)), key=lambda x: tuple(map(int, x.split('.'))))
+    rules = ', '.join('RCJC 3.13' if num == '24' and n == '3.13' else n for n in numbers) or '—'
+    method = 'Reviewed OCR' if num in scans else 'PDF text'
+    index.append(f'| {num} | {title} | {" / ".join(dates)} | {rules} | [{method}]({url}) |')
+    texts.append(f'## Formal Opinion No. {num}\n\n{title}\n\n[{method}]({url}) · SHA-256 `{digest}`\n\n{body}')
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: full text of {n} of the {n + len(scans)} formal-opinion documents linked from the Disciplinary Board's list (one document covers Nos. 18 and 22). NOT ON FILE: Nos. {', '.join(scans)}, whose PDFs are scanned images with no text layer. -->
+(out / 'opinions-index.md').write_text(f"""# Disciplinary Board of the Hawaiʻi Supreme Court — formal opinion index
 
-**Source:** PDFs linked from {PAGE} , retrieved {RET}. Extracted with `pdftotext -layout`. The letterhead above each caption (address and names of board officers and members) was removed; the font's "#" for the ʻokina in "Hawaiʻi" was restored. Nothing reworded. Line breaks and spacing are the source's, so quoted rule text set beside its citation appears in two columns.
+<!-- MATERIALS STATUS ({saved}): {len(rows)} Board list entries. All {len(texts)} linked documents on file. Nos. 35, 39 and 49 are deleted. -->
 
-**Not on file:** Formal Opinions Nos. {', '.join(scans)}. Their PDFs are scanned images without a text layer, and no character recognition was run. They are in effect according to the list; read them at the addresses in `opinions-index.md`. Informal oral opinions of the Office of Disciplinary Counsel are not here.
+**Source** — [Board list of formal opinions in effect]({page}), retrieved {saved}. Titles and status notes follow the list. Dates come from the PDFs in order of issue and update. Numbers in the fourth column are search aids drawn from the documents, including embedded quotations and historical references. Check the actual source before assigning a rule or version. A dash means no extracted citation or no linked document.
+
+**Weight.** RSCH 2.4(e)(7) and Disciplinary Board Rules 3(c) and 8(b) use advisory language. The Board’s publication says formal opinions bind bar members and that failure to observe one may support discipline. Report both points, verify controlling authority and distinguish informal Office of Disciplinary Counsel advice. The Board addresses issues of broad applicability. Its list does not establish the status of unlisted numbers.
+
+Use `opinions-full.md` for the corresponding texts. Nos. 18 and 22 share one document. No. 47 records a December 18, 2003 adoption and a January 28, 2004 date. No. 50 prints “1.17” in its conflicts paragraph. Check HRPC 6.5(a)(1), which refers to 1.7 and 1.9(a), before applying it.
+
+| Number | Subject and Board status | Dated / updated | Rule numbers as printed | Text and Board PDF |
+|---|---|---|---|---|
+""" + '\n'.join(index) + '\n', encoding='utf-8')
+(out / 'opinions-full.md').write_text(f"""# Disciplinary Board of the Hawaiʻi Supreme Court — formal opinions
+
+<!-- MATERIALS STATUS ({saved}): {len(texts)} linked documents on file, including seven checked OCR transcripts. No deleted or informal opinions. -->
+
+**Source** — PDFs from the [Board list]({page}), retrieved {saved}. See `opinions-index.md` for status, revisions and the distinction between the Board’s statement on weight and the wording of the court and Board rules.
+
+Twelve PDFs were extracted with `pdftotext -layout`. The text layer’s # in Hawaiʻi was restored to an ʻokina. Nos. 31, 32, 36, 40, 44, 47 and 48 were transcribed with OCR and checked against the scans. Letterhead above captions, handwritten signatures, typography and some spacing are omitted. Printed dates and typed signature blocks are retained. Compare columns, cross-references and quotations with the original and check later rules before relying on an opinion.
 
 ---
-""" + '\n'.join(full))
+
+""" + '\n\n'.join(texts) + '\n', encoding='utf-8')
+print(len(rows), 'list entries,', len(texts), 'linked opinions,', len(scans), 'OCR,', len(deleted), 'deleted')

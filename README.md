@@ -6,7 +6,7 @@ Build, review and package lawyer ethics skills grounded in the applicable legal 
 
 ## Start Here
 
-Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 89 installable skills and 7 U.S. stubs.
+Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 91 installable skills and 5 U.S. stubs.
 
 ### International source guides
 
@@ -32,9 +32,9 @@ The U.S. library covers 50 states, D.C. and five territories.
 
 | Status | Count | Jurisdictions |
 |---|---|---|
-| Complete | 8 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine |
-| Partial | 41 | See the table in `example-skills/README.md` |
-| Stub (starting points only) | 7 | Hawaii, Maryland, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands, Northern Mariana Islands |
+| Complete | 9 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine, Hawaii |
+| Partial | 42 | See the table in `example-skills/README.md` |
+| Stub (starting points only) | 5 | Maryland, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands |
 
 The complete and partial skills can be installed as they are, but they are snapshots. Treat them as worked examples and as a head start, not as a substitute for building from current sources. Details and per-jurisdiction notes are in [`example-skills/README.md`](example-skills/README.md).
 

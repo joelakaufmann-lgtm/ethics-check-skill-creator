@@ -71,7 +71,7 @@ If the user does not have a bundle, point them to:
 | Ethics opinions | State bar ethics committee page (look for "Ethics Opinions" or "Advisory Opinions") |
 | Case law | Lexis+, Westlaw, or the state's court opinion search |
 
-### Conduct rule sources and verification links (December 11, 2026)
+### Conduct rule sources and verification links (December 12, 2026)
 
 These locations include historical downloads and leads for verification. For Kentucky, Missouri, New Jersey and Tennessee the text came through Descrybe and remains unconfirmed. Sources for discipline rules, admission rules and opinions are in each skill's `BUILD-NOTES.md`. Check the address still works and read the site's robots file and terms before using it.
 
@@ -90,7 +90,7 @@ These locations include historical downloads and leads for verification. For Ken
 | Florida | Partial | https://www-media.floridabar.org/uploads/2026/11/2027_04-OCT-Chapter-4-RRTFB.pdf |
 | Georgia | Partial | https://www.gabar.org/handbook/ |
 | Guam | Partial | https://guamcourts.gov/sites/default/files/Guam_Rules_of_Professional_Conduct.pdf |
-| Hawaii | Stub | Not built; see `example-skills/DOWNLOADS-NEEDED.md` |
+| Hawaii | Complete | [Judiciary, Exhibit A](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.pdf). Use a browser save under the [state’s access terms](https://portal.ehawaii.gov/page/terms-of-use/). |
 | Idaho | Complete | https://isb.idaho.gov/wp-content/uploads/IRPC-acc.pdf |
 | Illinois | Partial | https://www.illinoiscourts.gov/rules/supreme-court-rules |
 | Indiana | Partial | https://rules.incourts.gov/Content/prof-conduct/default.htm |
@@ -114,7 +114,7 @@ These locations include historical downloads and leads for verification. For Ken
 | New York | Partial | [Court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) • check Rule 1.16 and the dates in the NYSBA compilation |
 | North Carolina | Partial | https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/ |
 | North Dakota | Partial | https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct |
-| Northern Mariana Islands | Stub | Not built; see `example-skills/DOWNLOADS-NEEDED.md` |
+| Northern Mariana Islands | Partial | [Discipline Rule 3(1)](https://cnmilaw.gov/docs/lrc-uploads/2015/court_rule-r07-u72.pdf#page=6) invokes the latest ABA Model Rules. Verify applicable edition separately. |
 | Ohio | Complete | https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/ProfConduct/profConductRules.pdf |
 | Oklahoma | Stub | Not built; see `example-skills/DOWNLOADS-NEEDED.md` |
 | Oregon | Partial | https://www.osbar.org/_docs/rulesregs/orpc.pdf |

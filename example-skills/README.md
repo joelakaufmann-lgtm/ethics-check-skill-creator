@@ -13,9 +13,9 @@ These are snapshots. Rules are amended and opinions are issued, withdrawn and su
 | **Source guide** | Installable. Identifies local authority and verification steps. Requires access to the original sources before giving a substantive answer. |
 | **Stub** | A `STATUS.md` with starting points only. No `SKILL.md`; cannot be installed. |
 
-## U.S. coverage: 8 complete, 41 partial, 7 stubs (56 jurisdictions)
+## U.S. coverage — 9 complete, 42 partial, 5 stubs (56 jurisdictions)
 
-Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNLOADS-NEEDED.md).
+See the [seven-jurisdiction progress report](../docs/us-completion-plan.md) and the [full list of outstanding sources](DOWNLOADS-NEEDED.md).
 
 **Text taken from Descrybe, not yet confirmed.** For Kentucky, Missouri, New Jersey and Tennessee the official court site refuses or prohibits scripted access, so the conduct-rule text was read through the Descrybe legal research connector. That text has **not** been compared against the official page and no effective-date check was run. Confirm every quotation against the official text before relying on it; each skill's `references/rpc.md` header and `BUILD-NOTES.md` give the official address. Six New York Judiciary Law sections in `ethics-check-ny/references/judiciary-law.md` came the same way.
 
@@ -42,7 +42,7 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | Delaware | [`ethics-check-de`](ethics-check-de/) | Partial | Conduct rules with comments, disciplinary procedure, admission and related rules. State Bar Association opinions listed by number only. |
 | Florida | [`ethics-check-fl`](ethics-check-fl/) | Partial | RRTFB Chapters 1, 3, 4, 5, 10, 14, 15, 17 on file (Oct. 22, 2026). Opinions and sanctions standards: locators and links only. |
 | Georgia | [`ethics-check-ga`](ethics-check-ga/) | Partial | Conduct rules with comments, Part IV discipline rules and other State Bar rules (Bar Handbook). Opinions by number only. Bar terms restrict reuse; see BUILD-NOTES. |
-| Hawaii | [`ethics-check-hi`](ethics-check-hi/STATUS.md) | Stub | Attempted; court site terms forbid scripted access. Build scripts ready; needs a browser save. See its STATUS.md. |
+| Hawaii | [`ethics-check-hi`](ethics-check-hi/) | Complete | 57 conduct rules with comments, 26 Supreme Court rule numbers, 33 Board rules and all 19 linked formal opinion documents. See [edition and coverage limits](ethics-check-hi/BUILD-NOTES.md) for separate accounting rules, examiner procedures and conflicting dates. |
 | Idaho | [`ethics-check-id`](ethics-check-id/) | Complete | Conduct rules with commentary (Mar. 9, 2026), Bar Commission Rules, and 136 formal opinions (uncorrected scan text). |
 | Illinois | [`ethics-check-il`](ethics-check-il/) | Partial | Supreme Court Rules Articles VII and VIII on file (Nov. 19, 2026). ISBA opinions and ARDC rules: links only. |
 | Indiana | [`ethics-check-in`](ethics-check-in/) | Partial | Conduct rules, Admission and Discipline Rules incl. Rule 23, and 13 Disciplinary Commission opinions. Download-terms question noted in BUILD-NOTES. |
@@ -51,7 +51,7 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | Kentucky | [`ethics-check-ky`](ethics-check-ky/) | Partial | Rule text only (64 rules plus Preamble and Scope, no commentary) from the Descrybe research connector, unconfirmed; Rule 1.15 (safekeeping property) and 2.2 missing, so no trust-account answers. No discipline or admission rules, no opinions. |
 | Louisiana | [`ethics-check-la`](ethics-check-la/) | Partial | Conduct rules (through May 10, 2023, no comments), pro hac vice rule, 22 State Bar public opinions. No Rule XIX. |
 | Maine | [`ethics-check-me`](ethics-check-me/) | Complete | Conduct rules with comments, Maine Bar Rules, admission rules, and 228 Professional Ethics Commission opinions. |
-| Maryland | [`ethics-check-md`](ethics-check-md/STATUS.md) | Stub | Not built: the Judiciary's site (read by browser 2026-12-10) publishes only a table of contents and amendment orders; current Md. Rules Title 19 are compiled only on the Westlaw-hosted site, which is not copied. See its STATUS.md. |
+| Maryland | [`ethics-check-md`](ethics-check-md/STATUS.md) | Stub | The Judiciary has the 2016 Title 19 attachments. Later orders and errata need reconciliation. |
 | Massachusetts | [`ethics-check-ma`](ethics-check-ma/) | Partial | S.J.C. Rule 3:07 with comments, Rules 4:01, 2:23, 3:01-3:06, 3:15, 4:02-4:09 from the Trial Court Law Libraries compilation (amendments effective Aug. 1, 2026; not the official version), saved by browser. No Board of Bar Overseers rules, no opinions. |
 | Michigan | [`ethics-check-mi`](ethics-check-mi/) | Partial | MRPC (Jan. 1, 2026), MCR Chapter 9, State Bar and Board of Law Examiners rules on file. Opinions: only those the State Bar lists as interpreting the MRPC. |
 | Minnesota | [`ethics-check-mn`](ethics-check-mn/) | Complete | Conduct rules (July 1, 2026), discipline, admission and related rules, and 26 Lawyers Board opinions (Revisor). |
@@ -67,7 +67,7 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | North Carolina | [`ethics-check-nc`](ethics-check-nc/) | Partial | Rules of Professional Conduct on file (67 rule pages). No opinions, discipline or admission rules. |
 | North Dakota | [`ethics-check-nd`](ethics-check-nd/) | Partial | Conduct rules, discipline rules, sanctions standards and admission rules. No opinions. |
 | Ohio | [`ethics-check-oh`](ethics-check-oh/) | Complete | Rules of Professional Conduct (Jan. 1, 2026), Gov.Bar R., and 465 Board of Professional Conduct advisory opinions with status. |
-| Oklahoma | [`ethics-check-ok`](ethics-check-ok/STATUS.md) | Stub | Attempted; official site disallows automated access. See its STATUS.md. |
+| Oklahoma | [`ethics-check-ok`](ethics-check-ok/STATUS.md) | Stub | Admission rules located. Still seeking conduct and disciplinary rules from Title 5, Chapter 1. |
 | Oregon | [`ethics-check-or`](ethics-check-or/) | Partial | Conduct rules (Sept. 3, 2026), Bar Rules of Procedure, admission and licensure rules (Jan. 1, 2026). No opinions. |
 | Pennsylvania | [`ethics-check-pa`](ethics-check-pa/) | Partial | 204 Pa. Code chs. 71, 81, 82, 83 on file (conduct, IOLTA, discipline, admission, CLE; through Oct. 3, 2026). No opinions. |
 | Rhode Island | [`ethics-check-ri`](ethics-check-ri/) | Partial | Conduct rules with commentary, discipline and admission rules, 8 general informational opinions and the subject index. Numbered Panel opinions not bundled. |
@@ -76,7 +76,7 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | Tennessee | [`ethics-check-tn`](ethics-check-tn/) | Partial | Rule 8 conduct rules from the Descrybe research connector (unconfirmed) and 204 Board of Professional Responsibility formal opinions. No Rule 9 or admission rules. |
 | Texas | [`ethics-check-tx`](ethics-check-tx/) | Complete | TDRPC (Mar. 7, 2025), TRDP, admission rules, Professional Ethics Committee Opinions 1-710. State Bar Act and State Bar Rules not on file. |
 | Utah | [`ethics-check-ut`](ethics-check-ut/) | Partial | Conduct rules with comments, discipline, admission, MCLE and related rules (to Nov. 1, 2026). No opinions. |
-| Vermont | [`ethics-check-vt`](ethics-check-vt/STATUS.md) | Stub | Attempted; rules are published only on LexisNexis and the research connector was rate-limited. See its STATUS.md. |
+| Vermont | [`ethics-check-vt`](ethics-check-vt/STATUS.md) | Stub | Judiciary PDFs located for conduct, discipline and admission. Amendment checks pending. |
 | Virginia | [`ethics-check-va`](ethics-check-va/) | Partial | Rules of Professional Conduct (July 27, 2026) and Paragraph 13 disciplinary procedure on file. No LEOs. |
 | Washington | [`ethics-check-wa`](ethics-check-wa/) | Complete | RPC, APR, ELC and 1,492 WSBA advisory opinions. Rules through Sept. 1, 2025. |
 | West Virginia | [`ethics-check-wv`](ethics-check-wv/) | Partial | Conduct rules with comments, disciplinary procedure and admission rules. 112 Legal Ethics Opinions indexed only (scans). |
@@ -85,8 +85,8 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | District of Columbia | [`ethics-check-dc`](ethics-check-dc/) | Partial | No conduct rules: D.C. App. R. 46, 46-A, 46-B, 48, 49 and 17 of 24 unauthorized-practice committee opinions from dccourts.gov. Rules of Professional Conduct, Rule XI and Legal Ethics Committee opinions are not on file (D.C. Bar terms). |
 | Puerto Rico | [`ethics-check-pr`](ethics-check-pr/) | Partial | Reglas de Conducta Profesional (in force Jan. 1, 2026), discipline and admission rules, former 1970 code; Spanish kept. No opinions. |
 | Guam | [`ethics-check-gu`](ethics-check-gu/) | Partial | Conduct rules (no comments), discipline and admission rules from the Guam courts. No opinions. |
-| U.S. Virgin Islands | [`ethics-check-vi`](ethics-check-vi/STATUS.md) | Stub | Not built: Rule 211 (conduct rules) is not in the court's rules library; Rules 201-207 were located (files dated Feb. 2019) but not bundled. See its STATUS.md. |
-| Northern Mariana Islands | [`ethics-check-mp`](ethics-check-mp/STATUS.md) | Stub | Attempted; law site disallows named AI agents. See its STATUS.md. |
+| U.S. Virgin Islands | [`ethics-check-vi`](ethics-check-vi/STATUS.md) | Stub | Court copy of Rule 211 located. Check amendments to it and recovered Rules 201–207. |
+| Northern Mariana Islands | [`ethics-check-mp`](ethics-check-mp/) | Partial | 2015 discipline rules 1–22, August 2025 Title IX admission rules 70–75 and the April 2026 exam order. Missing the incorporated ABA text, 2026 Rule 5(d) and local ethics opinions. [Build notes](ethics-check-mp/BUILD-NOTES.md). |
 | American Samoa | [`ethics-check-as`](ethics-check-as/) | Partial | High Court Rules: the rule adopting the ABA Model Rules by reference, plus admission and discipline rules. Model text not bundled. |
 
 Specialist U.S. federal regimes remain on the [roadmap](../ROADMAP.md). See the [international directory](INTERNATIONAL.md) for non-U.S. coverage.

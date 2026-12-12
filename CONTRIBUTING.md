@@ -8,7 +8,7 @@ Rules of professional conduct are amended, opinions are issued and withdrawn, an
 2. **Complete a partial skill.** Each `example-skills/ethics-check-<xx>/BUILD-NOTES.md` lists what is missing.
 3. **Build a stub.** Pick a folder in `example-skills/` that has only a `STATUS.md`, run the base skill against official materials, and replace the stub.
 4. **Improve the base skill.** Templates, extraction guidance and state notes live in `SKILL.md` and `references/`.
-5. **Take a roadmap item.** See `ROADMAP.md` for federal regimes and non-U.S. jurisdictions.
+5. **Improve international guides.** Follow the [international workflow](references/international.md) and update the profile, access log and [library directory](example-skills/INTERNATIONAL.md). Check the [roadmap](ROADMAP.md) for further regimes.
 
 ## Ground rules for jurisdiction content
 
@@ -25,9 +25,11 @@ Rules of professional conduct are amended, opinions are issued and withdrawn, an
 
 1. `SKILL.md` frontmatter parses, `name` matches the folder, and `description` is under 1,024 characters.
 2. The rules on confidentiality, current-client conflicts and safekeeping property are present in full, or the gap is declared.
-3. The number of rows in `opinions-index.md` equals the number of opinion sections in `opinions-full.md` (or the index says why there is no full text).
-4. The authority hierarchy puts the jurisdiction's own law first and treats ABA material as interpretive only.
-5. Every jurisdiction-specific statement in `SKILL.md` can be found in the bundled text.
+3. When opinions or decisions are included, match index identifiers and revisions to full-text sections and account for any omissions.
+4. Consult Hong Kong sources live only. The [Hong Kong Bar Association notice](https://www.hkba.org/content/legal-notice) prohibits permanent storage of its website material. Preserve the [jurisdiction instruction](references/international/hkg.md) in builds. Keep only citations and independently written lessons for Hong Kong.
+5. Use the local hierarchy and distinguish binding authority, decisions and guidance. Keep U.S. model materials out of international guides.
+6. For source guides confirm each profession’s routing, linked publications and access limits. Keep conclusions about substantive law out of pointer-only builds. For text editions, verify every substantive claim against the original.
+7. Run `python3 -I tools/verify.py` and `python3 -m unittest discover -s tests`. Check both an applicable issue and an unsupported one.
 
 ## Licensing of contributions
 

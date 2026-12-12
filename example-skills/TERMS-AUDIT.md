@@ -1,5 +1,9 @@
 # Terms audit: the five skills imported from earlier builds
 
+The [international guides](INTERNATIONAL.md) include source links, research instructions and selected [original practice lessons](INTERNATIONAL-PRINCIPLES.md). This historical U.S. review does not cover the rights of international publishers.
+
+The [international review](INTERNATIONAL-REVIEW.md) covers the [separate research holdings](INTERNATIONAL-COLLECTION.md). The [instrument inventory](international-instruments.csv) identifies 120 open-terms candidates and seven official-text candidates. Check the exact source, exclusions, notices and version before distributing any text. Keep restricted originals, personal records and working transcriptions outside releases.
+
 Checked 2026-12-09. This file reports what each publisher's site says about reuse. **Nothing in the five skills was changed as a result.** It is a reading of website terms, not a legal opinion; what to do about each finding is the maintainer's decision.
 
 Court-adopted rules (rules of professional conduct, court rules on admission and discipline) are treated throughout this library as free to reproduce. The questions below are about bar-authored material: ethics opinions and bar-written comments.

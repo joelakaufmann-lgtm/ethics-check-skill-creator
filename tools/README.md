@@ -12,6 +12,19 @@ Helper scripts used to build the skills in `example-skills/`. They are part of t
 | `build_stubs.py`, `stubs_data.py` | Wrote the placeholder `STATUS.md` files. |
 | `verify.py` | Checks the whole library. Run it before every pull request. |
 
+## International source guides
+
+Use [the international workflow](../references/international.md) and the standalone builder for non-U.S. work. The two-letter builders, five-file split and December replay commands below cover U.S. jurisdictions only.
+
+```bash
+python3 -I scripts/international.py list gbr
+python3 -I scripts/international.py build outputs/review gbr-ew gbr-sct gbr-nir --license example-skills/LICENSE.md
+python3 -I tools/verify.py
+python3 -m unittest discover -s tests
+```
+
+For a library update edit the profile, check the access log, rebuild to staging and compare with the existing guide. The verifier expects the published guides to match their profile, template, source records and library licence. Keep enriched editions separate until their coverage and reproduction rights have been reviewed.
+
 ## Keeping new downloads traceable
 
 For permitted public HTML sequences use `bash tools/fetch.sh DIRECTORY 'https://publisher.example/opinion-%d/' FIRST LAST DELAY_SECONDS`. Choose a new directory for each edition. The script records URLs, HTTP results and SHA-256 in `downloads.jsonl`. Use only public URLs without credentials. The `_done` marker requires success for the entire requested range. Repeating the same request reuses previously saved pages only if the URL and checksum match. Examine page titles and contents before building. The script cannot determine whether a publisher allows reuse or whether the text is complete.

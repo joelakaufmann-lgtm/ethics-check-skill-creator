@@ -1,11 +1,16 @@
 """Package only the creator or one finished jurisdiction skill. Requires PyYAML."""
 import argparse
 import re
+import sys
 import tempfile
 import zipfile
 from pathlib import Path
 
 import yaml
+
+# Load only the helper shipped with this packager, never code from the target.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import international
 
 
 def members(root):
@@ -28,23 +33,37 @@ def members(root):
     ref = root / 'references'
     if creator:
         paths += [ref / n for n in ('source-materials-checklist.md', 'extraction-guide.md',
-                  'output-skill-template.md', 'state-specific-notes.md')]
-        paths += [root / 'scripts' / name for name in ('build_ethics_skill.sh', 'package_skill.py')]
+                  'output-skill-template.md', 'state-specific-notes.md', 'international.md',
+                  'international-template.md', 'international-sources.csv')]
+        profiles = sorted((ref / 'international').glob('*.md'))
+        if not profiles:
+            raise ValueError('Missing international profiles')
+        for profile in profiles:
+            international.read_profile(profile)
+        paths += profiles
+        paths += [root / 'scripts' / name for name in ('build_ethics_skill.sh', 'package_skill.py',
+                                                        'international.py')]
         paths += [root / 'tools' / 'README.md', root / 'tools' / 'fetch.sh']
         paths += [root / 'tools' / name for name in ('common.py', 'verify.py', 'replay.py', 'stubs_data.py')]
         paths += sorted((root / 'tools').glob('build_*.py'))
         paths += sorted((root / 'tools/jurisdictions').glob('*.py'))
     else:
-        if not re.fullmatch(r'ethics-check-[a-z]{2}', root.name):
-            raise ValueError('Expected ethics-check-xx or ethics-check-skill-creator')
+        us = re.fullmatch(r'ethics-check-[a-z]{2}', root.name)
+        if not us and not (root.name.startswith('ethics-check-') and
+                           international.CODE.fullmatch(root.name.removeprefix('ethics-check-'))):
+            raise ValueError('Expected an ethics-check jurisdiction or the creator')
         # The scope section may give the generic naming convention as an example.
         checked = text.replace('`ethics-check-<xx>`', '')
         if re.search(r'\b(?:STUB|TODO)\b|<[A-Z][A-Z0-9_-]+>|<xx>', checked):
             raise ValueError('Unresolved placeholder in SKILL.md')
         paths += sorted(ref.glob('*.md'))
-        required = {'disciplinary-procedure.md', 'opinions-full.md', 'opinions-index.md'}
-        required.update(['nrpc.md', 'scr.md'] if root.name == 'ethics-check-nv'
-                        else ['rpc.md', 'admission-discipline.md'])
+        required = set()
+        if us:
+            required.update(['disciplinary-procedure.md', 'opinions-full.md', 'opinions-index.md'])
+            required.update(['nrpc.md', 'scr.md'] if root.name == 'ethics-check-nv'
+                            else ['rpc.md', 'admission-discipline.md'])
+        else:
+            international.check_guide(root, text)
         required.update(re.findall(r'`(?:references/)?([\w-]+\.md)`', text))
         missing = required - {p.name for p in paths}
         if missing:

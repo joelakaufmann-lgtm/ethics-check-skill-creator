@@ -1,4 +1,6 @@
-# Output SKILL.md Template
+# U.S. output SKILL.md template
+
+For a non-U.S. jurisdiction, use the [international workflow](international.md) and [international template](international-template.md).
 
 Copy the template below into the generated skill's `SKILL.md` and replace every `<PLACEHOLDER>` token. Adapt the hierarchy to local law. Replace every claim of full coverage with the actual scope. Remove unsupported examples and use a pointer for missing text.
 

@@ -1,4 +1,6 @@
-# Running list: sources that need a hand download (or another route)
+# U.S. sources requiring further collection
+
+For international sources, check the [collection record and outstanding items by profile](INTERNATIONAL-COLLECTION.md), [instrument inventory](international-instruments.csv) and [publication access log](../references/international-sources.csv).
 
 Reviewed December 11, 2026. Items below include missing files, edition checks and permission requests. Check the jurisdiction’s build notes and any [saved files](../tools/README.md#recovering-a-previous-build) before requesting a new download. A hand save does not resolve reuse restrictions.
 

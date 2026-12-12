@@ -1,4 +1,6 @@
-# Source Materials Checklist
+# U.S. source materials checklist
+
+For other legal systems use the [international profiles and source checklist](international.md).
 
 Inventory the four core categories below and any optional case law. Use official publications and distinguish a missing category from one that the jurisdiction publishes within another volume.
 

@@ -1,6 +1,6 @@
 # Example skills
 
-Finished and in-progress `ethics-check-<xx>` skills, one folder per U.S. jurisdiction. Each one was produced with the base skill in the repository root (`ethics-check-skill-creator`). **Start there** if your jurisdiction is a stub, or if you want to rebuild one from current sources.
+This library has 56 U.S. entries and [40 international source guides in 17 markets](INTERNATIONAL.md). Use the [creator](../SKILL.md) to build or refresh a jurisdiction. The [disciplinary lessons](INTERNATIONAL-PRINCIPLES.md) connect recurring practice questions with selected official decisions.
 
 These are snapshots. Rules are amended and opinions are issued, withdrawn and superseded all the time. Every folder's `BUILD-NOTES.md` says what was captured and when. Check the source before relying on any of it, and send a correction when you find something stale (see [`CONTRIBUTING.md`](../CONTRIBUTING.md)).
 
@@ -10,9 +10,10 @@ These are snapshots. Rules are amended and opinions are issued, withdrawn and su
 |---|---|
 | **Complete** | All core categories have bundled material. Individual omissions, scans and edition limits still apply. See the build notes. |
 | **Partial** | Installable and useful, but at least one source category is missing or is an index with links. The skill itself says what is missing and will not answer from memory for those parts. |
+| **Source guide** | Installable. Identifies local authority and verification steps. Requires access to the original sources before giving a substantive answer. |
 | **Stub** | A `STATUS.md` with starting points only. No `SKILL.md`; cannot be installed. |
 
-## Coverage: 8 complete, 41 partial, 7 stubs (56 jurisdictions)
+## U.S. coverage: 8 complete, 41 partial, 7 stubs (56 jurisdictions)
 
 Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNLOADS-NEEDED.md).
 
@@ -88,7 +89,7 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | Northern Mariana Islands | [`ethics-check-mp`](ethics-check-mp/STATUS.md) | Stub | Attempted; law site disallows named AI agents. See its STATUS.md. |
 | American Samoa | [`ethics-check-as`](ethics-check-as/) | Partial | High Court Rules: the rule adopting the ABA Model Rules by reference, plus admission and discipline rules. Model text not bundled. |
 
-Federal practice regimes (USPTO, immigration courts, IRS Circular 230, SEC, military) and non-U.S. jurisdictions are planned but have no folders yet. See [`ROADMAP.md`](../ROADMAP.md).
+Specialist U.S. federal regimes remain on the [roadmap](../ROADMAP.md). See the [international directory](INTERNATIONAL.md) for non-U.S. coverage.
 
 ## Using a skill
 
@@ -98,7 +99,7 @@ Copy the folder for your jurisdiction into your skills directory:
 - Gemini: `.agents/skills/ethics-check-<xx>/` or `~/.gemini/config/skills/ethics-check-<xx>/`
 - Codex: `~/.codex/skills/ethics-check-<xx>/`
 
-Only `SKILL.md` and `references/` are needed at run time. Read the folder's `DISCLAIMER.md` and `BUILD-NOTES.md` first.
+Keep the whole folder together, including the licence, disclaimer and build notes. International guides have no offline rule text.
 
 Use generic hypotheticals. Do not put client names, matter facts or privileged material into a prompt unless your deployment meets your confidentiality obligations.
 

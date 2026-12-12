@@ -7,8 +7,12 @@ import os, re, sys
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import international
+
 E = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'example-skills')
-EXPECTED = 56
+US = set('''ak al ar as az ca co ct dc de fl ga gu hi ia id il in ks ky la ma md me mi mn mo mp
+            ms mt nc nd ne nh nj nm nv ny oh ok or pa pr ri sc sd tn tx ut va vi vt wa wi wv wy'''.split())
 REQUIRED_DOCS = ['LICENSE.md', 'DISCLAIMER.md', 'BUILD-NOTES.md']
 fails = []; warns = []
 
@@ -59,11 +63,27 @@ def check_opinions(d, index, full):
         fail(f'{d}: missing opinion sections {sorted(missing)[:10]}')
 
 dirs = sorted(d for d in os.listdir(E) if d.startswith('ethics-check-') and os.path.isdir(os.path.join(E, d)))
-if len(dirs) != EXPECTED: fail(f'expected {EXPECTED} jurisdiction folders, found {len(dirs)}')
+profiles = {p.stem: p for p in international.PROFILES.glob('*.md')}
+codes = {d.removeprefix('ethics-check-') for d in dirs}
+# Keep checks on historical U.S.-only archives usable. A repository checkout
+# must include every international guide and its dated publication records.
+expected = US.copy()
+if len(sys.argv) == 1 or codes - US:
+    if not profiles:
+        fail('Missing international profiles')
+    expected.update(profiles)
+    links = {url for p in profiles.values() for url in international.LINK.findall(p.read_text(encoding='utf-8'))}
+    log = international.source_log()
+    if links != log.keys():
+        fail(f'International sources and access records differ: {sorted(links ^ log.keys())}')
+if expected != codes:
+    fail(f'Missing {sorted(expected - codes)}, unexpected {sorted(codes - expected)}')
 skills = [d for d in dirs if os.path.exists(os.path.join(E, d, 'SKILL.md'))]
 stubs = [d for d in dirs if d not in skills]
 
 for d in stubs:
+    if d.removeprefix('ethics-check-') in profiles:
+        fail(f'{d}: expected an international guide')
     files = sorted(os.listdir(os.path.join(E, d)))
     if files != ['STATUS.md']: fail(f'{d}: a stub must contain only STATUS.md, found {files}')
 
@@ -95,6 +115,18 @@ for d in skills:
                 if f == 'SKILL.md' and re.search(r'<[A-Z][A-Z_\-]{2,}>', t):
                     fail(f'{fp}: unresolved <PLACEHOLDER> token')
                 if f == 'SKILL.md' and re.search(r'\bTODO\b|\bSTUB\b', t): fail(f'{fp}: TODO/STUB marker')
+    code = d.removeprefix('ethics-check-')
+    if code in profiles:
+        folder = Path(p)
+        try:
+            international.check_guide(folder, s)
+            license_text = (Path(E) / 'LICENSE.md').read_text(encoding='utf-8')
+            for name, content in international.render(profiles[code], license_text).items():
+                if (folder / name).read_text(encoding='utf-8') != content:
+                    fail(f'{d}: {name} differs from the source guide build')
+        except (OSError, ValueError) as error:
+            fail(f'{d}: {error}')
+        continue
     required = ['opinions-index.md', 'opinions-full.md', 'disciplinary-procedure.md']
     required += ['nrpc.md', 'scr.md'] if d == 'ethics-check-nv' else ['rpc.md', 'admission-discipline.md']
     for name in required:
@@ -105,7 +137,7 @@ for d in skills:
     if os.path.exists(idx) and os.path.exists(full):
         check_opinions(d, Path(idx).read_text(), Path(full).read_text())
 
-print(f'{len(dirs)} folders: {len(skills)} skills, {len(stubs)} stubs')
+print(f'{len(dirs)} folders: {len(skills)} skills (including {len(codes & profiles.keys())} international guides), {len(stubs)} stubs')
 for w in warns: print('WARN', w)
 for f in fails: print('FAIL', f)
 print('OK' if not fails else f'{len(fails)} failure(s)')

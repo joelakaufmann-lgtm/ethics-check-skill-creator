@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # build_ethics_skill.sh
+# For the U.S. five-file layout only. Use scripts/international.py elsewhere.
 #
 # Helper that scaffolds a new ethics-check-<xx> skill directory from a
 # pre-extracted markdown bundle. It scaffolds the directory structure, splits the text into the 5 reference files,
@@ -56,7 +57,7 @@ SKILL_DIR="$PARENT/ethics-check-$STATE"
 REF_DIR="$SKILL_DIR/references"
 
 if [[ ! "$STATE" =~ ^[a-z]{2}$ || ! -f "$BUNDLE" || ! -r "$BUNDLE" ]]; then
-    echo "Supply a lowercase two-letter code and a readable Markdown bundle." >&2
+    echo "Supply a U.S. two-letter code and a readable Markdown bundle. For other jurisdictions use scripts/international.py." >&2
     exit 1
 fi
 

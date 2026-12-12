@@ -1,4 +1,6 @@
-# Extraction Guide
+# U.S. extraction guide
+
+For international builds follow the [international workflow](international.md). Preserve original scripts and keep each profession’s authorities separate.
 
 How to convert raw source materials (PDFs, DOC files, or a pre-extracted markdown bundle) into the five reference files that the generated skill needs.
 

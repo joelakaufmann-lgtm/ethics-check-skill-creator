@@ -4,9 +4,9 @@ This `ethics-check-skill-creator` is a software tool that builds other software 
 
 ## What this tool is, and what it is not
 
-This meta-skill scaffolds a state-specific legal-ethics analyst skill (an `ethics-check-<state>` skill) from primary-source materials supplied by the user. It performs file extraction, normalization, indexing, templating, and packaging. **It does not adjudicate, interpret, or validate the legal correctness of the source materials it ingests, the rules they contain, or the opinions they cite.** A generated skill is only as accurate, current, and complete as the materials the user feeds into it.
+This meta-skill builds jurisdiction-specific legal ethics tools from public materials and publication records. It supports extraction, indexing, research guides, templates and packaging. **It does not adjudicate, interpret, or validate the legal correctness of source materials.** The international source guides require checking official text independently.
 
-The meta-skill itself is a snapshot current as of **Sunday, May 3, 2026**. The bundled templates, extraction guidance, and state-specific notes are subject to change. State professional-responsibility regimes change continuously — new rules, amendments, and ethics opinions issue regularly, and several states are on multi-year overhauls of their conduct rules. The meta-skill cannot detect those changes; the user must.
+Templates and coverage change. Review dates describe work performed on particular sources. They provide no assurance that any rule, decision or guidance document is current. Check the applicable edition and all subsequent changes independently.
 
 ## Output skills are also not legal advice
 
@@ -14,11 +14,11 @@ A skill produced by running this meta-skill is also a software tool, not legal a
 
 The user who runs the meta-skill is responsible for:
 
-1. **Source-material verification.** Confirming that the rules of professional conduct, supreme-court or bar admissions and disciplinary rules, disciplinary procedure rules, and formal ethics opinions fed into the meta-skill are the **current**, **complete**, and **official** versions published by the target state's controlling authority — not law-firm summaries, treatise excerpts, or third-party reproductions.
+1. **Source-material verification.** Confirming the status, completeness and date of each instrument or decision with its issuing authority.
 2. **OCR and extraction integrity.** Spot-checking extracted text against the original PDFs or official publications for OCR errors, missing pages, dropped footnotes, or formatting artifacts that change meaning.
 3. **Renumbering and supersession.** Confirming that the materials reflect any recent renumbering (e.g., California's 2018 RPC overhaul) and that superseded opinions are clearly marked. The meta-skill flags these where the user supplies the necessary metadata, but it cannot detect supersession from the rule text alone.
-4. **Authority hierarchy.** Confirming that the generated skill correctly identifies the target state's primary authority (its own RPC, supreme-court rules, and formal ethics opinions) and does not treat the ABA Model Rules or another state's authority as primary.
-5. **Multi-jurisdictional issues.** Recognizing that ethics questions touching pro hac vice admission, in-house registration, unauthorized practice, and choice-of-law (e.g., ABA Model Rule 8.5 or its state analog) require independent consultation of every implicated jurisdiction's authority — a single-state output skill is structurally incapable of resolving them.
+4. **Authority hierarchy.** Confirming the competent regulator and the legal weight of each source for the practitioner, forum and date.
+5. **Multi-jurisdictional issues.** Identifying every applicable home and host regime, including admission, scope of practice, registration and choice-of-law rules. Each may require independent advice.
 
 ## Confidentiality and source-handling
 
@@ -32,4 +32,4 @@ The author and contributors disclaim all warranties, express or implied, includi
 
 ## If you are unsure
 
-If you are not certain whether a generated skill accurately reflects the target state's professional-responsibility regime, do not deploy it for live use. Verify against the official rules and opinions, and consult bar counsel, the state bar's ethics hotline, or qualified outside counsel before relying on the generated skill's output for any contemplated course of conduct.
+If you are not certain whether a generated skill accurately reflects the applicable professional-responsibility regime, do not deploy it for live use. Verify against the official rules and opinions, and consult bar counsel, the state bar's ethics hotline, or qualified outside counsel before relying on the generated skill's output for any contemplated course of conduct.

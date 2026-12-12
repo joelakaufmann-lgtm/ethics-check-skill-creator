@@ -1,6 +1,6 @@
 # Roadmap
 
-The goal is one grounded `ethics-check-<xx>` skill for every U.S. jurisdiction, then for federal practice regimes and the major legal markets outside the United States. Current status for each U.S. jurisdiction is in [`example-skills/README.md`](example-skills/README.md).
+The project covers 56 U.S. jurisdictions and has [40 international research guides](example-skills/INTERNATIONAL.md) across 17 markets. The goal is a source-verified skill for each relevant professional regime.
 
 Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
@@ -47,45 +47,31 @@ Lower priority, and each is a separate skill because these rules sit alongside a
 
 Federal regulations are public-domain text, so these should bundle cleanly. Confirm each citation at the source before building.
 
-## 3. Outside the United States
+## 3. International practice
 
-The names of rulebooks and regulators below are starting points from general knowledge. Confirm each at the source before building.
+### Delivered December 12, 2026
 
-### Tier 1
+The [international workflow](references/international.md) supports three-letter names, local suffixes, separate profession files, local authority hierarchies, original-language verification, publisher rights checks and separate research into privilege, client money and anti-money-laundering. The [coverage table](example-skills/INTERNATIONAL.md) links each installable guide and its publication record.
 
-| Jurisdiction | Likely core sources | Notes |
+| Area | Current scope | Guides |
 |---|---|---|
-| England and Wales, solicitors | SRA Standards and Regulations, including the Principles and the Codes of Conduct; Solicitors Disciplinary Tribunal decisions | Split profession: solicitors and barristers need separate skills or clearly separated references |
-| England and Wales, barristers | BSB Handbook, including the Code of Conduct; Bar Tribunals and Adjudication Service decisions | |
-| Singapore | Legal Profession Act; Legal Profession (Professional Conduct) Rules; Law Society of Singapore practice directions and guidance; Court of Three Judges decisions | |
-| Hong Kong | Legal Practitioners Ordinance (Cap. 159); Hong Kong Solicitors' Guide to Professional Conduct; Hong Kong Bar Association Code of Conduct | Split profession |
-| Canada | Federation of Law Societies of Canada Model Code as background; then Ontario (Law Society of Ontario Rules of Professional Conduct), British Columbia, Alberta, Quebec | One skill per province. Quebec sources are in French and follow a different code structure |
+| United Kingdom | England and Wales, Scotland, Northern Ireland | 3 |
+| Continental Europe | Germany, France, Luxembourg, Netherlands, Belgium, Switzerland | 6 |
+| East and Southeast Asia | Mainland China, Hong Kong (SAR of China), Singapore, Japan | 4 |
+| United Arab Emirates | Onshore, DIFC Courts, ADGM | 3 |
+| Caribbean | Cayman Islands, British Virgin Islands | 2 |
+| Australia | Six states and two territories | 8 |
+| Canada | Ten provinces and three territories | 13 |
+| South America | Brazil | 1 |
 
-### Tier 2
+The [December collection record](example-skills/INTERNATIONAL-COLLECTION.md) tracks the rulebooks, legislation and disciplinary decisions recovered for private review. Use its coverage table and [instrument inventory](example-skills/international-instruments.csv) to identify missing authorities and editions before a new collection run. Working copies and bulk case records stay outside Git. [Selected decisions](example-skills/INTERNATIONAL-PRINCIPLES.md) now support original practice lessons in ten guides. Consult Hong Kong material live only under the [jurisdiction notes](example-skills/ethics-check-hkg/BUILD-NOTES.md).
 
-| Jurisdiction | Likely core sources |
-|---|---|
-| Australia | Legal Profession Uniform Law jurisdictions first (Australian Solicitors' Conduct Rules; Barristers' Conduct Rules), then Queensland and the remaining states and territories |
-| New Zealand | Lawyers and Conveyancers Act; Rules of Conduct and Client Care |
-| Ireland | Law Society of Ireland guide to professional conduct; Bar of Ireland Code of Conduct; Legal Services Regulatory Authority materials |
-| Scotland | Law Society of Scotland practice rules; Faculty of Advocates guide to conduct |
-| Northern Ireland | Law Society of Northern Ireland regulations; Bar of Northern Ireland Code of Conduct |
+### Remaining work
 
-### Tier 3
-
-Dubai International Financial Centre and Abu Dhabi Global Market; India (Bar Council of India Rules); the CCBE Code of Conduct for European Lawyers, then Germany, France and the Netherlands; Japan; South Korea; Mainland China; Brazil; South Africa.
-
-### What the base skill needs first
-
-The template and workflow assume a U.S. state. Before the first non-U.S. build:
-
-1. **Naming.** Two-letter U.S. postal codes collide with country codes (`ca` is California here; Canada needs something else). Proposed: three-letter country codes with an optional subdivision, for example `ethics-check-gbr-ew`, `ethics-check-can-on`, `ethics-check-sgp`, `ethics-check-hkg`.
-2. **Split professions.** Solicitor and barrister regimes need separate rule files and separate authority hierarchies.
-3. **Different source types.** Regulator handbooks and statutes in place of Rules of Professional Conduct; tribunal and court disciplinary decisions in place of bar ethics opinions; regulator guidance and practice notes as a distinct, lower tier.
-4. **Authority hierarchy.** Statute, then regulator rules, then tribunal decisions, then guidance. No ABA layer at all.
-5. **Language.** Non-English sources stay in the original language; the skill answers in the user's language and quotes the original.
-6. **Licensing.** Many regulators publish under open terms (for example the UK Open Government Licence for some material) and many do not. Check each one.
-7. **Adjacent regimes.** Anti-money-laundering, client-money and privilege rules are often part of professional conduct outside the United States and may deserve their own reference files.
+1. Use the [12 December review](example-skills/INTERNATIONAL-REVIEW.md) to select candidate provisions. Resolve remaining rights, version and transcription issues before adding text. Check each publication’s amendments and commencement separately. Access dates are distinct from verification dates.
+2. Add permitted original-language texts, provision-level checks for confidentiality, conflicts and client assets, and decision indexes. Keep the source-guide designation until coverage is verified. Prioritise England and Wales, Singapore, Hong Kong, Ontario, British Columbia, Alberta and Québec.
+3. Add local overlays where needed, including emirates, Swiss cantons, regional bars and cross-border European practice. Test local admission and choice-of-law issues with practitioners.
+4. Extend the library to New Zealand, Ireland, India, South Korea and South Africa. Continue to check the CCBE rules through each jurisdiction’s implementation.
 
 ## 4. Keeping it current
 

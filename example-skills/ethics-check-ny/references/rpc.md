@@ -1,13 +1,15 @@
+**Edition warning.** The NYSBA file is labeled June 1, 2026 but its internal heading says November 10, 2025. Check the [court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) before use. The bundled Rule 1.16 predates the [joint order effective July 1, 2026](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Signed%20Letter%20to%20DOS-Joint%20Order%206.1.26.pdf). For conduct on or after that date, read the amended rule and check for later orders.
+
 <!-- SOURCE NOTE (added during skill build, July 1, 2026):
-This file reproduces, verbatim, the NYSBA publication "New York Rules of Professional
-Conduct" as amended through June 1, 2026, converted from PDF to markdown by the user.
+This file contains the converted NYSBA publication "New York Rules of Professional
+Conduct" labeled June 1, 2026, converted from PDF to markdown by the user.
 The Rules themselves are promulgated by the four Appellate Divisions as Joint Rules,
 22 NYCRR Part 1200. The Preamble, Scope, and Comments in this file are published by the
 New York State Bar Association for guidance only — they were NOT adopted by the Appellate
 Divisions, and where a Comment conflicts with a Rule, the Rule controls.
 Text below was machine-converted from PDF; verify against the official publication
 (N.Y. Dep't of State, 22 NYCRR Part 1200) before quoting in a filing.
-A rules-only official-compilation cross-check (dated Jan. 1, 2017, older) is in
+A court-published unofficial rules-only cross-check (dated Jan. 1, 2017, older) is in
 references/rpc-official-2017.md. -->
 
 # NYSBA NY Rules of Professional Conduct (2026)

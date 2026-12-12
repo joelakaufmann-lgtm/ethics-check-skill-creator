@@ -6,8 +6,14 @@
 
 **Renumbering warning:** Opinions issued before 2018 cite the former ('1992') Rules of Professional Conduct (e.g., Rule 3-310, 5-100, 5-200, 3-600, 4-100, 2-100, 1-400, 3-700). When relying on a pre-2018 opinion, consult the cross-reference tables in `rpc.md` and verify that the reasoning survives under the current rule.
 
-**Total opinions indexed:** 177 (spanning 1965–2024).
+**Total opinions indexed:** 179 (spanning 1965–2026).
 
+
+## Missing California opinions
+
+The [State Bar list](https://www.calbar.ca.gov/legal-professionals/ethics-compliance-practice-resources/ethics/ethics-opinions) links ten opinions absent from this collection. The links below come from the saved publisher index. The legacy host [disallows automated retrieval](https://www.calbar.org/robots.txt). Obtain an authorized copy and verify the full text and status before relying on any of them.
+
+[1985-86](https://www.calbar.org/ethics/Opinions/1985-86.htm) · [1986-87](https://www.calbar.org/ethics/Opinions/1986-87.htm) · [1986-88](https://www.calbar.org/ethics/Opinions/1986-88.htm) · [1986-89](https://www.calbar.org/ethics/Opinions/1986-89.htm) · [1986-90](https://www.calbar.org/ethics/Opinions/1986-90.htm) · [1987-91](https://www.calbar.org/ethics/Opinions/1987-91.htm) · [1987-92](https://www.calbar.org/ethics/Opinions/1987-92.htm) · [1987-93](https://www.calbar.org/ethics/Opinions/1987-93.htm) · [1987-94](https://www.calbar.org/ethics/Opinions/1987-94.htm) · [1987-95](https://www.calbar.org/ethics/Opinions/1987-95.htm)
 
 ## Master Table — By Opinion Number
 
@@ -190,12 +196,10 @@
 | **2021-207** | 2021 | Confidentiality/6068(e); Conflicts — Current (1.7/3-310); Client Communication (1.4); Misconduct (8.4) | Rules of Professional Conduct 1.0.1(e), 1.1, 1.2, 1.4, 1.6, 1.7, and 8.4.1 of the Rules of Professional Conduct of the State Bar of California. 1 Business and Professions Code s... | What are the ethical obligations of a lawyer for a client with diminished capacity? |
 | **2023-208** | 2023 | Confidentiality/6068(e); UPL/MJP (5.5/1-300); Client Communication (1.4); Responsibility (5.1-5.3) | Rules 1.1, 1.3, 1.4, 1.6, 5.1–5.3, and 5.5 of the Rules of Professional Conduct of the State Bar of California.1 Business and Professions Code section 6068, subdivision (e). Bus... | What are a California lawyer’s ethical duties when working remotely? |
 | **2024-209** | 2024 | Confidentiality/6068(e); Conflicts — Current (1.7/3-310); Conflicts — Former (1.9); Prospective Client (1.18); Trust Accounts/IOLTA (1.15/4-100); Client Communication (1.4); Decline/Terminate (1.16/3-700); Responsibility (5.1-5.3); Succession Planning | Rules 1.1, 1.3, 1.4, 1.7, 1.9, 1.15, 1.16, 1.18, and 5.1 of the Rules of Professional Conduct of the State Bar of California.0F 1 Business and Professions Code sections 6068, su... | What are a lawyer’s ethical obligations to engage in succession planning? |
-| **2026-210** | 2026 | (not tagged; added 2026-12-09) | Rules 1.5, 1.8.1, 1.15, and 1.16 of the Rules of Professional Conduct of the State Bar of California. 1 Business and Professions Code section 6148. | What are the ethical obligations of attorneys representing clients pursuant to a flat fee agreement where the representation is terminated before the legal services specified in the agreement have been completed, or where the scope or complexity of the matter turns out to be greater than the attorney and client contemplated? |
-| **2026-211** | 2026 | (not tagged; added 2026-12-09) | Rules 1.4, 1.15, 1.16, and 3.8 of the Rules of Professional Conduct of the State Bar of California. 3 Business and Professions Code section 6068, subdivision (e). Penal Code section 1054.9. | What are the ethical obligations of lawyers with respect to retention and destruction of client files, materials, and property in closed civil and criminal matters? |
+| **2026-210** | 2026 | Fees/Retainers (1.5/4-200); Decline/Terminate (1.16/3-700); Trust Accounts/IOLTA (1.15/4-100); Business Transactions (1.8.1) | Rules 1.5, 1.8.1, 1.15, and 1.16 of the Rules of Professional Conduct of the State Bar of California. 1 Business and Professions Code section 6148. | What are the ethical obligations of attorneys representing clients pursuant to a flat fee agreement where the representation is terminated before the legal services specified in the agreement have been completed, or where the scope or complexity of the matter turns out to be greater than the attorney and client contemplated? |
+| **2026-211** | 2026 | Client File Release and Retention; Client Communication (1.4); Decline/Terminate (1.16/3-700); Confidentiality/6068(e); Trust Accounts/IOLTA (1.15/4-100) | Rules 1.4, 1.15, 1.16, and 3.8 of the Rules of Professional Conduct of the State Bar of California. 3 Business and Professions Code section 6068, subdivision (e). Penal Code section 1054.9. | What are the ethical obligations of lawyers with respect to retention and destruction of client files, materials, and property in closed civil and criminal matters? |
 
 ## Topical Cross-Reference
-
-**Note (2026-12-09):** opinions 2026-210 and 2026-211 are in the table above but have not been assigned to topics below.
 
 Opinions are listed by their primary issue tags. An opinion may appear under more than one topic. Always verify by reading the full opinion in `opinions-full.md`.
 
@@ -206,7 +210,7 @@ Opinions: 1967-8, 1969-19, 1971-24, 1971-27, 1975-32, 1988-105, 1993-129, 1995-1
 
 ### Business Transactions (1.8.1)
 
-Opinions: 1989-114, 1989-116, 1993-130, 1994-134, 1994-135, 1994-136, 1995-140, 1995-141, 1999-154, 2002-159, 2003-164, 2006-170, 2009-178
+Opinions: 1989-114, 1989-116, 1993-130, 1994-134, 1994-135, 1994-136, 1995-140, 1995-141, 1999-154, 2002-159, 2003-164, 2006-170, 2009-178, 2026-210
 
 ### Candor/Tribunal (3.3/5-200)
 
@@ -214,7 +218,11 @@ Opinions: 1967-11, 1983-74, 1997-151, 2008-175, 2019-200
 
 ### Client Communication (1.4)
 
-Opinions: 2009-176, 2019-197, 2020-201, 2020-202, 2020-203, 2020-204, 2021-205, 2021-206, 2021-207, 2023-208, 2024-209
+Opinions: 2009-176, 2019-197, 2020-201, 2020-202, 2020-203, 2020-204, 2021-205, 2021-206, 2021-207, 2023-208, 2024-209, 2026-211
+
+### Client File Release and Retention
+
+Opinions: 2026-211
 
 ### Collection/Suing Client
 
@@ -230,7 +238,7 @@ Opinions: 1989-108, 1989-112, 1989-115, 1992-126, 1994-134, 1994-137, 1995-140, 
 
 ### Confidentiality/6068(e)
 
-Opinions: 1971-25, 1976-37, 1979-50, 1980-52, 1981-58, 1982-69, 1984-76, 1984-80, 1984-83, 1984-84, 1989-108, 1989-112, 1989-115, 1992-126, 1993-132, 1993-133, 1995-139, 1997-150, 2001-157, 2002-158, 2002-159, 2003-161, 2003-163, 2003-164, 2005-168, 2007-174, 2010-179, 2011-182, 2012-183, 2013-188, 2015-192, 2015-193, 2016-195, 2020-201, 2020-203, 2021-205, 2021-207, 2023-208, 2024-209
+Opinions: 1971-25, 1976-37, 1979-50, 1980-52, 1981-58, 1982-69, 1984-76, 1984-80, 1984-83, 1984-84, 1989-108, 1989-112, 1989-115, 1992-126, 1993-132, 1993-133, 1995-139, 1997-150, 2001-157, 2002-158, 2002-159, 2003-161, 2003-163, 2003-164, 2005-168, 2007-174, 2010-179, 2011-182, 2012-183, 2013-188, 2015-192, 2015-193, 2016-195, 2020-201, 2020-203, 2021-205, 2021-207, 2023-208, 2024-209, 2026-211
 
 ### Conflicts — Current (1.7/3-310)
 
@@ -246,7 +254,7 @@ Opinions: 1983-72, 1984-79, 1988-101
 
 ### Decline/Terminate (1.16/3-700)
 
-Opinions: 1983-73, 1984-81, 1988-103, 1989-111, 1989-112, 1989-115, 1992-127, 1994-134, 1994-136, 1994-137, 1995-139, 1996-146, 2001-157, 2002-160, 2003-163, 2005-169, 2006-171, 2007-172, 2007-174, 2009-177, 2012-184, 2012-185, 2013-187, 2013-189, 2014-190, 2015-192, 2015-194, 2019-198, 2019-199, 2019-200, 2020-201, 2021-205, 2021-206, 2024-209
+Opinions: 1983-73, 1984-81, 1988-103, 1989-111, 1989-112, 1989-115, 1992-127, 1994-134, 1994-136, 1994-137, 1995-139, 1996-146, 2001-157, 2002-160, 2003-163, 2005-169, 2006-171, 2007-172, 2007-174, 2009-177, 2012-184, 2012-185, 2013-187, 2013-189, 2014-190, 2015-192, 2015-194, 2019-198, 2019-199, 2019-200, 2020-201, 2021-205, 2021-206, 2024-209, 2026-210, 2026-211
 
 ### Discovery/Investigation
 
@@ -262,7 +270,7 @@ Opinions: 1992-126, 1995-141, 1995-142, 1995-143, 1997-148, 1999-154, 2002-159, 
 
 ### Fees/Retainers (1.5/4-200)
 
-Opinions: 1968-16, 1975-34, 1975-35, 1979-48, 1981-56, 1981-60, 1981-62, 1982-67, 1982-69, 1983-70, 1983-72, 1984-79, 1988-101, 1988-105, 1989-114, 1989-116, 1993-130, 1994-135, 1994-136, 1994-138, 1996-147, 2002-159, 2002-160, 2004-166, 2005-169, 2006-170, 2006-171, 2007-172, 2008-175, 2009-176, 2009-178, 2012-184, 2013-187
+Opinions: 1968-16, 1975-34, 1975-35, 1979-48, 1981-56, 1981-60, 1981-62, 1982-67, 1982-69, 1983-70, 1983-72, 1984-79, 1988-101, 1988-105, 1989-114, 1989-116, 1993-130, 1994-135, 1994-136, 1994-138, 1996-147, 2002-159, 2002-160, 2004-166, 2005-169, 2006-170, 2006-171, 2007-172, 2008-175, 2009-176, 2009-178, 2012-184, 2013-187, 2026-210
 
 ### General
 
@@ -314,7 +322,7 @@ Opinions: 2005-168, 2007-174, 2010-179, 2012-184, 2015-193, 2020-203
 
 ### Trust Accounts/IOLTA (1.15/4-100)
 
-Opinions: 1975-36, 1988-97, 1988-101, 1995-141, 2001-157, 2002-159, 2002-160, 2005-169, 2006-171, 2007-172, 2008-175, 2009-177, 2013-187, 2020-202, 2024-209
+Opinions: 1975-36, 1988-97, 1988-101, 1995-141, 2001-157, 2002-159, 2002-160, 2005-169, 2006-171, 2007-172, 2008-175, 2009-177, 2013-187, 2020-202, 2024-209, 2026-210, 2026-211
 
 ### UPL/MJP (5.5/1-300)
 

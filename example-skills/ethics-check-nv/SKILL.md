@@ -1,6 +1,7 @@
 ---
 name: ethics-check-nv
-version: v1
+metadata:
+  version: v1
 description: >
   Nevada legal-ethics analyst. Applies, in order: Nevada Rules of Professional
   Conduct (NRPC), Nevada Supreme Court Rules (SCR Part III), Disciplinary and
@@ -22,6 +23,8 @@ description: >
 
 This skill produces Nevada-specific legal-ethics analysis. Every answer must be grounded in **Nevada** authority: the Nevada Rules of Professional Conduct (NRPC), the Nevada Supreme Court Rules (SCR), the Standing Committee and Disciplinary Rules of Procedure, and the State Bar of Nevada's Formal Ethics Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Nevada authority, and only when Nevada law is silent or ambiguous — and any such reliance must be flagged explicitly.
 
+**Edition warning.** The May 3, 2026 build includes NRPC amendments through January 12, 2024 and SCR amendments through August 5, 2024. Both are historical. For current matters check the [Nevada Rules of Professional Conduct](https://www.leg.state.nv.us/courtrules/rpc.html) and [Supreme Court Rules](https://www.leg.state.nv.us/courtrules/scr.html) and subsequent court orders before quoting or applying either compilation.
+
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
@@ -35,7 +38,7 @@ Cite in this order. Do not skip up the ladder.
 7. **ABA Model Rules preamble and comments.** Under NRPC 1.0A, the ABA Model Rules preamble and comments are **not** enacted in Nevada but "may be consulted for guidance in interpreting and applying the Nevada Rules of Professional Conduct, unless there is a conflict." Cite the ABA comments only when NRPC is silent or ambiguous, and label them as interpretive aids.
 8. **Other jurisdictions and secondary authority.** Use only when steps 1–7 do not resolve the question; always disclose that the authority is extrajurisdictional.
 
-**Do not invent authority.** If the answer requires a case, statute, or opinion that is not in the reference files and not within reliable primary knowledge, say so and propose research via the `research-assistant` skill (Lexis+). Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** Check missing or outdated material against the relevant court, legislature or issuer. If verification is unavailable, describe the gap and limit your answer to supported points. Use named research or drafting tools only where available.
 
 ## Reference Files
 
@@ -53,7 +56,7 @@ All files live under `references/` in this skill.
 
 ## Workflow
 
-Follow this sequence for every ethics question. Use the TodoList tool to track the steps for substantive questions.
+Follow this sequence for every ethics question.
 
 ### Step 1 — Frame the issue
 

@@ -43,7 +43,7 @@ For Nevada-licensed lawyers, sending client confidences to such a service can im
 
 ## Scope and Limitations
 
-The tool's authority snapshot is current as of **Sunday, May 3, 2026**. Decisions, rule amendments, and ethics opinions issued after that date are not reflected. The tool is calibrated to Nevada authority; where Nevada is silent, the tool may reference persuasive authority from other jurisdictions or the ABA Model Rules, but those sources are not binding in Nevada. Multi-jurisdictional questions (e.g., SCR 42 pro hac vice, SCR 49.2 in-house registration, NRPC 5.5 unauthorized practice, NRPC 8.5 disciplinary authority and choice of law) require independent consultation of every jurisdiction's authority.
+**Edition warning.** The May 3, 2026 build includes NRPC amendments through January 12, 2024 and SCR amendments through August 5, 2024. Both are historical. For current matters check the [Nevada Rules of Professional Conduct](https://www.leg.state.nv.us/courtrules/rpc.html) and [Supreme Court Rules](https://www.leg.state.nv.us/courtrules/scr.html) and subsequent court orders before quoting or applying either compilation. The tool is calibrated to Nevada authority; where Nevada is silent, the tool may reference persuasive authority from other jurisdictions or the ABA Model Rules, but those sources are not binding in Nevada. Multi-jurisdictional questions (e.g., SCR 42 pro hac vice, SCR 49.2 in-house registration, NRPC 5.5 unauthorized practice, NRPC 8.5 disciplinary authority and choice of law) require independent consultation of every jurisdiction's authority.
 
 The tool does not perform redaction, conflict-checking, billing review, trust-account reconciliation, or any other compliance function outside rule-application analysis.
 
@@ -63,4 +63,4 @@ If you are not sure whether a particular question, fact pattern, or prompt is ap
 
 ## Version
 
-**v1** — Authority snapshot current as of Sunday, May 3, 2026.
+**v1** — Built May 3, 2026 from earlier editions.

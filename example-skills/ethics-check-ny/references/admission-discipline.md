@@ -5,10 +5,9 @@ PARTIAL. The only primary text supplied by the user for this category is 22 NYCR
 Part 1215 (Written Letter of Engagement), reproduced verbatim below together with the
 NYSBA explanatory note and sample letter that accompanied it.
 
-THE FOLLOWING CATEGORIES WERE **NOT** PROVIDED and their text is NOT in this skill.
+The following categories are absent or incomplete. Check each exception below.
 Do NOT quote or characterize their contents from memory. If a question turns on any of
-them, say the source is not in the reference materials and verify via the research-assistant
-skill or the official source (nycourts.gov; N.Y. Dep't of State NYCRR):
+them, state the limits of the reference materials and verify at the official source (nycourts.gov; N.Y. Dep't of State NYCRR):
 - 22 NYCRR Part 1240 — Rules for Attorney Disciplinary Matters (all four Departments): **now on file in `disciplinary-procedure.md`** (as amended May 22, 2018; later amendments and departmental rules are not on file)
 - 22 NYCRR Part 118 — Attorney registration
 - 22 NYCRR Part 520 — Rules of the Court of Appeals for admission of attorneys
@@ -16,9 +15,10 @@ skill or the official source (nycourts.gov; N.Y. Dep't of State NYCRR):
 - 22 NYCRR Part 137 — Fee dispute resolution program (referenced by Part 1215)
 - 22 NYCRR Part 1400 — Domestic relations retainer rules
 - 21 NYCRR Part 7000 — IOLA Fund rules; Judiciary Law § 497 (IOLA accounts)
-- N.Y. Judiciary Law §§ 468-a, 474, 478, 484, 486, 487, 90 — statutory counterparts
+- N.Y. Judiciary Law §§ 468-a, 474, 478, 484, 90 — statutory counterparts
   (registration, fees, UPL, attorney misconduct, discipline)
 - Departmental (1st–4th Dep't) local attorney-conduct and grievance rules
+Six unconfirmed extracts including §§ 486 and 487 are in judiciary-law.md.
 Note: New York uses "IOLA" (Interest on Lawyer Account), not "IOLTA."
 The trust-account rule itself, Rule 1.15, IS available in full in references/rpc.md. -->
 

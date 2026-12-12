@@ -25,13 +25,13 @@ Then **hand-build `opinions-index.md`** from the list of opinion sections — se
 
 ## If the user supplies PDFs individually
 
-1. Invoke the **`pdf` skill** to read each PDF.
+1. Confirm that each file opens as a PDF and inspect the rendered title page, any amendment dates, and the relevant pages. Use a PDF skill where available.
 2. Extract text using embedded text where possible; fall back to OCR only when the PDF is image-based. Flag OCR output at the top of the reference file: "⚠ Sections marked [OCR] were extracted via OCR and should be spot-checked against the source PDF."
 3. Concatenate multiple opinions into `opinions-full.md` in numerical order, preserving clear `## Opinion_XX_<short_title>_<year>` headings.
 
 ## If the user supplies only URLs to the state bar / court website
 
-1. Ask whether they want you to use `WebFetch` against the official source.
+1. Check access terms, robots directives and reuse conditions before collecting from the official source. Save the requested URL, final URL, date and SHA-256 with the download.
 2. Do **not** scrape from Wikipedia, treatises, or secondary sources. The RPC and opinions must come from the jurisdiction's canonical publication.
 3. Each fetched page goes through the same normalization as PDF extraction.
 
@@ -50,7 +50,7 @@ The bundle you receive may not line up cleanly. Use these anchors:
 ## Quality checks during extraction
 
 - **Rule count sanity check.** Most Model-Rules states have ~55–60 distinct rules (1.0–1.18, 2.1–2.4, 3.1–3.9, 4.1–4.4, 5.1–5.7, 6.1–6.5, 7.1–7.5, 8.1–8.5). If your extracted file is missing large blocks, re-extract.
-- **Opinion count sanity check.** Note the state bar's published opinion count (e.g., Nevada 1–61). Your index table rows should match the number of opinion sections in `opinions-full.md`.
+- **Opinion count sanity check.** Note the state bar's published opinion count (e.g., Nevada 1–61). Match identifiers and revisions with the index. Account for separate summaries, archives and missing or index-only text.
 - **OCR confidence.** Spot-check OCR'd sections by looking for garbled characters ("NEV ADA", "cr oss", "1.0A" becoming "1.OA"). Flag in a note at the top of the file.
 - **Character encoding.** Preserve smart quotes, en/em dashes, and section (§) symbols. Do not normalize to ASCII — legal citations depend on §.
 

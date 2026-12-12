@@ -12,26 +12,22 @@ As of December 10, 2026: 8 complete, 41 partial, 7 stubs. Sources awaiting a han
 
 | Jurisdiction | What is missing | What is in the way |
 |---|---|---|
-| California | State Bar Act, Rules of the State Bar, Rules of Procedure of the State Bar; rules newer than the 2023 edition; topic tags for opinions 2026-210 and 2026-211 | leginfo.legislature.ca.gov refused automated retrieval; use a browser. Title 9 and the 2026 opinions were added 2026-12-09 |
-| New York | Current rules-only Part 1200 (Rule 1.16 was amended effective July 1, 2026); the April 2021 amendment to Part 1240; Judiciary Law; admission, registration and IOLA rules; all opinions | nycourts.gov works in a browser, but Chrome blocked saving more than one file; the PDFs are listed in the skill's BUILD-NOTES. NYSBA terms restrict reuse (permission letter drafted); N.Y.C. Bar and NYCLA need a terms check |
+| California | State Bar Act, Rules of the State Bar, Rules of Procedure of the State Bar; amendments after the 2023 edition, rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions) | leginfo.legislature.ca.gov refused automated retrieval; use a browser. Title 9 and the 2026 opinions were added 2026-12-09 |
+| Nevada | Updated conduct and Supreme Court rules | The [official editions](example-skills/ethics-check-nv/BUILD-NOTES.md) postdate both bundled texts. |
+| New York | Consolidated Parts 1200 and 1240, remaining Judiciary Law sections, admission, registration, IOLA and opinions | [Court amendment links](example-skills/ethics-check-ny/BUILD-NOTES.md#source-review-on-december-11-2026) identified. Verify six connector extracts and review opinion reuse terms. |
 | Arizona | Verbatim Ethical Rules and Supreme Court Rules; full text of 297 opinions; post-2016 Ethics Advisory Committee opinions | The State Bar's rules and opinions database returned server errors on 2026-12-09; retry, or use the court's publication |
 | Florida | Ethics opinion text; sanctions standards text; admission rules | The Florida Bar's site restricts redistribution; permission letter drafted |
 | Illinois | ISBA opinion text; Rules of the ARDC | ISBA and ARDC terms both prohibit copying without written consent; permission letters drafted |
 | Texas | State Bar Act (Gov't Code ch. 81) and State Bar Rules | The statutes site needs a browser; download by hand |
-| District of Columbia | Everything | D.C. Bar terms prohibit reuse without written consent (letter drafted). Court of Appeals Rules 46, 46-A, 47, 48 and 49 are individual PDFs on dccourts.gov, readable in a browser; Rule XI is hosted only by the D.C. Bar. See `example-skills/ethics-check-dc/STATUS.md` |
+| District of Columbia | Conduct rules, Rule XI and Bar ethics opinions | Court admission, practice and 17 unauthorized-practice opinions are on file. See [build notes](example-skills/ethics-check-dc/BUILD-NOTES.md) for scans and Bar reuse restrictions. |
 
 ### Build order for the stubs
 
 1. **Next:** the 7 remaining stubs (Hawaii, Maryland, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands, Northern Mariana Islands), each of which needs a person to save the official rules by hand because the official host prohibits automated access or does not publish the text (see `example-skills/DOWNLOADS-NEEDED.md`), then opinions and missing rule sets for the partial skills, many of which need a bar's permission.
-2. **Then:** Maryland, Minnesota, Missouri, Tennessee, Indiana, Wisconsin, Oregon, Connecticut, Louisiana, South Carolina, Utah.
-3. **Then:** Kentucky, Oklahoma, Alabama, Kansas, Iowa, Arkansas, Mississippi, Nebraska, New Mexico, Idaho, Hawaii, New Hampshire, Maine, Rhode Island, Delaware, Montana, West Virginia, South Dakota, North Dakota, Alaska, Vermont, Wyoming.
-4. **Territories:** Puerto Rico (Spanish-language sources), Guam, U.S. Virgin Islands, Northern Mariana Islands, American Samoa.
-
-The order roughly follows the size of each bar. It is a suggestion; build whichever jurisdiction you practice in.
 
 ### Lessons from the first builds
 
-- Court-published rules were retrievable and reproducible everywhere they were tried. Ethics opinions are where rights and access problems appear.
+- Access and reuse vary by publisher, including for court-published rules.
 - Check the publisher's terms of use and robots file before downloading anything in bulk.
 - Opinions issued by a court-appointed or statutory committee (Texas, Nevada, Washington) have been easier to bundle than opinions of voluntary bar associations (Illinois).
 - Some official sites refuse automated retrieval. Plan for hand downloads.

@@ -73,7 +73,7 @@ open(os.path.join(out, 'rpc.md'), 'w', encoding='utf-8').write(f"""# New Jersey 
 # ---------- status-note files (nothing in these categories is on file)
 refs = lambda pat: sorted(set(re.findall(pat, alltext)), key=num)
 court_rules = refs(r'\bR\. ?(1:\d+[A-Z]?(?:-\d+[A-Z]?)?)') + refs(r'\bRules? (1:\d+[A-Z]?(?:-\d+[A-Z]?)?)')
-court_rules = sorted(set(court_rules), key=num)
+court_rules = sorted(set(court_rules), key=lambda rule: (num(rule), rule))
 print('court rules named in the RPC text', court_rules)
 named = ', '.join('R. ' + c for c in court_rules)
 

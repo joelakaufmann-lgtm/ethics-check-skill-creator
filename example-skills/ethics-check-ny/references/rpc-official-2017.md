@@ -1,7 +1,7 @@
 <!-- SOURCE NOTE: Unofficial compilation of 22 NYCRR Part 1200 published by the NY Unified
 Court System, dated January 1, 2017 (rules only, no NYSBA Comments). OLDER than the
 June 2026 NYSBA text in rpc.md — use only as a cross-check of adopted rule text, and
-prefer rpc.md for currency. Machine-converted from PDF. -->
+verify amendments with the courts before relying on either file. Machine-converted from PDF. -->
 
 # New York State Unified Court System: Part 1200 Rules of Professional Conduct
 

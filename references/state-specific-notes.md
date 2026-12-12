@@ -62,7 +62,7 @@ Before generating the skill, scan this file for your target state. These are not
 - **Texas:** the consolidated TDRPC on the State Bar's site was stale (January 2022); the current text (after the October 1, 2024 renumbering) was on the Supreme Court's rules page. Always check the edition date against recent court orders. Opinions are hosted by the Texas Center for Legal Ethics, one page per opinion; some carry "Revised" in the address.
 - **Florida:** the Rules Regulating The Florida Bar are published per chapter; Chapters 3, 4 and 5 map to discipline, conduct and trust accounts. Rules 4-7.1 through 4-7.10 are vacant; advertising starts at Rule 4-7.11. The Bar's site restricts redistribution of its content, so opinions were indexed by number and link only.
 - **Illinois:** one official PDF holds all Supreme Court Rules; Article VII is admission and discipline, Article VIII is the Rules of Professional Conduct. Safekeeping is split across Rules 1.15, 1.15A, 1.15B and 1.15C. ISBA's terms prohibit reuse of its opinions, so they were indexed by identifier and link only.
-- **D.C.:** the D.C. Bar's terms prohibit including its content in another work without written consent. Not built.
+- **D.C.:** the D.C. Bar's terms prohibit including its content in another work without written consent. The partial D.C. build covers court admission and unauthorized practice materials. Conduct rules, Rule XI and Bar ethics opinions remain absent.
 
 ## Ohio (built December 2026)
 

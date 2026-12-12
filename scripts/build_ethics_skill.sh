@@ -7,14 +7,14 @@
 # the AI agent must fill in.
 #
 # Usage:
-#   ./build_ethics_skill.sh <state_abbr> <bundle_path> <output_parent_dir> \
+#   bash scripts/build_ethics_skill.sh <state_abbr> <bundle_path> <output_parent_dir> \
 #     <rpc_start> <rpc_end> \
 #     <admin_start> <admin_end> \
 #     <disc_start> <disc_end> \
 #     <opinions_start> <opinions_end>
 #
 # Example (hypothetical Utah bundle):
-#   ./build_ethics_skill.sh ut ~/Downloads/ut_ethics_bundle.md ~/Workspace \
+#   bash scripts/build_ethics_skill.sh ut ~/Downloads/ut_ethics_bundle.md ~/Workspace \
 #     93 1400  1401 3200  3201 3800  3801 19000
 #
 # The generated folder is:
@@ -55,7 +55,32 @@ OP_END="${11}"
 SKILL_DIR="$PARENT/ethics-check-$STATE"
 REF_DIR="$SKILL_DIR/references"
 
-mkdir -p "$REF_DIR"
+if [[ ! "$STATE" =~ ^[a-z]{2}$ || ! -f "$BUNDLE" || ! -r "$BUNDLE" ]]; then
+    echo "Supply a lowercase two-letter code and a readable Markdown bundle." >&2
+    exit 1
+fi
+
+# Check all four inclusive ranges before creating anything. Bundles may place
+# disciplinary procedure before the court rules, so sort ranges for overlap.
+python3 -I - "$BUNDLE" "${@:4}" <<'PYTHON'
+import sys
+from pathlib import Path
+with Path(sys.argv[1]).open('rb') as source:
+    lines = sum(1 for _ in source)
+values = sys.argv[2:]
+if any(not v.isascii() or not v.isdecimal() or v.startswith("0") for v in values):
+    sys.exit("Line numbers must be positive decimal integers without leading zeros.")
+bounds = list(map(int, values))
+last = 0
+for start, end in sorted(zip(bounds[::2], bounds[1::2])):
+    if not last < start <= end <= lines:
+        sys.exit(f"Invalid, overlapping or out-of-bounds range {start}-{end} in {lines} lines.")
+    last = end
+PYTHON
+
+mkdir -p "$PARENT"
+mkdir "$SKILL_DIR"  # Never overwrite an existing build.
+mkdir "$REF_DIR"
 
 echo "Slicing bundle into $REF_DIR/..."
 sed -n "${RPC_START},${RPC_END}p"   "$BUNDLE" > "$REF_DIR/rpc.md"
@@ -99,12 +124,7 @@ EOF
 
 echo ""
 echo "Scaffold complete:"
-find "$SKILL_DIR" -type f -printf "  %p (%s bytes)\n" | sort
+find "$SKILL_DIR" -type f -print | sort
 
-echo ""
-echo "Next steps:"
-echo "  1. Invoke Claude or Gemini with the ethics-check-skill-creator skill."
-echo "  2. Have it fill in SKILL.md from output-skill-template.md."
-echo "  3. Have it build opinions-index.md from opinions-full.md."
-echo "  4. Run the skill-creator packager:"
-echo "       python -m scripts.package_skill $SKILL_DIR <output-dir>"
+echo "Fill SKILL.md and opinions-index.md, document gaps and verify the references."
+echo "Then run python3 scripts/package_skill.py with the skill folder and output directory."

@@ -97,7 +97,7 @@ open(f'{OUT}/opinions-index.md','w').write(f"""# Florida Ethics Opinions — Ind
 
 1. There are no topic tags here, because none were taken from the Bar's site. To find opinions on a subject, use the Bar's own subject index and search at https://www.floridabar.org/ethics/etopinions/.
 2. Before citing or characterizing any opinion, open its official page and read it in full. Never describe a Florida ethics opinion from memory.
-3. Opinions are numbered `YY-N` (year, then sequence). Opinions before 1987 apply the former Code of Professional Responsibility or earlier Canons; map them to the current Chapter 4 rule before relying on them. Labels ending in "rec", "rev", "sup" or "reconsideration" are the Bar's own labels for reconsidered, revised or supplemented opinions.
+3. Opinions are numbered `YY-N` (year, then sequence). Older opinions apply the former Code of Professional Responsibility or earlier Canons rather than the current rules; check each opinion's date and map it to the current Chapter 4 rule before relying on it. Labels ending in "rec", "rev", "sup" or "reconsideration" are the Bar's own labels for reconsidered, revised or supplemented opinions.
 4. Check each opinion's page for withdrawal or modification notes.
 
 | Opinion | Year (from number) | Official page |

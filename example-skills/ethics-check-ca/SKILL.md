@@ -26,6 +26,8 @@ California is a distinctive jurisdiction for professional-responsibility purpose
 - The **State Bar Act** (Bus. & Prof. Code §§ 6068, 6106, 6125, 6211) imposes substantive ethics duties concurrent with the rules.
 - The rules were comprehensively **renumbered effective November 1, 2018**. Opinions before 2019-197 cite the former "1992" rule numbers (Rule 3-310, 5-100, 5-200, 3-600, 4-100, 2-100, 1-400, 3-700, 4-200, 4-210, etc.). Always translate former rule numbers to the current numbering via the cross-reference tables in `rpc.md` before relying on a pre-2018 opinion.
 
+**Coverage limits.** Conduct rules are from 2023. The publisher lists ten opinions from 1985-86 through 1987-95 missing from the 179 on file. See `references/opinions-index.md` for links. Rule 9.24 is also absent from the Title 9 extract. Check current official text before reliance.
+
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
@@ -46,7 +48,7 @@ Cite in this order. Do not skip up the ladder.
 8. **ABA Model Rules preamble and comments.** Interpretive only. California has not adopted the ABA Model Rules. Flag every ABA reference as extrajurisdictional background.
 9. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, or opinion that is not in the reference files and not within reliable primary knowledge, say so and propose research via the `research-assistant` skill (Lexis+). Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** Check missing or outdated material against the relevant court, legislature or issuer. If verification is unavailable, describe the gap and limit your answer to supported points. Use named research or drafting tools only where available.
 
 ## Reference Files
 
@@ -54,16 +56,16 @@ All files live under `references/` in this skill.
 
 | File | Contents | When to Load |
 |---|---|---|
-| `rpc.md` | Full text of the current (2023) California Rules of Professional Conduct, including the **cross-reference tables** between the current numbering and the "1992" (pre-2018) numbering. | Whenever a CRPC rule is implicated. Always read the full rule and all California-specific subparts and comments — do not rely on memory. For any pre-2018 opinion, consult the cross-reference table before relying on the opinion. |
+| `rpc.md` | Text of the 2023 California Rules of Professional Conduct, including the **cross-reference tables** between the current numbering and the "1992" (pre-2018) numbering. | Whenever a CRPC rule is implicated. Always read the full rule and all California-specific subparts and comments — do not rely on memory. For any pre-2018 opinion, consult the cross-reference table before relying on the opinion. |
 | `rules-of-court-title-9.md` | California Rules of Court, Title 9, verbatim from the Judicial Council (49 rules, retrieved December 9, 2026; rule 9.24 was not retrievable). | Admission, oath and roll, trust account reporting (9.8.5), State Bar Court review (9.10 to 9.19), rule 9.20 duties after discipline, MCLE, pro hac vice and other out-of-state practice (9.40 to 9.48). Read this before the two pointer files below. |
 | `admission-discipline.md` | Reference pointer to Cal. R. Ct. Title 9, State Bar Rules Title 4, and Bus. & Prof. Code provisions on admission, PHV, registered in-house counsel, trust accounts/IOLTA, CTAPP, and MCLE. **Does not contain operative rule text** (training corpus gap — see file header). | When admissions, discipline procedure, pro hac vice, in-house registration, trust-account audits, CTAPP compliance, or MCLE is implicated. Hand off to `research-assistant` if quoted rule text is required. |
 | `disciplinary-procedure.md` | Reference pointer to State Bar Court Rules of Procedure, OCTC investigative authority, and Supreme Court review process. **Does not contain operative procedural text** (training corpus gap — see file header). | When a bar complaint, OCTC investigation, State Bar Court proceeding, reinstatement, moral character, or COPRAC opinion request is implicated. Hand off to `research-assistant` if quoted procedural text is required. |
-| `opinions-index.md` | Topical index of every COPRAC Formal Opinion from 1965-3 through 2026-211, with year, topic tags, authorities interpreted, and a short issue statement. Also a topic cross-reference organized by subject. | At the start of any ethics question — skim the topical cross-reference to identify directly-on-point opinions before drafting. |
-| `opinions-full.md` | Full text of every COPRAC Formal Opinion from 1965-3 through 2026-211, indexed by section header `## CAL_YYYY-NNN`. | After identifying the relevant opinion from the index, read the full text of that opinion (and any cross-referenced opinions) before quoting or relying on it. Never rely on the index topic tag as a substitute for the holding. |
+| `opinions-index.md` | Topical index of 179 COPRAC opinions spanning 1965-3 through 2026-211, with year, topic tags, authorities interpreted, and a short issue statement. Also a topic cross-reference organized by subject. | At the start of any ethics question — skim the topical cross-reference to identify directly-on-point opinions before drafting. |
+| `opinions-full.md` | Full text of 179 indexed COPRAC opinions spanning 1965-3 through 2026-211, indexed by section header `## CAL_YYYY-NNN`. | After identifying the relevant opinion from the index, read the full text of that opinion (and any cross-referenced opinions) before quoting or relying on it. Never rely on the index topic tag as a substitute for the holding. |
 
 ## Workflow
 
-Follow this sequence for every ethics question. Use the TodoList tool to track the steps for substantive questions.
+Follow this sequence for every ethics question.
 
 ### Step 1 — Frame the issue
 

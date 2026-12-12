@@ -4,6 +4,8 @@ Usage: python3 tools/verify.py [example-skills dir]
 Exit status is non-zero if any check fails.
 """
 import os, re, sys
+from collections import Counter
+from pathlib import Path
 
 E = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'example-skills')
 EXPECTED = 56
@@ -11,6 +13,50 @@ REQUIRED_DOCS = ['LICENSE.md', 'DISCLAIMER.md', 'BUILD-NOTES.md']
 fails = []; warns = []
 
 def fail(msg): fails.append(msg)
+
+# Match opinion identifiers, including revisions and separately listed supplements.
+# These are checks on navigation, not a claim that every record contains usable text.
+HEADINGS = {
+    'az': r'Op\. (\S+)', 'ca': r'CAL_(\d{4}-\d+)', 'dc': r'Opinion (\S+)',
+    'id': r'Formal Opinion (\d+)', 'in': r'Disciplinary Commission Opinion (#\S+)',
+    'la': r'Opinion (\S+)', 'me': r'Opinion (#\d+)', 'mi': r'([A-Z]+-\d+)',
+    'mn': r'Opinion No\. (\d+)', 'ne': r'Opinion (.+)',
+    'nv': r'Document \d+: Opinion_(\d+)_(?!Summary\.pdf)',
+    'oh': r'Opinion (\S+)', 'ri': r'(General Informational Opinion No\. \d+)',
+    'tn': r'Formal Ethics Opinion (.+)', 'tx': r'Opinion (\d+(?: Revised)?)',
+    'wa': r'WSBA Advisory Op\. (\S+)',
+}
+
+def check_opinions(d, index, full):
+    code = d[-2:]
+    if code not in HEADINGS:
+        if re.search(r'^## .*\d', full, re.M):
+            warns.append(f'{d}: review opinion identifiers manually (unknown format)')
+        return
+    # Washington archives and the D.C. Bar directory follow the main list.
+    table = index.split('## Archived records')[0].split('## 2. D.C. Bar')[0]
+    rows = [line for line in table.splitlines() if line.startswith('| ')][1:]
+    indexed = []
+    for row in rows:
+        if ((code == 'oh' and '**Text not on file:' in row)
+                or (code == 'ne' and ('| Not on file:' in row or '| No file linked' in row))
+                or (code == 'dc' and '| NO:' in row)):
+            continue
+        indexed.append(row.split('|')[1].strip(' *'))
+    sections = re.findall(r'^## ' + HEADINGS[code], full, re.M)
+    if not sections or not indexed:
+        fail(f'{d}: empty or unrecognized opinion table or headings')
+    for label, numbers in [('index', indexed), ('headings', sections)]:
+        duplicates = [k for k, n in Counter(numbers).items() if n > 1]
+        if duplicates:
+            fail(f'{d}: duplicate {label} identifiers {duplicates[:10]}')
+    extra = set(sections) - set(indexed)
+    missing = set(indexed) - set(sections)
+    if extra:
+        fail(f'{d}: missing index entries {sorted(extra)[:10]}')
+    # Arizona intentionally reproduces only a selection from its larger index.
+    if missing and code != 'az':
+        fail(f'{d}: missing opinion sections {sorted(missing)[:10]}')
 
 dirs = sorted(d for d in os.listdir(E) if d.startswith('ethics-check-') and os.path.isdir(os.path.join(E, d)))
 if len(dirs) != EXPECTED: fail(f'expected {EXPECTED} jurisdiction folders, found {len(dirs)}')
@@ -49,17 +95,15 @@ for d in skills:
                 if f == 'SKILL.md' and re.search(r'<[A-Z][A-Z_\-]{2,}>', t):
                     fail(f'{fp}: unresolved <PLACEHOLDER> token')
                 if f == 'SKILL.md' and re.search(r'\bTODO\b|\bSTUB\b', t): fail(f'{fp}: TODO/STUB marker')
-    # opinions: rows in the index vs sections in the full text
+    required = ['opinions-index.md', 'opinions-full.md', 'disciplinary-procedure.md']
+    required += ['nrpc.md', 'scr.md'] if d == 'ethics-check-nv' else ['rpc.md', 'admission-discipline.md']
+    for name in required:
+        path = os.path.join(ref, name)
+        if not os.path.isfile(path) or not Path(path).read_text(encoding='utf-8').strip():
+            fail(f'{d}: missing or empty reference {name}')
     idx = os.path.join(ref, 'opinions-index.md'); full = os.path.join(ref, 'opinions-full.md')
     if os.path.exists(idx) and os.path.exists(full):
-        ft = open(full, errors='replace').read()
-        if 'NOT BUNDLED' in ft or 'NOT PROVIDED' in ft:
-            pass  # declared gap
-        else:
-            sections = len(re.findall(r'^## .*\d', ft, re.M))  # opinion headings carry a number; internal headings do not
-            rows = len(re.findall(r'^\| (?!-)', open(idx, errors='replace').read(), re.M))
-            if sections == 0: warns.append(f'{d}: opinions-full.md has no "## " sections')
-            elif rows < sections: warns.append(f'{d}: {sections} opinion sections but only {rows} index table rows')
+        check_opinions(d, Path(idx).read_text(), Path(full).read_text())
 
 print(f'{len(dirs)} folders: {len(skills)} skills, {len(stubs)} stubs')
 for w in warns: print('WARN', w)

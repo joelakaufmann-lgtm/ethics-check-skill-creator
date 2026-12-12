@@ -8,7 +8,7 @@ These are snapshots. Rules are amended and opinions are issued, withdrawn and su
 
 | Status | Meaning |
 |---|---|
-| **Complete** | Rules, disciplinary procedure and ethics opinions are bundled in full. Gaps, if any, are listed in the folder's build notes. |
+| **Complete** | All core categories have bundled material. Individual omissions, scans and edition limits still apply. See the build notes. |
 | **Partial** | Installable and useful, but at least one source category is missing or is an index with links. The skill itself says what is missing and will not answer from memory for those parts. |
 | **Stub** | A `STATUS.md` with starting points only. No `SKILL.md`; cannot be installed. |
 
@@ -35,7 +35,7 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | Alaska | [`ethics-check-ak`](ethics-check-ak/) | Partial | Conduct rules and Alaska Bar Rules on file. Ethics opinions indexed by number and link only. |
 | Arizona | [`ethics-check-az`](ethics-check-az/) | Partial | Index of Ethical Rules and of 297 opinions; little full text. |
 | Arkansas | [`ethics-check-ar`](ethics-check-ar/) | Partial | Conduct rules (incl. Dec. 2025 amendments), disciplinary procedures, admission, MCLE and related rules. No opinions. |
-| California | [`ethics-check-ca`](ethics-check-ca/) | Partial | Rules (2023 edition), COPRAC opinions through 2026-211, and Rules of Court Title 9 on file. State Bar Act, State Bar Rules and Rules of Procedure are pointers only. |
+| California | [`ethics-check-ca`](ethics-check-ca/) | Partial | Rules (2023 edition), 179 COPRAC opinions (ten missing from 1985–87) through 2026-211, and 49 Title 9 rules (except 9.24) on file. State Bar Act, State Bar Rules and Rules of Procedure are pointers only. |
 | Colorado | [`ethics-check-co`](ethics-check-co/) | Partial | 2023 official court-rules volume plus later rule-change orders (conduct, discipline), and admission rules. Reader must combine volume and orders. No opinions. |
 | Connecticut | [`ethics-check-ct`](ethics-check-ct/) | Partial | 2026 Practice Book: conduct rules with commentaries and all of Chapter 2 (admission, discipline). No opinions. |
 | Delaware | [`ethics-check-de`](ethics-check-de/) | Partial | Conduct rules with comments, disciplinary procedure, admission and related rules. State Bar Association opinions listed by number only. |
@@ -58,11 +58,11 @@ Sources still to be fetched by hand are tracked in [`DOWNLOADS-NEEDED.md`](DOWNL
 | Missouri | [`ethics-check-mo`](ethics-check-mo/) | Partial | Supreme Court Rule 4 with comments (Preamble and 64 rule numbers, 4-1.0 to 4-9.1) from the Descrybe research connector, unconfirmed and not confirmed complete. No discipline or admission rules, no opinions. |
 | Montana | [`ethics-check-mt`](ethics-check-mt/) | Partial | Conduct rules (no comments), disciplinary enforcement rules, admission rule sets. No opinions. |
 | Nebraska | [`ethics-check-ne`](ethics-check-ne/) | Complete | Conduct rules with comments, discipline, admission and related rules, and 267 advisory opinions in full text (290 indexed). |
-| Nevada | [`ethics-check-nv`](ethics-check-nv/) | Complete | Rules, Supreme Court Rules, disciplinary procedure, Formal Opinions, privilege reference. Snapshot May 3, 2026. |
+| Nevada | [`ethics-check-nv`](ethics-check-nv/) | Complete | NRPC through Jan. 12, 2024 and SCR through Aug. 5, 2024. Both editions predate the May 2026 build. Also includes procedure, formal opinions and privilege. |
 | New Hampshire | [`ethics-check-nh`](ethics-check-nh/) | Partial | Rules of Professional Conduct (rule text and court comments) and Sup. Ct. Rules 50, 50-A, read by browser 2026-12-10. Not bundled: bar Ethics Committee comments, Rules 37/37A (discipline), Rule 42 series, bar opinions. |
 | New Jersey | [`ethics-check-nj`](ethics-check-nj/) | Partial | 57 conduct rules from the Descrybe research connector, unconfirmed against the court site. No discipline or admission rules, no opinions. |
 | New Mexico | [`ethics-check-nm`](ethics-check-nm/) | Partial | Conduct rules with committee commentary, discipline and admission rule sets (annotations omitted). No opinions. |
-| New York | [`ethics-check-ny`](ethics-check-ny/) | Partial | Rules with NYSBA Comments and Part 1240 (as amended 2018) on file. No opinions, no Judiciary Law; Rule 1.16 amended July 1, 2026, to be checked. |
+| New York | [`ethics-check-ny`](ethics-check-ny/) | Partial | Rules with NYSBA Comments and Part 1240 (as amended 2018) on file. No ethics opinions. Six unconfirmed Judiciary Law sections. See build notes for the missing Rule 1.16 and § 1240.18(f) amendments. |
 | North Carolina | [`ethics-check-nc`](ethics-check-nc/) | Partial | Rules of Professional Conduct on file (67 rule pages). No opinions, discipline or admission rules. |
 | North Dakota | [`ethics-check-nd`](ethics-check-nd/) | Partial | Conduct rules, discipline rules, sanctions standards and admission rules. No opinions. |
 | Ohio | [`ethics-check-oh`](ethics-check-oh/) | Complete | Rules of Professional Conduct (Jan. 1, 2026), Gov.Bar R., and 465 Board of Professional Conduct advisory opinions with status. |
@@ -104,7 +104,7 @@ Use generic hypotheticals. Do not put client names, matter facts or privileged m
 
 ## Why some skills carry links instead of opinion text
 
-Court-adopted rules are reproduced in full. For the skills built in December 2026 (Texas, Florida, Illinois, and the attempted District of Columbia build), each publisher's terms of use were read first, and ethics opinions were reproduced only where nothing found on the publisher's site restricts it. The five skills imported from earlier builds (Nevada, California, Washington, New York, Arizona) were not re-checked against their publishers' terms in this pass. Where a bar's terms restrict copying or redistribution (Florida, Illinois, District of Columbia so far), the skill carries opinion identifiers and official links, tells the model to read the opinion at the source before citing it, and explains the gap in its build notes. If you obtain permission from the publisher, the full text can be added.
+Court-adopted rules are reproduced in full. For the skills built in December 2026 (Texas, Florida, Illinois, and the partial District of Columbia build), each publisher's terms of use were read first, and ethics opinions were reproduced only where nothing found on the publisher's site restricts it. The five skills imported from earlier builds (Nevada, California, Washington, New York, Arizona) were not re-checked against their publishers' terms in this pass. Where a bar's terms restrict copying or redistribution (Florida, Illinois, District of Columbia so far), the skill carries opinion identifiers and official links, tells the model to read the opinion at the source before citing it, and explains the gap in its build notes. If you obtain permission from the publisher, the full text can be added.
 
 ## License
 

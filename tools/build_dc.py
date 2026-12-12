@@ -5,6 +5,7 @@ Usage: python3 -I tools/build_dc.py <src dir> <out references dir>
   pdf/      the court's PDFs of D.C. App. R. 46, 46-A, 46-B, 48 and 49
   ops/      the PDFs linked from the Committee on Unauthorized Practice of Law page
   cupl_list.txt    the link labels and addresses on that page ("label || address", page order)
+  orders/M-223-05.Pdf    historical order used by this builder
   orders_list.txt  rows of the Court of Appeals Orders and Notices list that name the Rules of Professional
                    Conduct, Rule XI or the Rules Governing the Bar ("label date || address", list order)"""
 import re, sys, os, subprocess

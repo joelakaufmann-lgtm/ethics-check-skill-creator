@@ -83,8 +83,8 @@ open(f'{OUT}/opinions-index.md', 'w').write(f"""# Illinois Ethics Opinions — I
 
 1. To find opinions on a subject or rule, use ISBA's own indexes: by subject https://www.isba.org/ethics/subjects, by rule https://www.isba.org/ethics/irpc, by year https://www.isba.org/ethics/years.
 2. Before citing or characterizing any opinion, open its official page and read it in full. Never describe an ISBA opinion from memory.
-3. Identifiers are generally the two-digit year followed by a two-digit sequence (for example `2501` is the first opinion of 2025, usually cited "ISBA Op. 25-01"). Confirm the citation form on the opinion itself.
-4. Opinions issued before January 1, 2010 apply the former Illinois Rules of Professional Conduct of 1990 or the earlier Code. Map them to the current 2010 Rules, and check the opinion's page for any note that it was affirmed, modified or withdrawn.
+3. Recent identifiers are the two-digit year followed by a two-digit sequence (for example `2501` is the first opinion of 2025, cited in the form "ISBA Op. 25-01"). Older opinions carry plain three-digit numbers. Confirm the citation form on the opinion itself.
+4. The current Rules took effect January 1, 2010 (see the adoption notes in `rpc.md`). Opinions issued before then apply earlier rules or the earlier Code. Map them to the current 2010 Rules, and check the opinion's page for any note that it was affirmed, modified or withdrawn.
 
 | Identifier | Official page |
 |---|---|

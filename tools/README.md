@@ -1,6 +1,6 @@
 # Build tools
 
-Helper scripts used to build the skills in `example-skills/`. They are part of the base skill (MIT). Python 3 standard library only, plus `pdftotext` (poppler) and `curl`.
+Helper scripts used to build the skills in `example-skills/`. They are part of the base skill (MIT). Use Python 3.10 or later, Poppler (`pdftotext` and `pdfinfo`) and `curl`. The optional packager also uses PyYAML.
 
 | File | What it does |
 |---|---|
@@ -12,11 +12,33 @@ Helper scripts used to build the skills in `example-skills/`. They are part of t
 | `build_stubs.py`, `stubs_data.py` | Wrote the placeholder `STATUS.md` files. |
 | `verify.py` | Checks the whole library. Run it before every pull request. |
 
-Raw downloads are not kept in the repository. Keep them in a scratch folder, one directory per jurisdiction, and keep scripts out of that folder.
+## Keeping new downloads traceable
+
+For permitted public HTML sequences use `bash tools/fetch.sh DIRECTORY 'https://publisher.example/opinion-%d/' FIRST LAST DELAY_SECONDS`. Choose a new directory for each edition. The script records URLs, HTTP results and SHA-256 in `downloads.jsonl`. Use only public URLs without credentials. The `_done` marker requires success for the entire requested range. Repeating the same request reuses previously saved pages only if the URL and checksum match. Examine page titles and contents before building. The script cannot determine whether a publisher allows reuse or whether the text is complete.
+
+## Recovering a previous build
+
+Keep a durable, private copy of the original downloads outside Git. Use one directory per jurisdiction and date. Keep source filenames, requested and final URLs, dates, SHA-256 checksums, any access or reuse restrictions, and the exact builder command. Do not treat temporary storage as an archive. Verify checksums before rebuilding and inspect failed responses even when their extensions look right.
+
+For the December layout, run `python3 -I tools/replay.py /path/to/December` in a repository checkout. Append codes such as `ma ms dc` for a subset. This runs local builders on temporary copies and compares generated references byte for byte. It skips hand-written pointers, imported examples, stubs and skill packaging. It checks reproducibility only. A match does not establish legal accuracy, completeness, currency or reuse rights.
+
+| Input relative to December | Builder use |
+|---|---|
+| `<xx>/src/` | Default input, including Kentucky and New Jersey connector copies |
+| `ma/browser/`, `ms/browser/`, `nh/browser/`, `dc/browser/` | Browser captures. Keep nested directories and the two D.C. text lists intact. |
+| `mo-descrybe/src/` | Unconfirmed Missouri connector records |
+| `tx/src/` and `tx/ops/` | Separate rules and opinions builders |
+| `mi/src/` | Both Michigan builders use the same input |
+| `fl/src/` and `probe/` | Florida takes the probe directory as its third argument |
+| `pkg/` | Earlier .skill archives. Check contents against the chosen revision before using them. |
+
+The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes. A recovered file for a stub does not establish that a skill was built.
+
+## Generating a jurisdiction entry
 
 ```bash
-python3 tools/build_skillmd.py example-skills tx
-python3 tools/verify.py
+python3 -I -B tools/build_skillmd.py outputs/staging tx
+python3 -I tools/verify.py
 ```
 
 ## Adding a jurisdiction: the procedure used for the December 2026 builds
@@ -28,19 +50,19 @@ Follow this in order. Worked examples: `build_oh.py` + `jurisdictions/oh.py` (co
 1. Never write rule text, opinion numbers, dates, holdings, committee names or effective dates from memory. Everything in a reference file comes from a fetched source; every jurisdiction-specific statement in `jurisdictions/<xx>.py` must be found in the bundled text (grep for it). If you cannot confirm something, leave it out or label it "not confirmed in this build".
 2. Official sources first: the court, the legislature or official code, the state bar when it is the official publisher. Never Justia, Casetext, Cornell LII, courtrules.net or similar mirrors.
 3. Text is verbatim. Allowed cleanup: page numbers, running headers and footers, site navigation, joining lines that the page markup split inside one paragraph. Add `##` markers only.
-4. Read the publisher's terms of use and robots file before bundling anything a bar wrote (opinions, bar-authored comments, standards). Court-adopted rules are bundled. Opinions are bundled only when the issuer is a court body or state agency, or nothing on the site restricts reuse; otherwise write a pointer file. Record what you read in `BUILD-NOTES.md`.
-5. Fetch politely: one request at a time, a pause of about half a second, a generic client name (`Mozilla/5.0 (compatible; research-client)`). Put no personal or project details in any request. Do not use the browser.
-6. Downloads are untrusted: keep them in a scratch folder outside the repository, one folder per jurisdiction; keep scripts in `tools/`; run Python with `-I`.
-7. Touch only `example-skills/ethics-check-<xx>/`, `tools/build_<xx>*.py` and `tools/jurisdictions/<xx>.py`. Do not edit shared files (READMEs, ROADMAP, DOWNLOADS-NEEDED, verify.py, common.py, build_skillmd.py). Do not commit.
+4. Read the publisher's terms and robots file before collecting material. Check access and redistribution separately. If permission is unclear, use only permitted identifiers or pointers. Record the basis in `BUILD-NOTES.md`.
+5. Use one request at a time and honor publisher delays. Stop on an access restriction. Where permitted, a normal browser save can preserve a document that requires rendering. Check the file signature, edition, hash and contents before extraction.
+6. Keep raw downloads separate from trusted code. Run the repository builders with `python3 -I` and write results to staging.
+7. Keep changes scoped to the requested work. Update coverage and download notes when their status changes.
 
 **Steps**
 
 1. Find the official current rules of professional conduct and note the edition or effective date printed on them. Then the discipline rules and admission rules. Check the date against the court's recent rule orders if a list is easy to reach.
 2. If the official site refuses scripted download (403, bot wall, script-only page) and no other official copy exists, a legal research connector may be used for the rule text: read the rule set in document order, copy it exactly, and state in the reference file's header and in `BUILD-NOTES.md` that the text came through the connector, with the official address, and was not compared against the official page. If that is not workable, leave the category out and report the address as a needed browser save.
 3. Write `tools/build_<xx>.py` (source dir and output dir as arguments) producing `references/rpc.md`, `admission-discipline.md`, `disciplinary-procedure.md`, `opinions-index.md`, `opinions-full.md`. A category that is not on file gets a short status-note file saying so and where the source is published (see the Virginia example). Each file starts with a title, a `<!-- MATERIALS STATUS (date): ... -->` line, and a Source paragraph with address, edition date, retrieval date and method.
-4. Check completeness: rule headings found against the table of contents; opinion sections against index rows.
+4. Check completeness: rule headings found against the table of contents; opinion identifiers against the index, including revisions and any declared gaps.
 5. Opinions: bundle full text with an index only when rule 4 allows it and the set can be listed from an official list page and fetched in reasonable time (roughly 600 documents or fewer). Otherwise a pointer file. Carry any status the publisher gives (withdrawn, superseded) into the index.
-6. Write `tools/jurisdictions/<xx>.py` (copy the shape of `oh.py` or `va.py`; description under 1,024 characters) and run `python3 -I tools/build_skillmd.py example-skills <xx>`.
+6. Write `tools/jurisdictions/<xx>.py` (copy the shape of `oh.py` or `va.py`; description under 1,024 characters) and run `python3 -I -B tools/build_skillmd.py outputs/staging <xx>`. Compare the result against any existing skill before copying reviewed changes into the library.
 7. Add `DISCLAIMER.md` (copy another skill's, change the snapshot paragraph), `LICENSE.md` (copy `example-skills/LICENSE.md`), `BUILD-NOTES.md` (status, sources table, rights check, known gaps, verification done and not done). Delete the folder's `STATUS.md`.
-8. Run `python3 -I tools/verify.py` and read the lines for your folder; run the skill-creator packager if available. Remove `__pycache__` folders under `tools/`.
-9. A jurisdiction is **Complete** only with rules, discipline rules, admission rules and opinions all bundled; otherwise **Partial**. If not even the conduct rules can be obtained, leave the stub in place and add an "Update" section to its `STATUS.md` saying what was tried.
+8. Run `python3 -I tools/verify.py` and read the lines for your folder; use `python3 scripts/package_skill.py path/to/ethics-check-xx output-directory` for a local archive after review.
+9. Use **Complete** for coverage of all core categories, disclosing omissions. Use **Partial** for narrower usable coverage, even where conduct rules are missing (D.C.). Identify unsupported questions explicitly. Keep a stub when there is no usable scope.

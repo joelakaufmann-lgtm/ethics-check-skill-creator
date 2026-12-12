@@ -4,7 +4,7 @@
 
 **Source:** Appellate Division, First Judicial Department, "Rules for Attorney Disciplinary Matters (effective October 1, 2016) (as amended May 22, 2018)", https://www.nycourts.gov/courts/ad1/committees&programs/DDC/part1240.shtml, retrieved 2026-12-09 through a web browser (the site refuses automated retrieval). Page text saved without editing; `## §` markers added (24 sections).
 
-**Currency warning.** The court's page states that it reflects amendments through May 22, 2018. The courts' list of joint orders (read 2026-12-09) shows one later order for Part 1240: a Joint Order dated April 7, 2021, amending Part 1240 effective April 8, 2021. That order is **not** reflected here and the sections it changed are not identified on the list. (The 2018 order amending §§ 1240.8, 1240.12 and 1240.16 is the amendment the page already reflects.) Before relying on any section for a live matter, check the current text and the list of joint orders at https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division.
+**Currency warning.** The [April 2021 joint order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf) added § 1240.18(f) effective April 8, 2021. The 2018 text below omits that provision. Check the [court orders](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) and applicable departmental rules before relying on this edition.
 
 **Not on file:** each Department's own supplementing rules (for example 22 NYCRR Part 603 in the First Department, Part 691 in the Second, Part 806 in the Third, Part 1020 in the Fourth) and the Attorney Grievance Committees' procedures. Do not quote or characterize them from memory.
 

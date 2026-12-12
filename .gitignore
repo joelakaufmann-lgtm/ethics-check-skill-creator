@@ -1,0 +1,4 @@
+# Local build artifacts and source inventories can contain private paths.
+/outputs/
+__pycache__/
+*.pyc

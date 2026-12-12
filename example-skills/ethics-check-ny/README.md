@@ -8,8 +8,8 @@ The repository root is the skill folder: it contains `SKILL.md` plus the bundled
 
 This skill is calibrated to New York authority, including:
 
-- New York Rules of Professional Conduct, 22 NYCRR Part 1200, as amended through June 1, 2026, with the NYSBA Preamble, Scope, and Comments clearly flagged as guidance not adopted by the courts
-- An official-compilation rules-only cross-check text (January 1, 2017)
+- New York Rules of Professional Conduct, 22 NYCRR Part 1200, historical version with conflicting dates, with the NYSBA Preamble, Scope, and Comments clearly flagged as guidance not adopted by the courts
+- A court-published unofficial rules-only cross-check text (January 1, 2017)
 - 22 NYCRR Part 1215 (Written Letter of Engagement), with the NYSBA explanatory note and sample letter
 - The Standards of Civility, 22 NYCRR Part 1200, Appendix A (as amended January 24, 2020)
 - Pointers to the Joint Rules of the Appellate Divisions (Part 1240 discipline, Part 118 registration, Part 137 fee disputes, Part 1400 domestic relations), Judiciary Law counterparts, and IOLA rules
@@ -19,7 +19,9 @@ It is not an ABA Model Rules skill. ABA, Restatement, and other-state authority 
 
 ## Materials Status
 
-This skill was built from a partial source bundle, and it says so out loud. On file in full: the RPC with NYSBA Comments, the 2017 rules-only compilation, Part 1215, and the Standards of Civility. On file since December 9, 2026: 22 NYCRR Part 1240 (as amended May 22, 2018). **Not on file:** departmental disciplinary rules, admission/registration/IOLA rule text, Judiciary Law text, and all ethics opinions. Each reference file carries a `MATERIALS STATUS` header; where a source is not on file, the skill is instructed to say so and require verification against the official source rather than answer from memory.
+**Edition warning.** The NYSBA file is labeled June 1, 2026 but its internal heading says November 10, 2025. Check the [court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) before use. The bundled Rule 1.16 predates the [joint order effective July 1, 2026](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Signed%20Letter%20to%20DOS-Joint%20Order%206.1.26.pdf). For conduct on or after that date, read the amended rule and check for later orders.
+
+This skill was built from a partial source bundle, and it says so out loud. On file in full: the RPC with NYSBA Comments, the 2017 rules-only compilation, Part 1215, and the Standards of Civility. On file since December 9, 2026: 22 NYCRR Part 1240 (as amended May 22, 2018). **Not on file:** departmental disciplinary rules, admission/registration/IOLA rule text, most Judiciary Law text and all ethics opinions. Six unconfirmed connector extracts are in `references/judiciary-law.md`. Each reference file carries a `MATERIALS STATUS` header; where a source is not on file, the skill is instructed to say so and require verification against the official source rather than answer from memory.
 
 ## Third-Party Materials
 

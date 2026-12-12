@@ -40,6 +40,6 @@ The New York City Bar and NYCLA were not checked because none of their material 
 | Texas | Opinions issued by a Supreme Court-appointed statutory committee; host site has a general copyright notice and no reuse terms | Opinions bundled in full |
 | Florida | The Florida Bar: no copying or redistribution without permission, except as copyright law allows | Opinions: numbers and links only |
 | Illinois | ISBA: materials may not be reproduced, distributed, or used to create other publications or online services without written consent | Opinions: identifiers and links only |
-| District of Columbia | D.C. Bar: content may not be included in another work without prior written consent | Not built |
+| District of Columbia | D.C. Bar: content may not be included in another work without prior written consent | Court materials added December 10. Bar rules and opinions remain absent. |
 
 Draft permission requests are in [`docs/permission-requests/`](../docs/permission-requests/).

@@ -1,6 +1,6 @@
 # California State Bar Disciplinary Procedure — Reference Pointer
 
-**Update, December 9, 2026:** the full text of California Rules of Court, Title 9 is now in `rules-of-court-title-9.md`. For any Title 9 rule named below, read it there. The State Bar Act, the Rules of the State Bar and the Rules of Procedure of the State Bar are still not on file.
+**Update, December 9, 2026:** 49 rules from California Rules of Court, Title 9 (excluding rule 9.24) are in `rules-of-court-title-9.md`. For any Title 9 rule named below, read it there. The State Bar Act, the Rules of the State Bar and the Rules of Procedure of the State Bar are still not on file.
 
 **⚠️ GAP NOTICE.** The training corpus delivered to this skill did not include the full text of the California State Bar Court Rules of Procedure or the State Bar's discipline-system procedural rules. This file is a **reference pointer** to the canonical primary sources. Do **not** invent or paraphrase procedural text. If a question requires quoting operative procedural language, either ask the user to supply the rule, hand off to `research-assistant` (Lexis+), or disclose the gap.
 

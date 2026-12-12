@@ -1,8 +1,8 @@
 # Source Materials Checklist
 
-Before building an `ethics-check-<state>` skill, confirm the user can supply each of these five categories. All five should come from the jurisdiction's official publications — not law-firm write-ups, study aids, or Wikipedia.
+Inventory the four core categories below and any optional case law. Use official publications and distinguish a missing category from one that the jurisdiction publishes within another volume.
 
-## The five always-needed categories
+## Four core categories and optional case law
 
 ### 1. Rules of Professional Conduct (RPC)
 
@@ -25,7 +25,7 @@ Usually published separately from the RPC.
 - **Arizona**: Arizona Supreme Court Rule 31 et seq., Rule 41 (duties), Rule 43 (trust account), Rule 48 (admissions).
 - **Texas**: Texas Rules of Disciplinary Procedure + Texas State Bar Rules.
 - **Florida**: Rules Regulating the Florida Bar (Chapters 1–5) — RPC is Chapter 4.
-- **New York**: 22 NYCRR Parts 1200 (RPC), 1240 (discipline), 1210 (IOLA), 1500 (CLE); Judiciary Law articles.
+- **New York**: 22 NYCRR Parts 1200 (RPC), 1240 (discipline), 1500 (CLE), plus [21 NYCRR Part 7000 and Judiciary Law § 497 for IOLA](https://www.iola.org/about-iola/iola-laws).
 - Output file: `references/admission-discipline.md`
 
 ### 3. Disciplinary Rules of Procedure
@@ -69,22 +69,22 @@ If the user does not have a bundle, point them to:
 | Ethics opinions | State bar ethics committee page (look for "Ethics Opinions" or "Advisory Opinions") |
 | Case law | Lexis+, Westlaw, or the state's court opinion search |
 
-### Source used for each jurisdiction's conduct rules in `example-skills/` (December 10, 2026)
+### Conduct rule sources and verification links (December 11, 2026)
 
-The address is the one stated in the header of each skill's bundled rules file. It is where the text was taken from (or, for Kentucky, Missouri, New Jersey and Tennessee, the official address of text that was read through the Descrybe research connector and is unconfirmed). Sources for discipline rules, admission rules and opinions are in each skill's `BUILD-NOTES.md`. Check the address still works and read the site's robots file and terms before using it.
+These locations include historical downloads and leads for verification. For Kentucky, Missouri, New Jersey and Tennessee the text came through Descrybe and remains unconfirmed. Sources for discipline rules, admission rules and opinions are in each skill's `BUILD-NOTES.md`. Check the address still works and read the site's robots file and terms before using it.
 
 | Jurisdiction | Status | Conduct-rules source |
 |---|---|---|
 | Alabama | Partial | https://judicial.alabama.gov/library/RulesBarConduct |
 | Alaska | Partial | https://courts.alaska.gov/rules/index.htm |
 | American Samoa | Partial | https://asbar.org/court-rule/high-court-rules/ |
-| Arizona | Partial | https://tools.azbar.org/RulesofProfessionalConduct/ViewRule.aspx?id= |
+| Arizona | Partial | Incomplete State Bar extract. See Arizona build notes and terms audit before reuse. |
 | Arkansas | Partial | https://opinions.arcourts.gov/ark/cr/en/nav_date.do |
-| California | Partial | See `example-skills/ethics-check-ca/BUILD-NOTES.md` |
+| California | Partial | [State Bar rules and PDF downloads](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct) • bundled edition 2023 |
 | Colorado | Partial | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2023-court-rules.pdf |
 | Connecticut | Partial | https://www.jud.ct.gov/Publications/PracticeBook/PB.pdf |
 | Delaware | Partial | https://courts.delaware.gov/forms/download.aspx?id=160568 |
-| District of Columbia | Partial | https://www.dcbar.org/terms-conditions |
+| District of Columbia | Partial | Conduct rules absent. Check [D.C. Bar terms](https://www.dcbar.org/terms-conditions) before reuse. |
 | Florida | Partial | https://www-media.floridabar.org/uploads/2026/11/2027_04-OCT-Chapter-4-RRTFB.pdf |
 | Georgia | Partial | https://www.gabar.org/handbook/ |
 | Guam | Partial | https://guamcourts.gov/sites/default/files/Guam_Rules_of_Professional_Conduct.pdf |
@@ -105,11 +105,11 @@ The address is the one stated in the header of each skill's bundled rules file. 
 | Missouri | Partial | https://www.courts.mo.gov/page.jsp?id=46 |
 | Montana | Partial | https://courts.mt.gov/external/rules/mtr_prof_cond.pdf |
 | Nebraska | Complete | https://nebraskajudicial.gov/supreme-court-rules/chapter-3-attorneys-and-practice-law/article-5-nebraska-rules-professional-conduct |
-| Nevada | Complete | See `example-skills/ethics-check-nv/BUILD-NOTES.md` |
+| Nevada | Complete | [Legislature, NRPC](https://www.leg.state.nv.us/courtrules/rpc.html) • [SCR](https://www.leg.state.nv.us/courtrules/scr.html) • both newer than the bundled copies |
 | New Hampshire | Partial | https://www.courts.nh.gov/new-hampshire-rules-professional-conduct |
 | New Jersey | Partial | https://www.njcourts.gov/attorneys/rules-of-court |
 | New Mexico | Partial | https://nmonesource.com/nmos/nmra/en/item/5699/index.do |
-| New York | Partial | See `example-skills/ethics-check-ny/BUILD-NOTES.md` |
+| New York | Partial | [Court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) • check Rule 1.16 and the dates in the NYSBA compilation |
 | North Carolina | Partial | https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/ |
 | North Dakota | Partial | https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct |
 | Northern Mariana Islands | Stub | Not built; see `example-skills/DOWNLOADS-NEEDED.md` |
@@ -134,11 +134,6 @@ The address is the one stated in the header of each skill's bundled rules file. 
 
 Do not instruct the user to use secondary sources (treatises, CLE outlines, Wikipedia) as source text. Those can inform the topical index, but the rule and opinion text must come from the official publication.
 
-## Pre-run confirmation
+## Before extracting
 
-Before extraction, confirm with the user:
-
-1. Which of the five categories is present?
-2. For any missing category, proceed with a gap or pause?
-3. Are there state-specific supplemental materials (e.g., California's State Bar Act; New York's Judiciary Law §§ 474, 478, 484; Texas's Government Code Chapter 81) that should be included?
-4. Have any rules been recently amended? Use the most current version.
+Check what is already available, identify missing categories and applicable supplements, and confirm the edition against the publisher and recent orders. If editions disagree, document the discrepancy and avoid a current-law claim until it is resolved.

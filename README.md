@@ -1,6 +1,6 @@
 # ethics-check-skill-creator
 
-A meta-skill that scaffolds state-specific legal-ethics analyst skills (`ethics-check-<state>`) from primary-source materials supplied by the user. Each generated skill mirrors the architecture of `ethics-check-nv` and is grounded in its target state's own rules, supreme-court / bar rules, disciplinary procedure rules, and formal ethics opinions — not the ABA Model Rules.
+A meta-skill that scaffolds state-specific legal-ethics analyst skills (`ethics-check-<state>`) from supplied or recovered materials and official publications. Each generated skill mirrors the architecture of `ethics-check-nv` and is grounded in its target state's own rules, supreme-court / bar rules, disciplinary procedure rules, and formal ethics opinions — not the ABA Model Rules.
 
 This tool produces a skill folder that is natively compatible with **Gemini Antigravity** and can also be packaged as a **Claude Code** skill.
 
@@ -87,6 +87,18 @@ The strongly recommended deployment model is to run this meta-skill **locally**,
 
 Local execution keeps prompt assembly, source-material extraction, and intermediate files on the user's machine. The same recommendation applies to any skill produced by this meta-skill.
 
+### Recover and verify a previous build
+
+Start with the [source checklist](references/source-materials-checklist.md), [coverage table](example-skills/README.md), and the jurisdiction’s build notes. Check [remaining gaps](example-skills/DOWNLOADS-NEEDED.md) before downloading anything. The [offline rebuild guide](tools/README.md#recovering-a-previous-build) lists the December archive layout. Keep raw downloads outside Git.
+
+```bash
+python3 -I tools/verify.py
+python3 -I tools/replay.py /path/to/December ms ma dc
+python3 scripts/package_skill.py . outputs
+```
+
+The last command uses Python 3.10 or later and PyYAML and creates a creator-only archive. It excludes example skills, their third-party text and local outputs. Run it in a fresh output folder to preserve earlier builds. Check the intended files and rights before sharing any package.
+
 ### Installing for Gemini vs. Claude
 
 **For Gemini Antigravity:**
@@ -95,8 +107,7 @@ The generated `ethics-check-<xx>` directory is already perfectly formatted for G
 - **Global**: `~/.gemini/config/skills/ethics-check-<xx>/`
 
 **For Claude Code:**
-Copy the generated folder into `~/.claude/skills/ethics-check-<xx>/` (or a project's `.claude/skills/`). To produce a single installable `.skill` file instead, use the packager that ships with Anthropic's `skill-creator` skill, run from that skill's directory. It is not part of this repository:
-`python -m scripts.package_skill path/to/ethics-check-<xx> output-directory`
+Copy the generated folder into `~/.claude/skills/ethics-check-<xx>/` (or a project's `.claude/skills/`). To produce a single installable `.skill` file instead, run the included packager from the repository root with `python3 scripts/package_skill.py path/to/ethics-check-xx output-directory`.
 
 ### Do Not Enter Personal, Client, or Privileged Information
 
@@ -123,7 +134,7 @@ When supplying source materials to the meta-skill, the user is responsible for:
 
 1. **Officiality.** Using the state supreme court's or state bar's official publication of the rules and opinions, not law-firm summaries, treatise excerpts, or third-party reproductions.
 2. **Currency.** Confirming the materials reflect the latest amendments and any recent renumbering (e.g., California's 2018 RPC overhaul) and that superseded opinions are marked.
-3. **Completeness.** Confirming that all five reference categories listed in `references/source-materials-checklist.md` are present (or that any missing category is consciously flagged in the generated skill).
+3. **Completeness.** Checking the four core categories in `references/source-materials-checklist.md` and flagging missing material. Case law is optional.
 4. **Redistribution rights.** Confirming that the materials may be redistributed under the license attached to the generated skill. State rules and opinions sometimes carry copyright, terms of use, or attribution requirements that survive bundling. In building the example skills, court-adopted rules were reproducible everywhere, but several bar associations' terms restricted reuse of their ethics opinions; those skills carry opinion identifiers and links instead of text.
 
 The meta-skill flags OCR uncertainty and missing categories where it can detect them, but final responsibility for the integrity of the inputs sits with the user.
@@ -132,7 +143,7 @@ The meta-skill flags OCR uncertainty and missing categories where it can detect 
 
 ## Scope and Limitations
 
-The meta-skill's templates and extraction guidance are current as of **May 3, 2026**; the example-skills library, roadmap, and state-specific notes were last updated **December 9, 2026**. Each example skill carries its own snapshot date in its `BUILD-NOTES.md`. Bug-fixes, template improvements, and new state-specific notes will follow as needed. The meta-skill itself cannot tell you whether your target state's rules or opinions have changed — that is the user's responsibility.
+The creator and selected source notes were reviewed December 11, 2026. Check the edition in each reference file and any later amendment orders. Dates on packages and build notes alone do not establish currency.
 
 The meta-skill is calibrated to U.S. state-bar regimes. It does not yet scaffold ethics skills for federal administrative tribunals (e.g., USPTO, SEC, immigration courts), jurisdictions outside the United States, or non-bar regulatory regimes. Those are on the roadmap, together with the template changes they require (split professions, regulator handbooks, tribunal decisions in place of bar opinions, naming). See [`ROADMAP.md`](ROADMAP.md). Until then, some adaptations are possible by hand-editing the output template; the user should not expect the meta-skill to handle those out of the box.
 

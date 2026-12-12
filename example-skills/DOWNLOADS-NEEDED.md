@@ -1,26 +1,31 @@
 # Running list: sources that need a hand download (or another route)
 
-Updated 2026-12-09. Each item is an official source that could not be fetched automatically. Save the file, note where it is, and the build for that jurisdiction can be re-run. "Route" says what was tried.
+Reviewed December 11, 2026. Items below include missing files, edition checks and permission requests. Check the jurisdiction’s build notes and any [saved files](../tools/README.md#recovering-a-previous-build) before requesting a new download. A hand save does not resolve reuse restrictions.
+
+**Located in the source review**
+
+- New York’s [Rule 1.16 order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Signed%20Letter%20to%20DOS-Joint%20Order%206.1.26.pdf) and [Part 1240 order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf) were checked online. The historical files still need an updated compilation. The recovered Third Department filename corresponds to a 2025 NYSBA edition with comments.
+- California’s [conduct rule downloads](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct) and [State Bar rules directory](https://www.calbar.ca.gov/sites/default/files/2025-09/Rules-of-the-State-Bar-Table-of-Contents.pdf) identify the publications to check.
+- Nevada’s [NRPC](https://www.leg.state.nv.us/courtrules/rpc.html) and [SCR](https://www.leg.state.nv.us/courtrules/scr.html) have newer editions than the bundled 2024 texts. A December copy of the newer NRPC was located. Verify both compilations and subsequent orders before replacing the older references.
 
 An alternative for statutes and court rules is a legal research connector (Descrybe was suggested). After a fresh sign-in it returned New York Judiciary Law sections with their official addresses; six short ones are now in the New York skill as a labelled working copy. It returns text in passages, so long documents (whole rule sets, Part 1200) are better saved by hand. Text taken that way must still be checked against the official source and labelled with where it came from.
 
 | Jurisdiction | What | Official address | Why it is on the list |
 |---|---|---|---|
-| New York | Rules-only Part 1200 (current; needed for the July 1, 2026 Rule 1.16 amendment) | https://www.nycourts.gov/ad3/agc/rules/22NYCRR-Part-1200.pdf | Site refuses scripted download; Chrome blocked saving |
-| New York | Joint Order amending Part 1240 (April 2021) | https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf | Same |
-| New York | Part 1240, Fourth Department copy (cross-check) | https://www.nycourts.gov/courts/ad4/clerk/attymttrs/Part-1240-Rules-for-Attorney-Disciplinary-Matters.pdf | Same |
+| New York | Consolidated rules-only Part 1200 | https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division | Reconcile all recent amendments. The recovered 2017 rules-only PDF predates them. |
+| New York | Part 1240, Fourth Department copy (cross-check) | https://www.nycourts.gov/courts/ad4/clerk/attymttrs/Part-1240-Rules-for-Attorney-Disciplinary-Matters.pdf | Prior browser save failed |
 | New York | Judiciary Law §§ 90, 468-a, 478, 484, 497 (and a check of §§ 476, 485-a, 486, 487, 488, 492, now on file from Descrybe) | https://www.nysenate.gov/legislation/laws/JUD | Site refused scripted download |
-| New York | 22 NYCRR Parts 118 (registration), 137 (fee disputes), 520 (admission); 21 NYCRR Part 7000 (IOLA) | https://www.nycourts.gov/rules/ | Same as Part 1200 |
+| New York | 22 NYCRR Parts 118 (registration), 137 (fee disputes), 520 (admission); 21 NYCRR Part 7000 (IOLA) | https://www.nycourts.gov/rules/ | Prior scripted request failed |
 | District of Columbia | Rules of Professional Conduct; Rule XI | https://www.dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct | Published only on the D.C. Bar site (terms restrict reuse); the court posts only amendment orders. Needs the Bar's permission |
 | Texas | State Bar Act, Gov't Code ch. 81 | https://statutes.capitol.texas.gov/ | Site needs a browser |
 | Texas | State Bar Rules | https://www.texasbar.com/ (rules page) | Link not retrievable by script |
+| California | Ten opinions from 1985-86 through 1987-95 | [Publisher links](ethics-check-ca/BUILD-NOTES.md#missing-california-opinions) | Missing from the original collection. Legacy host disallows automated retrieval. |
 | California | State Bar Act, Bus. & Prof. Code § 6000 et seq. | https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=BPC&division=3.&chapter=4. | Site refused scripted download (403) |
-| California | Rules of the State Bar (Titles 2-5) and Rules of Procedure of the State Bar | https://www.calbar.ca.gov/ (rules pages) | Not yet located |
+| California | Rules of the State Bar (Titles 2-5) and Rules of Procedure of the State Bar | https://www.calbar.ca.gov/sites/default/files/2025-09/Rules-of-the-State-Bar-Table-of-Contents.pdf | Directory identified. Obtain the operative titles |
 | California | Rules of Court, rule 9.24 | https://courts.ca.gov/cms/rules/index/nine/rule9_24 | Page returned "Access Denied" |
 | Arizona | Rule 42 (Ethical Rules) and Supreme Court Rules 31-80 | https://www.azcourts.gov/rules | State Bar database returned server errors; court copy not yet located |
 | Ohio | Advisory Opinions 1987-02 and 2017-08 | https://www.ohioadvop.org/ | The Board's links are dead |
 | Michigan | Ethics Opinions RI-391 to RI-394 | https://www.michbar.org/opinions/ethics/search | Not on the State Bar's rule-by-rule list |
-| New Jersey | Rules of Professional Conduct; Rules 1:20, 1:21, 1:27, 1:28 | https://www.njcourts.gov/attorneys/rules-of-court | Site refused scripted download (403) |
 | Pennsylvania | Ethics opinions (issuing bodies and terms not yet confirmed) | https://www.pabar.org/ ; https://philadelphiabar.org/ | Not attempted; voluntary bar associations, terms to be read first |
 | Pennsylvania | Disciplinary Board Rules and Procedures, 204 Pa. Code chs. 85-93 | https://www.pacodeandbulletin.gov/ (Title 204) | Reachable by script; not yet fetched |
 | Virginia | Legal Ethics Opinions (numbered PDFs, to at least 1871) | https://www.vsb.org/common/Uploaded%20files/LEOs/<number>.pdf | Reachable by script; large set, not yet fetched; no list page found without a browser |
@@ -32,7 +37,7 @@ An alternative for statutes and court rules is a legal research connector (Descr
 | Oklahoma | Title 5, ch. 1, App. 3-A (Rules of Professional Conduct), App. 1-A (discipline; title to confirm), admission rules appendix | https://www.oscn.net/applications/oscn/Index.asp?ftdb=STOKST05&level=1 | The site's robots file disallows all automated access, so no scripted download was made; Descrybe does not hold the conduct rules. Browser save needed |
 | Alabama | Order amending admission Rules III and IV, effective January 1, 2027 | https://judicial.alabama.gov/rules/index | Optional; not yet in the published rule text |
 | Alabama | Text of 141 State Bar formal opinions (indexed, not bundled) | https://www.alabar.org/ | "All Rights Reserved", no reuse terms found; needs permission |
-| New Jersey | Rules of Professional Conduct; Part 1 rules on discipline, admission and committees (1:20, 1:21, 1:27, 1:28; numbers unverified) | https://www.njcourts.gov/attorneys/rules-of-court | 403 bot wall. Conduct rules being taken from Descrybe as an unconfirmed copy; a browser save is needed to confirm them |
+| New Jersey | Rules of Professional Conduct; Part 1 rules on discipline, admission and committees (1:20, 1:21, 1:27, 1:28; numbers unverified) | https://www.njcourts.gov/attorneys/rules-of-court | 403 bot wall. Conduct rules saved from Descrybe as an unconfirmed copy; a browser save is needed to confirm them |
 | Massachusetts | Rules of the Board of Bar Overseers | https://www.massbbo.org/s/rules | Script-only page; needs a browser |
 | Georgia | Rules Governing Admission to the Practice of Law | https://www.gabaradmissions.org/ | Rules not located by script |
 | Georgia | Formal Advisory Opinions text (90 listed by number) | https://www.gabar.org/handbook/ | State Bar terms bar downloading and derivative use; needs permission |
@@ -76,10 +81,10 @@ An alternative for statutes and court rules is a legal research connector (Descr
 | Guam | Rule re Mandatory Continuing Legal Education | https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf | Scanned 2011 order with a faulty text layer; needs hand transcription |
 | American Samoa | Confirmation that the High Court Rules on file are current | Clerk of the High Court (no court site found) | The only copy found is on the Bar Association's site, last modified 2020 |
 | Puerto Rico | Resolución ER-2025-02 (text layer) and any later amendments | https://poderjudicial.pr/ | The resolution PDF is a scan; its effective-date paragraph was typed by hand from the page image |
-| Hawaii | PDFs "Exhibit A: Hawaiʻi Rules of Professional Conduct", "Rules of the Supreme Court", "Exhibit A-2: Rules of the Disciplinary Board" | https://www.courts.state.hi.us/legal_references/rules/rulesOfCourt | The site's terms of use forbid access by script. Copies fetched before the terms were read are held outside the library and not used. After a browser save, run `tools/build_hi.py`. Descrybe refused eight attempts with its rate limit, so whether it holds these rules is unknown |
+| Hawaii | PDFs "Exhibit A: Hawaiʻi Rules of Professional Conduct", "Rules of the Supreme Court", "Exhibit A-2: Rules of the Disciplinary Board" | https://www.courts.state.hi.us/legal_references/rules/rulesOfCourt | The site's terms of use forbid access by script. Copies fetched before the terms were read are held outside the library and not used. After a browser save, run `tools/build_hi.py`. December 10 connector searches did not locate the conduct rules |
 | Hawaii | Seven image-only Disciplinary Board formal opinions (Nos. 31, 32, 36, 40, 44, 47, 48) | https://dbhawaii.org/legal-ethics-advice-for-hawaii-lawyers/ | No text layer; twelve others have text and are ready to bundle once the skill exists |
 | New Hampshire | Supreme Court Rules 37, 37A (discipline) and 42, 42A-42E (admission), about 260,000 characters | https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire | Robots file allows access; too long to copy through the browser tool. Save the pages by hand |
-| Vermont | Rules of Professional Conduct; A.O. 9 (discipline); Rules of Admission | LexisNexis link on https://www.vtcourts.gov/attorneys/rules | The Judiciary publishes its rules only on LexisNexis; nothing scripted from there. Ten Descrybe attempts were all refused by its rate limit, so whether it holds the rules is unknown. Browser save needed, or retry Descrybe |
+| Vermont | Rules of Professional Conduct; A.O. 9 (discipline); Rules of Admission | LexisNexis link on https://www.vtcourts.gov/attorneys/rules | The Judiciary publishes its rules only on LexisNexis; nothing scripted from there. The connector reported unsupported coverage on December 10. See the Vermont status note |
 | North Dakota | State Bar Association ethics opinion lists | https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions | Interactive page, "All rights reserved"; a save would allow an index only |
 | Wyoming | Current Rules Governing the Wyoming State Bar (Rule 10 as amended effective January 26, 2026) | https://www.wyocourts.gov/court-rules/rules-governing-the-wyoming-state-bar-and-the-authorized-practice-of-law/ | The linked PDF is named "Nov-2021" and appears outdated |
 | Alaska | Alaska Bar Association ethics opinion text (144 indexed) | https://alaskabar.org/ | "All Rights Reserved"; needs permission |

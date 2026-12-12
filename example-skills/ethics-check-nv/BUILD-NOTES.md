@@ -11,7 +11,8 @@
 | `references/privilege.md` | Nevada attorney-client privilege and work product |
 | `references/resources.md` | Further resources |
 
-- Authority snapshot current as of **May 3, 2026** (per the skill's own README and DISCLAIMER).
+- **Edition warning.** The May 3, 2026 build includes NRPC amendments through January 12, 2024 and SCR amendments through August 5, 2024. Both are historical. For current matters check the [Nevada Rules of Professional Conduct](https://www.leg.state.nv.us/courtrules/rpc.html) and [Supreme Court Rules](https://www.leg.state.nv.us/courtrules/scr.html) and subsequent court orders before quoting or applying either compilation. The official pages checked December 11, 2026 show amendments through October 31, 2025 and January 20, 2026 respectively. No line-by-line update was performed.
+- Reconciled the 61 numbered opinion identifiers against the full-text headings. Separate summaries of 51 and 52 and a pre-1986 compilation account for the three additional document headings.
 - File names differ from the meta-skill's defaults (`nrpc.md` and `scr.md` rather than `rpc.md` and `admission-discipline.md`); the skill's `SKILL.md` refers to them by these names.
 - Imported into this library on 2026-12-09 from the standalone `ethics-check-nv` repository without changes to the skill content.
 

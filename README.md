@@ -6,6 +6,14 @@ Build, review and package lawyer ethics skills grounded in the applicable legal 
 
 ## Start Here
 
+**[Browse the interactive ethics wiki](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/)** · [Search by jurisdiction](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Open questions](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/review/index.md)
+
+Open the [lawyer ethics wiki](wiki/index.md) to [find a jurisdiction](wiki/jurisdictions/index.md), [compare research questions](wiki/topics/index.md) or [review gaps and conflicting records](wiki/review/index.md). Each entry links to the original project files. Open the repository root as an Obsidian vault to keep those links within the vault.
+
+For a searchable offline reader, run `python3 tools/ethics_wiki.py refresh` from this checkout with PyYAML and Pandoc installed. Open `outputs/ethics-wiki.html` in your browser. Run `python3 tools/ethics_wiki.py check` to validate the Markdown navigation, source hashes and coverage without Pandoc. See [wiki maintenance](wiki/AGENTS.md) for the update workflow.
+
+The [Pages workflow](.github/workflows/ethics-wiki.yml) builds the reader on pushes to `main`. Only `outputs/pages/index.html` goes to Pages. Source links open the matching revision on GitHub. Keep private downloads and working files outside the public checkout.
+
 Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 91 installable skills and 5 U.S. stubs.
 
 ### International source guides

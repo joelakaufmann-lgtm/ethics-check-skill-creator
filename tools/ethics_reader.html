@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Lawyer ethics wiki</title>
+<meta name="description" content="Search lawyer ethics skills by jurisdiction, professional role and research topic. Compare sources and check gaps in coverage.">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1b3536;--link:#11665f;--quiet:#526765;--line:#d8dfd9;--tint:#e0efea;--paper:#fffefb;--nav:#f3f6f3;--serif:Georgia,'Times New Roman',serif;--top:66px}
+body{color:var(--ink);background:var(--paper);margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#94b9b2}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:3px solid #cc8430;outline-offset:2px}
+input,select,button{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+header,nav,.brand,.stats,.row,.eyebrow{display:flex;align-items:center}
+header{background:#153f3e;color:#fff;height:var(--top);padding:0 clamp(20px,3vw,54px);position:sticky;z-index:2;top:0;justify-content:space-between;gap:20px}
+header a{color:inherit;text-decoration:none}
+.brand{gap:12px;font:22px var(--serif);letter-spacing:-.5px;white-space:nowrap}
+nav{gap:clamp(14px,2.4vw,36px);font-size:14px;color:#ddedeb}
+nav a:hover,nav a[aria-current]{color:white;text-decoration:underline;text-underline-offset:7px}
+#toggle{display:none}
+.layout{display:grid;grid-template-columns:clamp(292px,25vw,368px) minmax(0,1fr);max-width:1740px;margin:auto}
+aside{display:flex;flex-direction:column;position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100dvh - var(--top));background:var(--nav);border-inline:1px solid var(--line);font-size:14px}
+.controls{padding:26px 20px 12px;border-bottom:1px solid var(--line)}
+.find{display:flex;align-items:center;gap:8px;padding:0 10px}
+.find,select{background:white;border:1px solid #bac9c3;border-radius:7px}
+.find:focus-within{outline:2px solid var(--link)}
+input{border:0;display:block;min-width:0;flex:1;padding:9px 0;background:none;outline:none!important}
+kbd{border:1px solid var(--line);padding:0 5px;border-radius:4px;font-size:13px;color:var(--quiet)}
+select{width:100%;height:40px;padding:0 8px;margin-top:10px}
+.stats{font-size:13px;justify-content:space-between;color:var(--quiet);margin-top:15px}
+#reset{color:var(--link);font-weight:600}
+#reset:disabled{opacity:.5;cursor:default}
+#results{padding:6px 10px 30px;overflow-y:auto;overscroll-behavior:contain}
+.row{justify-content:space-between;gap:10px;font-size:14px;color:var(--ink);text-decoration:none;padding:10px 11px;border-radius:6px;line-height:1.32;min-height:42px}
+.row:hover{background:#e7eeea}
+.row[aria-current]{background:#d0e7df;font-weight:600;color:#104942}
+.row small{font-size:11px;white-space:nowrap;color:#516965}
+.row small[data-label=Stub]{color:#924723}
+.row em{display:block;font-size:12px;font-style:normal;color:var(--quiet);font-weight:400;margin-top:4px}
+#results p{padding:0 12px;line-height:1.5}
+main{padding:42px clamp(30px,5vw,90px) 90px;max-width:1110px;margin:0 auto;width:100%;overflow-wrap:anywhere;min-width:0}
+.eyebrow{gap:10px;font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--quiet)}
+.eyebrow:before{content:"";width:28px;height:2px;background:#b08c52}
+h1,h2,h3{font:normal 30px/1.13 var(--serif);text-wrap:balance}
+h1{font-size:clamp(38px,4vw,60px);letter-spacing:-.04em;margin:14px 0 18px}
+h2{font-size:clamp(25px,2.4vw,32px);letter-spacing:-.025em;margin:36px 0 15px}
+h3{font-size:22px}
+p{margin:14px 0}
+strong{font-weight:640}
+ul,ol{padding-left:1.3em}
+li{padding:4px 0}
+blockquote{margin:24px 0;background:#faf2df;border-left:3px solid #b17e34;padding:14px 20px;color:#514225;font-size:15px}
+blockquote p{margin:0}
+code{font:90% ui-monospace,monospace;color:#424c47;background:#ecf1ed;padding:.1em .3em;border-radius:3px}
+.table{overflow:auto;margin:21px 0}
+table{border-spacing:0;width:100%;text-align:left;font-size:15px;line-height:1.55}
+th{font-size:12px;font-weight:650;letter-spacing:.4px;background:var(--nav);white-space:nowrap}
+th,td{padding:13px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
+td:first-child{min-width:134px;font-weight:540}
+td:first-child a{font-weight:620}
+#page>p:first-of-type{font-size:14px;color:var(--quiet)}
+#page.home>p:first-of-type{font:21px/1.5 var(--serif);max-width:39em;color:var(--ink)}
+#page.home>p:nth-of-type(2){font-size:14px}
+#page.home>ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:30px;margin:0}
+#page.home>ul>li{border-top:1px solid var(--line);font-size:14px;color:var(--quiet);padding:15px 2px;line-height:1.5}
+#page.home>ul>li>a{font-size:16px;font-weight:600}
+#page.home>ul:first-of-type>li>a{display:block;margin-bottom:4px;text-decoration:none;line-height:1.4}
+#page.home>ul:first-of-type>li>a:after{content:' ↗';font-weight:400}
+#page.home>ul:first-of-type>li:hover a{text-decoration:underline}
+footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:var(--quiet);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(min-width:1001px){#page.home>p:nth-of-type(2){display:none}}
+@media(max-width:1000px){#page.home>ul{grid-template-columns:1fr}nav{gap:15px}nav a:last-child{display:none}}
+@media(max-width:800px){
+ :root{--top:58px}
+ .layout{display:block}
+ .brand{font-size:20px}
+ nav,aside{display:none}
+ #toggle{display:block;font-size:14px;padding:7px 12px;border-radius:6px;border:1px solid #8fafaa}
+ body.browse aside{display:flex;position:fixed;inset:var(--top) 0 0;z-index:1}
+ body.browse{overflow:hidden}
+ body.browse main{visibility:hidden}
+ .controls{padding-top:16px}
+ #results{padding-bottom:50px}
+ input,select{font-size:16px}
+ kbd{display:none}
+ main{padding:30px 21px 55px}
+ #page.home>p:first-of-type{font-size:19px}
+ #page.home>ul:first-of-type>li{padding-block:12px}
+ blockquote{padding:13px 15px}
+ td,th{min-width:145px;padding:10px}
+ td{max-width:72vw}
+}
+@media print{aside,header,footer{display:none}main,.layout{display:block;padding:0}table{font-size:11px}.table{overflow:visible}h2{break-after:avoid}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<a href="#/index.md" class="brand"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#ebd2a1" stroke-width="1.6" aria-hidden="true"><path d="M2 6q6-2 13 2 7-4 13-2v18q-6-2-13 2-7-4-13-2zM15 8v18M5 10q3-1 7 1m-7 4q3-1 7 1m6-5q4-2 7-1m-7 6q4-2 7-1"/></svg>Ethics library</a>
+<nav aria-label="Sections"><a href="#/jurisdictions/index.md">Jurisdictions</a><a href="#/topics/index.md">Research topics</a><a href="#/review/index.md">Open questions</a><a href="#/sources/index.md">Sources</a><a href="#/log.md">History</a></nav>
+<button id="toggle" aria-expanded="false" aria-controls="browse">Search &amp; browse</button>
+</header>
+<div class="layout">
+<aside id="browse" aria-label="Find a note">
+<div class="controls">
+<label class="find"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.5 12.5 6 6"/></svg><input type="search" id="query" aria-label="Search all notes" placeholder="Search places, codes, topics" autocomplete="off"><kbd>/</kbd></label>
+<select id="scope" aria-label="Filter notes">
+<option value="">All notes</option><option value="Topic">Research topics</option><option value="US">U.S. jurisdictions</option><option>Complete</option><option>Partial</option><option>Stub</option><option value="Source guide">International guides</option><option value="Texts">Some opinion text</option><option value="Index only">Opinions indexed only</option><option value="No texts">No opinion texts</option>
+</select>
+<div class="stats"><span id="count" aria-live="polite"></span><button id="reset">Clear filters</button></div>
+</div>
+<div id="results"></div>
+</aside>
+<main><div id="context" class="eyebrow"></div><article id="page"></article>
+<footer><span>Research aid · Check the original authority and effective date.</span><a id="markdown" target="_blank" rel="noopener">Open Markdown ↗</a></footer>
+</main>
+</div>
+<script>
+const sourceRoot=/*SOURCE_ROOT*/;
+const pages=/*WIKI_DATA*/;
+const byId=id=>document.getElementById(id);
+const [query,scope,results,toggle,reset,page]=['query','scope','results','toggle','reset','page'].map(byId);
+const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036fʻ’']/g,'').toLowerCase();
+const textFromHTML=html=>new DOMParser().parseFromString(html,'text/html').body.textContent;
+const notes=Object.entries(pages).filter(([,n])=>n.note).map(([id,n])=>{
+ const body=textFromHTML(n.html).replace(/\s+/g,' ');
+ return {...n,id,body,titleKey:normal(n.title),index:normal([n.title,n.code,n.category,n.summary,body].join(' '))};
+}).sort((a,b)=>a.title.localeCompare(b.title));
+let current='';
+function drawer(show){
+ document.body.classList.toggle('browse',show);
+ toggle.setAttribute('aria-expanded',String(show));
+ toggle.textContent=show?'Close':'Search & browse';
+ if(show)query.focus();
+}
+function search(){
+ const key=normal(query.value.trim()),words=key.split(/\s+/),f=scope.value;
+ const rank=n=>n.code===key||n.titleKey===key?0:n.titleKey.startsWith(key)?1:n.titleKey.includes(key)?2:3;
+ const list=notes.filter(n=>(!f||n.category===f||n.opinions===f||(f==='US'&&n.code.length===2))&&words.every(w=>n.index.includes(w)));
+ if(key)list.sort((a,b)=>rank(a)-rank(b));
+ byId('count').textContent=list.length===notes.length?notes.length+' notes':list.length+' of '+notes.length+' notes';
+ reset.disabled=!key&&!f;
+ results.replaceChildren();
+ for(const n of list){
+   const a=document.createElement('a'),title=document.createElement('span'),kind=document.createElement('small');
+   a.href='#/'+n.id;a.className='row';title.textContent=n.title;
+   if(key){
+    const preview=document.createElement('em'),pos=normal(n.body).indexOf(words[0]);
+    const start=Math.max(0,pos-32),end=pos+62;
+    preview.textContent=rank(n)<3||pos<0?n.summary:
+      (start?'…':'')+n.body.slice(start,end).trim()+(end<n.body.length?'…':'');
+    title.append(preview);
+   }
+   kind.textContent=n.category==='Source guide'?'Guide':n.category;kind.dataset.label=n.category;
+   a.append(title,kind);results.append(a);
+ }
+ if(!list.length){const p=document.createElement('p');p.textContent='No matching notes. Try a skill code or clear the filters.';results.append(p)}
+ results.scrollTop=0;select();
+}
+function select(){
+ document.querySelectorAll('nav a,.row').forEach(a=>{
+  if(a.hash==='#/'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+ });
+}
+function openPage(){
+ const id=location.hash.slice(2);
+ current=Object.hasOwn(pages,id)?id:'index.md';
+ const n=pages[current];
+ document.title=n.title+' · Ethics library';
+ byId('context').textContent=n.code?(n.code.length===2?'United States':'International')+'  /  '+n.code.toUpperCase():n.note?(n.category==='Topic'?'Research topic':'Wiki method'):'Professional responsibility';
+ byId('markdown').href=sourceRoot+'wiki/'+current;
+ page.className=current==='index.md'?'home':'';
+ page.innerHTML=n.html;
+ for(const t of page.querySelectorAll('table')){
+  const box=document.createElement('div');box.className='table';box.tabIndex=0;t.before(box);box.append(t);
+ }
+ for(const a of page.querySelectorAll('a:not([href^="#/"])')){a.target='_blank';a.rel='noopener noreferrer';a.title='Open source in a new tab'}
+ if(page.className==='home'){
+  for(const li of page.querySelectorAll('ul:first-of-type>li')){
+   const text=li.lastChild;if(text.nodeType===3)text.textContent=text.textContent.replace(/^\s*—\s*/,'');
+  }
+ }
+ drawer(false);select();window.scrollTo(0,0);
+}
+query.addEventListener('input',search);scope.addEventListener('change',search);
+reset.onclick=()=>{query.value='';scope.value='';search();query.focus()};
+toggle.onclick=()=>drawer(!document.body.classList.contains('browse'));
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(a&&a.hash==='#/'+current){drawer(false);window.scrollTo(0,0)}
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='/'&&e.target!==query&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();if(toggle.offsetWidth)drawer(true);query.focus();query.select()}
+ if(e.key==='Escape'){if(document.body.classList.contains('browse')){drawer(false);toggle.focus()}else if(e.target===query){query.value='';search()}}
+ if(e.key==='Enter'&&e.target===query)results.querySelector('a')?.click();
+});
+window.addEventListener('hashchange',openPage);search();openPage();
+</script>
+</body>
+</html>

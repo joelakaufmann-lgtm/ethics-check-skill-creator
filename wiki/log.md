@@ -1,0 +1,136 @@
+# Wiki history
+
+[Home](index.md) · [Open questions](review/index.md)
+
+Changes to published notes, grouped by UTC date. The dates describe edits to the wiki. Use the underlying records for edition and effective dates.
+
+## 2026-12-17
+
+### Added (105)
+
+- [Maintaining the ethics wiki](AGENTS.md) — Ingest new source records, answer questions and review gaps without changing the underlying skills.
+- [Alaska](jurisdictions/ak.md) — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
+- [Alabama](jurisdictions/al.md) — Check duplicate identifiers across the 141 formal opinion listings.
+- [Arkansas](jurisdictions/ar.md) — Trace the December 2025 changes to the conduct rules and Preamble.
+- [Abu Dhabi Global Market (United Arab Emirates)](jurisdictions/are-adgm.md) — Separate litigation duties in the courts from licensing of the service provider.
+- [Dubai International Financial Centre (United Arab Emirates)](jurisdictions/are-difc.md) — Check practitioner registration and the court’s Order 2 of 2025.
+- [United Arab Emirates (onshore)](jurisdictions/are-onshore.md) — Identify the emirate and separate advocate and legal consultant licensing.
+- [American Samoa](jurisdictions/as.md) — Follow High Court Rule 104 to the separate model text and establish its edition.
+- [Australian Capital Territory (Australia)](jurisdictions/aus-act.md) — Compare the commencement notice with the register for each professional branch.
+- [New South Wales (Australia)](jurisdictions/aus-nsw.md) — Trace local application of the Uniform Law and NSW disciplinary orders.
+- [Northern Territory (Australia)](jurisdictions/aus-nt.md) — Check the local Act and the profession’s rules against the original page images.
+- [Queensland (Australia)](jurisdictions/aus-qld.md) — Follow the local regulator’s procedure and separate solicitor and barrister rules.
+- [South Australia (Australia)](jurisdictions/aus-sa.md) — Use the version register to avoid applying a historical Act outside its period.
+- [Tasmania (Australia)](jurisdictions/aus-tas.md) — Identify the profession and reconcile the separate 2020 and 2026 rule references.
+- [Victoria (Australia)](jurisdictions/aus-vic.md) — Look up the Victorian application Act before using a uniform rule or policy.
+- [Western Australia (Australia)](jurisdictions/aus-wa.md) — Follow the Legal Practice Board’s local application and amendment sources.
+- [Arizona](jurisdictions/az.md) — Separate the Ethical Rule index from the small selection of texts and the UPL series.
+- [Belgium](jurisdictions/bel.md) — Establish OBFG or OVB membership even within Brussels and use the matching code.
+- [Brazil](jurisdictions/bra.md) — Check the OAB seccional and distinguish ementários from the full decisions.
+- [California](jurisdictions/ca.md) — Match the 2023 rules with Title 9 and check gaps in the COPRAC series.
+- [Alberta (Canada)](jurisdictions/can-ab.md) — Trace the Society’s Code and Rules to their separate dates and legislative basis.
+- [British Columbia (Canada)](jurisdictions/can-bc.md) — Compare BC Code annotations, trust rules and the tribunal’s findings and orders.
+- [Manitoba (Canada)](jurisdictions/can-mb.md) — Separate the Code, practice directions and rules on deposits and withdrawals.
+- [New Brunswick (Canada)](jurisdictions/can-nb.md) — Locate both language versions of the provincial rules and disciplinary materials.
+- [Newfoundland and Labrador (Canada)](jurisdictions/can-nl.md) — Match the June 2024 Code with the Society’s amendment notice and Benchers’ Rules.
+- [Nova Scotia (Canada)](jurisdictions/can-ns.md) — Check the Society’s Code and trust regulations independently of the PDF path.
+- [Northwest Territories (Canada)](jurisdictions/can-nt.md) — Check the commencement of the replacement Act and identify the matching rules.
+- [Nunavut (Canada)](jurisdictions/can-nu.md) — Obtain Nunavut’s own code and territorial rules before relying on numbering.
+- [Ontario (Canada)](jurisdictions/can-on.md) — Check a lawyer’s licence class and the applicable by-laws and conduct rules.
+- [Prince Edward Island (Canada)](jurisdictions/can-pe.md) — Compare the Federation’s copy with local approvals and the consolidation date.
+- [Québec (Canada)](jurisdictions/can-qc.md) — Find the dated French code for avocats and confirm the professional order.
+- [Saskatchewan (Canada)](jurisdictions/can-sk.md) — Separate the lawyers’ code from the code for limited licensees.
+- [Yukon (Canada)](jurisdictions/can-yt.md) — Compare the 2023 code with later changes and trace public notices to reasons.
+- [Switzerland](jurisdictions/che.md) — Identify the registering canton and verify the language and local implementation.
+- [Mainland China](jurisdictions/chn.md) — Match the Lawyers Law edition to the conduct date before using local decisions.
+- [Colorado](jurisdictions/co.md) — Read the 2023 volume together with the later rule change orders.
+- [Connecticut](jurisdictions/ct.md) — Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
+- [Cayman Islands](jurisdictions/cym.md) — Check commencement separately for each provision and for entity obligations.
+- [District of Columbia](jurisdictions/dc.md) — Find admissions and unauthorized practice materials here, with conduct rules still missing.
+- [Delaware](jurisdictions/de.md) — Distinguish the date of an order from the effective date of the amended rule.
+- [Germany](jurisdictions/deu.md) — Identify the chamber and professional status before applying local or cross-border materials.
+- [Florida](jurisdictions/fl.md) — Follow the Chapter 4 reference into Chapter 5 for trust accounting.
+- [France](jurisdictions/fra.md) — Reconcile the national decree, RIN and local barreau and CARPA sources.
+- [Georgia](jurisdictions/ga.md) — Reconcile the Handbook’s contents with its body and check reuse limits.
+- [England and Wales (United Kingdom)](jurisdictions/gbr-ew.md) — Identify the individual, firm or counsel and trace later orders in the tribunal record.
+- [Northern Ireland (United Kingdom)](jurisdictions/gbr-nir.md) — Use local regulations for solicitors and check the provenance of the Bar PDF.
+- [Scotland (United Kingdom)](jurisdictions/gbr-sct.md) — Distinguish solicitor advocates from Faculty members and classify the complaint.
+- [Guam](jurisdictions/gu.md) — Compare the conduct headings with the shorter contents list.
+- [Hawaiʻi](jurisdictions/hi.md) — Check competing Board dates, opinion status and the missing accounting rules.
+- [Hong Kong (SAR of China)](jurisdictions/hkg.md) — Consult solicitor and barrister sources live and retain only permitted research notes.
+- [Iowa](jurisdictions/ia.md) — Follow Chapter 32 history notes to the individual amendment orders.
+- [Idaho](jurisdictions/id.md) — Check opinion scans against page images, particularly the missing page in Opinion 81.
+- [Illinois](jurisdictions/il.md) — Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
+- [Indiana](jurisdictions/in.md) — Compare the conduct contents date to the website date and later orders.
+- [Japan](jurisdictions/jpn.md) — Use the Japanese original and check local deposit rules and registration class.
+- [Kansas](jurisdictions/ks.md) — Trace older references to Rule 226 through the renumbering record.
+- [Kentucky](jurisdictions/ky.md) — Verify the connector copy and obtain the missing safekeeping provision separately.
+- [Louisiana](jurisdictions/la.md) — Match two labels for one opinion and locate Rule XIX separately.
+- [Luxembourg](jurisdictions/lux.md) — Identify the professional list and distinguish Luxembourg and Diekirch sources.
+- [Massachusetts](jurisdictions/ma.md) — Check the compilation against the court’s editions and obtain the IOLTA guidelines.
+- [Maryland](jurisdictions/md.md) — Reconstruct Title 19 from the 2016 attachments, amendments and errata.
+- [Maine](jurisdictions/me.md) — Reconcile the directory rating with the build’s warning about incomplete opinions.
+- [Michigan](jurisdictions/mi.md) — Check the MRPC list against separate State Bar opinion records.
+- [Minnesota](jurisdictions/mn.md) — Distinguish the 11 opinion texts from the 15 repeal entries.
+- [Missouri](jurisdictions/mo.md) — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
+- [Northern Mariana Islands](jurisdictions/mp.md) — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
+- [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
+- [Montana](jurisdictions/mt.md) — Resolve the conflicting date signals in the discipline reprint.
+- [North Carolina](jurisdictions/nc.md) — Trace conduct pages to history notes and find separate discipline sources.
+- [North Dakota](jurisdictions/nd.md) — Search for both prospective and potential clients when locating Rule 1.18.
+- [Nebraska](jurisdictions/ne.md) — Check both versions of Opinion 81-1 against their different index descriptions.
+- [New Hampshire](jurisdictions/nh.md) — Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
+- [New Jersey](jurisdictions/nj.md) — Confirm the connector text and locate separate recordkeeping rules.
+- [Netherlands](jurisdictions/nld.md) — Compare the local deken, Dutch conduct materials and the appeal record.
+- [New Mexico](jurisdictions/nm.md) — Verify the withdrawal history behind empty rule headings.
+- [Nevada](jurisdictions/nv.md) — Compare historical NRPC and SCR editions and resolve conflicting IOLTA references.
+- [New York](jurisdictions/ny.md) — Trace the missing withdrawal and discipline amendments through the joint orders.
+- [Ohio](jurisdictions/oh.md) — Separate the status list cutoff from the date of an advisory opinion.
+- [Oklahoma](jurisdictions/ok.md) — Locate the conduct and discipline appendices missing from the short Title 5 file.
+- [Oregon](jurisdictions/or.md) — Recover the comparison tables for older disciplinary rule numbers.
+- [Pennsylvania](jurisdictions/pa.md) — Resolve the duplicate Rule 403 headings in Chapter 83.
+- [Puerto Rico](jurisdictions/pr.md) — Compare the Spanish 2026 conduct materials with the former code and later orders.
+- [Rhode Island](jurisdictions/ri.md) — Trace older numbering in the general opinions and find numbered opinions separately.
+- [South Carolina](jurisdictions/sc.md) — Locate the nested Rule 407 provisions and the separate recordkeeping rules.
+- [South Dakota](jurisdictions/sd.md) — Check the codified appendix against later orders and account for omitted comments.
+- [Singapore](jurisdictions/sgp.md) — Check registration, type of work and the account holder before selecting sources.
+- [Tennessee](jurisdictions/tn.md) — Resolve conflicting status flags before counting distinct Board opinions.
+- [Texas](jurisdictions/tx.md) — Search the committee series by number to catch entries without topic tags.
+- [Utah](jurisdictions/ut.md) — Compare chapter numbering and index labels for rules with missing dates.
+- [Virginia](jurisdictions/va.md) — Find Rule 6.5 directly in the text and check Paragraph 13 for discipline.
+- [British Virgin Islands](jurisdictions/vgb.md) — Find the applicable part of Schedule 4 and verify the consolidated edition.
+- [U.S. Virgin Islands](jurisdictions/vi.md) — Reconcile Rule 211 with the earlier search record and the recovered Rules 201–207.
+- [Vermont](jurisdictions/vt.md) — Check the separate effective dates for discipline and admission changes.
+- [Washington](jurisdictions/wa.md) — Inspect the 1,492 advisory opinion sections for missing text and status flags.
+- [Wisconsin](jurisdictions/wi.md) — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
+- [West Virginia](jurisdictions/wv.md) — Check the 2012 vacatur order before relying on an older scanned opinion.
+- [Wyoming](jurisdictions/wy.md) — Compare the two Rule 1.15 versions and check amendments to the State Bar rules.
+- [Which international guide fits the work?](topics/choosing-a-forum.md) — Identify the forum, regulator and professional role across overlapping systems.
+- [Where to look for client funds and trust accounting](topics/client-funds.md) — Follow client money and trust account references across conduct and accounting files.
+- [Confidentiality, privilege and conflicts](topics/confidentiality-and-conflicts.md) — Separate representation, disclosure and evidence questions using local search terms.
+- [How to read disciplinary decisions](topics/disciplinary-lessons.md) — Compare conflicts, undertakings, payments and transfers while tracing each outcome.
+- [Which rule edition is in the skill?](topics/editions.md) — Match an event to the rule compilation and later orders using a worked example.
+- [Finding an ethics opinion you can verify](topics/opinions.md) — Check the issuer, identifier, source text and status before using an opinion.
+- [Choose, use or refresh a skill](topics/using-the-skills.md) — Choose an analyst skill, international guide or creator workflow and test a gap.
+- [Which skill code should I use?](topics/skill-codes.md) — Distinguish similar place names and codes when choosing a jurisdiction folder.
+
+### Updated (18)
+
+- [Abu Dhabi Global Market (United Arab Emirates)](jurisdictions/are-adgm.md) — Separate litigation duties in the courts from licensing of the service provider.
+- [Dubai International Financial Centre (United Arab Emirates)](jurisdictions/are-difc.md) — Check practitioner registration and the court’s Order 2 of 2025.
+- [Ohio](jurisdictions/oh.md) — Separate the status list cutoff from the date of an advisory opinion.
+- [West Virginia](jurisdictions/wv.md) — Check the 2012 vacatur order before relying on an older scanned opinion.
+- [British Columbia (Canada)](jurisdictions/can-bc.md) — Compare BC Code annotations, trust rules and the tribunal’s findings and orders.
+- [Brazil](jurisdictions/bra.md) — Check the OAB seccional and distinguish ementários from the full decisions.
+- [Mainland China](jurisdictions/chn.md) — Match the Lawyers Law edition to the conduct date before using local decisions.
+- [Maintaining the ethics wiki](AGENTS.md) — Ingest new source records, answer questions and review gaps without changing the underlying skills.
+- [California](jurisdictions/ca.md) — Match the 2023 rules with Title 9 and check gaps in the COPRAC series.
+- [Delaware](jurisdictions/de.md) — Distinguish the date of an order from the effective date of the amended rule.
+- [Germany](jurisdictions/deu.md) — Identify the chamber and professional status before applying local or cross-border materials.
+- [Kentucky](jurisdictions/ky.md) — Verify the connector copy and obtain the missing safekeeping provision separately.
+- [Cayman Islands](jurisdictions/cym.md) — Check commencement separately for each provision and for entity obligations.
+- [U.S. Virgin Islands](jurisdictions/vi.md) — Reconcile Rule 211 with the earlier search record and the recovered Rules 201–207.
+- [British Virgin Islands](jurisdictions/vgb.md) — Find the applicable part of Schedule 4 and verify the consolidated edition.
+- [Washington](jurisdictions/wa.md) — Inspect the 1,492 advisory opinion sections for missing text and status flags.
+- [Western Australia (Australia)](jurisdictions/aus-wa.md) — Follow the Legal Practice Board’s local application and amendment sources.
+- [District of Columbia](jurisdictions/dc.md) — Find admissions and unauthorized practice materials here, with conduct rules still missing.

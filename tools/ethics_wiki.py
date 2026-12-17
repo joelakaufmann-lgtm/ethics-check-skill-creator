@@ -1,0 +1,336 @@
+"""Check the project wiki, refresh its offline reader, or build GitHub Pages.
+
+Run from the checkout with Python 3.10+ and PyYAML. Rendering also needs Pandoc.
+Only generated navigation and the disposable reader are written here. The notes,
+example skills and append-only LegalQuants history are inputs.
+"""
+import argparse
+from collections import Counter, defaultdict
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+from urllib.parse import quote, urlsplit
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+WIKI = ROOT / 'wiki'
+LIB = ROOT / 'example-skills'
+OUTPUT = ROOT / 'outputs' / 'ethics-wiki.html'
+LINK = re.compile(r'\[([^\]\n]+)\]\(([^)\n]+)\)')
+OPEN = '> **Open question.** '
+META = re.compile(r'^---\n(.*?)\n---\n', re.S)
+
+
+def read_notes():
+    notes = {}
+    for file in sorted(WIKI.rglob('*.md')):
+        path = file.relative_to(WIKI).as_posix()
+        if file.name in ('index.md', 'log.md') or path.startswith('.'):
+            continue
+        text = file.read_text(encoding='utf-8')
+        header = META.match(text)
+        if not header:
+            raise ValueError(f'Missing metadata in {path}')
+        info = yaml.safe_load(header[1])
+        if (info['type'] == 'Position' or info.get('pending') or
+                info.get('status') == 'deprecated' or 'positions' in file.parts):
+            continue
+        if file.is_symlink() or not file.resolve().is_relative_to(WIKI):
+            raise ValueError(f'Unexpected note path {path}')
+        notes[path] = dict(info, path=path, body=text[header.end():].strip())
+    return notes
+
+
+def listing(notes, prefix):
+    return sorted((n for path, n in notes.items() if path.startswith(prefix + '/')),
+                  key=lambda n: n['title'].casefold())
+
+
+def change_log(notes):
+    """Group entries from the append-only record without including private notes."""
+    dates = defaultdict(lambda: defaultdict(list))
+    labels = {'create_note': 'Added', 'update_note': 'Updated'}
+    for line in (WIKI / '.wiki/history.jsonl').read_text(encoding='utf-8').splitlines():
+        record = json.loads(line)
+        path = record.get('note')
+        if path in notes:
+            label = labels.get(record['op'], 'Changed')
+            bucket = dates[record['ts'][:10]][label]
+            if path not in bucket:
+                bucket.append(path)
+    result = ['# Wiki history', '', '[Home](index.md) · [Open questions](review/index.md)', '',
+              'Changes to published notes, grouped by UTC date. The dates describe edits to '
+              'the wiki. Use the underlying records for edition and effective dates.', '']
+    for day, groups in sorted(dates.items(), reverse=True):
+        result.extend([f'## {day}', ''])
+        for label, paths in groups.items():
+            result.extend([f'### {label} ({len(paths)})', ''])
+            for path in paths:
+                note = notes[path]
+                result.append(f"- [{note['title']}]({path}) — {note['description']}")
+            result.append('')
+    return result
+
+
+def render_indexes(notes):
+    places = listing(notes, 'jurisdictions')
+    topics = listing(notes, 'topics')
+    us = [n for n in places if n['coverage'] != 'Source guide']
+    intl = [n for n in places if n['coverage'] == 'Source guide']
+    counts = Counter(n['coverage'] for n in us)
+    markets = len({n['code'].split('-')[0] for n in intl})
+    roles = sum(int(n['roles']) for n in intl)
+    lessons = sum(int(n['lessons']) for n in intl)
+
+    def entry(n, prefix='../'):
+        return f"[{n['title']}]({prefix}{n['path']})"
+
+    def links(group, prefix='../'):
+        return ' · '.join(entry(n, prefix) for n in group)
+
+    home = ['---', 'okf_version: "0.2"', '---', '', '# Lawyer ethics wiki', '',
+            f"Find a skill, see what it contains and follow the evidence behind a citation. "
+            f"Start with **{len(us)} U.S. entries** or **{len(intl)} international guides** "
+            f"covering {markets} markets and {roles} professional references.", '',
+            '[Jurisdiction directory](jurisdictions/index.md) · [Research topics](topics/index.md) · '
+            '[Open questions](review/index.md) · [Sources](sources/index.md) · [History](log.md)', '',
+            '> **Coverage is a snapshot.** Verify the governing authority, forum and edition for the '
+            'date of conduct. The labels below describe the library. '
+            '[Maine](jurisdictions/me.md) has conflicting coverage labels.', '',
+            '## Start with a question', '']
+    guides = ['# Research topics', '', '[Home](../index.md) · [Jurisdictions](../jurisdictions/index.md)', '']
+    for n in topics:
+        home.append(f"- {entry(n, '')} — {n['description']}")
+        guides.extend([f"## {entry(n)}", '', n['description'], '',
+                       links(p for p in places if '../' + p['path'] in n['body']), ''])
+    home.extend(['', '## United States', '',
+                 f"**{counts['Complete']} complete** by category · **{counts['Partial']} partial** · "
+                 f"**{counts['Stub']} stubs** with source leads only. "
+                 'Check edition limits even when every category has material.', ''])
+    directory = ['# Jurisdiction and skill directory', '',
+                 '[Home](../index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
+                 '## United States', '',
+                 'Choose a jurisdiction to see its files. “Texts” means at least some opinion material '
+                 'is present, possibly for a specialist committee only. Check revisions and gaps. '
+                 '“Index only” includes number lists. Stubs have no installable skill.', '',
+                 '| Jurisdiction | Code | Coverage | Opinions | Research check |',
+                 '|---|---|---|---|---|']
+    for n in us:
+        home.append(f"- {entry(n, '')} · {n['coverage']} — {n['description']}")
+        directory.append(f"| {entry(n)} | `{n['code']}` | {n['coverage']} | "
+                         f"{n.get('opinions','—')} | {n['description']} |")
+    home.extend(['', '## International source guides', '',
+                 'Select the legal system and professional role first. These guides require live '
+                 'primary sources. [Hong Kong](jurisdictions/hkg.md) uses live consultation only.', ''])
+    directory.extend(['', '## International source guides', '',
+                      f'{roles} role references and {lessons} selected practice lessons. A zero means '
+                      'the guide contains no selected lessons. It says nothing about the existence of decisions.', '',
+                      '| Forum | Code | Roles | Lessons | Research check |', '|---|---|---|---|---|'])
+    for n in intl:
+        home.append(f"- {entry(n, '')} — {n['description']}")
+        directory.append(f"| {entry(n)} | `{n['code']}` | {n['roles']} | "
+                         f"{n['lessons']} | {n['description']} |")
+    home.extend(['', '## About the collection', '',
+                 '[Creator skill](../SKILL.md) · [Maintaining the wiki](AGENTS.md) · '
+                 '[Project disclaimer](../DISCLAIMER.md) · [Library licence](../example-skills/LICENSE.md)'])
+
+    review = ['# Open questions', '', '[Home](../index.md) · [All source records](../sources/index.md)', '',
+              'Start here before quoting from a snapshot. Each entry links to the files needed to '
+              'resolve the question. The original library remains unchanged.', '', '## Conflicting or incomplete records', '']
+    for n in places:
+        for line in n['body'].splitlines():
+            if line.startswith(OPEN):
+                review.append(f"- **{entry(n)}** — {line[len(OPEN):]}")
+    review.extend(['', '## Where a source is missing', '',
+                   '**Stubs** — ' + links(n for n in us if n['coverage'] == 'Stub') + '. See the [completion plan](../../docs/us-completion-plan.md).', '',
+                   '**Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), '
+                   '[Missouri](../jurisdictions/mo.md), [New Jersey](../jurisdictions/nj.md) and '
+                   '[Tennessee](../jurisdictions/tn.md) have conduct text awaiting confirmation. '
+                   '[New York](../jurisdictions/ny.md) flags six Judiciary Law sections separately. '
+                   'See the [library warnings](../../example-skills/README.md).', '',
+                   '**International source gaps** — the [collection record](../../example-skills/INTERNATIONAL-COLLECTION.md) '
+                   'reports no local publication obtained for ' +
+                   links(n for n in intl if n['code'] in {'aus-act','are-onshore','are-difc','can-nb','can-nu'}) + '.', '',
+                   '**Live access only** — the [Hong Kong record](../jurisdictions/hkg.md) explains why '
+                   'the acquisition count differs from retained files.', '',
+                   '## Which U.S. skills contain some opinion text?', '',
+                   'The file name alone is unreliable. [Check the issuer, date and revision](../topics/opinions.md).', ''])
+    for category in ('Texts', 'Index only', 'No texts'):
+        rows = [n for n in us if n.get('opinions') == category]
+        review.extend([f"**{category} ({len(rows)})** — {links(rows)}", ''])
+
+    sources = ['# Source catalogue', '', '[Home](../index.md) · [Review queue](../review/index.md) · '
+               '[How to maintain the wiki](../AGENTS.md)', '',
+               'Use the build or status record to see the publisher, edition, omissions and access history. '
+               'Each jurisdiction page links to the underlying files. The verification date in note '
+               'metadata records a check of local files only.', '',
+               '## Library records', '',
+               '- [U.S. coverage](../../example-skills/README.md) · [Outstanding sources](../../example-skills/DOWNLOADS-NEEDED.md) · [Terms audit](../../example-skills/TERMS-AUDIT.md)',
+               '- [International directory](../../example-skills/INTERNATIONAL.md) · [Publication access](../../references/international-sources.csv) · [Instrument inventory](../../example-skills/international-instruments.csv)',
+               '- [Private collection summary](../../example-skills/INTERNATIONAL-COLLECTION.md) · [Reuse and edition review](../../example-skills/INTERNATIONAL-REVIEW.md) · [Decision lessons](../../example-skills/INTERNATIONAL-PRINCIPLES.md)',
+               '- [Creator](../../SKILL.md) · [Source checklist](../../references/source-materials-checklist.md) · [Builder documentation](../../tools/README.md)', '',
+               '## Records by page', '', '| Wiki page | Evidence |', '|---|---|']
+    for n in topics + places + [notes['AGENTS.md']]:
+        records = ' · '.join(f"[{s['title']}]({s['resource'] if s['resource'].startswith('https://') else '../'+s['resource']})"
+                              for s in n['sources'])
+        sources.append(f'| {entry(n)} | {records} |')
+    return {key: '\n'.join(value).strip()+'\n' for key,value in {
+        'index.md':home, 'topics/index.md':guides, 'jurisdictions/index.md':directory,
+        'review/index.md':review, 'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
+
+
+def resolve(path, target):
+    """Resolve project links from the containing note, never from the reader."""
+    url = urlsplit(target)
+    if url.scheme == 'https' and url.netloc:
+        return target
+    if url.scheme or url.netloc or target.startswith('/') or not url.path:
+        raise ValueError(f'{path}: unsupported link {target}')
+    dest = (WIKI / path).parent / url.path
+    if not dest.resolve().is_relative_to(ROOT):
+        raise ValueError(f'{path}: link outside project {target}')
+    return os.path.relpath(dest, WIKI)
+
+
+def validate(notes, pages):
+    errors = []
+    graph = defaultdict(set)
+    for path, text in pages.items():
+        for _, target in LINK.findall(text):
+            name = resolve(path, target)
+            if name in pages:
+                graph[path].add(name)
+            elif not name.startswith('https://') and not (
+                    name.startswith('../') and (WIKI / name).is_file()):
+                errors.append(f'{path}: broken link {target}')
+    seen = set()
+    todo = ['index.md']
+    while todo:
+        path = todo.pop()
+        if path not in seen:
+            seen.add(path)
+            todo.extend(graph[path] - seen)
+    if missing := pages.keys() - seen:
+        errors.append(f'Unreachable pages: {sorted(missing)}')
+    for path, note in notes.items():
+        if not note.get('sources') or not note['body'].startswith('# ' + note['title'] + '\n'):
+            errors.append(f'{path}: check heading and sources')
+        for source in note['sources']:
+            if source.get('kind') == 'authorised-local':
+                file = WIKI / resolve('index.md', source['resource'])
+                if not file.is_file() or sha256(file.read_bytes()).hexdigest() != source.get('sha256'):
+                    errors.append(f"{path}: review changed source {source['resource']}")
+    statuses = dict(re.findall(r'\(ethics-check-([a-z]{2})/[^)]*\) \| (Complete|Partial|Stub) \|',
+                               (LIB / 'README.md').read_text(encoding='utf-8')))
+    for profile in (ROOT / 'references/international').glob('*.md'):
+        statuses[profile.stem] = 'Source guide'
+    folders = {folder.name.removeprefix('ethics-check-'): folder for folder in
+               LIB.glob('ethics-check-*') if folder.is_dir()}
+    if set(statuses) != set(folders):
+        errors.append(f'Undocumented or missing skill folders: {sorted(statuses.keys() ^ folders.keys())}')
+    actual = {n['code']:n['coverage'] for n in listing(notes, 'jurisdictions')}
+    if statuses != actual:
+        errors.append(f'Review coverage: {sorted(set(actual.items()) ^ set(statuses.items()))}')
+    for code, folder in folders.items():
+        path = f'jurisdictions/{code}.md'
+        note = notes.get(path, {})
+        links = {resolve(path, target) for _,target in LINK.findall(note.get('body', ''))}
+        stub = statuses.get(code) == 'Stub'
+        expected = [folder / 'STATUS.md'] if stub else [
+            folder / 'SKILL.md', folder / 'BUILD-NOTES.md', *(folder / 'references').glob('*.md')]
+        for file in expected:
+            if os.path.relpath(file, WIKI) not in links:
+                errors.append(f'{path}: missing direct link to {file.name}')
+        if stub == (folder / 'SKILL.md').exists():
+            errors.append(f'{path}: installation status differs from library')
+        if statuses.get(code) == 'Source guide':
+            profile = ROOT / f'references/international/{code}.md'
+            text = profile.read_text(encoding='utf-8')
+            if (len(re.findall(r'^## .+ \| ', text, re.M)) != int(note.get('roles', -1))
+                    or len(re.findall(r'^- \*\*', text, re.M)) != int(note.get('lessons', -1))):
+                errors.append(f'{path}: review professional roles or lessons')
+    if errors:
+        raise ValueError('\n'.join(errors))
+
+
+def github_root(repository, revision):
+    """Keep the online reader and its linked documents on the same revision."""
+    if not re.fullmatch(r'[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+', repository):
+        raise ValueError('Set GITHUB_REPOSITORY to owner/repository')
+    if not re.fullmatch(r'[a-f0-9]{40}', revision):
+        raise ValueError('Set GITHUB_SHA to the full commit ID')
+    return f'https://github.com/{repository}/blob/{revision}/'
+
+
+def reader(notes, pages, source_root='../'):
+    """Use a single offline Pandoc pass. The HTML contains notes, never reference texts."""
+    def markup(path, body):
+        def replace(m):
+            link = resolve(path, m[2])
+            if link in pages:
+                link = '#/' + link
+            elif link.startswith('../'):
+                link = source_root + quote(link[3:])
+            return f'[{m[1]}]({link})'
+        return LINK.sub(replace, META.sub('', body)).strip()
+
+    separator = 'ETHICSWIKIPAGEBREAK'
+    content = ('\n\n' + separator + '\n\n').join(markup(p, body) for p,body in pages.items())
+    rendered = subprocess.run(['pandoc','--from=gfm-raw_html','--to=html5','--wrap=none'],
+                              input=content, text=True, check=True, capture_output=True).stdout
+    parts = rendered.split(f'<p>{separator}</p>')
+    payload = {}
+    for (path, body), html in zip(pages.items(), parts, strict=True):
+        info = notes.get(path, {})
+        payload[path] = dict(title=re.search(r'^# (.+)$', body, re.M)[1], html=html.strip(),
+                             code=info.get('code',''), summary=info.get('description',''),
+                             category=info.get('coverage') or ('Topic' if path.startswith('topics/') else 'Method'),
+                             opinions=info.get('opinions'), note=bool(info))
+    template = Path(__file__).with_name('ethics_reader.html').read_text(encoding='utf-8')
+    data = json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    return (template.replace('/*SOURCE_ROOT*/', json.dumps(source_root))
+            .replace('/*WIKI_DATA*/', data))
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('action',choices=('check','refresh','pages'))
+    cli.add_argument('--markdown-only',action='store_true',help='skip the optional Pandoc reader')
+    args = cli.parse_args()
+    if args.markdown_only and args.action != 'refresh':
+        cli.error('--markdown-only is for refresh')
+    notes = read_notes()
+    indexes = render_indexes(notes)
+    pages = {**indexes, **{key:n['body'] for key,n in notes.items()}}
+    validate(notes, pages)
+    if args.action == 'refresh':
+        html = None if args.markdown_only else reader(notes,pages)
+        for key, text in indexes.items():
+            (WIKI / key).write_text(text,encoding='utf-8')
+        if html:
+            OUTPUT.parent.mkdir(exist_ok=True)
+            OUTPUT.write_text(html,encoding='utf-8')
+            print(f'Reader: {OUTPUT.relative_to(ROOT)}')
+    for key,text in indexes.items():
+        if not (WIKI/key).is_file() or (WIKI/key).read_text(encoding='utf-8') != text:
+            raise ValueError(f'{key}: stale navigation, run refresh')
+    if args.action == 'pages':
+        base = github_root(os.getenv('GITHUB_REPOSITORY', ''), os.getenv('GITHUB_SHA', ''))
+        target = OUTPUT.parent / 'pages' / 'index.html'
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if target.is_symlink() or any(p != target for p in target.parent.iterdir()):
+            raise ValueError('Expected only the reader in outputs/pages')
+        target.write_text(reader(notes, pages, base), encoding='utf-8')
+        print(f'GitHub Pages: {target.relative_to(ROOT)}')
+    print(f"{len(notes)} notes, {len(pages)} pages, {sum(len(LINK.findall(t)) for t in pages.values())} links checked")
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+        raise SystemExit(str(exc)) from exc

@@ -12,6 +12,8 @@ description: >
 
 # Maryland Legal Ethics Analyst (ethics-check-md)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving MSBA Ethics Docket 2020-01 on subscription fees, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 **Partial coverage · December 16, 2026.** These materials identify what specific Maryland orders establish and where further verification matters. They cannot establish every intervening amendment. A verified passage supports the proposition it addresses at the stated date only.
 
 ## Start with the conduct and forum

@@ -37,3 +37,7 @@ Read: the robots file of asbar.org (no path disallowed). The site footer reads "
 - Rule headings found: HCR 1-5 and the reserved 6-10; 101-106 and reserved 107-110; 131-147; 151-183. The page's own contents list was compared by eye; the page has no rules numbered 148-150.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against any copy held by the Clerk of the High Court.
+
+## December 16, 2026 source check
+
+[American Samoa High Court Rule 104](https://asbar.org/high-court-rules/) — Rule 104 makes the ABA Model Rules governing standards for attorneys and legal practitioners. This copy does not identify a specific edition. Confirm the applicable edition and local modifications with the High Court and consult the authorized ABA text for any quotation.

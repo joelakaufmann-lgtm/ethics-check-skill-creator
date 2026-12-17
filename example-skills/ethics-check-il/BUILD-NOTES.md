@@ -37,3 +37,7 @@ ARDC Commission Rules (https://www.iardc.org/); ISBA opinion text; case law.
 ## ARDC Commission Rules (checked 2026-12-09)
 
 The Rules of the ARDC are published at https://www.iardc.org/Files/Rules_of_the_ARDC.pdf (linked from https://www.iardc.org/Home/Rules). They were **not downloaded or bundled**: the ARDC Website Terms of Use prohibit using any automatic or manual process to copy material on the site without prior written consent. The skill points to the official link. A permission request is drafted in `docs/permission-requests/ardc.md`.
+
+## December 16, 2026 source check
+
+[Illinois State Bar Association Opinion 26-01](https://www.isba.org/ethics/opinions/2601) — When co-counsel is removed from the Master Roll for MCLE noncompliance, verify the dates and reinstatement status. Evaluate client notice, continued work and Rule 8.3 reporting separately. ISBA’s terms restrict redistribution of the opinion.

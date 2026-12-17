@@ -1,9 +1,10 @@
 """Build West Virginia reference files.
 Usage: python3 -I tools/build_wv.py <src dir> <out references dir>
-<src dir> holds rpc.html, rldp.html, admission.html, odc_Legal-Ethics-Opinion.html (see BUILD-NOTES)."""
+<src dir> holds rpc.html, rldp.html, admission.html, odc_Legal-Ethics-Opinion.html and leo/ (see BUILD-NOTES)."""
 import re, sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import html_to_text
+from build_wv_opinions import build
 src, out = sys.argv[1], sys.argv[2]
 RET = '2026-12-09'
 def read(n): return open(f'{src}/{n}', errors='replace').read()
@@ -91,7 +92,7 @@ Not on file: the West Virginia State Bar Bylaws and Administrative Rules (the co
 
 """ + '\n'.join(o).strip() + '\n')
 
-# ---------- opinions (index only; the published PDFs are image scans without a text layer)
+# ---------- opinions (see build_wv_opinions.py for the OCR step)
 t = read('odc_Legal-Ethics-Opinion.html')
 rows = []
 for m in re.finditer(r'href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
@@ -100,27 +101,4 @@ for m in re.finditer(r'href="([^"]+)"[^>]*>(.*?)</a>', t, re.S):
     if 'storage.googleapis.com' in u or 'drive.google.com' in u:
         rows.append((s, u))
 assert len(rows) == len(set(rows))
-tab = '\n'.join(f"| {s.replace('|', '/')} | {u} |" for s, u in rows)
-print('opinion rows', len(rows))
-open(f'{out}/opinions-index.md', 'w').write(f"""# West Virginia Legal Ethics Opinions: Index
-
-<!-- MATERIALS STATUS ({RET}): INDEX ONLY. {len(rows)} entries copied from the official list; no opinion text is bundled. -->
-
-**Source:** Office of Lawyer Disciplinary Counsel, "Legal Ethics Opinions" (chronological list), https://wvodc.org/Legal-Ethics-Opinion, retrieved {RET}. Each row below is one link on that page: the link text exactly as printed (identifier and title) and the address it points to. The list is in the page's own order, newest first. A subject-matter arrangement is at https://wvodc.org/legal-ethics-opinion-by-subject-matter (not reproduced).
-
-**Why no full text.** All {len(rows) - 1} PDF files on the list were downloaded; every one is an image scan with no text layer, so no verbatim text could be extracted. One entry (L.E.O. 2009-02) links to a file-sharing page and was not fetched. Read an opinion at its address before relying on it.
-
-**Status information.** The only status information on the list is what the entry titles themselves say (for example an entry for a 2012 Lawyer Disciplinary Board order that vacates prior opinions, and entries marked eliminated, withdrawn or "no opinion issued"). Which earlier opinions the 2012 order vacated is stated only in that order, which is not on file. Treat any opinion as possibly vacated or superseded until checked. Rule 2.16 of the Rules of Lawyer Disciplinary Procedure (`disciplinary-procedure.md`) governs formal advisory opinions; Rule 2.15 governs informal advice.
-
-Do not state the holding or date of any opinion from memory. The titles below are the publisher's labels, not summaries of holdings.
-
-| Entry as printed on the official list | Address |
-|---|---|
-{tab}
-""")
-open(f'{out}/opinions-full.md', 'w').write(f"""# West Virginia Legal Ethics Opinions: Full Text
-
-<!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
-
-No opinion text is on file. The Office of Lawyer Disciplinary Counsel publishes the opinions as scanned images without a text layer, so verbatim text could not be extracted in this build. See `opinions-index.md` for the official list and addresses. Do not quote or characterize any opinion from memory.
-""")
+build(src, out, rows)

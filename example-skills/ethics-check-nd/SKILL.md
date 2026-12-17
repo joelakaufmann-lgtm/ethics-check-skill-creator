@@ -6,22 +6,24 @@ description: >
   retrieved 2026-12-09, latest effective date printed 9/1/2026), the North
   Dakota Rules for Lawyer Discipline (N.D.R. Lawyer Discipl.), the North Dakota
   Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules.
-  State Bar Association of North Dakota ethics opinions are not bundled; the
-  skill points to them. Does not treat ABA Model Rules as primary North Dakota
-  authority. TRIGGERS: North Dakota ethics, N.D.R. Prof. Conduct, North Dakota
-  Rules of Professional Conduct, SBAND, Disciplinary Board, district inquiry
-  committee, hearing panel, disciplinary counsel, State Board of Law Examiners,
-  Rule 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 1.19 client files, 3.3, 4.2,
-  4.5 inadvertent transmission, 5.5, 7.1, 7.3, 8.3, 8.4, confidentiality,
-  conflict of interest, trust account, fees, advertising, pro hac vice,
-  reinstatement, lawyer sanctions.
+  Includes SBAND opinion locators by rule, without opinion text. Does not treat
+  ABA Model Rules as primary North Dakota authority. TRIGGERS: North Dakota
+  ethics, N.D.R. Prof. Conduct, North Dakota Rules of Professional Conduct,
+  SBAND, Disciplinary Board, district inquiry committee, hearing panel,
+  disciplinary counsel, State Board of Law Examiners, Rule 1.5, 1.6, 1.7, 1.8,
+  1.9, 1.10, 1.15, 1.18, 1.19 client files, 3.3, 4.2, 4.5 inadvertent
+  transmission, 5.5, 7.1, 7.3, 8.3, 8.4, confidentiality, conflict of interest,
+  trust account, fees, advertising, pro hac vice, reinstatement, lawyer
+  sanctions.
 ---
 
 # North Dakota Legal Ethics Analyst (ethics-check-nd)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving State Bar opinion directory, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces North Dakota-specific legal-ethics analysis. Every answer must be grounded in **North Dakota** authority: the North Dakota Rules of Professional Conduct, the North Dakota Rules for Lawyer Discipline, the North Dakota Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate North Dakota authority where North Dakota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the North Dakota Court System's rule pages (retrieved 2026-12-09): the Rules of Professional Conduct with comments, the Rules for Lawyer Discipline, the Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. Each rule carries the "Effective Date" the court prints on its page. **Not on file:** every ethics opinion, the Rules on Limited Practice of Law by Law Students, continuing legal education rules, the Code of Judicial Conduct, North Dakota Century Code provisions, and case law.
+**Materials status.** On file in full, from the North Dakota Court System's rule pages (retrieved 2026-12-09): the Rules of Professional Conduct with comments, the Rules for Lawyer Discipline, the Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. Each rule carries the "Effective Date" the court prints on its page. SBAND opinion links are indexed by rule. **Not on file:** ethics opinion texts, the Rules on Limited Practice of Law by Law Students, continuing legal education rules, the Code of Judicial Conduct, North Dakota Century Code provisions, and case law.
 
 ## Authority Hierarchy
 
@@ -31,11 +33,11 @@ Cite in this order. Do not skip up the ladder.
 2. **North Dakota Rules of Professional Conduct.** Full text with comments: `references/rpc.md`.
 3. **North Dakota Rules for Lawyer Discipline** and **North Dakota Standards for Imposing Lawyer Sanctions.** Full text: `references/disciplinary-procedure.md`.
 4. **Admission to Practice Rules.** Full text: `references/admission-discipline.md`.
-5. **State Bar Association of North Dakota ethics opinions.** **None are bundled**; see `references/opinions-index.md`.
+5. **State Bar Association of North Dakota ethics opinions.** Index only. See `references/opinions-index.md`.
 6. **ABA Model Rules and comments** — interpretive only, and only where North Dakota is silent or ambiguous. North Dakota's numbering and text differ from the Model Rules in places.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -44,12 +46,12 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | North Dakota Rules of Professional Conduct: Preamble, Scope and Rules 1.0 to 9.1, with comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | Admission to Practice Rules 1 to 18, including pro hac vice admission and registration of nonresident lawyers (Rule 3). | Admission, pro hac vice, temporary license, admission by motion. |
 | `disciplinary-procedure.md` | Rules for Lawyer Discipline (Rules 1.0 to 6.8) and Standards for Imposing Lawyer Sanctions. | Complaints, inquiry committees, hearing panels, sanctions, reciprocal discipline, reinstatement, diversion. |
-| `opinions-index.md` | Where ethics opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | 359 SBAND references by rule to 226 distinct PDF links. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,13 +65,13 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Find candidate links by rule and identifier in `opinions-index.md`. Keep repeated entries and check for different filenames or versions. Compare the current court rule with the historic topic heading, especially Rule 1.18. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -94,7 +96,7 @@ Close every substantive answer with:
 - **Admission rules:** Rule 18 says they "may be cited as "Admission to Practice R."": `Admission to Practice R. 3`.
 - **Sanctions standards:** their title-and-citation section says they "may be cited as "N.D. Stds. Imposing Lawyer Sanctions."": `N.D. Stds. Imposing Lawyer Sanctions 9.0`.
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -135,7 +137,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format
@@ -147,7 +149,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All rule sets: North Dakota Court System pages retrieved 2026-12-09; the latest effective date printed on a conduct rule or discipline rule is 9/1/2026, and on an admission rule 11/1/2026. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All rule sets: North Dakota Court System pages retrieved 2026-12-09; the latest effective date printed on a conduct rule or discipline rule is 9/1/2026, and on an admission rule 11/1/2026. Opinions: SBAND subject pages indexed 2026-12-16. No texts bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

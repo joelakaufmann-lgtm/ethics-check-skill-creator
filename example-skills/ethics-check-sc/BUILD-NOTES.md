@@ -20,3 +20,7 @@ The [November 12, 2026 order](https://www.sccourts.org/media/courtOrders/PDFs/20
 **Provenance and reuse.** Used the supplied capture of court rules and accompanying court-published comments. No automated court crawl or redistribution of Bar opinions, site assets or PDFs. The project licence covers project contributions. Confirm separate reuse conditions for third-party material and comments.
 
 **Rebuild.** Run `python3 -I tools/build_sc.py /path/to/sc-practice-of-law STAGE/ethics-check-sc/references` with a new reference directory, then `python3 -I tools/build_skillmd.py STAGE sc`. See the builder for the SHA-256 of manifest.json and the ordered digest of the 151 input digests. Compare all five references, the packaged entry point and notices before release.
+
+## December 16, 2026 source check
+
+[South Carolina Ethics Advisory Opinion 22-01](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/ethics-advsory-opinion-22-01/) — For an unsolicited email from an adverse party, reconstruct any invitation to consult and the sender’s expectations under Rule 1.18, comment 2. The advisory opinion turns on the particular interaction. Check the Bar’s current text and publication terms.

@@ -52,3 +52,7 @@ The recovered `22NYCRR-Part-1200.pdf` is the NYSBA publication with comments thr
 ## Judiciary Law (added 2026-12-09)
 
 `references/judiciary-law.md` holds §§ 476, 485-a, 486, 487, 488 and 492 as returned by the Descrybe research connector, each with the official nysenate.gov address the connector gave. The text was typed into the file from the connector's output and has not been compared against the official page. §§ 478 and 484 were also returned but left out because of their length; §§ 90, 468-a and 497 were not retrieved.
+
+## December 16, 2026 source check
+
+[NYSBA Ethics Opinion 1271 on referral fees](https://nysba.org/ethics-opinion-1271-sharing-of-legal-fees-with-non-lawyer/) — The August 2024 opinion addresses payments to nonlawyers, referrals and nonrefundable retainers. Identify the payee, how compensation is calculated and what work earns the fee, then compare current Rules 1.5, 5.4 and 7.2. Keep this state association opinion separate from city and county guidance and consult it at the source.

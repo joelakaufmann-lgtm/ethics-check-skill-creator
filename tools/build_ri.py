@@ -58,7 +58,7 @@ open(f'{out}/rpc.md', 'w').write(f"""# Rhode Island Rules of Professional Conduc
 
 Rhode Island's own additions include Rule 1.19 (required bookkeeping records) and Rules 9.1 and 9.2 (the Ethics Advisory Panel). Material printed after Rule 9.2 in the source (including a client's statement of rights and responsibilities) is kept at the end.
 
-Not checked: whether the Supreme Court has amended Article V since October 2023.
+**June 2026 amendment.** Read `competence-order.md` for the updated Rule 1.1 comment [6] and the separate advisory AI guidelines. Check other amendments independently.
 
 ---
 
@@ -103,7 +103,7 @@ assert s4 == {'Revised March 11, 2026', 'Revised March 16, 2026'}
 assert n2 == [str(i) for i in range(1, len(n2) + 1)] and n4 == [str(i) for i in range(1, len(n4) + 1)]
 open(f'{out}/admission-discipline.md', 'w').write(f"""# Rhode Island Admission of Attorneys (Supreme Court Rules, Article II) and Periodic Registration of Attorneys (Article IV)
 
-<!-- MATERIALS STATUS ({RET}): ON FILE in full: Article II ({len(n2)} rules) and Article IV ({len(n4)} rules). NOT ON FILE: Rhode Island General Laws, Supreme Court orders, the other Articles of the Supreme Court Rules. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE in full: Article II ({len(n2)} rules) and Article IV ({len(n4)} rules). NOT ON FILE: Rhode Island General Laws and the full set of Supreme Court orders and articles. -->
 
 **Source:** Rhode Island Judiciary, https://www.courts.ri.gov/Legal-Resources/Pages/Supreme-Court-Rules.aspx, retrieved {RET} by direct download.
 
@@ -140,19 +140,19 @@ print('panel rules', ne, 'general informational opinions', [(n, d) for n, d, _ i
 rows = '\n'.join(f'| General Informational Opinion No. {n} | {d} | {A}Ethics_General_Opinion{n}.pdf | Full text in `opinions-full.md` |' for n, d, _ in gio)
 open(f'{out}/opinions-index.md', 'w').write(f"""# Rhode Island Supreme Court Ethics Advisory Panel: Opinion Finding Aids
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: the Panel's {len(gio)} General Informational Opinions (index here, full text in opinions-full.md); the court's Subject Index of Opinions (opinion numbers by topic, no text); the Rules of the Ethics Advisory Panel. NOT ON FILE: the text of the Panel's numbered opinions (for example 2024-01). -->
+<!-- MATERIALS STATUS ({RET}): ON FILE: the Panel's {len(gio)} General Informational Opinions (index here, full text in opinions-full.md); the court's Subject Index of Opinions (opinion numbers by topic, no text); the Rules of the Ethics Advisory Panel. See numbered-2025-26.md for the recent numbered series. -->
 
 **Who issues these.** The Ethics Advisory Panel is a body of the Rhode Island Supreme Court. Rule 9.1 of the Rules of Professional Conduct (in `rpc.md`) establishes it, and its own rules are reproduced in Part 3 below. Rule 9.1 states the effect of acting in accordance with a Panel opinion, and Panel Rule 5 is titled "Effect of advisory opinion"; read both before describing an opinion's weight.
 
 **What is here.**
 
-1. Part 1: a table of the General Informational Opinions listed on https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx ({len(gio)} opinions; the page lists no Number 5). Their full text is in `opinions-full.md`.
+1. Part 1: a table of the General Informational Opinions listed on https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx ({len(gio)} opinions; the court marks No. 5 withdrawn). Their full text is in `opinions-full.md`.
 2. Part 2: the court's "Subject Index of Opinions", {A}EthicsIndex.pdf, every page stamped "Revised November 12, 2026". It lists opinion numbers under topics. It gives no dates, titles or holdings.
 3. Part 3: the "Rules of the Rhode Island Supreme Court Ethics Advisory Panel", {C}Supreme-Rules-EthicsAdvisoryPanel.pdf, every page stamped "Revised June 2024".
 
 All retrieved {RET} by direct download; text extracted with `pdftotext -layout`; page numbers and per-page stamps removed. Nothing reworded.
 
-**What is not here, and why.** The text of the Panel's numbered opinions is not bundled. The court publishes them through a search page, https://www.courts.ri.gov/Pages/ood.aspx (filter "Ethics Advisory Panel"), which is drawn by script and returned no list to a plain download, so the set could not be listed or fetched in this build. No terms-of-use page was found on the court's site; the issuer is a court body, so the gap is practical, not a rights restriction. To use a numbered opinion, find its number in Part 2, open it at the court's search page, and read it. Do not state the date or holding of a numbered opinion from memory.
+**Numbered series.** Search `numbered-2025-26.md` separately, including 2026-13 and 2026-14, which postdate this index. For earlier opinions use the [court search](https://www.courts.ri.gov/Pages/ood.aspx) and select Ethics Advisory Panel. Read the full text before stating a holding.
 
 ---
 
@@ -170,7 +170,7 @@ All retrieved {RET} by direct download; text extracted with `pdftotext -layout`;
 
 open(f'{out}/opinions-full.md', 'w').write(f"""# Rhode Island Supreme Court Ethics Advisory Panel: General Informational Opinions (Full Text)
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: the {len(gio)} General Informational Opinions the court lists (Nos. 1 to 4 and 6 to 9). The Panel's numbered opinions are not on file; see opinions-index.md. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE: the {len(gio)} General Informational Opinions the court lists (Nos. 1 to 4 and 6 to 9). See numbered-2025-26.md for the recent numbered series. -->
 
 **Source:** Rhode Island Judiciary, https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx, each opinion a PDF at {A}Ethics_General_Opinion<N>.pdf, retrieved {RET} by direct download. Text extracted with `pdftotext -layout`; page numbers removed; one `##` marker added per opinion. Nothing reworded. The older opinions quote rules as they stood when the opinion was issued; compare the current text in `rpc.md`.
 

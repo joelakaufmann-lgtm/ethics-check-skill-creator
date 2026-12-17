@@ -42,10 +42,12 @@ The U.S. library covers 50 states, D.C. and five territories.
 
 | Status | Count | Jurisdictions |
 |---|---|---|
-| Complete | 9 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine, Hawaii |
-| Partial | 47 | See the [U.S. directory](example-skills/README.md) |
+| Complete | 18 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine, Hawaii, California, Georgia, Indiana, Louisiana, Michigan, Rhode Island, Tennessee, Virginia, West Virginia |
+| Partial | 38 | See the [U.S. directory](example-skills/README.md) |
 
-**New partial downloads** · [Maryland](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/md.md) · [Oklahoma](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ok.md) · [South Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/sc.md) · [U.S. Virgin Islands](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/vi.md) · [Vermont](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/vt.md)
+**[Review all 47 updated U.S. skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md)** · Nine moved to Complete by category.
+
+[California](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ca.md) · [Georgia](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ga.md) · [Indiana](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/in.md) · [Louisiana](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/la.md) · [Michigan](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/mi.md) · [Rhode Island](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ri.md) · [Tennessee](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/tn.md) · [Virginia](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/va.md) · [West Virginia](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/wv.md)
 
 The complete and partial skills can be installed as they are, but they are snapshots. Treat them as worked examples and as a head start, not as a substitute for building from current sources. Details and per-jurisdiction notes are in [`example-skills/README.md`](example-skills/README.md).
 

@@ -1,6 +1,14 @@
 # ethics-check-mi — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_mi.py`, `tools/build_mi_opinions.py`, `tools/jurisdictions/mi.py`). **Status: Partial.** Rules, discipline rules and admission rules are on file in full. Ethics opinions are limited to those the State Bar lists as interpreting the MRPC.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_mi.py`, `tools/build_mi_opinions.py`, `tools/jurisdictions/mi.py`). **Status: Complete.** Full texts cover conduct, discipline, admission and ethics opinions. This measures category coverage. Check the limits below for omitted series and updates.
+
+## December 16, 2026 review
+
+The MRPC cross-reference identifiers match 396 full texts. Reviewed the official RI-391 through RI-396 pages. Only RI-395 appears in this archived set. The other five receive original research prompts and links only, given the publisher notice below. No additional State Bar opinion text was copied.
+
+Rebuild `references/temporary-admission.md` with `python3 -I tools/build_series.py mi <mi/src> <references-dir>`. The builder checks the SHA-256 of the saved Michigan Supreme Court Chapter 8 HTML and extracts MCR 8.126 through the boundary preceding 8.127.
+
+The five base references were reproduced byte-for-byte from the December archive before updating their coverage notes. The builders now include the updated notes. The analysis and source links in `references/series-review.md` are separately maintained.
 
 ## Sources
 
@@ -20,12 +28,16 @@ Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_mi.py`, `tools/
 
 1. **The opinion set is not every State Bar opinion.** It is the set listed on the State Bar's "Opinions Interpreting MRPC" page. Opinions decided only under the former Code, or only under the Code of Judicial Conduct, are not included.
 2. **Status is only what each page says.** No separate withdrawn or superseded list was found. Where the State Bar prints a note above an opinion (modified, refined, later amendments), the note is kept in the text and copied into the index. The State Bar's general notice says other opinions may be outmoded though not expressly superseded.
-3. **Recent opinions may be missing.** The State Bar's MRPC list did not include RI-391 through RI-394 on 2026-12-09, so they are not bundled, although notes on several older opinions point to RI-392 (published December 12, 2025). Check the State Bar's site for these.
+3. For recent opinion gaps and seven refinement notices referring to RI-392, see `references/series-review.md`.
 4. **MCR Chapter 9 formatting.** The web page's indentation of subdivisions is not preserved; rely on the subdivision letters.
-5. Not on file: MCR 8.126 (temporary admission), Michigan statutes on attorneys, the Attorney Discipline Board's standards, and case law.
+5. Not on file: Michigan statutes on attorneys, the Attorney Discipline Board's standards, and case law.
 
 ## Verification
 
 - All 60 conduct-rule headings and all 20 State Bar rule headings in the tables of contents were matched in the text.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: a line-by-line comparison of extracted text against the official PDFs and pages.
+
+## December 16, 2026 source check
+
+[State Bar opinion directory](https://www.michbar.org/opinions/ethicsopinions) — Search by subject as well as MRPC number. Check RI-391 through RI-394 and RI-396 against the wider directory. Confirm the effective version of MCR 8.126 before addressing temporary practice.

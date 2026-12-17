@@ -12,22 +12,35 @@ from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
 LIBRARY = TOOLS.parent / 'example-skills'
-# Four early builders generated only source-bearing files. The other files
-# are hand-written pointers. Compare only what those scripts actually produce.
+# Compare the legacy builders with just the files they produce. Virginia’s
+# remaining references are regenerated separately by build_court_updates.
 MANUAL = {
     'nc': {'admission-discipline.md', 'disciplinary-procedure.md'},
-    'pa': set(), 'ut': set(), 'va': {'admission-discipline.md'},
+    'pa': set(), 'va': {'admission-discipline.md'},
+}
+# Other builders take separate inputs for publications recovered later.
+SUPPLEMENTS = {
+    'ga': {'admission-rules.md', 'opinions-full.md'},
+    'in': {'series-review.md'},
+    'mi': {'series-review.md', 'temporary-admission.md'},
+    'ri': {'series-review.md', 'numbered-2025-26.md', 'competence-order.md'},
+    'ia': {'commission-regulations.md'},
+    'ky': {'future-order-2027.md'},
+    'ar': {'advisory-leads.md'},
 }
 BROWSER = {'ms', 'ma', 'dc', 'nh'}
 # Older recoveries can contain search pages for a later build without any
 # of its source documents. If any new marker is present, run the builder so
 # damaged or incomplete inputs remain visible.
 LATER_INPUTS = {
+    'la': ('court-20261216',), 'tn': ('court-20261216',),
+    'wv': ('leo/ocr/scans.json',), 'ut': ('ut15.pdf',),
+    'nd': ('nd/advocate.html',), 'wy': ('rule10-2026.pdf',),
     'hi': ('hrpcond_ada.pdf', 'rsch_ada.pdf', 'rdb_ada.pdf', 'db_fo.html'),
     'mp': ('court_rule-r07-u72.pdf', 'Rules of Admission. 2025.08.04.pdf', 'nextgen-order.pdf'),
     'ok': ('trust.pdf', 'rules.pdf', 'post-sitemap*.xml'),
     'sc': ('manifest.json', 'rule-407-*'),
-    'vi': ('211.pdf', 'VI Bar Rules.docx', 'VI SCt Rules - Atty Discipline.docx'),
+    'vi': ('212.pdf',),
     'vt': ('*.pdf', 'bar-conflicts.html'),
 }
 
@@ -68,6 +81,7 @@ def compare(code, archive, work):
             cmd.append(work / 'probe')
         subprocess.run(cmd, cwd=work, check=True, stdout=subprocess.DEVNULL, timeout=180)
     expected = {p.name for p in refs.glob('*.md')}
+    expected -= SUPPLEMENTS.get(code, set())
     if code in MANUAL:
         expected -= MANUAL[code] | {'opinions-full.md', 'opinions-index.md'}
     actual = {p.name for p in out.glob('*.md')}

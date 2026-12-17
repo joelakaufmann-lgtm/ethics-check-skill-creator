@@ -3,14 +3,14 @@ type: Checklist
 title: South Dakota
 description: Check the codified appendix against later orders and account for omitted comments.
 tags: [ethics, us, partial, sd]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-sd-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sd/BUILD-NOTES.md
     title: South Dakota build notes
     pinpoint: Sources, edition and coverage
-    sha256: a87ac262cfec2517448d5b71cba4d3c44dca9b9db293df2fcc84f27c4aa0bb19
+    sha256: ab8b1dec455ede500c0aa4c3b6bc3a31e03e81ce4686d906f62a277e63836b9c
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: South Dakota
@@ -28,11 +28,15 @@ opinions: No texts
 
 **Partial** · [ethics-check-sd](../../example-skills/ethics-check-sd/SKILL.md) · [Build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md)
 
-Conduct rules (no comments), discipline, admission and State Bar chapters of the Codified Laws. No opinions are bundled. [Library entry](../../example-skills/README.md)
+Conduct, discipline, admission and State Bar chapters. Rule 1.8(e) checked against the March 2025 order. No opinion texts. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
 Trace changes to the Chapter 16-18 appendix after Supreme Court Rule 25-06 and ask whether the court adopted comments separately. The Preamble mentions comments, but the Legislature’s copy omits them. [Source record](../../example-skills/ethics-check-sd/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.
 
 ## Where to search
 

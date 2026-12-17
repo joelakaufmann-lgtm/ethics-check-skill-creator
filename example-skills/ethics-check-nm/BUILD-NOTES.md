@@ -36,3 +36,7 @@ Method: embedded PDF text via `pdftotext -layout`; `## Rule` markers added; noth
 - Rule headings in each output are unique and in ascending order; Rule Set 16 runs 16-100 to 16-805 with no gap inside any article other than numbers New Mexico does not use; the word "ANNOTATIONS" does not occur in any output file.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison of rule headings against a separate table of contents (the PDFs print none); comparison with Supreme Court rule orders.
+
+## December 16, 2026 source check
+
+[New Mexico Ethics Advisory Opinion 2000-1](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) — The committee’s index identifies Opinion 2000-1 on credit-card funding of trust retainers. Check who absorbs processor charges, which account faces chargebacks and how the present agreement fits Rule 16-115 NMRA. Verify later guidance and use the publisher’s copy while redistribution terms remain unclear.

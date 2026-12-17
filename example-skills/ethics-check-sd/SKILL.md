@@ -19,6 +19,8 @@ description: >
 
 # South Dakota Legal Ethics Analyst (ethics-check-sd)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Supreme Court Rule 25-06, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces South Dakota-specific legal-ethics analysis. Every answer must be grounded in **South Dakota** authority: the South Dakota Rules of Professional Conduct (Appendix to SDCL Chapter 16-18) and SDCL chapters 16-16 through 16-19. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate South Dakota authority where South Dakota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, as the South Dakota Legislature publishes them: the Rules of Professional Conduct (58 rule headings, Preamble and Scope; no comments are printed), SDCL chapter 16-19 with its appendix, and SDCL chapters 16-16, 16-17 and 16-18. **Not on file:** every State Bar ethics opinion, any comments to the rules, and case law.
@@ -35,7 +37,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where South Dakota is silent or ambiguous. The South Dakota text on file prints no comments.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +65,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Rules:** the source prints "Rule 1.7." inside the "Appendix to Chapter 16-18" of the South Dakota Codified Laws. Cite `S.D. R. Prof'l Conduct 1.7(a) (SDCL ch. 16-18, App.)`; short form `Rule 1.7(a)`.
 - **Statutes and court rules codified in SDCL:** `SDCL 16-19-35`; `SDCL 16-18-20.2`.
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the State Bar prints.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -123,6 +125,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 - **Rule 2.2** is "Reserved".
 - **Advertising.** Rules 7.1 through 7.5 are present; Rule 7.2 (Advertising) is long; read it in full.
 - **Statutory duties sit beside the rules.** SDCL 16-18-13 through 16-18-19 state attorney duties (including 16-18-18, duty to respect client's confidence). Check both the rule and the statute.
+- **Client assistance.** Separate costs under Rule 1.8(e)(1)–(2) from modest gifts under (e)(3). For gifts, verify indigence, the pro bono representation and the expense. Check all three limits on promises or inducements, reimbursement and publicity. Read the fee-shifting sentence and verify the conduct date against the March 5, 2025 amendment.
 - **Trust accounts.** Rule 1.15 (Safekeeping Property) with SDCL 16-18-20.1 (record of client funds) and 16-18-20.2 (trust accounting records and procedures).
 - **Pro hac vice.** SDCL 16-18-2.
 - **Discipline structure.** SDCL 16-19-24 Disciplinary Board of the State Bar; 16-19-33 specific grounds for discipline; 16-19-35 kinds of discipline authorized; 16-19-35.1 temporary suspension; 16-19-74 reciprocal discipline; 16-19-83 and 16-19-84 reinstatement; 16-19-99 confidentiality of proceedings.
@@ -130,7 +133,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

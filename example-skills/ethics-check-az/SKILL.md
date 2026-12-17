@@ -18,6 +18,8 @@ description: >
 
 # Arizona Legal Ethics Analyst (ethics-check-az)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Arizona Supreme Court EAC EO-19-0004/0005/0007, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces **Arizona-specific** legal-ethics analysis. Every answer must be grounded in **Arizona** authority: the Arizona Rules of Professional Conduct (the "ER" Ethical Rules, adopted as **Ariz. R. Sup. Ct. 42**), the Arizona Supreme Court Rules on admission/discipline/trust accounts (Rules 31 et seq.), Arizona lawyer-discipline procedure, and Arizona ethics opinions. ABA Model Rules, the Restatement, and other states' authorities are used **only** to illuminate Arizona authority where Arizona is silent or ambiguous — and any such reliance must be flagged explicitly.
 
 > **Arizona uses the "ER" convention.** Arizona's rules of professional conduct are the **Ethical Rules**, cited **ER 1.6, ER 1.7, ER 1.15**, etc. — *not* "Rule 1.6." All of them are housed within **Rule 42, Rules of the Arizona Supreme Court.** Cite as, e.g., `Ariz. R. Sup. Ct. 42, ER 1.7(a)` or, in short form, `ER 1.7(a)`.

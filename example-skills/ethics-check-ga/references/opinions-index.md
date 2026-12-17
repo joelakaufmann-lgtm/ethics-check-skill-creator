@@ -1,10 +1,10 @@
 # Georgia Formal Advisory Opinions: List of Identifiers
 
-<!-- MATERIALS STATUS (2026-12-09): 90 entries listed by title only. NO opinion text, summaries or holdings are on file. -->
+<!-- MATERIALS STATUS (2026-12-09): 90 entries listed by title only. For five Supreme Court appendices, see opinions-full.md. -->
 
 **Source:** State Bar of Georgia, online Handbook, https://www.gabar.org/handbook/, section "Advisory Opinions", "Formal Advisory Opinions", retrieved 2026-12-09. The titles below are copied as the Handbook lists them, in Handbook order. The Handbook also has a "Topical Index" and a "Formal Advisory Opinion Rules Index"; neither is reproduced.
 
-**Why only a list.** The State Bar of Georgia's Terms of Use (https://www.gabar.org/terms-of-use, read 2026-12-09) say that, other than page caching, users are "not authorized to download or modify the Website or any portion of it, except with express written consent of the State Bar", and exclude "any derivative use of this site or its contents". The opinions are therefore not bundled. Rules 4-401 through 4-404 (in `disciplinary-procedure.md`) govern Informal and Formal Advisory Opinions; read Rule 4-403 for how an opinion is issued and what weight it has, including the difference between an opinion the Supreme Court of Georgia has reviewed and one it has not.
+**Why only a list.** The State Bar of Georgia's Terms of Use (https://www.gabar.org/terms-of-use, read 2026-12-09) say that, other than page caching, users are "not authorized to download or modify the Website or any portion of it, except with express written consent of the State Bar", and exclude "any derivative use of this site or its contents". The Handbook opinion texts are excluded. [Selected Supreme Court decisions](opinions-full.md) separately reproduce FAOs 13-1, 16-2, 20-1, 22-1 and 24-1 as appendices. Rules 4-401 through 4-404 (in `disciplinary-procedure.md`) govern Informal and Formal Advisory Opinions; read Rule 4-403 for how an opinion is issued and what weight it has, including the difference between an opinion the Supreme Court of Georgia has reviewed and one it has not.
 
 **How to use.** This list tells you only that an opinion with that number exists in the Handbook as of the retrieval date. It does not say what the opinion holds, whether the Supreme Court approved it, or whether it has been withdrawn or modified. Read the opinion in the State Bar's Handbook (start at https://www.gabar.org/ and open the Handbook) before citing it. Never state an opinion's holding, date or status from memory.
 

@@ -34,3 +34,7 @@ To finish this jurisdiction: save the official rules page (RPC section and Part 
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text (63 phrase checks, all found).
 - `python3 -I tools/verify.py`: no failures for this folder. Packaged with the skill-creator packager.
 - Not done: comparison with the official page; effective-date check against the Court's rule orders; a table-of-contents match.
+
+## December 16, 2026 source check
+
+[New Jersey Supreme Court review of ACPE Opinion 745](https://www.njcourts.gov/system/files/court-opinions/2025/a_44_23.pdf) — On February 18, 2025 the Court vacated Opinion 745 on referral payments to out-of-state lawyers. Verify certification, the receiving lawyer’s role and applicable conditions under Rule 1:39-6(d) and RPC 1.5(e). Consult the Court’s opinion itself before relying on a committee digest.

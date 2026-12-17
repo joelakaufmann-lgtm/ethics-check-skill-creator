@@ -6,7 +6,9 @@
 
 State Bar Rule 15 covers admission to the bar, Rule 16 unauthorized practice, Rule 19 confidentiality of State Bar records, Rule 20 the Client Protection Fund, and Rule 21 interim administrator planning.
 
-**Not on file:** Michigan Court Rule 8.126 (temporary admission), the Revised Judicature Act provisions on attorneys (MCL 600.901 and following), and the Board of Law Examiners' policy statements.
+**Temporary admission.** Read Michigan Court Rule 8.126 in `temporary-admission.md`.
+
+**Other sources.** Check separately the Revised Judicature Act provisions on attorneys (MCL 600.901 and following), and the Board of Law Examiners' policy statements.
 
 ---
 

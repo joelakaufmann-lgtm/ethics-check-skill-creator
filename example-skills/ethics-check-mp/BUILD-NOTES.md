@@ -30,3 +30,7 @@ The [Law Revision Commission](https://cnmilaw.gov/court-rules) restricts named a
 `tools/build_mp.py` uses Poppler layout extraction. It removes the e-filing stamps, running headers and page numbers, adjusts spacing and adds headings. The 2026 alert is editorial and appears separately from the historical text. Generate the instructions from `tools/jurisdictions/mp.py` with `tools/build_skillmd.py`.
 
 The 22 numbered headings matched the table of contents in order. All nine Rule 3 grounds were identified. The extracted introduction and rule text matched the continuous PDF text after excluding navigation, editorial notes and whitespace. Checked the Rule 3 and examination order page images. Tested retrieval for reciprocal discipline and the gaps for Rule 5(d) and client confidentiality. No independent legal review or comprehensive amendment check was performed.
+
+## December 16, 2026 source check
+
+[Northern Mariana Islands Rule 5(d) adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary confirms a February 12, 2026 adoption order for confidentiality in voluntary lawyer assistance. Obtain the signed order and check exceptions and reporting duties before advising on disclosure. The announcement cannot establish the rule’s precise scope.

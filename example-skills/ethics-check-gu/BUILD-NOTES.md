@@ -1,6 +1,6 @@
 # ethics-check-gu — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_gu.py`, `tools/jurisdictions/gu.py`). **Status: Partial.** Conduct rules, disciplinary rules and admission rules are on file. No ethics opinions; no continuing legal education rule.
+Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_gu.py`, `tools/jurisdictions/gu.py`). **Status: Partial.** Conduct rules, disciplinary rules and admission rules are on file. The 2011 CLE rule attachment is included as a historical search copy. No ethics opinions.
 
 ## Sources
 
@@ -11,6 +11,7 @@ All linked from the Supreme Court of Guam's rules page, https://guamcourts.gov/c
 | `references/rpc.md` | Judiciary of Guam, "Guam Rules of Professional Conduct", stamped "COL 12/21/2023", https://guamcourts.gov/sites/default/files/Guam_Rules_of_Professional_Conduct.pdf | Preamble, Scope, 58 rules (1.0 to 8.5). No comments. |
 | `references/disciplinary-procedure.md` | "Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings", stamped "COL 05222024", https://guamcourts.gov/sites/default/files/GRLDEDP.pdf | Rules 1 to 34 (35 headings, including Rule 27.1). Appendix 1 omitted. |
 | `references/admission-discipline.md` | "Guam Rules Governing Admission to the Practice of Law", updated through Promulgation Order No. 06-007-19 (October 15, 2026), https://guamcourts.gov/sites/default/files/GRGAPL_2026-10-16.pdf | Rules 1 to 9 (43 numbered sub-rules) and Appendix A. Appendices B and C omitted. |
+| `references/admission-discipline.md` supplement | [Promulgation Order 11-004-01](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf), Supreme Court of Guam | September 26, 2011 attachment, Sections 1–9 on PDF pp. 2–7. |
 
 Method: embedded PDF text via `pdftotext -layout`; page numbers, per-page running titles and the "COL" date stamps removed; markers added. Lines holding only a number are removed by the shared cleanup, which also drops the footnote reference "1" printed on its own line on the title pages.
 
@@ -25,13 +26,19 @@ Read: the robots file of guamcourts.gov (disallows administrative and system pat
 ## Known gaps and cautions
 
 1. **No ethics opinions.** None found on the court's site; disciplinary Rule 5(c) is headed "Advisory Opinions Prohibited". Whether the Guam Bar Association publishes opinions is not confirmed.
-2. **Continuing legal education rule not on file.** The court's copy (https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) is a scanned 2011 order with a faulty text layer; it needs a hand transcription.
+2. **Continuing education.** The September 26, 2011 order applies to the 2011 reporting year. Section 9 describes the original rule. Later amendments and current forms remain unverified. The cover page and the form mentioned in Section 4(b) are outside the transcription.
 3. The four promulgation orders listed on the court's current promulgation-orders page (25-001-01, 26-001-01, 06-007-18, 26-002-01) do not concern the Rules of Professional Conduct. Orders from 2024 and the court's older list were not reviewed.
 4. The rules document's contents list omits Rule 1.0 and Rule 1.18; both are in the text. Small typographical slips in the source are kept.
 5. Not on file: Guam statutes on attorneys, Supreme Court of Guam decisions, the ABA comments (not part of the court's publication).
 
 ## Verification
 
+- The builder pins `gu_cle.pdf` in the source directory and checks the seven-page scan and nine section headings. Reviewed the page images, including the order cover, against the text layer. Corrected selected OCR discrepancies in the attachment including headings, the one-half symbol and January 31 dates. Remaining errors are possible. Use the image for any quotation.
+
 - All 56 rule numbers in the rules' contents list were matched to a heading in the text, plus Rules 1.0 and 1.18; headings are in order. All 35 disciplinary-rule headings and all 43 admission sub-rule headings matched their contents lists.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the promulgation orders themselves.
+
+## December 16, 2026 source check
+
+[Guam Promulgation Order 11-004-01 on continuing education](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — Section 3(a) of this historical scan sets an annual ten-hour requirement for active members including two hours of ethics or professionalism. Check partial-year calculations against the image and verify amendments and exemptions before counting credits. The education order supplies no advisory opinions.

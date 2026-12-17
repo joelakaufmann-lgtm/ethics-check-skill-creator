@@ -102,7 +102,7 @@ open(f'{out}/opinions-index.md', 'w').write(f"""# Arkansas Ethics Opinions: Wher
 
 <!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
 
-No advisory ethics opinion is listed or reproduced here.
+See `advisory-leads.md` for the December 16 follow-up with three verified links. The historical search below predates that discovery. Opinion texts remain external.
 
 **What was checked on {RET}.**
 

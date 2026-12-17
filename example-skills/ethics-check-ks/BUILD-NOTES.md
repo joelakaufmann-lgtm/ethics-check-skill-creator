@@ -38,3 +38,7 @@ Method: direct download of the PDF with `curl` (generic client name); embedded t
 - Rule numbers in the book's table of contents were matched to headings in the body: 57 of 57 KRPC rules, 42 of 42 discipline rules, 40 of 40 admission and CLE rules; none missing, none extra.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the per-rule web pages on the court's site; any check of 2026 orders.
+
+## December 16, 2026 source check
+
+[Kansas Bar Legal Ethics Opinion 92-5](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=95) — The court’s succession handbook reproduces this 1992 opinion on copying a client file. Check whether counsel was paid in full, discharged and facing any pending action before comparing the file request with current KRPC 1.16(d). Court hosting alone does not establish reuse rights for the bar opinion.

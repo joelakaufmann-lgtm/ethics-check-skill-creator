@@ -3,21 +3,21 @@ type: Checklist
 title: South Carolina
 description: Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping.
 tags: [ethics, us, partial, sc]
-generated: { by: Codex, at: 2026-12-17T05:31:34Z }
+generated: { by: Codex, at: 2026-12-17T06:05:15Z }
 sources:
   - id: example-skills-ethics-check-sc-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/BUILD-NOTES.md
     title: South Carolina build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 9ef832f2619b125741b117485c96c83cb4ebc5fd0abacf198785f66af8345348
+    sha256: 4ce6bf369dc2933fbe9f73410ac8330f9e215c7d21d52cd25dd44af17ee84894
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-sc-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/SKILL.md
     title: South Carolina skill
     pinpoint: Local authority and research workflow
-    sha256: 7d1a7b601a5e9f939b0fd4a4f935c1e7ecb4de046fb2721a3334b8cdb755904c
+    sha256: 1499985e6c5d21dbaa78fe027ad4cb1dd57ce051cb2528853df5bd800c267a59
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: South Carolina
@@ -42,6 +42,10 @@ The December 12, 2026 capture contains 151 Part IV entries. Start with the South
 ## What to verify
 
 Map the competing interests, disputed amount, notice and any filed action. Read Rule 1.15(e)(1) before testing the narrower procedure in (e)(2). For electronic payments, compare Rule 417 Rules 1, 2 and 5 with the original advisory opinion 25-01. Keep authorization, bank records and the underlying right to payment separate. [Source checks](../../example-skills/ethics-check-sc/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[South Carolina Ethics Advisory Opinion 22-01](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/ethics-advsory-opinion-22-01/) — For an unsolicited email from an adverse party, reconstruct any invitation to consult and the sender’s expectations under Rule 1.18, comment 2. The advisory opinion turns on the particular interaction. Check the Bar’s current text and publication terms.
 
 ## Where to search
 

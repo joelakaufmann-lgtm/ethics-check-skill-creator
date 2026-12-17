@@ -4,7 +4,7 @@
 
 **Source:** Louisiana Attorney Disciplinary Board, "Louisiana Rules of Professional Conduct, With amendments through May 10, 2023", https://www.ladb.org/docs/Publication/ROPC/ROPC.pdf, retrieved 2026-12-09 by direct download. The Board is the publisher named on the title page; its site linked this file as the current rules on the retrieval date. Text extracted with `pdftotext -layout`; page numbers and the per-page footer "With amendments through May 10, 2023." removed; `## Rule` markers added. Nothing reworded.
 
-**Currency caution.** The edition date printed on the source is May 10, 2023. Whether the Supreme Court of Louisiana has amended the rules since then was not confirmed in this build: the Court's own rules pages (https://www.lasc.org/Supreme_Court_Rules) could not be read by direct download. Confirm the current text there before relying on a rule.
+**Currency caution.** A fresh download from the Board on December 16, 2026 matched the PDF used here (SHA-256 264eb05bad5c5e7c8d454586181c026ec54b7fc1c21e6b0dcad875bf91ee887d). The printed edition still ends May 10, 2023. Check for intervening orders at https://www.lasc.org/Supreme_Court_Rules before relying on a rule.
 
 This publication contains the rules only. It prints no comments. The IOLTA rules appear inside Rule 1.15.
 

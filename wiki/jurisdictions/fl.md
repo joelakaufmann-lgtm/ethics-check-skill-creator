@@ -3,14 +3,14 @@ type: Checklist
 title: Florida
 description: Follow the Chapter 4 reference into Chapter 5 for trust accounting.
 tags: [ethics, us, partial, fl]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-fl-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-fl/BUILD-NOTES.md
     title: Florida build notes
     pinpoint: Sources, edition and coverage
-    sha256: 1750c0f5fd40ecb0f6f51ed9607d588360d3e51c0b93f701bb25d6612a063351
+    sha256: 518ad39edb2e2572e8138c728167cab8af51a35a70d2fa6bdf7fb66e1f8e1f4c
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Florida
@@ -33,6 +33,10 @@ The October 22, 2026 snapshot covers RRTFB Chapters 1, 3, 4, 5, 10, 14, 15 and 1
 ## What to verify
 
 Start a trust account search with Rule 4-1.15 in the conduct file, then open the admission and discipline file for Rules 5-1.1 and 5-1.2. Check both chapters against the Bar’s publication for the relevant date. [Source record](../../example-skills/ethics-check-fl/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Florida Bar Ethics Opinion 25-1](https://www.floridabar.org/etopinions/opinion-25-1/) — For a listserv or group discussion, test whether the facts, audience and prior posts together identify a representation. Check consent or a specific Rule 4-1.6 exception before posting. Bar redistribution limits keep the opinion online.
 
 ## Where to search
 

@@ -1,24 +1,24 @@
 ---
 type: Checklist
 title: Tennessee
-description: Resolve conflicting status flags before counting distinct Board opinions.
-tags: [ethics, us, partial, tn]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+description: Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163.
+tags: [ethics, us, complete, tn]
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-tn-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-tn/BUILD-NOTES.md
     title: Tennessee build notes
     pinpoint: Sources, edition and coverage
-    sha256: a1a5368220d80f19a9acce238ceb567bf304a7856b6b08eb55179662cf27935c
+    sha256: 89dded145b6135703653fb7752c51d7bb81e42001ec48a7c6334da8526187cc0
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Tennessee
 document_kind: research-guide
-trigger: Resolve conflicting status flags before counting distinct Board opinions.
+trigger: Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163.
 origin: seeded
 code: tn
-coverage: Partial
+coverage: Complete
 opinions: Texts
 ---
 
@@ -26,15 +26,17 @@ opinions: Texts
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-tn](../../example-skills/ethics-check-tn/SKILL.md) · [Build notes](../../example-skills/ethics-check-tn/BUILD-NOTES.md)
+**Complete** · [ethics-check-tn](../../example-skills/ethics-check-tn/SKILL.md) · [Build notes](../../example-skills/ethics-check-tn/BUILD-NOTES.md)
 
-> **Open question.** Two entries for 2017-F-163 show different status information. Check both listings and the original document.
-
-The conduct file is an unconfirmed Descrybe copy of Rule 8. The Board index has 204 rows. Rule 9 and admission rules are missing. [Library entry](../../example-skills/README.md)
+Supreme Court Rules 6, 7, 8, 9, 19 and 21, plus 204 Board opinion entries. Both records of 2017-F-163 are flagged vacated. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
-Compare both Board listings for Opinion 2017-F-163 with the issuer’s records. Only one entry carries a vacatur flag, so the 204 rows cannot establish either the number or status of distinct opinions. [Source record](../../example-skills/ethics-check-tn/BUILD-NOTES.md)
+The court publication of Rule 8 replaces the earlier unconfirmed copy. Count the 204 Board rows as listings. A duplicate does not establish a distinct opinion. [Source record](../../example-skills/ethics-check-tn/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Board opinion archive](https://www.tbpr.org/for-legal-professionals/formal-ethics-opinions) — The Board entries for 2017-F-163 disagree on status. The Supreme Court vacated the opinion in M2018-01932-SC-BAR-BP. Both records now flag that action. Check later Rule 9 orders before calculating a deadline.
 
 ## Where to search
 
@@ -43,9 +45,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | Subject | Local starting point |
 |---|---|
 | [Conduct](../../example-skills/ethics-check-tn/references/rpc.md) | 1.6 · 1.7 · 1.15 |
-| [Admission and related materials](../../example-skills/ethics-check-tn/references/admission-discipline.md) | Gap record |
-| [Discipline](../../example-skills/ethics-check-tn/references/disciplinary-procedure.md) | Gap record |
-| [Opinion leads](../../example-skills/ethics-check-tn/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-tn/references/opinions-full.md) | Check vacatur and duplicate records |
+| [Admission and related materials](../../example-skills/ethics-check-tn/references/admission-discipline.md) | Rules 6, 7, 19 and 21 |
+| [Discipline](../../example-skills/ethics-check-tn/references/disciplinary-procedure.md) | Rule 9, including the December 4 text |
+| [Opinion leads](../../example-skills/ethics-check-tn/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-tn/references/opinions-full.md) | 204 entries including a duplicate vacated opinion |
 
 ## Compare
 

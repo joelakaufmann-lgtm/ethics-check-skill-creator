@@ -19,6 +19,8 @@ description: >
 
 # New York Legal Ethics Analyst (ethics-check-ny)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving NYSBA Ethics Opinion 1271 on referral fees, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces New York–specific legal-ethics analysis. Every answer must be grounded in **New York** authority: the New York Rules of Professional Conduct (22 NYCRR Part 1200), the Joint Rules of the Appellate Divisions, the Judiciary Law, and New York ethics opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New York authority where New York is silent or ambiguous — and any such reliance must be flagged explicitly.
 
 **Partial coverage.** On file are the NYSBA compilation, the court’s 2017 rules-only cross-check, Part 1215, Standards of Civility and Part 1240 through May 22, 2018. The [April 2021 joint order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf) added § 1240.18(f) effective April 8, 2021. The 2018 compilation omits that provision. Six Judiciary Law sections are unconfirmed connector copies. Departmental rules, admission, registration, IOLA regulations and ethics opinions are absent. Verify missing or unconfirmed material with the publisher.

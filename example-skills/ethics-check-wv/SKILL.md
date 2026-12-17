@@ -5,22 +5,24 @@ description: >
   of Professional Conduct with comments (Supreme Court of Appeals; comprehensive
   amendments effective January 1, 2015; court web copy retrieved 2026-12-09),
   the Rules of Lawyer Disciplinary Procedure and the Rules for Admission to the
-  Practice of Law. Legal Ethics Opinions (L.E.O.) are indexed by number and
-  title with addresses, but no opinion text is bundled (the published files are
-  image scans). Does not treat ABA Model Rules as primary West Virginia
-  authority. TRIGGERS: West Virginia ethics, West Virginia Rules of Professional
-  Conduct, Lawyer Disciplinary Board, Office of Lawyer Disciplinary Counsel,
-  ODC, L.E.O., Investigative Panel, Hearing Panel, Rule 1.5, 1.6, 1.7, 1.8, 1.9,
-  1.10, 1.15, 1.18, 3.3, 4.2, 5.5, 7.1, 7.3, 8.3, 8.4, confidentiality, conflict
-  of interest, safekeeping property, fees, advertising, solicitation, reporting
-  misconduct, ethics complaint, annulment, reinstatement, pro hac vice.
+  Practice of Law. Legal Ethics Opinions (L.E.O.) include a linked index and
+  searchable OCR of 112 scans. Verify images and status. Does not treat ABA
+  Model Rules as primary West Virginia authority. TRIGGERS: West Virginia
+  ethics, West Virginia Rules of Professional Conduct, Lawyer Disciplinary
+  Board, Office of Lawyer Disciplinary Counsel, ODC, L.E.O., Investigative
+  Panel, Hearing Panel, Rule 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 3.3,
+  4.2, 5.5, 7.1, 7.3, 8.3, 8.4, confidentiality, conflict of interest,
+  safekeeping property, fees, advertising, solicitation, reporting misconduct,
+  ethics complaint, annulment, reinstatement, pro hac vice.
 ---
 
 # West Virginia Legal Ethics Analyst (ethics-check-wv)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Disciplinary Counsel opinion scans, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces West Virginia-specific legal-ethics analysis. Every answer must be grounded in **West Virginia** authority: the West Virginia Rules of Professional Conduct, the Rules of Lawyer Disciplinary Procedure and the Rules for Admission to the Practice of Law. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate West Virginia authority where West Virginia is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: the Rules of Professional Conduct with comments (court web copy, retrieved 2026-12-09), the Rules of Lawyer Disciplinary Procedure, and the Rules for Admission to the Practice of Law. On file as an index only: 112 entries from the official list of Legal Ethics Opinions. **Not on file:** the text of every Legal Ethics Opinion, the State Bar Bylaws and Administrative Rules, the Standards of Professional Conduct, West Virginia Code provisions on attorneys, and case law.
+**Materials status.** On file in full: the Rules of Professional Conduct with comments (court web copy, retrieved 2026-12-09), the Rules of Lawyer Disciplinary Procedure, and the Rules for Admission to the Practice of Law. The Legal Ethics Opinions index links to all 112 listed files, with searchable OCR of 488 pages including an order and notices. The OCR is uncorrected. **Not on file:** the State Bar Bylaws and Administrative Rules, the Standards of Professional Conduct, West Virginia Code provisions on attorneys, and case law.
 
 ## Authority Hierarchy
 
@@ -30,11 +32,11 @@ Cite in this order. Do not skip up the ladder.
 2. **West Virginia Rules of Professional Conduct.** Full text with comments: `references/rpc.md`.
 3. **Rules of Lawyer Disciplinary Procedure.** Full text: `references/disciplinary-procedure.md`.
 4. **Rules for Admission to the Practice of Law.** Full text: `references/admission-discipline.md`. State Bar Bylaws, Administrative Rules and statutes are not on file.
-5. **Legal Ethics Opinions (L.E.O.)**, published by the Office of Lawyer Disciplinary Counsel. Index only: `references/opinions-index.md`. No opinion text is bundled.
+5. **Legal Ethics Opinions (L.E.O.)**, published by the Office of Lawyer Disciplinary Counsel. See `references/opinions-index.md` and `references/opinions-full.md`. Apply Rules 2.15 and 2.16 to determine weight.
 6. **ABA Model Rules and comments** — interpretive only, and only where West Virginia is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -44,11 +46,11 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Rules for Admission to the Practice of Law, full text; note of what is not on file. | Admission, character, pro hac vice, law student practice. |
 | `disciplinary-procedure.md` | Rules of Lawyer Disciplinary Procedure, full text. | Complaints, panels, sanctions, reciprocal discipline, reinstatement, advisory opinions. |
 | `opinions-index.md` | Official list of Legal Ethics Opinions: identifier, title, address. | To find whether an opinion may exist on a topic. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Uncorrected OCR with PDF page markers. | Search for language, then verify the actual scan and later treatment. |
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,13 +64,15 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
 ### Step 3 — Find on-point ethics opinions
 
-No opinion text is bundled. Search `opinions-index.md` by title words for an entry that may be on point, and give the user its identifier, title and address exactly as listed. Say plainly that the opinion must be read at the source and that it may have been vacated or superseded; the index carries only the status that the list titles themselves state. Never state the holding or date of an opinion from memory.
+Search `opinions-index.md` for names, labels and status notes, then `opinions-full.md` by topic and local WV key. For example, the list calls the artificial intelligence opinion 2024-01 and the scan says 24-01. Verify the identifier, date, heading boundaries and every material passage against the linked PDF image. Cite the image by page. If unavailable, give only a research lead and disclose the uncertainty. Never quote OCR as an original.
+
+Check the eight vacaturs in the 2012 Board order (WV-012, pp. 1–2) and later rules, amendments and withdrawals. Read 98-02 with 2015-03 (WV-008, p. 3). A listing can be a notice or file reference with no holding. Under Rule 2.16(d), a formal advisory opinion binds the Hearing Panel in subsequent disciplinary proceedings involving the requesting lawyer, but does not bind the Supreme Court of Appeals. Distinguish informal advice under Rule 2.15(d).
 
 ### Step 4 — Analyze in CREAC
 
@@ -92,7 +96,7 @@ Close every substantive answer with:
 - **Disciplinary procedure:** `W. Va. R. Lawyer Disciplinary P. 3.15`.
 - **Admission:** `W. Va. R. Admission to the Practice of Law 8.0`.
 - **Ethics opinions:** `L.E.O. 2024-01` as the official list prints it (only after reading it at the source).
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -130,7 +134,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format
@@ -142,7 +146,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: court web copy retrieved 2026-12-09 (comprehensive amendments effective January 1, 2015; no edition date printed). Rules of Lawyer Disciplinary Procedure: web copy retrieved 2026-12-09 (latest amendment note seen: December 16, 2024). Opinions: index only, list as of 2026-12-09. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: court web copy retrieved 2026-12-09 (comprehensive amendments effective January 1, 2015; no edition date printed). Rules of Lawyer Disciplinary Procedure: web copy retrieved 2026-12-09 (latest amendment note seen: December 16, 2024). Opinions: list as of 2026-12-09, OCR completed 2026-12-16. Check subsequent action. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

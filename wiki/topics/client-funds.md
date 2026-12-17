@@ -3,7 +3,7 @@ type: Checklist
 title: Where to look for client funds and trust accounting
 description: Follow client money and trust account references across conduct and accounting files.
 tags: [ethics, research, client-funds]
-generated: { by: Codex, at: 2026-12-17T05:32:13Z }
+generated: { by: Codex, at: 2026-12-17T06:01:23Z }
 sources:
   - id: example-skills-ethics-check-nv-skill
     kind: authorised-local
@@ -99,5 +99,5 @@ The [Nevada](../jurisdictions/nv.md) [skill’s authority list](../../example-sk
 
 ## When the main rule is missing
 
-- [Kentucky](../jurisdictions/ky.md) has [unconfirmed connector text](../../example-skills/ethics-check-ky/references/rpc.md). Other provisions mention trust accounts, but the search for SCR 3.130(1.15) failed. Check the official table of contents, numbering and text through the [source record](../../example-skills/ethics-check-ky/BUILD-NOTES.md).
+- [Kentucky](../jurisdictions/ky.md) has [unconfirmed connector text](../../example-skills/ethics-check-ky/references/rpc.md). Other provisions mention trust accounts, but the search for SCR 3.130(1.15) failed. Check the official table of contents, numbering and text through the [source record](../../example-skills/ethics-check-ky/BUILD-NOTES.md). The [separate Kentucky order](../../example-skills/ethics-check-ky/references/future-order-2027.md) is scheduled for July 1, 2027. Obtain the operative rule for earlier conduct.
 - The [Northern Mariana Islands](../jurisdictions/mp.md) [conduct file](../../example-skills/ethics-check-mp/references/rpc.md) contains a local reference to the ABA Model Rules. The [gaps list](../../example-skills/ethics-check-mp/BUILD-NOTES.md) identifies missing model text and trust materials. Establish the relevant edition, local modifications and separate accounting sources before proceeding.

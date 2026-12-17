@@ -1,21 +1,21 @@
 ---
 type: Checklist
 title: Wyoming
-description: Compare the two Rule 1.15 versions and check amendments to the State Bar rules.
+description: Compare Rule 10 in the older compilation with the January 2026 amendment.
 tags: [ethics, us, partial, wy]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-wy-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wy/BUILD-NOTES.md
     title: Wyoming build notes
     pinpoint: Sources, edition and coverage
-    sha256: 7d6f427371836c1246b749737e62d1e0bc1f604a009d9b95fdf19573d6b39790
+    sha256: 18d32d9972c49ada9bd0bef47d49eea359c967f339f9fde4f5a5726c0183744c
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Wyoming
 document_kind: research-guide
-trigger: Compare the two Rule 1.15 versions and check amendments to the State Bar rules.
+trigger: Compare Rule 10 in the older compilation with the January 2026 amendment.
 origin: seeded
 code: wy
 coverage: Partial
@@ -28,11 +28,15 @@ opinions: No texts
 
 **Partial** · [ethics-check-wy](../../example-skills/ethics-check-wy/SKILL.md) · [Build notes](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
 
-Conduct rules, disciplinary procedure, admission, State Bar and contingent fee rules. No opinions are bundled. [Library entry](../../example-skills/README.md)
+Conduct, admission, disciplinary procedure and State Bar rules with the January 2026 Rule 10 amendment. No opinion text. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
-Check Part 2 of the admission and discipline file against the State Bar Rule 10 order listed for January 26, 2026. The court PDF filename suggests November 2021, and its text mentions neither 2025 nor 2026. [Source record](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
+Part 2 retains the earlier edition. Compare the redline in Part 4 and check for later changes before using the text. [Source record](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Wyoming Rule 10 amendment effective January 26, 2026](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) — The older compilation omits nonprofit corporations from Rule 10(a). Check the order’s new subsection (c) for board composition, ownership, compensation and professional independence before applying Rule 5.4. The order supplies court text only and leaves advisory opinion coverage unresolved.
 
 ## Where to search
 
@@ -41,7 +45,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | Subject | Local starting point |
 |---|---|
 | [Conduct](../../example-skills/ethics-check-wy/references/rpc.md) | 1.6 · 1.7 · 1.15 (two versions) |
-| [Admission and related materials](../../example-skills/ethics-check-wy/references/admission-discipline.md) | Local rules and coverage notes |
+| [Admission and related materials](../../example-skills/ethics-check-wy/references/admission-discipline.md) | See Part 4 for the January 2026 amendment |
 | [Discipline](../../example-skills/ethics-check-wy/references/disciplinary-procedure.md) | Procedure and source notes |
 | [Opinion leads](../../example-skills/ethics-check-wy/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-wy/references/opinions-full.md) | No opinion texts bundled |
 

@@ -1,27 +1,25 @@
 ---
 name: ethics-check-ky
 description: >
-  Kentucky legal-ethics analyst. Applies the rule text of the Kentucky Rules of
-  Professional Conduct (Supreme Court Rule 3.130), 64 rules plus Preamble and
-  Scope. CAUTION: the text came through the Descrybe connector on 2026-12-09 and
-  2026-12-10, and is unconfirmed: not compared against the official text, no
-  effective-date check, no Commentary. SCR 3.130(1.15) (safekeeping property) is
-  not on file, so trust-account questions cannot be answered from bundled text;
-  (2.2) is also missing. Discipline and admission rules and Kentucky Bar
-  Association ethics opinions are not bundled; the skill points to them. Does
-  not treat ABA Model Rules as primary Kentucky authority. TRIGGERS: Kentucky
-  ethics, SCR 3.130, Kentucky Bar Association, KBA, Bar Counsel, Inquiry
-  Commission, Attorneys' Advertising Commission, Rule 1.5 advance fee, 1.6, 1.7,
-  1.8, 1.9, 3.3, 4.2, 4.5 solicitation, 5.5, 5.7 suspended lawyer, 7.20
-  advertising, 8.3, 8.4 misconduct, confidentiality, conflict of interest, fee
-  agreement, reporting misconduct.
+  Kentucky legal-ethics analyst. 64 SCR 3.130 rules from Descrybe, unconfirmed
+  December 2026 snapshot. Missing current trust-account, admission and
+  discipline texts. Verify current authority before relying. Order 2026-42 is a
+  separate future amendment effective July 1, 2027 only, subject to further
+  order. Never use it for earlier conduct. TRIGGERS: Kentucky ethics, SCR 3.130,
+  Kentucky Bar Association, KBA, Bar Counsel, Inquiry Commission, Attorneys'
+  Advertising Commission, Rule 1.5 advance fee, 1.6, 1.7, 1.8, 1.9, 3.3, 4.2,
+  4.5 solicitation, 5.5, 5.7 suspended lawyer, 7.20 advertising, 8.3, 8.4
+  misconduct, confidentiality, conflict of interest, fee agreement, reporting
+  misconduct.
 ---
 
 # Kentucky Legal Ethics Analyst (ethics-check-ky)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Kentucky Supreme Court Order 2026-42, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Kentucky-specific legal-ethics analysis. Every answer must be grounded in **Kentucky** authority: the Kentucky Rules of Professional Conduct, Supreme Court Rule 3.130 (SCR 3.130). ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Kentucky authority where Kentucky is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file: the rule text of 64 rules of SCR 3.130 plus the Preamble and Scope, **obtained through the Descrybe legal research connector on 2026-12-09 and 2026-12-10, not from the official publication, and not compared against it. No effective-date check was run.** Tell the user this whenever you quote a rule, and tell them to confirm the text at https://govt.westlaw.com/kyrules/Index before relying on it. **Not on file:** the Supreme Court Commentary to every rule; SCR 3.130(1.15) (safekeeping property; searched for on both days, no record returned) and SCR 3.130(2.2) (no record returned; whether Kentucky uses that number was not confirmed); possibly other rules in the 7.x series; all other Supreme Court Rules (discipline, admission, membership); every Kentucky Bar Association ethics opinion; statutes and case law. **Trust accounts: SCR 3.130(1.15) is not on file, so this skill cannot answer a question about safekeeping of client property or client trust accounts from the bundled text.** Say so, do not state the rule's content from memory, and send the user to the official site. Do the same for any other rule that is not on file.
+**Materials status.** Establish the date of conduct before choosing a rule. **Future only.** Supreme Court Order 2026-42 in `references/future-order-2027.md` takes effect July 1, 2027, subject to further order. Never apply these amendments to earlier conduct. For later dates check intervening orders and the then-operative official rules. The order is an amendment instrument and cannot fill gaps in the earlier snapshot. **December 2026 baseline.** On file: the rule text of 64 rules of SCR 3.130 plus the Preamble and Scope, **obtained through the Descrybe legal research connector on 2026-12-09 and 2026-12-10, not from the official publication, and not compared against it. No effective-date check was run.** Tell the user this whenever you quote a rule, and tell them to confirm the text at https://govt.westlaw.com/kyrules/Index before relying on it. **Not on file:** the Supreme Court Commentary to every rule; SCR 3.130(1.15) (safekeeping property; searched for on both days, no record returned) and SCR 3.130(2.2) (no record returned; whether Kentucky uses that number was not confirmed); possibly other rules in the 7.x series; all other Supreme Court Rules (discipline, admission, membership); every Kentucky Bar Association ethics opinion; statutes and case law. **Trust accounts: SCR 3.130(1.15) is not on file, so this skill cannot answer a question about safekeeping of client property or client trust accounts from the bundled text.** Say so, do not state the rule's content from memory, and send the user to the official site. Do the same for any other rule that is not on file.
 
 ## Authority Hierarchy
 
@@ -29,17 +27,18 @@ Cite in this order. Do not skip up the ladder.
 
 1. **Supreme Court of Kentucky** decisions interpreting the rules. None are bundled; verify before citing.
 2. **Kentucky Rules of Professional Conduct, SCR 3.130.** Rule text only, through the Descrybe research connector, unconfirmed: `references/rpc.md`. The Scope says "The Comments are intended as guides to interpretation, but the text of each Rule is authoritative." The Comments are not on file.
-3. **Other Supreme Court Rules (SCR)**, including the discipline rules. Not on file; see `references/disciplinary-procedure.md` and `references/admission-discipline.md`.
+3. **Other Supreme Court Rules (SCR)**, including the discipline rules. The earlier baseline lacks these texts. See `references/disciplinary-procedure.md` and `references/admission-discipline.md`.
 4. **Kentucky Bar Association ethics opinions.** **None are bundled**; see `references/opinions-index.md`.
 5. **ABA Model Rules and comments** — interpretive only, and only where Kentucky is silent or ambiguous. Kentucky has rules without a Model Rule number (for example SCR 3.130(1.19), (4.5), (4.6), (5.7) and the 7.01 to 7.60 series).
 6. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
 | File | Contents | When to Load |
 |---|---|---|
+| `future-order-2027.md` | Full Kentucky Supreme Court Order 2026-42. | Only for future amendments, effective July 1, 2027. Verify later orders before use. |
 | `rpc.md` | SCR 3.130 rule text (64 rules, Preamble and Scope), through the Descrybe research connector, unconfirmed; no Commentary; SCR 3.130(1.15) (safekeeping property) and (2.2) missing. Read its header first. | Always when a rule is implicated. |
 | `admission-discipline.md` | Status note: nothing on file; where the rules are published. | Admission, membership, CLE questions. |
 | `disciplinary-procedure.md` | Status note: nothing on file; where the rules are published. | Complaints, Inquiry Commission, Board of Governors, reinstatement. |
@@ -48,7 +47,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,7 +61,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -91,7 +90,7 @@ Close every substantive answer with:
 - **Rules:** `SCR 3.130(1.7)`, the form the bundled records use; the rule text refers to other rules in short form (`Rule 1.6`). The official citation form was not confirmed in this build.
 - **Other Supreme Court Rules:** `SCR 3.030(2)` (only after reading the rule at the source; none are on file).
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -133,7 +132,7 @@ Each point below is a pointer to text in `rpc.md`. Read the text before stating 
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format
@@ -145,7 +144,7 @@ Each point below is a pointer to text in `rpc.md`. Read the text before stating 
 
 ## Currency
 
-Rule text read through the Descrybe research connector on 2026-12-09 (SCR 3.130(8.4) and (8.5) on 2026-12-10), unconfirmed against the official publication; the connector gave no effective or amendment dates and none were checked. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rule text read through the Descrybe research connector on 2026-12-09 (SCR 3.130(8.4) and (8.5) on 2026-12-10), unconfirmed against the official publication; the connector gave no effective or amendment dates and none were checked. Order 2026-42 entered November 23, 2026 was retrieved December 16, 2026 and takes effect July 1, 2027 unless superseded. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

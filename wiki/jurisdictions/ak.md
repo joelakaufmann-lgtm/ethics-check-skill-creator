@@ -3,14 +3,14 @@ type: Checklist
 title: Alaska
 description: Compare Bar Rule histories with orders and use opinion numbers to find the originals.
 tags: [ethics, us, partial, ak]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-ak-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ak/BUILD-NOTES.md
     title: Alaska build notes
     pinpoint: Sources, edition and coverage
-    sha256: 95f9a9e8be356a5a2f49ff41235b9a498179f419457b93eb120a098f22385ba3
+    sha256: 28db16ca707cb2dfce76b40fad00dafedcd0b0563b53ba5621963237ccdf7a7a
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Alaska
@@ -33,6 +33,10 @@ Conduct rules and Alaska Bar Rules on file. Ethics opinions indexed by number an
 ## What to verify
 
 Compare Bar Rules 2–5 with Supreme Court Order 2054 and later orders. The history notes cite the order, but neither court PDF prints an edition date. [Source record](../../example-skills/ethics-check-ak/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Alaska Bar Ethics Opinion 2026-1](https://alaskabar.org/wp-content/uploads/2026-1.pdf) — A motion to withdraw can put a client’s confidences at risk. Check Rule 1.16 and the tribunal’s requirements, then test each proposed disclosure under Rule 1.6 before explaining good cause. The Bar’s PDF remains external pending reuse clearance.
 
 ## Where to search
 

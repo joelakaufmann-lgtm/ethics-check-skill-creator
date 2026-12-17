@@ -3,21 +3,21 @@ type: Checklist
 title: Vermont
 description: Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
 tags: [ethics, us, partial, vt]
-generated: { by: Codex, at: 2026-12-17T05:31:34Z }
+generated: { by: Codex, at: 2026-12-17T06:05:15Z }
 sources:
   - id: example-skills-ethics-check-vt-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/BUILD-NOTES.md
     title: Vermont build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: e74895ded8a91b0554f315522d42ac2203b01bdbda753f368f5207a62487e399
+    sha256: 47cf881db5ad685efd5a371105457bf785ff4e128fa440a0c022328fb481bc2e
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-vt-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/SKILL.md
     title: Vermont skill
     pinpoint: Local authority and research workflow
-    sha256: 5ec104524d2def3c3972b2f2b9228045bba81eb40585e046dde34c5ccd36a562
+    sha256: eb6c751bbffb905b3a815743e6cb8ef0603f39fb2010dfcc4b5bd96386155bc6
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Vermont
@@ -42,6 +42,10 @@ The historical conduct and discipline texts have separate amendment notes. The J
 ## What to verify
 
 For confidential information, start with Rule 1.6 and read the dated additions before relying on an exception. For client money, read 1.15 and the separate 1.15A through 1.15C provisions. Check the conflicts index for multiple links under one label and look for later action by the issuer. [Source checks](../../example-skills/ethics-check-vt/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Vermont Advisory Ethics Opinion 00-03](https://www.vtbar.org/wp-content/uploads/2021/03/00-03.pdf) — When a client discharges appointed counsel before a hearing, check the appointment order and whether the court has allowed withdrawal. Compare this historical opinion with current Rule 1.16 and the tribunal’s procedural rules. Read the Bar PDF directly pending reuse review.
 
 ## Where to search
 

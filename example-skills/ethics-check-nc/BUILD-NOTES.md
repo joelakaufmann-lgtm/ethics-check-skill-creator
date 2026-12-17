@@ -26,3 +26,7 @@ The North Carolina State Bar is a state agency and the rules are codified in the
 - 67 pages listed on the State Bar's rules page; 67 retrieved and converted.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the Administrative Code as published by the Office of Administrative Hearings.
+
+## December 16, 2026 source check
+
+[North Carolina State Bar discipline rule .0127](https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/governing-rules/1b-discipline-and-disability-rules/0100-discipline-and-disability-of-attorneys/0127-imposition-of-discipline-findings-of-incapacity-or-disability-notice-to-courts/) — For notice after a final determination, distinguish discipline under paragraph (a) from incapacity or disability under (b). Check the specific order, decision maker and required recipients against the current 27 NCAC 1B text. Review the Bar’s publication terms before including its compilation.

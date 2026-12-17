@@ -1,6 +1,6 @@
 # Jurisdiction and skill directory
 
-[Home](../index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
+[Home](../index.md) · [U.S. coverage review](../coverage/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
 
 ## United States
 
@@ -12,27 +12,27 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Alaska](../jurisdictions/ak.md) | `ak` | Partial | Index only | Compare Bar Rule histories with orders and use opinion numbers to find the originals. |
 | [American Samoa](../jurisdictions/as.md) | `as` | Partial | No texts | Follow High Court Rule 104 to the separate model text and establish its edition. |
 | [Arizona](../jurisdictions/az.md) | `az` | Partial | Texts | Separate the Ethical Rule index from the small selection of texts and the UPL series. |
-| [Arkansas](../jurisdictions/ar.md) | `ar` | Partial | No texts | Trace the December 2025 changes to the conduct rules and Preamble. |
-| [California](../jurisdictions/ca.md) | `ca` | Partial | Texts | Match the 2023 rules with Title 9 and check gaps in the COPRAC series. |
+| [Arkansas](../jurisdictions/ar.md) | `ar` | Partial | Index only | Check three historical advisory opinion leads against later rule changes. |
+| [California](../jurisdictions/ca.md) | `ca` | Complete | Texts | Compare the 2026 conduct rules, the State Bar Act and the November procedure rules. |
 | [Colorado](../jurisdictions/co.md) | `co` | Partial | No texts | Read the 2023 volume together with the later rule change orders. |
 | [Connecticut](../jurisdictions/ct.md) | `ct` | Partial | No texts | Check the 2026 Practice Book and the effective dates of later Chapter 2 changes. |
 | [Delaware](../jurisdictions/de.md) | `de` | Partial | Index only | Distinguish the date of an order from the effective date of the amended rule. |
 | [District of Columbia](../jurisdictions/dc.md) | `dc` | Partial | Texts | Find admissions and unauthorized practice materials here, with conduct rules still missing. |
 | [Florida](../jurisdictions/fl.md) | `fl` | Partial | Index only | Follow the Chapter 4 reference into Chapter 5 for trust accounting. |
-| [Georgia](../jurisdictions/ga.md) | `ga` | Partial | Index only | Reconcile the Handbook’s contents with its body and check reuse limits. |
-| [Guam](../jurisdictions/gu.md) | `gu` | Partial | No texts | Compare the conduct headings with the shorter contents list. |
+| [Georgia](../jurisdictions/ga.md) | `ga` | Complete | Texts | Check five Supreme Court advisory appendices and their approval history. |
+| [Guam](../jurisdictions/gu.md) | `gu` | Partial | No texts | Check the 2011 CLE order against its scan and later amendments. |
 | [Hawaiʻi](../jurisdictions/hi.md) | `hi` | Complete | Texts | Check competing Board dates, opinion status and the missing accounting rules. |
 | [Idaho](../jurisdictions/id.md) | `id` | Complete | Texts | Check opinion scans against page images, particularly the missing page in Opinion 81. |
 | [Illinois](../jurisdictions/il.md) | `il` | Partial | Index only | Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately. |
-| [Indiana](../jurisdictions/in.md) | `in` | Partial | Texts | Compare the conduct contents date to the website date and later orders. |
-| [Iowa](../jurisdictions/ia.md) | `ia` | Partial | No texts | Follow Chapter 32 history notes to the individual amendment orders. |
+| [Indiana](../jurisdictions/in.md) | `in` | Complete | Texts | Match all 13 Commission opinions and distinguish the separate ISBA series. |
+| [Iowa](../jurisdictions/ia.md) | `ia` | Partial | No texts | Check the commission rules and verify the Chapter 44 forms in the official PDF. |
 | [Kansas](../jurisdictions/ks.md) | `ks` | Partial | No texts | Trace older references to Rule 226 through the renumbering record. |
-| [Kentucky](../jurisdictions/ky.md) | `ky` | Partial | No texts | Verify the connector copy and obtain the missing safekeeping provision separately. |
-| [Louisiana](../jurisdictions/la.md) | `la` | Partial | Texts | Match two labels for one opinion and locate Rule XIX separately. |
+| [Kentucky](../jurisdictions/ky.md) | `ky` | Partial | No texts | Keep the July 2027 order separate from the missing current safekeeping rule. |
+| [Louisiana](../jurisdictions/la.md) | `la` | Complete | Texts | Read Rule XIX and its appendices with the relevant court orders. |
 | [Maine](../jurisdictions/me.md) | `me` | Complete | Texts | Reconcile the directory rating with the build’s warning about incomplete opinions. |
 | [Maryland](../jurisdictions/md.md) | `md` | Partial | No texts | Trace advance fees to the July 2025 change and check competing versions of Rule 19-728. |
 | [Massachusetts](../jurisdictions/ma.md) | `ma` | Partial | No texts | Check the compilation against the court’s editions and obtain the IOLTA guidelines. |
-| [Michigan](../jurisdictions/mi.md) | `mi` | Partial | Texts | Check the MRPC list against separate State Bar opinion records. |
+| [Michigan](../jurisdictions/mi.md) | `mi` | Complete | Texts | Check the 396 indexed opinions against the wider directory and MCR 8.126. |
 | [Minnesota](../jurisdictions/mn.md) | `mn` | Complete | Texts | Distinguish the 11 opinion texts from the 15 repeal entries. |
 | [Mississippi](../jurisdictions/ms.md) | `ms` | Partial | No texts | Reconcile the 56-item list with 57 conduct headings. |
 | [Missouri](../jurisdictions/mo.md) | `mo` | Partial | No texts | Compare the unconfirmed Rule 4 sequence with the court’s contents and forms. |
@@ -44,26 +44,26 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [New Mexico](../jurisdictions/nm.md) | `nm` | Partial | No texts | Verify the withdrawal history behind empty rule headings. |
 | [New York](../jurisdictions/ny.md) | `ny` | Partial | No texts | Trace the missing withdrawal and discipline amendments through the joint orders. |
 | [North Carolina](../jurisdictions/nc.md) | `nc` | Partial | No texts | Trace conduct pages to history notes and find separate discipline sources. |
-| [North Dakota](../jurisdictions/nd.md) | `nd` | Partial | No texts | Search for both prospective and potential clients when locating Rule 1.18. |
+| [North Dakota](../jurisdictions/nd.md) | `nd` | Partial | Index only | Match 359 topic references to 226 distinct opinion links. |
 | [Northern Mariana Islands](../jurisdictions/mp.md) | `mp` | Partial | No texts | Check the Rule 5(d) order, incorporated text and conflicting exam citations. |
 | [Ohio](../jurisdictions/oh.md) | `oh` | Complete | Texts | Separate the status list cutoff from the date of an advisory opinion. |
 | [Oklahoma](../jurisdictions/ok.md) | `ok` | Partial | Index only | Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers. |
 | [Oregon](../jurisdictions/or.md) | `or` | Partial | No texts | Recover the comparison tables for older disciplinary rule numbers. |
 | [Pennsylvania](../jurisdictions/pa.md) | `pa` | Partial | No texts | Resolve the duplicate Rule 403 headings in Chapter 83. |
 | [Puerto Rico](../jurisdictions/pr.md) | `pr` | Partial | No texts | Compare the Spanish 2026 conduct materials with the former code and later orders. |
-| [Rhode Island](../jurisdictions/ri.md) | `ri` | Partial | Texts | Trace older numbering in the general opinions and find numbered opinions separately. |
+| [Rhode Island](../jurisdictions/ri.md) | `ri` | Complete | Texts | Compare 29 numbered Panel opinions with the separate general series. |
 | [South Carolina](../jurisdictions/sc.md) | `sc` | Partial | Index only | Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping. |
 | [South Dakota](../jurisdictions/sd.md) | `sd` | Partial | No texts | Check the codified appendix against later orders and account for omitted comments. |
-| [Tennessee](../jurisdictions/tn.md) | `tn` | Partial | Texts | Resolve conflicting status flags before counting distinct Board opinions. |
+| [Tennessee](../jurisdictions/tn.md) | `tn` | Complete | Texts | Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163. |
 | [Texas](../jurisdictions/tx.md) | `tx` | Complete | Texts | Search the committee series by number to catch entries without topic tags. |
-| [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Partial | No texts | Match Rule 211 and Rules 201–207 to the conduct date and current disciplinary body. |
-| [Utah](../jurisdictions/ut.md) | `ut` | Partial | No texts | Compare chapter numbering and index labels for rules with missing dates. |
+| [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Partial | No texts | Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings. |
+| [Utah](../jurisdictions/ut.md) | `ut` | Partial | Index only | Check Standing Order 15 and the first page of advisory opinion listings. |
 | [Vermont](../jurisdictions/vt.md) | `vt` | Partial | Index only | Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition. |
-| [Virginia](../jurisdictions/va.md) | `va` | Partial | No texts | Find Rule 6.5 directly in the text and check Paragraph 13 for discipline. |
+| [Virginia](../jurisdictions/va.md) | `va` | Complete | Texts | Trace LEO approvals, amendments and vacatur by order date. |
 | [Washington](../jurisdictions/wa.md) | `wa` | Complete | Texts | Inspect the 1,492 advisory opinion sections for missing text and status flags. |
-| [West Virginia](../jurisdictions/wv.md) | `wv` | Partial | Index only | Check the 2012 vacatur order before relying on an older scanned opinion. |
+| [West Virginia](../jurisdictions/wv.md) | `wv` | Complete | Texts | Search 488 OCR pages and verify vacaturs against the Board scans. |
 | [Wisconsin](../jurisdictions/wi.md) | `wi` | Partial | No texts | Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline. |
-| [Wyoming](../jurisdictions/wy.md) | `wy` | Partial | No texts | Compare the two Rule 1.15 versions and check amendments to the State Bar rules. |
+| [Wyoming](../jurisdictions/wy.md) | `wy` | Partial | No texts | Compare Rule 10 in the older compilation with the January 2026 amendment. |
 
 ## International source guides
 

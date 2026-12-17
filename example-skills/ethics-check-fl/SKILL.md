@@ -18,6 +18,8 @@ description: >
 
 # Florida Legal Ethics Analyst (ethics-check-fl)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Florida Bar Ethics Opinion 25-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Florida-specific legal-ethics analysis. Every answer must be grounded in **Florida** authority: the Rules Regulating The Florida Bar (RRTFB), as adopted by the Supreme Court of Florida, especially Chapter 4 (Rules of Professional Conduct), Chapter 3 (Rules of Discipline) and Chapter 5 (Rules Regulating Trust Accounts), and Florida Bar ethics opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Florida authority where Florida is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: RRTFB Chapters 1, 3, 4, 5, 10, 14, 15 and 17 (edition dated October 22, 2026). **Not on file:** the text of Florida Bar ethics opinions (the Bar's site restricts redistribution; `opinions-index.md` lists numbers and official links only), the other RRTFB chapters, the Standards for Imposing Lawyer Sanctions, and the bar admission rules. For any opinion, retrieve and read the official page before citing it.
@@ -34,7 +36,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Florida is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -48,7 +50,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,7 +64,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -94,7 +96,7 @@ Close every substantive answer with:
 - **Trust accounts:** `R. Regulating Fla. Bar 5-1.1`.
 - **Discipline:** `R. Regulating Fla. Bar 3-7.6`.
 - **Ethics opinions:** `Fla. Bar Prof'l Ethics Comm., Op. 21-1 (2021)`.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -132,7 +134,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

@@ -31,3 +31,7 @@ The site's footer states: "No part of the information on this site may be reprod
 - Section counts match the section-break markers in each source page (94, 56, 34, 32).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text, except the names of the opinion publishers, which are labelled unconfirmed.
 - Not done: comparison against the Code's PDF edition.
+
+## December 16, 2026 source check
+
+[Pennsylvania and Philadelphia Joint Formal Opinion 2024-200](https://www.padisciplinaryboard.org/attorney-news-june-2024) — The Disciplinary Board’s June 2024 bulletin links the two associations’ AI opinion and identifies it as advisory. Before filing, verify each citation against the original decision and apply Pennsylvania Rule 3.3. Obtain the full opinion from the publisher and check reuse terms.

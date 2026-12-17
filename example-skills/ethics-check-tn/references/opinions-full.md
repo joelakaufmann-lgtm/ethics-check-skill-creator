@@ -928,6 +928,8 @@ APPROVED AND ADOPTED BY THE BOARD
 
 **Source:** https://www.tbpr.org/ethic_opinions/2017-f-163-prosecutors-ethical-obligations-to-disclose-information
 
+**Court action.** Both entries for 2017-F-163 concern a vacated opinion. Do not rely on either as current guidance. See Tennessee Supreme Court, M2018-01932-SC-BAR-BP (August 23, 2019), https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf
+
 2017-F-163 - Vacated*
 
 *Vacated by the Supreme Court of Tennessee on August 23, 2019
@@ -12601,6 +12603,8 @@ APPROVED AND ADOPTED BY THE BOARD
 **Status shown on the Board's list:** none shown
 
 **Source:** https://www.tbpr.org/ethic_opinions/2017-f-163
+
+**Court action.** Both entries for 2017-F-163 concern a vacated opinion. Do not rely on either as current guidance. See Tennessee Supreme Court, M2018-01932-SC-BAR-BP (August 23, 2019), https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf
 
 2017-F-163
 

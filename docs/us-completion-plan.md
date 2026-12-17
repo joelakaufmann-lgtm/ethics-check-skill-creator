@@ -1,6 +1,6 @@
 # U.S. ethics skills · remaining source checks
 
-**December 16, 2026.** All 56 U.S. jurisdictions have installable skills. The [coverage report](jurisdictions-needed.md) lists the next check for each and explains the directory’s 47 Partial and nine Complete ratings. This plan follows seven recent builds. [Hawaiʻi](../example-skills/ethics-check-hi/BUILD-NOTES.md) and the [Northern Mariana Islands](../example-skills/ethics-check-mp/BUILD-NOTES.md) were published on December 12. Maryland, Oklahoma, South Carolina, Vermont and the U.S. Virgin Islands now have partial skills.
+**December 16, 2026.** All 56 U.S. jurisdictions have installable skills. The [coverage report](jurisdictions-needed.md) lists the next check for each and explains the directory’s 38 Partial and 18 Complete ratings. This plan follows seven recent builds. [Hawaiʻi](../example-skills/ethics-check-hi/BUILD-NOTES.md) and the [Northern Mariana Islands](../example-skills/ethics-check-mp/BUILD-NOTES.md) were published on December 12. Maryland, Oklahoma, South Carolina, Vermont and the U.S. Virgin Islands now have partial skills.
 
 ## Browser download checklist
 

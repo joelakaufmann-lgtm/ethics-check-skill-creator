@@ -1,5 +1,5 @@
-# North Dakota Ethics Opinions: Full Text
+# North Dakota ethics opinions
 
-<!-- MATERIALS STATUS (2026-12-09): NOT BUNDLED. -->
+<!-- MATERIALS STATUS (2026-12-16): NOT BUNDLED. -->
 
-No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any opinion from memory.
+See `opinions-index.md` for links organized by SBAND rule heading. No opinion text or summary is included. Check the source before making any assertion about a particular opinion.

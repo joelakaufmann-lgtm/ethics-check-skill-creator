@@ -18,7 +18,7 @@ Separate representation, disclosure and evidence questions using local search te
 
 Check the issuer, identifier, source text and status before using an opinion.
 
-[District of Columbia](../jurisdictions/dc.md) · [Hawaiʻi](../jurisdictions/hi.md) · [Nebraska](../jurisdictions/ne.md) · [Ohio](../jurisdictions/oh.md) · [Oklahoma](../jurisdictions/ok.md) · [South Carolina](../jurisdictions/sc.md) · [Vermont](../jurisdictions/vt.md)
+[District of Columbia](../jurisdictions/dc.md) · [Georgia](../jurisdictions/ga.md) · [Hawaiʻi](../jurisdictions/hi.md) · [Nebraska](../jurisdictions/ne.md) · [Ohio](../jurisdictions/oh.md) · [Oklahoma](../jurisdictions/ok.md) · [Rhode Island](../jurisdictions/ri.md) · [South Carolina](../jurisdictions/sc.md) · [Tennessee](../jurisdictions/tn.md) · [Vermont](../jurisdictions/vt.md) · [Virginia](../jurisdictions/va.md) · [West Virginia](../jurisdictions/wv.md)
 
 ## [How to read disciplinary decisions](../topics/disciplinary-lessons.md)
 
@@ -42,7 +42,7 @@ Identify the forum, regulator and professional role across overlapping systems.
 
 Match an event to the rule compilation and later orders using a worked example.
 
-[Colorado](../jurisdictions/co.md) · [Maryland](../jurisdictions/md.md) · [Nevada](../jurisdictions/nv.md) · [New York](../jurisdictions/ny.md) · [Northern Mariana Islands](../jurisdictions/mp.md) · [Vermont](../jurisdictions/vt.md)
+[California](../jurisdictions/ca.md) · [Colorado](../jurisdictions/co.md) · [Kentucky](../jurisdictions/ky.md) · [Maryland](../jurisdictions/md.md) · [Nevada](../jurisdictions/nv.md) · [New York](../jurisdictions/ny.md) · [Northern Mariana Islands](../jurisdictions/mp.md) · [Vermont](../jurisdictions/vt.md) · [Wyoming](../jurisdictions/wy.md)
 
 ## [Which skill code should I use?](../topics/skill-codes.md)
 

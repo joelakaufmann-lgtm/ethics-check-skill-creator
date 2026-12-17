@@ -7,20 +7,22 @@ description: >
   effective date 11/1/2026), the lawyer discipline and disability rules (Rules
   1-501 to 1-591), and the Rules Governing the Utah State Bar (Chapter 4:
   admission, pro hac vice, IOLTA, Fund for Client Protection, fee disputes),
-  plus MCLE rules. Utah State Bar ethics opinions are not bundled. Does not
-  treat ABA Model Rules as primary Utah authority. TRIGGERS: Utah ethics, Utah
-  Rules of Professional Conduct, Supreme Court Rules of Professional Practice,
-  Office of Professional Conduct, OPC, screening panel, Ethics and Discipline
-  Committee, Rule 1.5 fees, 1.6, 1.7, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.4, 5.5,
-  5.8 fee sharing, 7.1, 8.3, 8.4, regulatory sandbox, Standing Order No. 15,
-  licensed paralegal practitioner, pro hac vice, IOLTA, conflict of interest.
+  plus MCLE rules. Partial Bar opinion index only. Does not treat ABA Model
+  Rules as primary Utah authority. TRIGGERS: Utah ethics, Utah Rules of
+  Professional Conduct, Supreme Court Rules of Professional Practice, Office of
+  Professional Conduct, OPC, screening panel, Ethics and Discipline Committee,
+  Rule 1.5 fees, 1.6, 1.7, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.4, 5.5, 5.8 fee
+  sharing, 7.1, 8.3, 8.4, regulatory sandbox, Standing Order No. 15, licensed
+  paralegal practitioner, pro hac vice, IOLTA, conflict of interest.
 ---
 
 # Utah Legal Ethics Analyst (ethics-check-ut)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Standing Order 15, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Utah-specific legal-ethics analysis. Every answer must be grounded in **Utah** authority: the Utah Rules of Professional Conduct and the other Supreme Court Rules of Professional Practice on file. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Utah authority where Utah is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, as posted by the Utah State Courts on December 9, 2026: Chapter 3 (Rules of Professional Conduct, with comments), Chapter 1 rules 1-501 to 1-591 (discipline and disability), Chapter 4 (Rules Governing the Utah State Bar), and Chapter 1 rules 1-601 to 1-619 (MCLE) and 1-701 to 1-705 (Legal Services Innovation). **Not on file:** every Utah State Bar ethics advisory opinion, Supreme Court Standing Order No. 15, Chapter 5 (Licensed Paralegal Practitioners), Chapter 2 (Code of Judicial Conduct), Utah Code provisions, and case law.
+**Materials status.** On file in full, as posted by the Utah State Courts on December 9, 2026: Chapter 3 (Rules of Professional Conduct, with comments), Chapter 1 rules 1-501 to 1-591 (discipline and disability), Chapter 4 (Rules Governing the Utah State Bar), and Chapter 1 rules 1-601 to 1-619 (MCLE) and 1-701 to 1-705 (Legal Services Innovation). Also included are Standing Order No. 15 (amended September 21, 2022) and a first-page Bar opinion index. **Not on file:** Bar opinion texts, Chapter 5 (Licensed Paralegal Practitioners), Chapter 2 (Code of Judicial Conduct), Utah Code provisions, and case law.
 
 ## Authority Hierarchy
 
@@ -29,26 +31,26 @@ Cite in this order. Do not skip up the ladder.
 1. **Utah Supreme Court** decisions in disciplinary cases and other decisions interpreting the rules. None are bundled; verify before citing.
 2. **Utah Rules of Professional Conduct** (Supreme Court Rules of Professional Practice, Chapter 3). Full text with comments, each rule with the effective date the court site prints: `references/rpc.md`.
 3. **Lawyer discipline and disability rules** (Rules 1-501 to 1-591), including sanctions and presumptive sanctions: `references/disciplinary-procedure.md`.
-4. **Rules Governing the Utah State Bar** (Chapter 4), MCLE rules and Legal Services Innovation rules: `references/admission-discipline.md`.
-5. **Utah State Bar ethics advisory opinions.** **None are bundled**; see `references/opinions-index.md`. Rule 1-522 states that no court is bound by an ethics opinion's interpretation of the Rules of Professional Conduct, and that the OPC may not prosecute a Lawyer for conduct that complies with an ethics advisory opinion that has not been withdrawn at the time of the conduct.
+4. **Rules Governing the Utah State Bar** (Chapter 4), MCLE rules, Legal Services Innovation rules and Supreme Court Standing Order No. 15: `references/admission-discipline.md`.
+5. **Utah State Bar ethics advisory opinions.** Partial index only. See `references/opinions-index.md`. Rule 1-522 states that no court is bound by an ethics opinion's interpretation of the Rules of Professional Conduct, and that the OPC may not prosecute a Lawyer for conduct that complies with an ethics advisory opinion that has not been withdrawn at the time of the conduct.
 6. **ABA Model Rules and comments** — interpretive only, and only where Utah is silent or ambiguous. Utah's comments flag some departures from the ABA Model Rule (for example comment [15a] to Rule 5.5).
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
 | File | Contents | When to Load |
 |---|---|---|
 | `rpc.md` | Utah Rules of Professional Conduct: preamble and 55 rules with comments. | Always when a rule is implicated. |
-| `admission-discipline.md` | Chapter 4 (bar organization, admission, authorization to practice, pro hac vice, Fund for Client Protection, IOLTA, fee disputes); MCLE rules 1-601 to 1-619; Legal Services Innovation rules 1-701 to 1-705. | Admission, licensing, pro hac vice, IOLTA, MCLE, fee dispute, sandbox questions. |
+| `admission-discipline.md` | Chapter 4 (bar organization, admission, authorization to practice, pro hac vice, Fund for Client Protection, IOLTA, fee disputes); MCLE rules 1-601 to 1-619; Legal Services Innovation rules 1-701 to 1-705 and Standing Order No. 15 (Part 4). | Admission, licensing, pro hac vice, IOLTA, MCLE, fee dispute, sandbox questions. |
 | `disciplinary-procedure.md` | Rules 1-501 to 1-591: OPC, Ethics and Discipline Committee, screening panels, district court actions, diversion, sanctions, reinstatement. | Complaints, discipline procedure, sanctions, reciprocal discipline, reinstatement. |
-| `opinions-index.md` | Where ethics advisory opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | 15 first-page Bar opinion links and issue dates. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,13 +64,13 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics advisory opinions are bundled. Open `opinions-index.md` for where the Utah State Bar publishes them. Say plainly that an opinion may address the question and must be read at the source, and that Rule 1-522 (in `disciplinary-procedure.md`) gives a non-withdrawn opinion a protective effect against OPC prosecution, so checking for one matters. Never state the number, date or holding of an opinion from memory.
+Search the partial `opinions-index.md` and the full live directory. Check the operative version and withdrawal status on the date of conduct. Say plainly that an opinion may address the question and must be read at the source, and that Rule 1-522 (in `disciplinary-procedure.md`) gives a non-withdrawn opinion a protective effect against OPC prosecution, so checking for one matters. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Discipline rules:** `Utah Sup. Ct. R. Prof'l Practice 1-536`.
 - **Bar rules:** `Utah Sup. Ct. R. Prof'l Practice 4-806` (pro hac vice).
 - **Ethics opinions:** only after reading the opinion at the source, using the number the Bar prints.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -120,7 +122,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 - **Numbering.** The rules sit in the Supreme Court Rules of Professional Practice. The site notes that Rule 3-1.0 "was previously UCJA Rule 13-1.0", and one discipline rule is headed "Rule 1-511 [fka Rule 11-511]"; older authorities use that numbering.
 - **Licensed paralegal practitioners.** The preamble's preliminary note says the term "lawyer" in the rules includes licensed paralegal practitioners where consistent with their permitted scope of practice.
-- **Rule 5.4 and the sandbox.** Rule 3-5.4 (Professional Independence of a Lawyer) is Utah-specific. Rule 3-1.5(e) says fee sharing is permitted as provided in Rules 5.4 and 5.8 and Supreme Court Standing Order No. 15. The Standing Order is not on file. Rules 1-701 to 1-705 describe the Office of Legal Services Innovation and a "pilot legal regulatory sandbox".
+- **Rule 5.4 and the sandbox.** Rule 3-5.4 (Professional Independence of a Lawyer) is Utah-specific. Rule 3-1.5(e) says fee sharing is permitted as provided in Rules 5.4 and 5.8 and Supreme Court Standing Order No. 15. Read Part 4 of `admission-discipline.md`, including conditional expiration on PDF p. 1. Verify the live order, any extension and the provider’s specific authorization before concluding the activity is permitted. Rules 1-701 to 1-705 describe the Office of Legal Services Innovation and a "pilot legal regulatory sandbox".
 - **Rule 5.8 (Fee sharing between lawyers)** is a separate Utah rule; read its conditions.
 - **Advertising.** Rule 3-7.1 is the only communications rule in the active set; there are no active rules 7.2 through 7.5. Rule 3-7.6 (political contributions) appears in the full chapter view.
 - **No Rule 2.2** in the active set.
@@ -133,7 +135,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format
@@ -145,7 +147,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All rule text: as posted by the Utah State Courts on December 9, 2026; the latest effective date printed on any bundled rule is 11/1/2026. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All rule text: as posted by the Utah State Courts on December 9, 2026; the latest effective date printed on any bundled rule is 11/1/2026. Standing Order No. 15 retrieved 2026-12-16. Bar opinion metadata as of 2026-12-09, first page only. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

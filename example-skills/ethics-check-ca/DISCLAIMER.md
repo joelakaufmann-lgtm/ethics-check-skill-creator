@@ -2,7 +2,7 @@
 
 This skill is a software and research aid. It is not legal advice, and using it does not create an attorney-client relationship with the author or any contributor.
 
-The bundled materials are a snapshot of California professional-responsibility authority: the California Rules of Professional Conduct (2023 edition) and COPRAC Formal Ethics Opinions through 2026-211, and 49 California Rules of Court in Title 9 (excluding rule 9.24, retrieved December 9, 2026). The State Bar Act, the Rules of the State Bar, and the State Bar Court Rules of Procedure are not bundled; those reference files are pointers only. The law may have changed after the source materials were compiled. Users must verify current rules, statutes, ethics opinions, and court decisions against official sources before relying on any output. See `BUILD-NOTES.md` for what is and is not on file.
+The 2026 conduct rules and State Bar Act, selected State Bar divisions, November 2026 procedural rules, 49 Title 9 rules and 179 COPRAC opinions have individual edition and coverage limits. Rule 9.24 and ten known opinions are missing. The law may have changed after the source materials were compiled. Users must verify current rules, statutes, ethics opinions, and court decisions against official sources before relying on any output. See `BUILD-NOTES.md` for what is and is not on file.
 
 The skill is intended to support a lawyer's independent professional judgment. It does not replace primary-source research, conflict checks, firm policies, client consent requirements, local court rules, bar guidance, or consultation with qualified ethics counsel.
 

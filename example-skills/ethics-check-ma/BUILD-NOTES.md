@@ -42,3 +42,7 @@ Dates shown on the court's web pages on 2026-12-10: Rule 3:07 page, "Effective d
 - Every bundled rule block, with markers removed and white space ignored, was found as one unbroken run in the raw `pdftotext` output of the saved PDF (20 blocks, 0 failures).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison with Supreme Judicial Court rule orders; page-by-page comparison with the court's web pages; any opinion review.
+
+## December 16, 2026 source check
+
+[Massachusetts Board of Bar Overseers rules](https://bbopublic.massbbo.org/web/f/BBORules.pdf) — The Board publishes separate procedural rules, including §§ 2.11–2.12 on admonition and a respondent’s demand for a hearing. Compare the PDF’s amendment date and later orders with the bundled SJC Rule 4:01 before calculating a deadline. Check republication terms before copying the Board’s compilation.

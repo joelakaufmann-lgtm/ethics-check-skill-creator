@@ -2,6 +2,10 @@
 
 Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ar.py`, `tools/jurisdictions/ar.py`). **Status: Partial.** Conduct rules, disciplinary procedures and admission rules are on file in full. No ethics opinions are bundled, and no public official collection of them was found.
 
+## December 16, 2026 supplement
+
+The Arkansas Bar Association’s public ARKBAR document links identify advisory opinions 92-01, 94-01 and 95-01. Numbers and dates were checked against PDF headings. `references/advisory-leads.md` supplies these links and original research questions only. The association’s rights notice remains in place. No republication permission, current status or comprehensive archive has been established.
+
 ## Sources
 
 All from the Arkansas Judiciary's Court Rules collection, https://opinions.arcourts.gov/ark/cr/en/nav_date.do . Each rule set has an item page `https://opinions.arcourts.gov/ark/cr/en/item/<id>/index.do` and a PDF at `https://opinions.arcourts.gov/ark/cr/en/<id>/1/document.do`. "Site date" is the "Rule Current To" date on the item page.
@@ -21,7 +25,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 ## Rights check (2026-12-09)
 
 - **Court rules.** Rules of the Arkansas Supreme Court on the Arkansas Judiciary's own site. The rules site's robots file disallows only four unrelated document paths. The Judiciary's policies page (https://arcourts.gov/policies) disclaims accuracy and says users may not "present Arkansas Judiciary content as your own"; it states no other reuse restriction. Every reference file names the Arkansas Judiciary as the source.
-- **Ethics opinions.** The Arkansas Bar Association's site (https://www.arkbar.com/) was checked: home page and member-benefits page. Neither links a public collection of ethics opinions. The site shows "© 2025 Arkansas Bar Association. All rights reserved." and a privacy policy; no terms of use were found. Nothing was bundled. Whether the Association issues ethics opinions, and who may read them, was not confirmed.
+- **Ethics opinions.** The Arkansas Bar Association's site (https://www.arkbar.com/) was checked: home page and member-benefits page. Neither links a public collection of ethics opinions. The site shows "© 2025 Arkansas Bar Association. All rights reserved." and a privacy policy; no terms of use were found. The December 16 supplement confirms three historical association opinions. Public redistribution remains unconfirmed.
 - The Office of Professional Conduct page (https://arcourts.gov/professional-conduct) links attorney-disciplinary decisions. They are not advisory opinions and were not bundled.
 
 ## Known gaps and cautions
@@ -29,7 +33,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 1. **Date label on the conduct rules.** The item page says "Rule Current To 06/12/2025", but the court's "Amendments-Adoptions-Updates" list (item 18217) shows a per curiam of December 11, 2025, 2025 Ark. 221, amending the Rules of Professional Conduct effective that day. That per curiam was downloaded and compared: the bundled text contains its Preamble paragraph [22] and its amended Rule 5.3. So the text is later than its label. No later conduct-rule amendment appears on that list, but the list is itself headed "current through June 12, 2025" while containing December 2025 entries, so it may not be complete.
 2. **MCLE rules.** The same list shows a proposal of October 16, 2025 (2025 Ark. 160) to amend MCLE Rules 3 and 5 with comments due December 31, 2025. Whether it was adopted was not checked.
 3. **No table of contents** in the conduct-rules PDF. Completeness was checked by the run of rule numbers: the only break is from Rule 2.1 to Rule 2.3; no Rule 2.2 heading appears in the source.
-4. **No ethics opinions**, and the issuing body is not confirmed.
+4. The three Arkansas Bar Association research links supply no opinion text. Verify later treatment separately.
 5. Not on file: Regulations of the Arkansas Continuing Legal Education Board, JLAP rules, administrative orders (including Administrative Order No. 25, which Preamble paragraph [22] mentions), attorney-disciplinary decisions, the Arkansas Code, case law.
 6. The site also lists "[Superseded] Arkansas Model Rules of Professional Conduct" (item 1872); it was not used.
 
@@ -39,3 +43,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 - The December 11, 2025 per curiam was compared against the bundled Preamble paragraph [22] and Rule 5.3.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against other per curiam orders; any check of administrative orders.
+
+## December 16, 2026 source check
+
+[Arkansas Bar Association Advisory Opinion 92-01](https://higherlogicdownload.s3.amazonaws.com/ARKBAR/b431bcc7-935d-4530-8c1b-4e305fa123c6/UploadedImages/Ethics%20Advisory%20Opinions/92-01_Referral_Fees.pdf) — For referral fees, start with the 1992 advisory opinion and compare current Rule 1.5(e) before relying on its analysis. Identify the recipients, work allocation, responsibility and client agreement. The association’s opinion remains external pending reuse clearance.

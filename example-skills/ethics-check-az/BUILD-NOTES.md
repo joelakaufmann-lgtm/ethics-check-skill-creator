@@ -19,3 +19,7 @@
 4. The UPL advisory opinions.
 
 Imported into this library on 2026-12-09 without changes to the skill content.
+
+## December 16, 2026 source check
+
+[Arizona Supreme Court EAC EO-19-0004/0005/0007](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee) — The court’s Ethics Advisory Committee addresses disputed property under ER 1.15(f). Check the current rule, identify each known claimant and reconstruct notice and response dates before assessing a proposed distribution. This newer court series is separate from the historical State Bar index.

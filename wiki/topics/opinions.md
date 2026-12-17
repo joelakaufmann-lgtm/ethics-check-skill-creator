@@ -3,7 +3,7 @@ type: Checklist
 title: Finding an ethics opinion you can verify
 description: Check the issuer, identifier, source text and status before using an opinion.
 tags: [ethics, research, opinions]
-generated: { by: Codex, at: 2026-12-17T05:32:13Z }
+generated: { by: Codex, at: 2026-12-17T06:01:23Z }
 sources:
   - id: example-skills-ethics-check-ne-references-opinions-index
     kind: authorised-local
@@ -65,6 +65,13 @@ Keep both source identifiers. Compare the publisher’s index and the two origin
 - [Oklahoma’s index](../../example-skills/ethics-check-ok/references/opinions-index.md) includes both 242 and 242-2. The [Oklahoma skill](../jurisdictions/ok.md) flags different subjects. Compare the original documents before calling either a revision.
 - [Vermont’s conflict index](../../example-skills/ethics-check-vt/references/opinions-index.md) pairs 145 labels with 172 distinct PDF destinations. Start with the [Vermont skill](../jurisdictions/vt.md) and check the date, issuer and history of each candidate.
 - [South Carolina](../jurisdictions/sc.md) includes [three selected advisory opinion locators](../../example-skills/ethics-check-sc/references/opinions-index.md). For 25-01, check the original facts and the applicable trust-account rules before applying it to an electronic payment.
+
+## Which version is safe to cite?
+
+- [Tennessee](../jurisdictions/tn.md) has duplicate records for 2017-F-163. The [Board index](../../example-skills/ethics-check-tn/references/opinions-index.md) flags the vacatur on both entries. Verify the court action before using an apparent match.
+- For [Virginia](../jurisdictions/va.md), match the number and the date in the [court register](../../example-skills/ethics-check-va/references/opinions-index.md). Approval of LEO 1890 was vacated in 2020 and a modified version was approved in 2021.
+- The [Georgia court appendices](../../example-skills/ethics-check-ga/references/opinions-full.md) show why the [Handbook list](../jurisdictions/ga.md) alone cannot establish a holding. Compare any modifications and later corrections to the final court text.
+- For [Rhode Island](../jurisdictions/ri.md), distinguish the general series from the [numbered Panel opinions](../../example-skills/ethics-check-ri/references/numbered-2025-26.md). For [West Virginia](../jurisdictions/wv.md) use the [scanned sources](../../example-skills/ethics-check-wv/references/opinions-index.md) to verify each OCR match.
 
 ## Three checks before citing
 

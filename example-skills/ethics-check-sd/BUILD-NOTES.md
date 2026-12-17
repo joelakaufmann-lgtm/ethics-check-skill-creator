@@ -20,7 +20,7 @@ Method: the Legislature's site is a script-driven page; the text was taken from 
 ## Known gaps and cautions
 
 1. **No ethics opinions**, for the rights reason above. Pointer in `references/opinions-index.md`.
-2. **No edition date.** The Legislature's pages print none. The latest change seen in the rules' "Source:" notes is effective March 5, 2025 (Supreme Court Rule 25-06). The Unified Judicial System's rule orders (https://ujs.sd.gov/) were not checked for later changes.
+2. **No edition date.** The Legislature's pages print none. The latest change seen in the rules' "Source:" notes is effective March 5, 2025 (Supreme Court Rule 25-06). On December 16, 2026, compared [Supreme Court Rule 25-06, pp. 1–2](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) to Rule 1.8(e). The gift provision, all three restrictions and the fee-shifting sentence appear in the codification. The order states immediate effectiveness on March 5, 2025. Later amendments still require a live check.
 3. **No comments.** The Preamble and Scope mention Comments, but the appendix as published prints rule text only. Whether comments were adopted was not determined in this build.
 4. **Oddity in the source data.** The record for the appendix (16-18-A) holds the appendix, then the sections of chapter 16-18, then the appendix a second time. The first copy was kept; it was checked to be identical to the appendix inside the chapter record. One "Source:" note reads "(Supreme 06)" where others read "(Supreme Court Rule 18-06)"; that is how the source prints it.
 5. Not on file: case law; any State Bar material other than what the code prints.
@@ -29,4 +29,8 @@ Method: the Legislature's site is a script-driven page; the text was taken from 
 
 - All 58 rule numbers in the appendix's table of contents were matched to a heading in the text.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: section-by-section comparison of chapter tables of contents with body headings (repealed and transferred ranges are printed only in the tables of contents); comparison against Supreme Court rule orders.
+- Not done: section-by-section comparison of chapter tables of contents with body headings (repealed and transferred ranges are printed only in the tables of contents); exhaustive comparison against Supreme Court rule orders.
+
+## December 16, 2026 source check
+
+[Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.

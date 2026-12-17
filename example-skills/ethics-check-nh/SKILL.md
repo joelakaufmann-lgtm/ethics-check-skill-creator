@@ -19,6 +19,8 @@ description: >
 
 # New Hampshire Legal Ethics Analyst (ethics-check-nh)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving NHBA advisory opinion 2012-13/04 on cloud computing, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces New Hampshire-specific legal-ethics analysis. Every answer must be grounded in **New Hampshire** authority: the New Hampshire Rules of Professional Conduct and New Hampshire Supreme Court Rules 50 and 50-A. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Hampshire authority where New Hampshire is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status: partial.** On file, from the New Hampshire Judicial Branch rule pages read 2026-12-10: the Statement of Purpose and the text of all 62 Rules of Professional Conduct (Rule 1.0 to Rule 8.5) with the court's own comments, and Supreme Court Rules 50 and 50-A (trust accounts). The court's page prints no edition date and says it "is not an official publication of the court rules." **Not on file:** the Ethics Committee Comments and ABA comments printed after the rules on the court's page, Supreme Court Rules 37 and 37A (attorney discipline), Rule 42 and Rules 42A to 42E (admission), every other Supreme Court rule, every ethics opinion, New Hampshire statutes, and case law.
@@ -35,7 +37,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where New Hampshire is silent or ambiguous. New Hampshire has rules with no Model Rule number (1.11A, 1.12A, 1.19, 4.5) and its own text for Rule 1.1 and others.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +65,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Rules:** the bundled court text does not prescribe a citation form. Use a descriptive form such as `N.H. Rules of Professional Conduct, Rule 1.7(a)`; short form `Rule 1.7(a)`. Confirm the form a court expects before filing.
 - **Supreme Court rules:** `N.H. Supreme Court Rule 50(2)(B)`; `N.H. Supreme Court Rule 50-A(1)(A)`.
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -138,7 +140,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

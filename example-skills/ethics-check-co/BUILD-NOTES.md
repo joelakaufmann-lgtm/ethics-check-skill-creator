@@ -43,3 +43,7 @@ Method: the 2023 volume prints comments and annotations in two columns, so it wa
 - Each order: the rule numbers in the marked-up half equal those in the clean half (all 14 orders).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text by search.
 - Not done: comparison with the LexisNexis consolidated text; reading every page by eye.
+
+## December 16, 2026 source check
+
+[Colorado Bar Formal Opinions 148 and 115](https://www.cobar.org/ethicsopinions) — For a reply-all involving a represented party, locate Opinion 148 and check Rule 4.2 against the actual recipients and any consent. Review status before relying on the directory, which marks Opinion 115 withdrawn on December 13, 2025. The listed reproduction permissions are limited.

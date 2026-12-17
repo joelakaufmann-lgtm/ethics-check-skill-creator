@@ -18,6 +18,8 @@ description: >
 
 # Alabama Legal Ethics Analyst (ethics-check-al)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Alabama State Bar Formal Opinion 2026-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Alabama-specific legal-ethics analysis. Every answer must be grounded in **Alabama** authority: the Alabama Rules of Professional Conduct, the Alabama Rules of Disciplinary Procedure and the Rules Governing Admission to the Alabama State Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Alabama authority where Alabama is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Alabama Judicial System's Rules of Court pages (retrieved December 9, 2026): the Alabama Rules of Professional Conduct with comments, the Alabama Rules of Disciplinary Procedure, and the Rules Governing Admission to the Alabama State Bar. The source prints no single edition date; each rule carries its own amendment notes. **Index only:** 141 Alabama State Bar formal opinions, by number and title with links. **Not on file:** the text of any opinion, the Alabama Standards for Imposing Lawyer Discipline, the continuing legal education, client security fund and specialization rules, Alabama Code provisions on attorneys, and case law.
@@ -34,7 +36,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Alabama is silent or ambiguous. Never assume the Alabama text matches the Model Rule.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -48,7 +50,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,7 +64,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Disciplinary procedure:** `Ala. R. Disc. P. 12`.
 - **Admission:** `Rule VII, Rules Governing Admission to the Alabama State Bar`.
 - **Ethics opinions:** `Ala. State Bar Formal Op. 2010-02` (only after reading it at the source).
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -134,7 +136,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

@@ -26,3 +26,7 @@ Test the two routes below after each refresh.
 
 1. **Advance fee in August 2025 with written agreement.** Locate the July 2025 change and identify the removed exception. Check actual classification and any intervening law before recommending a transaction.
 2. **Response to a post-hearing motion in November 2026.** Identify both orders and their different lists in (c). Do not calculate a definitive due date from this package.
+
+## December 16, 2026 source check
+
+[MSBA Ethics Docket 2020-01 on subscription fees](https://www.msba.org/site/content/Resources-and-Tools-Content/Ethics-Opinions/2020/2020-01.aspx) — The committee addresses recurring fees and the difference between availability and advance payment for services. Compare the agreement, receipt date and withdrawal date against Rule 19-301.15 as amended in July 2025. Read the opinion at the source pending a reuse review.

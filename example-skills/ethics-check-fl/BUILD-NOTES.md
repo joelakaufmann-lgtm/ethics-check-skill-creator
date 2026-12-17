@@ -33,3 +33,7 @@ RRTFB Chapters 2, 6-9, 11-13, 16, 18-21; Florida's Standards for Imposing Lawyer
 
 1. Ask The Florida Bar for permission to bundle opinion text, then add topic and rule columns to the index.
 2. Add the bar admission rules. The Standards for Imposing Lawyer Sanctions were read on 2026-12-09 (PDF dated May 15, 2025) and left as a locator only: they are a Board of Governors document derived from the ABA Standards, on a site that restricts copying. They are included in the permission request.
+
+## December 16, 2026 source check
+
+[Florida Bar Ethics Opinion 25-1](https://www.floridabar.org/etopinions/opinion-25-1/) — For a listserv or group discussion, test whether the facts, audience and prior posts together identify a representation. Check consent or a specific Rule 4-1.6 exception before posting. Bar redistribution limits keep the opinion online.

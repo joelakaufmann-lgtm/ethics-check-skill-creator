@@ -3,14 +3,14 @@ type: Checklist
 title: Northern Mariana Islands
 description: Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 tags: [ethics, us, partial, mp]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-mp-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
     title: Northern Mariana Islands build notes
     pinpoint: Sources, edition and coverage
-    sha256: e96a2a71cfbc802088e2211ad490fc9d07d293715d44145353660c4a15a07ba6
+    sha256: 18d0d1d047130e4126d5dd1005dea788f2961aec5ac33f4d9552990784dc2847
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Northern Mariana Islands
@@ -35,6 +35,10 @@ The collection includes 2015 discipline rules, the August 2025 Title IX admissio
 ## What to verify
 
 Obtain the signed February 12, 2026 Rule 5(d) order for the text and effective date. Separately, check whether the court corrected the exam order’s citation to 71-1(d)(2), since the August 2025 volume places the local essay provision at 72-1(d)(2). [Source record](../../example-skills/ethics-check-mp/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Northern Mariana Islands Rule 5(d) adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary confirms a February 12, 2026 adoption order for confidentiality in voluntary lawyer assistance. Obtain the signed order and check exceptions and reporting duties before advising on disclosure. The announcement cannot establish the rule’s precise scope.
 
 ## Where to search
 

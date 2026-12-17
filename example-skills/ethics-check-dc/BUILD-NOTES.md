@@ -39,3 +39,7 @@ Method for PDFs: embedded text via `pdftotext -layout`; bare page numbers remove
 - The build asserts: each rule PDF begins with the expected rule heading; Rule 49 has sections (a) to (e), items (c)(1) to (c)(14) and one "COMMENTARY" heading (20 "Commentary to Rule 49(...)" headings follow); 25 opinion links, each with its saved file; each text-layer opinion's first lines carry the opinion number its link gives; 25 order rows.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison of rule text against amendment orders; reading of the scanned opinions; any check of the D.C. Bar's current pages.
+
+## December 16, 2026 source check
+
+[D.C. Bar Ethics Opinion 388](https://www.dcbar.org/for-lawyers/legal-ethics/ethics-opinions-210-present/ethics-opinion-388) — For generative AI use, check retention, access and reuse of client information against D.C. Rules 1.1 and 1.6. Obtain the current rules separately from the D.C. Bar and distinguish this advisory opinion from the court’s Rule 49 opinions. The Bar restricts republication.

@@ -38,3 +38,7 @@ Method: the court site refuses scripted requests (HTTP 403 with a browser-challe
 - The form-feed count of each extraction equals the PDF page count (the build asserts this).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against Supreme Court amendment orders; no opinion review.
+
+## December 16, 2026 source check
+
+[Mississippi court discussion of Ethics Opinion 80](https://courts.ms.gov/images/OPINIONS/CO9664.PDF#page=20) — Paragraph 32 identifies the March 25, 1983 opinion on representing both spouses in a divorce. The conduct reference also cites a supplement to Opinion 80. Obtain both from the Bar through a permitted channel and compare them with current Rule 1.7 before relying on either.

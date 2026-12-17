@@ -4,6 +4,8 @@
 
 Formal Ethics Opinions of the Board of Professional Responsibility of the Supreme Court of Tennessee, published at https://www.tbpr.org/for-legal-professionals/formal-ethics-opinions . The Board is a body of the Tennessee Supreme Court. Its site carries the line "© 2026 Board of Professional Responsibility of the Supreme Court of Tennessee" and a privacy policy and disclaimer; neither restricts reuse of the opinions, no terms of use page was found, and the robots file does not restrict the opinion pages (read 2026-12-09).
 
+**Court action.** Both entries for 2017-F-163 concern a vacated opinion. Do not rely on either as current guidance. See Tennessee Supreme Court, M2018-01932-SC-BAR-BP (August 23, 2019), https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf
+
 **How to use.** Find candidates here, then read each in full in `opinions-full.md` (section `## Formal Ethics Opinion <number>`). The "Listed as" column is the entry exactly as the Board's list page prints it; the Status column repeats any "Vacated" or "Withdrawn" marking from that entry. **Always check status:** a vacated or withdrawn opinion no longer states the Board's position; its page may show only a notice or may still show the old text. The Year column is taken from the opinion number. Many opinions predate the current Rules of Professional Conduct (the bundled Rule 8 text says it was "replaced in its entirety by order filed September 29, 2010, effective January 1, 2011") and cite the earlier Code; check each against the current rule. Entries are in the order of the Board's list. The Board's informal ethics inquiries are not published as opinions and are not on file.
 
 | Opinion | Year | Status | Listed as | Address |

@@ -1,6 +1,6 @@
 # ethics-check-wy — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_wy.py`, `tools/jurisdictions/wy.py`). **Status: Partial.** Conduct rules, disciplinary procedure, admission rules, State Bar rules and contingent fee rules are on file. No ethics opinions.
+Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_wy.py`, `tools/jurisdictions/wy.py`). **Status: Partial.** Conduct rules, disciplinary procedure, admission rules, State Bar rules and contingent fee rules are on file. No ethics opinions.
 
 ## Sources
 
@@ -13,6 +13,7 @@ All from the Wyoming Judicial Branch court-rules pages (https://www.wyocourts.go
 | `references/admission-discipline.md` Part 1 | `2025/01/Rules-and-Procedures-Governing-Admission-to-the-Practice-of-Law-eff-8.12.26.pdf` (49 pages). Latest order listed: effective 8/12/2026 | 62 rule headings (43 rule numbers; two versions of 19 rules) |
 | Part 2 | `2025/01/RULES-GOVERNING-THE-WYOMING-STATE-BAR-AND-THE-AUTHORIZED-PRACTICE-OF-LAW-Nov-2021-1.pdf` (13 pages) | 11 rule headings (two versions of Rule 8) |
 | Part 3 | `2025/01/RULES_GOVERNING_CONTINGENT_FEES_FR_MEMBERS_OF_THE_WYOMING_STATE_BAR-1.pdf` (11 pages; a printer's proof stamped 03/02/16) | 7 rules and Attachments I to IV |
+| Part 4 | [Supreme Court order on State Bar Rule 10](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) | Five PDF pages including the order, amendment and (a)–(j). Retrieved December 16, 2026. |
 | `references/opinions-index.md`, `opinions-full.md` | pointer files | no opinions |
 
 Method: the PDFs are typeset extracts of the Wyoming Court Rules volume. Printed lines were read with `pdftotext -bbox-layout`, which gives each line's position and height. Running headers and page numbers were dropped by position. Typographic ligatures were written as plain letters. `##` markers were added at each rule heading.
@@ -29,7 +30,7 @@ After many rules the PDFs print, in small two-column type, a "History:" note and
 ## Known gaps and cautions
 
 1. **No ethics opinions.** Whether the Wyoming State Bar publishes formal opinions was not confirmed.
-2. **Part 2 may be out of date for Rule 10.** The court's page lists an order amending Rule 10 of the State Bar rules, signed 11/25/2025, effective 1/26/2026; the PDF the page links is named "Nov-2021" and its text mentions neither year.
+2. **State Bar Rule 10.** Part 2 predates the order of November 25, 2025, effective January 26, 2026. Use Part 4 and check later amendments. The amendment adds nonprofit corporations and changes paragraph lettering from (c)–(i) to (d)–(j). The historical rule is retained for earlier conduct.
 3. **Two versions of many rules** are printed by the source (see the table). Both are kept under the same marker.
 4. **Contingent fee rules** come from a printer's proof; the forms in Attachments I to IV are flattened into lines. The court's separate scanned copy of the attachments (`2025/01/ContingentFees-1.pdf`) is not on file.
 5. Not on file: Rules of the Board of Continuing Legal Education, Rules of Procedure Governing Unauthorized Practice of Law, Wyoming Rules for Fee Arbitration, client protection fund rules, Bylaws of the Wyoming State Bar, statutes, case law.
@@ -40,4 +41,9 @@ After many rules the PDFs print, in small two-column type, a "History:" note and
 - For each rule set the headings found in the text were compared with the PDF's table of contents, in order: 61 of 61, 37 of 37, 62 of 62, 11 of 11, 7 of 7 (the build asserts or prints this).
 - The first line of every left-out block was reviewed; all are case-note catchlines, editor's notes or law-review references.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: comparison against the individual amending orders; no check of the left-out annotations.
+- For Part 4, save the order as `rule10-2026.pdf` in the source directory. The builder checks the digest, the five pages, the seven superseded paragraph letters and all ten current paragraph headings. Reviewed the marked pages against the rendered PDF. Underlining is removed and the struck letters omitted.
+- Not done: comparison against all other individual amending orders; no check of the left-out annotations.
+
+## December 16, 2026 source check
+
+[Wyoming Rule 10 amendment effective January 26, 2026](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) — The older compilation omits nonprofit corporations from Rule 10(a). Check the order’s new subsection (c) for board composition, ownership, compensation and professional independence before applying Rule 5.4. The order supplies court text only and leaves advisory opinion coverage unresolved.

@@ -19,6 +19,8 @@ description: >
 
 # Mississippi Legal Ethics Analyst (ethics-check-ms)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Mississippi court discussion of Ethics Opinion 80, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Mississippi-specific legal-ethics analysis. Every answer must be grounded in **Mississippi** authority: the Mississippi Rules of Professional Conduct, the Rules of Discipline for the Mississippi State Bar and the Rules Governing Admission to the Mississippi Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Mississippi authority where Mississippi is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the State of Mississippi Judiciary's "MS Rules of Court" page (PDFs saved 2026-12-10): the Mississippi Rules of Professional Conduct with the Comment and Code Comparison printed after each rule, the Rules of Discipline for the Mississippi State Bar and the Rules Governing Admission to the Mississippi Bar. The court's "Rule Amendments" page was not compared. **Not on file:** every ethics opinion, the Mississippi Rules and Regulations for Mandatory Continuing Legal Education, the Mississippi Law Student Limited Practice Rule, the Rules of the Mississippi Lawyers and Judges Assistance Program, the Code of Judicial Conduct, the Mississippi Rules of Appellate Procedure, the Mississippi Code, and case law.
@@ -35,7 +37,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Mississippi is silent or ambiguous. Mississippi's numbering and text differ from the Model Rules in places.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +65,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -93,7 +95,7 @@ Close every substantive answer with:
 - **Discipline rules:** no citation form is printed. Use the title: `Rules of Discipline for the Mississippi State Bar, Rule 13`. Numbered procedure paragraphs under a rule are printed in the form "(3.1)".
 - **Admission rules:** rules carry Roman numerals and sections: `Rules Governing Admission to the Mississippi Bar, Rule VI, Section 1`.
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -132,7 +134,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

@@ -13,6 +13,8 @@ description: >
 
 # Vermont Legal Ethics Analyst (ethics-check-vt)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Vermont Advisory Ethics Opinion 00-03, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 **Partial research collection, December 16, 2026.** The conduct PDF includes 2016 changes. The discipline PDF ends April 1, 2021. The admission rules are an unofficial July 1, 2026 edition. Each reference opens with later orders to check. Do not present these historical files as current compilations.
 
 ## Establish the governing version

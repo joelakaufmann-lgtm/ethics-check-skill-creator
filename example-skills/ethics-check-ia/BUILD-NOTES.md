@@ -2,6 +2,21 @@
 
 Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ia.py`, `tools/jurisdictions/ia.py`). **Status: Partial.** Conduct rules, discipline rules and admission rules are on file in full. No ethics opinions are bundled (pointer file).
 
+## December 16, 2026 supplement
+
+The Iowa Legislature’s [court rules](https://www.legis.iowa.gov/law/courtrules/courtruleslistings) supplied six additional chapter PDFs from the November 30 edition. The court-rule rights check below covers these same official sources. The extractions retain the running page headers and printed histories. The image-based grant application forms in rule 44.21 remain in the original PDF linked in the text.
+
+| Chapter | Header date | Numbered rules checked against contents |
+|---|---|---|
+| 38 | September 2024 | 9 |
+| 40 | September 2021 | 6 |
+| 42 | September 2024 | 11 |
+| 43 | September 2021 | 8 |
+| 44 | July 2026 | 15 plus 44.16–44.20 reserved. Rule 44.21 links to forms. |
+| 49 | September 2021 | 5 |
+
+Rebuild `references/commission-regulations.md` with `python3 -I tools/build_court_supplements.py ia <pdf-dir> <references-dir>`. The builder verifies the six SHA-256 values and the 54 extracted rule numbers against the contents pages.
+
 ## Sources
 
 All from the Iowa Court Rules as published by the Iowa Legislature, listing page https://www.legis.iowa.gov/law/courtRules/courtRulesListings ; each chapter is a PDF at `https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/<chapter>.pdf`. The date is the one printed in each chapter's running header.
@@ -30,7 +45,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 ## Known gaps and cautions
 
 1. **No ethics opinions.** See above. The Association's page links opinions as individual PDFs, some hosted on a bare numeric address (`http://205.209.45.153/iabar/IowaEthicsOpinions.nsf/...`); those links were not fetched or tested.
-2. Not on file: chapters 38, 40, 42, 43, 44 and 49 of the Iowa Court Rules, the Iowa Code, case law.
+2. Grant application forms in rule 44.21, the Iowa Code and case law remain external.
 3. The header date is each chapter's last republication date, not an effective date. Effective dates are in the bracketed "[Court Order ...]" notes after each rule.
 4. Chapter 32's header date (December 2020) is six years old. It is the copy the Legislature's site served on the retrieval date, and each chapter showed a single header date on every dated page.
 5. Forms at the end of chapters 31, 35 and 36 are partly page images in the PDFs; only their captions and any embedded text appear.
@@ -41,3 +56,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 - For every chapter, the rule numbers in the chapter's contents list were matched to headings in the body: all matched, none missing, none extra (counts in the table above).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the Iowa Supreme Court's own orders; reading any ethics opinion.
+
+## December 16, 2026 source check
+
+[Iowa Court Rules Chapter 38](https://www.legis.iowa.gov/docs/ACO/CR/LINC/11-30-2026.chapter.38.pdf) — For an unauthorized-practice complaint, check Commission jurisdiction under rule 38.1 before using the complaint, investigation and confidentiality provisions in rules 38.5–38.8. Compare chapter 37 and the separate lawyer discipline process. Bar advisory opinions remain external under the association’s terms.

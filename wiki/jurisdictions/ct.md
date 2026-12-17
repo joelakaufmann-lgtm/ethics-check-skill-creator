@@ -3,14 +3,14 @@ type: Checklist
 title: Connecticut
 description: Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
 tags: [ethics, us, partial, ct]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-ct-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ct/BUILD-NOTES.md
     title: Connecticut build notes
     pinpoint: Sources, edition and coverage
-    sha256: 8b559ee1eff0e100f7c5f42381842825ee2b72955c8e77af593b0434ed03ca34
+    sha256: 8830ef886312dd1bcd3f36bf9bbf91a4b58561cf887aa53ca0cb90e1feeeadd6
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Connecticut
@@ -33,6 +33,10 @@ The 2026 Practice Book includes the conduct rules with commentary and Chapter 2 
 ## What to verify
 
 Compare the Chapter 2 discipline file with the June 23, 2026 Connecticut Law Journal notice. The build excludes the changes to §§ 2-36, 2-38 and 2-47 listed for January 1, 2027. [Source record](../../example-skills/ethics-check-ct/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Connecticut Bar Informal Opinion 25-4](https://www.ctbar.org/docs/default-source/publications/ethics-opinions-informal-opinions/2025-opinions/ethics-opinion-2025-4.pdf) — In a public agency setting, separate firsthand knowledge of misconduct from allegations and identify information covered by confidentiality. Compare Rule 8.3(a) and its exceptions with the committee’s factual assumptions. Read the original online because reuse permission remains unconfirmed.
 
 ## Where to search
 

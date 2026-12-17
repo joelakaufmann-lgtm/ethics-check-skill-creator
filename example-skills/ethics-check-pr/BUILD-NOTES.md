@@ -36,3 +36,7 @@ All bundled text is rules and regulations adopted by the Tribunal Supremo de Pue
 - All 56 regla numbers in the Reglas' contents were matched to a heading in the text, in order; 56 "COMENTARIOS" headings found. All 56 admission-regulation headings and all 38 cánones matched their contents lists.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the bound Decisiones de Puerto Rico; review of amendments after the compilation dates.
+
+## December 16, 2026 source check
+
+[Puerto Rico ER-2025-02 special education requirement](https://poderjudicial.pr/tribunal-supremo/programa-de-educacion-juridica-continua/requisito-especial/) — The court’s program describes a one-time six-credit requirement on the new conduct rules, with exceptions. Check the lawyer’s status, qualifying courses and proof of compliance by December 31, 2026, even if ordinary credits are complete. Confirm any extension directly with the program.

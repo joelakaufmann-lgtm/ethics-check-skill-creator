@@ -19,6 +19,8 @@ description: >
 
 # Wisconsin Legal Ethics Analyst (ethics-check-wi)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Wisconsin Formal Ethics Opinion EF-21-02, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Wisconsin-specific legal-ethics analysis. Every answer must be grounded in **Wisconsin** authority: the Wisconsin Supreme Court Rules: SCR chapter 20 (Rules of Professional Conduct for Attorneys), SCR chapters 21 and 22 (lawyer regulation), and SCR chapters 40, 31, 10, 11, 12, 13 and 23. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Wisconsin authority where Wisconsin is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Wisconsin Supreme Court's current rules page as retrieved December 9, 2026: SCR chapter 20 with the comments the court prints; SCR chapters 21 and 22; SCR chapters 40, 31, 10, 11, 12, 13 and 23. The court's documents print no edition date; see each file's Source paragraph. **Not on file:** every State Bar of Wisconsin ethics opinion, SCR chapter 30 and the Board of Bar Examiners' own rules, Wisconsin statutes, circuit court rules, and case law.
@@ -35,7 +37,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules** — interpretive only, and only where Wisconsin is silent or ambiguous. The ABA Comments printed in SCR chapter 20 are part of the court's publication; the Wisconsin Committee Comments say where the Wisconsin rule differs and that care should be used when consulting the ABA Comment.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +65,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Rules of professional conduct:** as the court prints them, `SCR 20:1.7(a)`, `SCR 20:1.15(b)(1)`.
 - **Other Supreme Court Rules:** `SCR 22.26`, `SCR 40.03`, `SCR 10.03 (4)`.
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the State Bar gives it.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -130,7 +132,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

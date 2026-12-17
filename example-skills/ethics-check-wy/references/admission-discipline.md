@@ -1,6 +1,6 @@
 # Wyoming Admission Rules, Rules Governing the Wyoming State Bar and the Authorized Practice of Law, and Contingent Fee Rules
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE: Part 1 admission rules (62 rule headings, 43 rule numbers); Part 2 State Bar and authorized-practice rules (11 headings, 10 numbers; may predate one amendment, see below); Part 3 contingent fee rules (7 headings; from a 2016 printer's proof; form layout flattened). -->
+<!-- MATERIALS STATUS (2026-12-09): ON FILE: Part 1 admission rules (62 rule headings, 43 rule numbers); Part 2 State Bar and authorized-practice rules (11 headings, 10 numbers; historical Rule 10, see Part 4 for its 2026 replacement); Part 3 contingent fee rules (7 headings; from a 2016 printer's proof; form layout flattened). -->
 
 **Source:** Wyoming Judicial Branch, Court Rules. Part 1: "Rules and Procedures Governing Admission to the Practice of Law", https://www.wyocourts.gov/app/uploads/2025/01/Rules-and-Procedures-Governing-Admission-to-the-Practice-of-Law-eff-8.12.26.pdf (linked from https://www.wyocourts.gov/court-rules/rules-and-procedures-governing-admission-to-the-practice-of-law/); the file name carries "eff 8.12.26" and the court's page lists as its latest order "Order Amending the Rules and Procedures Governing Admission to the Practice of Law", signed 6/12/2026, effective 8/12/2026. Part 2: "Rules Governing the Wyoming State Bar and the Authorized Practice of Law", https://www.wyocourts.gov/app/uploads/2025/01/RULES-GOVERNING-THE-WYOMING-STATE-BAR-AND-THE-AUTHORIZED-PRACTICE-OF-LAW-Nov-2021-1.pdf (linked from https://www.wyocourts.gov/court-rules/rules-governing-the-wyoming-state-bar-and-the-authorized-practice-of-law/); the file name carries "Nov-2021". Part 3: "Rules Governing Contingent Fees for Members of the Wyoming State Bar", https://www.wyocourts.gov/app/uploads/2025/01/RULES_GOVERNING_CONTINGENT_FEES_FR_MEMBERS_OF_THE_WYOMING_STATE_BAR-1.pdf (linked from https://www.wyocourts.gov/court-rules/rules-governing-contingent-fees-for-members-of-the-wyoming-state-bar/); the PDF is a printer's proof stamped "Date: 03/02/16"; the stamp lines are removed. Retrieved 2026-12-09 by direct download. Text read line by line with `pdftotext -bbox-layout`; running headers and page numbers removed; typographic ligatures (fi, fl, ff) written as plain letters; `##` markers added. Line breaks and end-of-line hyphens are as printed. Nothing reworded.
 
@@ -8,7 +8,7 @@
 
 The `##` markers carry a prefix naming the rule set ("Admission Rule 101", "State Bar Rule 8", "Contingent Fee Rule 5"); the prefix is this file's, not the source's.
 
-**Cautions.** (1) Part 1 prints two versions of Rules 100, 101, 102, 105, 201, 207, 208, 210, 211, 212, 302, 304, 305, 306, 401, 402, 403, 503, 504: "[Effective until August 12, 2026]" and "[Effective August 12, 2026]"; both are kept under the same marker. (2) Part 2 comes from a file named "Nov-2021" and prints two versions of Rule 8. The court's page lists a later "Order Amending Rule 10 of the Rules Governing the Wyoming State Bar and the Authorized Practice of law", signed 11/25/2025, effective 1/26/2026; the text of Part 2 does not mention 2025 or 2026, so that amendment is probably NOT reflected here. Read Rule 10 at the source. (3) Part 3: the court's page lists the adopting order (effective 03/14/1978) and one amending order (effective 05/05/1987). Attachments I to IV (forms) are printed after Rule 6 in this copy, but a form's blanks and columns are flattened into lines; the court also publishes a scanned copy of the attachments (https://www.wyocourts.gov/app/uploads/2025/01/ContingentFees-1.pdf), which is the better copy of the forms and is not on file.
+**Cautions.** (1) Part 1 prints two versions of Rules 100, 101, 102, 105, 201, 207, 208, 210, 211, 212, 302, 304, 305, 306, 401, 402, 403, 503, 504: "[Effective until August 12, 2026]" and "[Effective August 12, 2026]"; both are kept under the same marker. (2) Part 2 comes from a file named "Nov-2021" and prints two versions of Rule 8. The court's page lists a later "Order Amending Rule 10 of the Rules Governing the Wyoming State Bar and the Authorized Practice of law", signed 11/25/2025, effective 1/26/2026; for that amendment use Part 4. The earlier Rule 10 omits the nonprofit corporation provisions. (3) Part 3: the court's page lists the adopting order (effective 03/14/1978) and one amending order (effective 05/05/1987). Attachments I to IV (forms) are printed after Rule 6 in this copy, but a form's blanks and columns are flattened into lines; the court also publishes a scanned copy of the attachments (https://www.wyocourts.gov/app/uploads/2025/01/ContingentFees-1.pdf), which is the better copy of the forms and is not on file.
 
 **Not on file:** Rules of the Board of Continuing Legal Education, Rules of Procedure Governing Unauthorized Practice of Law, Wyoming Rules for Fee Arbitration, Client Protection Fund rules, Bylaws of the Wyoming State Bar, Wyoming statutes on attorneys, and case law. The court's list is at https://www.wyocourts.gov/court-rules/ .
 
@@ -3652,6 +3652,8 @@ History:
 
 ## State Bar Rule 10
 
+**Historical text.** For January 26, 2026 onward, start with the amendment in Part 4 below and check subsequent orders.
+
 Rule 10. Practice of Law by Business Entities.
 
   (a) Lawyers may practice law as sole proprietorships, partnerships, limited
@@ -4351,3 +4353,233 @@ ACCEPTED AND APPROVED:
 
 Rule 7. [Abrogated].
                                                     DATE . . . . . . . . . . . . . . . . . . . .
+
+---
+
+# Part 4 · State Bar Rule 10 amendment effective January 26, 2026
+
+[Wyoming Supreme Court order](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) signed November 25, 2025. Retrieved December 16, 2026. SHA-256 `1263b8381f9c0cfd9778714ac05a2ba74b365731ebf1bd2e61775d1c1f46b7b1`.
+
+**Reading guide.** This order adds nonprofit corporations in (a), a new (c) and related changes. Use the new lettering (d)–(j) for the former (c)–(i). The text below omits the seven struck letters and retains the underlined additions in ordinary type. Compare the marked PDF before quoting. Verify later amendments.
+
+### State Bar Rule 10 order · PDF p. 1
+
+IN THE SUPREME COURT, STATE OF WYOMING
+
+                                                                  October Term, A.D. 2025
+
+
+
+
+In the Matter of Amendments to                      )
+Rule 10 of the Rules Governing                      )
+the Wyoming State Bar and the                       )
+Authorized Practice of Law                          )
+
+   ORDER AMENDING RULE 10 OF THE RULES GOVERNING THE
+  WYOMING STATE BAR AND THE AUTHORIZED PRACTICE OF LAW
+      The Wyoming State Bar has, after receiving public comments, recommended that the Court
+amend Rule 10 of the Rules Governing the Wyoming State Bar and the Authorized Practice of
+Law. Upon review of the proposed amendments to Rule 10, the Court finds the proposed
+amendments should be adopted. It is therefore,
+
+        ORDERED that the amendments to Rule 10 of the Rules Governing the Wyoming State
+Bar and the Authorized Practice of Law, attached hereto, be, and hereby are, adopted by the Court
+to be effective January 26, 2026; and it is further
+
+        ORDERED that this order and the amendments be published in the advance sheets of the
+Pacific Reporter; the amendments be published in the Wyoming Court Rules Volume; and that
+this order and the amendments be published online at the Wyoming Judicial Branch’s website,
+http://www.wyocourts.gov on the “Rule Amendments” page. The amendments shall thereafter be
+recorded in the journal of this Court.
+
+       DATED this 25th day of November, 2025.
+
+
+                                                    BY THE COURT:
+
+                                                    /s/
+
+                                                    LYNNE BOOMGAARDEN
+                                                    Chief Justice
+
+### State Bar Rule 10 order · PDF p. 2
+
+Rules Governing the Wyoming State Bar and the Authorized Practice of Law
+
+                                                ******
+
+Rule 10. Practice of Law by Business Entities.
+
+        (a) Lawyers may practice law as sole proprietorships, partnerships, limited liability
+partnerships, professional corporations, nonprofit corporations, or limited liability companies. No
+other form of business organization is authorized for the practice of law. Lawyers may not share
+fees with nonlawyers.
+
+       (b) Lawyers may form professional corporations for the practice of law as authorized by
+Wyo.Stat.Ann. § 17-3-101 and § 17-3-102, provided that such corporations are organized and
+operated in accordance with the provisions of this rule. The articles of incorporation of such
+corporation shall contain provisions complying with the following requirements:
+               (1) The name of the corporation shall contain the words “professional corporation”
+       or shall state those words or an abbreviation thereof after or under the name of the
+       corporation, or an abbreviation thereof such as the following: “Doe, Doe & Doe (with such
+       designation as a firm desires to show that it is engaged in the practice of law), a Professional
+       Corporation.” In addition, the name of the corporation shall always meet the ethical
+       standards established for the names of law firms according to the Rules of Professional
+       Conduct for Attorneys at Law;
+               (2) The corporation shall be organized solely for the purpose of conducting the
+       practice of law only through persons qualified to practice law in the State of Wyoming;
+               (3) The corporation may exercise the powers and privileges conferred upon
+       corporations by the laws of Wyoming only in furtherance of and subject to its corporate
+       purpose;
+               (4) All shareholders, officers and directors of the corporation conducting the
+       practice of law in Wyoming shall be a lawyer authorized to practice law in Wyoming or
+       another United States jurisdiction, and who at all times own their shares in their own right;
+               (5) Provisions shall be made requiring every shareholder, officer and director who
+       ceases to be eligible to be a shareholder to dispose of all the shares forthwith either to the
+       corporation or to any person having the qualifications described in subdivision (4);
+               (6) No corporation may offer professional services or practice a profession except
+       by and through the person or persons of its licensed stockholder or stockholders, or licensed
+       employees, all of whom shall retain their professional licenses in good standing and shall
+       be subject to all rules, regulations, standards and requirements pertaining to their
+       professional activities. All stockholders or employees of a professional corporation
+       organized hereunder shall remain fully liable and responsible for their own professional
+       activities. In all other respects, the rules of liability applicable to general corporations shall
+       apply to professional corporations organized hereunder.
+
+        (c) Lawyers may form nonprofit corporations for the practice of law as authorized by the
+Wyoming Nonprofit Corporation Act (Wyo.Stat.Ann. § 17-19-101 et seq.), provided that such
+nonprofit corporations are organized and operated in accordance with the provisions of this rule.
+The articles of incorporation of such nonprofit corporation shall contain provisions complying with
+the following requirements:
+
+### State Bar Rule 10 order · PDF p. 3
+
+(1) The name of the nonprofit corporation shall contain the abbreviation “Inc.” and
+       shall include the word “Nonprofit” under the name of the corporation. The name of the
+       nonprofit corporation shall always meet the ethical standards established for the names of
+       law firms according to the Rules of Professional Conduct for Attorneys at Law.
+                (2) The nonprofit corporation shall be organized solely for the purpose of
+       conducting the practice of law only through persons qualified to practice law in the State
+       of Wyoming and shall primarily serve indigent clients, charitable legal services, or public
+       interest law.
+                (3) The nonprofit corporation may exercise the powers and privileges conferred
+       upon nonprofit corporations by the laws of Wyoming only in furtherance of and subject to
+       its corporate purpose.
+                (4) All officers and directors of the nonprofit corporation conducting the practice
+       of law in Wyoming shall be lawyers authorized to practice law in Wyoming. However, the
+       nonprofit corporation may have nonlawyer board members, as permitted by the Wyoming
+       Nonprofit Corporation Act, provided that nonlawyer board members shall not interfere
+       with the independent professional judgment of attorneys within the corporation.
+                (5) The nonprofit corporation may employ attorneys and compensate them in a
+       manner consistent with its nonprofit status, including salaries and benefits. However, no
+       individual, attorney, or officer may hold an ownership interest in the nonprofit corporation,
+       and no distributions of profits shall be made.
+                (6) The nonprofit corporation shall not offer professional services or practice law
+       except by and through the person or persons of its licensed attorneys, all of whom shall
+       retain their professional licenses in good standing and shall be subject to all rules,
+       regulations, standards, and requirements pertaining to their professional activities. All
+       attorneys employed by a nonprofit corporation organized under this rule shall remain fully
+       liable and responsible for their own professional activities. In all other respects, the rules
+       of liability applicable to nonprofit corporations shall apply.
+
+        (d) Lawyers may form limited liability companies for the practice of law as authorized by
+Wyoming Limited Liability Company Act (Wyo.Stat.Ann. § 17-29-101 et seq.), provided that such
+limited liability companies are organized and operated in accordance with the provisions of this
+rule. The articles of organization of such company shall contain provisions complying with the
+following requirements:
+                (1) The name of the company shall contain the words “limited liability company”
+        or shall state those words or an abbreviation thereof after or under the name of the company,
+        of an abbreviation thereof such as the following: “Doe, Doe & Doe (with such designation
+        as a firm desires to show that it is engaged in the practice of law), a Limited Liability
+        Company.” In addition, the name of the limited liability company shall always meet the
+        ethical standards established for the names of law firms according to the Rules of
+        Professional Conduct for Attorneys at Law as if all the members of the company were
+        partners;
+                (2) The limited liability company shall be organized solely for the purpose of
+        conducting the practice of law only through persons qualified to practice law in the State
+        of Wyoming;
+
+### State Bar Rule 10 order · PDF p. 4
+
+(3) The limited liability company may exercise the powers and privileges conferred
+        upon limited liability companies by the laws of Wyoming only in furtherance of and subject
+        to its company purpose;
+                 (4) All members of the limited liability company conducting the practice of law in
+        Wyoming shall be a lawyer authorized to practice law in Wyoming or another United States
+        jurisdiction, and who at all times are members of the limited liability company in their own
+        right;
+                 (5) Provisions shall be made requiring every member who ceases to be eligible to
+        be a member to dispose of all their ownership interest in the limited liability company
+        forthwith either to the company or to any person having the qualifications described in
+        subdivision (4);
+                 (6) No limited liability company may offer professional services or practice a
+        profession except by and through the person or persons of its licensed member or members
+        or licensed employees, all of whom shall retain their professional licenses in good standing
+        and shall be subject to all rules, regulations, standards and requirements pertaining to their
+        professional activities. All members or employees of a limited liability company organized
+        hereunder shall remain fully liable and responsible for their own professional activities. In
+        all other respect, the rules of liability applicable to general limited liability companies shall
+        apply to limited liability companies organized hereunder.
+
+        (e) Lawyers may form, or register as, limited liability partnerships for the practice of law
+as authorized by Wyo.Stat.Ann. § 17-21-1105, provided that such partnerships are organized,
+registered and operated in accordance with the provisions of this rule. The statement of registration
+of such partnership shall contain provisions complying with the following requirements:
+                (1) The name of the partnership shall contain the words “registered limited liability
+        partnership”, “limited liability partnership”, or shall state those words or an abbreviation
+        thereof after or under the name of the partnership, or an abbreviation thereof such as the
+        following: “Doe, Doe & Doe (with such designation as a firm desires to show that it is
+        engaged in the practice of law), a Limited Liability Partnership.” In addition, the name of
+        the limited liability partnership shall always meet the ethical standards established for the
+        names of law firms according to the Rules of Professional Conduct for Attorneys at Law;
+                (2) The limited liability partnership shall be organized solely for the purpose of
+        conducting the practice of law, and the conduct of the practice of law in the State of
+        Wyoming shall be only through persons qualified to practice law in the State of Wyoming;
+                (3) The limited liability partnership may exercise the powers and privileges
+        conferred upon limited liability partnerships by the laws of Wyoming only in furtherance
+        of and subject to its partnership purpose;
+                (4) All partners of the limited liability partnership conducting the practice of law in
+        Wyoming shall be a lawyer authorized to practice law in Wyoming or another United States
+        jurisdiction, and who at all times are partners of the limited liability partnership in their
+        own right;
+                (5) Provisions shall be made requiring every partner who ceases to be eligible to be
+        a partner to dispose of all of his or her ownership interest in the limited liability partnership
+        forthwith either to the partnership or to any person having the qualifications described in
+        subdivision (4);
+
+### State Bar Rule 10 order · PDF p. 5
+
+(6) No limited liability partnership may offer professional services or practice a
+       profession except by and through the person or persons of its licensed partners or licensed
+       employees, all of whom shall retain their professional licenses in good standing and shall
+       be subject to all rules, regulations, standards and requirements pertaining to their
+       professional activities. All partners or employees of a limited liability partnership
+       organized or registered hereunder shall remain fully liable and responsible for their own
+       professional activities. In all other respects, the rules of liability applicable to general
+       limited liability partnerships shall apply to limited liability partnerships organized or
+       registered hereunder.
+
+         (f) Nothing in this rule shall be deemed to diminish or change the obligation of all
+attorneys employed by a professional corporation, nonprofit corporation, limited liability
+partnership, or limited liability company to conduct their legal practice in accordance with the
+standards of professional conduct promulgated by this court; any attorney who by act or omission
+causes the professional corporation, nonprofit corporation, limited liability partnership, or limited
+liability company to act or fail to act in a way which violates such standards of professional conduct,
+including any provision of this rule, shall be deemed personally responsible for such act or
+omission and shall be subject to discipline therefore.
+
+      (g) Nothing in this rule shall be deemed to modify the attorney-client privilege specified
+in Wyo.Stat.Ann. § 1-12-101, and any comparable common-law privilege.
+
+         (h) Except as provided by this rule, corporations, limited liability partnerships, or limited
+liability companies shall not practice law.
+
+       (i) The corporation, limited liability partnership or limited liability company shall do
+nothing which if done by an attorney employed by it would violate the standards of professional
+conduct established for every attorney by the Wyoming Supreme Court.
+
+        (j) A professional corporation, nonprofit corporation, limited liability partnership, or
+limited liability company may adopt a pension, profit sharing (whether cash or deferred) (not
+applicable to nonprofit corporations), health and accident, insurance or welfare plan for all or part
+of its employees including lay employees.

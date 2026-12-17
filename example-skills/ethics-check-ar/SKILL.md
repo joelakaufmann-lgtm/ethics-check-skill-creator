@@ -18,9 +18,11 @@ description: >
 
 # Arkansas Legal Ethics Analyst (ethics-check-ar)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Arkansas Bar Association Advisory Opinion 92-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Arkansas-specific legal-ethics analysis. Every answer must be grounded in **Arkansas** authority: the Arkansas Rules of Professional Conduct and the Procedures of the Arkansas Supreme Court Regulating Professional Conduct of Attorneys at Law. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Arkansas authority where Arkansas is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Arkansas Judiciary's Court Rules collection: the Arkansas Rules of Professional Conduct with comments, the Procedures Regulating Professional Conduct of Attorneys at Law, the Rules Governing Admission to the Bar (headed current through June 11, 2026), the Rules for Minimum Continuing Legal Education, the Rules of Court Creating Committee on the Unauthorized Practice of Law, and the Rules of the Client Security Fund Committee. **Not on file:** every ethics opinion, attorney-disciplinary decisions, administrative orders (including Administrative Order No. 25), the Continuing Legal Education Board's regulations, the Arkansas Code, and case law.
+**Materials status.** On file in full, from the Arkansas Judiciary's Court Rules collection: the Arkansas Rules of Professional Conduct with comments, the Procedures Regulating Professional Conduct of Attorneys at Law, the Rules Governing Admission to the Bar (headed current through June 11, 2026), the Rules for Minimum Continuing Legal Education, the Rules of Court Creating Committee on the Unauthorized Practice of Law, and the Rules of the Client Security Fund Committee. Three historical advisory opinions have external links. **Not on file:** ethics opinion texts, attorney-disciplinary decisions, administrative orders (including Administrative Order No. 25), the Continuing Legal Education Board's regulations, the Arkansas Code, and case law.
 
 ## Authority Hierarchy
 
@@ -30,16 +32,17 @@ Cite in this order. Do not skip up the ladder.
 2. **Arkansas Rules of Professional Conduct.** Full text with comments: `references/rpc.md`.
 3. **Procedures of the Arkansas Supreme Court Regulating Professional Conduct of Attorneys at Law**, Sections 1 to 28: `references/disciplinary-procedure.md`.
 4. **Rules Governing Admission to the Bar, Rules for Minimum Continuing Legal Education, the unauthorized practice committee rule and the Client Security Fund rules:** `references/admission-discipline.md`.
-5. **Ethics opinions.** **None are bundled**, and no public official collection was found in this build; see `references/opinions-index.md`.
+5. **Ethics opinions.** The Arkansas Bar Association has published advisory opinions. Three historical links appear in `references/advisory-leads.md`. Opinion texts remain external.
 6. **ABA Model Rules and comments** — interpretive only, and only where Arkansas is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
 | File | Contents | When to Load |
 |---|---|---|
+| `advisory-leads.md` | Three historical association opinion links and research questions. | Referral fees, referral services and adverse-party contact. |
 | `rpc.md` | Arkansas Rules of Professional Conduct, full text with comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | Admission rules, MCLE rules, unauthorized practice committee rule, Client Security Fund rules. | Admission, comity and pro hac vice, student practice, CLE, unauthorized practice, client security fund. |
 | `disciplinary-procedure.md` | The Procedures, Sections 1 to 28. | Complaints, the Committee on Professional Conduct and its panels, hearings, sanctions, interim suspension, reinstatement, trust account overdraft notification. |
@@ -48,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,13 +65,13 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for what was checked. Say plainly that an opinion may address the question and must be obtained and read at the source. Never state the number, date or holding of an Arkansas ethics opinion from memory. Attorney-disciplinary decisions of the Committee on Professional Conduct are not advisory opinions and are not on file.
+No ethics opinion texts are bundled. Read `advisory-leads.md` for three historical sources and `opinions-index.md` for the search limits. Say plainly that an opinion may address the question and must be obtained and read at the source. Never state the number, date or holding of an Arkansas ethics opinion from memory. Attorney-disciplinary decisions of the Committee on Professional Conduct are not advisory opinions and are not on file.
 
 ### Step 4 — Analyze in CREAC
 
@@ -84,7 +87,7 @@ No ethics opinions are bundled. Open `opinions-index.md` for what was checked. S
 Close every substantive answer with:
 - **Risk posture** (low, moderate or high, with basis).
 - **Remedial or prophylactic steps** (concrete actions).
-- **Escalation triggers** (when to seek an opinion from the Arkansas Bar Association (issuing body not confirmed in this build), consult outside ethics counsel, or report under Rule 8.3).
+- **Escalation triggers** (when to seek an opinion from the Arkansas Bar Association, consult outside ethics counsel, or report under Rule 8.3).
 
 ## Citation Format
 
@@ -92,7 +95,7 @@ Close every substantive answer with:
 - **Disciplinary procedure:** `Ark. Sup. Ct. P. Regulating Prof'l Conduct § 17`.
 - **Admission:** `Ark. R. Governing Admission to the Bar XIV`.
 - **Ethics opinions:** cite only after reading the opinion at the source.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -132,7 +135,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

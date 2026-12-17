@@ -3,21 +3,21 @@ type: Checklist
 title: Oklahoma
 description: Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 tags: [ethics, us, partial, ok]
-generated: { by: Codex, at: 2026-12-17T05:31:34Z }
+generated: { by: Codex, at: 2026-12-17T06:05:15Z }
 sources:
   - id: example-skills-ethics-check-ok-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/BUILD-NOTES.md
     title: Oklahoma build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 420333ba0edfeedb3a7272db2b7afbd593e8a655030f682078c7789a24b4ee0a
+    sha256: 45c13b4f6b5e0b846ff30bf515005f648b9d5e2c97005afe44df6fe5a3a29d04
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-ok-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/SKILL.md
     title: Oklahoma skill
     pinpoint: Local authority and research workflow
-    sha256: cffb32e0c754a85763b6f2e2dfea2ae4a3ebe237d73993a3280a4a767fef91d8
+    sha256: bc010851b51bcf5735f7682c83dd2a27c19e01838c8790cb228f1a0894d326f1
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Oklahoma
@@ -42,6 +42,10 @@ The Oklahoma Bar Foundation copy of Rule 1.15 is accompanied by links to 59 cond
 ## What to verify
 
 For funds entrusted for a specific purpose, record who imposed the restriction and what use was authorized. Compare Rule 1.15(f) with (e) on competing interests before considering a fee offset. Obtain the court’s full Rules 1.6 and 1.7 separately for disclosure or conflict questions. [Source checks](../../example-skills/ethics-check-ok/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Oklahoma Supreme Court amendment to Rule 6.2A](https://law.justia.com/cases/oklahoma/supreme-court/2023/2023-ok-37.html) — The order at 2023 OK 37 addresses interim suspension under Rule 6.2A. Check the verified complaint, required concurrence and alleged immediate harm against the latest signed order. This third-party copy is a research lead only, so verify later changes through authorized court access.
 
 ## Where to search
 

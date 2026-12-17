@@ -3,14 +3,14 @@ type: Checklist
 title: Oregon
 description: Recover the comparison tables for older disciplinary rule numbers.
 tags: [ethics, us, partial, or]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-or-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-or/BUILD-NOTES.md
     title: Oregon build notes
     pinpoint: Sources, edition and coverage
-    sha256: d112adcca9b99b3818314f386e25953b7cadbe6521124c657842bfd8207f39b7
+    sha256: 90670677d574f519b53349a85012700c914929c57bd424e8e511b8ef159a2a0a
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Oregon
@@ -33,6 +33,10 @@ Conduct rules (Sept. 3, 2026), Bar Rules of Procedure, admission and licensure r
 ## What to verify
 
 Use pages 33–36 of the original lawyer conduct PDF to map a former Oregon Code disciplinary rule to newer numbering. The local file omits both comparison tables because extraction was unreliable. [Source record](../../example-skills/ethics-check-or/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Oregon Formal Opinion 2025-205](https://www.osbar.org/_docs/ethics/2025-205.pdf) — Before using AI, check where client data goes, who reviews output and how research time is billed. Compare the opinion with current Oregon Rules 1.1, 1.5 and 1.6. Consult the Bar PDF directly because redistribution rights for the collection remain unresolved.
 
 ## Where to search
 

@@ -1,29 +1,30 @@
 # ethics-check-ut — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ut.py`, `tools/jurisdictions/ut.py`). **Status: Partial.** Conduct rules, discipline rules and bar and admission rules are on file in full. No ethics advisory opinions are bundled.
+Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_ut.py`, `tools/jurisdictions/ut.py`). **Status: Partial.** Conduct rules, discipline rules and bar and admission rules are on file in full. Standing Order No. 15 is on file. Bar advisory opinion coverage is limited to a partial index.
 
 ## Sources
 
-All from the Utah State Courts rules site, Supreme Court Rules of Professional Practice, "view all" chapter pages, retrieved 2026-12-09.
+Chapter texts from the Utah State Courts rules site, Supreme Court Rules of Professional Practice, "view all" chapter pages, retrieved 2026-12-09.
 
 | Reference file | Source | Contents |
 |---|---|---|
 | `references/rpc.md` | Chapter 3, https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=03 | Preamble and 55 rules (3-1.0 through 3-8.5) with comments; latest effective date printed 11/1/2026 |
 | `references/disciplinary-procedure.md` | Chapter 1, https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=01 | 56 rules, 1-501 through 1-591 |
 | `references/admission-discipline.md` | Chapter 4, https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=04 ; and Chapter 1 as above | Chapter 4, 96 rules (4-101 through 4-1120); rules 1-601 to 1-619 (19); rules 1-701 to 1-705 (5) |
-| `references/opinions-index.md`, `references/opinions-full.md` | none | Pointer files |
+| `references/admission-discipline.md`, Part 4 | [Utah Supreme Court Standing Order No. 15](https://legacy.utcourts.gov/rules/urapdocs/15.pdf) | 17 pages, amended September 21, 2022. Downloaded December 16, 2026. |
+| `references/opinions-index.md`, `references/opinions-full.md` | [Utah State Bar](https://www.utahbar.org/ethics-opinions/) | 15 first-page PDF links, identifiers and listed issue dates only. |
 
 Method: direct download with `curl` and a generic client name, one request at a time; each rule's heading, printed effective date and body converted to plain text; the site's "Rule printed on ..." notice dropped; `##` markers added. No research connector was used for Utah.
 
 ## Rights check (2026-12-09)
 
 - **Rules.** Rules of the Utah Supreme Court on the courts' own site. The robots file does not restrict the rules pages. Bundled.
-- **Opinions.** Utah State Bar, https://www.utahbar.org/ethicsopinions/ . Robots file restricts only `/wp-admin/`. The Terms of Service (updated April 23, 2026) bind site users, grant no permission to reproduce site content, and bar obtaining materials "through any means not intentionally made available"; they do not address reuse of the opinions. The opinion list is loaded by script past its first page (the page declares 18 pages). Terms unclear, so a pointer file was written.
+- **Opinions.** Utah State Bar, https://www.utahbar.org/ethicsopinions/ . Robots file restricts only `/wp-admin/`. The Terms of Service (updated April 23, 2026) bind site users, grant no permission to reproduce site content, and bar obtaining materials "through any means not intentionally made available"; they do not address reuse of the opinions. The opinion list is loaded by script past its first page (the page declares 18 pages). Only factual metadata is included.
 
 ## Known gaps and cautions
 
-1. **No ethics advisory opinions.** Rule 1-522 gives a non-withdrawn opinion protective effect, so this gap matters; the skill tells the user to check the Bar's site.
-2. **Supreme Court Standing Order No. 15** (cited in Rule 3-1.5(e) and Rule 4-802) is not on file.
+1. **No ethics advisory opinion texts.** Rule 1-522 gives a non-withdrawn opinion protective effect, so this gap matters; the skill tells the user to check the Bar's site.
+2. **Supreme Court Standing Order No. 15** (cited in Rule 3-1.5(e) and Rule 4-802) is included as linked by the [court’s standing order list](https://legacy.utcourts.gov/rules/urap-scso.php). Check the conditional expiration on p. 1 and any later orders or provider-specific authorizations.
 3. Not on file: Chapter 1 rules 1-101 to 1-401, Chapter 2 (Code of Judicial Conduct), Chapter 5 (Licensed Paralegal Practitioners), Utah Code provisions, case law.
 4. The chapter view shows only currently active rules; repealed, renumbered and reserved rules are hidden by the site.
 5. Rule 3-7.6 appears in the Chapter 3 view with no effective date, but is not linked on the index page (https://legacy.utcourts.gov/rules/scrp.php). Rule 3-1.3 also shows no effective date, as do two Chapter 1 rules outside the bundled range.
@@ -36,4 +37,9 @@ Method: direct download with `curl` and a generic client name, one request at a 
 - Rules 1-501 to 1-591: 56 on the index page, 56 in the file. Chapter 4: 96 and 96 (the index writes three of them 4-0301 to 4-0303).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - `tools/verify.py` and the skill packager were run.
+- Rebuild with `ut15.pdf` (Poppler pdftotext required) and the original first page `bar_ops.html` beside the chapter files. The builder pins the order hash, checks for 17 nonempty pages and requires 15 unique opinion identifiers.
 - Not done: comparison against the Supreme Court's rule-amendment orders.
+
+## December 16, 2026 source check
+
+[Standing Order 15](https://legacy.utcourts.gov/rules/urapdocs/15.pdf) — Read the September 2022 order with Rules 3-1.5 and 4-802 and check for amendments. Review pages 2–18 of the Bar directory and verify permission before collecting opinion text.

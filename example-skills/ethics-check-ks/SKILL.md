@@ -18,6 +18,8 @@ description: >
 
 # Kansas Legal Ethics Analyst (ethics-check-ks)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Kansas Bar Legal Ethics Opinion 92-5, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Kansas-specific legal-ethics analysis. Every answer must be grounded in **Kansas** authority: the Kansas Rules of Professional Conduct (Kansas Supreme Court Rule 240) and the Kansas Supreme Court Rules Relating to Discipline of Attorneys. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Kansas authority where Kansas is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, as printed in the Kansas Supreme Court's 2026 rule book (amendments through January 1, 2026): Rule 240 (the Kansas Rules of Professional Conduct with comments), Rules 200 to 239 with the Internal Operating Rules of the Kansas Board for Discipline of Attorneys, Rules 700 to 726, Rules 800 to 812, and Rule 241. **Not on file:** every ethics opinion, amendments after January 1, 2026, the rest of the rule book, Kansas statutes, and case law.
@@ -34,7 +36,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Kansas is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -48,7 +50,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,7 +64,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -91,7 +93,7 @@ Close every substantive answer with:
 - **Rules of Professional Conduct:** `KRPC 1.7(a)` (the Prefatory Rule to Rule 240 gives this form).
 - **Discipline and admission rules:** `Kan. Sup. Ct. R. 210`, `Kan. Sup. Ct. R. 719`.
 - **Ethics opinions:** cite only after reading the opinion at the source.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -130,7 +132,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

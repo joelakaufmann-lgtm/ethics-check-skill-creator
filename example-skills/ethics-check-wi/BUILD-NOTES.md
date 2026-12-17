@@ -33,3 +33,7 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers removed; markers
 - Section headings in the other chapters were matched as the first indented `SCR <chapter>.<n>` line for each number; counts are printed by the build.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the court's rule orders; any check of State Bar opinions.
+
+## December 16, 2026 source check
+
+[Wisconsin Formal Ethics Opinion EF-21-02](https://www.wisbar.org/formembers/ethics/Ethics%20Opinions/EF-21-02%20Working%20Remotely.pdf) — For remote practice, map who can see or hear client communications and how staff are supervised. Compare SCR 20:1.6, 20:5.1 and 20:5.3 with the actual controls. Consult the State Bar’s original because its terms restrict copying.

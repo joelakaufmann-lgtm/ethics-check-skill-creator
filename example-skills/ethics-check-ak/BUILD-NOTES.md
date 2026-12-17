@@ -36,3 +36,7 @@ The PDFs print no edition date. The Court Rules page calls them the "Complete un
 - Opinion index: 144 entries, all with distinct numbers, checked against the PDF links on the Bar's list page.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against individual Supreme Court Orders; no opinion was read.
+
+## December 16, 2026 source check
+
+[Alaska Bar Ethics Opinion 2026-1](https://alaskabar.org/wp-content/uploads/2026-1.pdf) — A motion to withdraw can put a client’s confidences at risk. Check Rule 1.16 and the tribunal’s requirements, then test each proposed disclosure under Rule 1.6 before explaining good cause. The Bar’s PDF remains external pending reuse clearance.

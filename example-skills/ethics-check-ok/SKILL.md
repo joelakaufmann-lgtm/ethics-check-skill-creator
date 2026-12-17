@@ -12,6 +12,8 @@ description: >
 
 # Oklahoma Legal Ethics Analyst (ethics-check-ok)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Oklahoma Supreme Court amendment to Rule 6.2A, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 **Partial collection reviewed December 16, 2026.** Only the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules have text here. Check the newer Rule Five order separately. All other professional conduct and disciplinary provisions are locators. No ethics opinion texts or disciplinary decisions are bundled.
 
 ## Establish the scope

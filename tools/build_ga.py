@@ -180,21 +180,16 @@ for k in ops:
 print('opinions listed', len(rows), '| without a number:', [r for r in rows if r.startswith('|  |')])
 open(f'{out}/opinions-index.md', 'w').write(f"""# Georgia Formal Advisory Opinions: List of Identifiers
 
-<!-- MATERIALS STATUS ({RET}): {len(rows)} entries listed by title only. NO opinion text, summaries or holdings are on file. -->
+<!-- MATERIALS STATUS ({RET}): {len(rows)} entries listed by title only. For five Supreme Court appendices, see opinions-full.md. -->
 
 **Source:** State Bar of Georgia, online Handbook, {URL}, section "Advisory Opinions", "Formal Advisory Opinions", retrieved {RET}. The titles below are copied as the Handbook lists them, in Handbook order. The Handbook also has a "Topical Index" and a "Formal Advisory Opinion Rules Index"; neither is reproduced.
 
-**Why only a list.** The State Bar of Georgia's Terms of Use (https://www.gabar.org/terms-of-use, read {RET}) say that, other than page caching, users are "not authorized to download or modify the Website or any portion of it, except with express written consent of the State Bar", and exclude "any derivative use of this site or its contents". The opinions are therefore not bundled. Rules 4-401 through 4-404 (in `disciplinary-procedure.md`) govern Informal and Formal Advisory Opinions; read Rule 4-403 for how an opinion is issued and what weight it has, including the difference between an opinion the Supreme Court of Georgia has reviewed and one it has not.
+**Why only a list.** The State Bar of Georgia's Terms of Use (https://www.gabar.org/terms-of-use, read {RET}) say that, other than page caching, users are "not authorized to download or modify the Website or any portion of it, except with express written consent of the State Bar", and exclude "any derivative use of this site or its contents". The Handbook opinion texts are excluded. [Selected Supreme Court decisions](opinions-full.md) separately reproduce FAOs 13-1, 16-2, 20-1, 22-1 and 24-1 as appendices. Rules 4-401 through 4-404 (in `disciplinary-procedure.md`) govern Informal and Formal Advisory Opinions; read Rule 4-403 for how an opinion is issued and what weight it has, including the difference between an opinion the Supreme Court of Georgia has reviewed and one it has not.
 
 **How to use.** This list tells you only that an opinion with that number exists in the Handbook as of the retrieval date. It does not say what the opinion holds, whether the Supreme Court approved it, or whether it has been withdrawn or modified. Read the opinion in the State Bar's Handbook (start at https://www.gabar.org/ and open the Handbook) before citing it. Never state an opinion's holding, date or status from memory.
 
 | Number | Title as listed in the Handbook |
 |---|---|
 """ + '\n'.join(rows) + '\n')
-open(f'{out}/opinions-full.md', 'w').write(f"""# Georgia Formal Advisory Opinions: Full Text
-
-<!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
-
-No opinion text is on file. The State Bar of Georgia's Terms of Use restrict downloading and derivative use of its site content (see `opinions-index.md` and `BUILD-NOTES.md`). `opinions-index.md` lists the Formal Advisory Opinions by number and title only. Do not quote or characterize any opinion from memory.
-""")
+# Court appendices are built separately by build_court_updates.py.
 print('rules whose markup asks for a different label style:', STATS['conflict_rules'])

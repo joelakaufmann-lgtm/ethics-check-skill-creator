@@ -6,6 +6,7 @@ Each jurisdiction's wording lives in tools/jurisdictions/<xx>.py as DATA = dict(
 The description must stay under 1,024 characters (the skill packager enforces this).
 """
 import sys, os, re, importlib.util
+from pathlib import Path
 
 HEADER = '''---
 name: ethics-check-{xx}
@@ -52,7 +53,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
-Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
+{related_files}
 
 ### Step 3 — Find on-point ethics opinions
 
@@ -130,6 +131,21 @@ def wrap(text, width=78, indent='  '):
         else: cur = (cur + ' ' + w).strip()
     lines.append(cur); return '\n'.join(indent + l for l in lines)
 
+def source_check(xx):
+    # Include only the reviewed publication label, keeping the URL and
+    # verification notes together in the packaged build record.
+    notes = Path(__file__).resolve().parents[1] / 'example-skills' / f'ethics-check-{xx}' / 'BUILD-NOTES.md'
+    if not notes.is_file():
+        return ''
+    match = re.search(r'^## December 16, 2026 source check\n\n\[([^\]\n]+)\]\(https://',
+                      notes.read_text(encoding='utf-8'), re.M)
+    if not match:
+        return ''
+    return (f'**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. '
+            f'For questions involving {match[1]}, follow the December 16 source check and verify the '
+            'original text and subsequent changes. State which materials you could not verify.\n\n')
+
+
 def load(xx):
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'jurisdictions', xx + '.py')
     spec = importlib.util.spec_from_file_location('j_' + xx, p); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
@@ -138,12 +154,15 @@ def load(xx):
 if __name__ == '__main__':
     E = sys.argv[1]
     for xx in sys.argv[2:]:
-        d = load(xx); raw = d['desc']
+        d = load(xx)
+        d.setdefault('related_files', 'Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.')
+        raw = d['desc']
         assert len(raw) < 1024, (xx, 'description too long', len(raw))
         d['desc'] = wrap(raw)
         # Local adoption by reference and Board opinion weight can conflict with
         # the default hard rules. Allow the jurisdiction to supply its own body.
         out = HEADER.format(**d) + d['body'].strip() + '\n' if 'body' in d else TEMPLATE.format(**d)
+        out = out.replace(HEADER.format(**d), HEADER.format(**d) + source_check(xx), 1)
         assert not re.search(r'<[A-Z_]{3,}>', out), 'unresolved placeholder'
         os.makedirs(f'{E}/ethics-check-{xx}', exist_ok=True)
         open(f'{E}/ethics-check-{xx}/SKILL.md', 'w').write(out)

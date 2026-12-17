@@ -1,5 +1,5 @@
 # Utah State Bar Ethics Advisory Opinions: Full Text
 
-<!-- MATERIALS STATUS (2026-12-09): NOT BUNDLED. -->
+<!-- MATERIALS STATUS (2026-12-16): NOT BUNDLED. -->
 
-No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any opinion from memory.
+See `opinions-index.md` for a partial list of direct links. Verify the source, operative version and status before characterizing any opinion.

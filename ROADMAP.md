@@ -6,7 +6,7 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists nine Complete and 47 Partial. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
+As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 18 Complete and 38 Partial. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
 
 ### Finish what is started
 
@@ -14,7 +14,7 @@ As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The 
 |---|---|---|
 | Hawaii | Separate trust accounting rules, examiner procedures and amendment checks | The three court compilations and linked Board opinions are [on file](example-skills/ethics-check-hi/BUILD-NOTES.md). Judiciary updates require browser saves. |
 | Northern Mariana Islands | **Obtain the signed February 12, 2026 Rule 5(d) amendment order** and check for local ethics opinions. | The [Judiciary confirmed adoption](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [bundled 2015 discipline rules](example-skills/ethics-check-mp/BUILD-NOTES.md) end Rule 5 at (c). |
-| California | State Bar Act, Rules of the State Bar, Rules of Procedure of the State Bar; amendments after the 2023 edition, rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions) | leginfo.legislature.ca.gov refused automated retrieval; use a browser. Title 9 and the 2026 opinions were added 2026-12-09 |
+| California | Verify amendments since the 2026 editions, remaining State Bar divisions, Rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions). | Check operative dates. The former opinion host restricts automated collection. |
 | Nevada | Updated conduct and Supreme Court rules | The [official editions](example-skills/ethics-check-nv/BUILD-NOTES.md) postdate both bundled texts. |
 | New York | Consolidated Parts 1200 and 1240, remaining Judiciary Law sections, admission, registration, IOLA and opinions | [Court amendment links](example-skills/ethics-check-ny/BUILD-NOTES.md#source-review-on-december-11-2026) identified. Verify six connector extracts and review opinion reuse terms. |
 | Arizona | Verbatim Ethical Rules and Supreme Court Rules; full text of 297 opinions; post-2016 Ethics Advisory Committee opinions | The State Bar's rules and opinions database returned server errors on 2026-12-09; retry, or use the court's publication |

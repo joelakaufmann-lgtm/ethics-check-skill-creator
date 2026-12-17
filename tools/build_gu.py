@@ -1,7 +1,9 @@
 """Build Guam reference files.
 Usage: python3 -I tools/build_gu.py <src dir> <out references dir>
-<src dir> holds gu_rpc.pdf, gu_disc.pdf and gu_adm.pdf (see BUILD-NOTES)."""
+<src dir> holds gu_rpc.pdf, gu_disc.pdf, gu_adm.pdf and gu_cle.pdf (see BUILD-NOTES)."""
 import re, sys, os, subprocess
+from pathlib import Path
+from hashlib import sha256
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import clean_pdftext
 src, out = sys.argv[1], sys.argv[2]
@@ -100,13 +102,13 @@ print('adm rules', len(found), 'toc', len(toc), 'diff', sorted(set(toc) ^ set(fo
 assert set(toc) == set(found)
 open(f'{out}/admission-discipline.md', 'w').write(f"""# Guam Rules Governing Admission to the Practice of Law
 
-<!-- MATERIALS STATUS ({RET}): ON FILE, Rules 1 through 9 ({len(found)} numbered sub-rules) and Appendix A. Appendices B and C and the continuing legal education rule are NOT on file (see below). -->
+<!-- MATERIALS STATUS ({RET}): ON FILE, Rules 1 through 9 ({len(found)} numbered sub-rules) and Appendix A. Appendices B and C are NOT on file. Historical CLE rule appended. -->
 
 **Source:** Judiciary of Guam, Supreme Court of Guam, "Guam Rules Governing Admission to the Practice of Law", "Updated through Promulgation Order No. 06-007-19 (October 15, 2026)", Compiler of Laws stamp "COL 2026-10-16", {B}GRGAPL_2026-10-16.pdf, linked from {LIST}, retrieved {RET}. Text extracted with `pdftotext -layout`; page numbers, the per-page running title and the "COL 2026-10-16" stamp removed; `## Rule` markers added. Nothing reworded.
 
 **Omitted:** Appendix B to Rule 3.13 (the application form for non-standard test accommodations) and Appendix C to Rule 3.13 (the Guam Bar Examination Accommodations Handbook). Read them in the court's PDF.
 
-**Not on file:** the Supreme Court of Guam's rule on mandatory continuing legal education. The court's rules page links it at {B}Rule_re_Mandatory_Continuing_Legal_Education.pdf; that file is a scanned 2011 order whose text layer has recognition errors, so it was not transcribed. Trust-account requirements are in Rule 1.15 of `rpc.md` and Rule 30 of `disciplinary-procedure.md`.
+**Continuing education.** See the historical CLE rule at the end of this file. Trust-account requirements are in Rule 1.15 of `rpc.md` and Rule 30 of `disciplinary-procedure.md`.
 
 ---
 
@@ -129,3 +131,46 @@ open(f'{out}/opinions-full.md', 'w').write(f"""# Guam Ethics Opinions: Full Text
 
 No opinion text is on file. See `opinions-index.md`.
 """)
+
+# ---------- Scanned attachment to Promulgation Order No. 11-004-01, pp. 2–7.
+pdf = Path(src) / 'gu_cle.pdf'
+digest = sha256(pdf.read_bytes()).hexdigest()
+if digest != '87384d56a3b00e97391fa28174a024c85b73e61e8ae2f4c69001ecc243db9929':
+    raise ValueError('Check CLE scans before applying corrections')
+raw = subprocess.check_output(['pdftotext', '-layout', pdf, '-'], text=True)
+pages = raw.rstrip().split('\f')
+assert len(pages) == 7
+# Correct visible image/text discrepancies only in this frozen edition.
+corrections = {
+    '11-004-01;September 26,20111': '11-004-01; September 26, 2011]',
+    'Section 1 Purpose.': 'Section 1 - Purpose.',
+    'Amointment': 'Appointment',
+    '("CLE)': '("CLE")',
+    '3 1': '31',
+    'one-half (%)': 'one-half (½)',
+    'cany forward': 'carry forward',
+    'APO3-004': 'AP03-004',
+    'Section 4 Reporting': 'Section 4 - Reporting',
+    'Creditlcertification': 'Credit/Certification',
+    'Section 7 A ~ u r o v e dEducational': 'Section 7 - Approved Educational',
+}
+guide = f"""
+---
+
+# Guam · Mandatory continuing legal education · 2011 attachment
+
+[Supreme Court of Guam, Promulgation Order No. 11-004-01]({B}Rule_re_Mandatory_Continuing_Legal_Education.pdf). PDF retrieved {RET}, attachment checked against page images December 16, 2026. SHA-256 `{digest}`. The cover order dated September 26, 2011 states immediate effect upon filing for the 2011 reporting year. Section 9 describes the original rule. Check later amendments, current certifications, exemptions and orders directly with the court and Guam Bar Association.
+
+Only the attached rule on PDF pp. 2–7 appears below. The order cover, signatures and the certification form referenced in Section 4(b) are outside this transcription. Searchable text comes from the scan’s text layer with selected recognition errors corrected against the images, including ½ in Section 3(a) and the January 31 reporting date. Residual errors are possible. Verify the image before quoting or calculating deadlines.
+"""
+sections = []
+for n, page in enumerate(pages[1:], 2):
+    body = '\n'.join(' '.join(line.split()) for line in page.splitlines() if line.strip() != '-').strip()
+    for error, corrected in corrections.items():
+        body = body.replace(error, corrected)
+    sections.extend(re.findall(r'^Section (\d) - ', body, re.M))
+    guide += f'\n### CLE · PDF p. {n}\n\n{body}\n'
+if sections != list('123456789') or 'one-half (½)' not in guide or 'January 3 1' in guide:
+    raise ValueError('Review Guam CLE extraction')
+with open(f'{out}/admission-discipline.md', 'a') as f:
+    f.write(guide)

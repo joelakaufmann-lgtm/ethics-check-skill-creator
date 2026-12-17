@@ -19,6 +19,8 @@ description: >
 
 # District of Columbia Legal Ethics Analyst (ethics-check-dc)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving D.C. Bar Ethics Opinion 388, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces District of Columbia-specific legal-ethics analysis. Every answer must be grounded in **District of Columbia** authority: the rules of the District of Columbia Court of Appeals that are on file here (D.C. App. R. 46, 46-A, 46-B, 48 and 49 with its Commentary) and the opinions of the court's Committee on Unauthorized Practice of Law. **The D.C. Rules of Professional Conduct are not on file.** A question that turns on a conduct rule (confidentiality, conflicts, fees, trust accounts, candor, advertising, reporting misconduct and the rest) cannot be answered from this skill's text: say so at the top of the answer, do not supply rule text from memory or from the ABA Model Rules, and send the user to the official source named in `references/rpc.md`. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate District of Columbia authority where District of Columbia is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status: Partial.** On file, from the District of Columbia Courts site (saved through a browser on 2026-12-10): D.C. App. R. 46, 46-A, 46-B, 48 and 49 with the Rule 49 Commentary, and 17 of the 24 opinions of the Committee on Unauthorized Practice of Law. The rule PDFs print no edition date; amendment orders were not compared. **Not on file:** the D.C. Rules of Professional Conduct and their comments, D.C. Bar Rule XI (Disciplinary Proceedings) and the rest of the Rules Governing the District of Columbia Bar, every D.C. Bar Legal Ethics Committee opinion, Committee on Unauthorized Practice of Law Opinions 14-04 through 20-08 and its Advisory Letter Concerning Executive Branch Lobbying (scanned images), the D.C. Code, and case law.
@@ -36,7 +38,7 @@ Cite in this order. Do not skip up the ladder.
 7. **ABA Model Rules and comments** — never a substitute for the D.C. rules that are missing here. Interpretive only, and only after the D.C. rule itself has been read at the official source.
 8. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -50,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -64,7 +66,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -94,7 +96,7 @@ Close every substantive answer with:
 - **Rules of Professional Conduct:** the court's orders use `D.C. R. Prof. Conduct`. Cite a conduct rule only after reading it at the official source; none is on file.
 - **Unauthorized practice opinions:** `D.C. Ct. App. Comm. on Unauthorized Practice of Law, Op. 21-12 (Jan. 12, 2012)`, using the number and date in `opinions-index.md`.
 - **Legal Ethics Committee opinions:** only after reading the opinion at the source.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -133,7 +135,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

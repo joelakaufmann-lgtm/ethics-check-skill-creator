@@ -49,6 +49,24 @@ class EthicsWiki(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'review changed source'):
             wiki.validate(notes, self.pages)
 
+    def test_coverage_review_reaches_all_updated_packages(self):
+        review = self.pages['coverage/index.md']
+        codes = re.findall(r'^\| \[.+?\]\(\.\./jurisdictions/([a-z]{2})\.md\)', review, re.M)
+        self.assertEqual(len(codes), 47)
+        self.assertEqual(len(set(codes)), len(codes))
+        for code in codes:
+            with self.subTest(code=code):
+                page = self.notes[f'jurisdictions/{code}.md']
+                check = page['body'].split('## December 16, 2026 source check\n\n')[1].split('\n')[0]
+                folder = wiki.LIB / f'ethics-check-{code}'
+                self.assertIn(check, review)
+                self.assertIn(check, (folder / 'BUILD-NOTES.md').read_text(encoding='utf-8'))
+                self.assertIn('[the build notes](BUILD-NOTES.md)',
+                              (folder / 'SKILL.md').read_text(encoding='utf-8'))
+                if page['coverage'] == 'Complete':
+                    self.assertEqual(page['opinions'], 'Texts')
+        self.assertIn('[U.S. coverage review](coverage/index.md)', self.pages['index.md'])
+
     def test_unlinked_reference(self):
         notes = deepcopy(self.notes)
         page = notes['jurisdictions/nv.md']

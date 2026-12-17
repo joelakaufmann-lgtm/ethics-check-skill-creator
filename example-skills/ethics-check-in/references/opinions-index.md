@@ -6,7 +6,7 @@ Advisory opinions of the Indiana Supreme Court Disciplinary Commission, listed a
 
 **How to use.** Find candidates here, then read each in full in `opinions-full.md` (section `## Disciplinary Commission Opinion #N-YY`). Number, date and subject are copied from the Commission's list. The list shows no withdrawn or superseded markings. These opinions are nonbinding.
 
-**Not on file:** opinions of the Indiana State Bar Association Legal Ethics Committee, a separate series from a voluntary bar association. Its site (https://www.inbar.org/) was not read in this build, so its terms are unknown; do not state the number or holding of any such opinion from memory. Judicial ethics advisory opinions (listed separately on the courts site) are also not on file.
+**Not on file:** opinions of the Indiana State Bar Association Legal Ethics Committee, a separate series from a voluntary bar association. See `series-review.md` for the separate directory. Verify every ISBA citation against the original. Judicial ethics advisory opinions (listed separately on the courts site) are also not on file.
 
 | Opinion | Date | Subject as listed | Address |
 |---|---|---|---|

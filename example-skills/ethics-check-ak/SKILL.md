@@ -19,6 +19,8 @@ description: >
 
 # Alaska Legal Ethics Analyst (ethics-check-ak)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Alaska Bar Ethics Opinion 2026-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Alaska-specific legal-ethics analysis. Every answer must be grounded in **Alaska** authority: the Alaska Rules of Professional Conduct and the Alaska Bar Rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Alaska authority where Alaska is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Alaska Court System's Court Rules page (retrieved 2026-12-09): the Alaska Rules of Professional Conduct with comments (PDF file dated Oct 7, 2026) and the Alaska Bar Rules (PDF file dated Oct 23, 2026; history notes run through SCO 2054). The PDFs print no edition date. **Index only:** 144 Alaska Bar Association ethics opinions by number, with the Bar's status notes and links; no opinion text or titles. **Not on file:** the Bylaws of the Alaska Bar Association, Alaska Statutes, the Code of Judicial Conduct, and case law.
@@ -35,7 +37,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Alaska is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +65,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -93,7 +95,7 @@ Close every substantive answer with:
 - **Bar Rules:** `Alaska Bar R. 22` (conventional form, not taken from the source).
 - **History notes:** the source cites amendments by Supreme Court Order, for example "SCO 1680 effective April 15, 2009".
 - **Ethics opinions:** `Alaska Bar Ass'n Ethics Op. 2026-1` (only after reading it at the source).
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -133,7 +135,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

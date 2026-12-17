@@ -1,6 +1,6 @@
 # Rhode Island Supreme Court Ethics Advisory Panel: General Informational Opinions (Full Text)
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE: the 8 General Informational Opinions the court lists (Nos. 1 to 4 and 6 to 9). The Panel's numbered opinions are not on file; see opinions-index.md. -->
+<!-- MATERIALS STATUS (2026-12-09): ON FILE: the 8 General Informational Opinions the court lists (Nos. 1 to 4 and 6 to 9). See numbered-2025-26.md for the recent numbered series. -->
 
 **Source:** Rhode Island Judiciary, https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx, each opinion a PDF at https://www.courts.ri.gov/attorney-resources/Documents/Ethics_General_Opinion<N>.pdf, retrieved 2026-12-09 by direct download. Text extracted with `pdftotext -layout`; page numbers removed; one `##` marker added per opinion. Nothing reworded. The older opinions quote rules as they stood when the opinion was issued; compare the current text in `rpc.md`.
 

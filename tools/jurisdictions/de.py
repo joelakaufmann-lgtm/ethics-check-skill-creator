@@ -32,6 +32,9 @@ DATA = dict(
 - **Rule 1.15** (Safekeeping property) is long and Delaware-specific, with detailed trust-account and recordkeeping duties; its history note ends "effective Nov. 20, 2025". Read it with **Rule 1.15A** (Trust account overdraft notification), **Supreme Court Rule 69** (annual registration and the certificate of compliance; "Delaware Lawyer in Charge") and **Supreme Court Rule 65** (IOLTA).
 - **Rule 1.17A** (Dissolution of law firm) is a Delaware rule.
 - **Rule 2.2** and **Rule 3.10** are marked "[Deleted]".
+- **Unclaimed or unidentifiable funds.** Establish whether the owner is known before applying Rule 1.15(d)(12)(F) and comment [7]. Review ledgers, transaction records and case files.
+- **Administrative suspensions.** Check the basis and the July 1 date in disciplinary Rule 22.1(a) before selecting a reinstatement procedure. For suspensions under Supreme Court Rule 69(j) or CLE Rule 5(D), check filing with the Court, service on ODC, the explanation and remedial plan, and the petitioner’s burden. Distinguish disciplinary Rule 22.
+- **Rule 5.5(d)(1).** Check continuing compliance with Rule 55.1, the employer or affiliate relationship and whether the forum requires pro hac vice admission.
 - **Rule 5.5** was last amended "effective July 14, 2025"; read it with **Supreme Court Rule 55.1** (limited permission to practice as in-house counsel) and **Rule 71** (admission pro hac vice).
 - **Rule 7.3** is titled "Solicitation of clients".
 - **Case annotations are not on file.** The court's copy prints "Notes to Decisions" after many rules; they were left out. Do not describe Delaware case law from memory.

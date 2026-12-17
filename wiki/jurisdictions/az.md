@@ -3,14 +3,14 @@ type: Checklist
 title: Arizona
 description: Separate the Ethical Rule index from the small selection of texts and the UPL series.
 tags: [ethics, us, partial, az]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-az-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-az/BUILD-NOTES.md
     title: Arizona build notes
     pinpoint: Sources, edition and coverage
-    sha256: bd6d948672043d593e97924cd1b48e053efd734e7c914e4401b97a361155181e
+    sha256: 62b78740f783fb10d05b8feccc5bec660aa1d741cd7a385804bc69194aad2a5a
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Arizona
@@ -33,6 +33,10 @@ The bundle indexes Ethical Rules and 297 opinions, with text for a small selecti
 ## What to verify
 
 Identify the issuer before searching. The 297 entries cover State Bar opinions from 1985–2016, while later Supreme Court committee opinions and the separate unauthorized practice series require their own searches. [Source record](../../example-skills/ethics-check-az/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Arizona Supreme Court EAC EO-19-0004/0005/0007](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee) — The court’s Ethics Advisory Committee addresses disputed property under ER 1.15(f). Check the current rule, identify each known claimant and reconstruct notice and response dates before assessing a proposed distribution. This newer court series is separate from the historical State Bar index.
 
 ## Where to search
 

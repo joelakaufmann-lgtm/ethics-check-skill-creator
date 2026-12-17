@@ -42,11 +42,16 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers, running page he
 
 - Conduct rules: the 62 rule numbers in the list at the front of the document matched the 62 rule headings in the text, in the same order.
 - The court's rules page lists two orders under the conduct rules (ids 311788 and 297268). Both were downloaded and read for their dates: the first is dated November 18, 2025 with amendments "effective November 20, 2025"; the second is dated July 14, 2025. The bundled text carries history notes with both effective dates (Rules 1.15 and 5.5).
-- Disciplinary Procedure: Rules 1 to 28 found in order, plus 22.1. The October 8, 2025 order (id 308138) was read for its date only.
+- Disciplinary Procedure: Rules 1 to 28 found in order, plus 22.1. The October 8, 2025 order (id 308138) was checked again on December 16, 2026.
 - Other rule sets: headings found in rising order as listed in the table above.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: line-by-line comparison of any rule against the amendment orders.
+- Targeted review on December 16, 2026. The [July 14 order, ¶ 2, pp. 4–5](https://courts.delaware.gov/forms/download.aspx?id=297268) and the consolidated Rule 5.5(d)(1) require attention to Rule 55.1 as a whole. The PDF strikes the narrower subsection reference. Use the clean text for quotations.
+- The [October 8 order, ¶¶ 3–5](https://courts.delaware.gov/forms/download.aspx?id=308138) and the consolidated disciplinary Rule 22.1(a) distinguish administrative suspension, including the July 1 trigger and service on ODC. Compared Rule 1.15 comment [7] and the November 20 effective date with the [November 18 order, ¶¶ 4 and 6 and attachment](https://courts.delaware.gov/forms/download.aspx?id=311788). These checks do not establish currency of every provision.
 
 ## Needed to complete
 
 A browser-saved copy of the DSBA opinion PDFs would not by itself allow bundling: the Association's permission or a stated reuse licence is also needed.
+
+## December 16, 2026 source check
+
+[Supreme Court amendment, paragraph 2](https://courts.delaware.gov/forms/download.aspx?id=297268) — Compare the redline in Rule 5.5(d)(1) with the clean reference to Rule 55.1 as a whole. Obtain the applicable Bar opinion from its publisher and confirm reuse rights.

@@ -18,9 +18,11 @@ description: >
 
 # Indiana Legal Ethics Analyst (ethics-check-in)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Disciplinary Commission opinion list, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Indiana-specific legal-ethics analysis. Every answer must be grounded in **Indiana** authority: the Indiana Rules of Professional Conduct, the Indiana Rules for Admission to the Bar and the Discipline of Attorneys, and the advisory opinions of the Indiana Supreme Court Disciplinary Commission. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Indiana authority where Indiana is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Indiana Rules of Court site as retrieved December 9, 2026 (the site states its rules are "current as of August 1, 2026"): the Rules of Professional Conduct with comments; the Rules for Admission to the Bar and the Discipline of Attorneys, Rules 1 through 31 with the two guideline pages; and all 13 Disciplinary Commission advisory opinions on the Commission's list. **Not on file:** Indiana State Bar Association ethics opinions, Indiana Code provisions, other rule sets and case law.
+**Materials status.** Complete by category. The full conduct rules with comments, admission and discipline rules with both guidelines, and 13 Commission opinions are bundled. The separate Indiana State Bar Association opinion texts, other rule sets, statutes and cases remain external. Read `references/series-review.md` to distinguish the issuers and check recent amendments.
 
 ## Authority Hierarchy
 
@@ -35,12 +37,13 @@ Cite in this order. Do not skip up the ladder.
 7. **ABA Model Rules and comments** — interpretive only, and only where Indiana is silent or ambiguous.
 8. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
 | File | Contents | When to Load |
 |---|---|---|
+| `series-review.md` | Opinion coverage and December 16 checks. | Start here to identify the issuer, latest additions and exclusions. |
 | `rpc.md` | Rules of Professional Conduct: Preamble, Scope, Rules 1.0 through 8.5 with comments, and the "Use Of Non-Lawyer Assistants" guidelines. | Always when a rule is implicated. |
 | `admission-discipline.md` | Admission and Discipline Rules 1 through 22 and 24 through 31 (admission, registration and fees, temporary admission, unauthorized practice, continuing legal education, professional corporations, Judges and Lawyers Assistance Program). | Admission, registration, temporary admission, CLE, practice-entity questions. |
 | `disciplinary-procedure.md` | Admission and Discipline Rule 23, Sections 1 through 30. | Grievances, Commission procedure, sanctions, reinstatement, trust accounts, overdraft reporting. |
@@ -49,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,13 +66,13 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
 ### Step 3 — Find on-point ethics opinions
 
-Open `opinions-index.md`, find candidates by subject, then read each in full in `opinions-full.md` (section `## Disciplinary Commission Opinion #N-YY`). These opinions are nonbinding. Indiana State Bar Association opinions are a separate series and are not on file: say that one may exist and must be read at the source, and never state its number or holding from memory.
+First distinguish the issuer in `series-review.md` and check Rule 23 separately for self-reporting. Open `opinions-index.md`, find candidates by subject, then read each in full in `opinions-full.md` (section `## Disciplinary Commission Opinion #N-YY`). These opinions are nonbinding. Indiana State Bar Association opinions are a separate series and are not on file: say that one may exist and must be read at the source, and never state its number or holding from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -92,7 +95,7 @@ Close every substantive answer with:
 - **Rules of Professional Conduct:** `Ind. Rules of Prof'l Conduct R. 1.7(a)`; short form `Rule 1.7(a)`.
 - **Admission and discipline rules:** `Ind. Admission and Discipline Rule 23, Section 29`.
 - **Advisory opinions:** `Ind. Disciplinary Commission Op. #2-25`, using the number as the Commission prints it.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -129,7 +132,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format
@@ -141,7 +144,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: contents page "Updated, Effective October 1, 2024". Admission and Discipline Rules: contents page "Updated, Effective August 1, 2026". The site states its rules are current as of August 1, 2026; retrieved December 9, 2026. Advisory opinions: the Commission's list as of December 9, 2026 (latest: #2-25, December 19, 2025). Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: contents page "Updated, Effective October 1, 2024". Admission and Discipline Rules: contents page "Updated, Effective August 1, 2026". The site states its rules are current as of August 1, 2026; retrieved December 9, 2026. Advisory opinions: the Commission's list as of December 9, 2026 (latest: #2-25, December 19, 2025). Commission list rechecked December 16, 2026 alongside selected admission orders. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

@@ -1,6 +1,6 @@
 # Rhode Island Admission of Attorneys (Supreme Court Rules, Article II) and Periodic Registration of Attorneys (Article IV)
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE in full: Article II (13 rules) and Article IV (3 rules). NOT ON FILE: Rhode Island General Laws, Supreme Court orders, the other Articles of the Supreme Court Rules. -->
+<!-- MATERIALS STATUS (2026-12-09): ON FILE in full: Article II (13 rules) and Article IV (3 rules). NOT ON FILE: Rhode Island General Laws and the full set of Supreme Court orders and articles. -->
 
 **Source:** Rhode Island Judiciary, https://www.courts.ri.gov/Legal-Resources/Pages/Supreme-Court-Rules.aspx, retrieved 2026-12-09 by direct download.
 

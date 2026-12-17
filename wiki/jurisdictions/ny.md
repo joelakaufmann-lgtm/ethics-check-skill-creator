@@ -3,14 +3,14 @@ type: Checklist
 title: New York
 description: Trace the missing withdrawal and discipline amendments through the joint orders.
 tags: [ethics, us, partial, ny]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T06:03:29Z }
 sources:
   - id: example-skills-ethics-check-ny-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ny/BUILD-NOTES.md
     title: New York build notes
     pinpoint: Sources, edition and coverage
-    sha256: c00459c5ac3bfe05afb4f4b23d19557cfb1ee59efc4802726c0e0eb7c1f33d58
+    sha256: 80daccc9056d0cf529cc0345631a5aa1df30d3244c7b58836b988ff26f932afc
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: New York
@@ -35,6 +35,10 @@ The rule file includes NYSBA comments. Part 1240 stops at 2018. The six Judiciar
 ## What to verify
 
 Check the joint orders independently of the NYSBA file label. The label says June 1, 2026, its internal heading says November 10, 2025, and the build identifies a separate July 1, 2026 change to Rule 1.16. [Source record](../../example-skills/ethics-check-ny/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[NYSBA Ethics Opinion 1271 on referral fees](https://nysba.org/ethics-opinion-1271-sharing-of-legal-fees-with-non-lawyer/) — The August 2024 opinion addresses payments to nonlawyers, referrals and nonrefundable retainers. Identify the payee, how compensation is calculated and what work earns the fee, then compare current Rules 1.5, 5.4 and 7.2. Keep this state association opinion separate from city and county guidance and consult it at the source.
 
 ## Where to search
 

@@ -3,14 +3,14 @@ type: Checklist
 title: New Jersey
 description: Confirm the connector text and locate separate recordkeeping rules.
 tags: [ethics, us, partial, nj]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-nj-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nj/BUILD-NOTES.md
     title: New Jersey build notes
     pinpoint: Sources, edition and coverage
-    sha256: 7df1f37780fba55014f01349bf562177d610892fb0a707dc783009559a4dac14
+    sha256: b2d65b01085d49b8ac5bba01ddbe7c3381b23d3c32ab818bf60b4a9a96a4459f
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: New Jersey
@@ -33,6 +33,10 @@ opinions: No texts
 ## What to verify
 
 Check RPC 1.15(a) and the RPC 1.6 comment for stray page numbers in the Descrybe copy. For recordkeeping, obtain Rule 1:21-6 separately. [Source record](../../example-skills/ethics-check-nj/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[New Jersey Supreme Court review of ACPE Opinion 745](https://www.njcourts.gov/system/files/court-opinions/2025/a_44_23.pdf) — On February 18, 2025 the Court vacated Opinion 745 on referral payments to out-of-state lawyers. Verify certification, the receiving lawyer’s role and applicable conditions under Rule 1:39-6(d) and RPC 1.5(e). Consult the Court’s opinion itself before relying on a committee digest.
 
 ## Where to search
 

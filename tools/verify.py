@@ -34,6 +34,24 @@ HEADINGS = {
 
 def check_opinions(d, index, full):
     code = d[-2:]
+    # LEO numbers can recur after vacatur or revision. Match dated actions.
+    if code == 'va':
+        rows = re.findall(r'^\| (\d+) \| ([^|]+) \| [^|]+ \| Order text \|', index, re.M)
+        headers = re.findall(r'^## LEO (\d+) · (.+)$', full, re.M)
+        if not rows or len(rows) != len(set(rows)) or rows != headers:
+            fail(f'{d}: Virginia order identifiers and dates do not match')
+        return
+    if code == 'ga':
+        rows = set(re.findall(r'^\| (\d+-\d+) \|', index, re.M))
+        headers = re.findall(r'^## FAO (\d+-\d+) · ', full, re.M)
+        if not headers or len(set(headers)) != len(headers) or not rows.issuperset(headers):
+            fail(f'{d}: Georgia court appendix identifiers do not match the Handbook')
+        return
+    if code == 'wv':
+        rows = re.findall(r'^\| (WV-\d+) \|', index, re.M)
+        if not rows or rows != re.findall(r'^### (WV-\d+) — ', full, re.M):
+            fail(f'{d}: West Virginia OCR keys do not match the scan list')
+        return
     if code not in HEADINGS:
         if re.search(r'^## .*\d', full, re.M):
             warns.append(f'{d}: review opinion identifiers manually (unknown format)')

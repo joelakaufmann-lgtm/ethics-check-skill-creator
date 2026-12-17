@@ -2,7 +2,7 @@
 Usage: python3 -I tools/build_wy.py <src dir> <out references dir>
 <src dir> holds rules-of-professional-conduct-for-attorneys-at-law.pdf, wyoming-rules-of-disciplinary-procedure.pdf,
 rules-and-procedures-governing-admission-to-the-practice-of-law.pdf,
-rules-governing-the-wyoming-state-bar-and-the-authorized-practice-of-law.pdf and contingent.pdf (addresses in BUILD-NOTES).
+rules-governing-the-wyoming-state-bar-and-the-authorized-practice-of-law.pdf, contingent.pdf and rule10-2026.pdf (addresses in BUILD-NOTES).
 
 The PDFs are typeset extracts of the Wyoming Court Rules volume. After many rules they print, in smaller type and
 two columns, a "History:" note followed by case annotations, editor's notes and law-review references. This script
@@ -10,6 +10,8 @@ keeps the rule text, the comments and the History note, and LEAVES OUT the annot
 court-adopted text). Lines are read with `pdftotext -bbox-layout`, which gives each printed line with its position
 and height, left column before right column."""
 import re, sys, subprocess, html
+from pathlib import Path
+from hashlib import sha256
 src, out = sys.argv[1], sys.argv[2]
 RET = '2026-12-09'
 SMALL = 8.6      # line height (points) at or below which a line is in the small type of tables of contents, history notes and annotations
@@ -137,13 +139,13 @@ if __name__ == '__main__':
     ad, bd = dups(afound), dups(bfound)
     print('   admission two versions:', ad, '| state bar two versions:', bd, '| state bar text mentions 2025 or 2026:', bool(re.search(r'202[56]', b_body)))
     open(f'{out}/admission-discipline.md', 'w').write(head('Wyoming Admission Rules, Rules Governing the Wyoming State Bar and the Authorized Practice of Law, and Contingent Fee Rules',
-        f'ON FILE: Part 1 admission rules ({len(afound)} rule headings, {len(set(afound))} rule numbers); Part 2 State Bar and authorized-practice rules ({len(bfound)} headings, {len(set(bfound))} numbers; may predate one amendment, see below); Part 3 contingent fee rules ({len(cfound)} headings; from a 2016 printer\'s proof; form layout flattened).',
+        f'ON FILE: Part 1 admission rules ({len(afound)} rule headings, {len(set(afound))} rule numbers); Part 2 State Bar and authorized-practice rules ({len(bfound)} headings, {len(set(bfound))} numbers; historical Rule 10, see Part 4 for its 2026 replacement); Part 3 contingent fee rules ({len(cfound)} headings; from a 2016 printer\'s proof; form layout flattened).',
         f'Wyoming Judicial Branch, Court Rules. Part 1: "Rules and Procedures Governing Admission to the Practice of Law", {U}2025/01/Rules-and-Procedures-Governing-Admission-to-the-Practice-of-Law-eff-8.12.26.pdf (linked from {P}rules-and-procedures-governing-admission-to-the-practice-of-law/); the file name carries "eff 8.12.26" and the court\'s page lists as its latest order "Order Amending the Rules and Procedures Governing Admission to the Practice of Law", signed 6/12/2026, effective 8/12/2026. '
         f'Part 2: "Rules Governing the Wyoming State Bar and the Authorized Practice of Law", {U}2025/01/RULES-GOVERNING-THE-WYOMING-STATE-BAR-AND-THE-AUTHORIZED-PRACTICE-OF-LAW-Nov-2021-1.pdf (linked from {P}rules-governing-the-wyoming-state-bar-and-the-authorized-practice-of-law/); the file name carries "Nov-2021". '
         f'Part 3: "Rules Governing Contingent Fees for Members of the Wyoming State Bar", {U}2025/01/RULES_GOVERNING_CONTINGENT_FEES_FR_MEMBERS_OF_THE_WYOMING_STATE_BAR-1.pdf (linked from {P}rules-governing-contingent-fees-for-members-of-the-wyoming-state-bar/); the PDF is a printer\'s proof stamped "Date: 03/02/16"; the stamp lines are removed.',
         f'The `##` markers carry a prefix naming the rule set ("Admission Rule 101", "State Bar Rule 8", "Contingent Fee Rule 5"); the prefix is this file\'s, not the source\'s.\n\n'
         f'**Cautions.** (1) Part 1 prints two versions of Rules {", ".join(ad)}: "[Effective until August 12, 2026]" and "[Effective August 12, 2026]"; both are kept under the same marker. '
-        f'(2) Part 2 comes from a file named "Nov-2021" and prints two versions of Rule {", ".join(bd)}. The court\'s page lists a later "Order Amending Rule 10 of the Rules Governing the Wyoming State Bar and the Authorized Practice of law", signed 11/25/2025, effective 1/26/2026; the text of Part 2 does not mention 2025 or 2026, so that amendment is probably NOT reflected here. Read Rule 10 at the source. '
+        f'(2) Part 2 comes from a file named "Nov-2021" and prints two versions of Rule {", ".join(bd)}. The court\'s page lists a later "Order Amending Rule 10 of the Rules Governing the Wyoming State Bar and the Authorized Practice of law", signed 11/25/2025, effective 1/26/2026; for that amendment use Part 4. The earlier Rule 10 omits the nonprofit corporation provisions. '
         f'(3) Part 3: the court\'s page lists the adopting order (effective 03/14/1978) and one amending order (effective 05/05/1987). Attachments I to IV (forms) are printed after Rule 6 in this copy, but a form\'s blanks and columns are flattened into lines; the court also publishes a scanned copy of the attachments ({U}2025/01/ContingentFees-1.pdf), which is the better copy of the forms and is not on file.\n\n'
         '**Not on file:** Rules of the Board of Continuing Legal Education, Rules of Procedure Governing Unauthorized Practice of Law, Wyoming Rules for Fee Arbitration, Client Protection Fund rules, Bylaws of the Wyoming State Bar, Wyoming statutes on attorneys, and case law. The court\'s list is at https://www.wyocourts.gov/court-rules/ .')
         + '# Part 1: Rules and Procedures Governing Admission to the Practice of Law\n\n' + a_toc + '\n\n' + a_body
@@ -165,3 +167,36 @@ Do not state the number, date or holding of any opinion from memory.
 
 No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any opinion from memory.
 """)
+
+# ---------- Part 4. Display the new designations in the redline and identify the superseded text.
+order = Path(src) / 'rule10-2026.pdf'
+digest = sha256(order.read_bytes()).hexdigest()
+if digest != '1263b8381f9c0cfd9778714ac05a2ba74b365731ebf1bd2e61775d1c1f46b7b1':
+    raise ValueError('Review Wyoming Rule 10 order and redline')
+text = subprocess.check_output(['pdftotext', '-layout', order, '-'], text=True)
+# In the reviewed PDF the new underlined letter precedes the struck-out old letter on pp. 3–5.
+for current, old in zip('defghij', 'cdefghi'):
+    text, count = re.subn(rf'^( *)\({current}{old}\)', rf'\g<1>({current})', text, flags=re.M)
+    if count != 1:
+        raise ValueError('Check Wyoming Rule 10 redline ' + current)
+pages = text.rstrip().split('\f')
+if len(pages) != 5 or re.findall(r'^ *\(([a-j])\) ', text, re.M) != list('abcdefghij'):
+    raise ValueError('Check Wyoming Rule 10 coverage')
+path = Path(out) / 'admission-discipline.md'
+marker = '## State Bar Rule 10\n'
+book = path.read_text()
+assert book.count(marker) == 1
+book = book.replace(marker, marker + '\n**Historical text.** For January 26, 2026 onward, start with the amendment in Part 4 below and check subsequent orders.\n')
+book += f"""
+---
+
+# Part 4 · State Bar Rule 10 amendment effective January 26, 2026
+
+[Wyoming Supreme Court order](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) signed November 25, 2025. Retrieved December 16, 2026. SHA-256 `{digest}`.
+
+**Reading guide.** This order adds nonprofit corporations in (a), a new (c) and related changes. Use the new lettering (d)–(j) for the former (c)–(i). The text below omits the seven struck letters and retains the underlined additions in ordinary type. Compare the marked PDF before quoting. Verify later amendments.
+"""
+for n, page in enumerate(pages, 1):
+    book += f'\n### State Bar Rule 10 order · PDF p. {n}\n\n'
+    book += '\n'.join(line.rstrip() for line in page.splitlines()).strip() + '\n'
+path.write_text(book)

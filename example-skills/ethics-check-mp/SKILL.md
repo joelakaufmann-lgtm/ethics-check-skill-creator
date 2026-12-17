@@ -15,6 +15,8 @@ description: >
 
 # Northern Mariana Islands Legal Ethics Analyst (ethics-check-mp)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Northern Mariana Islands Rule 5(d) adoption notice, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 **Partial coverage as of December 12, 2026.** On file are the 2015 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, local ethics opinions and case law are missing.
 
 **Known amendment.** The [Judiciary reports that Rule 5(d) took effect](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The Court issued an adoption order on February 12, 2026 concerning the Lawyer Assistance Program. The bundled Rule 5 ends at (c). Obtain the order or an updated compilation to determine the exact coverage, exceptions and effective date. Never infer a confidentiality or immunity guarantee from the announcement.

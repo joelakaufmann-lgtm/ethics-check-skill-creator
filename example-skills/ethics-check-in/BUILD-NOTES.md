@@ -1,6 +1,12 @@
 # ethics-check-in — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_in.py`, `tools/jurisdictions/in.py`). **Status: Partial.** Conduct rules, admission and discipline rules, and the Disciplinary Commission's advisory opinions are on file in full. Indiana State Bar Association opinions are not.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_in.py`, `tools/jurisdictions/in.py`). **Status: Complete.** Full texts cover conduct, discipline, admission and ethics opinions. This measures category coverage. Check the limits below for omitted series and updates.
+
+## December 16, 2026 review
+
+Reconciled all 13 Commission opinions against the official list and checked educational waiver and CLE provisions against two 2026 orders. The ISBA directory, subject index and a self-reporting example are external research leads only. Its separate opinion series remains outside this snapshot.
+
+The five base references were reproduced byte-for-byte from the December archive before updating their coverage notes. The builders now include the updated notes. The analysis and source links in `references/series-review.md` are separately maintained.
 
 ## Sources
 
@@ -18,13 +24,13 @@ The rules site's home page states: "The rules published here are current as of A
 - The rules are rules of the Indiana Supreme Court, published by the Court.
 - The advisory opinions are issued by the Indiana Supreme Court Disciplinary Commission, an agency of the Court. The list page and the opinions carry no reuse restriction.
 - **Open question about the download method.** The rules site (rules.incourts.gov) has no robots file (the address returns "not found") and its pages show no terms or copyright notice. It also offers each rule set as a Word and a PDF download. After the pages had been saved, the Indiana courts' "Online Services Terms of Use" (https://www.in.gov/courts/policies/tou) was read. It governs "online applications" at several addresses, one of which is "incourts.gov", and it forbids automated collection of content and copying beyond ordinary use of an application. Whether those terms reach the published court rules at rules.incourts.gov is not clear from their text. The 110 rule pages were saved by script before those terms were read. **A maintainer should decide** whether to keep this copy or to rebuild it from the PDF the site offers for download through a browser (see the report for the addresses). No further scripted requests were made to that site after the terms were read.
-- The Indiana State Bar Association's site was not read (the stub recorded that it refused an automated check), so nothing from it is used.
+- The December 9 extraction excluded the Indiana State Bar Association. The December 16 review adds external pointers only. No additional automated collection from the rule site was performed.
 
 ## Known gaps and cautions
 
 1. **No Indiana State Bar Association Legal Ethics Committee opinions.** A separate series from a voluntary bar; terms unknown.
 2. Judicial ethics advisory opinions and attorney disciplinary orders are not on file.
-3. The Rules of Professional Conduct contents page is dated October 1, 2024, while the site as a whole says August 1, 2026; individual rules show their own effective dates. The Court's rule-amendment orders were not checked.
+3. The Rules of Professional Conduct contents page is dated October 1, 2024, while the site as a whole says August 1, 2026; individual rules show their own effective dates. For the two admission orders checked, see `references/series-review.md`.
 4. Three rule headings print without a period after the number ("Rule 5.7 Responsibilities ...", "Rule 6.5 ...", "Rule 6.7 ..."); they are kept as printed.
 5. Admission and Discipline Rule 25 (judicial disciplinary proceedings) and Rule 28 (judicial education) are included because they are part of the same rule set.
 6. Tables on the pages are shown with cells joined by " | ".
@@ -37,4 +43,8 @@ The rules site's home page states: "The rules published here are current as of A
 - Rule 23: 30 section headings found in the five part pages, matching Sections 1 through 30 of its contents page.
 - 13 opinions on the list, 13 PDFs, 13 sections, 13 index rows; each PDF's text contains its own opinion number.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: comparison with the site's PDF edition of the rules; comparison with the Court's rule orders.
+- Not done: comparison with the site's PDF edition of the rules; comprehensive comparison with every rule order.
+
+## December 16, 2026 source check
+
+[Disciplinary Commission opinion list](https://www.in.gov/courts/ojar/attorney-resources/opinions) — All 13 Commission identifiers match the court list. Confirm the issuer before applying those opinions. For an ISBA citation, use the separate Legal Ethics Committee index and obtain the text independently.

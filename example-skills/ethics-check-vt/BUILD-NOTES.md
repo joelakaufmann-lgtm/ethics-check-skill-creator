@@ -49,3 +49,7 @@ The builder checks source digests, PDF page totals, conduct and admission headin
 
 - For a lateral conflict check, consult the 2022 order at page 3. The historical Rule 1.6 lacks the later (c)(5) privilege and prejudice restrictions and (d) safeguards.
 - For a request for a holding in opinion 98-13, point to both listings. Withhold a conclusion until the originals and later authority have been verified.
+
+## December 16, 2026 source check
+
+[Vermont Advisory Ethics Opinion 00-03](https://www.vtbar.org/wp-content/uploads/2021/03/00-03.pdf) — When a client discharges appointed counsel before a hearing, check the appointment order and whether the court has allowed withdrawal. Compare this historical opinion with current Rule 1.16 and the tribunal’s procedural rules. Read the Bar PDF directly pending reuse review.

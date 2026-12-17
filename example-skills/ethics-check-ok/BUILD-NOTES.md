@@ -45,3 +45,7 @@ Both PDFs had embedded text. Checked all eight safekeeping pages for folios and 
 - **A client earmarks funds for a specific payment. Can the lawyer take a fee from them?** Check the purpose, any changed authority and the bar on fee setoff in the supplied Rule 1.15(f). Distinguish competing claims under (e). Confirm the court version and applicable law before a conclusion.
 - **When must a lawyer answer a formal disciplinary complaint?** Locate RGDP §6.4, obtain the complaint, service evidence and effective provisions. The local index does not supply the deadline.
 - **Does No. 242 resolve a referral-service question?** The two addresses disagree. Require the original publication before relying on either.
+
+## December 16, 2026 source check
+
+[Oklahoma Supreme Court amendment to Rule 6.2A](https://law.justia.com/cases/oklahoma/supreme-court/2023/2023-ok-37.html) — The order at 2023 OK 37 addresses interim suspension under Rule 6.2A. Check the verified complaint, required concurrence and alleged immediate harm against the latest signed order. This third-party copy is a research lead only, so verify later changes through authorized court access.

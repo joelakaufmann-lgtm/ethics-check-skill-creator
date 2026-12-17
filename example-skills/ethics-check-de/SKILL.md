@@ -19,6 +19,8 @@ description: >
 
 # Delaware Legal Ethics Analyst (ethics-check-de)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Supreme Court amendment, paragraph 2, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Delaware-specific legal-ethics analysis. Every answer must be grounded in **Delaware** authority: the Delaware Lawyers' Rules of Professional Conduct, the Delaware Lawyers' Rules of Disciplinary Procedure, and the Rules of the Supreme Court of the State of Delaware, Part V. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Delaware authority where Delaware is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: the Delaware Lawyers' Rules of Professional Conduct with comments (Delaware Judiciary copy, latest history note "effective Nov. 20, 2025"); the Delaware Lawyers' Rules of Disciplinary Procedure ("as amended through October 8, 2025"); Supreme Court Rules Part V (Rules 51 to 74); the Board of Bar Examiners Rules ("As amended through September 12, 2023"); the Rules for Continuing Legal Education; the Lawyers' Fund for Client Protection Rules; the Unauthorized Practice of Law Subcommittee Rules; the Principles of Professionalism for Delaware Lawyers. **Not on file:** the case annotations ("Notes to Decisions") printed in the court's copy of the conduct rules, every ethics opinion, the rest of the Supreme Court Rules, the Delaware Code, and case law.
@@ -36,7 +38,7 @@ Cite in this order. Do not skip up the ladder.
 7. **ABA Model Rules and comments** — interpretive only, and only where Delaware is silent or ambiguous.
 8. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -50,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -64,7 +66,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -95,7 +97,7 @@ Close every substantive answer with:
 - **Supreme Court Rules:** `Supreme Court Rule 71`.
 - **Board of Bar Examiners Rules:** its Rule 54 says they "may be cited in short form as 'BR.'".
 - **Ethics opinions:** `Delaware State Bar Association Committee on Professional Ethics, Opinion 2021-1` (only after reading it at the source).
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -124,6 +126,9 @@ Each point below is a pointer to text in the reference files. Read the text befo
 - **Rule 1.15** (Safekeeping property) is long and Delaware-specific, with detailed trust-account and recordkeeping duties; its history note ends "effective Nov. 20, 2025". Read it with **Rule 1.15A** (Trust account overdraft notification), **Supreme Court Rule 69** (annual registration and the certificate of compliance; "Delaware Lawyer in Charge") and **Supreme Court Rule 65** (IOLTA).
 - **Rule 1.17A** (Dissolution of law firm) is a Delaware rule.
 - **Rule 2.2** and **Rule 3.10** are marked "[Deleted]".
+- **Unclaimed or unidentifiable funds.** Establish whether the owner is known before applying Rule 1.15(d)(12)(F) and comment [7]. Review ledgers, transaction records and case files.
+- **Administrative suspensions.** Check the basis and the July 1 date in disciplinary Rule 22.1(a) before selecting a reinstatement procedure. For suspensions under Supreme Court Rule 69(j) or CLE Rule 5(D), check filing with the Court, service on ODC, the explanation and remedial plan, and the petitioner’s burden. Distinguish disciplinary Rule 22.
+- **Rule 5.5(d)(1).** Check continuing compliance with Rule 55.1, the employer or affiliate relationship and whether the forum requires pro hac vice admission.
 - **Rule 5.5** was last amended "effective July 14, 2025"; read it with **Supreme Court Rule 55.1** (limited permission to practice as in-house counsel) and **Rule 71** (admission pro hac vice).
 - **Rule 7.3** is titled "Solicitation of clients".
 - **Case annotations are not on file.** The court's copy prints "Notes to Decisions" after many rules; they were left out. Do not describe Delaware case law from memory.
@@ -132,7 +137,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

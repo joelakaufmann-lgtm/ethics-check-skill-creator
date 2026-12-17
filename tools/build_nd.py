@@ -2,7 +2,7 @@
 Usage: python3 -I tools/build_nd.py <src dir> <out references dir>
 <src dir> holds, for each rule set S in ndrprofconduct, ndrlawyerdiscipl, ndstdsimposinglawyersanctions, admissiontopracticer:
 idx_S.html (https://www.ndcourts.gov/legal-resources/rules/S), list_S.txt (the rule links on that page, in page order)
-and S/NNN_<slug>.html (one page per rule, numbered in list order). See BUILD-NOTES."""
+and S/NNN_<slug>.html (one page per rule, numbered in list order). Also sband_ethics.html and nd/<topic>.html. See BUILD-NOTES."""
 import re, sys, os, glob, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import html_to_text
@@ -92,18 +92,45 @@ open(f'{out}/admission-discipline.md', 'w').write(head('North Dakota Admission t
     f'ON FILE in full ({na} rules).', 'admissiontopracticer', 'Admission to Practice Rules',
     f'The latest effective date printed on any page in this copy is {latest(a)}. The `##` markers read "Admission Rule N"; the prefix is this file\'s, not the source\'s. **Not on file:** the Rules on Limited Practice of Law by Law Students, continuing legal education rules, the Code of Judicial Conduct, North Dakota Century Code provisions on attorneys, and case law. The court\'s rules list is at https://www.ndcourts.gov/legal-resources/rules .') + ba)
 
-# ---------- opinions: pointer files only
-open(f'{out}/opinions-index.md', 'w').write(f"""# North Dakota Ethics Opinions: Where to Find Them
+# ---------- factual PDF locators under each SBAND topic heading
+parts = ('client-lawyer-relationship', 'counselor', 'advocate', 'transactions-with-others',
+         'law-firms-and-associations', 'public-service', 'information-about-legal-services',
+         'maintaining-the-integrity-of-the-profession')
+topics = open(f'{src}/sband_ethics.html').read()
+root = 'https://www.sband.org/for-lawyers/legal-resources/'
+rows = []
+for i, part in enumerate(parts, 1):
+    assert f'href="{part}"' in topics
+    page = open(f'{src}/nd/{part}.html').read()
+    rule = None
+    start = len(rows)
+    for m in re.finditer(r'<h3\b[^>]*>(.*?)</h3>|<a\b[^>]*href="([^"]*?\.pdf)"[^>]*>(.*?)</a>', page, re.S | re.I):
+        if m[1]:
+            h = re.match(r'Rule (\d+\.\d+)', flat(m[1]))
+            rule = h[1] if h else None
+        else:
+            url, number = html.unescape(m[2]), flat(m[3])
+            assert rule and rule.startswith(f'{i}.') and re.fullmatch(r'\d{2,4}-\d+', number)
+            assert url.startswith('https://member.sband.org/resource/') and ' ' not in url
+            rows.append((rule, number, url, part))
+    assert len(rows) - start == page.count('.pdf"') > 0
+assert len(rows) == 359 and len({row[2] for row in rows}) == 226
+table = '\n'.join(f'| [{rule}]({root}{part}) | {number} | <{url}> |' for rule, number, url, part in rows)
+open(f'{out}/opinions-index.md', 'w').write(f"""# North Dakota ethics opinions by publisher rule heading
 
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
+<!-- MATERIALS STATUS (2026-12-16): INDEX ONLY. 359 references to 226 distinct PDF URLs. -->
 
-No ethics opinion is listed or reproduced here. The State Bar Association of North Dakota (SBAND) has an "Ethics and Opinions" page at https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions , arranged under headings that follow the parts of the rules (I. Client-Lawyer Relationship through VIII. Maintaining the Integrity of the Profession). On {RET} the page delivered its lists only through an interactive "See More" control, so no list of opinions could be read by direct download. The site carries the notice "Copyright 2026 SBAND. All rights reserved."; its Terms and Conditions page is a set of community rules and grants no right to reuse the association's own material. For both reasons nothing was bundled.
+**Source.** State Bar Association of North Dakota, [Ethics and Opinions]({root}ethics-and-opinions). Each rule number links to one of eight public subject pages read December 16, 2026. These factual locators omit the Association's summaries and opinion text. SBAND reserves rights and no license for republication was found.
 
-Do not state the number, date or holding of any opinion from memory. Tell the user an opinion may exist and where to look.
+**Verification.** Use the rule as a search key. Older headings may differ from the current rules, including Rule 1.18. A single document can be cross-listed. The labels 15-02 and 2015-02 even share one URL. Conversely, 15-04, 11-06, 13-01, 14-01 and 05-05 each appear with more than one URL. These counts measure links, not distinct opinions. Verify identifiers, dates, text, amendments and withdrawals in the original files. Links were extracted from the listings and have not all been opened. Absence here does not rule out an opinion.
+
+| SBAND rule heading | Listed identifier | Publisher PDF link |
+|---|---|---|
+{table}
 """)
-open(f'{out}/opinions-full.md', 'w').write(f"""# North Dakota Ethics Opinions: Full Text
+open(f'{out}/opinions-full.md', 'w').write("""# North Dakota ethics opinions
 
-<!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
+<!-- MATERIALS STATUS (2026-12-16): NOT BUNDLED. -->
 
-No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any opinion from memory.
+See `opinions-index.md` for links organized by SBAND rule heading. No opinion text or summary is included. Check the source before making any assertion about a particular opinion.
 """)

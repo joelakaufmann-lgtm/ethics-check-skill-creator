@@ -108,6 +108,16 @@ footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:v
  td{max-width:72vw}
 }
 @media print{aside,header,footer,.downloads,.download.compact{display:none}main,.layout{display:block;padding:0}table{font-size:11px}.table{overflow:visible}h2{break-after:avoid}tr{break-inside:avoid}}
+.coverage-filter{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px;font:14px system-ui;color:var(--quiet)}
+.coverage-filter input{flex:1;min-width:min(250px,100%);padding:12px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;font:inherit}
+#page [hidden]{display:none}
+@media(max-width:560px){
+  .coverage-filter~.table table,.coverage-filter~.table tbody,.coverage-filter~.table tr,.coverage-filter~.table td{display:block}
+  .coverage-filter~.table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .coverage-filter~.table td{padding:6px 0 16px}
+  .coverage-filter~.table td:first-child{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0 6px;border:0;font-size:17px}
+  .coverage-filter~.table td .download.compact{margin:0;font-size:13px;padding-block:9px}
+}
 </style>
 </head>
 <body>
@@ -194,7 +204,7 @@ function downloadButton(path,compact=false){
  return a;
 }
 function downloadControls(){
- const directory=current==='jurisdictions/index.md',home=current==='index.md';
+ const directory=['jurisdictions/index.md','coverage/index.md'].includes(current),home=current==='index.md';
  const creator=current===creatorPage;
  if(!downloads[current]&&!home&&!directory&&current!=='review/index.md')return;
  const bar=document.createElement('div');bar.className='downloads';
@@ -215,7 +225,32 @@ function downloadControls(){
      }
      const builder=document.createElement('a');builder.href='#/'+creatorPage;
      builder.className='report';builder.textContent='Get the skill creator';
-     bar.append(builder,report);
+     if(current!=='coverage/index.md')bar.append(builder,report);
+     if(current==='coverage/index.md'){
+       const filter=document.createElement('input');
+       filter.type='search';filter.placeholder='Find a state, subject or opinion';
+       filter.setAttribute('aria-label','Filter reviewed jurisdictions');
+       const total=document.createElement('span');total.setAttribute('role','status');
+       const rows=Array.from(page.querySelectorAll('tbody tr'));
+       const update=()=>{
+         const q=filter.value.trim().toLowerCase();
+         for(const row of rows){
+           const code=row.querySelector('a')?.hash.split('/').pop().replace('.md','');
+           row.hidden=!(q===code||row.textContent.toLowerCase().includes(q));
+         }
+         total.textContent=rows.filter(row=>!row.hidden).length+' of '+rows.length+' jurisdictions';
+         for(const table of page.querySelectorAll('table')){
+           const visible=table.querySelectorAll('tbody tr:not([hidden])').length;
+           const box=table.closest('.table')||table;
+           box.hidden=!visible;
+           const heading=box.previousElementSibling;
+           if(heading?.tagName==='H2')heading.hidden=!visible;
+         }
+       };
+       filter.oninput=update;
+       const panel=document.createElement('div');panel.className='coverage-filter';
+       panel.append(filter,total);page.querySelector('h2').before(panel);update();
+     }
      note.append('Check publisher restrictions, especially for Arizona and New York. ');
    }else{
      bar.append(downloadButton(current));
@@ -267,7 +302,7 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('a');if(a&&a.hash==='#/'+current){drawer(false);window.scrollTo(0,0)}
 });
 document.addEventListener('keydown',e=>{
- if(e.key==='/'&&e.target!==query&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();if(toggle.offsetWidth)drawer(true);query.focus();query.select()}
+ if(e.key==='/'&&!e.target.matches('input')&&e.target!==query&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();if(toggle.offsetWidth)drawer(true);query.focus();query.select()}
  if(e.key==='Escape'){if(document.body.classList.contains('browse')){drawer(false);toggle.focus()}else if(e.target===query){query.value='';search()}}
  if(e.key==='Enter'&&e.target===query)results.querySelector('a')?.click();
 });

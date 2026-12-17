@@ -19,9 +19,11 @@ description: >
 
 # Guam Legal Ethics Analyst (ethics-check-gu)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Guam Promulgation Order 11-004-01 on continuing education, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Guam-specific legal-ethics analysis. Every answer must be grounded in **Guam** authority: the Guam Rules of Professional Conduct, the Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings and the Guam Rules Governing Admission to the Practice of Law, all promulgated by the Supreme Court of Guam. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Guam authority where Guam is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status: Partial.** On file in full: the Guam Rules of Professional Conduct (58 rules, preamble and scope; the court's publication has no comments), the lawyer disciplinary rules (Rules 1 through 34) and the admission rules (Rules 1 through 9 and Appendix A). **Not on file:** ethics opinions, the mandatory continuing legal education rule, Appendix 1 to the disciplinary rules (the ABA Standards for Imposing Lawyer Sanctions), Appendices B and C to the admission rules, Guam statutes on attorneys, and case law.
+**Materials status: Partial.** On file in full: the Guam Rules of Professional Conduct (58 rules, preamble and scope; the court's publication has no comments), the lawyer disciplinary rules (Rules 1 through 34) and the admission rules (Rules 1 through 9 and Appendix A). The attached 2011 mandatory continuing legal education rule is included as a historical search copy. **Not on file:** ethics opinions, the CLE certification form, Appendix 1 to the disciplinary rules (the ABA Standards for Imposing Lawyer Sanctions), Appendices B and C to the admission rules, Guam statutes on attorneys, and case law.
 
 ## Authority Hierarchy
 
@@ -35,21 +37,21 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only. The court's source note says the Guam rules were "Adopted from the 2002 ABA Model Rules of Professional Conduct", so later ABA amendments are not Guam text unless the court adopted them. The court's publication carries no comments; any ABA comment you consult is not part of the bundled Guam text.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
 | File | Contents | When to Load |
 |---|---|---|
 | `rpc.md` | Guam Rules of Professional Conduct, full text of the rules, preamble and scope. No comments. | Always when a rule is implicated. |
-| `admission-discipline.md` | Guam Rules Governing Admission to the Practice of Law, Rules 1 through 9 and Appendix A. | Admission, bar examination, character and fitness, pro hac vice, temporary practice. |
+| `admission-discipline.md` | Guam Rules Governing Admission to the Practice of Law, Rules 1 through 9 and Appendix A, followed by historical CLE sections 1–9. | CLE, admission, bar examination, character and fitness, pro hac vice, temporary practice. |
 | `disciplinary-procedure.md` | Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings, Rules 1 through 34. | Complaints, investigation, hearings, sanctions, reciprocal discipline, reinstatement, trust-account overdraft notification. |
 | `opinions-index.md` | Status note: no opinion list. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +65,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Rules:** `Guam R. Prof'l Conduct 1.7(a)`; short form `Rule 1.7(a)`.
 - **Disciplinary rules:** `Guam R. Lawyer Disciplinary Enforcement & Disability Proceedings 10`.
 - **Admission rules:** `Guam R. Governing Admission to the Practice of Law 8.01`.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -121,6 +123,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 - **Source of the text.** The court's source note reads "Adopted pursuant to Promulgation Order No. PRM 04-002 (Sept. 29, 2003). Rule 1.2(d) amended by Promulgation Order No. PRM 19-001-01 (Nov. 8, 2019)" and "Adopted from the 2002 ABA Model Rules of Professional Conduct."
 - **Rule 1.2(d)** was amended in 2019; read the Guam text, not the Model Rule.
 - **Chapter 2 numbering.** Guam has Rule 2.1 (Advisor), Rule 2.2 (Evaluation for Use by Third Persons) and Rule 2.3 (Lawyer Serving as Third-Party Neutral). Do not assume Model Rule numbers.
+- **Continuing education.** In the 2011 attachment at the end of `admission-discipline.md`, check Section 3(a) for active status and proration, 3(b) for carry-over, 4–5 for certification and exemptions, 6 for sanctions and 7–8 for eligible activities. Compare the order cover and Section 9. Verify current court orders and forms before calculating credits or filing dates.
 - **Advertising.** Rules 7.1 through 7.6 are in the 2002-era form: Rule 7.2 (Advertising), Rule 7.3 (Direct Contact with Prospective Clients), Rule 7.4, Rule 7.5 (Firm Names and Letterheads), Rule 7.6.
 - **Rule 5.5** is titled "Multi-jurisdictional Practice of Law"; read it with admission Rules 8 (pro hac vice) and 9 (temporary practice by foreign lawyers, military spouses, reciprocal admission for attorneys admitted in the Commonwealth of the Northern Mariana Islands).
 - **Rule 8.3** is titled "Reporting Professional Misconduct".
@@ -131,7 +134,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format
@@ -143,7 +146,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: Compiler of Laws edition stamped 12/21/2023. Disciplinary rules: edition stamped 05222024. Admission rules: updated through Promulgation Order No. 06-007-19 (October 15, 2026). Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: Compiler of Laws edition stamped 12/21/2023. Disciplinary rules: edition stamped 05222024. Admission rules: updated through Promulgation Order No. 06-007-19 (October 15, 2026). CLE: 2011 order attachment, later history unverified. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

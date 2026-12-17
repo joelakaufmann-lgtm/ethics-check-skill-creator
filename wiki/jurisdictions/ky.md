@@ -1,21 +1,21 @@
 ---
 type: Checklist
 title: Kentucky
-description: Verify the connector copy and obtain the missing safekeeping provision separately.
+description: Keep the July 2027 order separate from the missing current safekeeping rule.
 tags: [ethics, us, partial, ky]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-ky-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ky/BUILD-NOTES.md
     title: Kentucky build notes
     pinpoint: Sources, edition and coverage
-    sha256: 53b25f397a032b6647f6f051169e5b681b8e4d4a1a82a9bb3a1db1220edd290c
+    sha256: d1e303ba3f9c1b7d2caa6b874c215e5a31d38b1c34121a8ce72d7852a45f82ad
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Kentucky
 document_kind: research-guide
-trigger: Verify the connector copy and obtain the missing safekeeping provision separately.
+trigger: Keep the July 2027 order separate from the missing current safekeeping rule.
 origin: seeded
 code: ky
 coverage: Partial
@@ -28,11 +28,15 @@ opinions: No texts
 
 **Partial** · [ethics-check-ky](../../example-skills/ethics-check-ky/SKILL.md) · [Build notes](../../example-skills/ethics-check-ky/BUILD-NOTES.md)
 
-The unconfirmed Descrybe copy has 64 conduct rules and the Preamble and Scope. It lacks commentary and the requested 1.15 and 2.2 entries. Admission, discipline and opinion texts are absent. [Library entry](../../example-skills/README.md)
+64 unconfirmed conduct rules via Descrybe. Current Rules 1.15 and 2.2 missing. Order 2026-42 is separate and scheduled for July 1, 2027. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
 Obtain the court’s SCR 3.130 contents and confirm the numbering and text of the safekeeping provision. Descrybe returned SCR 3.830 and SCR 3.130(1.19) when the researcher sought 1.15. [Source record](../../example-skills/ethics-check-ky/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Kentucky Supreme Court Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=51) — The order renumbers SCR 3.130(1.15) as 3.06(1.15) effective July 1, 2027, subject to further order. For earlier conduct, obtain the applicable safekeeping text separately. The future text cannot fill the current trust-account gap.
 
 ## Where to search
 
@@ -44,6 +48,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Admission and related materials](../../example-skills/ethics-check-ky/references/admission-discipline.md) | Gap record |
 | [Discipline](../../example-skills/ethics-check-ky/references/disciplinary-procedure.md) | Gap record |
 | [Opinion leads](../../example-skills/ethics-check-ky/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ky/references/opinions-full.md) | No opinion texts bundled |
+| [Order 2026-42, scheduled for July 1, 2027 only](../../example-skills/ethics-check-ky/references/future-order-2027.md) | Supplement · verify scope and date |
 
 ## Compare
 

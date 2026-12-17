@@ -3,14 +3,14 @@ type: Checklist
 title: Alabama
 description: Check duplicate identifiers across the 141 formal opinion listings.
 tags: [ethics, us, partial, al]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-al-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-al/BUILD-NOTES.md
     title: Alabama build notes
     pinpoint: Sources, edition and coverage
-    sha256: f88799f210641d2dff7808ec5c16926718976eb0dbb39eac10afe5e7b1230b3c
+    sha256: d4d1f2d1a797d0fa43efd4245906d7009ed597b64fc0128117f299b580a2e0ef
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Alabama
@@ -33,6 +33,10 @@ The court files include conduct rules with comments, discipline and admission. T
 ## What to verify
 
 Match each repeated opinion number, such as 1990-08, to its title and original document. Nine numbers appear twice under different titles, and the index supplies no withdrawal history. [Source record](../../example-skills/ethics-check-al/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Alabama State Bar Formal Opinion 2026-01](https://www.alabar.org/office-of-general-counsel/formal-opinions/artificial-intelligence-use-best-practices-under-existing-professional-conduct-rules/) — For AI-assisted work, document the inputs, the provider’s access and the lawyer who checked the output against primary sources. Test competence and confidentiality separately under Rules 1.1 and 1.6. Read the Bar’s opinion online because public redistribution permission remains unconfirmed.
 
 ## Where to search
 

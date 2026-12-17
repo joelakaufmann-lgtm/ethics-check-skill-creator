@@ -3,14 +3,14 @@ type: Checklist
 title: American Samoa
 description: Follow High Court Rule 104 to the separate model text and establish its edition.
 tags: [ethics, us, partial, as]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-as-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-as/BUILD-NOTES.md
     title: American Samoa build notes
     pinpoint: Sources, edition and coverage
-    sha256: 567e8de4e22b606c40d309cdfa6df02d9dc85ed5ad83bbda42286844086437e8
+    sha256: cca32789a6f4c9000c44397bd0822bcd4c605b446664edef324f5b972d449922
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: American Samoa
@@ -33,6 +33,10 @@ The High Court files include the local adoption clause and admission and discipl
 ## What to verify
 
 Verify the Bar’s undated copy of High Court Rule 104 with the court and establish which ABA edition applies. The skill’s general language about ABA background conflicts with its specific warning about incorporation. [Source record](../../example-skills/ethics-check-as/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[American Samoa High Court Rule 104](https://asbar.org/high-court-rules/) — Rule 104 makes the ABA Model Rules governing standards for attorneys and legal practitioners. This copy does not identify a specific edition. Confirm the applicable edition and local modifications with the High Court and consult the authorized ABA text for any quotation.
 
 ## Where to search
 

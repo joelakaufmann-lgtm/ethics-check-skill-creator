@@ -35,3 +35,7 @@ Method: the Practice Book is printed in two columns. `pdftotext`'s reading-order
 - All 60 rules in the list printed before Rule 1.0 were matched, in order, to a heading whose words agree with the listed title; all 98 sections in Chapter 2's list likewise (the build fails otherwise).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the Connecticut Law Journal publications of the amendments; any check of ethics opinions.
+
+## December 16, 2026 source check
+
+[Connecticut Bar Informal Opinion 25-4](https://www.ctbar.org/docs/default-source/publications/ethics-opinions-informal-opinions/2025-opinions/ethics-opinion-2025-4.pdf) — In a public agency setting, separate firsthand knowledge of misconduct from allegations and identify information covered by confidentiality. Compare Rule 8.3(a) and its exceptions with the committee’s factual assumptions. Read the original online because reuse permission remains unconfirmed.

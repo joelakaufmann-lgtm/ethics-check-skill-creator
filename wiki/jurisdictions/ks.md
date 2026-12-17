@@ -3,14 +3,14 @@ type: Checklist
 title: Kansas
 description: Trace older references to Rule 226 through the renumbering record.
 tags: [ethics, us, partial, ks]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-ks-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ks/BUILD-NOTES.md
     title: Kansas build notes
     pinpoint: Sources, edition and coverage
-    sha256: 93b8d8acd29a6f18027e9eca02a62bf874cedc16ce4704c86ee846cacc9e3271
+    sha256: 780823b5ed792a5816d915e0a3d90025094faaa8477d781faf9db1a6ae4fa8b6
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Kansas
@@ -33,6 +33,10 @@ The 2026 court rule book includes conduct, admission, discipline and CLE rules. 
 ## What to verify
 
 For an older reference to Rule 226, consult the renumbering history under Rule 240. Check Supreme Court orders after the rule book’s January 1, 2026 cutoff before using the newer citation. [Source record](../../example-skills/ethics-check-ks/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Kansas Bar Legal Ethics Opinion 92-5](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=95) — The court’s succession handbook reproduces this 1992 opinion on copying a client file. Check whether counsel was paid in full, discharged and facing any pending action before comparing the file request with current KRPC 1.16(d). Court hosting alone does not establish reuse rights for the bar opinion.
 
 ## Where to search
 

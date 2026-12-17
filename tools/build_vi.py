@@ -1,4 +1,4 @@
-"""Virgin Islands court texts. Run with a folder of the three originals and a fresh references path."""
+"""Virgin Islands court texts. Run with a folder of the four originals and a fresh references path."""
 from collections import Counter
 from hashlib import sha256
 from pathlib import Path
@@ -11,7 +11,10 @@ from zipfile import ZipFile
 PDF = '211.pdf'
 BAR = 'VI Bar Rules.docx'
 DISC = 'VI SCt Rules - Atty Discipline.docx'
+UPL = '212.pdf'
+UPL_URL = 'https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Court%20Rules/Amendments%20to%20212%2012-2-14.pdf'
 EXPECTED = {
+    UPL: '8762f32d417c329f479e229088d732f533f978d273ce0cab7464eb6b1d69cd09',
     PDF: '665ed9c03396f75cd03d817aa716e89c29d6130ae72b7327e99c49d0a476af29',
     BAR: '958e764b0f6904509a7a1d592642452e9ff9bd819cd4dc6ab55e5e438fd22305',
     DISC: 'e461d9a6c32675e4fd0c24f27aac91f1cc01b06d900742459d375c22a91948b2',
@@ -89,17 +92,41 @@ def word(file):
     return text
 
 
+def unauthorized_practice(file):
+    raw = subprocess.check_output(['pdftotext', '-layout', str(file), '-'], encoding='utf-8')
+    pages = raw.rstrip().split('\f')
+    if len(pages) != 12:
+        raise ValueError('Check Rule 212 pagination')
+    result = ['# Virgin Islands · Rule 212 · Board on the Unauthorized Practice of Law',
+              f'[Supreme Court PDF]({UPL_URL}) retrieved December 16, 2026. Rule 212.28 addresses January 1, 2015 and pending proceedings. Poppler layout extraction with page numbers replaced by markers.',
+              NOTICE,
+              'Read this with Rule 203(d) above. Distinguish Rule 212.1(b) on advisory opinions from the permanent file in Rule 212.26. The latter cites “Rule 21” as printed. Check Rule 212.21 and obtain clarification before disclosing records.']
+    for i, page in enumerate(pages, start=1):
+        lines = page.strip().splitlines()
+        if lines.pop().strip() != str(i):
+            raise ValueError(f'Check footer on Rule 212 PDF page {i}')
+        result.append(f'**Rule 212 · PDF page {i}**')
+        body = '\n'.join(line.rstrip() for line in lines).strip()
+        result.append(re.sub(r'^Rule 212\.(?=\d+\. )', '## Rule 212.', body, flags=re.M))
+    text = '\n\n'.join(result)
+    if re.findall(r'^## Rule 212\.(\d+)\.', text, re.M) != [str(n) for n in range(1, 29)]:
+        raise ValueError('Review Rule 212 headings')
+    return text
+
+
 def build(src, dest):
     for name, digest in EXPECTED.items():
         if sha256((src / name).read_bytes()).hexdigest() != digest:
             raise ValueError('Review changed court file ' + name)
     files = {
         'rpc': conduct(src / PDF),
-        'admission-discipline': word(src / BAR),
+        'admission-discipline': word(src / BAR) + '\n\n---\n\n' + unauthorized_practice(src / UPL),
         'disciplinary-procedure': word(src / DISC),
         'opinions-index': f"""# Virgin Islands · research routes
 
 December 16, 2026. No verified public series of advisory lawyer ethics opinions was located for this package. No identifiers or opinion status verified. Inquire with the [Virgin Islands Bar Association](https://www.usvibar.org/page/PracticeTools) and [Office of Disciplinary Counsel]({ODC}) about availability. These leads do not establish an issuing body.
+
+The Board on the Unauthorized Practice of Law cannot render advisory opinions on that subject under Rule 212.1(b). For its written opinions check Rule 212.26 and confidentiality limits.
 
 Separate advisory opinions from adjudications. For reciprocal discipline, search Supreme Court decisions for Rule 207.18, including [the 2022 decision in SCT-CIV-2022-0005](https://supreme.vicourts.org/court_opinions/published_opinions/2022_published_opinions/in_re__moorhead__s_c_t-_c_i_v-2022-0005). Read the decision and check subsequent treatment before relying on it. Do not treat an advisory opinion, judicial ethics opinion or government ethics publication as a disciplinary ruling.""",
         'opinions-full': f"""# Virgin Islands · no opinion texts

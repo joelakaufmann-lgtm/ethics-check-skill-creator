@@ -3,14 +3,14 @@ type: Checklist
 title: New Hampshire
 description: Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
 tags: [ethics, us, partial, nh]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T06:03:29Z }
 sources:
   - id: example-skills-ethics-check-nh-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nh/BUILD-NOTES.md
     title: New Hampshire build notes
     pinpoint: Sources, edition and coverage
-    sha256: a4dd03c4d15b45fc0c1d1d552013f158770d2e461acb681ee7aa839e327f2f1e
+    sha256: b7f539f2f6edc49f973bcb1ea579542b8e82156fe24ee8868ed179ea883c4c3e
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: New Hampshire
@@ -33,6 +33,10 @@ The snapshot includes conduct rules, court comments and Supreme Court Rules 50 a
 ## What to verify
 
 Check the form under Rule 1.2(h) against the printed rules and subsequent orders. The website copy points to (g) in Rule 1.2(g)(1), while Rules 1.16(e) and 4.2 refer to (f)(1). [Source record](../../example-skills/ethics-check-nh/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[NHBA advisory opinion 2012-13/04 on cloud computing](https://www.nhbar.org/ethics/opinion-2012-13-04/) — This advisory opinion addresses safeguarding client information when a lawyer uses cloud services. Check the provider’s access, retention and deletion terms against current Rules 1.6 and 5.3. Consult the Bar’s text directly and check later guidance before relying on this older opinion.
 
 ## Where to search
 

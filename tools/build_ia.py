@@ -97,13 +97,13 @@ for c in (31, 33, 37, 39, 41, 45):
     texts.append(f'# Chapter {c}: {title}\n\n{t}')
 open(f'{out}/admission-discipline.md', 'w').write(f"""# Iowa Admission, Professionalism Standards, Unauthorized Practice, Client Security, CLE and Trust Account Rules: Iowa Court Rules, Chapters 31, 33, 37, 39, 41 and 45
 
-<!-- MATERIALS STATUS ({RET}): ON FILE in full: {', '.join(f'chapter {c} ({n} rule headings)' for c, n in counts)}. NOT ON FILE: chapters 38, 40, 42, 43, 44 and 49. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE in full: {', '.join(f'chapter {c} ({n} rule headings)' for c, n in counts)}. See commission-regulations.md for related chapters and the external grant forms. -->
 
 {src_para(parts)}
 
 Chapter 31 covers admission to the bar, including admission pro hac vice (rule 31.14), house counsel registration (rule 31.16) and related matters. Chapter 33 is the Standards for Professional Conduct. Chapter 37 is the Commission on the Unauthorized Practice of Law. Chapter 39 is the Client Security Commission. Chapter 41 is Continuing Legal Education for Lawyers. Chapter 45 is the Client Trust Account Rules. Forms that the chapter PDFs carry as page images are not reproduced; only their captions appear.
 
-**Not on file:** chapter 38 (Rules of Procedure of the Commission on the Unauthorized Practice of Law), chapter 40 (Regulations of the Client Security Commission), chapter 42 (Regulations of the Commission on Continuing Legal Education), chapters 43 and 44 (Lawyer Trust Account Commission), chapter 49 (Office of Professional Regulation), and the Iowa Code. All chapters are listed at {LIST}.
+**Supplement.** Read chapters 38, 40, 42, 43, 44 and 49 in `commission-regulations.md`. Use the official PDF for rule 44.21 forms. The Iowa Code remains external. All chapters are listed at {LIST}.
 
 ---
 

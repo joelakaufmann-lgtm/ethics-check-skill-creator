@@ -6,7 +6,7 @@
 
 Rhode Island's own additions include Rule 1.19 (required bookkeeping records) and Rules 9.1 and 9.2 (the Ethics Advisory Panel). Material printed after Rule 9.2 in the source (including a client's statement of rights and responsibilities) is kept at the end.
 
-Not checked: whether the Supreme Court has amended Article V since October 2023.
+**June 2026 amendment.** Read `competence-order.md` for the updated Rule 1.1 comment [6] and the separate advisory AI guidelines. Check other amendments independently.
 
 ---
 

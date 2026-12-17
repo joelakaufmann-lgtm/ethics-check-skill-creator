@@ -36,3 +36,7 @@ Method: the conduct rules are printed in two columns. `pdftotext`'s reading-orde
 - The rebuilt conduct-rule text was compared with `pdftotext`'s own reading-order output; the differences examined were passages that tool had placed in the wrong column order.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against Oregon Supreme Court orders; any check of ethics opinions.
+
+## December 16, 2026 source check
+
+[Oregon Formal Opinion 2025-205](https://www.osbar.org/_docs/ethics/2025-205.pdf) — Before using AI, check where client data goes, who reviews output and how research time is billed. Compare the opinion with current Oregon Rules 1.1, 1.5 and 1.6. Consult the Bar PDF directly because redistribution rights for the collection remain unresolved.

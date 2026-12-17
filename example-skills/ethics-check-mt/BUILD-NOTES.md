@@ -32,3 +32,7 @@ Method: PDFs downloaded directly with a generic client; embedded text via `pdfto
 - Disciplinary rules: headings 1 through 35 all found in order; every word found on the PDF pages is present in the extracted text; word-level similarity to a machine reading of the scanned court order is 0.964 (the differences seen are recognition errors in the scan and heading capitalization).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the Supreme Court's rule orders after the printed dates.
+
+## December 16, 2026 source check
+
+[Montana advisory opinion 001029](https://www.montanabar.org/Portals/MONTANA/001029%20elected%20disposition%20of%20practice.pdf) — The State Bar Ethics Committee addresses a lawyer’s election to public office and disposition of the practice. Verify the office’s restrictions, pending matters and any ongoing interest in the firm against current rules. The Bar’s terms reserve rights, so consult the opinion at the source.

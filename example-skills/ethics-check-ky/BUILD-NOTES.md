@@ -1,6 +1,14 @@
 # ethics-check-ky — Build Notes
 
-First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ky.py`, `tools/jurisdictions/ky.py`). **Status: Partial.** On file: the rule text of 64 rules of the Kentucky Rules of Professional Conduct (SCR 3.130) plus the Preamble and Scope, **read through the Descrybe legal research connector, not from the official publication, and not compared against it (unconfirmed)**. No Supreme Court Commentary. Two rule numbers missing or unconfirmed: SCR 3.130(1.15) (safekeeping property), so the skill cannot answer trust-account questions from bundled text, and (2.2). No discipline rules, admission rules or ethics opinions.
+First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ky.py`, `tools/jurisdictions/ky.py`). **Status: Partial.** On file: the rule text of 64 rules of the Kentucky Rules of Professional Conduct (SCR 3.130) plus the Preamble and Scope, **read through the Descrybe legal research connector, not from the official publication, and not compared against it (unconfirmed)**. No Supreme Court Commentary. Two rule numbers missing or unconfirmed: SCR 3.130(1.15) (safekeeping property), so the skill cannot answer trust-account questions from bundled text, and (2.2). No discipline rules, admission rules or ethics opinions in that baseline. The later supplement is prospective only.
+
+## December 16, 2026 supplement
+
+The [Kentucky Supreme Court’s Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf) was entered November 23, 2026. Its amendments take effect July 1, 2027 until further order. Page 51 renumbers the safekeeping rule. The future text cannot establish the operative text of SCR 3.130(1.15) for earlier dates. The order remains separate from all earlier references, which describe only the baseline snapshot.
+
+The order is a public judicial enactment downloaded from the court. The court’s robots exclusions omit the public order path. The linked [state policy](https://www.kentucky.gov/policies/pages/default.aspx) addresses copyright and trademarks. Only the court’s order text is reproduced. No commercial rule service or editorial matter was used for this supplement.
+
+Save the document as `202642.pdf` and run `python3 -I tools/build_court_supplements.py ky <pdf-dir> <references-dir>` to reproduce `references/future-order-2027.md`. The builder verifies the SHA-256 digest, the effective date, entry date and safekeeping heading, and all 207 consecutive page numbers. Each page heading repeats the operative date. Check the PDF for the original typography and signature.
 
 ## Sources
 
@@ -61,3 +69,7 @@ The rule list was discovered from search results and cross-references, **not** f
 ## To complete this skill
 
 A browser save (or official PDF) of SCR 3.130 with Commentary from https://govt.westlaw.com/kyrules/Index , or at least of SCR 3.130(1.15) and the SCR 3.130 table of contents; then the SCR 3 discipline rules and SCR 2 admission rules.
+
+## December 16, 2026 source check
+
+[Kentucky Supreme Court Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=51) — The order renumbers SCR 3.130(1.15) as 3.06(1.15) effective July 1, 2027, subject to further order. For earlier conduct, obtain the applicable safekeeping text separately. The future text cannot fill the current trust-account gap.

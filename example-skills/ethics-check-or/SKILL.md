@@ -18,6 +18,8 @@ description: >
 
 # Oregon Legal Ethics Analyst (ethics-check-or)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Oregon Formal Opinion 2025-205, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Oregon-specific legal-ethics analysis. Every answer must be grounded in **Oregon** authority: the Oregon Rules of Professional Conduct, the Oregon State Bar Rules of Procedure (BR), the Rules for Admission of Attorneys (RFA) and the Oregon State Bar Rules of Licensure (RL). ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Oregon authority where Oregon is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: the Oregon Rules of Professional Conduct (as effective September 3, 2026), without the two correlation tables at the end of the source; the Rules of Procedure (January 1, 2026); the Rules for Admission of Attorneys (January 1, 2026); the Rules of Licensure (January 1, 2026). **Not on file:** every Oregon State Bar ethics opinion, the rules for licensed paralegals, the Oregon State Bar Bylaws, the State Bar Act (ORS Chapter 9) and other statutes, court rules on appearance by out-of-state lawyers, and case law.
@@ -34,7 +36,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Oregon is silent or ambiguous. Use the "Comparison to ABA Model Rule" notes to see where Oregon differs.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -48,7 +50,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -62,7 +64,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Rules of Procedure:** `BR 1.1(1)` (the form BR 1.6 gives).
 - **Rules of Licensure:** `RL 2.1(1)` (the form RL 1.4 gives). **Rules for Admission:** `RFA` plus the rule number (RFA 1.2).
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the Oregon State Bar gives it.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -131,7 +133,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

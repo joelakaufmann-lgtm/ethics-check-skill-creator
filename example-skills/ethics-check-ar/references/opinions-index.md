@@ -2,7 +2,7 @@
 
 <!-- MATERIALS STATUS (2026-12-09): NO opinions indexed or bundled. -->
 
-No advisory ethics opinion is listed or reproduced here.
+See `advisory-leads.md` for the December 16 follow-up with three verified links. The historical search below predates that discovery. Opinion texts remain external.
 
 **What was checked on 2026-12-09.**
 

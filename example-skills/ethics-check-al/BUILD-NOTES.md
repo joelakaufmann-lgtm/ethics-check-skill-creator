@@ -41,3 +41,7 @@ Method: each index page links one PDF per rule under https://judicial.alabama.go
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Amendment notes were compared with the court's Rule Changes page (above).
 - Not done: comparison of rule text against the individual amending orders; reading any opinion.
+
+## December 16, 2026 source check
+
+[Alabama State Bar Formal Opinion 2026-01](https://www.alabar.org/office-of-general-counsel/formal-opinions/artificial-intelligence-use-best-practices-under-existing-professional-conduct-rules/) — For AI-assisted work, document the inputs, the provider’s access and the lawyer who checked the output against primary sources. Test competence and confidentiality separately under Rules 1.1 and 1.6. Read the Bar’s opinion online because public redistribution permission remains unconfirmed.

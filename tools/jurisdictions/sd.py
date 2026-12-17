@@ -31,6 +31,7 @@ DATA = dict(
 - **Rule 2.2** is "Reserved".
 - **Advertising.** Rules 7.1 through 7.5 are present; Rule 7.2 (Advertising) is long; read it in full.
 - **Statutory duties sit beside the rules.** SDCL 16-18-13 through 16-18-19 state attorney duties (including 16-18-18, duty to respect client's confidence). Check both the rule and the statute.
+- **Client assistance.** Separate costs under Rule 1.8(e)(1)–(2) from modest gifts under (e)(3). For gifts, verify indigence, the pro bono representation and the expense. Check all three limits on promises or inducements, reimbursement and publicity. Read the fee-shifting sentence and verify the conduct date against the March 5, 2025 amendment.
 - **Trust accounts.** Rule 1.15 (Safekeeping Property) with SDCL 16-18-20.1 (record of client funds) and 16-18-20.2 (trust accounting records and procedures).
 - **Pro hac vice.** SDCL 16-18-2.
 - **Discipline structure.** SDCL 16-19-24 Disciplinary Board of the State Bar; 16-19-33 specific grounds for discipline; 16-19-35 kinds of discipline authorized; 16-19-35.1 temporary suspension; 16-19-74 reciprocal discipline; 16-19-83 and 16-19-84 reinstatement; 16-19-99 confidentiality of proceedings.

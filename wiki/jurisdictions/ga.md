@@ -1,38 +1,44 @@
 ---
 type: Checklist
 title: Georgia
-description: Reconcile the Handbook’s contents with its body and check reuse limits.
-tags: [ethics, us, partial, ga]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+description: Check five Supreme Court advisory appendices and their approval history.
+tags: [ethics, us, complete, ga]
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-ga-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ga/BUILD-NOTES.md
     title: Georgia build notes
     pinpoint: Sources, edition and coverage
-    sha256: e6e941cbe170900bc5ff5e1f5f34446e071df642d6dafb1da8b9a9551d43d2d9
+    sha256: 26d784e6b9c356f67d628d6d1db11d159e879fbb116782f355fdea94814d563f
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Georgia
 document_kind: research-guide
-trigger: Reconcile the Handbook’s contents with its body and check reuse limits.
+trigger: Check five Supreme Court advisory appendices and their approval history.
 origin: seeded
 code: ga
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Georgia
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-ga](../../example-skills/ethics-check-ga/SKILL.md) · [Build notes](../../example-skills/ethics-check-ga/BUILD-NOTES.md)
+**Complete** · [ethics-check-ga](../../example-skills/ethics-check-ga/SKILL.md) · [Build notes](../../example-skills/ethics-check-ga/BUILD-NOTES.md)
 
-The Handbook files include conduct rules with comments, Part IV discipline and other State Bar rules. The opinion record lists identifiers only. Check the build notes for reuse restrictions. [Library entry](../../example-skills/README.md)
+Handbook rules, admission compilation revised November 2022 and five Supreme Court opinions with FAO appendices via Descrybe. Verify court versions. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
 Verify the Handbook’s headings against the Supreme Court’s orders. The standalone contents omit Rule 2.4 and use a different title for Rule 1.14 than the body does. [Source record](../../example-skills/ethics-check-ga/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Supreme Court register for S26U0157](https://www.gasupreme.gov/2026-opinions/) — Check the final published version of 24-1. The research copy’s header says June 16 while the decision says August 11, 2026. Verify substitute and corrected decisions for 16-2 and 20-1. The remaining 85 identifiers have no text here.
+
+> **Open question.** Resolve the two dates on the research copy of 24-1 against the final Georgia Reports version.
 
 ## Where to search
 
@@ -42,8 +48,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 |---|---|
 | [Conduct](../../example-skills/ethics-check-ga/references/rpc.md) | 1.6 · 1.7 · 1.15(I)–(III) |
 | [Admission and related materials](../../example-skills/ethics-check-ga/references/admission-discipline.md) | Bar organization and related rules |
-| [Discipline](../../example-skills/ethics-check-ga/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-ga/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ga/references/opinions-full.md) | Identifiers or links only |
+| [Discipline](../../example-skills/ethics-check-ga/references/disciplinary-procedure.md) | Part IV, including Rule 4-403 |
+| [Opinion leads](../../example-skills/ethics-check-ga/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-ga/references/opinions-full.md) | Five court decisions with appendices |
+| [Court admission rules, November 2022 revision](../../example-skills/ethics-check-ga/references/admission-rules.md) | Supplement · verify scope and date |
 
 ## Compare
 

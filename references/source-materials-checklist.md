@@ -73,7 +73,7 @@ If the user does not have a bundle, point them to:
 
 ### Conduct rule sources and verification links (updated December 16, 2026)
 
-These locations include historical downloads and leads for verification. For Kentucky, Missouri, New Jersey and Tennessee the text came through Descrybe and remains unconfirmed. Sources for discipline rules, admission rules and opinions are in each skill's `BUILD-NOTES.md`. Check the address still works and read the site's robots file and terms before using it.
+These locations include historical downloads and leads for verification. For Kentucky, Missouri and New Jersey the conduct text came through Descrybe and remains unconfirmed. Georgia’s five judicial research copies require comparison against Georgia Reports. Sources for discipline rules, admission rules and opinions are in each skill's `BUILD-NOTES.md`. Check the address still works and read the site's robots file and terms before using it.
 
 | Jurisdiction | Status | Conduct-rules source |
 |---|---|---|
@@ -82,26 +82,26 @@ These locations include historical downloads and leads for verification. For Ken
 | American Samoa | Partial | https://asbar.org/court-rule/high-court-rules/ |
 | Arizona | Partial | Incomplete State Bar extract. See Arizona build notes and terms audit before reuse. |
 | Arkansas | Partial | https://opinions.arcourts.gov/ark/cr/en/nav_date.do |
-| California | Partial | [State Bar rules and PDF downloads](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct) • bundled edition 2023 |
+| California | Complete | [State Bar rules and PDF downloads](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct) • bundled edition 2023 |
 | Colorado | Partial | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2023-court-rules.pdf |
 | Connecticut | Partial | https://www.jud.ct.gov/Publications/PracticeBook/PB.pdf |
 | Delaware | Partial | https://courts.delaware.gov/forms/download.aspx?id=160568 |
 | District of Columbia | Partial | Conduct rules absent. Check [D.C. Bar terms](https://www.dcbar.org/terms-conditions) before reuse. |
 | Florida | Partial | https://www-media.floridabar.org/uploads/2026/11/2027_04-OCT-Chapter-4-RRTFB.pdf |
-| Georgia | Partial | https://www.gabar.org/handbook/ |
+| Georgia | Complete | https://www.gabar.org/handbook/ |
 | Guam | Partial | https://guamcourts.gov/sites/default/files/Guam_Rules_of_Professional_Conduct.pdf |
 | Hawaii | Complete | [Judiciary, Exhibit A](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.pdf). Use a browser save under the [state’s access terms](https://portal.ehawaii.gov/page/terms-of-use/). |
 | Idaho | Complete | https://isb.idaho.gov/wp-content/uploads/IRPC-acc.pdf |
 | Illinois | Partial | https://www.illinoiscourts.gov/rules/supreme-court-rules |
-| Indiana | Partial | https://rules.incourts.gov/Content/prof-conduct/default.htm |
+| Indiana | Complete | https://rules.incourts.gov/Content/prof-conduct/default.htm |
 | Iowa | Partial | https://www.legis.iowa.gov/law/courtRules/courtRulesListings |
 | Kansas | Partial | https://www.kscourts.gov/KSCourts/media/KsCourts/Rules/2026-RuleBook.pdf |
 | Kentucky | Partial | https://govt.westlaw.com/kyrules/Index |
-| Louisiana | Partial | https://www.ladb.org/docs/Publication/ROPC/ROPC.pdf |
+| Louisiana | Complete | https://www.ladb.org/docs/Publication/ROPC/ROPC.pdf |
 | Maine | Complete | https://www.courts.maine.gov/rules/text/mr_prof_conduct_plus_2023-09-28.pdf |
 | Maryland | Partial | Selected Title 19 text, summaries and court orders on confidentiality, conflicts, advance fees, accounts, admission and discipline. Resolve the 19-728 discrepancy. MSBA research lead only. [Sources](../example-skills/ethics-check-md/BUILD-NOTES.md) |
 | Massachusetts | Partial | https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-rule-307-rules-of-professional-conduct |
-| Michigan | Partial | https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/rules-of-professional-conduct/michigan-rules-of-professional-conduct.pdf |
+| Michigan | Complete | https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/rules-of-professional-conduct/michigan-rules-of-professional-conduct.pdf |
 | Minnesota | Complete | https://www.revisor.mn.gov/court_rules/rule/prcond-toh/ |
 | Mississippi | Partial | https://courts.ms.gov/research/rules/rules.php |
 | Missouri | Partial | https://www.courts.mo.gov/page.jsp?id=46 |
@@ -120,17 +120,17 @@ These locations include historical downloads and leads for verification. For Ken
 | Oregon | Partial | https://www.osbar.org/_docs/rulesregs/orpc.pdf |
 | Pennsylvania | Partial | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/204/chapter81/chap81toc.html&d=reduce |
 | Puerto Rico | Partial | https://poderjudicial.pr/Documentos/Supremo/Reglas/Reglas-Conducta-Profesional-Puerto-Rico.pdf |
-| Rhode Island | Partial | https://www.courts.ri.gov/Courts/SupremeCourt/Documents/Supreme-Rules-Article5.pdf |
+| Rhode Island | Complete | https://www.courts.ri.gov/Courts/SupremeCourt/Documents/Supreme-Rules-Article5.pdf |
 | South Carolina | Partial | 151 Part IV entries from the December 12 capture including Rules 407, 413, 417 and three Bar advisory opinion locators. Appendices, forms and full opinions omitted. [Sources](../example-skills/ethics-check-sc/BUILD-NOTES.md) |
 | South Dakota | Partial | https://sdlegislature.gov/Statutes/16-18-A |
-| Tennessee | Partial | https://www.tncourts.gov/courts/supreme-court/rules/supreme-court-rules/rule-8-rules-professional-conduct |
+| Tennessee | Complete | https://www.tncourts.gov/courts/supreme-court/rules/supreme-court-rules/rule-8-rules-professional-conduct |
 | Texas | Complete | https://www.txcourts.gov/media/1459244/texas-disciplinary-rules-of-professional-conduct-pdf.pdf |
 | U.S. Virgin Islands | Partial | Court copies of Rule 211 and Rules 201–207. Check later orders and confirm current discipline procedure. No advisory opinion series verified. [Sources](../example-skills/ethics-check-vi/BUILD-NOTES.md) |
 | Utah | Partial | https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=03 |
 | Vermont | Partial | Historical conduct and A.O. 9 texts, July 2026 admission rules, selected changes and 145 conflict opinion identifiers. No current consolidation or full opinions. [Sources](../example-skills/ethics-check-vt/BUILD-NOTES.md) |
-| Virginia | Partial | https://www.vsb.org/common/Uploaded%20files/docs/rules-rpc-complete.pdf |
+| Virginia | Complete | https://www.vsb.org/common/Uploaded%20files/docs/rules-rpc-complete.pdf |
 | Washington | Complete | https://www.courts.wa.gov/court_rules/ |
-| West Virginia | Partial | https://www.courtswv.gov/legal-community/court-rules/west-virginia-rules-professional-conduct |
+| West Virginia | Complete | https://www.courtswv.gov/legal-community/court-rules/west-virginia-rules-professional-conduct |
 | Wisconsin | Partial | https://www.wicourts.gov/supreme/sc_rules.jsp |
 | Wyoming | Partial | https://www.wyocourts.gov/app/uploads/2026/06/WY-Rules-Prof-Conduct-Eff.-9-21-26.pdf |
 

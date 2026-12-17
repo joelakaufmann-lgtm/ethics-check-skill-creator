@@ -8,7 +8,7 @@ Covers, among other things: the roll of attorneys and oath (9.7, 9.8), client tr
 
 **Listed but not retrievable:** the table of contents links a page for rule 9.24, which returned "403 Access Denied" on 2026-12-09; no text for it is included.
 
-**Still not on file for California:** the State Bar Act (Bus. & Prof. Code § 6000 et seq.), the Rules of the State Bar (Titles 2 to 5), and the Rules of Procedure of the State Bar.
+See also the 2026 State Bar Act, selected State Bar rules and the November 2026 procedural rules in the companion files.
 
 ---
 

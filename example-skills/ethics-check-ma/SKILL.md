@@ -19,6 +19,8 @@ description: >
 
 # Massachusetts Legal Ethics Analyst (ethics-check-ma)
 
+**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Massachusetts Board of Bar Overseers rules, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
+
 This skill produces Massachusetts-specific legal-ethics analysis. Every answer must be grounded in **Massachusetts** authority: the Massachusetts Rules of Professional Conduct (S.J.C. Rule 3:07), S.J.C. Rule 4:01 (Bar Discipline) and the other Supreme Judicial Court rules on admission, registration and client protection. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Massachusetts authority where Massachusetts is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Massachusetts Trial Court Law Libraries' compiled PDF "Massachusetts Rules and Orders of the Supreme Judicial Court" (cover line "Including rule amendments effective August 1, 2026"; saved 2026-12-10): S.J.C. Rule 3:07 with comments, Rule 4:01, Rule 2:23, Rules 3:01 to 3:06, 3:15, 3:16 and 4:02 to 4:09. The compilation says of itself that it "is not an official source for the rules". Amendments made after that edition were not checked. **Not on file:** the Rules of the Board of Bar Overseers, the IOLTA Guidelines, the Rules of the Board of Bar Examiners, every ethics opinion, the Code of Judicial Conduct (Rule 3:09), the General Laws, and case law.
@@ -35,7 +37,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Massachusetts is silent or ambiguous. Massachusetts text differs from the Model Rules in places.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +65,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +94,7 @@ Close every substantive answer with:
 - **Rules of Professional Conduct:** Rule 1.0(t) says "These Rules shall be known and cited as the Massachusetts Rules of Professional Conduct (Mass. R. Prof. C.)": `Mass. R. Prof. C. 1.7(a)`; short form `Rule 1.7(a)`. The rules as a whole are S.J.C. Rule 3:07.
 - **Other Supreme Judicial Court rules:** the bundled text itself uses the form "S.J.C. Rule 4:01, § 3" (in Rule 8.4(g)): `S.J.C. Rule 4:01, § 8`.
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -135,7 +137,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

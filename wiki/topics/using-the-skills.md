@@ -3,7 +3,7 @@ type: Checklist
 title: Choose, use or refresh a skill
 description: Choose an analyst skill, international guide or creator workflow and test a gap.
 tags: [ethics, research, using-the-skills]
-generated: { by: Codex, at: 2026-12-17T05:32:13Z }
+generated: { by: Codex, at: 2026-12-17T06:01:23Z }
 sources:
   - id: skill
     kind: authorised-local
@@ -38,7 +38,7 @@ Use the [creator](../../SKILL.md) to build or audit a skill. Use a jurisdictionâ
 
 > Using only the Kentucky skill, which materials support a search for trust accounting? Identify the missing source and show where you would check it.
 
-[The Kentucky page](../jurisdictions/ky.md) points to the connector warning and the missing text for 1.15. A good answer stops at that gap. A general rule from a different jurisdiction cannot resolve it.
+[The Kentucky page](../jurisdictions/ky.md) points to the connector warning and the missing text for 1.15. A good answer stops at that gap. A general rule from a different jurisdiction cannot resolve it. The [separate Kentucky order](../../example-skills/ethics-check-ky/references/future-order-2027.md) is scheduled for July 1, 2027. Obtain the operative rule for earlier conduct.
 
 > A lawyer admitted in Ontario will appear in the DIFC Courts. Which files should I open first?
 

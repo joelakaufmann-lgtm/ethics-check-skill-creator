@@ -3,14 +3,14 @@ type: Checklist
 title: Missouri
 description: Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 tags: [ethics, us, partial, mo]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-mo-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mo/BUILD-NOTES.md
     title: Missouri build notes
     pinpoint: Sources, edition and coverage
-    sha256: d267b4c73544e5b838d66685d2dcbd616baa0c6d15fd4c23d225d5cfdf32181b
+    sha256: b1089bdc16218dc522a8c05ecccc89ad73b26c448d490c90030c38cd3bcb3f28
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Missouri
@@ -33,6 +33,10 @@ The unconfirmed Descrybe copy of Supreme Court Rule 4 includes the Preamble, 64 
 ## What to verify
 
 Compare Descrybe’s sequence against the court’s Rule 4 contents, especially the jump from 4-1.18 to 4-1.22. For limited representation, obtain the Rule 4-1.2 form separately because the record supplies only a heading and link. [Source record](../../example-skills/ethics-check-mo/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Missouri Advisory Committee formal opinions](https://mo-legal-ethics.org/formal-opinions-search/) — The Committee identifies formal opinions under Rule 5.30(a) as binding and lists Opinion 128 on nonrefundable fees as amended October 24, 2018. Check that version against Rules 4-1.5 and 4-1.15 and distinguish informal guidance. Consult the publisher’s text directly pending reuse clearance.
 
 ## Where to search
 

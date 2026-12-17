@@ -48,3 +48,7 @@ The browser tool returns at most about 1,000 characters per call, so the text wa
 - No line "Ethics Committee Comment" and no ABA comment heading remains in `rpc.md` (the build asserts the first).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against Supreme Court rule orders or the printed rules; no opinion review.
+
+## December 16, 2026 source check
+
+[NHBA advisory opinion 2012-13/04 on cloud computing](https://www.nhbar.org/ethics/opinion-2012-13-04/) — This advisory opinion addresses safeguarding client information when a lawyer uses cloud services. Check the provider’s access, retention and deletion terms against current Rules 1.6 and 5.3. Consult the Bar’s text directly and check later guidance before relying on this older opinion.

@@ -1,0 +1,52 @@
+# wiki-version: topics/skill-codes.md @ 20261217T060123Z
+---
+type: Checklist
+title: Which skill code should I use?
+description: Distinguish similar place names and codes when choosing a jurisdiction folder.
+tags: [ethics, research, codes]
+generated: { by: Codex, at: 2026-12-17T05:32:13Z }
+sources:
+  - id: references-international
+    kind: authorised-local
+    resource: ../references/international.md
+    title: International build directory
+    pinpoint: Select the profile
+    sha256: c2ad7e489b94c0828fd1ece1902df867ab6cb848de075d7f8e5dde0a1af1b581
+    last_checked: 2026-12-16
+  - id: example-skills-readme
+    kind: authorised-local
+    resource: ../example-skills/README.md
+    title: Example skill directory
+    pinpoint: U.S. coverage
+    sha256: 133c0d7dbe9f26d99ad24aa8e2048bf270cb0635be3b7f1518689d63c7e33f35
+    last_checked: 2026-12-16
+practice_area: professional-responsibility
+document_kind: research-guide
+trigger: Distinguish similar place names and codes when choosing a jurisdiction folder.
+origin: seeded
+---
+
+# Which skill code should I use?
+
+[Wiki home](../index.md) · [All codes](../jurisdictions/index.md) · [Decide the forum](choosing-a-forum.md)
+
+Use the suffix after `ethics-check-`. In this library a two-letter code always refers to a U.S. entry. International guides use a three-letter code plus a local suffix where needed. The [profile directory](../../references/international.md) explains the convention. Some short codes that look like countries refer to states.
+
+| If you see | The library means | For the other search |
+|---|---|---|
+| `ca` | [California](../jurisdictions/ca.md) | Choose the Canadian province or territory, for example [Ontario](../jurisdictions/can-on.md) (`can-on`) or [British Columbia](../jurisdictions/can-bc.md) (`can-bc`). |
+| `de` | [Delaware](../jurisdictions/de.md) | Use `deu` for [Germany](../jurisdictions/deu.md). |
+| `ky` | [Kentucky](../jurisdictions/ky.md) | Use `cym` for the [Cayman Islands](../jurisdictions/cym.md). |
+| `vi` | [U.S. Virgin Islands](../jurisdictions/vi.md), a partial territorial skill | Use `vgb` for the [British Virgin Islands](../jurisdictions/vgb.md). |
+| `wa` | [Washington](../jurisdictions/wa.md) | Use `aus-wa` for [Western Australia](../jurisdictions/aus-wa.md). For Washington, D.C., start with [District of Columbia](../jurisdictions/dc.md) (`dc`). |
+| `mp` | [Northern Mariana Islands](../jurisdictions/mp.md) | [Guam](../jurisdictions/gu.md) (`gu`) and [American Samoa](../jurisdictions/as.md) (`as`) have separate entries. |
+
+## When one prefix has several guides
+
+A national search can return a list. Decide which role and forum to investigate before choosing a result.
+
+- `gbr` spans [England and Wales](../jurisdictions/gbr-ew.md), [Scotland](../jurisdictions/gbr-sct.md) and [Northern Ireland](../jurisdictions/gbr-nir.md).
+- `are` spans [onshore practice](../jurisdictions/are-onshore.md), the [DIFC](../jurisdictions/are-difc.md) and the [ADGM](../jurisdictions/are-adgm.md). The ADGM page has distinct litigation and provider references.
+- `can` and `aus` each need the local suffix. For example, [Québec](../jurisdictions/can-qc.md) has its own guide and [Tasmania](../jurisdictions/aus-tas.md) separates the two professions within one guide.
+
+From the repository root, `python3 -I scripts/international.py list can` lists the Canadian guides offline. Use the [U.S. directory](../../example-skills/README.md) for domestic codes and check whether a skill exists before trying to install it.

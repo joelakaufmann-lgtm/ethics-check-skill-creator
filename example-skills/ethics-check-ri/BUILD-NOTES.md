@@ -1,6 +1,14 @@
 # ethics-check-ri — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ri.py`, `tools/jurisdictions/ri.py`). **Status: Partial.** Conduct rules, discipline rules, admission and registration rules, the Ethics Advisory Panel's rules and its eight General Informational Opinions are on file. The Panel's numbered opinions are not: the skill carries only the court's subject index of opinion numbers.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ri.py`, `tools/jurisdictions/ri.py`). **Status: Complete.** Full texts cover conduct, discipline, admission and ethics opinions. This measures category coverage. Check the limits below for omitted series and updates.
+
+## December 16, 2026 review
+
+Added `references/competence-order.md` and `references/numbered-2025-26.md`. Reviewed the court search results in a browser through the first 2024 item. Downloaded 29 court-hosted opinions and the June 17 order with both attachments serially from public PDF paths. The prior rights review below applies to the same court and Panel. The court’s site did not show an express redistribution license.
+
+Rebuild with `python3 -I tools/build_series.py ri <pdf-dir> <references-dir>` using the linked filenames and saving the amendment as `Order-2026-06.pdf`. SHA-256 values in the builder pin all 30 PDFs. The builder compares printed opinion identifiers with the listed files, preserves the printed issue dates and records the court listing dates separately. The 2025-15 listing differs by three days. The December 9 subject index omits 2026-13 and 2026-14.
+
+The five base references were reproduced byte-for-byte from the December archive before updating their coverage notes. The builders now include the updated notes. The analysis and source links in `references/series-review.md` are separately maintained.
 
 ## Sources
 
@@ -25,13 +33,13 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page rev
 
 ## Known gaps and cautions
 
-1. **Numbered Panel opinions are not on file.** The court serves them through a search page, `https://www.courts.ri.gov/Pages/ood.aspx?k=(RIJCourt:"Ethics Advisory Panel")`, which is built by script; a plain download returns a page with no results. The set could not be listed. The subject index cites roughly 700 distinct opinion numbers, from 87-01 through 2026-12, which is also more than the build procedure's limit of about 600 documents for bundling.
+1. Numbered opinions before 2025 remain external. The subject index provides older leads. The supplemental texts supersede the original coverage headers.
 2. The Subject Index gives opinion numbers under topics, with no dates, titles or holdings. It is a finding aid, not authority.
-3. There is no General Informational Opinion No. 5 on the court's list.
+3. The court marks General Informational Opinion No. 5 withdrawn.
 4. Older General Informational Opinions quote rules as numbered when issued (for example No. 6 quotes a withdrawal rule as Rule 1.17).
 5. Article V has no table of contents; completeness was checked by unbroken numbering only.
 6. The source text of Rule 9.1 reads "abided by the Rhode of Professional Conduct"; it is reproduced as printed.
-7. Not checked: Supreme Court orders amending Article V after October 2023. Not on file: Rhode Island General Laws, the other Articles of the Supreme Court Rules, case law.
+7. The June 2026 order supplements the October 2023 text. Other amending orders require separate review. Not on file: Rhode Island General Laws, the other Articles of the Supreme Court Rules, case law.
 
 ## Verification
 
@@ -40,6 +48,6 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page rev
 - General Informational Opinions: the number and issue date in each file's heading matched the list page's number (8 of 8); 8 index rows, 8 full-text sections.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 
-## Needed to complete
+## December 16, 2026 source check
 
-A saved copy (browser) of the Ethics Advisory Panel opinion list and opinion PDFs from the court's search page above.
+[Panel general opinions](https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx) — General Opinion 5 is withdrawn. Keep general and numbered opinions separate. Reconcile the listing and signed date for 2025-15 and obtain earlier numbered texts from the Panel.

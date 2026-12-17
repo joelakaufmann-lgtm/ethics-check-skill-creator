@@ -3,14 +3,14 @@ type: Checklist
 title: Montana
 description: Resolve the conflicting date signals in the discipline reprint.
 tags: [ethics, us, partial, mt]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-mt-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mt/BUILD-NOTES.md
     title: Montana build notes
     pinpoint: Sources, edition and coverage
-    sha256: 57612c6c1a25878fbed409f06629b3a6e6fbfd16c1c8c45cbb4d4fe9ca9665c3
+    sha256: c4a29d5832001d5645b48c1303e1b3098ff8ffb909c9269fe397e654185aea40
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Montana
@@ -33,6 +33,10 @@ Conduct rules (no comments), disciplinary enforcement rules, admission rule sets
 ## What to verify
 
 Compare the disciplinary reprint with the court’s scanned order AF 06-0628 and check for later changes. The 2021 publication footer and the 2002 label in the opening paragraph leave the applicable edition unclear. [Source record](../../example-skills/ethics-check-mt/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Montana advisory opinion 001029](https://www.montanabar.org/Portals/MONTANA/001029%20elected%20disposition%20of%20practice.pdf) — The State Bar Ethics Committee addresses a lawyer’s election to public office and disposition of the practice. Verify the office’s restrictions, pending matters and any ongoing interest in the firm against current rules. The Bar’s terms reserve rights, so consult the opinion at the source.
 
 ## Where to search
 

@@ -3,14 +3,14 @@ type: Checklist
 title: Delaware
 description: Distinguish the date of an order from the effective date of the amended rule.
 tags: [ethics, us, partial, de]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:58:45Z }
 sources:
   - id: example-skills-ethics-check-de-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-de/BUILD-NOTES.md
     title: Delaware build notes
     pinpoint: Sources, edition and coverage
-    sha256: 49e22ef0354ce9a4700a435c53ae4bee5f2af6fda9b7437f3965d87ea5708d8b
+    sha256: aae8048deac027e86100293371c098dd4c8a9095ad58e471350d4a0c9ed06865
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Delaware
@@ -28,11 +28,15 @@ opinions: Index only
 
 **Partial** · [ethics-check-de](../../example-skills/ethics-check-de/SKILL.md) · [Build notes](../../example-skills/ethics-check-de/BUILD-NOTES.md)
 
-Conduct rules with comments, disciplinary procedure, admission and related rules. State Bar Association opinions listed by number only. [Library entry](../../example-skills/README.md)
+Conduct, discipline, admission and related rules. Rule 5.5 cross-reference checked. 80 opinion numbers only. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
 Compare Rule 1.15 with the November 18, 2025 order. The file title carries the order date, while the rule history lists November 20 as the effective date. [Source record](../../example-skills/ethics-check-de/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Supreme Court amendment, paragraph 2](https://courts.delaware.gov/forms/download.aspx?id=297268) — Compare the redline in Rule 5.5(d)(1) with the clean reference to Rule 55.1 as a whole. Obtain the applicable Bar opinion from its publisher and confirm reuse rights.
 
 ## Where to search
 

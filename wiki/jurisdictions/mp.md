@@ -1,40 +1,46 @@
 ---
 type: Checklist
 title: Northern Mariana Islands
-description: Check the Rule 5(d) order, incorporated text and conflicting exam citations.
-tags: [ethics, us, partial, mp]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+description: Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
+tags: [ethics, us, complete, mp]
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: example-skills-ethics-check-mp-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
     title: Northern Mariana Islands build notes
     pinpoint: Sources, edition and coverage
-    sha256: 3dca88336f27881564091231f060ff6b09cdf7a01c3bd250642d0858b02aec55
+    sha256: 2318ba3780bc05d3e0675275ec795eb55688caa92e013416d5f1fb29eeec78d2
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Northern Mariana Islands
 document_kind: research-guide
-trigger: Check the Rule 5(d) order, incorporated text and conflicting exam citations.
+trigger: Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
 origin: seeded
 code: mp
-coverage: Partial
-opinions: No texts
+coverage: Complete
+opinions: Texts
 ---
 
 # Northern Mariana Islands
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-mp](../../example-skills/ethics-check-mp/SKILL.md) · [Build notes](../../example-skills/ethics-check-mp/BUILD-NOTES.md)
+**Complete** · [ethics-check-mp](../../example-skills/ethics-check-mp/SKILL.md) · [Build notes](../../example-skills/ethics-check-mp/BUILD-NOTES.md)
 
 > **Open question.** The signed Rule 5(d) order is missing. The examination order and the admission volume use different numbers for local essays. [Compare the two citations](../topics/editions.md).
 
-Compare the 2019 discipline compilation and 2025 admission rules against later orders. The Torres decision addresses prosecutor screening. The operative Rule 5(d) order and local advisory coverage remain unresolved. [Library entry](../../example-skills/README.md)
+The skill covers local disciplinary rules, admission, selected cases and an LSC opinion on lawyer appointments to a legal aid board. The board rules changed in 2025. Confirm local requirements separately. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
 Obtain the signed February 12, 2026 Rule 5(d) order for the text and effective date. Separately, check whether the court corrected the exam order’s citation to 71-1(d)(2), since the August 2025 volume places the local essay provision at 72-1(d)(2). [Source record](../../example-skills/ethics-check-mp/BUILD-NOTES.md)
+
+## Coverage reconciliation
+
+[Legal Services Corporation, Office of Legal Affairs 2013-007](https://www.lsc.gov/sites/default/files/LSC/laws/pdfs/olaeo/AD-OP_2013--007_%20MLSCs_Eligibility-for-LSC-Governing-Body-Waivers_10-1-13.pdf) — Compare the CNMI Bar and board appointments in footnote 49. A 2025 rule changed the percentages and selection method. Check director conflicts, independence and compensation under 45 CFR Part 1607. No local Bar series is included. The signed Rule 5(d) order remains outstanding.
+
+The following checks record earlier searches. [Review all five updated skills](../reconciliation/index.md).
 
 ## December 16, 2026 source check
 
@@ -43,8 +49,6 @@ Obtain the signed February 12, 2026 Rule 5(d) order for the text and effective d
 ## Opinion source review
 
 [Commonwealth v. Torres, 2025 MP 6](https://cnmilaw.org/pdf/supreme/2025-MP-06.pdf) — Trace each prosecutor’s access to privileged information, reporting line and disqualification. Compare the evidence of screening for other lawyers in ¶¶ 28–29 and 35. Obtain the certified decision and signed Rule 5(d) order. No local lawyer advisory was verified.
-
-The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
 
 ## Advisory opinion review
 
@@ -65,7 +69,8 @@ The other checks record earlier searches. See the [latest review](../provenance/
 | [Conduct](../../example-skills/ethics-check-mp/references/rpc.md) | Start with local Rule 3. The model provisions require a separate source. |
 | [Admission and related materials](../../example-skills/ethics-check-mp/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-mp/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-mp/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-mp/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-mp/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-mp/references/opinions-full.md) | Historical advice on lawyer appointments to a CNMI legal aid board and the October 2025 federal governing body rules. The LSC text and adaptation carry CC BY-SA 4.0 terms. |
+| [Legal aid governance](../../example-skills/ethics-check-mp/references/legal-aid-governance.md) | Compare the 2013 advice with 45 CFR Part 1607 as revised in 2025. |
 | [Prosecutor screening · Torres](../../example-skills/ethics-check-mp/references/screening.md) | Selected paragraphs of the 2025 Torres screening decision. |
 | [Post-employment restrictions](../../example-skills/ethics-check-mp/references/postemployment.md) | Sections 8543 and 8561(j) and a locator for the July 2015 advisory. |
 | [2019 discipline rules](../../example-skills/ethics-check-mp/references/discipline-2019.md) | Does not include 2026 Rule 5(d) |

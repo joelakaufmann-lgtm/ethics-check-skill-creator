@@ -1,21 +1,21 @@
 ---
 type: Checklist
 title: Maine
-description: Reconcile the directory rating with the build’s warning about incomplete opinions.
+description: Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.
 tags: [ethics, us, complete, me]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: example-skills-ethics-check-me-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-me/BUILD-NOTES.md
     title: Maine build notes
     pinpoint: Sources, edition and coverage
-    sha256: f0c89bd453d191287e923a873308e1b472e800120602aed366603bd553896b69
-    last_checked: 2026-12-16
+    sha256: 36b32ecc626ede92692582d9a267703a3bc73bbe6791d1843d02b9ba6ea83129
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Maine
 document_kind: research-guide
-trigger: Reconcile the directory rating with the build’s warning about incomplete opinions.
+trigger: Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.
 origin: seeded
 code: me
 coverage: Complete
@@ -28,13 +28,19 @@ opinions: Texts
 
 **Complete** · [ethics-check-me](../../example-skills/ethics-check-me/SKILL.md) · [Build notes](../../example-skills/ethics-check-me/BUILD-NOTES.md)
 
-> **Open question.** The directory labels this skill Complete. Its own build notes call it Partial because opinion text and follow-up documents are missing and some characters are damaged.
+> **Open question.** Where is the signed text of Opinion 221? Its March 13, 2020 listing has no opinion body. The 54 follow-up records remain external.
 
-The conduct file includes comments and reporter’s notes. The Maine Bar Rules and admission rules are separate. The Commission index lists 229 entries, with text in 228. [Library entry](../../example-skills/README.md)
+The December 17 audit reconciled the earlier Partial warning with the directory. The Maine Rules of Professional Conduct, admission rules, Maine Bar Rules and 228 Commission opinion texts cover all four categories. The skill also includes the assistance program and client protection fund rules. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
-Request Opinion 221 directly from the Board. Its page contains only a heading and date, and five other opinions remain in the text despite vacatur flags in the index. [Source record](../../example-skills/ethics-check-me/BUILD-NOTES.md)
+Request the text from the Board. Check the five vacatur flags and confirm any damaged characters before quoting. The published core rule PDFs matched all three December 9 downloads on December 17. Check later orders separately. [Source record](../../example-skills/ethics-check-me/BUILD-NOTES.md)
+
+## Coverage reconciliation
+
+[Maine Board of Overseers of the Bar, Commission index](https://www.mebaroverseers.org/attorney_services/ethics_opinions.html) — All four categories are present. Opinion 221 still has no text. Check the five vacatur flags, 54 follow-up references and damaged punctuation before relying on individual opinions. The assistance program and client protection fund have separate rules.
+
+[Review all five updated skills](../reconciliation/index.md).
 
 ## Where to search
 
@@ -45,7 +51,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-me/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-me/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-me/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-me/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-me/references/opinions-full.md) | One missing text |
+| [Opinion leads](../../example-skills/ethics-check-me/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-me/references/opinions-full.md) | Rating reconciled. All 229 listings checked, 228 texts present. Two more court rule sets are included. |
+| [Lawyer assistance](../../example-skills/ethics-check-me/references/assistance.md) | Preamble and Rules 1–10, April 2025. Check the exceptions in Rules 7–9. |
+| [Client protection fund](../../example-skills/ethics-check-me/references/client-protection.md) | Rules 1–18, April 2019. Rule 16 is reserved. |
 
 ## Compare
 

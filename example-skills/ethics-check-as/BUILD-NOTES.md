@@ -1,6 +1,15 @@
 # ethics-check-as — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_as.py`, `tools/jurisdictions/as.py`). **Status: Partial.**
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_as.py`, `tools/jurisdictions/as.py`). **Status: Complete by category.** The single advisory addresses LSC-funded legal services in the territory. No territorial advisory series or incorporated ABA text is included.
+
+## Legal aid eligibility · December 17, 2026
+
+[The research guide](references/opinions-index.md) separates an LSC-funded lawyer’s authority to represent someone in American Samoa from representation elsewhere and from local conduct and admission rules. [AO-2014-008](references/opinions-full.md) is the only advisory text included. It addresses two restrictions tied to LSC funding. It gives no general permission to practice or to accept a client.
+
+- **Identification.** Chrome retrieved the [Office of Legal Affairs index](https://www.lsc.gov/about-lsc/laws-regulations-and-guidance/advisory-opinions), [original PDF](https://www.lsc.gov/sites/default/files/LSC/pdfs/AO-2014-008.pdf) and [terms](https://www.lsc.gov/terms-use). The title, date, identifier and service area agree. Mark Freedman and Ronald S. Flagg signed the December 5, 2014 advice. [EX-2000-1019](https://www.lsc.gov/sites/default/files/LSC/laws/pdfs/olaeo/EX-2000-1019.pdf) addressed the different Oklahoma question and remains external.
+- **Authority and currency.** The issuer warns that later opinions or legal changes can supersede advice. Read [45 CFR Part 1626](https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XVI/part-1626), especially §§ 1626.3 and 1626.10, against the governing appropriation and grant. The eCFR displayed December 15, 2026 as its currency date. No continued applicability of the 2014 guidance is assumed. The [Bar’s HCR 104 page](https://asbar.org/court-rule/high-court-rules/) still leaves the incorporated edition unidentified. No superseding order was verified.
+- **Separate rights.** The LSC-authored PDF is hosted on LSC’s site with no separate rights notice. Its non-data [terms](https://www.lsc.gov/terms-use) grant [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The opinion file retains original citations, attribution and license, documents the formatting changes and allows commercial reuse. The software license is separate. LSC logos, site content and cited third-party publications are excluded.
+- **Rebuild.** Original PDF SHA-256 `2ccabf75afc90a1cefd9c683a549267bdcd66b1e6ccd5d6c558a7e7b74684cc6`. Run `python3 -I tools/build_as4.py AO-2014-008.pdf STAGE` with Poppler. After verifying the three pages, seven footnotes and both signatories, replace the two opinion placeholders from `tools/build_as.py` with the two staged files. Preserve the separate distribution notice in `LICENSE.md`.
 
 ## Adoption of model text by reference
 
@@ -27,10 +36,10 @@ Read: the robots file of asbar.org (no path disallowed). The site footer reads "
 ## Known gaps and cautions
 
 1. **The governing conduct rules (ABA Model Rules) are not bundled.** This is the main limit of the skill.
-2. **No ethics opinions.** The Bar's Ethics page lists none of its own and points to the ABA's ETHICSearch service.
+2. **No local bar opinions.** The Bar's Ethics page lists none of its own and points to the ABA's ETHICSearch service.
 3. Currency of the High Court Rules copy is not confirmed.
-4. The generated `SKILL.md` template calls ABA rules "interpretive"; for American Samoa the status paragraph and the jurisdiction-specific section correct this, because HCR 104 makes the Model Rules the governing standard.
-5. Not on file: the American Samoa Code Annotated provisions on attorneys, High Court decisions.
+4. Use HCR 104 for the status of the ABA Model Rules. They govern conduct here by incorporation. Verify the relevant edition and effective dates.
+5. Code and case coverage is selective. Section 31.0104, three High Court orders and extracts from Parisi and Pene are available.
 
 ## Verification
 
@@ -73,3 +82,7 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Opinion source review
 
 [American Samoa High Court, Parisi v. Parisi](https://asbar.org/10asr2d106/) — Determine whose claim is being pursued and who benefits. Compare a nominal assignment with letters and negotiations on another’s behalf. Verify High Court authorization, the edition incorporated by HCR 104 and any local advisory publication.
+
+## Coverage reconciliation
+
+[Legal Services Corporation, Office of Legal Affairs, AO-2014-008 (2014)](https://www.lsc.gov/sites/default/files/LSC/pdfs/AO-2014-008.pdf) — Identify where the program would provide legal services. Check current funding terms and Part 1626 before relying on the 2014 advice. Verify HCR 104 and its incorporated edition separately. No territorial advisory series is included. The LSC opinion file is under CC BY-SA 4.0.

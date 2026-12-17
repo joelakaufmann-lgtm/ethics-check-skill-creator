@@ -51,6 +51,19 @@ Older collections may contain only search pages for a later build. Full replay r
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
 
+### December 17 coverage reconciliation
+
+The [sixth review](../wiki/reconciliation/index.md) covers four newly represented advisory categories and a separate Maine audit. Use `python3 -I tools/<builder>.py SOURCE NEW_STAGE` with reviewed private captures, Poppler and a fresh output path per builder. Verify the hashes in each builder and compare the staged references with the package before publication. Keep the LSC source, attribution, changes and CC BY-SA 4.0 notices with each adaptation.
+
+| Builder | Inputs and output |
+|---|---|
+| `build_as4.py` | Pass the `AO-2014-008.pdf` file itself as SOURCE. The two American Samoa opinion files are written directly into NEW_STAGE. |
+| `build_mp4.py` | `mlsc13.pdf` and `cfr25.pdf` produce the Northern Mariana Islands opinion text and the updated board governance rules. |
+| `build_vi4.py` | `olc77-31.pdf` produces the two Virgin Islands opinion files for the federal prosecutor advisory. |
+| `build_me_wy4.py` | `map.pdf` and `fund.pdf` produce the two Maine court rule supplements. `ao17.html.txt` (rendered page text) and `cfr.pdf` produce the Wyoming advisory and regulation. |
+
+The last three builders stage files under `ethics-check-<code>/references/`. Keep the separately curated index and research notes when updating supplements. A replay of the earlier base sources alone cannot verify later additions.
+
 ### December 17 opinion source review
 
 The [fifth review](../wiki/provenance/index.md) covers 12 U.S. skills. Rebuild from permitted local source copies with `python3 -I tools/<builder>.py SOURCE NEW_STAGE`. Use an empty, previously nonexistent output path for each builder. Compare the staged `ethics-check-<code>/references/` files with the checked-in copies. Review the original scans when a hash or a page boundary changes. The raw captures remain outside the public repository.

@@ -87,11 +87,11 @@ print('admission rules', len(na), na, 'toc', len(tocA), 'toc not found', sorted(
 assert set(tocA) <= set(na)
 open(f'{out}/admission-discipline.md', 'w').write(f"""# Maine Bar Admission Rules
 
-<!-- MATERIALS STATUS ({RET}): ON FILE in full ({len(na)} rule headings). NOT ON FILE: Maine statutes on attorneys (Title 4 M.R.S.), the Rules for the Lawyers' Fund for Client Protection, the Rules for the Maine Assistance Program, Board regulations. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE in full ({len(na)} rule headings). NOT ON FILE: Maine statutes on attorneys (Title 4 M.R.S.), Board regulations. -->
 
 **Source:** State of Maine Judicial Branch, "Maine Bar Admission Rules", {T}m_bar_admiss_r_only_2025-03-15.pdf (linked from https://www.courts.maine.gov/rules/index.html), retrieved {RET} by direct download. The document is headed "Last reviewed and edited March 10, 2025" and "Includes amendments effective March 15, 2025". Text extracted with `pdftotext -layout`; page numbers removed; `## Maine Bar Admission Rule` markers added at the rule headings in the body (the "Table of Rules" at the front is kept as printed). Nothing reworded.
 
-Registration, continuing legal education, trust accounts and discipline are in the Maine Bar Rules, `disciplinary-procedure.md`. The court's rules page also publishes the Rules for the Lawyers' Fund for Client Protection ({T}mrlfcp_2019-04-24.pdf) and the Rules for the Maine Assistance Program for Lawyers and Judges ({T}mr_map_2025-04-11.pdf); they are not on file.
+Registration, continuing legal education, trust accounts and discipline are in the Maine Bar Rules, `disciplinary-procedure.md`. The court's rules page also publishes the Rules for the Lawyers' Fund for Client Protection ({T}mrlfcp_2019-04-24.pdf) and the Rules for the Maine Assistance Program for Lawyers and Judges ({T}mr_map_2025-04-11.pdf). See the separate December 17 supplements on [client protection](client-protection.md) and [lawyer assistance](assistance.md).
 
 ---
 

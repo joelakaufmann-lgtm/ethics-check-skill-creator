@@ -1,6 +1,6 @@
 # Northern Mariana Islands build notes
 
-**Partial, December 12, 2026.** This edition covers the local grounds for discipline, historical disciplinary procedure, the August 2025 Title IX admission rules and the April 2026 examination order. Verify current requirements before relying on any provision.
+**Status: Complete by category.** December 12, 2026 base with a December 17 supplement. This edition covers the local grounds for discipline, historical disciplinary procedure, the August 2025 Title IX admission rules and the April 2026 examination order. The advisory category rests on historical LSC advice on appointment of lawyers to the board of a CNMI legal aid provider. Verify current requirements before relying on any provision.
 
 ## Source record
 
@@ -20,8 +20,8 @@ The builder checked all six divisions and 24 subrules against both contents page
 
 1. **Rule 5(d) has taken effect.** The [Judiciary’s February 2026 announcement](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) confirms a February 12 adoption order concerning Lawyer Assistance Program protections. The supplied compilation ends Rule 5 at (c). The announcement does not supply the operative text. Obtain the signed order or a newer compilation for the exact language and effective date. Check for other intervening amendments.
 2. Rule 3(1) invokes the most recent ABA Model Rules. Read the applicable authenticated edition and check local modifications for the relevant date. The [ABA publication link](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/model_rules_of_professional_conduct_table_of_contents/) displayed an outage notice during review. No separate Model Rules edition or comments are included. The client confidentiality, concurrent conflict and safekeeping provisions could not be compared. Rules 5 and 7(e) address other subjects.
-3. Check subsequent admission orders, the separate Appendix of Forms and current fees for the application at issue. The 27-page Title IX PDF ends with the oath in Rule 75-2. It does not include the forms referenced by Rule 70-1(c). Separate trust-account materials, statutes and cases other than [Feliciano, 1999 MP 3](references/ethics-ruling.md) are absent.
-4. No local public lawyer-ethics opinion series was verified. The opinion files contain only leads. Check the [Bar Association](https://www.cnmibar.net/) and [Judiciary](https://www.nmijudiciary.gov/) before drawing conclusions about availability.
+3. Check subsequent admission orders, the separate Appendix of Forms and current fees for the application at issue. The 27-page Title IX PDF ends with the oath in Rule 75-2. It does not include the forms referenced by Rule 70-1(c). Trust-account materials remain outstanding. Check the later supplements below for public employment law, lawyer governance and screening decisions.
+4. No local public lawyer-ethics opinion series was verified. The opinion files distinguish the LSC advisory from local leads. Check the [Bar Association](https://www.cnmibar.net/) and [Judiciary](https://www.nmijudiciary.gov/) before drawing conclusions about availability.
 
 ## Collection and verification
 
@@ -66,3 +66,24 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Opinion source review
 
 [Commonwealth v. Torres, 2025 MP 6](https://cnmilaw.org/pdf/supreme/2025-MP-06.pdf) — Trace each prosecutor’s access to privileged information, reporting line and disqualification. Compare the evidence of screening for other lawyers in ¶¶ 28–29 and 35. Obtain the certified decision and signed Rule 5(d) order. No local lawyer advisory was verified.
+
+## CNMI legal aid board service · December 17, 2026
+
+The [advisory index](references/opinions-index.md) separates LSC program requirements from local professional duties. [LSC Office of Legal Affairs Advisory Opinion 2013-007](https://www.lsc.gov/sites/default/files/LSC/laws/pdfs/olaeo/AD-OP_2013--007_%20MLSCs_Eligibility-for-LSC-Governing-Body-Waivers_10-1-13.pdf), October 1, 2013, addresses the governing board of Micronesian Legal Services Corporation. Its direct connection is the appointment of licensed lawyers by the CNMI Bar and by the board itself, including the alternatives analyzed in note 49. It does not supply a Commonwealth Bar opinion. No finding is made about the eventual waiver, follow-up or present board. The unrelated cross-border client question in LSC 2017-007 does not supply local guidance.
+
+**Later law matters.** The [final rule, 89 FR 65550](https://www.govinfo.gov/content/pkg/FR-2024-08-12/pdf/2024-17729.pdf), effective January 1, 2025, changed § 1607.3. The [2025 annual CFR](https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol5/pdf/CFR-2025-title45-vol5-part1607.pdf), pp. 464–467, includes all six Part 1607 sections. Check the independent-judgment and noninterference provisions before advising a lawyer serving as director. The printed compilation contains overlapping paragraphs (c)–(e) and (f)–(h). Both remain intact. Verify later law and any changes to the grant independently.
+
+**Rights.** Legal Services Corporation, Office of Legal Affairs, Rebecca D. Weir and Ronald Flagg, *MLSC’s Eligibility for Governing Body Waivers*. The [LSC site terms](https://www.lsc.gov/terms-use) make the opinion and this adaptation available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The software’s noncommercial conditions do not restrict this separate work. Keep attribution and the license link, disclose changes, distribute adaptations under the same terms and impose no extra restrictions. All 18 pages are represented. The [research text](references/opinions-full.md) identifies omitted third-party quotations and formatting changes. No branding, signatures or document images are included. The federal regulatory text is a separate official publication. No reprint permission is inferred for Bar or Public Auditor publications.
+
+**Replay.** Both public PDF paths were outside the sites’ robots exclusions. Retrieved December 17, 2026. Keep originals outside the release. Run `python3 -I tools/build_mp4.py SOURCE NEW_STAGE` using Poppler. The script verifies both SHA-256 values before rendering. It preserves page boundaries in the LSC text and extracts only Part 1607 from the CFR. Replace the original opinions placeholder, preserve the curated index and add the federal regulation separately.
+
+| Input | SHA-256 |
+| --- | --- |
+| [mlsc13.pdf](https://www.lsc.gov/sites/default/files/LSC/laws/pdfs/olaeo/AD-OP_2013--007_%20MLSCs_Eligibility-for-LSC-Governing-Body-Waivers_10-1-13.pdf) | `5255a6d0d7235ae54d21aaad7b4a378cb83cec8f8556bb0f2d888bfbdde0d107` |
+| [cfr25.pdf](https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol5/pdf/CFR-2025-title45-vol5-part1607.pdf) | `76127bd4640326cdfc030f43829df872d31d48fa240e1fbb42ad1aaff3c5081a` |
+
+**Rule 5(d) adoption record.** The [December 2025 House agenda](https://cnmileg.net/documents/house/agenda/24/1560.pdf#page=6) identifies Judicial Branch Communication 24-8. The [February 9, 2026 House Journal, pp. 13–14](https://cnmileg.net/documents/house/journal/24/1570.pdf#page=13) records adoption of Standing Committee Report 24-43 with all 18 members present voting yes. Checked both scanned pages visually. Neither the vote nor the Judiciary announcement supplies the operative rule. Obtain the signed February 12 order or later official compilation before advising on confidentiality limits or exceptions.
+
+## Coverage reconciliation
+
+[Legal Services Corporation, Office of Legal Affairs 2013-007](https://www.lsc.gov/sites/default/files/LSC/laws/pdfs/olaeo/AD-OP_2013--007_%20MLSCs_Eligibility-for-LSC-Governing-Body-Waivers_10-1-13.pdf) — Compare the CNMI Bar and board appointments in footnote 49. A 2025 rule changed the percentages and selection method. Check director conflicts, independence and compensation under 45 CFR Part 1607. No local Bar series is included. The signed Rule 5(d) order remains outstanding.

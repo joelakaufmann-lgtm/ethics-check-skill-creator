@@ -9,10 +9,13 @@ DATA = dict(
     reinstatement, bar admission, pro hac vice, limited admission, legal intern supervision,
     character and fitness, the MPRE and the NextGen bar examination. Includes the 2015
     discipline rules, August 2025 Title IX Rules of Admission and April 2026 scoring order.
-    Partial coverage. Verify later amendments, especially Rule 5(d). The incorporated ABA
+    Covers the 2013 LSC advisory on CNMI legal aid board appointments and the 2025
+    federal regulation. Verify later amendments, especially Rule 5(d). The incorporated ABA
     text and local ethics opinions are absent. Distinguish the Commonwealth from the
     federal district court.""",
-    body="""**Partial coverage.** On file are the 2015 and 2019 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, advisory opinions and cases beyond selected paragraphs of 1999 MP 3 and 2025 MP 6 are missing.
+    body="""**Complete by category, with limited advisory coverage.** On file are the 2015 and 2019 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, local Bar opinions and cases beyond selected paragraphs of 1999 MP 3 and 2025 MP 6 are missing.
+
+**Legal aid board service.** [LSC Advisory Opinion 2013-007](references/opinions-full.md) addresses selection of licensed lawyers to the board of Micronesian Legal Services Corporation, a CNMI nonprofit. Separate the old attorney percentage waivers from appointment authority. The January 1, 2025 amendments changed both numerical and selection rules. Do not apply the historical answer to current appointments. Read [45 CFR Part 1607, October 2025](references/legal-aid-governance.md) for service-area admission, conflicting interests, interference with client representation, compensation, referrals and waivers. Verify later rules, appropriations, grant terms and independent local duties. The LSC opinion and its adaptation carry separate CC BY-SA 4.0 terms.
 
 **Screening.** [Commonwealth v. Torres, 2025 MP 6](references/screening.md) addresses individual and office-wide disqualification. Compare ¶¶ 28–29 and 35 with Torres I and verify the certified texts before applying the result.
 
@@ -20,7 +23,7 @@ DATA = dict(
 
 **Additional authority.** [Law Revision Commission, attorney discipline rules effective September 17, 2019](references/discipline-2019.md). Use this compilation alongside the 2015 order. It predates Rule 5(d). Obtain the signed 2026 order before advising about voluntary assistance.
 
-**Known amendment.** The [Judiciary reports that Rule 5(d) took effect](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The Court issued an adoption order on February 12, 2026 concerning the Lawyer Assistance Program. The bundled Rule 5 ends at (c). Obtain the order or an updated compilation to determine the exact coverage, exceptions and effective date. Never infer a confidentiality or immunity guarantee from the announcement.
+**Known amendment.** The [Judiciary reports that Rule 5(d) took effect](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [February 9 House Journal, pp. 13–14](https://cnmileg.net/documents/house/journal/24/1570.pdf#page=13) records the vote on Standing Committee Report 24-43. The Court issued an adoption order on February 12, 2026 concerning the Lawyer Assistance Program. The bundled Rule 5 ends at (c). Obtain the order or an updated compilation to determine the exact coverage, exceptions and effective date. Never infer a confidentiality or immunity guarantee from the announcement.
 
 ## Establish the governing authority
 
@@ -39,7 +42,7 @@ DATA = dict(
 | Suspension or return to practice | Check Rules 17–20, identify the type of action and obtain the actual order. |
 | Admission and practice | Read `references/admission-discipline.md` and follow the Title IX checks below. Cite the NMI Supreme Court rule and subsection separately from the discipline rules. |
 | Disqualification | Read `references/ethics-ruling.md` for Feliciano, 1999 MP 3, PDF pages 12–17. Check prior clients, screening and waivers. Verify current law separately from the court’s 1999 analysis. |
-| Advisory opinions | `references/opinions-index.md` and `references/opinions-full.md` are source leads only. Verify issuer, status, weight and full text before citing any opinion. An empty index says nothing about whether guidance exists. |
+| Advisory opinions | Read `references/opinions-index.md` for the LSC guidance, changes and local leads, then `references/opinions-full.md` for the historical opinion and `references/legal-aid-governance.md` for the later rule. No Commonwealth Bar series is included. |
 
 ## Check the admission route
 

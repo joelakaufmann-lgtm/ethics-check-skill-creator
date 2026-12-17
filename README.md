@@ -38,16 +38,29 @@ The standalone creator includes all profiles, the [access log](references/intern
 
 ### United States
 
-The U.S. library covers 50 states, D.C. and five territories.
+The U.S. library covers all 50 states, D.C. and five territories. Each has an installable skill rated **Complete by category**.
 
 | Status | Count | Jurisdictions |
 |---|---|---|
-| Complete | 52 | Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Guam, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Puerto Rico, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin |
-| Partial | 4 | American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Wyoming |
+| Complete | 56 | Alabama, Alaska, American Samoa, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Guam, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Northern Mariana Islands, Ohio, Oklahoma, Oregon, Pennsylvania, Puerto Rico, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, U.S. Virgin Islands, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin, Wyoming |
+| Partial | 0 | None |
 
-**[Review the latest 12 updates and download each skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)** · [Opinion source review](wiki/provenance/index.md) · [Four remaining gaps](docs/jurisdictions-needed.md)
+**[Coverage reconciliation](wiki/reconciliation/index.md)** · [Review the four additions and Maine](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reconciliation/index.md) · [Remaining source checks](docs/jurisdictions-needed.md)
 
-Eight more entries now contain conduct, admission, discipline and advisory material. The Complete rating measures category coverage. It does not guarantee current law, a comprehensive collection or a local Bar opinion.
+Each skill covers professional conduct, admission or related rules, discipline and advisory opinions. Check dates and scope before relying on any source. Three of the four new additions draw on Legal Services Corporation (LSC) opinions for specific legal aid programs.
+
+| Jurisdiction | Scope of the new advice |
+|---|---|
+| [American Samoa](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/as.md) | LSC AO-2014-008 on client eligibility restrictions for services provided in American Samoa. |
+| [Northern Mariana Islands](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/mp.md) | LSC AO-2013-007 on appointments of lawyers to the Micronesian Legal Services Corporation board. Check the version of 45 CFR Part 1607 effective January 1, 2025. |
+| [U.S. Virgin Islands](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/vi.md) | Federal OLC 77-31 on Virgin Islands prosecutors as constitutional convention delegates. The Hatch Act has since changed. |
+| [Wyoming](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/wy.md) | LSC AO-2017-003 on appointed representation in civil commitments. A short extract from judicial opinion 2016-03 addresses a part-time municipal judge. |
+
+**Maine remains Complete by category.** Its [build notes](example-skills/ethics-check-me/BUILD-NOTES.md) now use the directory’s standard. The [opinion index](example-skills/ethics-check-me/references/opinions-index.md) lists 229 entries. The skill includes 228 texts, five marked vacated. The publisher’s page for #221 still had no opinion text on December 17. The 54 follow-up documents remain external.
+
+**[Previous 12 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)** · [Opinion source review](wiki/provenance/index.md)
+
+The previous review added advisory material to eight entries.
 
 | Jurisdictions | New advice and its limits |
 |---|---|
@@ -87,7 +100,7 @@ The preceding review added these five collections.
 | [North Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/nc.md) | 48 adopted formal opinions, 54 disciplinary rules and 29 admission and related rules. Retain attribution. |
 | [Oregon](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/or.md) | 194 formal opinions. Use only for informational, noncommercial purposes and preserve the entire State Bar notice with each copy or excerpt. |
 
-The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete. The [directory](example-skills/README.md) counts Maine as Complete. Following its more cautious build notes gives 51 Complete and 5 Partial.
+The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete.
 
 All U.S. downloads are dated snapshots. Check the [directory](example-skills/README.md) and each skill’s build notes before relying on the local text.
 
@@ -97,12 +110,12 @@ The [roadmap](ROADMAP.md) tracks U.S. gaps, international source verification an
 
 Rules are amended. Opinions are issued, revised, and withdrawn. A skill that was right in May can be wrong in December, and no single maintainer can watch every jurisdiction.
 
-If you practice in a jurisdiction covered here, you are the person best placed to notice when something is stale. Please:
+If you notice an outdated rule or missing source in your jurisdiction, you can help keep the library current.
 
-- open an issue or pull request when a rule or opinion has changed, citing the primary source;
-- finish a partial skill (each folder's `BUILD-NOTES.md` lists what is missing);
-- contribute a verified source for an uncovered topic, or
-- improve the base skill's templates and guidance.
+- Open an issue or pull request with a primary source when a rule or opinion changes.
+- Fill a gap recorded in a jurisdiction’s `BUILD-NOTES.md`.
+- Contribute a verified source for an uncovered topic.
+- Improve the base skill’s templates and guidance.
 
 [`CONTRIBUTING.md`](CONTRIBUTING.md) has the ground rules. The short version: primary sources only, verbatim text, declared gaps, no client information.
 
@@ -228,7 +241,7 @@ This meta-skill is distributed under the **MIT License**. See `LICENSE.md`.
 
 The MIT license applies to the meta-skill itself — its `SKILL.md`, reference templates, and helper scripts. **It does not automatically attach to skills produced by running the meta-skill.** When you generate an `ethics-check-<code>` skill, you choose the license for the generated skill, and you are responsible for confirming that any source materials bundled into it may be redistributed under that license.
 
-**The skills in `example-skills/` are not MIT-licensed.** They are distributed under the **Kaufmann Law Ethics Tool License v1.0**, a non-commercial public-benefit license that prohibits monetization. See `example-skills/LICENSE.md`. That license covers the original instructions, structure, and indexes; the rule and opinion text reproduced in the reference files belongs to its publishers or is public regulatory text.
+The original instructions, structure and indexes in `example-skills/` are covered by the [Kaufmann Law Ethics Tool License v1.0](example-skills/LICENSE.md), which prohibits monetization. Reproduced sources have their own terms. The [Legal Services Corporation](https://www.lsc.gov/terms-use) opinions in American Samoa, the Northern Mariana Islands and Wyoming are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may reuse those materials commercially with attribution and the required notices. Link the license, indicate changes and share adaptations under the same terms. See the [source-by-source review](example-skills/TERMS-AUDIT.md).
 
 ---
 
@@ -246,6 +259,6 @@ If you are not sure whether a particular set of source materials, a particular t
 
 ## Version
 
-**December 17, 2026** — Reviewed 26 Partial skills, then the remaining 12. Fourteen moved to Complete by category in the first pass and eight in the second. The directory lists 52 Complete and 4 Partial.
+**December 17, 2026** — Reviewed groups of 26, 12 and four U.S. skills. Fourteen, eight and four respectively moved to Complete by category. Reconciled Maine’s directory entry and build notes. All 56 U.S. skills now cover all four categories.
 
 **December 16, 2026** — Reviewed the 33 U.S. skills still rated Partial after the previous review of 38. Seven more now cover all four categories. The 40 international guides remain available separately.

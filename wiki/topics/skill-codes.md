@@ -3,7 +3,7 @@ type: Checklist
 title: Which skill code should I use?
 description: Distinguish similar place names and codes when choosing a jurisdiction folder.
 tags: [ethics, research, codes]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: references-international
     kind: authorised-local
@@ -17,7 +17,7 @@ sources:
     resource: ../example-skills/README.md
     title: Example skill directory
     pinpoint: U.S. coverage
-    sha256: b19ab33b276ca26eef2193d2f562e77dee09771d5cd5de765c6710de405eb2df
+    sha256: 84f8ed2c5aa25dac83390f24d2ab6d200ad1ae9bf9d5fd2d40ab2076228e77f8
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
@@ -36,7 +36,7 @@ Use the suffix after `ethics-check-`. In this library a two-letter code always r
 | `ca` | [California](../jurisdictions/ca.md) | Choose the Canadian province or territory, for example [Ontario](../jurisdictions/can-on.md) (`can-on`) or [British Columbia](../jurisdictions/can-bc.md) (`can-bc`). |
 | `de` | [Delaware](../jurisdictions/de.md) | Use `deu` for [Germany](../jurisdictions/deu.md). |
 | `ky` | [Kentucky](../jurisdictions/ky.md) | Use `cym` for the [Cayman Islands](../jurisdictions/cym.md). |
-| `vi` | [U.S. Virgin Islands](../jurisdictions/vi.md), a partial territorial skill | Use `vgb` for the [British Virgin Islands](../jurisdictions/vgb.md). |
+| `vi` | [U.S. Virgin Islands](../jurisdictions/vi.md), the territorial lawyer skill | Use `vgb` for the [British Virgin Islands](../jurisdictions/vgb.md). |
 | `wa` | [Washington](../jurisdictions/wa.md) | Use `aus-wa` for [Western Australia](../jurisdictions/aus-wa.md). For Washington, D.C., start with [District of Columbia](../jurisdictions/dc.md) (`dc`). |
 | `mp` | [Northern Mariana Islands](../jurisdictions/mp.md) | [Guam](../jurisdictions/gu.md) (`gu`) and [American Samoa](../jurisdictions/as.md) (`as`) have separate entries. |
 

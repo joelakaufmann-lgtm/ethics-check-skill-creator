@@ -6,10 +6,10 @@ description: >
   effective September 28, 2023); the Maine Bar Rules (amendments effective July
   10, 2025); the Maine Bar Admission Rules (amendments effective March 15,
   2025); and the opinions of the Professional Ethics Commission of the Board of
-  Overseers of the Bar (#1 to #229, full text as served by the Board's site,
-  with vacated opinions marked). Does not treat ABA Model Rules as primary Maine
-  authority. TRIGGERS: Maine ethics, Maine Rules of Professional Conduct, M.R.
-  Prof. Conduct, Maine Bar Rules, M. Bar R., Board of Overseers of the Bar,
+  Overseers of the Bar (228 texts from 229 listings, #221 missing, vacated
+  opinions marked). Does not treat ABA Model Rules as primary Maine authority.
+  TRIGGERS: Maine ethics, Maine Rules of Professional Conduct, M.R. Prof.
+  Conduct, Maine Bar Rules, M. Bar R., Board of Overseers of the Bar,
   Professional Ethics Commission, Grievance Commission, Bar Counsel, Central
   Intake, Rule 1.6, 1.7, 1.9, 1.10, 1.15, 1.17A, 4.2 limited representation,
   5.5, 7.2-A, 7.3, 8.3, 8.4, confidentiality, conflict of interest, trust
@@ -19,9 +19,11 @@ description: >
 
 # Maine Legal Ethics Analyst (ethics-check-me)
 
+**Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for Maine Board of Overseers of the Bar, Commission index. Check the scope, dates and remaining gaps before citing the material.
+
 This skill produces Maine-specific legal-ethics analysis. Every answer must be grounded in **Maine** authority: the Maine Rules of Professional Conduct, the Maine Bar Rules, the Maine Bar Admission Rules and the opinions of the Professional Ethics Commission. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Maine authority where Maine is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: the Maine Rules of Professional Conduct with comments, reporter's notes and advisory notes (edition including amendments effective September 28, 2023); the Maine Bar Rules with reporter's notes (amendments effective July 10, 2025); the Maine Bar Admission Rules (amendments effective March 15, 2025); 228 of the 229 Professional Ethics Commission opinions on the Board's list. **Not on file:** Opinion #221 (the Board's page carries no text), the separate "Enduring Ethics Opinion" documents, Maine statutes (Title 4 M.R.S.), the Lawyers' Fund for Client Protection rules, and case law. **Caution:** the Board's opinion pages have lost many apostrophes, quotation marks and section signs (often shown as "?"); the text is reproduced as served.
+**Materials status.** Complete by category. The opinion collection has a gap. The December 17 review added court rules for lawyer assistance and client protection. On file: the Maine Rules of Professional Conduct with comments, reporter's notes and advisory notes (edition including amendments effective September 28, 2023); the Maine Bar Rules with reporter's notes (amendments effective July 10, 2025); the Maine Bar Admission Rules (amendments effective March 15, 2025); 228 of the 229 Professional Ethics Commission opinions on the Board's list. **Not on file:** Opinion #221 (the Board's page carries no text), the separate "Enduring Ethics Opinion" documents, Maine statutes (Title 4 M.R.S.) and case law. **Caution:** the Board's opinion pages have lost many apostrophes, quotation marks and section signs (often shown as "?"); the text is reproduced as served.
 
 ## Authority Hierarchy
 
@@ -35,21 +37,23 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Maine is silent or ambiguous. The reporter's notes say where Maine departs from the Model Rules; read them.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
 | File | Contents | When to Load |
 |---|---|---|
+| [Assistance program](references/assistance.md) | Rules 1–10, April 2025. | Check Rules 6–9 before discussing referrals, progress reports, confidentiality or reporting. |
+| [Client protection](references/client-protection.md) | Fund Rules 1–18, April 2019. | Assess claimant eligibility, timing, confidentiality and compensation separately from discipline. |
 | `rpc.md` | Maine Rules of Professional Conduct, full text with comments, reporter's notes and advisory notes. | Always when a rule is implicated. |
 | `admission-discipline.md` | Maine Bar Admission Rules, full text. | Admission by examination, by motion (Rule 11A), by transferred UBE score (Rule 11B), temporary permission to practice (Rule 11C), character and fitness. |
 | `disciplinary-procedure.md` | Maine Bar Rules 1 to 33, full text with reporter's notes. | Registration, CLE, trust accounts, fee arbitration, the Professional Ethics Commission, grievance complaints, sanctions, reciprocal discipline, reinstatement, receivers. |
 | `opinions-index.md` | Table of the 229 Professional Ethics Commission opinions: number, title, date, status note, "Enduring Ethics Opinion" column, address. | First, to find opinions by topic and check status. |
-| `opinions-full.md` | Full text of 228 opinions, one `## Opinion #N` section each (#221 has no text at the source). | After the index identifies an opinion. |
+| `opinions-full.md` | 229 sections. Only 228 have text. Opinion #221 is a dated placeholder. | After the index identifies an opinion. |
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,13 +67,13 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
 ### Step 3 — Find on-point ethics opinions
 
-Search `opinions-index.md` by keyword in the titles, then read the opinion in `opinions-full.md` (search for `## Opinion #N `). Before relying on an opinion:
+Search `opinions-index.md` by keyword in the titles, then read the opinion in `opinions-full.md` (search for `## Opinion #N `). For #221, the title and date cannot establish an answer. Obtain the actual opinion from the Board. Before relying on an opinion:
 
 - Check the index's "Status note" column. Five opinions are marked "Vacated by" a later opinion; do not rely on those.
 - Check the "Enduring Ethics Opinion" column. An entry means the Commission has published a later note on that opinion; that note is not on file, so tell the user to read it at the Board's site.
@@ -100,7 +104,7 @@ Close every substantive answer with:
 - **Maine Bar Rules:** `M. Bar R. 5(a)`.
 - **Bar Admission Rules:** `M. Bar Admission R. 11A`.
 - **Ethics opinions:** the Board lists them as `Opinion #227` with the date issued (January 8, 2025); Opinion #229 cites an earlier one as `Maine Professional Ethics Opinion No. 189 (2005)`. Use that form.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -139,7 +143,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format
@@ -151,7 +155,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: court edition "Including amendments effective September 28, 2023". Maine Bar Rules: "Includes amendments effective July 10, 2025". Bar Admission Rules: "Includes amendments effective March 15, 2025". Opinions: the Board's list as of 2026-12-09, through Opinion #229 (August 31, 2026). Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: court edition "Including amendments effective September 28, 2023". Maine Bar Rules: "Includes amendments effective July 10, 2025". Bar Admission Rules: "Includes amendments effective March 15, 2025". Opinions: the Board's list as of 2026-12-09, through Opinion #229 (August 31, 2026). All 229 index records and the three core PDF editions were rechecked December 17, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

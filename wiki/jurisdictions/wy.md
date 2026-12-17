@@ -1,38 +1,46 @@
 ---
 type: Checklist
 title: Wyoming
-description: Compare Rule 10 in the older compilation with the January 2026 amendment.
-tags: [ethics, us, partial, wy]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+description: Check the funding source, judicial role and two dated versions of the trust-account rule.
+tags: [ethics, us, complete, wy]
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: example-skills-ethics-check-wy-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wy/BUILD-NOTES.md
     title: Wyoming build notes
     pinpoint: Sources, edition and coverage
-    sha256: 8b21cb46e4c4249b9f4fe998a7d95813102058d04fe899b667a24f7e8034deb2
+    sha256: 39d67fddbbb03beb7bc4a6695c04ea5c17657e50ab4a6cf024a27aeb6e03d6c9
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Wyoming
 document_kind: research-guide
-trigger: Compare Rule 10 in the older compilation with the January 2026 amendment.
+trigger: Check the funding source, judicial role and two dated versions of the trust-account rule.
 origin: seeded
 code: wy
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Wyoming
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-wy](../../example-skills/ethics-check-wy/SKILL.md) · [Build notes](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
+**Complete** · [ethics-check-wy](../../example-skills/ethics-check-wy/SKILL.md) · [Build notes](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
 
-Compare Rule 10 with the January 2026 amendment. The county-client guide includes page references for ten public bodies. The two advisory sources remain external. [Library entry](../../example-skills/README.md)
+The skill includes one LSC funding opinion and a short judicial advisory extract. The county-client guide covers ten public bodies. The full county attorney letter and the State Bar series remain external. [Library entry](../../example-skills/README.md)
+
+> **Open question.** The two LSC sources give different May 2017 dates for AO-2017-003. Use the identifier until the signed document resolves them.
 
 ## What to verify
 
-Part 2 retains the earlier edition. Compare the redline in Part 4 and check for later changes before using the text. [Source record](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
+The September 21, 2026 version of Rule 1.15 uses Wyoming Foundation for Civil Justice in place of Equal Justice Wyoming Foundation. For State Bar Rule 10, Part 2 retains the earlier edition. Compare the redline in Part 4 and check for later changes before using the text. [Source record](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
+
+## Coverage reconciliation
+
+[Legal Services Corporation, Office of Legal Affairs, AO-2017-003](https://www.lsc.gov/about-lsc/laws-regulations-and-guidance/advisory-opinions/advisory-opinion-2017-003) — Check the public contract and the source of funding for Legal Aid of Wyoming. Compare the 2017 opinion’s citation with the 2025 text of 45 CFR § 1610.6. For a part-time municipal judge’s criminal defense practice, check the judge’s court and possible conflicts separately.
+
+The following checks record earlier searches. [Review all five updated skills](../reconciliation/index.md).
 
 ## December 16, 2026 source check
 
@@ -41,8 +49,6 @@ Part 2 retains the earlier edition. Compare the redline in Part 4 and check for 
 ## Opinion source review
 
 [Wyoming Attorney General, AGO 1983-008](https://wyoleg.gov/InterimCommittee/2019/05-20191024AGOpiniononCountyBoardRep.pdf) — Identify the public body, its enabling statute and who may direct or retain counsel. The 1983 scan distinguishes county agencies from a weed and pest district. Verify current law, reuse rights and the separate municipal-judge opinion 2016-03.
-
-The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
 
 ## Advisory opinion review
 
@@ -65,7 +71,8 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-wy/references/rpc.md) | 1.6 · 1.7 · 1.15 (two versions) |
 | [Admission and related materials](../../example-skills/ethics-check-wy/references/admission-discipline.md) | See Part 4 for the January 2026 amendment |
 | [Discipline](../../example-skills/ethics-check-wy/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-wy/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-wy/references/opinions-full.md) | Two leads on county representation and municipal judges. No texts. |
+| [Opinion leads](../../example-skills/ethics-check-wy/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-wy/references/opinions-full.md) | One LSC opinion on civil commitment representation and a short extract from judicial advisory 2016-03. No State Bar series. |
+| [Civil commitment representation](../../example-skills/ethics-check-wy/references/public-defense.md) | Funding analysis and 45 CFR § 1610.6 from the 2025 edition. |
 | [Who represents the board?](../../example-skills/ethics-check-wy/references/county-client.md) | A research guide to the historical county-client inquiry. The opinions remain external. |
 
 ## Compare

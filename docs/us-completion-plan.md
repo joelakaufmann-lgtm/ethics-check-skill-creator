@@ -1,6 +1,6 @@
 # U.S. ethics skills · remaining source checks
 
-**December 17, 2026.** All 56 U.S. jurisdictions have installable skills. The [coverage report](jurisdictions-needed.md) records 52 Complete and 4 Partial. Using Maine’s build notes gives 51 Complete and 5 Partial. The [opinion source review](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md) covers the 12 most recent updates. Among the five recently built skills, the U.S. Virgin Islands remains Partial. Check the specific public, judicial or historical scope of the Maryland, Vermont, Oklahoma and South Carolina materials.
+**December 17, 2026.** The [coverage report](jurisdictions-needed.md) records 56 U.S. skills Complete by category and 0 Partial. [Coverage reconciliation](../wiki/reconciliation/index.md) · [Download the four additions and Maine](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reconciliation/index.md). Scope varies by role and date, including the public, judicial or historical sources for Maryland, Vermont, Oklahoma and South Carolina.
 
 ## Browser download checklist
 
@@ -44,10 +44,14 @@ For Vermont and Maryland, label reconstructed text and cite every change. If an 
 
 ## Ethics opinions
 
-[Review the 12 current downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md) · [Four open jurisdictions](jurisdictions-needed.md#4-us-skills-rated-partial)
+[Latest checks](jurisdictions-needed.md#coverage-reconciliation) · [Review the previous 12 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)
 
-- In American Samoa, verify what Rule 104 incorporates. For the Northern Mariana Islands check OPA 2015-03, and for the U.S. Virgin Islands identify published advice specifically addressing an attorney’s conduct.
-- In Kentucky check JE-98 against the current judicial candidate rules. JE-95 was vacated. Review JE-101 and the commissioner opinions JE-54 and JE-61 separately. In Wyoming check authority, publication status and terms for AGO 1983-008 and 2016-03.
+- **American Samoa.** For LSC AO-2014-008 verify the place of service, client eligibility provisions, current funding conditions and 45 CFR Part 1626. Independently confirm what High Court Rule 104 incorporates.
+- **Northern Mariana Islands.** Read LSC AO-2013-007 alongside the 2025 edition of 45 CFR Part 1607. Check the appointing body, waiver sought and law in effect on the date of appointment. Seek OPA 2015-03 separately.
+- **U.S. Virgin Islands.** OLC 77-31 concerns federal prosecutors and the 1977 convention. Verify the election’s partisan status, official duties, conflicts and leave under current law. The 1980 jurisdiction opinion gives no lawyer ethics advice.
+- **Wyoming.** For civil commitment cases, compare the public contract and right to counsel in LSC AO-2017-003 with the facts at hand. Locate the program test in the [2025 edition of 45 CFR § 1610.6](../example-skills/ethics-check-wy/references/public-defense.md) and check the version governing the representation. Read the full 2016-03 judicial opinion and check Rule 6(d) before relying on the short extract. Confirm the status and reuse terms of AGO 1983-008. Check later amendments to Rule 1.15 against the September 21, 2026 text.
+- **Maine.** Check [source limits](../example-skills/ethics-check-me/BUILD-NOTES.md) before relying on the 228 texts. Exclude five vacated opinions from current guidance and leave #221 unresolved. Obtain the 54 follow-ups through permitted channels.
+- **Kentucky.** Check JE-98 against the current judicial candidate rules. JE-95 was vacated. Review JE-101 and the commissioner opinions JE-54 and JE-61 separately.
 - In Guam verify the precise representation and federal post-employment issue before using the 1996 opinion. Continue seeking local advice. In Puerto Rico distinguish the historical local prosecutor letter from the federal discussion of lawyers representing judges.
 - Confirm contemporary restrictions for the 1913 New Hampshire and 1917 Pennsylvania letters. For Alaska and New Mexico check judicial service and ordinary lawyer rules independently. For South Dakota compare §§ 7-16-9 and 7-16-19 and read the opinion through its conclusion.
 
@@ -67,7 +71,7 @@ The [review of 38 U.S. skills](https://joelakaufmann-lgtm.github.io/ethics-check
 
 ### Judicial supplements
 
-These decisions support separate research. Compare the American Samoa High Court orders on disqualification and withdrawal, including the Amani co-defendant ruling, and the selected discussion in 2026 Guam 4, ¶¶ 30–54, with the full records and current rules. American Samoa, the Northern Mariana Islands and the U.S. Virgin Islands still need reusable lawyer advice. Guam’s federal opinion and Puerto Rico’s historical local advice leave contemporary local guidance outstanding. Vermont now contains selected judicial advice for lawyers serving as probate judges.
+These decisions support separate research. Compare the American Samoa High Court orders on disqualification and withdrawal, including the Amani co-defendant ruling, and the selected discussion in 2026 Guam 4, ¶¶ 30–54, with the full records and current rules. American Samoa, the Northern Mariana Islands and the U.S. Virgin Islands still need broader territorial guidance on private practice. Guam’s federal opinion and Puerto Rico’s historical local advice leave contemporary local guidance outstanding. Vermont now contains selected judicial advice for lawyers serving as probate judges.
 
 | Jurisdiction | Judicial material | Follow-up |
 |---|---|---|
@@ -78,7 +82,7 @@ These decisions support separate research. Compare the American Samoa High Court
 
 ### Opinion sources still needed
 
-Check each issuer’s reuse terms before copying. Maryland’s MSBA series remains external to the three public-service opinions. Vermont indexes 145 conflicts identifiers, including 27 with two distinct links. The two 98-13 files matched byte for byte. South Carolina lists three Bar opinions separately from five State Ethics Commission texts. Oklahoma has 332 links derived from publisher sitemaps, with unresolved variants. Check the publisher sources for [Maryland](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx), [Vermont](https://www.vtbar.org/advisory_ethics/), [South Carolina](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/?page=1) and [Oklahoma after 1979](https://www.okbar.org/ethics-opinions-post-1979/). Check Oklahoma’s earlier series separately. The two conventional Bar landing pages returned unrelated articles in this review. For the Northern Mariana Islands, Puerto Rico and the U.S. Virgin Islands, confirm whether a public lawyer-ethics opinion series exists. For the Northern Mariana Islands, verify 1 CMC §§ 8543 and 8561(j) and the parties’ roles in OPA 2015-03. Check Guam’s 4 GCA Chapter 15 and Puerto Rico’s OEG consultations separately from the governing lawyer rules. Keep disciplinary decisions, judicial ethics and government ethics separate.
+Check each issuer’s reuse terms before copying. Maryland’s MSBA series remains external to the three public-service opinions. Vermont indexes 145 conflicts identifiers, including 27 with two distinct links. The two 98-13 files matched byte for byte. South Carolina lists three Bar opinions separately from five State Ethics Commission texts. Oklahoma has 332 links derived from publisher sitemaps, with unresolved variants. Check the publisher sources for [Maryland](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx), [Vermont](https://www.vtbar.org/advisory_ethics/), [South Carolina](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/?page=1) and [Oklahoma after 1979](https://www.okbar.org/ethics-opinions-post-1979/). Check Oklahoma’s earlier series separately. The two conventional Bar landing pages returned unrelated articles in this review. For the Northern Mariana Islands, Puerto Rico and the U.S. Virgin Islands, confirm whether a territorial lawyer-ethics opinion series exists. For the Northern Mariana Islands, verify 1 CMC §§ 8543 and 8561(j) and the parties’ roles in OPA 2015-03. Check Guam’s 4 GCA Chapter 15 and Puerto Rico’s OEG consultations separately from the governing lawyer rules. Keep disciplinary decisions, judicial ethics and government ethics separate.
 
 ## Checklist for each update
 
@@ -86,4 +90,4 @@ Check each issuer’s reuse terms before copying. Maryland’s MSBA series remai
 - [ ] Build in staging using the [repository procedure](../tools/README.md). Add the jurisdiction module, reproducible builder, five references, `SKILL.md`, build notes, license and disclaimer. Document missing categories in their reference files.
 - [ ] Compare headings and the full confidentiality, current-client conflict and safekeeping provisions to the source. Reconcile opinion identifiers, revisions and withdrawals by issuer. Use links when reuse is unresolved. Test one supported question and one known gap.
 - [ ] Rebuild from clean inputs, run `python3 -I tools/verify.py` and `python3 -m unittest discover -s tests`, and check the installable folder. Compare the revised skill with the published version before replacing it. Update the coverage tables, source checklist and download tracker together.
-- [ ] Mark **Partial** for useful limited coverage. Reserve **Complete** for bundled material across conduct, admission and related rules, disciplinary procedure and opinions. Record remaining restrictions and verification dates even for a complete skill.
+- [ ] Mark **Partial** when at least one category lacks material. Reserve **Complete** for bundled material across conduct, admission and related rules, disciplinary procedure and advisory opinions. Record scope, restrictions and verification dates in either case.

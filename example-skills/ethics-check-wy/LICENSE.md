@@ -1,3 +1,9 @@
+## Separate publication in this collection
+
+[Legal Services Corporation, Office of Legal Affairs, AO-2017-003](references/opinions-full.md) is a separate work under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The tool license below governs the software. Its noncommercial and other restrictions do not apply to that opinion file. The opinion includes its own [source and reuse terms](https://www.lsc.gov/terms-use), credit and change notice.
+
+---
+
 ################################################################################
 # KAUFMANN LAW ETHICS TOOL LICENSE v1.0
 # A Non-Commercial Public-Benefit License for Legal Ethics Software

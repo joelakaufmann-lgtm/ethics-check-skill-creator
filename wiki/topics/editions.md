@@ -3,14 +3,14 @@ type: Checklist
 title: Which rule edition is in the skill?
 description: Match an event to the rule compilation and later orders using a worked example.
 tags: [ethics, research, editions]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: example-skills-downloads-needed
     kind: authorised-local
     resource: ../example-skills/DOWNLOADS-NEEDED.md
     title: Outstanding U.S. sources
     pinpoint: Orders and newer compilations
-    sha256: 86346e07ddcdb6bdd508641cf89a0e91dd32c1f0592f2e368ad8e2191d33392b
+    sha256: 951c75d2fa276aa10da0117b943e87b239f623256f1159cee7caee93ace66fa8
     last_checked: 2026-12-17
   - id: example-skills-ethics-check-md-disciplinary-procedure
     kind: authorised-local

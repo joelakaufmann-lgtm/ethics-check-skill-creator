@@ -1,38 +1,44 @@
 ---
 type: Checklist
 title: American Samoa
-description: Follow High Court Rule 104 to the separate model text and establish its edition.
-tags: [ethics, us, partial, as]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+description: Separate HCR 104 and the incorporated ABA edition from LSC restrictions on funded work.
+tags: [ethics, us, complete, as]
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: example-skills-ethics-check-as-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-as/BUILD-NOTES.md
     title: American Samoa build notes
     pinpoint: Sources, edition and coverage
-    sha256: 7408ab3c6fdc8954433b1d1cc4a603142033b1a4a15390b1cf0de367976dd39e
+    sha256: ffb089b5bbe61b77c0698005e660e8ef69d646819f385a554912187600a01c7d
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: American Samoa
 document_kind: research-guide
-trigger: Follow High Court Rule 104 to the separate model text and establish its edition.
+trigger: Separate HCR 104 and the incorporated ABA edition from LSC restrictions on funded work.
 origin: seeded
 code: as
-coverage: Partial
-opinions: No texts
+coverage: Complete
+opinions: Texts
 ---
 
 # American Samoa
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-as](../../example-skills/ethics-check-as/SKILL.md) · [Build notes](../../example-skills/ethics-check-as/BUILD-NOTES.md)
+**Complete** · [ethics-check-as](../../example-skills/ethics-check-as/SKILL.md) · [Build notes](../../example-skills/ethics-check-as/BUILD-NOTES.md)
 
-HCR 104 incorporates external model rules. The skill includes § 31.0104, two unauthorized practice extracts and three trial orders. Confirm the adopted edition and check for local advice. [Library entry](../../example-skills/README.md)
+The High Court incorporates external model rules. The skill includes local admission and discipline rules, court decisions and one Legal Services Corporation opinion on services in the territory. No local Bar advisory series was verified. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
-Verify the Bar’s undated copy of High Court Rule 104 with the court and establish which ABA edition applies. The skill’s general language about ABA background conflicts with its specific warning about incorporation. [Source record](../../example-skills/ethics-check-as/BUILD-NOTES.md)
+Verify the High Court’s adoption and applicable edition under HCR 104. The December 17 template correction now identifies the incorporated Model Rules as the governing standard. Consult the original text. [Source record](../../example-skills/ethics-check-as/BUILD-NOTES.md)
+
+## Coverage reconciliation
+
+[Legal Services Corporation, Office of Legal Affairs, AO-2014-008 (2014)](https://www.lsc.gov/sites/default/files/LSC/pdfs/AO-2014-008.pdf) — Identify where the program would provide legal services. Check current funding terms and Part 1626 before relying on the 2014 advice. Verify HCR 104 and its incorporated edition separately. No territorial advisory series is included. The LSC opinion file is under CC BY-SA 4.0.
+
+The following checks record earlier searches. [Review all five updated skills](../reconciliation/index.md).
 
 ## December 16, 2026 source check
 
@@ -41,8 +47,6 @@ Verify the Bar’s undated copy of High Court Rule 104 with the court and establ
 ## Opinion source review
 
 [American Samoa High Court, Parisi v. Parisi](https://asbar.org/10asr2d106/) — Determine whose claim is being pursued and who benefits. Compare a nominal assignment with letters and negotiations on another’s behalf. Verify High Court authorization, the edition incorporated by HCR 104 and any local advisory publication.
-
-The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
 
 ## Advisory opinion review
 
@@ -63,7 +67,7 @@ The other checks record earlier searches. See the [latest review](../provenance/
 | [Conduct](../../example-skills/ethics-check-as/references/rpc.md) | Read HCR 104 and obtain the applicable model text separately. |
 | [Admission and related materials](../../example-skills/ethics-check-as/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-as/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-as/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-as/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-as/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-as/references/opinions-full.md) | One LSC advisory on representation in American Samoa under § 504(a)(11) and 45 CFR Part 1626, separately licensed under CC BY-SA 4.0. |
 | [Unauthorized practice · Parisi and Pene](../../example-skills/ethics-check-as/references/practice.md) | A.S.C.A. § 31.0104 and extracts of Parisi and Pene on unauthorized practice. |
 | [Amani · public defenders](../../example-skills/ethics-check-as/references/multiple-clients.md) | The 1998 Amani order on representing co-defendants in the same office. |
 | [High Court decisions](../../example-skills/ethics-check-as/references/trial-orders.md) | Haleck and Majhor |

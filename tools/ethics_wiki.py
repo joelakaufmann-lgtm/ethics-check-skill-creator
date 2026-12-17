@@ -106,7 +106,7 @@ def render_indexes(notes):
             '[Open questions](review/index.md) · [Sources](sources/index.md) · [History](log.md)', '',
             '> **Coverage is a snapshot.** Verify the governing authority, forum and edition for the '
             'date of conduct. The labels below describe the library. '
-            '[Maine](jurisdictions/me.md) has conflicting coverage labels.', '']
+            'A complete skill can include only a single, narrowly scoped advisory.', '']
     # Each audited note carries a source link and a specific research check.
     def checks(heading):
         pattern = re.compile(r'^## ' + re.escape(heading) + r'\n\n(.+)$', re.M)
@@ -117,21 +117,40 @@ def render_indexes(notes):
     authority = checks('Authority and scope review')
     advisories = checks('Advisory opinion review')
     provenance = checks('Opinion source review')
-    changes = [n for n, _ in provenance if n['coverage'] == 'Complete']
-    home.extend([f"**[Opinion source review](provenance/index.md)** · {len(provenance)} skills reviewed · "
-                 f"{len(changes)} now complete by category", '', links(changes, ''), '',
-                 'Check the date, issuer and role beside each download. The advice for Guam concerns '
-                 'federal law. Several letters predate modern conduct rules.', '',
+    reconciled = checks('Coverage reconciliation')
+    additions = [(n, p) for n, p in reconciled if n['code'] != 'me']
+    maine = [(n, p) for n, p in reconciled if n['code'] == 'me']
+    home.extend([f"**[Coverage reconciliation](reconciliation/index.md)** · {len(additions)} new advisory "
+                 "packages and a Maine audit", '', links((n for n, _ in reconciled), ''), '',
+                 'The four additions cover legal aid or federal lawyers. '
+                 'Maine has 228 opinion texts for 229 listings. Check the limits beside each download.', '',
+                 f'[Opinion source review](provenance/index.md) · {len(provenance)} earlier checks · '
                  f'[Advisory opinion review](advisories/index.md) · {len(advisories)} earlier checks · '
                  f'[Authority and scope review](authority/index.md) · {len(authority)} earlier checks · '
                  f'[Opinion reuse review](reuse/index.md) · {len(opinions)} earlier opinion checks · '
                  f'[U.S. coverage review](coverage/index.md) · {len(reviewed)} earlier source checks', ''])
+    reconciliation = ['# Coverage reconciliation', '',
+                      '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
+                      '[Remaining research](../../docs/jurisdictions-needed.md)', '',
+                      f'December 17, 2026 · **{counts["Complete"]} complete** by category · '
+                      f'**{counts["Partial"]} partial** across {len(us)} U.S. jurisdictions.', '',
+                      'Each package has material on conduct, admission, discipline and opinions. '
+                      'Three additions concern Legal Services Corporation funding or governance. '
+                      'The Virgin Islands opinion concerns federal prosecutors in 1977. '
+                      'None supplies a local bar opinion series. Check the issuer, role and date before relying on advice.', '',
+                      '[How to read an opinion](../topics/opinions.md) · '
+                      '[Reuse conditions](../../example-skills/TERMS-AUDIT.md) · '
+                      '[Previous review](../provenance/index.md)']
+    for title, rows in [('New advisory coverage', additions), ('Maine coverage audit', maine)]:
+        reconciliation.extend(['', f'## {title} · {len(rows)}', '',
+                               '| Jurisdiction | Source and next check |', '|---|---|'])
+        reconciliation.extend(f"| {entry(n)} | {point} |" for n, point in rows)
     source_review = ['# Opinion source review', '',
                      '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
                      '[Remaining research](../../docs/jurisdictions-needed.md)', '',
                      f'December 17, 2026 · **{len(provenance)} previously partial skills** reviewed. '
                      f'The U.S. directory lists **{counts["Complete"]} complete** and **{counts["Partial"]} partial**. '
-                     '[Maine](../jurisdictions/me.md) has conflicting labels.', '',
+                     'These earlier findings are grouped by current status. See the [coverage reconciliation](../reconciliation/index.md) for updates.', '',
                      'Complete means the package has some material on conduct, admission, discipline and opinions. '
                      'Check each opinion’s issuer, date, client and later history. '
                      'A court decision alone or an index leaves the advisory category open.', '',
@@ -143,7 +162,7 @@ def render_indexes(notes):
               '[Remaining research](../../docs/jurisdictions-needed.md)', '',
               f'December 17, 2026 · **{len(advisories)} previously partial skills** reviewed. '
               f'The U.S. directory now lists **{counts["Complete"]} complete** and **{counts["Partial"]} partial**.', '',
-              'Earlier findings are grouped by current coverage. See the [opinion source review](../provenance/index.md).', '',
+              'Earlier findings are grouped by current coverage. See the [coverage reconciliation](../reconciliation/index.md).', '',
               'Complete means the skill has some conduct, admission, discipline and advisory material. '
               'Check the role, date and issuer. Public employment and judicial ethics can impose duties '
               'separate from a lawyer’s obligations to a client.', '',
@@ -153,12 +172,12 @@ def render_indexes(notes):
              '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
              '[Remaining research](../../docs/jurisdictions-needed.md)', '',
              f'December 16, 2026 · **{len(authority)} previously partial skills** reviewed. '
-             'Earlier findings are grouped by current coverage. See the [latest review](../provenance/index.md) for updates.', '',
+             'Earlier findings are grouped by current coverage. See the [latest review](../reconciliation/index.md) for updates.', '',
              'Complete means at least some conduct, admission, discipline and advisory material is included. '
              'For public lawyers, check statutory restrictions separately from professional conduct rules. '
              'Confirm the date, issuer, scope and [reuse conditions](../../example-skills/TERMS-AUDIT.md).']
     reuse = ['# Opinion reuse review', '',
-             '[Home](../index.md) · [Latest review](../provenance/index.md) · '
+             '[Home](../index.md) · [Latest review](../reconciliation/index.md) · '
              '[Remaining research](../../docs/jurisdictions-needed.md)', '',
              f'December 16, 2026 · **{len(opinions)} previously partial skills** reviewed. '
              'These earlier findings are grouped by current coverage. Open a jurisdiction for subsequent recoveries.', '',
@@ -172,6 +191,7 @@ def render_indexes(notes):
                 '[Opinion reuse review](../reuse/index.md) · [Remaining research](../../docs/jurisdictions-needed.md)', '',
                 f'December 16, 2026 · Reviewed **{len(reviewed)} previously partial skills**. '
                 f'The full directory now lists {counts["Complete"]} complete and {counts["Partial"]} partial.', '',
+                'Earlier findings are grouped by current status. See the [coverage reconciliation](../reconciliation/index.md) for updates.', '',
                 'A complete skill has material for conduct, admission, discipline and opinions. '
                 'An index alone leaves a gap. Check the date, issuing body, amendments and any limits on reuse. '
                 'Select the jurisdiction to inspect its references or download the package directly.']
@@ -179,6 +199,8 @@ def render_indexes(notes):
         for page, rows in [(coverage, reviewed), (reuse, opinions), (scope, authority), (latest, advisories),
                            (source_review, provenance)]:
             group = [(n, point) for n, point in rows if n['coverage'] == status]
+            if not group:
+                continue
             page.extend(['', f'## {heading} · {len(group)}', '',
                          '| Jurisdiction | Source and next check |', '|---|---|'])
             page.extend(f"| {entry(n)} | {point} |" for n, point in group)
@@ -192,7 +214,7 @@ def render_indexes(notes):
                  f"**{counts['Complete']} complete** by category · **{counts['Partial']} partial** · "
                  f"**{len(us)-len(stubs)} installable**. Check edition limits even when every category has material.", ''])
     directory = ['# Jurisdiction and skill directory', '',
-                 '[Home](../index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
+                 '[Home](../index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
                  '## United States', '',
                  'Choose a jurisdiction to see its files. “Texts” means at least some opinion material '
                  'is present, possibly for a specialist committee only. Check revisions and gaps. '
@@ -228,7 +250,7 @@ def render_indexes(notes):
     review.extend(['', '## Where a source is missing', ''])
     if stubs:
         review.extend(['**Stubs** — ' + links(stubs), ''])
-    review.extend(['**U.S. coverage** — [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
+    review.extend(['**U.S. coverage** — [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
                    '**Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), '
                    '[Missouri](../jurisdictions/mo.md) and [New Jersey](../jurisdictions/nj.md) '
                    'have conduct text awaiting confirmation. Also verify the Kentucky and Missouri admission and discipline excerpts, New Jersey’s Part I rules '
@@ -244,7 +266,8 @@ def render_indexes(notes):
                    'The file name alone is unreliable. [Check the issuer, date and revision](../topics/opinions.md).', ''])
     for category in ('Texts', 'Index only', 'No texts'):
         rows = [n for n in us if n.get('opinions') == category]
-        review.extend([f"**{category} ({len(rows)})** — {links(rows)}", ''])
+        if rows:
+            review.extend([f"**{category} ({len(rows)})** — {links(rows)}", ''])
 
     sources = ['# Source catalogue', '', '[Home](../index.md) · [Review queue](../review/index.md) · '
                '[How to maintain the wiki](../AGENTS.md)', '',
@@ -265,7 +288,7 @@ def render_indexes(notes):
         'index.md':home, 'topics/index.md':guides, 'jurisdictions/index.md':directory,
         'coverage/index.md':coverage, 'reuse/index.md':reuse, 'authority/index.md':scope,
         'advisories/index.md':latest,
-        'provenance/index.md':source_review,
+        'provenance/index.md':source_review, 'reconciliation/index.md':reconciliation,
         'review/index.md':review,
         'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
 

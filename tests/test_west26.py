@@ -49,7 +49,8 @@ class WesternPublicLawyerTests(unittest.TestCase):
                              ('nm', '2024-01'), ('wy', 'AGO 1983-008')]:
             self.assertIn(marker, read(code, 'BUILD-NOTES'))
             if code == 'wy':
-                self.assertNotIn('[Original publication](', read(code))
+                self.assertIn('AO-2017-003', read(code))
+                self.assertNotIn('AGO 1983-008', read(code))
             elif code == 'sd':
                 self.assertIn('Printed citation discrepancy', read(code))
                 self.assertIn('7-16-19', read(code))

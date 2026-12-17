@@ -1,6 +1,6 @@
 # Jurisdiction and skill directory
 
-[Home](../index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
+[Home](../index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
 
 ## United States
 
@@ -10,7 +10,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 |---|---|---|---|---|
 | [Alabama](../jurisdictions/al.md) | `al` | Complete | Texts | Distinguish two informal letters from the 141 formal listings. |
 | [Alaska](../jurisdictions/ak.md) | `ak` | Complete | Texts | Compare Bar Rule histories with orders and use opinion numbers to find the originals. |
-| [American Samoa](../jurisdictions/as.md) | `as` | Partial | No texts | Follow High Court Rule 104 to the separate model text and establish its edition. |
+| [American Samoa](../jurisdictions/as.md) | `as` | Complete | Texts | Separate HCR 104 and the incorporated ABA edition from LSC restrictions on funded work. |
 | [Arizona](../jurisdictions/az.md) | `az` | Complete | Texts | Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance. |
 | [Arkansas](../jurisdictions/ar.md) | `ar` | Complete | Texts | Check three historical advisory opinion leads against later rule changes. |
 | [California](../jurisdictions/ca.md) | `ca` | Complete | Texts | Compare the 2026 conduct rules, the State Bar Act and the November procedure rules. |
@@ -29,7 +29,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Kansas](../jurisdictions/ks.md) | `ks` | Complete | Texts | Trace older references to Rule 226 through the renumbering record. |
 | [Kentucky](../jurisdictions/ky.md) | `ky` | Complete | Texts | Keep the July 2027 order separate from the missing current safekeeping rule. |
 | [Louisiana](../jurisdictions/la.md) | `la` | Complete | Texts | Read Rule XIX and its appendices with the relevant court orders. |
-| [Maine](../jurisdictions/me.md) | `me` | Complete | Texts | Reconcile the directory rating with the build’s warning about incomplete opinions. |
+| [Maine](../jurisdictions/me.md) | `me` | Complete | Texts | Check Opinion 221, vacatur flags and follow-up documents before citing the Commission. |
 | [Maryland](../jurisdictions/md.md) | `md` | Complete | Texts | Trace advance fees to the July 2025 change and check competing versions of Rule 19-728. |
 | [Massachusetts](../jurisdictions/ma.md) | `ma` | Complete | Texts | Check historical state ethics rulings on public lawyers moving to private practice. |
 | [Michigan](../jurisdictions/mi.md) | `mi` | Complete | Texts | Check the 396 indexed opinions against the wider directory and MCR 8.126. |
@@ -45,7 +45,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [New York](../jurisdictions/ny.md) | `ny` | Complete | Texts | Read historical NYCLA answers separately from modern rules and association guidance. |
 | [North Carolina](../jurisdictions/nc.md) | `nc` | Complete | Texts | Search 48 adopted opinions and check admission and discipline provisions separately. |
 | [North Dakota](../jurisdictions/nd.md) | `nd` | Complete | Texts | Match 359 topic references to 226 distinct opinion links. |
-| [Northern Mariana Islands](../jurisdictions/mp.md) | `mp` | Partial | No texts | Check the Rule 5(d) order, incorporated text and conflicting exam citations. |
+| [Northern Mariana Islands](../jurisdictions/mp.md) | `mp` | Complete | Texts | Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order. |
 | [Ohio](../jurisdictions/oh.md) | `oh` | Complete | Texts | Separate the status list cutoff from the date of an advisory opinion. |
 | [Oklahoma](../jurisdictions/ok.md) | `ok` | Complete | Texts | Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers. |
 | [Oregon](../jurisdictions/or.md) | `or` | Complete | Texts | Check the status and reuse terms of 194 formal opinion texts. |
@@ -56,14 +56,14 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [South Dakota](../jurisdictions/sd.md) | `sd` | Complete | Texts | Check the codified appendix against later orders and account for omitted comments. |
 | [Tennessee](../jurisdictions/tn.md) | `tn` | Complete | Texts | Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163. |
 | [Texas](../jurisdictions/tx.md) | `tx` | Complete | Texts | Search the committee series by number to catch entries without topic tags. |
-| [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Partial | No texts | Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings. |
+| [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Complete | Texts | Separate federal election restrictions for prosecutors from territorial Rules 207 and 211. |
 | [Utah](../jurisdictions/ut.md) | `ut` | Complete | Texts | Check Standing Order 15 and the first page of advisory opinion listings. |
 | [Vermont](../jurisdictions/vt.md) | `vt` | Complete | Texts | Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition. |
 | [Virginia](../jurisdictions/va.md) | `va` | Complete | Texts | Trace LEO approvals, amendments and vacatur by order date. |
 | [Washington](../jurisdictions/wa.md) | `wa` | Complete | Texts | Inspect the 1,492 advisory opinion sections for missing text and status flags. |
 | [West Virginia](../jurisdictions/wv.md) | `wv` | Complete | Texts | Search 488 OCR pages and verify vacaturs against the Board scans. |
 | [Wisconsin](../jurisdictions/wi.md) | `wi` | Complete | Texts | Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline. |
-| [Wyoming](../jurisdictions/wy.md) | `wy` | Partial | Index only | Compare Rule 10 in the older compilation with the January 2026 amendment. |
+| [Wyoming](../jurisdictions/wy.md) | `wy` | Complete | Texts | Check the funding source, judicial role and two dated versions of the trust-account rule. |
 
 ## International source guides
 

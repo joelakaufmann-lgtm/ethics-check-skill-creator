@@ -1,6 +1,8 @@
 # ethics-check-me — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_me.py`, `tools/jurisdictions/me.py`). **Status: Partial** (near complete). Conduct rules, the Maine Bar Rules, the Bar Admission Rules and the Professional Ethics Commission opinions are on file. It is marked Partial because one opinion (#221) has no text at the source, the "Enduring Ethics Opinion" follow-up documents could not be fetched, and the opinion pages carry character damage.
+**Status: Complete by category, December 17, 2026.** The directory and this record use the same test. The skill includes conduct rules, admission rules, disciplinary procedure and Professional Ethics Commission opinion texts. The opinion collection remains incomplete.
+
+The December 9 build called the skill Partial because of the missing text, external follow-ups and character damage. Those limitations still matter for individual opinions. The December 17 review reconciled the rating against the actual files and the live index. No missing opinion was inferred from its title or counted as a text.
 
 ## Sources
 
@@ -12,7 +14,7 @@ Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_me.py`, `tools/
 | `references/opinions-index.md` | Board of Overseers of the Bar, https://www.mebaroverseers.org/attorney_services/ethics_opinions.html | 229 rows: number, title, date, status note, "Enduring Ethics Opinion" column, address |
 | `references/opinions-full.md` | https://www.mebaroverseers.org/attorney_services/opinion.html?id=<id>, one page per opinion | 229 sections; 228 with text |
 
-All retrieved 2026-12-09 with `curl`, one request at a time, client name `Mozilla/5.0 (compatible; research-client)`. PDFs: embedded text via `pdftotext -layout`; page numbers removed; markers added. Opinion pages: converted to plain text; navigation and footer removed.
+The original five sources were retrieved 2026-12-09 with `curl`, one request at a time, client name `Mozilla/5.0 (compatible; research-client)`. PDFs: embedded text via `pdftotext -layout`; page numbers removed; markers added. Opinion pages: converted to plain text; navigation and footer removed.
 
 ## Rights check (2026-12-09)
 
@@ -29,7 +31,7 @@ All retrieved 2026-12-09 with `curl`, one request at a time, client name `Mozill
 3. **Enduring Ethics Opinion documents** (54 rows in the list have an entry): not on file, for the robots reason above. The index copies the column entry so a reader knows a later note exists.
 4. **Vacated opinions.** Five opinions are marked "Vacated by Opinion #N" in their titles (#121, #126, #146, #206, #214). Their text is still bundled, with the note kept in the heading and in the index's status column.
 5. Opinions issued before August 1, 2009 apply the former Code of Professional Responsibility.
-6. Not on file: Maine statutes (Title 4 M.R.S.), Rules for the Lawyers' Fund for Client Protection, Rules for the Maine Assistance Program, Board regulations, case law.
+6. Not on file: Maine statutes (Title 4 M.R.S.), Board regulations and case law.
 7. The Board's site also carries its own web copy of the conduct rules, labelled "Including amendments through November 1, 2014". It is older than the court's PDF and was not used.
 8. The conduct rules' table of contents lists Rule 1.17 but not Rule 1.17A; both are in the text.
 
@@ -46,3 +48,14 @@ All retrieved 2026-12-09 with `curl`, one request at a time, client name `Mozill
 
 - Issuer of opinions: Professional Ethics Commission of the Board of Overseers of the Bar (court body). Advisory; admissible under Maine Bar Rule 8(e).
 - Citation forms seen in the sources: "M.R. Prof. Conduct 8.4(c)", "M. Bar R. 5(a)", "M. Bar Admission R. 11", "Opinion #227", "Maine Professional Ethics Opinion No. 189 (2005)".
+
+## Audit and supplements · December 17, 2026
+
+- [Judicial Branch rule list](https://www.courts.maine.gov/rules/index.html). Chrome downloads of the three linked core editions matched the December 9 PDFs byte for byte. The [conduct](references/rpc.md), [discipline](references/disciplinary-procedure.md) and [admission](references/admission-discipline.md) copies have 61, 33 and 20 rule headings respectively. Edition labels still control. Verify any intervening orders before reliance.
+- Compared the [live Commission index](https://www.mebaroverseers.org/attorney_services/ethics_opinions.html) with [all 229 entries](references/opinions-index.md) by identifier, title, date, follow-up column and source record ID. The [opinion file](references/opinions-full.md) has 229 numbered sections. Only 228 contain text. The [March 13, 2020 page for 221](https://www.mebaroverseers.org/attorney_services/opinion.html?id=2261243) still contains no opinion body. No substitute was inserted. Five vacated opinions remain for history. All 54 follow-up entries require separate verification. The protected attachment path was not accessed. The December 9 character damage warning remains.
+- Added the [Maine Assistance Program rules](references/assistance.md) from the [April 2025 court edition](https://www.courts.maine.gov/rules/text/mr_map_2025-04-11.pdf) and [Lawyers’ Fund rules](references/client-protection.md) from the [April 2019 edition](https://www.courts.maine.gov/rules/text/mrlfcp_2019-04-24.pdf). Chrome retrieved the court PDFs. Only court-promulgated text is included, with the tables of contents omitted. The first includes the preamble and ten rules. The second has eighteen headings, including reserved Rule 16. Check the PDF for joined words.
+- Replay the original collection with `tools/build_me.py`. The supplements come from `tools/build_me_wy4.py`, which verifies PDF digests and checks rule order. The review did not compare every opinion with a separate signed original.
+
+## Coverage reconciliation
+
+[Maine Board of Overseers of the Bar, Commission index](https://www.mebaroverseers.org/attorney_services/ethics_opinions.html) — All four categories are present. Opinion 221 still has no text. Check the five vacatur flags, 54 follow-up references and damaged punctuation before relying on individual opinions. The assistance program and client protection fund have separate rules.

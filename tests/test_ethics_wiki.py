@@ -16,7 +16,8 @@ import ethics_wiki as wiki
 sys.path.pop(0)
 
 
-SOURCE_UPGRADES = set('ak gu ky nh nm pa pr sd'.split())
+FINAL_UPGRADES = {'as', 'mp', 'vi', 'wy'}
+SOURCE_UPGRADES = set('ak gu ky nh nm pa pr sd'.split()) | FINAL_UPGRADES
 ADVISORY_UPGRADES = set('ar az co de il ks md mo ms nd ok ut vt wi'.split())
 
 
@@ -107,7 +108,7 @@ class EthicsWiki(unittest.TestCase):
         self.assertEqual(len(rows), 33)
         upgrades = {'ct', 'dc', 'ia', 'ma', 'mt', 'nj', 'sc'}
         partial = {p['code'] for p in self.notes.values() if p.get('coverage') == 'Partial'}
-        self.assertEqual(len(partial), 4)
+        self.assertEqual(len(partial), 0)
         self.assertEqual(set(dict(rows)), partial | upgrades | ADVISORY_UPGRADES | SOURCE_UPGRADES)
         self.assertIn('[Authority and scope review](authority/index.md)', self.pages['index.md'])
         for code, finding in rows:
@@ -123,7 +124,7 @@ class EthicsWiki(unittest.TestCase):
         review = self.pages['provenance/index.md']
         rows = re.findall(r'^\| \[.+?\]\(\.\./jurisdictions/([a-z]{2})\.md\) \| (.+) \|$', review, re.M)
         self.assertEqual(len(rows), 12)
-        self.assertEqual(set(dict(rows)), SOURCE_UPGRADES | {'as', 'mp', 'vi', 'wy'})
+        self.assertEqual(set(dict(rows)), SOURCE_UPGRADES)
         self.assertIn('[Opinion source review](provenance/index.md)', self.pages['index.md'])
         for code, finding in rows:
             with self.subTest(code=code):
@@ -134,10 +135,35 @@ class EthicsWiki(unittest.TestCase):
                 self.assertIn(record, (folder / 'BUILD-NOTES.md').read_text(encoding='utf-8'))
                 self.assertIn('[opinion source review](BUILD-NOTES.md)',
                               (folder / 'SKILL.md').read_text(encoding='utf-8'))
-                self.assertEqual(page['coverage'], 'Complete' if code in SOURCE_UPGRADES else 'Partial')
-                if code in SOURCE_UPGRADES:
-                    self.assertEqual(page['opinions'], 'Texts')
-                    self.assertIn(f"{code}:'", (ROOT / 'tools/ethics_reader.html').read_text())
+                self.assertEqual(page['coverage'], 'Complete')
+                self.assertEqual(page['opinions'], 'Texts')
+                self.assertIn(f"{code}:'", (ROOT / 'tools/ethics_reader.html').read_text())
+
+    def test_coverage_reconciliation_matches_packages(self):
+        review = self.pages['reconciliation/index.md']
+        rows = re.findall(r'^\| \[.+?\]\(\.\./jurisdictions/([a-z]{2})\.md\) \| (.+) \|$', review, re.M)
+        self.assertEqual(len(rows), 5)
+        self.assertEqual(set(dict(rows)), FINAL_UPGRADES | {'me'})
+        self.assertIn('[Coverage reconciliation](reconciliation/index.md)', self.pages['index.md'])
+        self.assertIn('New advisory coverage · 4', review)
+        self.assertIn('Maine coverage audit · 1', review)
+        for index in self.navigation.values():
+            self.assertNotIn('has conflicting coverage labels', index)
+            self.assertNotIn('has conflicting labels', index)
+            self.assertNotIn('Still partial · 0', index)
+        for code, finding in rows:
+            with self.subTest(code=code):
+                folder = wiki.LIB / f'ethics-check-{code}'
+                page = self.notes[f'jurisdictions/{code}.md']
+                record = '## Coverage reconciliation\n\n' + finding
+                self.assertEqual((page['coverage'], page['opinions']), ('Complete', 'Texts'))
+                self.assertIn(record, page['body'])
+                self.assertIn(record, (folder / 'BUILD-NOTES.md').read_text(encoding='utf-8'))
+                self.assertIn('**Coverage reconciliation.**', (folder / 'SKILL.md').read_text(encoding='utf-8'))
+                self.assertIn(f"{code}:'", (ROOT / 'tools/ethics_reader.html').read_text())
+        samoa = (wiki.LIB / 'ethics-check-as/SKILL.md').read_text(encoding='utf-8')
+        self.assertIn('**Apply HCR 104.**', samoa)
+        self.assertNotIn('Flag every ABA reference as interpretive', samoa)
 
     def test_advisory_review_matches_packages(self):
         review = self.pages['advisories/index.md']

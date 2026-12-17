@@ -32,7 +32,7 @@ SUPPLEMENTS = {
     'dc': {'upl-scans.md', 'rule-xi-2008.md', 'conduct-orders.md',
            'discipline-2016.md', 'conduct-2015.md'},
     'nj': {'court-review.md'},
-    'mp': {'screening.md', 'postemployment.md', 'ethics-ruling.md', 'discipline-2019.md'},
+    'mp': {'legal-aid-governance.md', 'screening.md', 'postemployment.md', 'ethics-ruling.md', 'discipline-2019.md'},
     'pr': {'servicio-publico.md', 'ethics-ruling.md', 'discipline-2026.md'},
     'vi': {'federal-prosecutors.md', 'multijurisdictional.md', 'ethics-ruling.md', 'territorial-rule.md'},
     'vt': {'ethics-ruling.md', 'public-advisories.md'},
@@ -42,7 +42,8 @@ SUPPLEMENTS = {
     'ri': {'series-review.md', 'numbered-2025-26.md', 'competence-order.md'},
     'ia': {'commission-regulations.md'},
     'ky': {'future-order-2027.md', 'court-review.md', 'recusal.md'},
-    'wy': {'county-client.md'},
+    'wy': {'county-client.md', 'public-defense.md'},
+    'me': {'assistance.md', 'client-protection.md'},
     'ar': {'advisory-leads.md'},
 }
 # The later builders replace these earlier placeholder files. Compare the
@@ -52,7 +53,7 @@ REPLACED['mo'] = {'admission-discipline.md', 'disciplinary-procedure.md', 'opini
 REPLACED['ky'] = {'admission-discipline.md', 'disciplinary-procedure.md', 'opinions-full.md'}
 for code in ('ak', 'nh', 'nm', 'sd'):
     REPLACED[code] = {'opinions-full.md'}
-for code in ('gu', 'pr'):
+for code in ('as', 'gu', 'mp', 'pr', 'vi', 'wy'):
     REPLACED[code] = {'opinions-index.md', 'opinions-full.md'}
 BROWSER = {'ms', 'ma', 'dc', 'nh'}
 # Older recoveries can contain search pages for a later build without any

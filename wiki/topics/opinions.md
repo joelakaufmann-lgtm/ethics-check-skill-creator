@@ -3,7 +3,7 @@ type: Checklist
 title: Finding an ethics opinion you can verify
 description: Check the issuer, identifier, source text and status before using an opinion.
 tags: [ethics, research, opinions]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: example-skills-ethics-check-ne-references-opinions-index
     kind: authorised-local
@@ -278,6 +278,41 @@ sources:
     pinpoint: Opinion sources and limits
     sha256: ccf651af25bef94b8210c2ced622bdbf6b1b496aa158d1d9cc3a2b4b0736a0d1
     last_checked: 2026-12-17
+  - id: example-skills-ethics-check-as-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-as/BUILD-NOTES.md
+    title: American Samoa build notes
+    pinpoint: December 17 coverage reconciliation
+    sha256: ffb089b5bbe61b77c0698005e660e8ef69d646819f385a554912187600a01c7d
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-me-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-me/BUILD-NOTES.md
+    title: Maine build notes
+    pinpoint: December 17 coverage reconciliation
+    sha256: 36b32ecc626ede92692582d9a267703a3bc73bbe6791d1843d02b9ba6ea83129
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-mp-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
+    title: Northern Mariana Islands build notes
+    pinpoint: December 17 coverage reconciliation
+    sha256: 2318ba3780bc05d3e0675275ec795eb55688caa92e013416d5f1fb29eeec78d2
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-vi-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-vi/BUILD-NOTES.md
+    title: U.S. Virgin Islands build notes
+    pinpoint: December 17 coverage reconciliation
+    sha256: 7f513d8113f8632c8d51bd7eab5b6ea5ba769a08730cedd8e56e52287ad69716
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-wy-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-wy/BUILD-NOTES.md
+    title: Wyoming build notes
+    pinpoint: December 17 coverage reconciliation
+    sha256: 39d67fddbbb03beb7bc4a6695c04ea5c17657e50ab4a6cf024a27aeb6e03d6c9
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Check the issuer, identifier, source text and status before using an opinion.
@@ -289,6 +324,16 @@ origin: seeded
 [Wiki index](../index.md) · [Rule editions](editions.md) · [Client funds](client-funds.md)
 
 An opinion search can return the wrong issuer, a misleading summary or a status entry with no text. Track the **issuer, number, document, revision and status date** separately. These examples come from the local library.
+
+## What does a funding opinion establish?
+
+The [coverage reconciliation](../reconciliation/index.md) identifies the new advice and its limits. A grant recipient’s authority to accept work and a lawyer’s duties after taking it are separate questions.
+
+- For [American Samoa](../jurisdictions/as.md), determine where the client will receive services. Resolve the conduct standard under HCR 104 separately.
+- For the [Northern Mariana Islands](../jurisdictions/mp.md), distinguish the bar’s choice of director from the board’s own choice. Check the changed federal regulation before using the 2013 analysis.
+- For [Wyoming](../jurisdictions/wy.md), trace the contractual and public funding for civil commitment cases. Recheck the relevant subsection of the regulation.
+- The three LSC publications carry [separate terms](https://www.lsc.gov/terms-use). Keep the attribution and license with the material. See each file for changes.
+- The [U.S. Virgin Islands](../jurisdictions/vi.md) opinion concerns the political activity of federal prosecutors. In [Maine](../jurisdictions/me.md), check for a missing text or later vacatur even when every research category is present.
 
 ## Does the opinion answer this question?
 

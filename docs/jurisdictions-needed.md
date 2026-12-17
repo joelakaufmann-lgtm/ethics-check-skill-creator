@@ -2,15 +2,32 @@
 
 December 17, 2026 · [U.S. inventory](../example-skills/README.md) · [International inventory](../example-skills/INTERNATIONAL.md) · [Wiki](../wiki/index.md)
 
-**All 56 U.S. jurisdictions have installable skills.** The directory rates 4 Partial and 52 Complete. There are no remaining U.S. stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
+**All 56 U.S. skills are installable and Complete by category.** There are 0 Partial entries and 0 stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
 
 [Download a skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Review the source checklist](us-completion-plan.md) · [Check collection priorities](../example-skills/DOWNLOADS-NEEDED.md) · [Check publisher terms](../example-skills/TERMS-AUDIT.md)
 
+## Coverage reconciliation
+
+[Coverage reconciliation](../wiki/reconciliation/index.md) · [Download the four additions and Maine](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reconciliation/index.md) · [Publisher terms](../example-skills/TERMS-AUDIT.md)
+
+**Four more skills now cover all categories.** Their advice concerns defined legal aid programs or federal prosecutors. The decisions, statutes and earlier investigative opinion remain useful for separate questions.
+
+| Jurisdiction | Advisory coverage and related sources | Remaining checks |
+|---|---|---|
+| [American Samoa](../wiki/jurisdictions/as.md) | LSC AO-2014-008 concerns client eligibility restrictions on services provided in American Samoa. A.S.C.A. § 31.0104, Parisi and Pene address unauthorized practice. | Confirm the ABA edition incorporated by High Court Rule 104, the current funding restrictions and the scope of 45 CFR Part 1626. Seek local lawyer guidance. |
+| [Northern Mariana Islands](../wiki/jurisdictions/mp.md) | LSC AO-2013-007 addresses waiver requests for lawyer appointments to the Micronesian Legal Services Corporation board. The skill includes 45 CFR Part 1607 as revised effective January 1, 2025. Torres, 2025 MP 6, concerns disqualification. | Verify the final publication of Torres and the role and reuse terms of OPA 2015-03. Locate the signed February 12, 2026 Rule 5(d) order, reconcile exam citations and confirm Rule 3(1) incorporation. |
+| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | DOJ OLC 77-31 addresses the U.S. Attorney and assistants serving as convention delegates in 1977. The 1980 memorandum addresses FBI jurisdiction only. | Check current political activity rules, territorial advice, 2021 VI 24 and 2020 VI 4. Confirm the disciplinary body under Rule 207. |
+| [Wyoming](../wiki/jurisdictions/wy.md) | LSC AO-2017-003 addresses Legal Aid of Wyoming’s contract with Laramie County for representation in civil commitments. A short 2016-03 quotation addresses a part-time municipal judge. Rule 1.15 was reconciled to the September 21, 2026 edition. | Check the [opinion date discrepancy](../example-skills/ethics-check-wy/references/opinions-index.md), current funding conditions, court orders, Committee Rule 6(d) and former § 25. AGO 1983-008 remains external. Check reuse rights and authority to represent the county board or district involved. |
+
+**Maine remains Complete by category.** The [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) and directory now apply the same standard. All three original court PDF checksums matched. The new [Maine Assistance Program for Lawyers and Judges](https://www.courts.maine.gov/rules/text/mr_map_2025-04-11.pdf) and [Lawyers’ Fund for Client Protection](https://www.courts.maine.gov/rules/text/mrlfcp_2019-04-24.pdf) rule copies include amendments effective April 11, 2025 and April 22, 2019 respectively. The [Board’s index](../example-skills/ethics-check-me/references/opinions-index.md) lists 229 entries. Of the 228 texts in the skill, five are marked vacated. [Opinion #221](https://www.mebaroverseers.org/attorney_services/opinion.html?id=2261243) still lacked a body on December 17, 2026. The 54 Enduring Ethics Opinion follow-up documents remain external.
+
+The three Legal Services Corporation (LSC) opinions are separately licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), including commercial reuse with attribution, license link, change notices and ShareAlike for adaptations. The project’s noncommercial terms apply separately to original skill materials.
+
 ## Eight moved to Complete in the fifth review
 
-[Download the 12 reviewed skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md) · [Opinion sources and limits](../wiki/provenance/index.md) · [Four remaining gaps](#4-us-skills-rated-partial)
+[Download the 12 reviewed skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md) · [Opinion sources and limits](../wiki/provenance/index.md) · [Latest checks](#coverage-reconciliation)
 
-The directory counts a skill as Complete when it has material on conduct, admission or related rules, disciplinary procedure and lawyer advice. Check the date, jurisdiction and public role before using the advice. These eight additions do not supply current local Bar collections. If [Maine’s build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) govern, the split is 51 Complete and 5 Partial.
+The directory counts a skill as Complete when it has material on conduct, admission or related rules, disciplinary procedure and lawyer advice. Check the date, jurisdiction and public role before using the advice. These eight additions do not supply current local Bar collections.
 
 | Jurisdiction | Advice added | Remaining check |
 | --- | --- | --- |
@@ -92,26 +109,13 @@ The second review covers the 38 skills that remained Partial after the first rou
 | [Virginia](../wiki/jurisdictions/va.md) | Conduct rules, Paragraph 13, Part One A and 23 Supreme Court LEO orders indexed. Text for 21 orders includes selected opinions and amendments. | For LEO 1890, follow the April 2020 vacatur to the January 2021 modified approval. Verify the two scanned orders, remaining Bar opinions and general examination rules separately. |
 | [West Virginia](../wiki/jurisdictions/wv.md) | Conduct, admission, discipline and searchable OCR for 112 Board records across 488 pages, including notices. Verify scans and vacaturs. | Read the scan before quoting any OCR. Check the eight vacated items and reconcile the dates on the 2012 order. Confirm the requesting lawyer and forum before assigning weight under Rule 2.16. |
 
-## 4 U.S. skills rated Partial
-
-All four still need a verified lawyer advisory that can be redistributed. Court decisions, statutory provisions and memoranda on investigative jurisdiction support research without filling that category. Check [publisher terms](../example-skills/TERMS-AUDIT.md) before collecting or distributing additional material.
-
-| Jurisdiction | This review | What would close the gap |
-| --- | --- | --- |
-| [American Samoa](../wiki/jurisdictions/as.md) | A.S.C.A. § 31.0104, Parisi and Pene help identify unauthorized practice. | Identify the issuing authority and a published lawyer advisory. Confirm the ABA edition incorporated by High Court Rule 104 and how it can be consulted. |
-| [Northern Mariana Islands](../wiki/jurisdictions/mp.md) | Torres, 2025 MP 6, distinguishes an individual prosecutor from the office in disqualification analysis. | Verify the final publication, obtain OPA 2015-03 and check its role and reuse terms. Locate the signed February 12, 2026 Rule 5(d) order, reconcile exam citations and confirm Rule 3(1) incorporation. |
-| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | The 1980 federal memorandum concerns FBI authority to assist the U.S. Attorney. It answers a jurisdictional question. | Identify a local source addressing lawyer conduct and permission to distribute it. Compare 2021 VI 24 and 2020 VI 4, then confirm the disciplinary body under Rule 207. |
-| [Wyoming](../wiki/jurisdictions/wy.md) | A research guide addresses the county-client question and the example of a weed and pest district in AGO 1983-008. The opinion remains external. | Confirm reuse rights and current authority for the particular public client. Check judicial opinion 2016-03 against Committee Rule 6(d), reconcile Rule 1.15 versions and verify the former section 25 advisory procedure. |
-
-## Nine previously Complete skills still need checks
-
-**Maine has conflicting ratings.** The directory counts it as Complete. Its [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) say Partial. Using the latter would change the split to 51 Complete and 5 Partial, with the same 56 installable U.S. skills.
+## Checks for nine previously Complete skills
 
 | Jurisdiction | Remaining check |
 | --- | --- |
 | [Hawaiʻi](../wiki/jurisdictions/hi.md) | Obtain separate trust accounting rules and examiner procedures. Resolve the effective dates for Disciplinary Board Rules 8(b) and 22. |
 | [Idaho](../wiki/jurisdictions/id.md) | Verify the uncorrected text of 136 scanned opinions and recover the missing page in Opinion 81. |
-| [Maine](../wiki/jurisdictions/me.md) | Recover Opinion 221, repair damaged characters and reconcile the coverage rating. |
+| [Maine](../wiki/jurisdictions/me.md) | Seek the missing text of #221 and authorized copies of the 54 follow-ups. Check the five vacaturs and repair damaged characters against originals. |
 | [Minnesota](../wiki/jurisdictions/mn.md) | Keep 15 repeal records distinct from the 11 opinion texts when checking the 26 numbered entries. |
 | [Nebraska](../wiki/jurisdictions/ne.md) | Reconcile 290 index rows with 267 sections and check the conflicting summaries for 81-1. |
 | [Nevada](../wiki/jurisdictions/nv.md) | Update both 2024 rule editions and resolve the [client-funds citation discrepancy](../wiki/topics/client-funds.md). |

@@ -8,15 +8,15 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 
 [Jurisdiction directory](jurisdictions/index.md) · [Research topics](topics/index.md) · [Open questions](review/index.md) · [Sources](sources/index.md) · [History](log.md)
 
-> **Coverage is a snapshot.** Verify the governing authority, forum and edition for the date of conduct. The labels below describe the library. [Maine](jurisdictions/me.md) has conflicting coverage labels.
+> **Coverage is a snapshot.** Verify the governing authority, forum and edition for the date of conduct. The labels below describe the library. A complete skill can include only a single, narrowly scoped advisory.
 
-**[Opinion source review](provenance/index.md)** · 12 skills reviewed · 8 now complete by category
+**[Coverage reconciliation](reconciliation/index.md)** · 4 new advisory packages and a Maine audit
 
-[Alaska](jurisdictions/ak.md) · [Guam](jurisdictions/gu.md) · [Kentucky](jurisdictions/ky.md) · [New Hampshire](jurisdictions/nh.md) · [New Mexico](jurisdictions/nm.md) · [Pennsylvania](jurisdictions/pa.md) · [Puerto Rico](jurisdictions/pr.md) · [South Dakota](jurisdictions/sd.md)
+[American Samoa](jurisdictions/as.md) · [Maine](jurisdictions/me.md) · [Northern Mariana Islands](jurisdictions/mp.md) · [U.S. Virgin Islands](jurisdictions/vi.md) · [Wyoming](jurisdictions/wy.md)
 
-Check the date, issuer and role beside each download. The advice for Guam concerns federal law. Several letters predate modern conduct rules.
+The four additions cover legal aid or federal lawyers. Maine has 228 opinion texts for 229 listings. Check the limits beside each download.
 
-[Advisory opinion review](advisories/index.md) · 26 earlier checks · [Authority and scope review](authority/index.md) · 33 earlier checks · [Opinion reuse review](reuse/index.md) · 38 earlier opinion checks · [U.S. coverage review](coverage/index.md) · 47 earlier source checks
+[Opinion source review](provenance/index.md) · 12 earlier checks · [Advisory opinion review](advisories/index.md) · 26 earlier checks · [Authority and scope review](authority/index.md) · 33 earlier checks · [Opinion reuse review](reuse/index.md) · 38 earlier opinion checks · [U.S. coverage review](coverage/index.md) · 47 earlier source checks
 
 ## Start with a question
 
@@ -31,11 +31,11 @@ Check the date, issuer and role beside each download. The advice for Guam concer
 
 ## United States
 
-**52 complete** by category · **4 partial** · **56 installable**. Check edition limits even when every category has material.
+**56 complete** by category · **0 partial** · **56 installable**. Check edition limits even when every category has material.
 
 - [Alabama](jurisdictions/al.md) · Complete — Distinguish two informal letters from the 141 formal listings.
 - [Alaska](jurisdictions/ak.md) · Complete — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
-- [American Samoa](jurisdictions/as.md) · Partial — Follow High Court Rule 104 to the separate model text and establish its edition.
+- [American Samoa](jurisdictions/as.md) · Complete — Separate HCR 104 and the incorporated ABA edition from LSC restrictions on funded work.
 - [Arizona](jurisdictions/az.md) · Complete — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
 - [Arkansas](jurisdictions/ar.md) · Complete — Check three historical advisory opinion leads against later rule changes.
 - [California](jurisdictions/ca.md) · Complete — Compare the 2026 conduct rules, the State Bar Act and the November procedure rules.
@@ -54,7 +54,7 @@ Check the date, issuer and role beside each download. The advice for Guam concer
 - [Kansas](jurisdictions/ks.md) · Complete — Trace older references to Rule 226 through the renumbering record.
 - [Kentucky](jurisdictions/ky.md) · Complete — Keep the July 2027 order separate from the missing current safekeeping rule.
 - [Louisiana](jurisdictions/la.md) · Complete — Read Rule XIX and its appendices with the relevant court orders.
-- [Maine](jurisdictions/me.md) · Complete — Reconcile the directory rating with the build’s warning about incomplete opinions.
+- [Maine](jurisdictions/me.md) · Complete — Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.
 - [Maryland](jurisdictions/md.md) · Complete — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 - [Massachusetts](jurisdictions/ma.md) · Complete — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Michigan](jurisdictions/mi.md) · Complete — Check the 396 indexed opinions against the wider directory and MCR 8.126.
@@ -70,7 +70,7 @@ Check the date, issuer and role beside each download. The advice for Guam concer
 - [New York](jurisdictions/ny.md) · Complete — Read historical NYCLA answers separately from modern rules and association guidance.
 - [North Carolina](jurisdictions/nc.md) · Complete — Search 48 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) · Complete — Match 359 topic references to 226 distinct opinion links.
-- [Northern Mariana Islands](jurisdictions/mp.md) · Partial — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
+- [Northern Mariana Islands](jurisdictions/mp.md) · Complete — Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
 - [Ohio](jurisdictions/oh.md) · Complete — Separate the status list cutoff from the date of an advisory opinion.
 - [Oklahoma](jurisdictions/ok.md) · Complete — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 - [Oregon](jurisdictions/or.md) · Complete — Check the status and reuse terms of 194 formal opinion texts.
@@ -81,14 +81,14 @@ Check the date, issuer and role beside each download. The advice for Guam concer
 - [South Dakota](jurisdictions/sd.md) · Complete — Check the codified appendix against later orders and account for omitted comments.
 - [Tennessee](jurisdictions/tn.md) · Complete — Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163.
 - [Texas](jurisdictions/tx.md) · Complete — Search the committee series by number to catch entries without topic tags.
-- [U.S. Virgin Islands](jurisdictions/vi.md) · Partial — Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings.
+- [U.S. Virgin Islands](jurisdictions/vi.md) · Complete — Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
 - [Utah](jurisdictions/ut.md) · Complete — Check Standing Order 15 and the first page of advisory opinion listings.
 - [Vermont](jurisdictions/vt.md) · Complete — Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
 - [Virginia](jurisdictions/va.md) · Complete — Trace LEO approvals, amendments and vacatur by order date.
 - [Washington](jurisdictions/wa.md) · Complete — Inspect the 1,492 advisory opinion sections for missing text and status flags.
 - [West Virginia](jurisdictions/wv.md) · Complete — Search 488 OCR pages and verify vacaturs against the Board scans.
 - [Wisconsin](jurisdictions/wi.md) · Complete — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
-- [Wyoming](jurisdictions/wy.md) · Partial — Compare Rule 10 in the older compilation with the January 2026 amendment.
+- [Wyoming](jurisdictions/wy.md) · Complete — Check the funding source, judicial role and two dated versions of the trust-account rule.
 
 ## International source guides
 

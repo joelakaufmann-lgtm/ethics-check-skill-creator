@@ -1,6 +1,6 @@
 # ethics-check-wy — Build Notes
 
-Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_wy.py`, `tools/jurisdictions/wy.py`). **Status: Partial.** Conduct rules, disciplinary procedure, admission rules, State Bar rules and contingent fee rules are on file. No ethics opinions.
+Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_wy.py`, `tools/jurisdictions/wy.py`). **Status: Complete by category, December 17, 2026.** Conduct rules, disciplinary procedure, admission rules, State Bar rules and contingent fee rules are on file. Includes LSC advice on Legal Aid of Wyoming and a limited judicial opinion extract.
 
 ## Sources
 
@@ -14,7 +14,7 @@ All from the Wyoming Judicial Branch court-rules pages (https://www.wyocourts.go
 | Part 2 | `2025/01/RULES-GOVERNING-THE-WYOMING-STATE-BAR-AND-THE-AUTHORIZED-PRACTICE-OF-LAW-Nov-2021-1.pdf` (13 pages) | 11 rule headings (two versions of Rule 8) |
 | Part 3 | `2025/01/RULES_GOVERNING_CONTINGENT_FEES_FR_MEMBERS_OF_THE_WYOMING_STATE_BAR-1.pdf` (11 pages; a printer's proof stamped 03/02/16) | 7 rules and Attachments I to IV |
 | Part 4 | [Supreme Court order on State Bar Rule 10](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) | Five PDF pages including the order, amendment and (a)–(j). Retrieved December 16, 2026. |
-| `references/opinions-index.md`, `opinions-full.md` | pointer files | no opinions |
+| `references/opinions-index.md`, `opinions-full.md` | See December 17 reconciliation below | LSC advice, a short judicial extract and external leads |
 
 Method: the PDFs are typeset extracts of the Wyoming Court Rules volume. Printed lines were read with `pdftotext -bbox-layout`, which gives each line's position and height. Running headers and page numbers were dropped by position. Typographic ligatures were written as plain letters. `##` markers were added at each rule heading.
 
@@ -29,7 +29,7 @@ After many rules the PDFs print, in small two-column type, a "History:" note and
 
 ## Known gaps and cautions
 
-1. **No ethics opinions.** Whether the Wyoming State Bar publishes formal opinions was not confirmed.
+1. **State Bar series still external.** Whether the Wyoming State Bar publishes formal opinions was not confirmed.
 2. **State Bar Rule 10.** Part 2 predates the order of November 25, 2025, effective January 26, 2026. Use Part 4 and check later amendments. The amendment adds nonprofit corporations and changes paragraph lettering from (c)–(i) to (d)–(j). The historical rule is retained for earlier conduct.
 3. **Two versions of many rules** are printed by the source (see the table). Both are kept under the same marker.
 4. **Contingent fee rules** come from a printer's proof; the forms in Attachments I to IV are flattened into lines. The court's separate scanned copy of the attachments (`2025/01/ContingentFees-1.pdf`) is not on file.
@@ -79,3 +79,14 @@ See [the index](references/opinions-index.md) for the second locator, the rule v
 ## Opinion source review
 
 [Wyoming Attorney General, AGO 1983-008](https://wyoleg.gov/InterimCommittee/2019/05-20191024AGOpiniononCountyBoardRep.pdf) — Identify the public body, its enabling statute and who may direct or retain counsel. The 1983 scan distinguishes county agencies from a weed and pest district. Verify current law, reuse rights and the separate municipal-judge opinion 2016-03.
+
+## Wyoming review · December 17, 2026
+
+- [LSC Office of Legal Affairs AO-2017-003](https://www.lsc.gov/about-lsc/laws-regulations-and-guidance/advisory-opinions/advisory-opinion-2017-003) addresses representation by Legal Aid of Wyoming under a public contract. The [entire displayed opinion](references/opinions-full.md) includes the in-line note and all three signatories. Chrome supplied the rendered text. The [issuer’s terms](https://www.lsc.gov/terms-use) license LSC content under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The separately attributed file carries the same license and change notice. Its commercial reuse rights are unaffected by the software license. No logos or website interface material are included.
+- [Source index](references/opinions-index.md) flags the two dates for AO-2017-003 and links the later treatment. The [Part 1610 guide](references/public-defense.md) includes the official [2025 federal text](https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol5/pdf/CFR-2025-title45-vol5-sec1610-6.pdf) of § 1610.6. Check the subsection numbering and current restrictions. Rebuild both supplemental files with `tools/build_me_wy4.py`.
+- The [published judicial advisory 2016-03](https://www.wyocourts.gov/app/uploads/2025/02/201603.pdf) was checked against the three-page court publication. The index quotes the first sentence of the conclusion for analysis, with a link and the scope of the following caveat. The full document remains external. The court’s [committee rules](https://www.wyocourts.gov/app/uploads/2025/01/Rules-of-the-WSC-Judicial-Ethics-Advisory-Committee-eff-Dec-2025.pdf) include a new Rule 6 effective December 1, 2025. No State Bar opinion or private publisher annotation was added.
+- [Rule 1.15 order of July 21, 2026](https://www.wyocourts.gov/app/uploads/2026/07/Order-amending-Rule-1.15-of-the-Rules-of-Prof-Conduct-July-2026.pdf) sets September 21, 2026 as the effective date. In the two bundled versions, the earlier text names Equal Justice Wyoming Foundation and the later text names Wyoming Foundation for Civil Justice in nine locations. Normalizing line breaks, a split word, headings and history, this name change accounts for the textual differences. Retain both versions for dated conduct. Check any subsequent amendments and the original account tables.
+
+## Coverage reconciliation
+
+[Legal Services Corporation, Office of Legal Affairs, AO-2017-003](https://www.lsc.gov/about-lsc/laws-regulations-and-guidance/advisory-opinions/advisory-opinion-2017-003) — Check the public contract and the source of funding for Legal Aid of Wyoming. Compare the 2017 opinion’s citation with the 2025 text of 45 CFR § 1610.6. For a part-time municipal judge’s criminal defense practice, check the judge’s court and possible conflicts separately.

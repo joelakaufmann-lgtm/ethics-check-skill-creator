@@ -49,10 +49,14 @@ class PracticeSources(unittest.TestCase):
         self.assertIn('JE-101', text)
         self.assertNotIn('JE-101', ref('ky', 'opinions-full'))
 
-    def test_research_aids_leave_advisory_gaps_visible(self):
+    def test_research_aids_separate_from_subsequent_advice(self):
         wy = ref('wy', 'county-client')
         self.assertIn('Weed and pest control district', wy)
         self.assertIn('blank eighth page', wy)
-        for code in ('as', 'mp', 'vi', 'wy'):
-            self.assertNotIn('[Original publication]', ref(code, 'opinions-full'))
-            self.assertNotIn('Status: Complete by category', (LIB / f'ethics-check-{code}/BUILD-NOTES.md').read_text())
+        for code, label, excluded in [('as', '2014-008', 'Parisi v. Parisi'),
+                                      ('mp', '2013-007', '2025 MP 6'),
+                                      ('vi', '77-31', '4B Op. O.L.C. 795'),
+                                      ('wy', '2017-003', 'AGO 1983-008')]:
+            with self.subTest(code=code):
+                self.assertIn(label, ref(code, 'opinions-full'))
+                self.assertNotIn(excluded, ref(code, 'opinions-full'))

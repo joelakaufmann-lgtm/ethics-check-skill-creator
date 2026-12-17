@@ -6,16 +6,19 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 17, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 52 Complete and 4 Partial. The [opinion source review](wiki/provenance/index.md) ([12 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)) brought eight more to Complete by category. Using Maine’s build notes would give 51 Complete and 5 Partial. The [advisory opinion review](wiki/advisories/index.md) ([26 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)) added 14 entries to Complete by category. Several contain advice limited to specific public or judicial roles. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
+All 56 U.S. jurisdictions have installable skills rated Complete by category as of December 17, 2026. None is Partial. [Coverage reconciliation](wiki/reconciliation/index.md) · [Review the four additions and Maine](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reconciliation/index.md). The [coverage report](docs/jurisdictions-needed.md) and [outstanding sources](example-skills/DOWNLOADS-NEEDED.md) identify remaining work. With 40 international guides, the library has 96 jurisdiction entries.
 
-### Priorities for the four Partial jurisdictions
+The [opinion source review](wiki/provenance/index.md) ([12 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)) brought eight more skills to Complete by category. The [advisory opinion review](wiki/advisories/index.md) ([26 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)) added 14 entries to Complete by category. Several contain advice limited to specific public or judicial roles. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review.
 
-All four lack a confirmed lawyer advisory that can be redistributed. See the [remaining work by jurisdiction](docs/jurisdictions-needed.md#4-us-skills-rated-partial).
+### Priorities after coverage reconciliation
 
-- **American Samoa.** Confirm the Rule 104 reference and locate a lawyer advisory separate from the unauthorized-practice statute and decisions.
-- **Northern Mariana Islands.** Locate OPA 2015-03 and the signed Rule 5(d) order. Check the final version of Torres, 2025 MP 6.
-- **U.S. Virgin Islands.** Identify an ethics opinion addressing counsel’s duties. The federal investigative memorandum addresses jurisdiction.
-- **Wyoming.** Check the effect and redistribution terms of AGO 1983-008 and judicial opinion 2016-03.
+The [latest four additions](docs/jurisdictions-needed.md#coverage-reconciliation) address specific legal aid programs or federal lawyers. Keep researching local authority.
+
+- **American Samoa.** Confirm which ABA edition High Court Rule 104 incorporates. Check current funding conditions and 45 CFR Part 1626 when using LSC AO-2014-008.
+- **Northern Mariana Islands.** Locate OPA 2015-03 and the signed Rule 5(d) order. Check the final version of Torres, 2025 MP 6. Compare LSC AO-2013-007 with the 2025 text of Part 1607 on governing bodies.
+- **U.S. Virgin Islands.** Check current federal political activity and conflicts rules before using OLC 77-31. Continue seeking territorial advice. Keep the 1980 opinion on investigative jurisdiction separate.
+- **Wyoming.** Verify AGO 1983-008 and the full text and effect of judicial opinion 2016-03. Check later orders against the September 21, 2026 Rule 1.15 text. Test the separate funding arrangement in LSC AO-2017-003 against current rules.
+- **Maine.** Seek the text of #221 and authorized copies of the 54 follow-ups. Check the five vacaturs, damaged characters and later changes to the court rules.
 
 Continue seeking modern local advice even where a historical or federal opinion covers the fourth category. In particular, check local public employment law in Guam, current conflicts in New Hampshire, Pennsylvania and Puerto Rico, and the limits of reliance in Alaska, New Mexico and South Dakota.
 

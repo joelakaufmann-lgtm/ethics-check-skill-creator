@@ -155,7 +155,10 @@ const notes=Object.entries(pages).filter(([,n])=>n.note).map(([id,n])=>{
  const body=textFromHTML(n.html).replace(/\s+/g,' ');
  return {...n,id,body,titleKey:normal(n.title),index:normal([n.title,n.code,n.category,n.summary,body].join(' '))};
 }).sort((a,b)=>a.title.localeCompare(b.title));
-if(!notes.some(n=>n.category==='Stub'))Array.from(scope.options).find(o=>o.value==='Stub')?.remove();
+for(const option of Array.from(scope.options)){
+ const f=option.value;
+ if(f&&f!=='US'&&!notes.some(n=>n.category===f||n.opinions===f))option.remove();
+}
 let current='';
 function drawer(show){
  document.body.classList.toggle('browse',show);
@@ -206,9 +209,15 @@ function downloadButton(path,compact=false){
  return a;
 }
 function downloadControls(){
- const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md','provenance/index.md'].includes(current);
+ const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md','provenance/index.md','reconciliation/index.md'].includes(current);
  const directory=review||current==='jurisdictions/index.md',home=current==='index.md';
+ const lsc=['as','mp','wy'];
  const limits={
+   as:'LSC funding and service location only. Check HCR 104 and the incorporated edition.',
+   me:'228 of 229 texts. Opinion 221 and 54 follow-up documents missing. Five opinions vacated.',
+   mp:'LSC board appointments. Rules changed in 2025. Signed Rule 5(d) order unverified.',
+   vi:'Federal prosecutors and a 1977 delegate election only. Check current Hatch Act restrictions.',
+   wy:'LSC civil commitment contract and a brief judicial ethics excerpt. Check conflicts and funding.',
    ak:'Judicial advice on former public defenders and pro bono work only.',
    gu:'Federal post-employment advice on representing Guam only. No territorial advisory series.',
    ky:'Judicial candidates under former canons. JE-95 vacated. Current safekeeping text missing.',
@@ -246,6 +255,11 @@ function downloadControls(){
  };
  function addLimit(target,code){
    target.append(limits[code]+' ');
+   if(lsc.includes(code)){
+     const terms=document.createElement('a');
+     terms.href='https://creativecommons.org/licenses/by-sa/4.0/';terms.textContent='LSC text · CC BY-SA 4.0';
+     target.append(terms,'. ');
+   }
    if(code==='or'){
      const terms=document.createElement('a');
      terms.href='https://www.osbar.org/copyright.html';terms.textContent='OSB terms';
@@ -310,11 +324,11 @@ function downloadControls(){
      if(limits[pages[current].code])addLimit(note,pages[current].code);
      if(creator)note.append('Build and maintain jurisdiction skills. ');
      else if(pages[current].category==='Source guide')note.append('Research guide only. Check the original publications live. ');
-     else if(pages[current].code==='az')note.append('Historical index only. Consult the issuing body for opinion text. ');
      else note.append('Check the edition and omissions in the build notes. ');
    }
    const license=document.createElement('a');license.href=sourceRoot+(creator?'':'example-skills/')+'LICENSE.md';
-   license.textContent=creator?'MIT licence':'Non-commercial licence';
+   if(lsc.includes(pages[current].code))license.href=sourceRoot+'example-skills/ethics-check-'+pages[current].code+'/LICENSE.md';
+   license.textContent=creator?'MIT licence':'Non-commercial tool licence';
    note.append(document.createElement('br'),license);
    if(!creator){
      const terms=document.createElement('a');

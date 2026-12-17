@@ -3,7 +3,7 @@ type: Checklist
 title: Choose, use or refresh a skill
 description: Choose an analyst skill, international guide or creator workflow and test a gap.
 tags: [ethics, research, using-the-skills]
-generated: { by: Codex, at: 2026-12-17T06:01:23Z }
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: skill
     kind: authorised-local
@@ -11,7 +11,14 @@ sources:
     title: Ethics skill creator
     pinpoint: Identify the work and verify the result
     sha256: 77a45961f74e31da178b9cfffba57ce6f84a7cce44befcb02784d367556b9c17
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-me-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-me/BUILD-NOTES.md
+    title: Maine build notes
+    pinpoint: December 17 coverage reconciliation
+    sha256: 36b32ecc626ede92692582d9a267703a3bc73bbe6791d1843d02b9ba6ea83129
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Choose an analyst skill, international guide or creator workflow and test a gap.
@@ -28,7 +35,7 @@ Use the [creator](../../SKILL.md) to build or audit a skill. Use a jurisdictionâ
 
 | Task | Open first | Stop and check |
 |---|---|---|
-| Search an existing U.S. snapshot | The jurisdiction page, then its skill and build notes | A **Complete** label covers categories. [Maine](../jurisdictions/me.md) still has a missing opinion. A **Partial** skill may answer only part of a search, as [D.C.](../jurisdictions/dc.md) illustrates. |
+| Search an existing U.S. snapshot | The jurisdiction page, then its skill and build notes | A **Complete** label covers categories. [Maine](../jurisdictions/me.md) still has a missing opinion. Review the issuer and subject limits for [D.C.](../jurisdictions/dc.md) or any other Complete skill. |
 | Find the regulator and publications | The [forum guide](choosing-a-forum.md) and the relevant professional role | International **Source guides** contain research instructions. Obtain the controlling originals. A successful access check can describe a directory. |
 | Fill a gap | The [review queue](../review/index.md), build notes and [collection checklist](../../references/source-materials-checklist.md) | The [coverage report](../../docs/jurisdictions-needed.md) lists the next check for each U.S. entry. |
 | Install a skill | The [library instructions](../../example-skills/README.md) and the chosen folder | Use **Download .skill** in the interactive directory. Keep all references, build notes, licence and disclaimer together. |

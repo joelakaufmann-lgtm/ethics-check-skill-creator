@@ -1,47 +1,53 @@
 ---
 type: Checklist
 title: U.S. Virgin Islands
-description: Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings.
-tags: [ethics, us, partial, vi]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+description: Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
+tags: [ethics, us, complete, vi]
+generated: { by: Codex, at: 2026-12-17T15:02:24Z }
 sources:
   - id: example-skills-ethics-check-vi-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-vi/BUILD-NOTES.md
     title: U.S. Virgin Islands build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 6db9aa8a0be80762b2ec130d3e412d234ee8e7849d8669f1e365a68611bea2bf
+    sha256: 7f513d8113f8632c8d51bd7eab5b6ea5ba769a08730cedd8e56e52287ad69716
     last_checked: 2026-12-17
   - id: example-skills-ethics-check-vi-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-vi/SKILL.md
     title: U.S. Virgin Islands skill
     pinpoint: Local authority and research workflow
-    sha256: 4d536a85ec1cff9ff0a1d6548d2e822ba700530185ee82f1fa616b48dd5c52f9
+    sha256: 5924c7159f9faca4135729de45845a3ffd2fbf5f60daa2244ee72ca4567c99cb
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: U.S. Virgin Islands
 document_kind: research-guide
-trigger: Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings.
+trigger: Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
 origin: seeded
 code: vi
-coverage: Partial
-opinions: No texts
+coverage: Complete
+opinions: Texts
 ---
 
 # U.S. Virgin Islands
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-vi](../../example-skills/ethics-check-vi/SKILL.md) · [Build notes](../../example-skills/ethics-check-vi/BUILD-NOTES.md)
+**Complete** · [ethics-check-vi](../../example-skills/ethics-check-vi/SKILL.md) · [Build notes](../../example-skills/ethics-check-vi/BUILD-NOTES.md)
 
-Check territorial admission and Rules 207 and 212. The federal investigation memorandum addresses jurisdiction. Local lawyer advice remains unverified. [Library entry](../../example-skills/README.md)
+The 1977 federal opinion concerns public lawyers seeking election as convention delegates. Apply the territorial conduct and discipline rules separately. A territorial Bar series remains unverified. [Library entry](../../example-skills/README.md)
 
 > **Open question.** Rule 207.2 and the Supreme Court page identify the Board on Professional Responsibility. A general Judiciary page describes a Bar committee. Confirm the current body and filing route directly.
 
 ## What to verify
 
 Read Rule 203(a) for the February 1, 2014 transition and Rule 211.8.5 for forum and choice of law. For client funds, compare 211.1.15(e) on competing claims with the separate records and IOLTA provisions. Verify intervening promulgation orders. Check federal District Court rules separately. [Source checks](../../example-skills/ethics-check-vi/BUILD-NOTES.md)
+
+## Coverage reconciliation
+
+[U.S. DOJ, Office of Legal Counsel, 77-31, 1 Op. O.L.C. 123 (1977)](https://www.justice.gov/olc/opinion/applicability-hatch-act-service-united-states-attorney-and-assistants-delegates-virgin) — OLC answered the U.S. Attorney for the Virgin Islands about a nonpartisan delegate election, interference with official duties and leave. Footnote 1 contrasts a party-nominated contest. Check the post-1993 Hatch Act, DOJ policy and Rule 211 independently. The 1980 jurisdiction opinion is separate.
+
+The following checks record earlier searches. [Review all five updated skills](../reconciliation/index.md).
 
 ## December 16, 2026 source check
 
@@ -50,8 +56,6 @@ Read Rule 203(a) for the February 1, 2014 transition and Rule 211.8.5 for forum 
 ## Opinion source review
 
 [U.S. DOJ, Office of Legal Counsel, 4B Op. O.L.C. 795 (1980)](https://www.justice.gov/olc/opinion/federal-bureau-investigation-authority-investigate-killing-virgin-islands) — The 1980 federal opinion addresses the FBI’s authority to assist the U.S. Attorney in the Virgin Islands. Verify the current allocation of jurisdiction before testing prosecutorial duties under Rules 211.3.8 and 211.8.5. A reusable local lawyer ethics advisory remains unverified.
-
-The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
 
 ## Advisory opinion review
 
@@ -72,7 +76,7 @@ The other checks record earlier searches. See the [latest review](../provenance/
 | [Conduct](../../example-skills/ethics-check-vi/references/rpc.md) | 65 headings in Rule 211, including 211.1.15-1 through -6 |
 | [Admission and related materials](../../example-skills/ethics-check-vi/references/admission-discipline.md) | Rules 201–206 and 212 |
 | [Discipline](../../example-skills/ethics-check-vi/references/disciplinary-procedure.md) | 29 Rule 207 sections. Check the July 2014 transition and later amendments |
-| [Opinion leads](../../example-skills/ethics-check-vi/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-vi/references/opinions-full.md) | No verified advisory opinion series. A disciplinary decision is a separate source |
+| [Opinion leads](../../example-skills/ethics-check-vi/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-vi/references/opinions-full.md) | A federal ethics opinion on Virgin Islands prosecutors serving as constitutional convention delegates. No territorial Bar advisory series. |
 | [Federal investigative jurisdiction](../../example-skills/ethics-check-vi/references/federal-prosecutors.md) | The full federal memorandum on investigative jurisdiction and a guide to checking prosecutors’ duties. |
 | [2021 VI 24 · pre-admission work](../../example-skills/ethics-check-vi/references/multijurisdictional.md) | A source guide on pre-admission work under Rule 211.5.5 and the 2021 rulemaking petition. |
 | [Territorial Court Rule 303](../../example-skills/ethics-check-vi/references/territorial-rule.md) | Historical comparison only |

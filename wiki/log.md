@@ -15,7 +15,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Abu Dhabi Global Market (United Arab Emirates)](jurisdictions/are-adgm.md) — Separate litigation duties in the courts from licensing of the service provider.
 - [Dubai International Financial Centre (United Arab Emirates)](jurisdictions/are-difc.md) — Check practitioner registration and the court’s Order 2 of 2025.
 - [United Arab Emirates (onshore)](jurisdictions/are-onshore.md) — Identify the emirate and separate advocate and legal consultant licensing.
-- [American Samoa](jurisdictions/as.md) — Follow High Court Rule 104 to the separate model text and establish its edition.
+- [American Samoa](jurisdictions/as.md) — Separate HCR 104 and the incorporated ABA edition from LSC restrictions on funded work.
 - [Australian Capital Territory (Australia)](jurisdictions/aus-act.md) — Compare the commencement notice with the register for each professional branch.
 - [New South Wales (Australia)](jurisdictions/aus-nsw.md) — Trace local application of the Uniform Law and NSW disciplinary orders.
 - [Northern Territory (Australia)](jurisdictions/aus-nt.md) — Check the local Act and the profession’s rules against the original page images.
@@ -69,11 +69,11 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Luxembourg](jurisdictions/lux.md) — Identify the professional list and distinguish Luxembourg and Diekirch sources.
 - [Massachusetts](jurisdictions/ma.md) — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Maryland](jurisdictions/md.md) — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
-- [Maine](jurisdictions/me.md) — Reconcile the directory rating with the build’s warning about incomplete opinions.
+- [Maine](jurisdictions/me.md) — Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.
 - [Michigan](jurisdictions/mi.md) — Check the 396 indexed opinions against the wider directory and MCR 8.126.
 - [Minnesota](jurisdictions/mn.md) — Distinguish the 11 opinion texts from the 15 repeal entries.
 - [Missouri](jurisdictions/mo.md) — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
-- [Northern Mariana Islands](jurisdictions/mp.md) — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
+- [Northern Mariana Islands](jurisdictions/mp.md) — Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
 - [Montana](jurisdictions/mt.md) — Check the vintage of three county attorney advisories and the discipline rules.
 - [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
@@ -99,12 +99,12 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Utah](jurisdictions/ut.md) — Check Standing Order 15 and the first page of advisory opinion listings.
 - [Virginia](jurisdictions/va.md) — Trace LEO approvals, amendments and vacatur by order date.
 - [British Virgin Islands](jurisdictions/vgb.md) — Find the applicable part of Schedule 4 and verify the consolidated edition.
-- [U.S. Virgin Islands](jurisdictions/vi.md) — Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings.
+- [U.S. Virgin Islands](jurisdictions/vi.md) — Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
 - [Vermont](jurisdictions/vt.md) — Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
 - [Washington](jurisdictions/wa.md) — Inspect the 1,492 advisory opinion sections for missing text and status flags.
 - [Wisconsin](jurisdictions/wi.md) — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 - [West Virginia](jurisdictions/wv.md) — Search 488 OCR pages and verify vacaturs against the Board scans.
-- [Wyoming](jurisdictions/wy.md) — Compare Rule 10 in the older compilation with the January 2026 amendment.
+- [Wyoming](jurisdictions/wy.md) — Check the funding source, judicial role and two dated versions of the trust-account rule.
 - [Which international guide fits the work?](topics/choosing-a-forum.md) — Identify the forum, regulator and professional role across overlapping systems.
 - [Where to look for client funds and trust accounting](topics/client-funds.md) — Follow client money and trust account references across conduct and accounting files.
 - [Confidentiality, privilege and conflicts](topics/confidentiality-and-conflicts.md) — Separate representation, disclosure and evidence questions using local search terms.
@@ -114,7 +114,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Choose, use or refresh a skill](topics/using-the-skills.md) — Choose an analyst skill, international guide or creator workflow and test a gap.
 - [Which skill code should I use?](topics/skill-codes.md) — Distinguish similar place names and codes when choosing a jurisdiction folder.
 
-### Updated (64)
+### Updated (65)
 
 - [Abu Dhabi Global Market (United Arab Emirates)](jurisdictions/are-adgm.md) — Separate litigation duties in the courts from licensing of the service provider.
 - [Dubai International Financial Centre (United Arab Emirates)](jurisdictions/are-difc.md) — Check practitioner registration and the court’s Order 2 of 2025.
@@ -129,7 +129,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Germany](jurisdictions/deu.md) — Identify the chamber and professional status before applying local or cross-border materials.
 - [Kentucky](jurisdictions/ky.md) — Keep the July 2027 order separate from the missing current safekeeping rule.
 - [Cayman Islands](jurisdictions/cym.md) — Check commencement separately for each provision and for entity obligations.
-- [U.S. Virgin Islands](jurisdictions/vi.md) — Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings.
+- [U.S. Virgin Islands](jurisdictions/vi.md) — Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
 - [British Virgin Islands](jurisdictions/vgb.md) — Find the applicable part of Schedule 4 and verify the consolidated edition.
 - [Washington](jurisdictions/wa.md) — Inspect the 1,492 advisory opinion sections for missing text and status flags.
 - [Western Australia (Australia)](jurisdictions/aus-wa.md) — Follow the Legal Practice Board’s local application and amendment sources.
@@ -146,7 +146,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Alaska](jurisdictions/ak.md) — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
 - [Alabama](jurisdictions/al.md) — Distinguish two informal letters from the 141 formal listings.
 - [Arkansas](jurisdictions/ar.md) — Check three historical advisory opinion leads against later rule changes.
-- [American Samoa](jurisdictions/as.md) — Follow High Court Rule 104 to the separate model text and establish its edition.
+- [American Samoa](jurisdictions/as.md) — Separate HCR 104 and the incorporated ABA edition from LSC restrictions on funded work.
 - [Arizona](jurisdictions/az.md) — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
 - [Colorado](jurisdictions/co.md) — Read the 2023 volume together with the later rule change orders.
 - [Connecticut](jurisdictions/ct.md) — Separate the public ethics statute from professional duties in outside work.
@@ -161,7 +161,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Massachusetts](jurisdictions/ma.md) — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Michigan](jurisdictions/mi.md) — Check the 396 indexed opinions against the wider directory and MCR 8.126.
 - [Missouri](jurisdictions/mo.md) — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
-- [Northern Mariana Islands](jurisdictions/mp.md) — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
+- [Northern Mariana Islands](jurisdictions/mp.md) — Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
 - [Montana](jurisdictions/mt.md) — Check the vintage of three county attorney advisories and the discipline rules.
 - [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
@@ -177,6 +177,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Utah](jurisdictions/ut.md) — Check Standing Order 15 and the first page of advisory opinion listings.
 - [Virginia](jurisdictions/va.md) — Trace LEO approvals, amendments and vacatur by order date.
 - [Wisconsin](jurisdictions/wi.md) — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
-- [Wyoming](jurisdictions/wy.md) — Compare Rule 10 in the older compilation with the January 2026 amendment.
+- [Wyoming](jurisdictions/wy.md) — Check the funding source, judicial role and two dated versions of the trust-account rule.
 - [New Hampshire](jurisdictions/nh.md) — Verify unconfirmed discipline and admission copies against the court’s rules.
 - [New York](jurisdictions/ny.md) — Read historical NYCLA answers separately from modern rules and association guidance.
+- [Maine](jurisdictions/me.md) — Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.

@@ -66,6 +66,27 @@ def check_opinions(d, index, full):
     notes = Path(E, d, 'BUILD-NOTES.md')
     archived = (len(sys.argv) > 1 and notes.is_file()
                 and 'Status: Complete by category' not in notes.read_text(encoding='utf-8'))
+    # These four packages each include one role-specific advisory. Require
+    # its identifier and issuer in both files, plus the applicable reuse notice.
+    scoped = {
+        'as': ('2014-008', 'www.lsc.gov', '## CONCLUSION'),
+        'mp': ('2013-007', 'www.lsc.gov', '## 2013-007 ·'),
+        'vi': ('77-31', 'www.justice.gov', '### Printed page 124'),
+        'wy': ('2017-003', 'www.lsc.gov', '## AO-2017-003 ·'),
+    }
+    if code in scoped:
+        label, issuer, marker = scoped[code]
+        if archived and '## Coverage reconciliation' not in notes.read_text(encoding='utf-8'):
+            return
+        if marker not in full or any(label not in doc or issuer not in doc for doc in (index, full)):
+            fail(f'{d}: check the indexed {label} source and opinion text')
+        if issuer == 'www.lsc.gov':
+            for doc in (full, Path(E, d, 'LICENSE.md').read_text(encoding='utf-8')):
+                if ('creativecommons.org/licenses/by-sa/4.0/' not in doc
+                        or 'www.lsc.gov/terms-use' not in doc
+                        or not any(s in doc for s in ('CC BY-SA 4.0', 'Attribution-ShareAlike 4.0'))):
+                    fail(f'{d}: missing separate LSC reproduction terms')
+        return
     if code == 'az':
         rows = re.findall(r'^\| (\d{2}-\d{2}) \| \d{4} \|$', index, re.M)
         headers = re.findall(r'^## (.+)$', full, re.M)

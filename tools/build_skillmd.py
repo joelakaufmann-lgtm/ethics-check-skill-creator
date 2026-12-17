@@ -17,7 +17,12 @@ description: >
 # {STATE} Legal Ethics Analyst (ethics-check-{xx})
 
 '''
-TEMPLATE = HEADER + '''This skill produces {STATE}-specific legal-ethics analysis. Every answer must be grounded in **{STATE}** authority: {grounding}. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate {STATE} authority where {STATE} is silent or ambiguous, and any such reliance must be flagged explicitly.
+DEFAULT_AUTHORITY = ("ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate "
+                     "{STATE} authority where {STATE} is silent or ambiguous, and any such reliance must be flagged explicitly.")
+DEFAULT_ABA_RULE = '**Do not import ABA rules or comments as {STATE} law.** Flag every ABA reference as interpretive.'
+
+
+TEMPLATE = HEADER + '''This skill produces {STATE}-specific legal-ethics analysis. Every answer must be grounded in **{STATE}** authority: {grounding}. {authority_scope}
 
 {status}
 
@@ -84,7 +89,7 @@ Close every substantive answer with:
 
 1. **Never fabricate authority.** No invented case names, opinion numbers, rule text, holdings, or dates.
 2. **Quote operative text; don't paraphrase.** Identify paraphrases as such.
-3. **Do not import ABA rules or comments as {STATE} law.** Flag every ABA reference as interpretive.
+3. {aba_rule}
 4. **Say when something is not on file.** If a source is listed as not on file in a reference file's materials-status table, say so and retrieve it from the official source before answering from it.
 5. **Flag uncertainty.** Provide the most conservative defensible course and the strongest competing view.
 6. **Conservative defaults for high-stakes issues** (trust accounts, candor, confidentiality exceptions, conflicts).
@@ -138,10 +143,13 @@ def source_check(xx):
     if not notes.is_file():
         return ''
     text = notes.read_text(encoding='utf-8')
+    review = re.search(r'^## Coverage reconciliation\n\n\[([^\]\n]+)\]\(https://', text, re.M)
+    scope = (f'**Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for {review[1]}. '
+             'Check the scope, dates and remaining gaps before citing the material.\n\n' if review else '')
     match = re.search(r'^## December 16, 2026 source check\n\n\[([^\]\n]+)\]\(https://', text, re.M)
     if not match:
-        return ''
-    return (f'**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. '
+        return scope
+    return scope + (f'**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. '
             f'For questions involving {match[1]}, follow the December 16 source check and verify the '
             'original text and subsequent changes. State which materials you could not verify.\n\n'
             + opinion_review(text) + authority_review(text) + advisory_review(text) + provenance_review(text))
@@ -194,6 +202,8 @@ if __name__ == '__main__':
     for xx in sys.argv[2:]:
         d = load(xx)
         d.setdefault('related_files', 'Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.')
+        d.setdefault('authority_scope', DEFAULT_AUTHORITY.format(**d))
+        d.setdefault('aba_rule', DEFAULT_ABA_RULE.format(**d))
         raw = d['desc']
         assert len(raw) < 1024, (xx, 'description too long', len(raw))
         d['desc'] = wrap(raw)

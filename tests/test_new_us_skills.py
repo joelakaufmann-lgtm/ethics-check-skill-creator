@@ -15,6 +15,7 @@ PUBLIC_SERIES = {
     'md': ('public-advisories', ['80-3', '80-23', '81-20']),
     'ok': ('candidate', ['2007 OK JUD ETH 2', '2010 OK JUD ETH 1']),
     'sc': ('state-ethics', ['AO92-008', 'AO92-169', 'AO92-217', 'AO93-002', 'AO93-048']),
+    'vi': ('opinions-full', ['77-31']),
     'vt': ('public-advisories', ['JEC 32', 'JEC 30']),
 }
 
@@ -51,7 +52,10 @@ class NewUSSkills(unittest.TestCase):
                     self.assertTrue(reference(code, name).strip(), name)
                 # None of these editions includes the actual bar opinion series.
                 full = reference(code, 'opinions-full')
-                self.assertRegex(full, r'(?i)\bno (?:full |opinion )+texts?\b')
+                if code == 'vi':
+                    self.assertIn('No lawyer ethics advisory opinions from a territorial body', full)
+                else:
+                    self.assertRegex(full, r'(?i)\bno (?:full |opinion )+texts?\b')
                 self.assertNotRegex(full, r'(?im)^## (?:formal |advisory |ethics )?opinion [#\d]')
                 if code in PUBLIC_SERIES:
                     name, labels = PUBLIC_SERIES[code]

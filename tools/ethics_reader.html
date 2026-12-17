@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <title>Lawyer ethics wiki</title>
-<meta name="description" content="Search lawyer ethics skills by jurisdiction, professional role and research topic. Compare sources and check gaps in coverage.">
+<meta name="description" content="Search and download lawyer ethics skills by jurisdiction, professional role and research topic. Compare sources and check gaps in coverage.">
 <link rel="icon" href="data:,">
 <style>
 *{box-sizing:border-box}
@@ -63,6 +63,18 @@ th{font-size:12px;font-weight:650;letter-spacing:.4px;background:var(--nav);whit
 th,td{padding:13px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
 td:first-child{min-width:134px;font-weight:540}
 td:first-child a{font-weight:620}
+.downloads{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin:20px 0}
+.downloads small{font-size:13px;line-height:1.5;color:var(--quiet);flex:1 1 280px}
+.downloads small a{white-space:nowrap}
+.download{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;border-radius:6px;color:#fff;background:var(--link);font-size:14px;font-weight:600;line-height:1.5;text-decoration:none;white-space:nowrap}
+.download:hover{background:#0b4e49}
+.download svg{width:17px;height:17px}
+.download span{font-weight:400;font-size:12px}
+.download.compact{display:flex;width:max-content;margin-top:8px;padding:6px 9px;gap:5px;color:var(--link);background:var(--tint);font-size:12px}
+.download.compact:hover{color:#fff;background:var(--link)}
+.download.compact svg{width:14px;height:14px}
+.download.compact span{display:none}
+.downloads .report{font-size:14px;font-weight:600}
 #page>p:first-of-type{font-size:14px;color:var(--quiet)}
 #page.home>p:first-of-type{font:21px/1.5 var(--serif);max-width:39em;color:var(--ink)}
 #page.home>p:nth-of-type(2){font-size:14px}
@@ -95,7 +107,7 @@ footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:v
  td,th{min-width:145px;padding:10px}
  td{max-width:72vw}
 }
-@media print{aside,header,footer{display:none}main,.layout{display:block;padding:0}table{font-size:11px}.table{overflow:visible}h2{break-after:avoid}tr{break-inside:avoid}}
+@media print{aside,header,footer,.downloads,.download.compact{display:none}main,.layout{display:block;padding:0}table{font-size:11px}.table{overflow:visible}h2{break-after:avoid}tr{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -121,6 +133,7 @@ footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:v
 </div>
 <script>
 const sourceRoot=/*SOURCE_ROOT*/;
+const downloads=/*DOWNLOADS*/;
 const pages=/*WIKI_DATA*/;
 const byId=id=>document.getElementById(id);
 const [query,scope,results,toggle,reset,page]=['query','scope','results','toggle','reset','page'].map(byId);
@@ -166,6 +179,65 @@ function select(){
   if(a.hash==='#/'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
  });
 }
+const creatorPage='topics/using-the-skills.md';
+function downloadButton(path,compact=false){
+ const item=downloads[path], creator=path===creatorPage;
+ const a=document.createElement('a'),size=document.createElement('span');
+ a.className=compact?'download compact':'download';
+ a.href='skills/'+item.file;a.download=item.file;
+ a.setAttribute('aria-label','Download '+(creator?'skill creator':pages[path].title)+' .skill');
+ a.title=item.file;
+ a.innerHTML='<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>';
+ size.textContent=item.size>=1048576?(item.size/1048576).toFixed(1)+' MB':Math.ceil(item.size/1024)+' KB';
+ a.append(creator?'Download creator .skill':'Download .skill',size);
+ return a;
+}
+function downloadControls(){
+ const directory=current==='jurisdictions/index.md',home=current==='index.md';
+ const creator=current===creatorPage;
+ if(!downloads[current]&&!home&&!directory&&current!=='review/index.md')return;
+ const bar=document.createElement('div');bar.className='downloads';
+ const report=document.createElement('a');report.className='report';
+ report.href=sourceRoot+'docs/jurisdictions-needed.md';report.textContent='Jurisdictions still needed ↗';
+ if(home){
+   const browse=document.createElement('a');browse.href='#/jurisdictions/index.md';
+   browse.className='download';browse.textContent='Browse '+Object.keys(downloads).filter(p=>p.startsWith('jurisdictions/')).length+' skill downloads';
+   bar.append(browse,report);
+ }else if(current==='review/index.md'){
+   bar.append(report);
+ }else{
+   const note=document.createElement('small');
+   if(directory){
+     for(const link of page.querySelectorAll('tbody td:first-child a[href^="#/jurisdictions/"]')){
+       const path=link.hash.slice(2);
+       if(downloads[path])link.after(downloadButton(path,true));
+     }
+     const builder=document.createElement('a');builder.href='#/'+creatorPage;
+     builder.className='report';builder.textContent='Get the skill creator';
+     bar.append(builder,report);
+     note.append('Check publisher restrictions, especially for Arizona and New York. ');
+   }else{
+     bar.append(downloadButton(current));
+     if(creator)note.append('Build and maintain jurisdiction skills. ');
+     else if(pages[current].category==='Source guide')note.append('Research guide only. Check the original publications live. ');
+     else if(['az','ny'].includes(pages[current].code))note.append('The project flags unresolved reuse rights for bar materials in this package. ');
+     else note.append('Check the edition and omissions in the build notes. ');
+   }
+   const license=document.createElement('a');license.href=sourceRoot+(creator?'':'example-skills/')+'LICENSE.md';
+   license.textContent=creator?'MIT licence':'Non-commercial licence';
+   note.append(document.createElement('br'),license);
+   if(!creator){
+     const terms=document.createElement('a');
+     terms.href=sourceRoot+'example-skills/'+(pages[current].category==='Source guide'?'INTERNATIONAL-REVIEW.md':'TERMS-AUDIT.md');
+     terms.textContent='Reuse limits';
+     note.append(' · ',terms);
+   }
+   const sums=document.createElement('a');sums.href='skills/SHA256SUMS.txt';sums.textContent='SHA-256';
+   note.append(' · ',sums);bar.append(note);
+ }
+ const after=page.querySelector(pages[current].code?'p:nth-of-type(2)':'p');
+ (after||page.querySelector('h1')).after(bar);
+}
 function openPage(){
  const id=location.hash.slice(2);
  current=Object.hasOwn(pages,id)?id:'index.md';
@@ -175,10 +247,11 @@ function openPage(){
  byId('markdown').href=sourceRoot+'wiki/'+current;
  page.className=current==='index.md'?'home':'';
  page.innerHTML=n.html;
+ downloadControls();
  for(const t of page.querySelectorAll('table')){
   const box=document.createElement('div');box.className='table';box.tabIndex=0;t.before(box);box.append(t);
  }
- for(const a of page.querySelectorAll('a:not([href^="#/"])')){a.target='_blank';a.rel='noopener noreferrer';a.title='Open source in a new tab'}
+ for(const a of page.querySelectorAll('a:not([href^="#/"]):not([download])')){a.target='_blank';a.rel='noopener noreferrer';a.title='Open source in a new tab'}
  if(page.className==='home'){
   for(const li of page.querySelectorAll('ul:first-of-type>li')){
    const text=li.lastChild;if(text.nodeType===3)text.textContent=text.textContent.replace(/^\s*—\s*/,'');

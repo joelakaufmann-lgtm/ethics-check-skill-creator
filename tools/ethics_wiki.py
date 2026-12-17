@@ -1,7 +1,7 @@
 """Check the project wiki, refresh its offline reader, or build GitHub Pages.
 
 Run from the checkout with Python 3.10+ and PyYAML. Rendering also needs Pandoc.
-Only generated navigation and the disposable reader are written here. The notes,
+Build the reader and its downloadable .skill archives together. The notes,
 example skills and append-only LegalQuants history are inputs.
 """
 import argparse
@@ -12,11 +12,16 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
+import tempfile
 from urllib.parse import quote, urlsplit
 
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import package_skill
+
 WIKI = ROOT / 'wiki'
 LIB = ROOT / 'example-skills'
 OUTPUT = ROOT / 'outputs' / 'ethics-wiki.html'
@@ -266,7 +271,27 @@ def github_root(repository, revision):
     return f'https://github.com/{repository}/blob/{revision}/'
 
 
-def reader(notes, pages, source_root='../'):
+def package_downloads(notes, directory):
+    """Use the same validated packages as the standalone .skill command."""
+    roots = {'topics/using-the-skills.md': ROOT}
+    for note in listing(notes, 'jurisdictions'):
+        if note['coverage'] == 'Stub':
+            continue
+        folder = LIB / ('ethics-check-' + note['code'])
+        if folder.is_symlink() or folder.resolve().parent != LIB:
+            raise ValueError(f'Unexpected skill directory {folder}')
+        roots[note['path']] = folder
+    downloads = {}
+    for path, folder in roots.items():
+        archive = package_skill.package(folder, directory)
+        downloads[path] = dict(file=archive.name, size=archive.stat().st_size,
+                               sha256=sha256(archive.read_bytes()).hexdigest())
+    checksums = sorted(f"{item['sha256']}  {item['file']}\n" for item in downloads.values())
+    (directory / 'SHA256SUMS.txt').write_text(''.join(checksums), encoding='utf-8')
+    return downloads
+
+
+def reader(notes, pages, source_root, downloads):
     """Use a single offline Pandoc pass. The HTML contains notes, never reference texts."""
     def markup(path, body):
         def replace(m):
@@ -293,7 +318,33 @@ def reader(notes, pages, source_root='../'):
     template = Path(__file__).with_name('ethics_reader.html').read_text(encoding='utf-8')
     data = json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     return (template.replace('/*SOURCE_ROOT*/', json.dumps(source_root))
+            .replace('/*DOWNLOADS*/', json.dumps(downloads))
             .replace('/*WIKI_DATA*/', data))
+
+
+def build_reader(notes, pages, target, source_root='../'):
+    """Stage a complete set before updating generated files, never historic archives."""
+    directory = target.parent / 'skills'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if target.is_symlink() or directory.is_symlink():
+        raise ValueError('Unexpected symlink in reader output')
+    if source_root != '../' and set(target.parent.iterdir()) - {directory, target}:
+        raise ValueError('Unexpected files in the Pages output')
+    with tempfile.TemporaryDirectory(dir=target.parent) as tmp:
+        stage = Path(tmp)
+        downloads = package_downloads(notes, stage)
+        html = reader(notes, pages, source_root, downloads)
+        directory.mkdir(exist_ok=True)
+        files = list(stage.iterdir())
+        allowed = {p.name for p in files}
+        if any(p.name not in allowed or p.is_symlink() or not p.is_file()
+               for p in directory.iterdir()):
+            raise ValueError(f'Unexpected or stale downloads in {directory}. Use a clean build directory.')
+        for file in files:
+            file.replace(directory / file.name)
+        (stage / target.name).write_text(html, encoding='utf-8')
+        (stage / target.name).replace(target)
+    print(f'{len(downloads)} verified skill packages in {directory.name}/')
 
 
 def main():
@@ -308,23 +359,18 @@ def main():
     pages = {**indexes, **{key:n['body'] for key,n in notes.items()}}
     validate(notes, pages)
     if args.action == 'refresh':
-        html = None if args.markdown_only else reader(notes,pages)
+        if not args.markdown_only:
+            build_reader(notes, pages, OUTPUT)
+            print(f'Reader: {OUTPUT.relative_to(ROOT)}')
         for key, text in indexes.items():
             (WIKI / key).write_text(text,encoding='utf-8')
-        if html:
-            OUTPUT.parent.mkdir(exist_ok=True)
-            OUTPUT.write_text(html,encoding='utf-8')
-            print(f'Reader: {OUTPUT.relative_to(ROOT)}')
     for key,text in indexes.items():
         if not (WIKI/key).is_file() or (WIKI/key).read_text(encoding='utf-8') != text:
             raise ValueError(f'{key}: stale navigation, run refresh')
     if args.action == 'pages':
         base = github_root(os.getenv('GITHUB_REPOSITORY', ''), os.getenv('GITHUB_SHA', ''))
         target = OUTPUT.parent / 'pages' / 'index.html'
-        target.parent.mkdir(parents=True, exist_ok=True)
-        if target.is_symlink() or any(p != target for p in target.parent.iterdir()):
-            raise ValueError('Expected only the reader in outputs/pages')
-        target.write_text(reader(notes, pages, base), encoding='utf-8')
+        build_reader(notes, pages, target, base)
         print(f'GitHub Pages: {target.relative_to(ROOT)}')
     print(f"{len(notes)} notes, {len(pages)} pages, {sum(len(LINK.findall(t)) for t in pages.values())} links checked")
 

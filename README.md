@@ -6,13 +6,15 @@ Build, review and package lawyer ethics skills grounded in the applicable legal 
 
 ## Start Here
 
-**[Browse the interactive ethics wiki](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/)** · [Search by jurisdiction](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Open questions](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/review/index.md)
+**[Browse the interactive ethics wiki](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/)** · [Download by jurisdiction](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Jurisdictions still needed](docs/jurisdictions-needed.md) · [Open questions](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/review/index.md)
+
+Choose **Download .skill** in the directory or on a jurisdiction page. Each package includes its build notes, licence and disclaimer. Check the [reuse review](example-skills/TERMS-AUDIT.md), especially for Arizona and New York. Stubs have no download. The [creator .skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/ethics-check-skill-creator.skill) is available separately. [SHA-256 checksums](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/SHA256SUMS.txt) cover all downloads in the current deployment.
 
 Open the [lawyer ethics wiki](wiki/index.md) to [find a jurisdiction](wiki/jurisdictions/index.md), [compare research questions](wiki/topics/index.md) or [review gaps and conflicting records](wiki/review/index.md). Each entry links to the original project files. Open the repository root as an Obsidian vault to keep those links within the vault.
 
-For a searchable offline reader, run `python3 tools/ethics_wiki.py refresh` from this checkout with PyYAML and Pandoc installed. Open `outputs/ethics-wiki.html` in your browser. Run `python3 tools/ethics_wiki.py check` to validate the Markdown navigation, source hashes and coverage without Pandoc. See [wiki maintenance](wiki/AGENTS.md) for the update workflow.
+For a searchable offline reader, run `python3 tools/ethics_wiki.py refresh` from the `ethics-check-skill-creator` checkout with PyYAML and Pandoc installed. Open `outputs/ethics-wiki.html` in your browser. Keep the generated `outputs/skills/` folder beside it for downloads. Run `python3 tools/ethics_wiki.py check` to validate the Markdown navigation, source hashes and coverage without Pandoc. See [wiki maintenance](wiki/AGENTS.md) for the update workflow.
 
-The [Pages workflow](.github/workflows/ethics-wiki.yml) builds the reader on pushes to `main`. Only `outputs/pages/index.html` goes to Pages. Source links open the matching revision on GitHub. Keep private downloads and working files outside the public checkout.
+The [Pages workflow](.github/workflows/ethics-wiki.yml) builds the reader on pushes to `main`. It publishes `outputs/pages/index.html` and the validated packages and checksum list in `outputs/pages/skills/`. Source links open the matching revision on GitHub. Keep private downloads and working files outside the public checkout.
 
 Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 91 installable skills and 5 U.S. stubs.
 

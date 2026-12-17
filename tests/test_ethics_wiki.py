@@ -1,11 +1,14 @@
 """Offline wiki checks. Rendering tests run when Pandoc is available."""
 from copy import deepcopy
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
 import shutil
 import sys
+import tempfile
 import unittest
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -53,13 +56,48 @@ class EthicsWiki(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'missing direct link to nrpc.md'):
             wiki.validate(notes, {**self.pages, page['path']: page['body']})
 
+    def test_downloads_match_installable_skills(self):
+        expected = {'topics/using-the-skills.md': ROOT}
+        for entry in wiki.LIB.glob('ethics-check-*/SKILL.md'):
+            code = entry.parent.name.removeprefix('ethics-check-')
+            expected[f'jurisdictions/{code}.md'] = entry.parent
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            downloads = wiki.package_downloads(self.notes, folder)
+            self.assertEqual(downloads.keys(), expected.keys())
+            sums = []
+            for path, source in expected.items():
+                with self.subTest(path=path):
+                    item = downloads[path]
+                    self.assertEqual(item['file'], source.name + '.skill')
+                    file = folder / item['file']
+                    self.assertEqual(item['size'], file.stat().st_size)
+                    self.assertEqual(item['sha256'], sha256(file.read_bytes()).hexdigest())
+                    sums.append(f"{item['sha256']}  {file.name}")
+                    with ZipFile(file) as archive:
+                        names = archive.namelist()
+                        required = ['SKILL.md', 'LICENSE.md', 'DISCLAIMER.md']
+                        if source != ROOT:
+                            required.append('BUILD-NOTES.md')
+                        for name in required:
+                            self.assertIn(f'{source.name}/{name}', names)
+                        for name in names:
+                            self.assertEqual(Path(name).parts[0], source.name)
+                            self.assertNotIn('..', Path(name).parts)
+                            self.assertEqual(archive.read(name), (source.parent / name).read_bytes())
+            self.assertEqual((folder / 'SHA256SUMS.txt').read_text().splitlines(), sorted(sums))
+            self.assertEqual(len(list(folder.iterdir())), len(expected) + 1)
+
     @unittest.skipUnless(shutil.which('pandoc'), 'reader requires Pandoc')
     def test_pages_and_offline_links(self):
         base = wiki.github_root('owner/example', 'a' * 40)
+        downloads = {'jurisdictions/nv.md': {'file': 'ethics-check-nv.skill', 'size': 10}}
         for root in ('../', base):
             with self.subTest(root=root):
-                html = wiki.reader(self.notes, self.pages, root)
+                html = wiki.reader(self.notes, self.pages, root, downloads)
                 self.assertIn('const sourceRoot=' + json.dumps(root), html)
+                metadata, _ = json.JSONDecoder().raw_decode(html.split('const downloads=', 1)[1])
+                self.assertEqual(metadata, downloads)
                 payload, _ = json.JSONDecoder().raw_decode(html.split('const pages=', 1)[1])
                 self.assertEqual(payload.keys(), self.pages.keys())
                 self.assertIn('#/jurisdictions/nv.md', payload['index.md']['html'])

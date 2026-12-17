@@ -1,6 +1,6 @@
 # ethics-check-gu — Build Notes
 
-Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_gu.py`, `tools/jurisdictions/gu.py`). **Status: Partial.** Conduct rules, disciplinary rules and admission rules are on file. The 2011 CLE rule attachment is included as a historical search copy. No ethics opinions.
+Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_gu.py`, `tools/jurisdictions/gu.py`). **Status: Complete by category, December 17, 2026.** Conduct rules, disciplinary rules and admission rules are on file. The 2011 CLE rule attachment is included as a historical search copy. One federal opinion on representation of Guam. No local advisory texts.
 
 ## Sources
 
@@ -25,11 +25,11 @@ Read: the robots file of guamcourts.gov (disallows administrative and system pat
 
 ## Known gaps and cautions
 
-1. **No ethics opinions.** None found on the court's site; disciplinary Rule 5(c) is headed "Advisory Opinions Prohibited". Whether the Guam Bar Association publishes opinions is not confirmed.
+1. **No territorial lawyer advisory opinions verified.** None found on the court's site; disciplinary Rule 5(c) is headed "Advisory Opinions Prohibited". Whether the Guam Bar Association publishes opinions is not confirmed.
 2. **Continuing education.** The September 26, 2011 order applies to the 2011 reporting year. Section 9 describes the original rule. Later amendments and current forms remain unverified. The cover page and the form mentioned in Section 4(b) are outside the transcription.
 3. The four promulgation orders listed on the court's current promulgation-orders page (25-001-01, 26-001-01, 06-007-18, 26-002-01) do not concern the Rules of Professional Conduct. Orders from 2024 and the court's older list were not reviewed.
 4. The rules document's contents list omits Rule 1.0 and Rule 1.18; both are in the text. Small typographical slips in the source are kept.
-5. Not on file: Guam statutes on attorneys, Supreme Court of Guam decisions, the ABA comments (not part of the court's publication).
+5. Not on file: most statutes and judicial decisions beyond the selected extracts, the ABA comments (not part of the court's publication).
 
 ## Verification
 
@@ -66,3 +66,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Advisory opinion review
 
 [Guam Compiler of Laws, 4 GCA chapter 15](https://col.guamcourts.gov/sites/default/files/04gc015_Q.pdf) — Before taking paid representation, check the employee’s authority, agency, duties and separation date. Section 15401(a)(2) addresses requester reliance. The Commission’s 2026-001 concerns a school fundraiser and supplies no lawyer opinion.
+
+## December 17 · practice supplement
+
+[Federal advice](references/opinions-full.md) · [Justice Department scan](https://www.justice.gov/sites/default/files/olc/opinions/1996/09/31/op-olc-v020-p0326_0.pdf) · federal government work, 17 U.S.C. § 105. The question is specific to Guam’s status as a client under federal post-employment law. Only that federal advisory fills the opinion category. No territorial committee advice was established. Verify OCR and current law. The [court extract](references/executive.md) covers [2024 Guam 18, ¶¶ 84–85](https://guamcourts.gov/legacydata/files/Supreme-Court-Opinions/images/2024Guam18.pdf) only. It is a declaratory judgment opinion. Court text only, excluding site material. Chrome captures and extraction boundaries are recorded in `tools/build_practice12.py`.
+
+## Opinion source review
+
+[U.S. Office of Legal Counsel, 20 Op. O.L.C. 326 (1996)](https://www.justice.gov/sites/default/files/olc/opinions/1996/09/31/op-olc-v020-p0326_0.pdf) — A former Navy lawyer proposed representing Guam in the same maritime litigation. Check participation and Guam’s status under 18 U.S.C. § 207. This federal opinion does not interpret Guam’s conduct rules. Read 2024 Guam 18 separately for conflicts within the territorial government.

@@ -1,10 +1,10 @@
 # ethics-check-pa — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pa.py`, `tools/jurisdictions/pa.py`). **Status: Partial.** Conduct, discipline, admission and CLE rules are on file in full. Two bar opinions and four Philadelphia municipal opinions indexed, no opinion texts.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pa.py`, `tools/jurisdictions/pa.py`). **Status: Complete by category.** Conduct, discipline, admission and CLE rules are on file in full. One historical public advisory is on file. Two bar opinions and four Philadelphia municipal opinions are indexed only.
 
 ## Sources
 
-All from the Pennsylvania Code site, https://www.pacodeandbulletin.gov/, Title 204, one page per chapter, retrieved 2026-12-09. The site states it reflects changes effective through 56 Pa.B. 6640 (October 3, 2026).
+Rule chapters from the Pennsylvania Code site, https://www.pacodeandbulletin.gov/, Title 204, one page per chapter, retrieved 2026-12-09. The site states it reflects changes effective through 56 Pa.B. 6640 (October 3, 2026).
 
 | Reference file | Chapter | Sections |
 |---|---|---|
@@ -20,7 +20,7 @@ The site's footer states: "No part of the information on this site may be reprod
 
 ## Known gaps and cautions
 
-1. **No ethics opinion texts.** The December 16 review identified the PBA committee and its Philadelphia co-issuer on the AI opinion. Both indexed opinions require separate reuse clearance.
+1. **No bar or municipal opinion texts.** The December 16 review identified the PBA committee and its Philadelphia co-issuer on the AI opinion. Both indexed opinions require separate reuse clearance.
 2. Not on file: Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, case law.
 3. Paragraph indentation from the Code is not preserved; rely on the subdivision letters and numbers.
 4. Chapter 83 retains two Rule 403 headings. The 1980 reservation is historical. Use the second heading for emeritus status. It traces adoption in 2018 and amendments in [2019](https://www.pacourts.us/assets/opinions/Supreme/out/Order%20Entered%20%2010396192456147730.pdf?cb=1) and [2023, No. 235](https://www.pacourts.us/assets/opinions/Supreme/out/Order%20-%20105608782232172186.pdf?cb=1). Compare the [Board’s Rule 102 definition](https://www.padisciplinaryboard.org/for-attorneys/rules/rule/5/) and check for later changes.
@@ -51,3 +51,13 @@ The [four municipal links](references/opinions-index.md) distinguish private wor
 ## Advisory opinion review
 
 [Philadelphia Board of Ethics General Counsel 2024-502](https://www.phila.gov/ethicsboard/Advisory%20Opinions/gc.op.2024-502.pdf) — Identify how a lawyer in City service received a referral and whether a City transaction or nonpublic information was involved. Four municipal links are separate from the two bar opinions. The City restricts republication. Use the later Rule 403 heading for emeritus status.
+
+## Historical public advisory · December 17, 2026
+
+[Attorneys at Law](references/opinions-full.md) is a complete historical letter on the ethics of a state lawyer defending a prosecution. It supplies no contemporary bar guidance. Compare [the official volume](https://www.attorneygeneral.gov/wp-content/uploads/1917_1918_AG_Brown_opinions.pdf#page=355), PDF pages 355–356, printed pp. 369–370. Checked against both page images and the title page. SHA-256 `6bdecd3ea9240872aa00e98f84b9a529a49045e37e0c5e8cb9d4dc1b9ed3e5a6`.
+
+The 1921 Pennsylvania publication is [in the U.S. public domain by expiration](https://copyright.cornell.edu/publicdomain). The [Office’s policy](https://www.attorneygeneral.gov/accessibility-and-privacy-policy/) protects copyrighted material. Only the original letter is transcribed. No website content, scan or logos accompany it. No endorsement is implied.
+
+## Opinion source review
+
+[Pennsylvania Attorney General · Attorneys at Law (1917)](https://www.attorneygeneral.gov/wp-content/uploads/1917_1918_AG_Brown_opinions.pdf#page=355) — Historical advice only. Check current Rules 1.7 and 1.11, agency restrictions and the government client’s role before considering private defense. Bar and Philadelphia opinions remain external.

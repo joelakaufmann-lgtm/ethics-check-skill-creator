@@ -144,7 +144,15 @@ def source_check(xx):
     return (f'**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. '
             f'For questions involving {match[1]}, follow the December 16 source check and verify the '
             'original text and subsequent changes. State which materials you could not verify.\n\n'
-            + opinion_review(text) + authority_review(text) + advisory_review(text))
+            + opinion_review(text) + authority_review(text) + advisory_review(text) + provenance_review(text))
+
+
+def provenance_review(text):
+    review = re.search(r'^## Opinion source review\n\n\[([^\]\n]+)\]\(https://', text, re.M)
+    if not review:
+        return ''
+    return (f'**Opinion sources.** See the [opinion source review](BUILD-NOTES.md) for {review[1]}. '
+            'Check the date, the role addressed and any later disposition before applying the source.\n\n')
 
 
 def advisory_review(text):

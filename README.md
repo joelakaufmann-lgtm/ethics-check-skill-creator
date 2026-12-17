@@ -42,12 +42,24 @@ The U.S. library covers 50 states, D.C. and five territories.
 
 | Status | Count | Jurisdictions |
 |---|---|---|
-| Complete | 44 | Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Jersey, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin |
-| Partial | 12 | Alaska, American Samoa, Guam, Kentucky, New Hampshire, New Mexico, Northern Mariana Islands, Pennsylvania, Puerto Rico, South Dakota, U.S. Virgin Islands, Wyoming |
+| Complete | 52 | Alabama, Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Guam, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Puerto Rico, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin |
+| Partial | 4 | American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Wyoming |
 
-**[Review all 26 updates and download individual skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)** · [Advisory opinions and limits](wiki/advisories/index.md) · [Next steps for the 12 remaining jurisdictions](docs/jurisdictions-needed.md)
+**[Review the latest 12 updates and download each skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)** · [Opinion source review](wiki/provenance/index.md) · [Four remaining gaps](docs/jurisdictions-needed.md)
 
-Fourteen more skills cover all four categories. Illinois includes one Cook County ruling on volunteer legal services. Missouri adds eight formal opinions and 48 unconfirmed court rule records. For Arizona, Arkansas, Illinois, Kansas, Maryland, Mississippi, North Dakota and Wisconsin, check the historical or public role involved. Colorado, Delaware, Oklahoma, Utah and Vermont include judicial ethics advice relevant to lawyers working in or entering judicial office. Verify separate lawyer duties and current court rules before applying any of these materials.
+Eight more entries now contain conduct, admission, discipline and advisory material. The Complete rating measures category coverage. It does not guarantee current law, a comprehensive collection or a local Bar opinion.
+
+| Jurisdictions | New advice and its limits |
+|---|---|
+| Alaska and New Mexico | Judicial ethics opinions on prior public defense, pro bono activity and private practice while judging. Check independent lawyer obligations. |
+| Guam | A federal Office of Legal Counsel opinion on a former Navy lawyer representing Guam under 18 U.S.C. § 207(a)(1). Territorial advice remains outstanding. |
+| Kentucky | Judicial candidate opinions reproduced by the Supreme Court. It adopted JE-98 and vacated JE-95. Verify current safekeeping rules separately. |
+| New Hampshire, Pennsylvania and Puerto Rico | Historical public-lawyer opinions from 1913, 1917 and 1901 respectively. Verify current law independently. |
+| South Dakota | Attorney General Official Opinion 24-01 on outside practice by full-time state’s attorneys. Read the different statutory references on page 1. |
+
+**[Review all 26 updates and download individual skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)** · [Advisory opinions and limits](wiki/advisories/index.md) · [Continuing source checks](docs/jurisdictions-needed.md)
+
+The previous review brought fourteen more skills to Complete. Illinois includes one Cook County ruling on volunteer legal services. Missouri adds eight formal opinions and 48 unconfirmed court rule records. For Arizona, Arkansas, Illinois, Kansas, Maryland, Mississippi, North Dakota and Wisconsin, check the historical or public role involved. Colorado, Delaware, Oklahoma, Utah and Vermont include judicial ethics advice relevant to lawyers working in or entering judicial office. Verify separate lawyer duties and current court rules before applying any of these materials.
 
 **[Review the 33 skills and download them individually](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)** · [Sources and limits](wiki/authority/index.md)
 
@@ -75,7 +87,7 @@ The preceding review added these five collections.
 | [North Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/nc.md) | 48 adopted formal opinions, 54 disciplinary rules and 29 admission and related rules. Retain attribution. |
 | [Oregon](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/or.md) | 194 formal opinions. Use only for informational, noncommercial purposes and preserve the entire State Bar notice with each copy or excerpt. |
 
-The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete. The [directory](example-skills/README.md) counts Maine as Complete. Following its more cautious build notes gives 43 Complete and 13 Partial.
+The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete. The [directory](example-skills/README.md) counts Maine as Complete. Following its more cautious build notes gives 51 Complete and 5 Partial.
 
 All U.S. downloads are dated snapshots. Check the [directory](example-skills/README.md) and each skill’s build notes before relying on the local text.
 
@@ -234,6 +246,6 @@ If you are not sure whether a particular set of source materials, a particular t
 
 ## Version
 
-**December 17, 2026** — Reviewed all 26 remaining Partial skills. Fourteen moved to Complete by category. The directory lists 44 Complete and 12 Partial.
+**December 17, 2026** — Reviewed 26 Partial skills, then the remaining 12. Fourteen moved to Complete by category in the first pass and eight in the second. The directory lists 52 Complete and 4 Partial.
 
 **December 16, 2026** — Reviewed the 33 U.S. skills still rated Partial after the previous review of 38. Seven more now cover all four categories. The 40 international guides remain available separately.

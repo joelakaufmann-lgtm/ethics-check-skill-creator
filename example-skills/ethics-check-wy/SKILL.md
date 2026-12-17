@@ -27,6 +27,8 @@ description: >
 
 **Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Wyoming Judicial Ethics Advisory Committee 2016-03. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
+**Opinion sources.** See the [opinion source review](BUILD-NOTES.md) for Wyoming Attorney General, AGO 1983-008. Check the date, the role addressed and any later disposition before applying the source.
+
 This skill produces Wyoming-specific legal-ethics analysis. Every answer must be grounded in **Wyoming** authority: the Wyoming Rules of Professional Conduct for Attorneys at Law, the Wyoming Rules of Disciplinary Procedure, the Rules and Procedures Governing Admission to the Practice of Law, the Rules Governing the Wyoming State Bar and the Authorized Practice of Law, and the Rules Governing Contingent Fees for Members of the Wyoming State Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Wyoming authority where Wyoming is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file, from the Wyoming Judicial Branch court-rules pages (retrieved 2026-12-09): the Rules of Professional Conduct for Attorneys at Law with comments and history notes (PDF named "Eff. 9-21-26"); the Wyoming Rules of Disciplinary Procedure; the admission rules (PDF named "eff 8.12.26"); the Rules Governing the Wyoming State Bar and the Authorized Practice of Law (PDF named "Nov-2021", supplemented by the Rule 10 order effective 1/26/2026, retrieved 12/16/2026); and the contingent fee rules (from a 2016 printer's proof). The case annotations and editor's notes printed in those PDFs are left out. **Not on file:** any ethics opinion, continuing legal education rules, unauthorized practice procedure rules, fee arbitration rules, client protection fund rules, Wyoming statutes, and case law.
@@ -49,6 +51,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [County client guide](references/county-client.md) | Page references for ten bodies in AGO 1983-008. | Check statutory duties and possible adversity before identifying the client. |
 | `rpc.md` | Rules of Professional Conduct for Attorneys at Law: Preamble, Scope, Rules 1.0 to 8.5 and Appendix I, with comments and history notes. Two versions each of Rule 1.15 and Rule 6.1. | Always when a rule is implicated. |
 | `admission-discipline.md` | Part 1 admission rules; Part 2 State Bar and authorized-practice rules (including Rule 8, pro hac vice admission); Part 3 contingent fee rules and Part 4 State Bar Rule 10 amendment. Read the cautions in its header. | Admission, pro hac vice, authorization to practice, contingent fee agreements. |
 | `disciplinary-procedure.md` | Wyoming Rules of Disciplinary Procedure, Rules 1 to 27 (two versions of ten rules). | Complaints, Bar Counsel, the BPR, the ROC, discipline, reciprocal discipline, reinstatement. |

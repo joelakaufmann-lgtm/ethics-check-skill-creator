@@ -1,6 +1,6 @@
 # ethics-check-nh — Build Notes
 
-Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_nh.py`, `tools/jurisdictions/nh.py`). **Status: Partial.** On file: the text of the Rules of Professional Conduct with the court's own comments, and Supreme Court Rules 50 and 50-A. Not on file: bar-authored and ABA comments, and all ethics opinions. Eight discipline and admission provisions are available as unconfirmed Descrybe copies.
+Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_nh.py`, `tools/jurisdictions/nh.py`). **Status: Complete by category.** On file: the text of the Rules of Professional Conduct with the court's own comments, and Supreme Court Rules 50 and 50-A. The 1913 judicial ethics letter and 1985 court order are historical. Bar-authored and ABA comments and all bar ethics opinions remain external. Eight discipline and admission provisions are available as unconfirmed Descrybe copies.
 
 ## Sources
 
@@ -9,7 +9,9 @@ Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_nh.py`, `tools/
 | `references/rpc.md` | New Hampshire Judicial Branch, "New Hampshire Rules of Professional Conduct", https://www.courts.nh.gov/new-hampshire-rules-professional-conduct | Statement of Purpose and 62 rules (Rule 1.0 to Rule 8.5), rule text and court comments; 102,460 characters copied. No edition date is printed on the page |
 | `references/admission-discipline.md` | "Rules of The Supreme Court of the State of New Hampshire", https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire | Rule 50, Rule 50-A and the repealed appendix heading; 19,778 characters copied. No edition date is printed. Also a list of related rules |
 | `references/disciplinary-procedure.md` | source guide | Unconfirmed Rules 37 and 37A in the supplement |
-| `references/opinions-index.md`, `opinions-full.md` | pointer files | no opinions |
+| `references/opinions-index.md` | Bar guide | external opinions |
+| `references/opinions-full.md` | 1914 Attorney General report | Letter to Justice Gage |
+| `references/court-review.md` | Descrybe c8089775 | 1985 judicial rulemaking |
 
 ## Method (browser, 2026-12-10)
 
@@ -74,3 +76,15 @@ The [Bar post sitemap](https://www.nhbar.org/post-sitemap.xml), listed in the [a
 ## Advisory opinion review
 
 [NHBA Opinion 2022-23/02](https://www.nhbar.org/2022-23-02-public-prosecutors-and-referral-fees/) — For a prosecutor offered referral fees, verify the role, source of the referral and applicable fee and conflict rules. The 162 candidate links come from the public sitemap. Three number strings have multiple paths. Read each original before citing. No Bar text is included.
+
+## Historical role limits · December 17, 2026
+
+[The complete Gage letter](references/opinions-full.md) conveys the Attorney General’s views through his secretary on judicial impartiality and the line between judicial acts and prosecution. It disclaims control over procedure and discourages wider publication at that time. The State subsequently printed it in [the 1914 volume](https://archive.org/details/annualreports19142newh), pp. 259–261. Verified by reading the title page and PDF pages 341–343. Only the historical letter is transcribed, [public domain in the U.S. by expiration](https://copyright.cornell.edu/publicdomain). PDF SHA-256 `cce6dda560927cfb3842a9121fd0eed7d105fa816a64dabe1eef58a2eb6c9ae3`.
+
+[The 1985 court order](references/court-review.md) concerns town counsel. The court’s work is reproduced under the [government edicts doctrine](https://www.supremecourt.gov/opinions/19pdf/18-1150_7m58.pdf). Descrybe research PDF `c8089775`, SHA-256 `5c179b9be6a634730ea2cc0fe002f164688d8f7760388d51818dabbf05b017fd`. Extracted with `pdftotext -layout` from the heading through the final order. Omitted generated labels, pagination and footers. Cross-checked against [the reported text](https://law.justia.com/cases/new-hampshire/supreme-court/1985/126-nh-293.html). The [Bar’s index](https://www.nhbar.org/ethics-opinions-1983-84-thru-1980/) lists 1983-84/5. The PDF says 1983-4/5. Read Part II for town counsel. Bar material remains external.
+
+When rebuilding, preserve the manually checked advisory in place of the original builder’s placeholder and retain the court order separately. Category coverage is narrow. Confirm current judicial rules, discipline and admission procedures independently.
+
+## Opinion source review
+
+[New Hampshire Attorney General · Letter to Justice Gage (1913)](https://archive.org/download/annualreports19142newh/annualreports19142newh.pdf#page=341) — Historical judicial advice only. Check current judicial rules, Rule 1.12A and any prosecutorial role independently. NHBA Formal Opinion 1983-4/5 remains external. Confirm the eight discipline and admission extracts with the court.

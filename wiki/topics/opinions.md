@@ -3,7 +3,7 @@ type: Checklist
 title: Finding an ethics opinion you can verify
 description: Check the issuer, identifier, source text and status before using an opinion.
 tags: [ethics, research, opinions]
-generated: { by: Codex, at: 2026-12-17T08:13:37Z }
+generated: { by: Codex, at: 2026-12-17T14:40:02Z }
 sources:
   - id: example-skills-ethics-check-ne-references-opinions-index
     kind: authorised-local
@@ -222,6 +222,62 @@ sources:
     pinpoint: Cook County volunteer services under the local ordinance
     sha256: 4b86e9a519fe2901c5c1c0702257d71c12ce64f71f0ac1accc91f7f1e1da49a2
     last_checked: 2026-12-17
+  - id: example-skills-ethics-check-ak-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ak/BUILD-NOTES.md
+    title: Alaska build notes
+    pinpoint: Opinion sources and limits
+    sha256: e9a127ee48c37dba38a60229b6409aa6a0d0a7d62619c35240c3909473dc23ae
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-gu-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-gu/BUILD-NOTES.md
+    title: Guam build notes
+    pinpoint: Opinion sources and limits
+    sha256: 310410cbb6c81f0704921dd20a8397dedc5de98871bc3c4988d504156107703f
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-ky-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ky/BUILD-NOTES.md
+    title: Kentucky build notes
+    pinpoint: Opinion sources and limits
+    sha256: e920816deca008429310a0fcf2f31ba48c2f8d4215ce37006efd8e33810e2fb5
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-nh-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-nh/BUILD-NOTES.md
+    title: New Hampshire build notes
+    pinpoint: Opinion sources and limits
+    sha256: 1871b14c2072f048db8843e9391860bb5127feab169dab49fad94f8433aae3b6
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-nm-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-nm/BUILD-NOTES.md
+    title: New Mexico build notes
+    pinpoint: Opinion sources and limits
+    sha256: 8ddf3ddfbb33fd9821c32ac5a216c6d751f3b661df4026fe9661dba26045e592
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-pa-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-pa/BUILD-NOTES.md
+    title: Pennsylvania build notes
+    pinpoint: Opinion sources and limits
+    sha256: 860b505f4da2acca56b7cdf7c894ecf319db571821b17d26d46ba7d1ae9d5fe6
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-pr-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-pr/BUILD-NOTES.md
+    title: Puerto Rico build notes
+    pinpoint: Opinion sources and limits
+    sha256: 3bc4a829e7bf7ea7fd29eff25598d116a8a17233758dba7637314a7d7781777e
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-sd-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-sd/BUILD-NOTES.md
+    title: South Dakota build notes
+    pinpoint: Opinion sources and limits
+    sha256: ccf651af25bef94b8210c2ced622bdbf6b1b496aa158d1d9cc3a2b4b0736a0d1
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Check the issuer, identifier, source text and status before using an opinion.
@@ -233,6 +289,14 @@ origin: seeded
 [Wiki index](../index.md) · [Rule editions](editions.md) · [Client funds](client-funds.md)
 
 An opinion search can return the wrong issuer, a misleading summary or a status entry with no text. Track the **issuer, number, document, revision and status date** separately. These examples come from the local library.
+
+## Does the opinion answer this question?
+
+Use the [opinion source review](../provenance/index.md) to compare the client, issuer and date with the facts at hand.
+
+- **Client and forum.** The [Guam](../jurisdictions/gu.md) opinion asks whether a former federal lawyer can represent the territory in the same proceeding. Start a separate local analysis for conflicts involving Guam agencies.
+- **Judicial roles.** Check the former public defender’s own work in [Alaska](../jurisdictions/ak.md), the court and practice in [New Mexico](../jurisdictions/nm.md), and subsequent court action on election advice in [Kentucky](../jurisdictions/ky.md). JE-95 was vacated.
+- **Government service.** Read the current statute before applying the [South Dakota](../jurisdictions/sd.md) guidance on outside practice. The letters for [New Hampshire](../jurisdictions/nh.md), [Pennsylvania](../jurisdictions/pa.md) and [Puerto Rico](../jurisdictions/pr.md) predate current conduct rules.
 
 ## When a lawyer holds two roles
 

@@ -1,10 +1,10 @@
 # U.S. ethics skills · remaining source checks
 
-**December 17, 2026.** All 56 U.S. jurisdictions have installable skills. The [coverage report](jurisdictions-needed.md) records 44 Complete and 12 Partial. Using Maine’s build notes gives 43 Complete and 13 Partial. The [advisory opinion review](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md) covers all 26 entries in the latest round. Among the five recently built skills, the U.S. Virgin Islands remains Partial. Check the specific public, judicial or historical scope of the Maryland, Vermont, Oklahoma and South Carolina materials.
+**December 17, 2026.** All 56 U.S. jurisdictions have installable skills. The [coverage report](jurisdictions-needed.md) records 52 Complete and 4 Partial. Using Maine’s build notes gives 51 Complete and 5 Partial. The [opinion source review](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md) covers the 12 most recent updates. Among the five recently built skills, the U.S. Virgin Islands remains Partial. Check the specific public, judicial or historical scope of the Maryland, Vermont, Oklahoma and South Carolina materials.
 
 ## Browser download checklist
 
-The three main Hawaiʻi PDFs, the 2015 NMI discipline rules and the August 2025 NMI Rules of Admission are in hand. The most useful follow-up is the **NMI Rule 5(d) order**. The checklist below focuses on missing court publications. For opinion texts, follow the [latest authority review](../wiki/authority/index.md) and the [earlier reuse review](../wiki/reuse/index.md). Avoid paid database exports.
+The three main Hawaiʻi PDFs, the 2015 NMI discipline rules and the August 2025 NMI Rules of Admission are in hand. The most useful follow-up is the **NMI Rule 5(d) order**. The checklist below focuses on missing court publications. For opinion texts, follow the [opinion source review](../wiki/provenance/index.md) and the [earlier reuse review](../wiki/reuse/index.md). Avoid paid database exports.
 
 | Priority | Where to look | What to save if permitted |
 |---|---|---|
@@ -44,7 +44,14 @@ For Vermont and Maryland, label reconstructed text and cite every change. If an 
 
 ## Ethics opinions
 
-[Search all 26 updates](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md). Prioritize public authorities that address the lawyer’s own role. Use the [rights record](../example-skills/TERMS-AUDIT.md) to separate identified official rulings from web commentary or private Bar materials.
+[Review the 12 current downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md) · [Four open jurisdictions](jurisdictions-needed.md#4-us-skills-rated-partial)
+
+- In American Samoa, verify what Rule 104 incorporates. For the Northern Mariana Islands check OPA 2015-03, and for the U.S. Virgin Islands identify published advice specifically addressing an attorney’s conduct.
+- In Kentucky check JE-98 against the current judicial candidate rules. JE-95 was vacated. Review JE-101 and the commissioner opinions JE-54 and JE-61 separately. In Wyoming check authority, publication status and terms for AGO 1983-008 and 2016-03.
+- In Guam verify the precise representation and federal post-employment issue before using the 1996 opinion. Continue seeking local advice. In Puerto Rico distinguish the historical local prosecutor letter from the federal discussion of lawyers representing judges.
+- Confirm contemporary restrictions for the 1913 New Hampshire and 1917 Pennsylvania letters. For Alaska and New Mexico check judicial service and ordinary lawyer rules independently. For South Dakota compare §§ 7-16-9 and 7-16-19 and read the opinion through its conclusion.
+
+[Search the earlier 26 updates](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md). Prioritize public authorities that address the lawyer’s own role. Use the [rights record](../example-skills/TERMS-AUDIT.md) to separate identified official rulings from web commentary or private Bar materials.
 
 - Compare the new Missouri Rule 5 and 8 copies with the court’s publications. Check Supreme Court review under Rule 5.30 before relying on a formal opinion. Confirm the separate Kentucky admission and discipline selections while seeking SCR 3.130(1.15).
 - For lawyers entering judicial office or combining judicial and private duties, check the relevant judicial code and the effect of reliance in Colorado, Delaware, Oklahoma, Utah and Vermont. In Oklahoma verify the historical candidate rule, current disciplinary procedure and whether the panel’s answer was superseded.
@@ -60,7 +67,7 @@ The [review of 38 U.S. skills](https://joelakaufmann-lgtm.github.io/ethics-check
 
 ### Judicial supplements
 
-These decisions support separate research. Compare the American Samoa High Court orders on disqualification and withdrawal, including the Amani co-defendant ruling, and the selected discussion in 2026 Guam 4, ¶¶ 30–54, with the full records and current rules. All five territories still need verified advisory material. Vermont now contains selected judicial advice for lawyers serving as probate judges.
+These decisions support separate research. Compare the American Samoa High Court orders on disqualification and withdrawal, including the Amani co-defendant ruling, and the selected discussion in 2026 Guam 4, ¶¶ 30–54, with the full records and current rules. American Samoa, the Northern Mariana Islands and the U.S. Virgin Islands still need reusable lawyer advice. Guam’s federal opinion and Puerto Rico’s historical local advice leave contemporary local guidance outstanding. Vermont now contains selected judicial advice for lawyers serving as probate judges.
 
 | Jurisdiction | Judicial material | Follow-up |
 |---|---|---|

@@ -51,6 +51,19 @@ Older collections may contain only search pages for a later build. Full replay r
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
 
+### December 17 opinion source review
+
+The [fifth review](../wiki/provenance/index.md) covers 12 U.S. skills. Rebuild from permitted local source copies with `python3 -I tools/<builder>.py SOURCE NEW_STAGE`. Use an empty, previously nonexistent output path for each builder. Compare the staged `ethics-check-<code>/references/` files with the checked-in copies. Review the original scans when a hash or a page boundary changes. The raw captures remain outside the public repository.
+
+| Builder | Scope and source boundary |
+|---|---|
+| `build_northern12.py` | Alaska and New Mexico judicial advice and South Dakota official opinion 24-01. The PDF names and checksums are in `SOURCES`. Preserve the citation discrepancy in 24-01. |
+| `build_caribbean12.py` | Puerto Rico volume I, the federal excerpts on representing judges and the separate Virgin Islands jurisdiction memorandum. The latter leaves the ethics category open. |
+| `build_kentucky12.py` | Use primary passages from cases c1881350 and c1773318 in `kentucky.json`. Verify the court’s disposition of each historical judicial opinion. |
+| `build_practice12.py` | Chrome inner text for American Samoa and the original PDFs for Kentucky, the Northern Mariana Islands and Guam. Names and SHA-256 values appear in `HASHES`. Uses Poppler. Only the federal opinion on representing Guam fills an advisory category. |
+
+Pennsylvania and New Hampshire use checked transcriptions. Verify the letters against the linked volume pages. The New Hampshire court order is a separate authority. Wyoming contains an original guide to a linked publication. Legacy replay compares unaffected outputs only. Run the relevant supplemental builders as well as `tools/replay.py`. Confirm that each new “Opinion source review” entry matches its build notes and that the scope warning appears beside each upgraded download.
+
 ### December 17 advisory opinion review
 
 The [advisory review](../wiki/advisories/index.md) covers 26 U.S. skills. Keep each “Advisory opinion review” paragraph identical in the wiki note and packaged build record. Regenerate the instructions, update the imported Arizona skill manually and verify the limits next to the downloads. Check the source editions and [publication conditions](../example-skills/TERMS-AUDIT.md).

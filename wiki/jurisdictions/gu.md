@@ -2,15 +2,15 @@
 type: Checklist
 title: Guam
 description: Check the 2011 CLE order against its scan and later amendments.
-tags: [ethics, us, partial, gu]
-generated: { by: Codex, at: 2026-12-17T08:13:37Z }
+tags: [ethics, us, complete, gu]
+generated: { by: Codex, at: 2026-12-17T14:40:02Z }
 sources:
   - id: example-skills-ethics-check-gu-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-gu/BUILD-NOTES.md
     title: Guam build notes
     pinpoint: Sources, edition and coverage
-    sha256: 5ebf58a72fc30adcaff82765a3fee0d6f1207862bd9a46610b938d47a4c45f18
+    sha256: 310410cbb6c81f0704921dd20a8397dedc5de98871bc3c4988d504156107703f
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Guam
@@ -18,17 +18,17 @@ document_kind: research-guide
 trigger: Check the 2011 CLE order against its scan and later amendments.
 origin: seeded
 code: gu
-coverage: Partial
-opinions: No texts
+coverage: Complete
+opinions: Texts
 ---
 
 # Guam
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-gu](../../example-skills/ethics-check-gu/SKILL.md) · [Build notes](../../example-skills/ethics-check-gu/BUILD-NOTES.md)
+**Complete** · [ethics-check-gu](../../example-skills/ethics-check-gu/SKILL.md) · [Build notes](../../example-skills/ethics-check-gu/BUILD-NOTES.md)
 
-Conduct, discipline and admission rules accompany a historical CLE order and 2026 Guam 4. The public employment statutes explain how to assess reliance on Commission advice. No lawyer advisory text is included. [Library entry](../../example-skills/README.md)
+The skill includes the conduct, discipline and admission rules, selected public ethics statutes and two court extracts. Its only advisory is federal and addresses representing Guam after Navy service. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -38,11 +38,15 @@ Search the conduct file directly for Rules 1.0 and 1.18. The contents omit both 
 
 [Guam Promulgation Order 11-004-01 on continuing education](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — Section 3(a) of this historical scan sets an annual ten-hour requirement for active members including two hours of ethics or professionalism. Check partial-year calculations against the image and verify amendments and exemptions before counting credits. The education order supplies no advisory opinions.
 
+## Opinion source review
+
+[U.S. Office of Legal Counsel, 20 Op. O.L.C. 326 (1996)](https://www.justice.gov/sites/default/files/olc/opinions/1996/09/31/op-olc-v020-p0326_0.pdf) — A former Navy lawyer proposed representing Guam in the same maritime litigation. Check participation and Guam’s status under 18 U.S.C. § 207. This federal opinion does not interpret Guam’s conduct rules. Read 2024 Guam 18 separately for conflicts within the territorial government.
+
+The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
+
 ## Advisory opinion review
 
 [Guam Compiler of Laws, 4 GCA chapter 15](https://col.guamcourts.gov/sites/default/files/04gc015_Q.pdf) — Before taking paid representation, check the employee’s authority, agency, duties and separation date. Section 15401(a)(2) addresses requester reliance. The Commission’s 2026-001 concerns a school fundraiser and supplies no lawyer opinion.
-
-The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -61,7 +65,8 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-gu/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-gu/references/admission-discipline.md) | See the 2011 CLE order |
 | [Discipline](../../example-skills/ethics-check-gu/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-gu/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-gu/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-gu/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-gu/references/opinions-full.md) | A federal post-employment opinion involving Guam as client and the conclusion of 2024 Guam 18. No territorial advisory series. |
+| [Executive agencies · 2024 Guam 18](../../example-skills/ethics-check-gu/references/executive.md) | ¶¶ 84–85 on agency representation |
 | [Public employment restrictions](../../example-skills/ethics-check-gu/references/public-service.md) | Selected statutes on conflicts, post-employment work and reliance on advice. |
 | [Crisostomo, 2026 Guam 4](../../example-skills/ethics-check-gu/references/imputation.md) | Paragraphs 30–54 only |
 

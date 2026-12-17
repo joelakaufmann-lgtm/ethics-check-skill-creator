@@ -39,6 +39,15 @@ HEADINGS = {
 # supplemental texts belong to a different issuer. Do not compare their
 # numbers to a private Bar series or count missing Bar numbers as opinions.
 SEPARATE_SERIES = {
+    'ak': ['2019-01', '2004-01'],
+    'gu': ['20 Op. O.L.C. 326'],
+    'ky': ['JE-98', 'JE-95'],
+    'nh': ['Attorney General’s advice to Justice John Gage'],
+    'nm': ['18-09', '18-02', '04-02'],
+    'pa': ['Attorneys at Law'],
+    'pr': ['Fiscals Not to Practice as Notaries', 'Notary—Moral Character',
+           'Ethical Issues Raised by Assistant United States Attorneys’ Representation of Judges'],
+    'sd': ['24-01'],
     'il': ['Cook County Board of Ethics'],
     'ar': ['Attorney General Opinion 89-E-19'],
     'co': ['2025-02', '2023-01', '2022-04'],
@@ -74,7 +83,7 @@ def check_opinions(d, index, full):
                   if h != 'Opinion index']
         if labels != SEPARATE_SERIES[code]:
             fail(f'{d}: reconcile supplemental opinion headings {labels[:10]}')
-        if code in {'co', 'nd', 'ut'}:
+        if code in {'ak', 'co', 'nd', 'nm', 'sd', 'ut'}:
             links = re.findall(r'^- \[([^\]]+) · [^\]]+\]\((https://[^)]+)\)', full, re.M)
             sources = re.findall(r'^\[Original publication\]\((https://[^)]+)\)', full, re.M)
             if links != list(zip(labels, sources)) or len(sources) != len(labels):

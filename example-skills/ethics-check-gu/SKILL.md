@@ -7,12 +7,12 @@ description: >
   without comments), the Guam Rules for Lawyer Disciplinary Enforcement and
   Disability Proceedings (effective August 1, 2021; amended May 6, 2024) and the
   Guam Rules Governing Admission to the Practice of Law (updated through
-  Promulgation Order No. 06-007-19, October 15, 2026). No ethics opinions are
-  bundled. ABA Model Rules are not primary Guam authority. TRIGGERS: Guam
-  ethics, Guam Rules of Professional Conduct, Supreme Court of Guam, Judiciary
-  of Guam, Guam Bar, Regulation Counsel, Commission on Lawyer Regulation,
-  Investigative Committee, Hearing Panel, pro hac vice Guam, Rule 1.5, 1.6, 1.7,
-  1.8, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.5, 7.1, 7.3, 8.3, 8.4,
+  Promulgation Order No. 06-007-19, October 15, 2026). Federal advice on
+  representing Guam only. ABA Model Rules are not primary Guam authority.
+  TRIGGERS: Guam ethics, Guam Rules of Professional Conduct, Supreme Court of
+  Guam, Judiciary of Guam, Guam Bar, Regulation Counsel, Commission on Lawyer
+  Regulation, Investigative Committee, Hearing Panel, pro hac vice Guam, Rule
+  1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.5, 7.1, 7.3, 8.3, 8.4,
   confidentiality, conflict of interest, trust account, fee agreement,
   advertising, discipline, reinstatement.
 ---
@@ -27,19 +27,21 @@ description: >
 
 **Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Guam Compiler of Laws, 4 GCA chapter 15. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
+**Opinion sources.** See the [opinion source review](BUILD-NOTES.md) for U.S. Office of Legal Counsel, 20 Op. O.L.C. 326 (1996). Check the date, the role addressed and any later disposition before applying the source.
+
 This skill produces Guam-specific legal-ethics analysis. Every answer must be grounded in **Guam** authority: the Guam Rules of Professional Conduct, the Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings and the Guam Rules Governing Admission to the Practice of Law, all promulgated by the Supreme Court of Guam. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Guam authority where Guam is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status: Partial.** On file in full: the Guam Rules of Professional Conduct (58 rules, preamble and scope; the court's publication has no comments), the lawyer disciplinary rules (Rules 1 through 34) and the admission rules (Rules 1 through 9 and Appendix A). The attached 2011 mandatory continuing legal education rule is included as a historical search copy. **Not on file:** ethics opinions, the CLE certification form, Appendix 1 to the disciplinary rules (the ABA Standards for Imposing Lawyer Sanctions), Appendices B and C to the admission rules, Guam statutes on attorneys, and case law beyond the Crisostomo excerpt.
+**Materials status: Complete by category.** Only federal advice about representing Guam is bundled. No local advisory series was verified. On file in full: the Guam Rules of Professional Conduct (58 rules, preamble and scope; the court's publication has no comments), the lawyer disciplinary rules (Rules 1 through 34) and the admission rules (Rules 1 through 9 and Appendix A). The attached 2011 mandatory continuing legal education rule is included as a historical search copy. **Not on file:** Guam Bar advice, the CLE certification form, Appendix 1 to the disciplinary rules (the ABA Standards for Imposing Lawyer Sanctions), Appendices B and C to the admission rules, most statutes and court opinions beyond two extracts.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
-1. **Supreme Court of Guam** decisions and disciplinary decisions interpreting the rules. One extract is bundled. Verify the full case and subsequent history.
+1. **Supreme Court of Guam** decisions and disciplinary decisions interpreting the rules. Two extracts are bundled. Verify the full case and subsequent history.
 2. **Guam Rules of Professional Conduct.** Full text as published by the court (rules only): `references/rpc.md`.
 3. **Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings.** `references/disciplinary-procedure.md`.
 4. **Guam Rules Governing Admission to the Practice of Law.** `references/admission-discipline.md`.
-5. **Ethics opinions.** **None are bundled**; see `references/opinions-index.md`.
+5. **Federal post-employment law.** For a former federal lawyer acting for Guam, read `references/opinions-full.md` and verify the operative federal statute separately from the territorial rules.
 6. **ABA Model Rules and comments** — interpretive only. The court's source note says the Guam rules were "Adopted from the 2002 ABA Model Rules of Professional Conduct", so later ABA amendments are not Guam text unless the court adopted them. The court's publication carries no comments; any ABA comment you consult is not part of the bundled Guam text.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -49,13 +51,14 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [2024 Guam 18](references/executive.md) | Conclusion, ¶¶ 84–85. | Check the Attorney General’s duties, safeguards and exceptions for agency counsel. |
 | [Guam Compiler of Laws, 4 GCA chapter 15](references/public-service.md) | Selected statutes on conflicts, post-employment work and reliance on advice. | Before taking paid representation, check the employee’s authority, agency, duties and separation date. Section 15401(a)(2) addresses requester reliance. The Commission’s 2026-001 concerns a school fundraiser and supplies no lawyer opinion. |
 | [People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54](references/imputation.md) | Selected Supreme Court analysis of an actual conflict, imputation and withdrawal. | Compare individual representation with office-wide imputation, screening and timing of withdrawal. Retrieve the entire decision for the facts and result. |
 | `rpc.md` | Guam Rules of Professional Conduct, full text of the rules, preamble and scope. No comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | Guam Rules Governing Admission to the Practice of Law, Rules 1 through 9 and Appendix A, followed by historical CLE sections 1–9. | CLE, admission, bar examination, character and fitness, pro hac vice, temporary practice. |
 | `disciplinary-procedure.md` | Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings, Rules 1 through 34. | Complaints, investigation, hearings, sanctions, reciprocal discipline, reinstatement, trust-account overdraft notification. |
-| `opinions-index.md` | Status note: no opinion list. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-index.md` | Federal opinion locator and local search limits. | When an opinion might exist. |
+| `opinions-full.md` | 20 Op. O.L.C. 326 (1996), federal executive advice. | Same litigation for a former Navy lawyer. Confirm current law and role. |
 
 ## Workflow
 
@@ -79,7 +82,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled, and no list of Guam ethics opinions was found on the court's site in this build. Open `opinions-index.md`. Note that Rule 5(c) of the disciplinary rules is headed "Advisory Opinions Prohibited" for Regulation Counsel. Never state the number, date or holding of an opinion or discipline decision from memory.
+For a former federal employee representing Guam, check 18 U.S.C. § 207 and the 1996 OLC analysis of Guam’s status. Test the prior participation, federal interest, matter and proposed contact. Independently check GRPC 1.9 and 1.11. No territorial advisory series was verified. Open `opinions-index.md`. Note that Rule 5(c) of the disciplinary rules is headed "Advisory Opinions Prohibited" for Regulation Counsel. Never state the number, date or holding of an opinion or discipline decision from memory.
 
 ### Step 4 — Analyze in CREAC
 

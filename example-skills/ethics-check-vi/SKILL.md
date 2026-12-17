@@ -4,10 +4,10 @@ description: >
   Use for lawyer ethics in the United States Virgin Islands (USVI), including
   Supreme Court Rule 211 confidentiality, conflicts, trust accounts, IOLTA,
   reporting, admission and practice under Rules 201–206, attorney discipline
-  under Rule 207, and unauthorized practice proceedings under Rule 212.
-  Historical court texts. Confirm later orders, territorial and federal forum
-  rules and operative dates. Excludes British Virgin Islands law and advisory
-  opinion texts.
+  under Rule 207, unauthorized practice under Rule 212 and prosecutor
+  responsibilities under 211.3.8. Historical court texts. Confirm later orders,
+  territorial and federal forum rules and operative dates. Excludes British
+  Virgin Islands law and lawyer ethics advisory texts.
 ---
 
 # U.S. Virgin Islands Legal Ethics Analyst (ethics-check-vi)
@@ -19,6 +19,8 @@ description: >
 **Authority and scope.** For Historical Territorial Court Rule 303, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
 
 **Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for In re Virgin Islands Bar Association, 2021 VI 24. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
+
+**Opinion sources.** See the [opinion source review](BUILD-NOTES.md) for U.S. DOJ, Office of Legal Counsel, 4B Op. O.L.C. 795 (1980). Check the date, the role addressed and any later disposition before applying the source.
 
 Start with the Supreme Court of the Virgin Islands, the applicable statutes, orders and controlling decisions. This partial collection contains **historical court texts** without a complete amendment history. Check the [rules library](https://www.vicourts.org/rules) and [promulgation orders](https://supreme.vicourts.org/offices_of_the_court/office_of_the_clerk/promulgation_and_administrative_orders) for the relevant dates. A file date cannot establish which version governs.
 
@@ -39,6 +41,7 @@ Start with the Supreme Court of the Virgin Islands, the applicable statutes, ord
 | Disclosure and reporting | Identify the protected information and test consent, authorization and the specific exceptions and necessity limit in 211.1.6. Check 211.8.3(a)–(c) separately for knowledge, seriousness and protected information. Distinguish privilege and check any independent legal duty. |
 | Concurrent clients | Test adversity and significant risk of material limitation under 211.1.7(a). Apply all four conditions of (b), including the tribunal restriction, before relying on a writing. Verify informed consent and confirmation under 211.1.0, then specific restrictions, former clients, imputation and prospective clients under 211.1.8–10 and 211.1.18. |
 | Entrusted funds and records | Separate advances, earned fees, competing claims and undisputed amounts under 211.1.15(a)–(e). Identify notice, accounting, delivery and segregation issues. For records check 211.1.15-1 and for client files check -2 separately. Trace account choice, permitted uses, approved institutions and IOLTA through -3 to -6. Verify current institution lists, forms and any longer preservation duties before action. |
+| Prosecutors | Read [Federal investigative authority in 1980](references/federal-prosecutors.md). Confirm the charge, forum and prosecutor before testing duties under 211.3.8 and choice of law under 211.8.5. Verify federal ethics rules separately. The OLC opinion concerns jurisdiction only. |
 | Authority to practice | Check 211.5.5 with 201 (pro hac vice), 202 and 202.1–202.5 (special and limited routes), 203, 204 (regular admission), 205 and 206 (membership and status). Verify restrictions, sponsorship, current forms, fees and separate orders. A conduct rule alone cannot establish admission. |
 | Unauthorized practice proceedings | In `references/admission-discipline.md`, read 203(d) with Rule 212.28 for the January 1, 2015 transition and pending matters. Check 212.4–7 for intake, investigation, proceedings and service, then 212.11, 212.18–19 and 212.21 for burden, objections, enforcement and confidentiality. Rule 212.1(b) precludes Board advisory opinions on unauthorized practice. Check 212.26 separately for written opinions and confirm its reference to “Rule 21” before disclosure. |
 | Discipline | Start with `references/disciplinary-procedure.md`. Identify the actors under 207.1–4, jurisdiction under .5, grounds and sanctions under .7–8, procedure and service under .9 and .11, access under .13, and the transition in .28. For discipline elsewhere read .18 in full, obtain the underlying order and verify notice, scope and exceptions. Never calculate time from the snapshot alone. |

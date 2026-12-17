@@ -2,7 +2,7 @@
 
 This skill is a software and research aid. It is not legal advice, and using it does not create an attorney-client relationship with the author or any contributor.
 
-This partial snapshot contains historical Supreme Court Rules 201–207, 211 and 212. The complete amendment history, current practice details and advisory opinions are missing. Confirm current authority and applicable dates against primary sources before relying on any output. See [build notes](BUILD-NOTES.md) for coverage and limitations.
+This partial snapshot contains historical Supreme Court Rules 201–207, 211 and 212. The complete amendment history, current practice details and lawyer ethics advisory opinions are missing. The 1980 federal legal opinion concerns investigative jurisdiction only. Confirm current authority and applicable dates against primary sources before relying on any output. See [build notes](BUILD-NOTES.md) for coverage and limitations.
 
 The skill is intended to support a lawyer's independent professional judgment. It does not replace primary-source research, conflict checks, firm policies, client consent requirements, local court rules, bar guidance, or consultation with qualified ethics counsel.
 

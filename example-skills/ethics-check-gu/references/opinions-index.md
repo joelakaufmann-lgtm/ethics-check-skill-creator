@@ -1,9 +1,11 @@
-# Guam Ethics Opinions: Status
+# Guam · opinion sources
 
-<!-- MATERIALS STATUS (2026-12-09): NO opinions indexed or bundled. -->
+## Federal advice about representing Guam
 
-No ethics opinion is listed or reproduced here. No list of ethics opinions was found on the Judiciary of Guam site (https://guamcourts.gov/) during this build. Rule 5(c) of the Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings is headed "Advisory Opinions Prohibited" (see `disciplinary-procedure.md`). The Guam Bar Association site (https://guambar.org/) was not read in this build, so whether it publishes ethics opinions is not confirmed.
+[20 Op. O.L.C. 326 (September 12, 1996)](https://www.justice.gov/sites/default/files/olc/opinions/1996/09/31/op-olc-v020-p0326_0.pdf) · [Search copy](opinions-full.md). A former Navy lawyer and the same maritime dispute. The client’s status under federal law is central to the analysis. This is the only bundled advisory opinion.
 
-Supreme Court of Guam opinions, including lawyer discipline decisions, are published at https://guamcourts.gov/courts-council/supreme-court/opinions . See [Crisostomo](imputation.md) for selected judicial reasoning.
+## Territorial research
 
-Do not state the number, date or holding of any Guam ethics opinion or discipline decision from memory.
+No Guam Bar series was verified. Check the [Guam Bar Association](https://guambar.org/) and current [judiciary publications](https://guamcourts.gov/courts-council/supreme-court/opinions). Distinguish the restriction on Regulation Counsel in [disciplinary Rule 5(c)](disciplinary-procedure.md) from [public employee advice under 4 GCA § 15401](public-service.md). Check whether a particular issuer can advise the requester and what reliance is permitted.
+
+For judicial rulings, see [executive agencies](executive.md) and [public defense](imputation.md). Check subsequent history.

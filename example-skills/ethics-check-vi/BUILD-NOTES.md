@@ -1,6 +1,6 @@
 # U.S. Virgin Islands · December 16, 2026
 
-**Partial.** Four court rule publications and [Sekou v. Moorhead, 2020 VI 4](references/ethics-ruling.md) are available as research copies. No complete order history, current compilation, agency forms, federal local rules, advisory opinions, statutes or comprehensive case law. See the later 2021 VI 24 research note below. No independent practitioner review.
+**Partial.** Four court rule publications and [Sekou v. Moorhead, 2020 VI 4](references/ethics-ruling.md) are available as research copies. No complete order history, current compilation, agency forms, federal local rules, lawyer ethics advisory opinions, statutes or comprehensive case law. See the later 2021 VI 24 research note below. No independent practitioner review.
 
 ## Inputs and checks
 
@@ -50,3 +50,13 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Advisory opinion review
 
 [In re Virgin Islands Bar Association, 2021 VI 24](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Opinions/Published/2021/Opinion-In%20Re%20Virgin%20Islands%20Bar%20Association%20SCT-Misc-2021-0024.pdf) — Read paragraphs 13–15 for work before the oath, including communication with local counsel and limits on appearances and demand letters. Check paragraph 19 and later amendments before relying on a temporary-practice exception.
+
+## Federal prosecutorial authority reviewed December 17, 2026
+
+[U.S. DOJ, Office of Legal Counsel, October 2, 1980](https://www.justice.gov/olc/opinion/federal-bureau-investigation-authority-investigate-killing-virgin-islands). The [federal supplement](references/federal-prosecutors.md) contains the memorandum in full, excluding the headnote. [4B Op. O.L.C. 795–796](https://www.justice.gov/file/151506/dl?inline=) describes investigative jurisdiction under the law and arrangements of that period. Verify current prosecutorial authority, ethical duties and choice of law independently. The federal opinion addresses no professional conduct question. No verified, reusable Virgin Islands lawyer ethics advisory text was located. The [territorial DOJ FAQ](https://usvidoj.com/faq/) describes government access to Attorney General opinions. That process alone establishes no public archive or permission to reproduce a response. Input `vi.pdf`, SHA-256 `d0dc7e4860ff6abe255c485bfe63ac6735d0855624e36fd5653a17131449018f`.
+
+[DOJ copyright status](https://www.justice.gov/legalpolicies) permits copying and distribution of Department website information absent a contrary notice. Used the federal authors’ text only, with attribution and without seals, images or editorial headnotes. Retain the limits on third-party material. For offline replay place the three verified PDFs specified in `tools/build_caribbean12.py` together and run `python3 tools/build_caribbean12.py SOURCE NEW_STAGE` with Poppler installed. The script checks hashes and pagination, joins soft hyphens and fixes selected OCR errors. Compare all quotations and footnote references to the scans.
+
+## Opinion source review
+
+[U.S. DOJ, Office of Legal Counsel, 4B Op. O.L.C. 795 (1980)](https://www.justice.gov/olc/opinion/federal-bureau-investigation-authority-investigate-killing-virgin-islands) — The 1980 federal opinion addresses the FBI’s authority to assist the U.S. Attorney in the Virgin Islands. Verify the current allocation of jurisdiction before testing prosecutorial duties under Rules 211.3.8 and 211.8.5. A reusable local lawyer ethics advisory remains unverified.

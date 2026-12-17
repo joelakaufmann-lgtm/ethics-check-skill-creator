@@ -1,8 +1,8 @@
 ---
 name: ethics-check-nh
 description: >
-  New Hampshire legal-ethics analyst (partial materials). Applies the New
-  Hampshire Rules of Professional Conduct (rule text and the court's own
+  New Hampshire legal-ethics analyst (limited historical advice). Applies the
+  New Hampshire Rules of Professional Conduct (rule text and the court's own
   comments, read from the New Hampshire Judicial Branch page on 2026-12-10; the
   page prints no edition date) and Supreme Court Rules 50 and 50-A on trust
   accounts. Unconfirmed Descrybe copies of Supreme Court Rules 37 and 37A
@@ -26,15 +26,17 @@ description: >
 
 **Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for NHBA Opinion 2022-23/02. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
+**Opinion sources.** See the [opinion source review](BUILD-NOTES.md) for New Hampshire Attorney General · Letter to Justice Gage (1913). Check the date, the role addressed and any later disposition before applying the source.
+
 This skill produces New Hampshire-specific legal-ethics analysis. Every answer must be grounded in **New Hampshire** authority: the New Hampshire Rules of Professional Conduct and New Hampshire Supreme Court Rules 50 and 50-A. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Hampshire authority where New Hampshire is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status: partial.** On file, from the New Hampshire Judicial Branch rule pages read 2026-12-10: the Statement of Purpose and the text of all 62 Rules of Professional Conduct (Rule 1.0 to Rule 8.5) with the court's own comments, and Supreme Court Rules 50 and 50-A (trust accounts). The court's page prints no edition date and says it "is not an official publication of the court rules." **Not on file:** the Ethics Committee Comments and ABA comments printed after the rules on the court's page, other Supreme Court rules apart from the unconfirmed 37, 37A, 42 and 42A to 42E supplement, every ethics opinion, New Hampshire statutes, and case law.
+**Materials status.** Historical only: the 1913 Gage letter and the 1985 town counsel order. On file, from the New Hampshire Judicial Branch rule pages read 2026-12-10: the Statement of Purpose and the text of all 62 Rules of Professional Conduct (Rule 1.0 to Rule 8.5) with the court's own comments, and Supreme Court Rules 50 and 50-A (trust accounts). The court's page prints no edition date and says it "is not an official publication of the court rules." **Not on file:** the Ethics Committee Comments and ABA comments printed after the rules on the court's page, other Supreme Court rules apart from the unconfirmed 37, 37A, 42 and 42A to 42E supplement, bar ethics opinions, New Hampshire statutes, and other case law.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
-1. **New Hampshire Supreme Court** decisions interpreting the rules. None are bundled; verify before citing.
+1. **New Hampshire Supreme Court** decisions interpreting the rules. See the historical town counsel order in `references/court-review.md`. Verify subsequent law before citing.
 2. **New Hampshire Rules of Professional Conduct.** Rule text with the court's own comments: `references/rpc.md`. The Statement of Purpose says the Ethics Committee Comments and ABA comments published with the rules "are intended to be interpretive, not mandatory"; they are **not bundled**.
 3. **Supreme Court Rules 50 and 50-A** (trust accounts and the annual certification). Full text: `references/admission-discipline.md`.
 4. **Supreme Court Rules 37 and 37A (attorney discipline) and Rule 42 and 42A to 42E (admission).** Unconfirmed Descrybe extracts in `references/court-rules.md`. Verify against current court publications before use.
@@ -53,7 +55,8 @@ Cite in this order. Do not skip up the ladder.
 | `disciplinary-procedure.md` | Locators for Rules 37 and 37A. | Any grievance or disciplinary-procedure question. |
 | `court-rules.md` | Unconfirmed Rules 37, 37A, 42 and 42A to 42E. | Discipline proceedings and admission. |
 | `opinions-index.md` | Where the bar's Ethics Committee opinions are published. See `opinion-locators.md` for 162 candidate links. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | 1913 Attorney General’s advice. | Historical limits on judicial and prosecutorial roles. |
+| `court-review.md` | 1985 rulemaking order. | Part-time judges acting as town counsel. |
 
 ## Workflow
 
@@ -77,7 +80,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Search `opinion-locators.md` for candidate URLs. Verify the actual number in each source, particularly when multiple paths share a number string. Open `opinions-index.md` for where the New Hampshire Bar Association Ethics Committee publishes them. Say plainly that an opinion or an Ethics Committee Comment may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+For dual roles, distinguish the historical Gage letter in `opinions-full.md` from the town counsel order in `court-review.md`. Check current rules and the judicial code before applying either. Bar ethics opinions remain external. Search `opinion-locators.md` for candidate URLs. Verify the actual number in each source, particularly when multiple paths share a number string. Open `opinions-index.md` for where the New Hampshire Bar Association Ethics Committee publishes them. Say plainly that an opinion or an Ethics Committee Comment may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -158,7 +161,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct and Supreme Court Rules 50 and 50-A: New Hampshire Judicial Branch pages read 2026-12-10; the pages print no edition date, and amendment orders were not checked. Eight unconfirmed rules retrieved December 16, 2026 through Descrybe. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct and Supreme Court Rules 50 and 50-A: New Hampshire Judicial Branch pages read 2026-12-10; the pages print no edition date, and amendment orders were not checked. Eight unconfirmed rules retrieved December 16, 2026 through Descrybe. The 1913 Gage letter and 1985 town counsel order were checked December 17, 2026. Bar opinions remain external. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

@@ -1,6 +1,6 @@
 # ethics-check-ky — Build Notes
 
-First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ky.py`, `tools/jurisdictions/ky.py`). **Status: Partial.** On file: the rule text of 64 rules of the Kentucky Rules of Professional Conduct (SCR 3.130) plus the Preamble and Scope, **read through the Descrybe legal research connector, not from the official publication, and not compared against it (unconfirmed)**. No Supreme Court Commentary. Two rule numbers missing or unconfirmed: SCR 3.130(1.15) (safekeeping property), so the skill cannot answer trust-account questions from bundled text, and (2.2). No discipline rules, admission rules or ethics opinions in that baseline. Order 2026-42 is prospective. The separate admission and discipline supplements are unconfirmed.
+First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ky.py`, `tools/jurisdictions/ky.py`). **Status: Complete by category, December 17, 2026.** On file: the rule text of 64 rules of the Kentucky Rules of Professional Conduct (SCR 3.130) plus the Preamble and Scope, **read through the Descrybe legal research connector, not from the official publication, and not compared against it (unconfirmed)**. No Supreme Court Commentary. Two rule numbers missing or unconfirmed: SCR 3.130(1.15) (safekeeping property), so the skill cannot answer trust-account questions from bundled text, and (2.2). No discipline rules, admission rules or ethics opinions in that baseline. Order 2026-42 is prospective. The separate admission and discipline supplements are unconfirmed.
 
 Twelve unconfirmed Descrybe records supplement the conduct rules. No Bar opinion text.
 
@@ -107,3 +107,13 @@ The [Kentucky Judicial Ethics Committee](https://www.kycourts.gov/Courts/Judicia
 ## Advisory opinion review
 
 [Kentucky Supreme Court Rule 3.160, source locator](https://govt.westlaw.com/kyrules/Document/NB633D110B59011ECB0EBBCB8C7078B8C?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=%28sc.Default%29) — Compare the five disciplinary and seven admission rule copies with the court’s publication. Distinguish initiation, processing and informal admonition under SCR 3.160 through 3.162. Obtain the current trust-account rule and permission for Bar opinion texts.
+
+## December 17 · practice supplement
+
+[Judicial candidate opinions](references/opinions-full.md) · historical judicial committee texts reproduced in Kentucky Supreme Court decisions. The court adopted JE-98 in Shake (2003) and vacated JE-95 in McDonald (1999). Use the judicial record for each disposition. Verify changes to the canons and later constitutional decisions. Descrybe supplied court passages only. The government edicts rationale covers court text. No commercial summary, standalone committee file or KBA opinion is included.
+
+[Recusal](references/recusal.md) · separate [June 17, 2021 Supreme Court opinion](https://appellatepublic.kycourts.net/api/api/v1/publicaccessdocuments/23308cd74164ca568f1b0910e8e49e5900eab17df88e9dc87b9f1606a43730a5/download). The Chrome capture supplied six pages of judicial text including the sample disclosure. Rebuild with `tools/build_practice12.py`. The availability of these decisions leaves the conduct and admission verification gaps open.
+
+## Opinion source review
+
+[Shake v. Ethics Committee, 122 S.W.3d 577 (Ky. 2003)](https://openjurist.org/122/sw3d/577/shake-v-ethics-committee-of-the-kentucky-judiciary-1881350) — Compare adopted JE-98 on campaign events with vacated JE-95. Verify the current canons and later election cases before advising a lawyer candidate. The Bar’s E-series remains external. Obtain the operative SCR 3.130(1.15) for safekeeping questions.

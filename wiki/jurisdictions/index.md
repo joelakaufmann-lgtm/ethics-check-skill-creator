@@ -1,6 +1,6 @@
 # Jurisdiction and skill directory
 
-[Home](../index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
+[Home](../index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
 
 ## United States
 
@@ -9,7 +9,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | Jurisdiction | Code | Coverage | Opinions | Research check |
 |---|---|---|---|---|
 | [Alabama](../jurisdictions/al.md) | `al` | Complete | Texts | Distinguish two informal letters from the 141 formal listings. |
-| [Alaska](../jurisdictions/ak.md) | `ak` | Partial | Index only | Compare Bar Rule histories with orders and use opinion numbers to find the originals. |
+| [Alaska](../jurisdictions/ak.md) | `ak` | Complete | Texts | Compare Bar Rule histories with orders and use opinion numbers to find the originals. |
 | [American Samoa](../jurisdictions/as.md) | `as` | Partial | No texts | Follow High Court Rule 104 to the separate model text and establish its edition. |
 | [Arizona](../jurisdictions/az.md) | `az` | Complete | Texts | Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance. |
 | [Arkansas](../jurisdictions/ar.md) | `ar` | Complete | Texts | Check three historical advisory opinion leads against later rule changes. |
@@ -20,14 +20,14 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [District of Columbia](../jurisdictions/dc.md) | `dc` | Complete | Texts | Check Rule XI against its amendments and use Rule 49 guidance for unauthorized practice. |
 | [Florida](../jurisdictions/fl.md) | `fl` | Complete | Texts | Compare three court-approved unlicensed practice opinions with the separate Bar series. |
 | [Georgia](../jurisdictions/ga.md) | `ga` | Complete | Texts | Check five Supreme Court advisory appendices and their approval history. |
-| [Guam](../jurisdictions/gu.md) | `gu` | Partial | No texts | Check the 2011 CLE order against its scan and later amendments. |
+| [Guam](../jurisdictions/gu.md) | `gu` | Complete | Texts | Check the 2011 CLE order against its scan and later amendments. |
 | [Hawaiʻi](../jurisdictions/hi.md) | `hi` | Complete | Texts | Check competing Board dates, opinion status and the missing accounting rules. |
 | [Idaho](../jurisdictions/id.md) | `id` | Complete | Texts | Check opinion scans against page images, particularly the missing page in Opinion 81. |
 | [Illinois](../jurisdictions/il.md) | `il` | Complete | Texts | Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately. |
 | [Indiana](../jurisdictions/in.md) | `in` | Complete | Texts | Match all 13 Commission opinions and distinguish the separate ISBA series. |
 | [Iowa](../jurisdictions/ia.md) | `ia` | Complete | Texts | Compare a 1925 county attorney conflict advisory with current client duties. |
 | [Kansas](../jurisdictions/ks.md) | `ks` | Complete | Texts | Trace older references to Rule 226 through the renumbering record. |
-| [Kentucky](../jurisdictions/ky.md) | `ky` | Partial | Index only | Keep the July 2027 order separate from the missing current safekeeping rule. |
+| [Kentucky](../jurisdictions/ky.md) | `ky` | Complete | Texts | Keep the July 2027 order separate from the missing current safekeeping rule. |
 | [Louisiana](../jurisdictions/la.md) | `la` | Complete | Texts | Read Rule XIX and its appendices with the relevant court orders. |
 | [Maine](../jurisdictions/me.md) | `me` | Complete | Texts | Reconcile the directory rating with the build’s warning about incomplete opinions. |
 | [Maryland](../jurisdictions/md.md) | `md` | Complete | Texts | Trace advance fees to the July 2025 change and check competing versions of Rule 19-728. |
@@ -39,9 +39,9 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Montana](../jurisdictions/mt.md) | `mt` | Complete | Texts | Check the vintage of three county attorney advisories and the discipline rules. |
 | [Nebraska](../jurisdictions/ne.md) | `ne` | Complete | Texts | Check both versions of Opinion 81-1 against their different index descriptions. |
 | [Nevada](../jurisdictions/nv.md) | `nv` | Complete | Texts | Compare historical NRPC and SCR editions and resolve conflicting IOLTA references. |
-| [New Hampshire](../jurisdictions/nh.md) | `nh` | Partial | Index only | Verify unconfirmed discipline and admission copies against the court’s rules. |
+| [New Hampshire](../jurisdictions/nh.md) | `nh` | Complete | Texts | Verify unconfirmed discipline and admission copies against the court’s rules. |
 | [New Jersey](../jurisdictions/nj.md) | `nj` | Complete | Texts | Trace ACPE 735 through its supplement and verify the court rules. |
-| [New Mexico](../jurisdictions/nm.md) | `nm` | Partial | Index only | Verify the withdrawal history behind empty rule headings. |
+| [New Mexico](../jurisdictions/nm.md) | `nm` | Complete | Texts | Verify the withdrawal history behind empty rule headings. |
 | [New York](../jurisdictions/ny.md) | `ny` | Complete | Texts | Read historical NYCLA answers separately from modern rules and association guidance. |
 | [North Carolina](../jurisdictions/nc.md) | `nc` | Complete | Texts | Search 48 adopted opinions and check admission and discipline provisions separately. |
 | [North Dakota](../jurisdictions/nd.md) | `nd` | Complete | Texts | Match 359 topic references to 226 distinct opinion links. |
@@ -49,11 +49,11 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Ohio](../jurisdictions/oh.md) | `oh` | Complete | Texts | Separate the status list cutoff from the date of an advisory opinion. |
 | [Oklahoma](../jurisdictions/ok.md) | `ok` | Complete | Texts | Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers. |
 | [Oregon](../jurisdictions/or.md) | `or` | Complete | Texts | Check the status and reuse terms of 194 formal opinion texts. |
-| [Pennsylvania](../jurisdictions/pa.md) | `pa` | Partial | Index only | Distinguish the historical Rule 403 reservation from the later emeritus rule. |
-| [Puerto Rico](../jurisdictions/pr.md) | `pr` | Partial | No texts | Compare the Spanish 2026 conduct materials with the former code and later orders. |
+| [Pennsylvania](../jurisdictions/pa.md) | `pa` | Complete | Texts | Distinguish the historical Rule 403 reservation from the later emeritus rule. |
+| [Puerto Rico](../jurisdictions/pr.md) | `pr` | Complete | Texts | Compare the Spanish 2026 conduct materials with the former code and later orders. |
 | [Rhode Island](../jurisdictions/ri.md) | `ri` | Complete | Texts | Compare 29 numbered Panel opinions with the separate general series. |
 | [South Carolina](../jurisdictions/sc.md) | `sc` | Complete | Texts | Distinguish public lawyer conflicts from separate Bar advice on client matters. |
-| [South Dakota](../jurisdictions/sd.md) | `sd` | Partial | Index only | Check the codified appendix against later orders and account for omitted comments. |
+| [South Dakota](../jurisdictions/sd.md) | `sd` | Complete | Texts | Check the codified appendix against later orders and account for omitted comments. |
 | [Tennessee](../jurisdictions/tn.md) | `tn` | Complete | Texts | Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163. |
 | [Texas](../jurisdictions/tx.md) | `tx` | Complete | Texts | Search the committee series by number to catch entries without topic tags. |
 | [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Partial | No texts | Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings. |

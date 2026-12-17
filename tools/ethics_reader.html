@@ -206,9 +206,17 @@ function downloadButton(path,compact=false){
  return a;
 }
 function downloadControls(){
- const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md'].includes(current);
+ const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md','provenance/index.md'].includes(current);
  const directory=review||current==='jurisdictions/index.md',home=current==='index.md';
  const limits={
+   ak:'Judicial advice on former public defenders and pro bono work only.',
+   gu:'Federal post-employment advice on representing Guam only. No territorial advisory series.',
+   ky:'Judicial candidates under former canons. JE-95 vacated. Current safekeeping text missing.',
+   nh:'1913 advice on judicial and prosecutorial roles. Modern Bar texts remain external.',
+   nm:'Judicial opinions on part-time practice only. Verify current canons.',
+   pa:'1917 state lawyer conflict advice only. Modern Bar texts remain external.',
+   pr:'Historical prosecutor and notary advice. Federal excerpts have separate scope.',
+   sd:'Attorney General guidance for full-time prosecutors. Check current law and reliance.',
    il:'Cook County volunteer legal services only, 2013. No ISBA opinions.',
    ar:'Historical lawyer-legislator conflict advice adopted by the Ethics Commission.',
    az:'1920 county counsel advice. Selected court rules only.',

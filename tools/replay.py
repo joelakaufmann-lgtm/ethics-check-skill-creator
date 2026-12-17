@@ -23,32 +23,37 @@ MANUAL = {
 }
 # Other builders take separate inputs for publications recovered later.
 SUPPLEMENTS = {
-    'as': {'trial-orders.md', 'multiple-clients.md'}, 'gu': {'imputation.md', 'public-service.md'},
+    'as': {'trial-orders.md', 'multiple-clients.md', 'practice.md'}, 'gu': {'imputation.md', 'public-service.md', 'executive.md'},
     'ok': {'title-5.md', 'candidate.md'}, 'md': {'public-advisories.md'}, 'de': {'public-advisories.md'},
-    'sc': {'state-ethics.md'}, 'nh': {'court-rules.md', 'opinion-locators.md'},
+    'sc': {'state-ethics.md'}, 'nh': {'court-rules.md', 'opinion-locators.md', 'court-review.md'},
     **{code: {'opinion-locators.md'} for code in ('ak', 'co', 'nd', 'nm', 'sd')},
     'al': {'ogc-letters.md'},
     'fl': {'court-advisories.md', 'court-admission.md'},
     'dc': {'upl-scans.md', 'rule-xi-2008.md', 'conduct-orders.md',
            'discipline-2016.md', 'conduct-2015.md'},
     'nj': {'court-review.md'},
-    'mp': {'postemployment.md', 'ethics-ruling.md', 'discipline-2019.md'},
+    'mp': {'screening.md', 'postemployment.md', 'ethics-ruling.md', 'discipline-2019.md'},
     'pr': {'servicio-publico.md', 'ethics-ruling.md', 'discipline-2026.md'},
-    'vi': {'multijurisdictional.md', 'ethics-ruling.md', 'territorial-rule.md'},
+    'vi': {'federal-prosecutors.md', 'multijurisdictional.md', 'ethics-ruling.md', 'territorial-rule.md'},
     'vt': {'ethics-ruling.md', 'public-advisories.md'},
     'ga': {'admission-rules.md', 'opinions-full.md'},
     'in': {'series-review.md'},
     'mi': {'series-review.md', 'temporary-admission.md'},
     'ri': {'series-review.md', 'numbered-2025-26.md', 'competence-order.md'},
     'ia': {'commission-regulations.md'},
-    'ky': {'future-order-2027.md', 'court-review.md'},
+    'ky': {'future-order-2027.md', 'court-review.md', 'recusal.md'},
+    'wy': {'county-client.md'},
     'ar': {'advisory-leads.md'},
 }
 # The later builders replace these earlier placeholder files. Compare the
 # other base outputs normally, including their separate opinion indexes.
 REPLACED = {code: {'opinions-full.md'} for code in ('ar', 'il', 'ks', 'ms', 'wi', 'co', 'nd', 'ut')}
 REPLACED['mo'] = {'admission-discipline.md', 'disciplinary-procedure.md', 'opinions-full.md'}
-REPLACED['ky'] = {'admission-discipline.md', 'disciplinary-procedure.md'}
+REPLACED['ky'] = {'admission-discipline.md', 'disciplinary-procedure.md', 'opinions-full.md'}
+for code in ('ak', 'nh', 'nm', 'sd'):
+    REPLACED[code] = {'opinions-full.md'}
+for code in ('gu', 'pr'):
+    REPLACED[code] = {'opinions-index.md', 'opinions-full.md'}
 BROWSER = {'ms', 'ma', 'dc', 'nh'}
 # Older recoveries can contain search pages for a later build without any
 # of its source documents. If any new marker is present, run the builder so

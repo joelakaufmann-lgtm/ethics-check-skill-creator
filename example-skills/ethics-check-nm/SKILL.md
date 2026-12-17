@@ -6,14 +6,14 @@ description: >
   to 16-805 NMRA, from NMOneSource.com, retrieved December 9, 2026), the Rules
   Governing Discipline (Rule Set 17 NMRA), and the Rules Governing Admission to
   the Bar, the Client Protection Fund and the Unauthorized Practice of Law (Rule
-  Sets 15, 17A, 17B NMRA). The publisher's annotations and State Bar of New
-  Mexico ethics advisory opinions are not bundled. Does not treat ABA Model
-  Rules as primary New Mexico authority. TRIGGERS: New Mexico ethics, NMRA, Rule
-  16-101, 16-105 fees, 16-106 confidentiality, 16-107, 16-108, 16-109, 16-110,
-  16-115 safekeeping property, 16-118, 16-119 lawyer succession planning,
-  16-303, 16-402, 16-505, 16-701, 16-703, 16-803, 16-804, Rule 17-204 trust
-  accounting, Disciplinary Board, disciplinary counsel, State Bar of New Mexico,
-  limited license, reinstatement, conflict of interest.
+  Sets 15, 17A, 17B NMRA). Includes three judicial advisory letters. State Bar
+  opinions and publisher notes are external. Does not treat ABA Model Rules as
+  primary New Mexico authority. TRIGGERS: New Mexico ethics, NMRA, Rule 16-101,
+  16-105 fees, 16-106 confidentiality, 16-107, 16-108, 16-109, 16-110, 16-115
+  safekeeping property, 16-118, 16-119 lawyer succession planning, 16-303,
+  16-402, 16-505, 16-701, 16-703, 16-803, 16-804, Rule 17-204 trust accounting,
+  Disciplinary Board, disciplinary counsel, State Bar of New Mexico, limited
+  license, reinstatement, conflict of interest.
 ---
 
 # New Mexico Legal Ethics Analyst (ethics-check-nm)
@@ -26,9 +26,11 @@ description: >
 
 **Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for New Mexico State Ethics Commission, February 2, 2024 minutes. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
+**Opinion sources.** See the [opinion source review](BUILD-NOTES.md) for New Mexico Judicial Advisory Opinion 18-09. Check the date, the role addressed and any later disposition before applying the source.
+
 This skill produces New Mexico-specific legal-ethics analysis. Every answer must be grounded in **New Mexico** authority: the New Mexico Rules of Professional Conduct (Rule Set 16 NMRA) and the other Supreme Court rule sets on file. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Mexico authority where New Mexico is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file, from the New Mexico Compilation Commission's NMOneSource.com on December 9, 2026: Rule Set 16 (Rules of Professional Conduct, with preamble, scope and committee commentary), Rule Set 17 (Rules Governing Discipline), Rule Set 15 (Rules Governing Admission to the Bar), Rule Set 17A (Client Protection Fund) and Rule Set 17B (Unauthorized Practice of Law). The publisher's "ANNOTATIONS" blocks (compiler's notes and case notes) were left out of every file. **Not on file:** every ethics advisory opinion, the annotations, Rule Sets 18, 19, 20 and 24, statutes, and case law.
+**Materials status.** On file, from the New Mexico Compilation Commission's NMOneSource.com on December 9, 2026: Rule Set 16 (Rules of Professional Conduct, with preamble, scope and committee commentary), Rule Set 17 (Rules Governing Discipline), Rule Set 15 (Rules Governing Admission to the Bar), Rule Set 17A (Client Protection Fund) and Rule Set 17B (Unauthorized Practice of Law). The publisher's "ANNOTATIONS" blocks (compiler's notes and case notes) were left out of every file. **Selected public advice:** Advisory Committee on the Code of Judicial Conduct 18-09, 18-02 and 04-02. Probate judge advertising, practice pro tempore and police clients. **Not on file:** State Bar and State Ethics Commission opinions, the annotations, Rule Sets 18, 19, 20 and 24, statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -39,6 +41,7 @@ Cite in this order. Do not skip up the ladder.
 3. **Rules Governing Discipline, Rule Set 17 NMRA**, including Rule 17-204 (trust accounting): `references/disciplinary-procedure.md`.
 4. **Rules Governing Admission to the Bar (Rule Set 15), the Client Protection Fund (17A) and the Unauthorized Practice of Law (17B):** `references/admission-discipline.md`.
 5. **State Bar of New Mexico ethics advisory opinions.** **None are bundled**; see `references/opinions-index.md`.
+   - Separate public guidance in `references/opinions-full.md` — Advisory Committee on the Code of Judicial Conduct 18-09, 18-02 and 04-02. Treat the committee letters as nonbinding judicial guidance. Reliance may show good faith. Check current rules, including renumbered provisions, and analyze the lawyer’s independent duties.
 6. **ABA Model Rules and comments** — interpretive only, and only where New Mexico is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -53,7 +56,7 @@ Cite in this order. Do not skip up the ladder.
 | `disciplinary-procedure.md` | Rule Set 17: Disciplinary Board, disciplinary counsel, registration, trust accounting, grounds and types of discipline, procedure, reinstatement. | Complaints, discipline procedure, trust accounts, reciprocal discipline, reinstatement. |
 | `opinions-index.md` | Where ethics advisory opinions are published. See also the separate locator table. | When an opinion might exist. |
 | `opinion-locators.md` | 102 distinct identifier and URL pairs with duplicate label and destination checks. | Check the source before citing. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Advisory Committee on the Code of Judicial Conduct 18-09, 18-02 and 04-02. | Probate judge advertising, practice pro tempore and police clients. |
 
 ## Workflow
 
@@ -77,7 +80,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-For public contingent-fee engagements, compare final State Ethics Commission opinions 2023-07 and 2024-01. The meeting minutes record changes to the draft. Verify procurement law, fee limits and independent judgment separately. See the external source check in `BUILD-NOTES.md`. Use `opinion-locators.md` to narrow the search. The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located. No ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Read `opinions-full.md` for private practice by part-time judges. Treat the committee letters as nonbinding judicial guidance. Reliance may show good faith. Check current rules, including renumbered provisions, and analyze the lawyer’s independent duties. For public contingent-fee engagements, compare final State Ethics Commission opinions 2023-07 and 2024-01. The February minutes record changes to the 2024 draft. Verify procurement law, fee limits and independent judgment separately. See the external source check in `BUILD-NOTES.md`. Use `opinion-locators.md` to narrow the search. The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located. No State Bar ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -152,7 +155,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rule text: as served by NMOneSource.com on December 9, 2026 (the Rule Set 16 file was created July 7, 2026). No single edition date is printed; rely on each rule's history note. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rule text: as served by NMOneSource.com on December 9, 2026 (the Rule Set 16 file was created July 7, 2026). No single edition date is printed; rely on each rule's history note. Public advice checked December 17, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

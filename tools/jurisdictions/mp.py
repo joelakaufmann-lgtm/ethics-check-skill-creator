@@ -12,7 +12,9 @@ DATA = dict(
     Partial coverage. Verify later amendments, especially Rule 5(d). The incorporated ABA
     text and local ethics opinions are absent. Distinguish the Commonwealth from the
     federal district court.""",
-    body="""**Partial coverage.** On file are the 2015 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, advisory opinions and all cases except 1999 MP 3 are missing.
+    body="""**Partial coverage.** On file are the 2015 and 2019 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, advisory opinions and cases beyond selected paragraphs of 1999 MP 3 and 2025 MP 6 are missing.
+
+**Screening.** [Commonwealth v. Torres, 2025 MP 6](references/screening.md) addresses individual and office-wide disqualification. Compare ¶¶ 28–29 and 35 with Torres I and verify the certified texts before applying the result.
 
 **Research update.** [CNMI Office of the Public Auditor 2015-03](references/postemployment.md). Compare the former regulator’s involvement in permit proceedings with post-employment assistance under 1 CMC § 8543. Counsel requested the opinion, but the former employees’ status as lawyers is unconfirmed. Use it as a statutory research lead only.
 

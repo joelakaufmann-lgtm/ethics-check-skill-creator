@@ -65,3 +65,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Advisory opinion review
 
 [American Samoa Government v. Amani, 2 A.S.R.3d 71](https://asbar.org/case-law/2asr3d71/) — Track which public defender represented each co-defendant. The trial court allowed one lawyer to withdraw and denied the other two requests. Compare HCR 104 and the later Majhor order. The incorporated edition and a local advisory series remain unverified.
+
+## December 17 · practice supplement
+
+[Practice authority](references/practice.md) · Chrome supplied [§ 31.0104](https://asbar.org/code-annotated/31-0104-unauthorized-practice-of-law-penalty/), [Parisi, Part II](https://asbar.org/10asr2d106/) and [Pene, unauthorized practice analysis](https://asbar.org/case-law/american-samoa-govt-pene-v/). Only statute and judicial text are extracted under the government edicts rationale. Excludes Bar headnotes, annotations, site material and external model text. See `tools/build_practice12.py` for source checks and excerpt boundaries.
+
+## Opinion source review
+
+[American Samoa High Court, Parisi v. Parisi](https://asbar.org/10asr2d106/) — Determine whose claim is being pursued and who benefits. Compare a nominal assignment with letters and negotiations on another’s behalf. Verify High Court authorization, the edition incorporated by HCR 104 and any local advisory publication.

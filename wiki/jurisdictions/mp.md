@@ -3,14 +3,14 @@ type: Checklist
 title: Northern Mariana Islands
 description: Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 tags: [ethics, us, partial, mp]
-generated: { by: Codex, at: 2026-12-17T08:13:37Z }
+generated: { by: Codex, at: 2026-12-17T14:40:02Z }
 sources:
   - id: example-skills-ethics-check-mp-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
     title: Northern Mariana Islands build notes
     pinpoint: Sources, edition and coverage
-    sha256: 20bfd21dce67d761ff90707e82a565192c1625953bdc9ce252e5a22999182267
+    sha256: 3dca88336f27881564091231f060ff6b09cdf7a01c3bd250642d0858b02aec55
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Northern Mariana Islands
@@ -30,7 +30,7 @@ opinions: No texts
 
 > **Open question.** The signed Rule 5(d) order is missing. The examination order and the admission volume use different numbers for local essays. [Compare the two citations](../topics/editions.md).
 
-Check the 2019 discipline compilation and 2025 admission rules against later orders. The post-employment guide links to a government ethics opinion and includes statutory text. Rule 5(d) and lawyer advisory coverage remain unresolved. [Library entry](../../example-skills/README.md)
+Compare the 2019 discipline compilation and 2025 admission rules against later orders. The Torres decision addresses prosecutor screening. The operative Rule 5(d) order and local advisory coverage remain unresolved. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -40,11 +40,15 @@ Obtain the signed February 12, 2026 Rule 5(d) order for the text and effective d
 
 [Northern Mariana Islands Rule 5(d) adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary confirms a February 12, 2026 adoption order for confidentiality in voluntary lawyer assistance. Obtain the signed order and check exceptions and reporting duties before advising on disclosure. The announcement cannot establish the rule’s precise scope.
 
+## Opinion source review
+
+[Commonwealth v. Torres, 2025 MP 6](https://cnmilaw.org/pdf/supreme/2025-MP-06.pdf) — Trace each prosecutor’s access to privileged information, reporting line and disqualification. Compare the evidence of screening for other lawyers in ¶¶ 28–29 and 35. Obtain the certified decision and signed Rule 5(d) order. No local lawyer advisory was verified.
+
+The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
+
 ## Advisory opinion review
 
 [CNMI Office of the Public Auditor 2015-03](https://opa.cnmi.gov/wp-content/uploads/2026/03/72815-GovernmentEthicsCodeAdvisoryOpinionon2015-03.pdf) — Compare the former regulator’s involvement in permit proceedings with post-employment assistance under 1 CMC § 8543. Counsel requested the opinion, but the former employees’ status as lawyers is unconfirmed. Use it as a statutory research lead only.
-
-The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -62,6 +66,7 @@ The checks below describe earlier searches. See the [latest review](../advisorie
 | [Admission and related materials](../../example-skills/ethics-check-mp/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-mp/references/disciplinary-procedure.md) | Procedure and source notes |
 | [Opinion leads](../../example-skills/ethics-check-mp/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-mp/references/opinions-full.md) | No opinion texts bundled |
+| [Prosecutor screening · Torres](../../example-skills/ethics-check-mp/references/screening.md) | Selected paragraphs of the 2025 Torres screening decision. |
 | [Post-employment restrictions](../../example-skills/ethics-check-mp/references/postemployment.md) | Sections 8543 and 8561(j) and a locator for the July 2015 advisory. |
 | [2019 discipline rules](../../example-skills/ethics-check-mp/references/discipline-2019.md) | Does not include 2026 Rule 5(d) |
 | [Court decision](../../example-skills/ethics-check-mp/references/ethics-ruling.md) | In re Feliciano, 1999 MP 3 |

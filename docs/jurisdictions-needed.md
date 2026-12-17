@@ -2,9 +2,26 @@
 
 December 17, 2026 · [U.S. inventory](../example-skills/README.md) · [International inventory](../example-skills/INTERNATIONAL.md) · [Wiki](../wiki/index.md)
 
-**All 56 U.S. jurisdictions have installable skills.** The directory rates 12 Partial and 44 Complete. There are no remaining U.S. stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
+**All 56 U.S. jurisdictions have installable skills.** The directory rates 4 Partial and 52 Complete. There are no remaining U.S. stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
 
 [Download a skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Review the source checklist](us-completion-plan.md) · [Check collection priorities](../example-skills/DOWNLOADS-NEEDED.md) · [Check publisher terms](../example-skills/TERMS-AUDIT.md)
+
+## Eight moved to Complete in the fifth review
+
+[Download the 12 reviewed skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md) · [Opinion sources and limits](../wiki/provenance/index.md) · [Four remaining gaps](#4-us-skills-rated-partial)
+
+The directory counts a skill as Complete when it has material on conduct, admission or related rules, disciplinary procedure and lawyer advice. Check the date, jurisdiction and public role before using the advice. These eight additions do not supply current local Bar collections. If [Maine’s build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) govern, the split is 51 Complete and 5 Partial.
+
+| Jurisdiction | Advice added | Remaining check |
+| --- | --- | --- |
+| [Alaska](../wiki/jurisdictions/ak.md) | Commission on Judicial Conduct 2019-01 and 2004-01 on former public defenders and judicial encouragement of pro bono work. | Rule 19’s defense concerns the requesting judge. Check the withdrawal of 76-4 under 89-2 and reconcile Bar references 2001-1, 2022-1 and 2023-1. |
+| [Guam](../wiki/jurisdictions/gu.md) | Federal Office of Legal Counsel, 20 Op. O.L.C. 326 (1996), on a former Navy lawyer representing Guam in the same litigation. | Verify 18 U.S.C. § 207(a)(1). Obtain territorial guidance separately. Compare 4 GCA Chapter 15 with the different issues in 2024 Guam 18, ¶¶ 84–85 and 2026 Guam 4. |
+| [Kentucky](../wiki/jurisdictions/ky.md) | The Supreme Court adopted JE-98 in Shake and vacated JE-95 in McDonald. Use the latter only for history. The court’s separate review of JE-101 addresses disclosure and recusal. | Confirm the judicial candidate rules, JE-54 and JE-61. Obtain current SCR 3.130(1.15), verify 2.2 and compare the 12 admission and discipline copies. Check Order 2026-42’s scheduled July 1, 2027 effective date. The 385 KBA links remain external. |
+| [New Hampshire](../wiki/jurisdictions/nh.md) | Attorney General’s 1913 letter to Justice Gage on impartiality and prosecution. A 1985 court order covers part-time judges serving as town counsel. | Confirm current Rule 1.12A and the eight unconfirmed court rule copies. Resolve three number strings with multiple Bar links and check the original 1983-4/5. |
+| [New Mexico](../wiki/jurisdictions/nm.md) | Judicial committee opinions 18-09, 18-02 and 04-02 on private practice and part-time judicial service. | Reliance may show good faith. Check the current judicial code and lawyer rules. Obtain final State Ethics Commission 2023-07 and 2024-01 for procurement and check separate Bar terms. |
+| [Pennsylvania](../wiki/jurisdictions/pa.md) | Attorney General’s 1917 letter on a salaried state lawyer defending a prosecution. | Check current client conflicts and public employment restrictions. Verify Rule 403 and seek permission for PBA 2020-300, joint 2024-200 and Philadelphia opinions. |
+| [Puerto Rico](../wiki/jurisdictions/pr.md) | The 1901 Attorney-General’s advice covers a prosecutor acting as a notary. A 1902 recommendation and a 1981 federal memorandum supplement it. | Check current Spanish rules on conflicts, notarial practice and public service, including Rule 1.11. Seek local OEG or Colegio guidance. The 1902 letter does not decide admission. |
+| [South Dakota](../wiki/jurisdictions/sd.md) | Attorney General Official Opinion 24-01 addresses outside practice by full-time state’s attorneys. | Page 1 cites two statutes. Section 7-16-19 contains the full-time restriction. Check § 7-16-9 for public litigation duties, verify later law, assess conflicts and obtain Bar reprint permission. |
 
 ## Fourteen moved to Complete in the fourth review
 
@@ -75,40 +92,20 @@ The second review covers the 38 skills that remained Partial after the first rou
 | [Virginia](../wiki/jurisdictions/va.md) | Conduct rules, Paragraph 13, Part One A and 23 Supreme Court LEO orders indexed. Text for 21 orders includes selected opinions and amendments. | For LEO 1890, follow the April 2020 vacatur to the January 2021 modified approval. Verify the two scanned orders, remaining Bar opinions and general examination rules separately. |
 | [West Virginia](../wiki/jurisdictions/wv.md) | Conduct, admission, discipline and searchable OCR for 112 Board records across 488 pages, including notices. Verify scans and vacaturs. | Read the scan before quoting any OCR. Check the eight vacated items and reconcile the dates on the 2012 order. Confirm the requesting lawyer and forum before assigning weight under Rule 2.16. |
 
-## 12 U.S. skills rated Partial
+## 4 U.S. skills rated Partial
 
-Each linked entry gives an issuer or court source and a research question. Confirm access and reuse terms separately before collecting texts. Court decisions and statutory sources do not themselves fill the advisory category.
+All four still need a verified lawyer advisory that can be redistributed. Court decisions, statutory provisions and memoranda on investigative jurisdiction support research without filling that category. Check [publisher terms](../example-skills/TERMS-AUDIT.md) before collecting or distributing additional material.
 
-### Obtain the missing advisory sources for the territories · 5
-
-| Jurisdiction | Next check |
-| --- | --- |
-| [American Samoa](../wiki/jurisdictions/as.md) | Establish which ABA edition Rule 104 incorporates and how lawyers may consult it. Check for an issuing committee and public advisory texts separately from Amani and the trial orders. |
-| [Guam](../wiki/jurisdictions/gu.md) | Check the 4 GCA Chapter 15 source and amendments against the governing lawyer rules. Obtain any published lawyer advice separately from the judicial discussion in 2026 Guam 4. |
-| [Northern Mariana Islands](../wiki/jurisdictions/mp.md) | Obtain OPA 2015-03 and verify the law governing former public employees. Locate the signed February 12, 2026 Rule 5(d) order, reconcile exam citations and verify Rule 3(1) incorporation. |
-| [Puerto Rico](../wiki/jurisdictions/pr.md) | Check the public-service consultation process and any published OEG advice. Confirm the governing Spanish Rule 1.11, effective dates and translation before using a disciplinary decision. |
-| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | Compare 2021 VI 24 with the disqualification decision in 2020 VI 4. Verify the disciplinary body under Rule 207 and locate a permitted advisory series. |
-
-### Confirm court publications and reconcile opinion sources · 3
-
-| Jurisdiction | Next check |
-| --- | --- |
-| [Kentucky](../wiki/jurisdictions/ky.md) | Obtain current SCR 3.130(1.15), verify 2.2 and compare the 12 new rule copies. Keep Order 2026-42 separate until its scheduled July 1, 2027 effective date. Check the 385 links and obtain permission for KBA texts. Verify continued validity of judicial opinions JE-54 and JE-61. |
-| [New Hampshire](../wiki/jurisdictions/nh.md) | Resolve three number strings with multiple paths. Check the eight Descrybe rule copies against the court, recover Bar comments and verify reuse terms for opinion texts. |
-| [Pennsylvania](../wiki/jurisdictions/pa.md) | Confirm Rule 403 against the orders for emeritus status. Obtain permission for PBA 2020-300 and joint 2024-200. Review the four municipal opinions separately under Philadelphia’s terms. |
-
-### Check opinion status, editions and redistribution terms · 4
-
-| Jurisdiction | Next check |
-| --- | --- |
-| [Alaska](../wiki/jurisdictions/ak.md) | Check the withdrawal of 76-4 under 89-2. Confirm 2001-1, 2022-1 and 2023-1 against the originals and reconcile the two lists before requesting reprint rights. |
-| [New Mexico](../wiki/jurisdictions/nm.md) | Compare final 2023-07 and 2024-01 against the adoption record and the procurement law on the engagement date. Confirm the status and terms for the separate Bar sources. |
-| [South Dakota](../wiki/jurisdictions/sd.md) | Resolve §§ 7-16-9 and 7-16-19 in the 2024 attorney general lead. Verify the State Bar entries, amendments and permission before distributing any text. |
-| [Wyoming](../wiki/jurisdictions/wy.md) | Check 2016-03 against Committee Rule 6(d) for judges in practice. Check AGO 1983-008 against current authority for the specific public entity. Reconcile Rule 1.15 versions and the former section 25 advisory process. Verify reprint rights. |
+| Jurisdiction | This review | What would close the gap |
+| --- | --- | --- |
+| [American Samoa](../wiki/jurisdictions/as.md) | A.S.C.A. § 31.0104, Parisi and Pene help identify unauthorized practice. | Identify the issuing authority and a published lawyer advisory. Confirm the ABA edition incorporated by High Court Rule 104 and how it can be consulted. |
+| [Northern Mariana Islands](../wiki/jurisdictions/mp.md) | Torres, 2025 MP 6, distinguishes an individual prosecutor from the office in disqualification analysis. | Verify the final publication, obtain OPA 2015-03 and check its role and reuse terms. Locate the signed February 12, 2026 Rule 5(d) order, reconcile exam citations and confirm Rule 3(1) incorporation. |
+| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | The 1980 federal memorandum concerns FBI authority to assist the U.S. Attorney. It answers a jurisdictional question. | Identify a local source addressing lawyer conduct and permission to distribute it. Compare 2021 VI 24 and 2020 VI 4, then confirm the disciplinary body under Rule 207. |
+| [Wyoming](../wiki/jurisdictions/wy.md) | A research guide addresses the county-client question and the example of a weed and pest district in AGO 1983-008. The opinion remains external. | Confirm reuse rights and current authority for the particular public client. Check judicial opinion 2016-03 against Committee Rule 6(d), reconcile Rule 1.15 versions and verify the former section 25 advisory procedure. |
 
 ## Nine previously Complete skills still need checks
 
-**Maine has conflicting ratings.** The directory counts it as Complete. Its [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) say Partial. Using the latter would change the split to 43 Complete and 13 Partial, with the same 56 installable U.S. skills.
+**Maine has conflicting ratings.** The directory counts it as Complete. Its [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) say Partial. Using the latter would change the split to 51 Complete and 5 Partial, with the same 56 installable U.S. skills.
 
 | Jurisdiction | Remaining check |
 | --- | --- |

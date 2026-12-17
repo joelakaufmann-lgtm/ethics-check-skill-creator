@@ -6,15 +6,15 @@ description: >
   (South Dakota Legislature copy retrieved 2026-12-09; rule text without
   comments), SDCL chapter 16-19 on discipline of attorneys with the Disciplinary
   Board rules of procedure, and SDCL chapters 16-16 (admission), 16-17 (State
-  Bar) and 16-18 (powers and duties of attorneys, trust accounting). State Bar
-  of South Dakota ethics opinions are not bundled; the skill points to them.
-  Does not treat ABA Model Rules as primary South Dakota authority. TRIGGERS:
-  South Dakota ethics, South Dakota Rules of Professional Conduct, SDCL 16-18,
-  SDCL 16-19, Disciplinary Board, State Bar of South Dakota, Board of Bar
-  Examiners, Rule 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.5, 7.1,
-  7.2, 7.3, 8.3, 8.4, confidentiality, conflict of interest, trust account,
-  fees, advertising, reporting misconduct, attorney discipline, reinstatement,
-  pro hac vice.
+  Bar) and 16-18 (powers and duties of attorneys, trust accounting). AG 24-01 on
+  prosecutors in private practice is included. State Bar opinions remain
+  external. Does not treat ABA Model Rules as primary South Dakota authority.
+  TRIGGERS: South Dakota ethics, South Dakota Rules of Professional Conduct,
+  SDCL 16-18, SDCL 16-19, Disciplinary Board, State Bar of South Dakota, Board
+  of Bar Examiners, Rule 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2,
+  5.5, 7.1, 7.2, 7.3, 8.3, 8.4, confidentiality, conflict of interest, trust
+  account, fees, advertising, reporting misconduct, attorney discipline,
+  reinstatement, pro hac vice.
 ---
 
 # South Dakota Legal Ethics Analyst (ethics-check-sd)
@@ -27,9 +27,11 @@ description: >
 
 **Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for South Dakota Attorney General Official Opinion 24-01. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
+**Opinion sources.** See the [opinion source review](BUILD-NOTES.md) for South Dakota Attorney General Official Opinion 24-01. Check the date, the role addressed and any later disposition before applying the source.
+
 This skill produces South Dakota-specific legal-ethics analysis. Every answer must be grounded in **South Dakota** authority: the South Dakota Rules of Professional Conduct (Appendix to SDCL Chapter 16-18) and SDCL chapters 16-16 through 16-19. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate South Dakota authority where South Dakota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, as the South Dakota Legislature publishes them: the Rules of Professional Conduct (58 rule headings, Preamble and Scope; no comments are printed), SDCL chapter 16-19 with its appendix, and SDCL chapters 16-16, 16-17 and 16-18. **Not on file:** every State Bar ethics opinion, any comments to the rules, and case law.
+**Materials status.** On file in full, as the South Dakota Legislature publishes them: the Rules of Professional Conduct (58 rule headings, Preamble and Scope; no comments are printed), SDCL chapter 16-19 with its appendix, and SDCL chapters 16-16, 16-17 and 16-18. **Selected public advice:** Attorney General Official Opinion 24-01. Full-time state’s attorneys and private work. **Not on file:** every State Bar ethics opinion, any comments to the rules, and case law.
 
 ## Authority Hierarchy
 
@@ -40,6 +42,7 @@ Cite in this order. Do not skip up the ladder.
 3. **SDCL chapter 16-19, Discipline of Attorneys**, with the Rules of Procedure of the Disciplinary Board. Full text: `references/disciplinary-procedure.md`.
 4. **SDCL chapters 16-16 (admission), 16-17 (the State Bar) and 16-18 (powers and duties of attorneys).** Full text: `references/admission-discipline.md`.
 5. **State Bar of South Dakota ethics opinions.** **None are bundled**; see `references/opinions-index.md`.
+   - Separate public guidance in `references/opinions-full.md` — Attorney General Official Opinion 24-01. Read the full opinion and compare §§ 7-16-9 and 7-16-19 in the applicable code. Separate administrative guidance from the lawyer rules and never promise immunity.
 6. **ABA Model Rules and comments** — interpretive only, and only where South Dakota is silent or ambiguous. The South Dakota text on file prints no comments.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -54,7 +57,7 @@ Cite in this order. Do not skip up the ladder.
 | `disciplinary-procedure.md` | SDCL chapter 16-19 and the Disciplinary Board rules of procedure, full text. | Complaints, investigation, kinds of discipline, reciprocal discipline, reinstatement, confidentiality. |
 | `opinions-index.md` | Where ethics opinions are published. See also the separate locator table. | When an opinion might exist. |
 | `opinion-locators.md` | 148 opinion number lines across 34 year tabs with selected numerical rule clues. | Check the source before citing. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Attorney General Official Opinion 24-01. | Full-time state’s attorneys and private work. |
 
 ## Workflow
 
@@ -78,7 +81,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-For private work by a full-time state’s attorney, check Official Opinion 24-01. Its first page uses two different statutory numbers. Verify both sections and identify any pending proceeding. Check independent client conflicts. See the external source check in `BUILD-NOTES.md`. Use `opinion-locators.md` to narrow the search. Use the 2025 tab to locate 2025-01 on conflicts in postconviction representations. Verify current and former client duties and the exact proceeding. Public redistribution of Bar opinion text remains restricted. No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of South Dakota ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Read `opinions-full.md` for outside work by public prosecutors. Read the full opinion and compare §§ 7-16-9 and 7-16-19 in the applicable code. Separate administrative guidance from the lawyer rules and never promise immunity. Page 1 names both sections. Identify the client, forum and proceeding and check independent conflicts. See the external source check in `BUILD-NOTES.md`. Use `opinion-locators.md` to narrow the search. Use the 2025 tab to locate 2025-01 on conflicts in postconviction representations. Verify current and former client duties and the exact proceeding. Public redistribution of Bar opinion text remains restricted. No State Bar ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of South Dakota ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -152,7 +155,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct and SDCL chapters 16-16 to 16-19: South Dakota Legislature copy retrieved 2026-12-09 (no edition date printed; latest rule source note seen: effective March 5, 2025). Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct and SDCL chapters 16-16 to 16-19: South Dakota Legislature copy retrieved 2026-12-09 (no edition date printed; latest rule source note seen: effective March 5, 2025). Public advice checked December 17, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

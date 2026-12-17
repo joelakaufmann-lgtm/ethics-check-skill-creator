@@ -116,19 +116,34 @@ def render_indexes(notes):
     opinions = checks('Opinion reuse review')
     authority = checks('Authority and scope review')
     advisories = checks('Advisory opinion review')
-    changes = [n for n, _ in advisories if n['coverage'] == 'Complete']
-    home.extend([f"**[Advisory opinion review](advisories/index.md)** · {len(advisories)} skills reviewed · "
+    provenance = checks('Opinion source review')
+    changes = [n for n, _ in provenance if n['coverage'] == 'Complete']
+    home.extend([f"**[Opinion source review](provenance/index.md)** · {len(provenance)} skills reviewed · "
                  f"{len(changes)} now complete by category", '', links(changes, ''), '',
-                 'Check the issuing body and the lawyer’s role. Some opinions cover public employment, '
-                 'judicial candidates or part-time judges. The download notices identify these limits.', '',
+                 'Check the date, issuer and role beside each download. The advice for Guam concerns '
+                 'federal law. Several letters predate modern conduct rules.', '',
+                 f'[Advisory opinion review](advisories/index.md) · {len(advisories)} earlier checks · '
                  f'[Authority and scope review](authority/index.md) · {len(authority)} earlier checks · '
                  f'[Opinion reuse review](reuse/index.md) · {len(opinions)} earlier opinion checks · '
                  f'[U.S. coverage review](coverage/index.md) · {len(reviewed)} earlier source checks', ''])
+    source_review = ['# Opinion source review', '',
+                     '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
+                     '[Remaining research](../../docs/jurisdictions-needed.md)', '',
+                     f'December 17, 2026 · **{len(provenance)} previously partial skills** reviewed. '
+                     f'The U.S. directory lists **{counts["Complete"]} complete** and **{counts["Partial"]} partial**. '
+                     '[Maine](../jurisdictions/me.md) has conflicting labels.', '',
+                     'Complete means the package has some material on conduct, admission, discipline and opinions. '
+                     'Check each opinion’s issuer, date, client and later history. '
+                     'A court decision alone or an index leaves the advisory category open.', '',
+                     '[How to read an opinion](../topics/opinions.md) · '
+                     '[Reuse conditions](../../example-skills/TERMS-AUDIT.md) · '
+                     '[Previous review](../advisories/index.md)']
     latest = ['# Advisory opinion review', '',
               '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
               '[Remaining research](../../docs/jurisdictions-needed.md)', '',
               f'December 17, 2026 · **{len(advisories)} previously partial skills** reviewed. '
               f'The U.S. directory now lists **{counts["Complete"]} complete** and **{counts["Partial"]} partial**.', '',
+              'Earlier findings are grouped by current coverage. See the [opinion source review](../provenance/index.md).', '',
               'Complete means the skill has some conduct, admission, discipline and advisory material. '
               'Check the role, date and issuer. Public employment and judicial ethics can impose duties '
               'separate from a lawyer’s obligations to a client.', '',
@@ -138,12 +153,12 @@ def render_indexes(notes):
              '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
              '[Remaining research](../../docs/jurisdictions-needed.md)', '',
              f'December 16, 2026 · **{len(authority)} previously partial skills** reviewed. '
-             'Earlier findings are grouped by current coverage. See the [latest review](../advisories/index.md) for updates.', '',
+             'Earlier findings are grouped by current coverage. See the [latest review](../provenance/index.md) for updates.', '',
              'Complete means at least some conduct, admission, discipline and advisory material is included. '
              'For public lawyers, check statutory restrictions separately from professional conduct rules. '
              'Confirm the date, issuer, scope and [reuse conditions](../../example-skills/TERMS-AUDIT.md).']
     reuse = ['# Opinion reuse review', '',
-             '[Home](../index.md) · [Latest advisory review](../advisories/index.md) · '
+             '[Home](../index.md) · [Latest review](../provenance/index.md) · '
              '[Remaining research](../../docs/jurisdictions-needed.md)', '',
              f'December 16, 2026 · **{len(opinions)} previously partial skills** reviewed. '
              'These earlier findings are grouped by current coverage. Open a jurisdiction for subsequent recoveries.', '',
@@ -161,7 +176,8 @@ def render_indexes(notes):
                 'An index alone leaves a gap. Check the date, issuing body, amendments and any limits on reuse. '
                 'Select the jurisdiction to inspect its references or download the package directly.']
     for status, heading in [('Complete', 'Now complete by category'), ('Partial', 'Still partial')]:
-        for page, rows in [(coverage, reviewed), (reuse, opinions), (scope, authority), (latest, advisories)]:
+        for page, rows in [(coverage, reviewed), (reuse, opinions), (scope, authority), (latest, advisories),
+                           (source_review, provenance)]:
             group = [(n, point) for n, point in rows if n['coverage'] == status]
             page.extend(['', f'## {heading} · {len(group)}', '',
                          '| Jurisdiction | Source and next check |', '|---|---|'])
@@ -176,7 +192,7 @@ def render_indexes(notes):
                  f"**{counts['Complete']} complete** by category · **{counts['Partial']} partial** · "
                  f"**{len(us)-len(stubs)} installable**. Check edition limits even when every category has material.", ''])
     directory = ['# Jurisdiction and skill directory', '',
-                 '[Home](../index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
+                 '[Home](../index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
                  '## United States', '',
                  'Choose a jurisdiction to see its files. “Texts” means at least some opinion material '
                  'is present, possibly for a specialist committee only. Check revisions and gaps. '
@@ -212,7 +228,7 @@ def render_indexes(notes):
     review.extend(['', '## Where a source is missing', ''])
     if stubs:
         review.extend(['**Stubs** — ' + links(stubs), ''])
-    review.extend(['**U.S. coverage** — [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
+    review.extend(['**U.S. coverage** — [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
                    '**Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), '
                    '[Missouri](../jurisdictions/mo.md) and [New Jersey](../jurisdictions/nj.md) '
                    'have conduct text awaiting confirmation. Also verify the Kentucky and Missouri admission and discipline excerpts, New Jersey’s Part I rules '
@@ -249,6 +265,7 @@ def render_indexes(notes):
         'index.md':home, 'topics/index.md':guides, 'jurisdictions/index.md':directory,
         'coverage/index.md':coverage, 'reuse/index.md':reuse, 'authority/index.md':scope,
         'advisories/index.md':latest,
+        'provenance/index.md':source_review,
         'review/index.md':review,
         'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
 

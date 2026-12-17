@@ -2,15 +2,15 @@
 type: Checklist
 title: Pennsylvania
 description: Distinguish the historical Rule 403 reservation from the later emeritus rule.
-tags: [ethics, us, partial, pa]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+tags: [ethics, us, complete, pa]
+generated: { by: Codex, at: 2026-12-17T14:40:02Z }
 sources:
   - id: example-skills-ethics-check-pa-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-pa/BUILD-NOTES.md
     title: Pennsylvania build notes
     pinpoint: Sources, edition and coverage
-    sha256: 0ea7e3e16e1944f0320b624d64042afd504fe9d83ba8914334447c3b63bdd188
+    sha256: 860b505f4da2acca56b7cdf7c894ecf319db571821b17d26d46ba7d1ae9d5fe6
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Pennsylvania
@@ -18,17 +18,17 @@ document_kind: research-guide
 trigger: Distinguish the historical Rule 403 reservation from the later emeritus rule.
 origin: seeded
 code: pa
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Pennsylvania
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-pa](../../example-skills/ethics-check-pa/SKILL.md) · [Build notes](../../example-skills/ethics-check-pa/BUILD-NOTES.md)
+**Complete** · [ethics-check-pa](../../example-skills/ethics-check-pa/SKILL.md) · [Build notes](../../example-skills/ethics-check-pa/BUILD-NOTES.md)
 
-Chapters 71, 81, 82 and 83 of 204 Pa. Code cover conduct, IOLTA, discipline, admission and CLE through October 3, 2026. Two Bar opinions and four municipal opinions have links only. [Library entry](../../example-skills/README.md)
+Chapters 71, 81, 82 and 83 of 204 Pa. Code cover conduct, IOLTA, discipline, admission and CLE through October 3, 2026. Historical advice from 1917 is included. Two Bar and four municipal opinions remain external. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -38,11 +38,15 @@ Use the second Rule 403 heading for emeritus status. Check the 2018 adoption and
 
 [Pennsylvania and Philadelphia Joint Formal Opinion 2024-200](https://www.padisciplinaryboard.org/attorney-news-june-2024) — The Disciplinary Board’s June 2024 bulletin links the two associations’ AI opinion and identifies it as advisory. Before filing, verify each citation against the original decision and apply Pennsylvania Rule 3.3. Obtain the full opinion from the publisher and check reuse terms.
 
+## Opinion source review
+
+[Pennsylvania Attorney General · Attorneys at Law (1917)](https://www.attorneygeneral.gov/wp-content/uploads/1917_1918_AG_Brown_opinions.pdf#page=355) — Historical advice only. Check current Rules 1.7 and 1.11, agency restrictions and the government client’s role before considering private defense. Bar and Philadelphia opinions remain external.
+
+The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
+
 ## Advisory opinion review
 
 [Philadelphia Board of Ethics General Counsel 2024-502](https://www.phila.gov/ethicsboard/Advisory%20Opinions/gc.op.2024-502.pdf) — Identify how a lawyer in City service received a referral and whether a City transaction or nonpublic information was involved. Four municipal links are separate from the two bar opinions. The City restricts republication. Use the later Rule 403 heading for emeritus status.
-
-The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -61,7 +65,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-pa/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-pa/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-pa/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-pa/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-pa/references/opinions-full.md) | Two Bar and four municipal opinion links |
+| [Opinion leads](../../example-skills/ethics-check-pa/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-pa/references/opinions-full.md) | One full 1917 Attorney General’s letter on a salaried state lawyer defending a prosecution. |
 
 ## Compare
 

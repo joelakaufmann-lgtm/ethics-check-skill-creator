@@ -58,3 +58,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Advisory opinion review
 
 [CNMI Office of the Public Auditor 2015-03](https://opa.cnmi.gov/wp-content/uploads/2026/03/72815-GovernmentEthicsCodeAdvisoryOpinionon2015-03.pdf) — Compare the former regulator’s involvement in permit proceedings with post-employment assistance under 1 CMC § 8543. Counsel requested the opinion, but the former employees’ status as lawyers is unconfirmed. Use it as a statutory research lead only.
+
+## December 17 · practice supplement
+
+[Prosecutor screening](references/screening.md) · ¶¶ 28, 29 and 35 from the [Law Revision Commission slip opinion](https://cnmilaw.org/pdf/supreme/2025-MP-06.pdf). Court text only, extracted with `tools/build_practice12.py`. Compare the certified opinion. Six recent Public Auditor summaries (2025-01 through 2025-05 and 2026-01) were also checked. A staff lawyer signing a summary does not establish that the requester was a lawyer seeking professional guidance. No summary is reproduced.
+
+## Opinion source review
+
+[Commonwealth v. Torres, 2025 MP 6](https://cnmilaw.org/pdf/supreme/2025-MP-06.pdf) — Trace each prosecutor’s access to privileged information, reporting line and disqualification. Compare the evidence of screening for other lawyers in ¶¶ 28–29 and 35. Obtain the certified decision and signed Rule 5(d) order. No local lawyer advisory was verified.

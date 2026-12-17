@@ -44,8 +44,15 @@ class WesternPublicLawyerTests(unittest.TestCase):
         self.assertIn('Do not apply lawyer Rule 1-522', read('ut'))
         self.assertIn('nor the Commission on Judicial Discipline is bound', read('co'))
 
-    def test_external_sources_remain_limited(self):
+    def test_external_sources_and_later_official_texts(self):
         for code, marker in [('ak', '2022-1-1.pdf'), ('sd', '7-16-19'),
                              ('nm', '2024-01'), ('wy', 'AGO 1983-008')]:
             self.assertIn(marker, read(code, 'BUILD-NOTES'))
-            self.assertNotIn('[Original publication](', read(code))
+            if code == 'wy':
+                self.assertNotIn('[Original publication](', read(code))
+            elif code == 'sd':
+                self.assertIn('Printed citation discrepancy', read(code))
+                self.assertIn('7-16-19', read(code))
+                self.assertIn('## 24-01 ·', read(code))
+            else:
+                self.assertNotIn(marker, read(code))

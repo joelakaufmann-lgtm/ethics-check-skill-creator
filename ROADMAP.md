@@ -6,18 +6,24 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 17, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 44 Complete and 12 Partial. The [advisory opinion review](wiki/advisories/index.md) ([26 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)) added 14 entries to Complete by category. Several contain advice limited to specific public or judicial roles. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
+As of December 17, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 52 Complete and 4 Partial. The [opinion source review](wiki/provenance/index.md) ([12 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)) brought eight more to Complete by category. Using Maine’s build notes would give 51 Complete and 5 Partial. The [advisory opinion review](wiki/advisories/index.md) ([26 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)) added 14 entries to Complete by category. Several contain advice limited to specific public or judicial roles. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
 
-### Priorities for the 12 Partial jurisdictions
+### Priorities for the four Partial jurisdictions
 
-- **Five territories.** Check for publicly distributable lawyer advisory texts. Verify American Samoa’s incorporated rules, Guam’s public service restrictions, the Northern Mariana Islands’ signed amendment, Puerto Rico’s consultations and the Virgin Islands’ temporary practice exceptions.
-- **Kentucky, New Hampshire and Pennsylvania.** Reconcile court publications and restricted Bar materials. Confirm Kentucky’s missing trust rule and New Hampshire’s three ambiguous identifier groups before expanding those indexes.
-- **Alaska, New Mexico, South Dakota and Wyoming.** Check changes in status, public-lawyer advice, underlying statutes and specific republication terms.
+All four lack a confirmed lawyer advisory that can be redistributed. See the [remaining work by jurisdiction](docs/jurisdictions-needed.md#4-us-skills-rated-partial).
+
+- **American Samoa.** Confirm the Rule 104 reference and locate a lawyer advisory separate from the unauthorized-practice statute and decisions.
+- **Northern Mariana Islands.** Locate OPA 2015-03 and the signed Rule 5(d) order. Check the final version of Torres, 2025 MP 6.
+- **U.S. Virgin Islands.** Identify an ethics opinion addressing counsel’s duties. The federal investigative memorandum addresses jurisdiction.
+- **Wyoming.** Check the effect and redistribution terms of AGO 1983-008 and judicial opinion 2016-03.
+
+Continue seeking modern local advice even where a historical or federal opinion covers the fourth category. In particular, check local public employment law in Guam, current conflicts in New Hampshire, Pennsylvania and Puerto Rico, and the limits of reliance in Alaska, New Mexico and South Dakota.
 
 ### Additional checks for existing skills
 
 | Jurisdiction | What is missing | What is in the way |
 |---|---|---|
+| Kentucky | Obtain the current trust rule, confirm 2.2 and verify KBA reuse terms. | Judicial advice is limited to court-reproduced opinions. Check JE-98 against the current canons, keep vacated JE-95 historical and read the review of JE-101 separately. |
 | Hawaii | Separate trust accounting rules, examiner procedures and amendment checks | The three court compilations and linked Board opinions are [on file](example-skills/ethics-check-hi/BUILD-NOTES.md). Judiciary updates require browser saves. |
 | Northern Mariana Islands | **Obtain the signed February 12, 2026 Rule 5(d) amendment order** and check for local ethics opinions. | The [Judiciary confirmed adoption](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [2015 order and September 2019 compilation](example-skills/ethics-check-mp/BUILD-NOTES.md) end Rule 5 at (c). |
 | California | Verify amendments since the 2026 editions, remaining State Bar divisions, Rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions). | Check operative dates. The former opinion host restricts automated collection. |

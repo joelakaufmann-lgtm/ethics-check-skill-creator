@@ -71,3 +71,11 @@ See [the index](references/opinions-index.md) for the second locator, the rule v
 ## Advisory opinion review
 
 [Wyoming Judicial Ethics Advisory Committee 2016-03](https://www.wyocourts.gov/app/uploads/2025/02/201603.pdf) — Identify the municipal judge’s own court and the scope of the criminal defense practice. Compare the December 2025 version of Rule 6(d) before asserting good-faith reliance. The separate county-client question is addressed in AGO 1983-008. Both remain external.
+
+## December 17 · practice supplement
+
+[County-client guide](references/county-client.md) · checked the Legislature’s [eight-page scan of AGO 1983-008](https://wyoleg.gov/InterimCommittee/2019/05-20191024AGOpiniononCountyBoardRep.pdf), SHA-256 `3ca53cc245ba987e30f2ac5b16f7ef5af5fbcb6c1d99ed4144a759460d804596`. Its last page is blank. The file supplies research leads on the ten bodies on page 1. Only original questions and pinpoint references are included. No affirmative reuse basis was established for the letter. The Judicial Ethics Committee PDF for 2016-03 remained unavailable.
+
+## Opinion source review
+
+[Wyoming Attorney General, AGO 1983-008](https://wyoleg.gov/InterimCommittee/2019/05-20191024AGOpiniononCountyBoardRep.pdf) — Identify the public body, its enabling statute and who may direct or retain counsel. The 1983 scan distinguishes county agencies from a weed and pest district. Verify current law, reuse rights and the separate municipal-judge opinion 2016-03.

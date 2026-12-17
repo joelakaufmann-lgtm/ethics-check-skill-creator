@@ -1,6 +1,6 @@
 # ethics-check-ak — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ak.py`, `tools/jurisdictions/ak.py`). **Status: Partial.** Conduct rules and the Alaska Bar Rules (admission, discipline and the other parts) are on file in full. Ethics opinions are an index of numbers, status notes and links only.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ak.py`, `tools/jurisdictions/ak.py`). **Status: Complete by category.** Conduct rules and the Alaska Bar Rules (admission, discipline and the other parts) are on file in full. The December 17 supplement adds two Commission on Judicial Conduct opinions on former public defenders and pro bono work. Alaska Bar opinions are indexed by number with status notes and links only.
 
 ## Sources
 
@@ -10,7 +10,7 @@ Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ak.py`, `tools/
 | `references/disciplinary-procedure.md` | same page, "Bar Rules", https://courts.alaska.gov/rules/docs/bar.pdf (59 pages; file dated Oct 23, 2026) | Part II, Rules of Disciplinary Enforcement: 29 rule headings (Rules 9 to 33.2) |
 | `references/admission-discipline.md` | same PDF | Table of contents; Part I (8 rules); Parts III to VI (40 rule headings) |
 | `references/opinions-index.md` | Alaska Bar Association, "Adopted Ethics Opinions: Chronological", https://alaskabar.org/ethics-discipline/ethics-opinions/adopted-ethics-opinions-chronological/ | 144 entries: number, the Bar's parenthetical notes, link to the official PDF |
-| `references/opinions-full.md` | status note | no opinion text |
+| `references/opinions-full.md` | Alaska Commission on Judicial Conduct | 2019-01 and 2004-01 |
 
 Method: the PDFs are set in two columns. Each page was read with `pdftotext -layout` as a left half and then a right half, with the running header and page number cropped off; pages where a word crosses the middle (the tables of contents: pages 1 to 2 of the conduct rules, 1 to 6 of the Bar Rules) were read full width. Five stray outline tags ("0B", "1B", "2B", "3B", "4B") printed beside headings in the conduct rules PDF were removed. `## Rule` markers were added in table-of-contents order.
 
@@ -23,7 +23,7 @@ The PDFs print no edition date. The Court Rules page calls them the "Complete un
 
 ## Known gaps and cautions
 
-1. **No opinion text or titles. See the separate topical locator file.** The index gives number, notes and link. Two entries (2025-1, 2025-2) carry no parenthetical note on the Bar's page.
+1. **No Bar opinion text or titles. See the separate topical locator file.** The index gives number, notes and link. Two entries (2025-1, 2025-2) carry no parenthetical note on the Bar's page.
 2. Not on file: Bylaws of the Alaska Bar Association, Alaska Statutes, Code of Judicial Conduct, case law.
 3. Bar Rules 11.1 and 43.5 are printed without the period after the rule number that the other headings have.
 4. Parts IV and VI of the Bar Rules have no title in the source; the heading "PART VI." appears only in the table of contents.
@@ -35,7 +35,7 @@ The PDFs print no edition date. The Court Rules page calls them the "Complete un
 - Word count of the conduct rules PDF body area against the extracted text: 65,410 against 65,409.
 - Opinion index: 144 entries, all with distinct numbers, checked against the PDF links on the Bar's list page.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: comparison against individual Supreme Court Orders; no opinion was read.
+- Not done: comparison against individual Supreme Court Orders; no Bar opinion was read.
 
 ## Finding opinions · December 16, 2026
 
@@ -71,3 +71,19 @@ The Bar’s reserved rights remain unresolved. This check used the preserved lin
 ## Advisory opinion review
 
 [Alaska Bar 89-2, withdrawal cross-reference](https://alaskabar.org/wp-content/uploads/89-2.pdf) — The chronological entry for 89-2 lists 76-4 as withdrawn. The other three topical labels have direct PDF targets. Verify dates, captions, amendments and reuse permission before treating them as additions to the chronological inventory.
+
+## Judicial ethics and prior practice · December 17, 2026
+
+[Source index and texts](references/opinions-full.md) · Two Commission on Judicial Conduct opinions on former public defenders and pro bono work. The Alaska Bar series remains external.
+
+[Commission publication list](https://acjc.alaska.gov/advopinions.html) · [2019-01](https://acjc.alaska.gov/docs/WEBav2019-01.pdf) and [2004-01](https://acjc.alaska.gov/docs/WEBav2004-01.pdf). These formally adopted public texts address a lawyer joining the bench after public defense and judicial participation under Rule 6.1. Check the law on the date of assignment and the difference between encouraging legal service and asking for money.
+
+[Commission Rule of Procedure 19, p. 18](https://acjc.alaska.gov/docs/ACJCRulesOfProcedure.pdf#page=18) requires a written request and a Commission vote. For the requesting judge, reliance on the formal opinion is an absolute defense before the Commission on identical facts and a good-faith defense on distinguishing facts. Informal oral guidance has no equivalent effect. This assessment covers only the two published texts and leaves confidential requests untouched. The defense cannot be transferred to a lawyer disciplinary proceeding. Both texts were extracted from native PDFs.
+
+**Reuse assessment.** The project treats these specific formally issued legal interpretations as government legal texts under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf), based on the issuing body, assigned function and limited effect explained above. This is a project judgment. No express general license was found. Bar publications, third-party editorial content and website graphics are excluded.
+
+**Replay.** After the base build, use `python3 -I tools/build_northern12.py SOURCE NEW_STAGE` with the public PDFs named and hashed there. Replace only `references/opinions-full.md` from the staged jurisdiction. The earlier Bar locators remain separate.
+
+## Opinion source review
+
+[Alaska Commission on Judicial Conduct 2019-01](https://acjc.alaska.gov/docs/WEBav2019-01.pdf) — Distinguish personal representation from agency affiliation when a public defender joins the bench. Compare 2004-01 on pro bono recruitment. Rule 19 protects the requesting judge in Commission proceedings under specific conditions.

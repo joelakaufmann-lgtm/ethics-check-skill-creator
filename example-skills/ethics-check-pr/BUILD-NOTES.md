@@ -1,6 +1,6 @@
 # ethics-check-pr — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pr.py`, `tools/jurisdictions/pr.py`). **Status: Partial.** Conduct rules (with comentarios), disciplinary procedure and admission rules are on file in Spanish. Two [2026 rulings](references/discipline-2026.md) supplement the earlier [disciplinary decision](references/ethics-ruling.md) under the former code is included. No advisory opinions are bundled.
+Built December 9, 2026 with `tools/build_pr.py`, updated December 17 with `tools/build_caribbean12.py` and `tools/jurisdictions/pr.py`. **Status: Complete by category.** The Spanish court materials cover conduct, discipline and admission. A [1901 Attorney-General endorsement](references/opinions-full.md) supplies historical ethics advice on the two professional roles of prosecutor and notary. No current Colegio series is bundled. See the [2026 rulings](references/discipline-2026.md) and the [earlier disciplinary decision](references/ethics-ruling.md) separately.
 
 ## Which rules are in force (established from the Tribunal Supremo's site)
 
@@ -17,7 +17,7 @@ Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pr.py`, `tools/
 | `references/admission-discipline.md` | Same Reglamento, Reglas 12 and 13; and "Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría (Revisado a octubre de 2022)", https://poderjudicial.pr/Documentos/junta/reglamento/REGLAMENTO-JUNTA-ENMENDADO.PDF | 2 reglas; 56 regla headings |
 | `references/codigo-etica-1970.md` | "Código de Ética Profesional (1970) (Según enmendado)", https://poderjudicial.pr/Documentos/Leyes-Reglamentos/Codigo-de-Etica-Profesional-de-Puerto-Rico-1970.pdf | 38 cánones (former code) |
 
-Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page running titles removed; markers added. All text is in Spanish and was not translated. The effective-date paragraph from Resolución ER-2025-02 was typed by hand from the page image, because that PDF is a scan whose text layer has recognition errors; the build script checks its key phrases against the text layer.
+Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page running titles removed; markers added. The original court texts are in Spanish and were not translated. The effective-date paragraph from Resolución ER-2025-02 was typed by hand from the page image, because that PDF is a scan whose text layer has recognition errors; the build script checks its key phrases against the text layer.
 
 ## Rights check (2026-12-09)
 
@@ -25,7 +25,7 @@ The original December 9 build contains rules and regulations adopted by the Trib
 
 ## Known gaps and cautions
 
-1. **No advisory opinions.** The one disciplinary decision, 2024 TSPR 118, applies the former Cánones. Verify Canon 35 against the judicial text on PDF pages 2 and 13 because the preliminary summary lists 25.
+1. **No current advisory coverage.** The historical public service advice cannot establish modern duties. The disciplinary decision 2024 TSPR 118, applies the former Cánones. Verify Canon 35 against the judicial text on PDF pages 2 and 13 because the preliminary summary lists 25.
 2. Amendments after each compilation were not checked: the Reglas (after September 2025), the Reglamento del Tribunal Supremo (after June 2023), the admission regulation (after October 2022). Whether the Tribunal has approved the referral-service criteria for Regla 7.2(b)(2) or adopted separate disciplinary procedure rules is not confirmed.
 3. Not on file: the full Resolución ER-2025-02 (78 scanned pages, including separate opinions), the court's English version of the rules, the Ley Notarial and Reglamento Notarial, the continuing legal education regulation, the rest of the Reglamento del Tribunal Supremo, statutes, other case law.
 4. Regla 14 of the Reglamento del Tribunal Supremo was compiled before the new Reglas and may still refer to the former code.
@@ -64,3 +64,16 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Advisory opinion review
 
 [Oficina de Ética Gubernamental, Consultas Externas](https://www.eticapr.com/asesoramiento) — Search the official table without accents. Compare the requesting official’s facts, dates and type of determination with Regla 1.11. The public landing page and court translation were checked. Individual responses remain external.
+
+## Historical government lawyer advice reviewed December 17, 2026
+
+- James S. Harlan, *Opinions of the Attorney-General of Porto Rico*, vol. I (The Banks Law Publishing Company, New York, 1903). [Page 87](https://archive.org/download/opinionsattorne00genegoog/opinionsattorne00genegoog.pdf#page=108) contains the December 16, 1901 endorsement to the Acting Governor. [Page 174](https://archive.org/download/opinionsattorne00genegoog/opinionsattorne00genegoog.pdf#page=195) is a separate July 19, 1902 recommendation to the Chief Justice on an application, without an adjudication. Transcribed both complete signed communications from the scans in English, excluding publisher summaries. Checked the title and publication year on scan page 10. The [U.S. Copyright Office](https://www.copyright.gov/what-is-copyright/) explains the expiration of copyright for U.S. publications of this vintage. The source volume predates 1931. No scan images or archive metadata are republished. Input `ia.pdf`, SHA-256 `0b796a521d62ac99cb83ce188bf1a9a5bc29c5b8b909d4659cc1b16b25ef7732`.
+- [U.S. DOJ, Office of Legal Counsel, November 2, 1981](https://www.justice.gov/olc/opinion/ethical-issues-raised-assistant-united-states-attorneys%E2%80%99-representation-judges). Excerpts from [5 Op. O.L.C. 318–322](https://www.justice.gov/file/149676/dl?inline=) identify District of Puerto Rico examples and discuss representing federal judges. Omitted the quotation in note 5, ABA discussion and quotation on pp. 320–321 and notes 6–10. Review the full PDF for qualifications before using the options. The federal memo is supplementary. The local advisory category rests on p. 87 of Harlan alone. Input `olc.pdf`, SHA-256 `6a95d2c186f1c4cb3f26cb631ebfe8a6512f09f634a72f647d8098b037779953`.
+
+[DOJ copyright status](https://www.justice.gov/legalpolicies) permits copying and distribution of Department website information absent a contrary notice. Used the federal authors’ text only, with attribution and without seals, images or editorial headnotes. Retain the limits on third-party material. For offline replay place the three verified PDFs specified in `tools/build_caribbean12.py` together and run `python3 tools/build_caribbean12.py SOURCE NEW_STAGE` with Poppler installed. The script checks hashes and pagination, joins soft hyphens and fixes selected OCR errors. Compare all quotations and footnote references to the scans.
+
+The two historical advice files replace the original empty opinion placeholders in the base build. Keep the original Spanish court references.
+
+## Opinion source review
+
+[Puerto Rico Attorney-General, December 16, 1901, vol. I, p. 87](https://archive.org/download/opinionsattorne00genegoog/opinionsattorne00genegoog.pdf#page=108) — The Attorney-General advised the Acting Governor that a prosecutor could not properly practice as a notary. A separate 1902 recommendation on character leaves admission unresolved. Federal OLC excerpts discuss representing judges in the District of Puerto Rico. Check current professional, notarial and public employment rules independently. No modern Colegio series is bundled.

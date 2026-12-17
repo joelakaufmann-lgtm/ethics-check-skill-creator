@@ -1,6 +1,6 @@
 # ethics-check-nm — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_nm.py`, `tools/jurisdictions/nm.py`). **Status: Partial.** Conduct rules, discipline rules and admission rules are on file (rule text and committee commentary, without the publisher's annotations). No ethics advisory opinions.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_nm.py`, `tools/jurisdictions/nm.py`). **Status: Complete by category.** Conduct rules, discipline rules and admission rules are on file (rule text and committee commentary, without the publisher's annotations). The December 17 supplement adds three New Mexico judicial ethics committee opinions on private practice by part-time judges. State Bar and State Ethics Commission opinions remain external.
 
 ## Sources
 
@@ -25,7 +25,7 @@ Method: embedded PDF text via `pdftotext -layout`; `## Rule` markers added; noth
 
 ## Known gaps and cautions
 
-1. **No ethics advisory opinions.** The State Bar's opinions page linked about 275 PDFs on the build date. See the browser-save note reported with this build.
+1. **No State Bar ethics advisory opinions.** The State Bar's opinions page linked about 275 PDFs on the build date. See the browser-save note reported with this build.
 2. **No annotations.** Withdrawn rules (16-202, 16-300, 16-704 to 16-707) appear as a bare heading, because the explanation sat in the annotation. Compiler's notes on amendments are likewise absent.
 3. The removal rule is mechanical: an annotation block runs from a line reading "ANNOTATIONS" to the next rule heading or "ARTICLE" line. A rule heading is recognized only when its number is higher than the last one, so that a wrapped citation at the start of a line is not mistaken for a heading.
 4. Not on file: Rule Sets 18 (MCLE), 19, 20, 24; statutes; case law.
@@ -64,3 +64,21 @@ The [Commission’s publication policy](https://www.sec.nm.gov/advisory-opinions
 ## Advisory opinion review
 
 [New Mexico State Ethics Commission, February 2, 2024 minutes](https://www.sec.nm.gov/wp-content/uploads/2024/03/Meeting-Minutes-for-2024-02-02.pdf) — For contingent-fee contracts check both formal opinions and the procurement law on the engagement date. The minutes record edits before adoption of 2024-01. The meeting packet cannot substitute for the final text. Bar advice remains separate.
+
+## Private practice by part-time judges · December 17, 2026
+
+[Source index and texts](references/opinions-full.md) · Three New Mexico judicial ethics committee opinions on private practice by part-time judges. State Bar and State Ethics Commission opinions remain external.
+
+The Supreme Court Law Library publishes [18-09](https://lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-18-09.pdf), [18-02](https://lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-18-02.pdf) and [04-02](https://lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-04-02.pdf). Compare the public and private websites, prior adjudication and the identity of the lawyer’s clients. Read the current code before using the historical numbering. The 2018 letters are transcriptions checked against all six scan pages. Their disclaimers are reflected in the scope note and redactions are preserved. The 2004 opinion uses the PDF text layer. Verify the printed Cramer docket string at source.
+
+The Administrative Office of the Courts’ [2025 Judicial Ethics Handbook § 2-700, p. 11](https://courteducation.nmcourts.gov/wp-content/uploads/sites/37/2025/06/NM-Ethics-Manual-2025-final-print-version.pdf#page=32) identifies a permanent Supreme Court committee, formal numbered opinions deposited at the court library and potential good-faith evidence in discipline. That limited effect is described in a court handbook. It creates no binding defense. The Supreme Court does not issue, approve or endorse these letters. No handbook text or unofficial draft is reproduced.
+
+For the separate public procurement inquiry, the [2023 annual report, p. 15](https://www.sec.nm.gov/wp-content/uploads/2023/12/2023-12-21-Annual-NMSEC-Report.pdf#page=15) and [November minutes](https://www.sec.nm.gov/wp-content/uploads/2023/11/2023-11-03-Meeting-Minutes.pdf) help locate 2023-07. Read the final opinion and later 2024-01 before relying on either.
+
+**Reuse assessment.** The project treats these specific formally issued legal interpretations as government legal texts under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf), based on the issuing body, assigned function and limited effect explained above. This is a project judgment. No express general license was found. Bar publications, third-party editorial content and website graphics are excluded.
+
+**Replay.** After the base build, use `python3 -I tools/build_northern12.py SOURCE NEW_STAGE` with the public PDFs named and hashed there. Replace only `references/opinions-full.md` from the staged jurisdiction. The earlier Bar locators remain separate.
+
+## Opinion source review
+
+[New Mexico Judicial Advisory Opinion 18-09](https://lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-18-09.pdf) — Compare firm and court biographies, then check 18-02 for pro tempore practice and 04-02 for police clients. Reliance may show good faith. The letters are nonbinding and use rules from their respective dates.

@@ -2,15 +2,15 @@
 type: Checklist
 title: South Dakota
 description: Check the codified appendix against later orders and account for omitted comments.
-tags: [ethics, us, partial, sd]
-generated: { by: Codex, at: 2026-12-17T08:13:37Z }
+tags: [ethics, us, complete, sd]
+generated: { by: Codex, at: 2026-12-17T14:40:02Z }
 sources:
   - id: example-skills-ethics-check-sd-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sd/BUILD-NOTES.md
     title: South Dakota build notes
     pinpoint: Sources, edition and coverage
-    sha256: 16209d39d452c533c4acb3ed76cc027e4f019e6dad5daaa2abd51615e9def6d3
+    sha256: ccf651af25bef94b8210c2ced622bdbf6b1b496aa158d1d9cc3a2b4b0736a0d1
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: South Dakota
@@ -18,17 +18,17 @@ document_kind: research-guide
 trigger: Check the codified appendix against later orders and account for omitted comments.
 origin: seeded
 code: sd
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # South Dakota
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-sd](../../example-skills/ethics-check-sd/SKILL.md) · [Build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md)
+**Complete** · [ethics-check-sd](../../example-skills/ethics-check-sd/SKILL.md) · [Build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md)
 
-The skill covers conduct, discipline and admission. Look up the 148 numbered listings in the State Bar source. Check the Attorney General’s guidance separately for private work by a full-time state’s attorney. [Library entry](../../example-skills/README.md)
+The skill covers conduct, discipline and admission. The Attorney General addresses outside practice by full-time prosecutors. Check the separate 148 State Bar listings at the source. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -38,11 +38,15 @@ Trace changes to the Chapter 16-18 appendix after Supreme Court Rule 25-06 and a
 
 [Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.
 
+## Opinion source review
+
+[South Dakota Attorney General Official Opinion 24-01](https://atg.sd.gov/OfficialOpinions/Official%20Opinion%2024-01.pdf) — Page 1 switches between §§ 7-16-9 and 7-16-19. Read the full-time restriction in § 19, then check the client, forum, proceeding and independent professional duties. This administrative guidance cannot guarantee immunity.
+
+The other checks record earlier searches. See the [latest review](../provenance/index.md) for updated coverage.
+
 ## Advisory opinion review
 
 [South Dakota Attorney General Official Opinion 24-01](https://atg.sd.gov/OfficialOpinions/Official%20Opinion%2024-01.pdf) — Compare the printed citations to §§ 7-16-9 and 7-16-19 before applying the March 2024 opinion. Separate courtroom representation from other private work and check conflicts independently. The link does not establish redistribution rights.
-
-The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -61,7 +65,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-sd/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-sd/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-sd/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-sd/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-sd/references/opinions-full.md) | 148 numbered listings across 34 years, in the separate locator file |
+| [Opinion leads](../../example-skills/ethics-check-sd/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-sd/references/opinions-full.md) | One official Attorney General opinion on outside practice by full-time state’s attorneys. State Bar opinions remain external. |
 | [Opinion locators](../../example-skills/ethics-check-sd/references/opinion-locators.md) | 148 opinion number lines across 34 year tabs with selected numerical rule clues. |
 
 ## Compare

@@ -13,7 +13,8 @@ DATA = dict(
 5. **Ethics opinions and Bar Counsel guidance.** **None bundled**; see `references/opinions-index.md`.
 6. **ABA Model Rules and comments** — interpretive only, and only where Wyoming is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
-    files="""| `rpc.md` | Rules of Professional Conduct for Attorneys at Law: Preamble, Scope, Rules 1.0 to 8.5 and Appendix I, with comments and history notes. Two versions each of Rule 1.15 and Rule 6.1. | Always when a rule is implicated. |
+    files="""| [County client guide](references/county-client.md) | Page references for ten bodies in AGO 1983-008. | Check statutory duties and possible adversity before identifying the client. |
+| `rpc.md` | Rules of Professional Conduct for Attorneys at Law: Preamble, Scope, Rules 1.0 to 8.5 and Appendix I, with comments and history notes. Two versions each of Rule 1.15 and Rule 6.1. | Always when a rule is implicated. |
 | `admission-discipline.md` | Part 1 admission rules; Part 2 State Bar and authorized-practice rules (including Rule 8, pro hac vice admission); Part 3 contingent fee rules and Part 4 State Bar Rule 10 amendment. Read the cautions in its header. | Admission, pro hac vice, authorization to practice, contingent fee agreements. |
 | `disciplinary-procedure.md` | Wyoming Rules of Disciplinary Procedure, Rules 1 to 27 (two versions of ten rules). | Complaints, Bar Counsel, the BPR, the ROC, discipline, reciprocal discipline, reinstatement. |
 | `opinions-index.md` | Two public-source locators and Bar guidance routes. | When an opinion might exist. |

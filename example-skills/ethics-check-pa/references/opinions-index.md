@@ -1,4 +1,8 @@
-# Pennsylvania bar ethics opinions
+# Pennsylvania ethics opinions
+
+[Attorneys at Law, February 20, 1917](opinions-full.md) gives the full historical Attorney General’s advice on public employment and defense of a prosecution. Verify modern conflict rules independently.
+
+## Bar association opinions
 
 **Index only.** Two advisory opinions checked December 16, 2026. Consult the Pennsylvania Bar Association (PBA) Committee on Legal Ethics and Professional Responsibility for later guidance. The PBA provides [written opinions and a hotline to members](https://www.pabar.org/PBA/Liability-Hub/Ethics-Guidance/Home.aspx). Permission to republish the opinions was not established.
 

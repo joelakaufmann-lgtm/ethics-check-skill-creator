@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check Missouri Advisory Committee formal opinions and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Missouri Advisory Committee Formal Opinion 125, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Missouri-specific legal-ethics analysis. Every answer must be grounded in **Missouri** authority: the Missouri Rules of Professional Conduct (Supreme Court Rule 4: the Preamble and Rules 4-1.0 through 4-9.1 with comments), as returned by the Descrybe research connector and not confirmed against the official text. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Missouri authority where Missouri is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status: partial and unconfirmed.** On file: Supreme Court Rule 4 with comments (the Preamble and 64 rule records, Rules 4-1.0 through 4-9.1; Rule 4-2.2 is shown as reserved), **from the Descrybe research connector**, read on December 9 and 10, 2026. **This text is unconfirmed.** It was not compared against the official page, no amendment or effective-date check was made, and no official table of contents was obtained, so the set is believed complete as the connector holds it but is not confirmed complete. **Before relying on or quoting any rule, tell the user to confirm it against the official text at https://www.courts.mo.gov/page.jsp?id=46 .** **Not on file:** the Court's other rules, including the discipline and admission rules (Rules 5, 6, 8, 9 and 15 are named in the text on file but are not bundled), every Missouri ethics opinion, Missouri statutes and case law. For anything not on file, say so and send the user to the same address.
@@ -34,7 +36,7 @@ Cite in this order. Do not skip up the ladder.
 1. **Supreme Court of Missouri** decisions interpreting the rules. None are bundled; verify before citing.
 2. **Rule 4, Rules of Professional Conduct**, with comments: Preamble and Rules 4-1.0 through 4-9.1. On file **from the Descrybe research connector, unconfirmed; confirm against the official text**: `references/rpc.md`.
 3. **Discipline and admission rules (Rules 5, 6, 8 and the Court's other rules).** Not on file; see `references/disciplinary-procedure.md` and `references/admission-discipline.md`.
-4. **Missouri ethics opinions.** **None are bundled or listed**; see `references/opinions-index.md`.
+4. **Missouri ethics opinions.** **Thirteen formal links, no texts**; see `references/opinions-index.md`.
 5. **ABA Model Rules and comments** — interpretive only, and only where Missouri is silent or ambiguous. Never use a Model Rule to stand in for a Missouri rule.
 6. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -47,7 +49,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Rule 4: Preamble and Rules 4-1.0 through 4-9.1 with comments (65 records), from the Descrybe research connector, unconfirmed. Its header states what was and was not checked. | Always when a rule is implicated. |
 | `admission-discipline.md` | Status note: nothing on file, and where the rules are published. | Admission and related questions. |
 | `disciplinary-procedure.md` | Status note: Rule 5 is not on file, and where it is published. | Complaints and discipline questions. |
-| `opinions-index.md` | Where opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | 13 Advisory Committee formal opinion locators and separate informal search. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -72,7 +74,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No Missouri ethics opinion is bundled or listed. Open `opinions-index.md` for where they are published. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+For a formal opinion verify Rule 5.30(a), any revision or withdrawal and the rules in force for the matter. Keep informal guidance separate. No opinion text is bundled. Open `opinions-index.md` for where they are published. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -88,7 +90,7 @@ No Missouri ethics opinion is bundled or listed. Open `opinions-index.md` for wh
 Close every substantive answer with:
 - **Risk posture** (low, moderate or high, with basis).
 - **Remedial or prophylactic steps** (concrete actions).
-- **Escalation triggers** (when to seek an opinion from the body that issues Missouri ethics opinions (not confirmed in this build; see `opinions-index.md`), consult outside ethics counsel, or report under Rule 4-8.3 (Reporting Professional Misconduct), as on file from the connector and unconfirmed).
+- **Escalation triggers** (when to seek an opinion from the Missouri Advisory Committee (formal opinions only), consult outside ethics counsel, or report under Rule 4-8.3 (Reporting Professional Misconduct), as on file from the connector and unconfirmed).
 
 ## Citation Format
 

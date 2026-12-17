@@ -6,15 +6,15 @@ description: >
   S.J.C. Rule 4:01 (Bar Discipline) and Rule 2:23, and the Supreme Judicial
   Court rules on admission, practice, registration and client protection (Rules
   3:01 to 3:06, 3:15, 4:02 to 4:09), all from the Trial Court Law Libraries
-  compilation "Including rule amendments effective August 1, 2026". Rules of the
-  Board of Bar Overseers and all ethics opinions are not bundled; the skill
-  points to them. Does not treat ABA Model Rules as primary Massachusetts
-  authority. TRIGGERS: Massachusetts ethics, Mass. R. Prof. C., S.J.C. Rule
-  3:07, S.J.C. Rule 4:01, Board of Bar Overseers, BBO, Bar Counsel, Clients'
-  Security Board, IOLTA, Rule 1.5, 1.6, 1.7, 1.9, 1.10, 1.15, 1.15A client
-  files, 4.2, 5.5, 7.3, 8.3, 8.4, confidentiality, conflict of interest, trust
-  account, contingent fee, advertising, pro hac vice, admission by motion,
-  reinstatement, reciprocal discipline.
+  compilation "Including rule amendments effective August 1, 2026". Three
+  historical public-service rulings. Bar opinions and BBO rules remain external.
+  Does not treat ABA Model Rules as primary Massachusetts authority. TRIGGERS:
+  Massachusetts ethics, Mass. R. Prof. C., S.J.C. Rule 3:07, S.J.C. Rule 4:01,
+  Board of Bar Overseers, BBO, Bar Counsel, Clients' Security Board, IOLTA, Rule
+  1.5, 1.6, 1.7, 1.9, 1.10, 1.15, 1.15A client files, 4.2, 5.5, 7.3, 8.3, 8.4,
+  confidentiality, conflict of interest, trust account, contingent fee,
+  advertising, pro hac vice, admission by motion, reinstatement, reciprocal
+  discipline.
 ---
 
 # Massachusetts Legal Ethics Analyst (ethics-check-ma)
@@ -23,9 +23,11 @@ description: >
 
 **Opinion coverage.** Check Boston Bar Ethics Committee Opinion 2012-01 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Massachusetts State Ethics Commission EC-COI-87-34, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Massachusetts-specific legal-ethics analysis. Every answer must be grounded in **Massachusetts** authority: the Massachusetts Rules of Professional Conduct (S.J.C. Rule 3:07), S.J.C. Rule 4:01 (Bar Discipline) and the other Supreme Judicial Court rules on admission, registration and client protection. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Massachusetts authority where Massachusetts is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Massachusetts Trial Court Law Libraries' compiled PDF "Massachusetts Rules and Orders of the Supreme Judicial Court" (cover line "Including rule amendments effective August 1, 2026"; saved 2026-12-10): S.J.C. Rule 3:07 with comments, Rule 4:01, Rule 2:23, Rules 3:01 to 3:06, 3:15, 3:16 and 4:02 to 4:09. The compilation says of itself that it "is not an official source for the rules". Amendments made after that edition were not checked. **Not on file:** the Rules of the Board of Bar Overseers, the IOLTA Guidelines, the Rules of the Board of Bar Examiners, every ethics opinion, the Code of Judicial Conduct (Rule 3:09), the General Laws, and case law.
+**Materials status.** On file in full, from the Massachusetts Trial Court Law Libraries' compiled PDF "Massachusetts Rules and Orders of the Supreme Judicial Court" (cover line "Including rule amendments effective August 1, 2026"; saved 2026-12-10): S.J.C. Rule 3:07 with comments, Rule 4:01, Rule 2:23, Rules 3:01 to 3:06, 3:15, 3:16 and 4:02 to 4:09. The compilation says of itself that it "is not an official source for the rules". Amendments made after that edition were not checked. **Public-service opinions only.** Three historical Massachusetts State Ethics Commission opinions on private practice and government service. **Not on file:** the Rules of the Board of Bar Overseers, the IOLTA Guidelines, the Rules of the Board of Bar Examiners, bar-association opinions, the Code of Judicial Conduct (Rule 3:09), the General Laws, and case law.
 
 ## Authority Hierarchy
 
@@ -35,7 +37,7 @@ Cite in this order. Do not skip up the ladder.
 2. **Massachusetts Rules of Professional Conduct (S.J.C. Rule 3:07).** Full text with comments: `references/rpc.md`.
 3. **S.J.C. Rule 4:01 (Bar Discipline)** and **Rule 2:23 (Appeals in Bar Discipline Cases).** Full text: `references/disciplinary-procedure.md`. The Rules of the Board of Bar Overseers are **not bundled**.
 4. **S.J.C. Rules 3:01 to 3:06, 3:15, 3:16 and 4:02 to 4:09** (admission, practice, registration, assessment, Clients' Security Board). Full text: `references/admission-discipline.md`.
-5. **Ethics opinions.** **None are bundled**; see `references/opinions-index.md`.
+5. **Ethics opinions.** Bar guidance must be obtained separately. For statutory conflicts in public service, see the State Ethics Commission in `references/opinions-index.md`.
 6. **ABA Model Rules and comments** — interpretive only, and only where Massachusetts is silent or ambiguous. Massachusetts text differs from the Model Rules in places.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -48,8 +50,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | S.J.C. Rule 3:07, Massachusetts Rules of Professional Conduct: Preamble, Scope and Rules 1.0 to 8.5, with comments and each rule's "Rule History". | Always when a rule is implicated. |
 | `admission-discipline.md` | S.J.C. Rules 3:01 (Attorneys: admission, bar examination, admission by motion), 3:02, 3:03 (law students), 3:04, 3:05 (foreign legal consultants), 3:06 (limited liability entities), 3:15 (pro hac vice registration fee), 3:16 (repealed), 4:02 (registration), 4:03 (assessment), 4:04 to 4:07 (Clients' Security Board; Lawyers Concerned for Lawyers Fund), 4:08, 4:09. | Admission, pro hac vice fee, registration, law-firm entities, client reimbursement claims. |
 | `disciplinary-procedure.md` | S.J.C. Rule 4:01, Bar Discipline (Sections 1 to 24, including 12A), and Rule 2:23, Appeals in Bar Discipline Cases. | Complaints, Bar Counsel, hearing committees, the Board, sanctions, reciprocal discipline, reinstatement, confidentiality of proceedings. |
-| `opinions-index.md` | Status note: no opinion list. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-index.md` | Three public-service rulings, sources and reliance limits. | Government practice or transitions. |
+| `opinions-full.md` | Three historical Massachusetts State Ethics Commission opinions on private practice and government service. | Check the public ethics statute and the published decision before reliance. |
 
 ## Workflow
 
@@ -73,7 +75,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled, and no opinion list. Open `opinions-index.md`. Say plainly that an opinion may address the question and must be read at its publisher's site. Never state the number, date or holding of an opinion from memory.
+For a current or former public lawyer, open `opinions-index.md` and `opinions-full.md` for the State Ethics Commission rulings. Identify the matter, employer, role and dates. Verify the published decision, statutory coverage, material facts, later authority and limits on reliance. Analyze Rules 1.6, 1.7 and 1.11 separately as applicable. These statutory opinions do not clear conduct under the professional rules. Obtain any relevant bar opinion from its issuer. Do not infer a holding or number from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -151,7 +153,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All rule text: Massachusetts Trial Court Law Libraries compilation "Including rule amendments effective August 1, 2026" (PDF dated July 8, 2026), saved 2026-12-10. On that day the court's Rule 3:07 web page showed an effective date of 06/01/2025 and its Rule 4:01 page 12/01/2024; the rules list page showed "Last updated: September 3, 2026", which is later than the PDF, and later amendments were not checked. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All rule text: Massachusetts Trial Court Law Libraries compilation "Including rule amendments effective August 1, 2026" (PDF dated July 8, 2026), saved 2026-12-10. On that day the court's Rule 3:07 web page showed an effective date of 06/01/2025 and its Rule 4:01 page 12/01/2024; the rules list page showed "Last updated: September 3, 2026", which is later than the PDF, and later amendments were not checked. Three historical Massachusetts State Ethics Commission opinions on private practice and government service. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

@@ -3,21 +3,21 @@ type: Checklist
 title: Oklahoma
 description: Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 tags: [ethics, us, partial, ok]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-ok-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/BUILD-NOTES.md
     title: Oklahoma build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: c7a586893b5d6df94a876a0f90e6d6bd424ad09a0dc1125a7276be57e0feacce
+    sha256: 1e7871238aea33c15a36d8f8604bfaf11c54c1606136a4c0aa9de1addd49c74c
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-ok-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/SKILL.md
     title: Oklahoma skill
     pinpoint: Local authority and research workflow
-    sha256: 7d7d49bc2622a857a808e9604f6c0e13dde7804eaa0c27e4d931533b6d4d70b2
+    sha256: b3c16d6ab068ad95e5afe6ad19c3ec546aca6a6c8402f42171a32124da1ecc9f
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Oklahoma
@@ -35,7 +35,7 @@ opinions: Index only
 
 **Partial** · [ethics-check-ok](../../example-skills/ethics-check-ok/SKILL.md) · [Build notes](../../example-skills/ethics-check-ok/BUILD-NOTES.md)
 
-The Oklahoma Bar Foundation copy of Rule 1.15 is accompanied by links to 59 conduct and 98 discipline entries. Confirm the text against the court publication before quoting it. The short Title 5 statute file omits the appendices. [Library entry](../../example-skills/README.md)
+Compare statutory duties in the local Title 5 copy with the Foundation’s Rule 1.15 and 59 conduct and 98 discipline locators. Verify all versions independently. [Library entry](../../example-skills/README.md)
 
 > **Open question.** Two Oklahoma Bar pages use 242 and 242-2 for different subjects. Match the actual question and original opinion before treating a suffix as a revision.
 
@@ -46,6 +46,10 @@ For funds entrusted for a specific purpose, record who imposed the restriction a
 ## December 16, 2026 source check
 
 [Oklahoma Supreme Court amendment to Rule 6.2A](https://law.justia.com/cases/oklahoma/supreme-court/2023/2023-ok-37.html) — The order at 2023 OK 37 addresses interim suspension under Rule 6.2A. Check the verified complaint, required concurrence and alleged immediate harm against the latest signed order. This third-party copy is a research lead only, so verify later changes through authorized court access.
+
+## Authority and scope review
+
+[Oklahoma Title 5, Attorneys and State Bar](https://oksenate.gov/publications/oklahoma-statutes) — The local statutory copy identifies attorney duties, receipts, liens and admission powers. It lacks the full conduct and discipline appendices. Verify statutory revisions and check each Bar identifier individually. No reprint grant was confirmed for the advisory series.
 
 ## Opinion reuse review
 
@@ -59,6 +63,7 @@ For funds entrusted for a specific purpose, record who imposed the restriction a
 | [Admission and related materials](../../example-skills/ethics-check-ok/references/admission-discipline.md) | May 2025 admission rules. Verify the later Rule Five order for NextGen |
 | [Discipline](../../example-skills/ethics-check-ok/references/disciplinary-procedure.md) | Appendix 1-A locators. No complete procedural text |
 | [Opinion leads](../../example-skills/ethics-check-ok/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-ok/references/opinions-full.md) | 332 Bar URLs under 328 numeric stems. No opinion texts |
+| [Selected Title 5 statutes](../../example-skills/ethics-check-ok/references/title-5.md) | Unconfirmed local copy |
 
 ## Compare
 

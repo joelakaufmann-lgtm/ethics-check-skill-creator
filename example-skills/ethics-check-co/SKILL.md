@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check Colorado Formal Opinions 65 and 66 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Colorado Bar Association status directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Colorado-specific legal-ethics analysis. Every answer must be grounded in **Colorado** authority: the Colorado Rules of Professional Conduct, the Colorado Supreme Court rule-change orders that amend them, and C.R.C.P. Chapters 18 and 20. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Colorado authority where Colorado is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** This is a partial skill and its rule text is **not a single consolidated current text**. On file: the Colorado Rules of Professional Conduct and comments as printed in the Colorado General Assembly's Colorado Court Rules 2023 volume, with the clean text of every conduct-rule order on the Colorado Supreme Court's adopted-orders list (Rule Change 2023(17) through 2026(14)); C.R.C.P. 241 to 244 from the same volume with Rule Changes 2025(24), 2025(27) and 2026(03); and C.R.C.P. Chapter 18 as published by the Office of Attorney Regulation Counsel (updated through Rule Change 2026(04)) with Rule Change 2026(15). The volume's case annotations are left out. **Not on file:** every ethics opinion, the Colorado Licensed Legal Paraprofessional Rules of Professional Conduct, the unauthorized practice rules (Chapter 19), C.R.C.P. 250 and later (continuing education, client protection fund, lawyer assistance), statutes and case law.
@@ -48,7 +50,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Table of later orders; Part 1, clean text of ten rule-change orders (2023 to 2026); Part 2, Colo. RPC with comments from the 2023 volume, amended rules flagged in their headings. | Always when a rule is implicated. Check the table first. |
 | `admission-discipline.md` | C.R.C.P. Chapter 18 (Rules 202 to 212 series) updated through Rule Change 2026(04); Rule Change 2026(15) on Rule 203.6. | Admission on motion, bar examination, single-client counsel and other certifications, temporary practice, pro hac vice, licensed legal paraprofessionals, character and fitness. |
 | `disciplinary-procedure.md` | Table of later orders; Part 1, three orders (2025 to 2026); Part 2, C.R.C.P. 241 to 244 from the 2023 volume. | Requests for investigation, Regulation Committee, Presiding Disciplinary Judge, forms of discipline, reinstatement, disability, protective appointment of counsel. |
-| `opinions-index.md` | Where Formal Ethics Opinions are published and why they are not bundled. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Where Formal Ethics Opinions are published and why they are not bundled. See also the separate locator table. | When an opinion might exist. |
+| `opinion-locators.md` | 124 formal opinion number entries with dates and status clues, including 12 withdrawal flags. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -73,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where the Colorado Bar Association publishes its Formal Ethics Opinions. Say plainly that an opinion may address the question and must be read at the source, and that the publisher describes the opinions as advisory and not binding. Never state the number, date or holding of an opinion from memory.
+Use `opinion-locators.md` to narrow the search. The first list flags 12 withdrawals. Check 136 alongside the directory’s note on ABA 496. Confirm dates for 151 against the actual PDF. The classroom, practitioner and library copying terms do not expressly authorize public redistribution. No ethics opinions are bundled. Open `opinions-index.md` for where the Colorado Bar Association publishes its Formal Ethics Opinions. Say plainly that an opinion may address the question and must be read at the source, and that the publisher describes the opinions as advisory and not binding. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

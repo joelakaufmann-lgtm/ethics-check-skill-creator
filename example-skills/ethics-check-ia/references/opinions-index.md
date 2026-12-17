@@ -1,9 +1,11 @@
-# Iowa Ethics Opinions: Where to Find Them
+# Iowa · Lawyer advice sources
 
-<!-- MATERIALS STATUS (2026-12-09): NO opinions indexed or bundled. -->
+| Issuer | Date | Subject | Scope |
+|---|---|---|---|
+| [Iowa Attorney General](https://publications.iowa.gov/36929/1/Sixteenth_Biennial_Attorney_General_1926_.pdf#page=52) | June 18, 1925 | County attorney representing private landowners before a board and on appeal | [Full historical answer](opinions-full.md), printed p. 103 |
 
-No ethics opinion is listed or reproduced here. The Iowa State Bar Association's page https://www.iowabar.org/?pg=EthicsOpinions (read 2026-12-09) says that "The ISBA Ethics and Practice Guidelines Committee issues advisory opinions on the proper interpretation of the Iowa Rules of Professional Conduct. Legal ethics opinions are advisory only and are not binding upon any member of the ISBA or any attorney licensed to practice in the state of Iowa." The same page states that the Association's advisory opinions and practice guidelines "do not have the force of law and are not binding on the Iowa Supreme Court".
+The 1925 opinion distinguishes statutory permission from concerns over professional propriety. Do not rely on it for modern law. Separate the county, board, district and property owners. Test conflicts and government-lawyer duties under rules 32:1.7, 32:1.9, 32:1.11 and 32:1.13 in [the conduct file](rpc.md). Verify the current Iowa Code, local restrictions, court decisions and whether any conflict is consentable.
 
-**Why not bundled.** The Association is a bar association, not a court body or state agency. Its Terms and Conditions page (https://www.iowabar.org/?pg=TermsandConditions, read 2026-12-09) includes: "You agree not to reproduce, duplicate, copy, sell, trade, resell, or exploit for any purpose, any portion or information from your use of the Services". Whether that reaches the opinions is unclear, so they were left out.
+## Other issuers
 
-Do not state the number, date or holding of any Iowa ethics opinion from memory. Tell the user an opinion may exist and must be read at the Association's page above.
+[Iowa State Bar Association](https://www.iowabar.org/?pg=EthicsOpinions) opinions remain external under the [association’s terms](https://www.iowabar.org/?pg=TermsandConditions). Read the original and subsequent treatment. Verify the authority of the pre-July 2005 board separately from current rule 34.7 and the association’s nonbinding advice.

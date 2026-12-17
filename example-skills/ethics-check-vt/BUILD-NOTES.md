@@ -7,7 +7,7 @@
 - [V.R.Pr.C.](references/rpc.md) covers the 63 rule identifiers in the 157-page PDF, including repeal entries at 1.15C and 2.2. It reflects changes effective May 9, 2016, with no verified final currency date. Later orders for 2017, 2018, 2019 and 2022 are linked separately. Check 1.6(c) and (d), 1.15A(b) and 8.4(g) in particular before relying on the older language.
 - [Discipline](references/disciplinary-procedure.md) covers A.O. 9 Rules 1–28 through April 1, 2021. Read the 2025 and 2026 changes to screening, independent review, public access, filing, service and notices first.
 - [Admission](references/admission-discipline.md) covers Rules 1–29 from the Board’s July 1, 2026 unofficial edition. The October 27, 2026 order removing exam attempt restrictions takes effect January 1, 2027. Check for further orders and individual transition issues.
-- [Conflict opinion index](references/opinions-index.md) contains 145 linked identifiers from one Vermont Bar Association topic page. There were 246 link occurrences and 172 distinct destinations. We retained multiple links for 27 labels. We have not checked the individual PDFs, issue dates, holdings, revisions or current status. No advisory opinion texts are bundled. The [Supreme Court decision, 2009 VT 115](references/ethics-ruling.md) is a separate disciplinary adjudication.
+- [Conflict opinion index](references/opinions-index.md) contains 145 linked identifiers from one Vermont Bar Association topic page. There were 246 link occurrences and 172 distinct destinations. We retained multiple links for 27 labels. Except for the two URLs behind 98-13, we have not compared the individual PDFs. No general issue date, revision, holding or status check was conducted. No advisory opinion texts are bundled. The [Supreme Court decision, 2009 VT 115](references/ethics-ruling.md) is a separate disciplinary adjudication.
 
 ## Collection and reuse
 
@@ -50,6 +50,12 @@ The builder checks source digests, PDF page totals, conduct and admission headin
 - For a lateral conflict check, consult the 2022 order at page 3. The historical Rule 1.6 lacks the later (c)(5) privilege and prejudice restrictions and (d) safeguards.
 - For a request for a holding in opinion 98-13, point to both listings. Withhold a conclusion until the originals and later authority have been verified.
 
+## Vermont 98-13 · Duplicate comparison
+
+On December 16 the [first PDF](https://www.vtbar.org/wp-content/uploads/2021/03/98-13-2.pdf) and [second PDF](https://www.vtbar.org/wp-content/uploads/2021/03/98-13.pdf) each contained 110,933 bytes and the same SHA-256 digest, `03d9ee2d78c24385200c2bd792bc51244759c7ec9a26afebd3ebdd3cd237d63d`. Both bore the 98-13 caption. They are one opinion with two addresses. Preserve both locators for future comparison. Check the current rules and later opinions before use.
+
+The pair was requested concurrently before the archived Bar access record was consulted. It specified a ten-second crawl delay. No further Bar requests were made in this check. Space future requests according to the current access record. Neither copy is republished here.
+
 ## December 16, 2026 source check
 
 [Vermont Advisory Ethics Opinion 00-03](https://www.vtbar.org/wp-content/uploads/2021/03/00-03.pdf) — When a client discharges appointed counsel before a hearing, check the appointment order and whether the court has allowed withdrawal. Compare this historical opinion with current Rule 1.16 and the tribunal’s procedural rules. Read the Bar PDF directly pending reuse review.
@@ -57,3 +63,7 @@ The builder checks source digests, PDF page totals, conduct and admission headin
 ## Opinion reuse review
 
 [Vermont Supreme Court, 2009 VT 115](https://www.vtcourts.gov/sites/default/files/documents/2008-214.pdf) — Check the court’s treatment of false statements separately from any ethics committee guidance discussed in the decision. The 145 Bar conflict identifiers remain links only. Resolve the multiple destinations for 98-13 and obtain permission before distributing association texts.
+
+## Authority and scope review
+
+[Vermont Bar Association Opinion 98-13](https://www.vtbar.org/wp-content/uploads/2021/03/98-13.pdf) — Both indexed PDFs for 98-13 were byte-identical, each 110,933 bytes. Count one document. Check the conflict between representing a criminal defendant and a separate client appearing as a prosecution witness against the current rules. This file comparison establishes neither continuing validity nor reuse rights.

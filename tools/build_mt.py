@@ -130,20 +130,4 @@ Not on file (same page of the State Law Library): Rules for Continuing Legal Edu
 
 """ + '\n\n---\n\n'.join(parts))
 
-# ---------- opinions: pointer only
-open(f'{out}/opinions-index.md', 'w').write(f"""# Montana Ethics Opinions: Where to Find Them
-
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
-
-No ethics opinion is listed or reproduced here. The State Bar of Montana's "Ethics Resources" page (https://www.montanabar.org/For-Attorneys/Ethics-Resources, read {RET}) links to "Advisory Ethics Opinions" at https://www.montanabar.org/For-Attorneys/State-Bar-Resources/Ethics-Opinions and to "MRPC Annotations (2022)". The same page says Montana attorneys may contact the State Bar's General Counsel's office for informal guidance.
-
-**Why they are not bundled.** The opinions and annotations are written by the State Bar, not a court. The State Bar's Terms of Use (https://www.montanabar.org/Terms, read {RET}) state "All contents of the State Bar of Montana Web Site are: Copyright 2021 by State Bar of Montana Association and/or its suppliers. All rights reserved." and "Any rights not expressly granted herein are reserved." The opinions page was not downloaded.
-
-Do not state the number, date or holding of any opinion from memory. Tell the user an opinion may exist and where to look.
-""")
-open(f'{out}/opinions-full.md', 'w').write(f"""# Montana Ethics Opinions: Full Text
-
-<!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
-
-No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any opinion from memory.
-""")
+# Independently transcribed historical Attorney General opinions are maintained separately.

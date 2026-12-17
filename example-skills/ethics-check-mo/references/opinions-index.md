@@ -1,7 +1,21 @@
-# Missouri Ethics Opinions: Where to Find Them
+# Missouri · Formal opinion locators
 
-<!-- MATERIALS STATUS (2026-12-10): NO opinions indexed or bundled. -->
+[Advisory Committee formal directory](https://mo-legal-ethics.org/formal-opinions-search/) checked December 16, 2026. Thirteen distinct links appeared. The absence of 116 does not establish its status. The formal series has distinct treatment under Rule 5.30(a). Verify the operative rule and subsequent decisions, amendments and withdrawals before relying. Keep [informal guidance](https://mo-legal-ethics.org/informal-opinions-search/) separate.
 
-No ethics opinion is listed or reproduced here, by number or otherwise. An earlier build attempt recorded that formal opinions and informal opinions are published at https://mo-legal-ethics.org/ (search pages https://mo-legal-ethics.org/formal-opinions-search/ and https://mo-legal-ethics.org/informal-opinions-search/) and that the site's pages carry an "All Rights Reserved" notice. Nothing was retrieved from that site in this build, and which body issues each series and what weight it has were not confirmed in this build.
+For 125 check the later reference note on trust account rules. For 128 check the 2018 amendment. No grant to distribute the full texts was identified.
 
-Do not state the number, date or holding of any Missouri ethics opinion from memory. Tell the user an opinion may exist and where to look.
+| Formal number | Publication |
+|---|---|
+| 128 | [Issuer](https://mo-legal-ethics.org/formal-opinion/128/) |
+| 127 | [Issuer](https://mo-legal-ethics.org/formal-opinion/127/) |
+| 126 | [Issuer](https://mo-legal-ethics.org/formal-opinion/126/) |
+| 125 | [Issuer](https://mo-legal-ethics.org/formal-opinion/125/) |
+| 124 | [Issuer](https://mo-legal-ethics.org/formal-opinion/124/) |
+| 123 | [Issuer](https://mo-legal-ethics.org/formal-opinion/123/) |
+| 122 | [Issuer](https://mo-legal-ethics.org/formal-opinion/122/) |
+| 121 | [Issuer](https://mo-legal-ethics.org/formal-opinion/121/) |
+| 120 | [Issuer](https://mo-legal-ethics.org/formal-opinion/120/) |
+| 119 | [Issuer](https://mo-legal-ethics.org/formal-opinion/119/) |
+| 118 | [Issuer](https://mo-legal-ethics.org/formal-opinion/118/) |
+| 117 | [Issuer](https://mo-legal-ethics.org/formal-opinion/117/) |
+| 115 | [Issuer](https://mo-legal-ethics.org/formal-opinion/115/) |

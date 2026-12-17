@@ -17,6 +17,8 @@ description: >
 
 **Opinion coverage.** Check Vermont Supreme Court, 2009 VT 115 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Vermont Bar Association Opinion 98-13, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 **Partial research collection, December 16, 2026.** The conduct PDF includes 2016 changes. The discipline PDF ends April 1, 2021. The admission rules are an unofficial July 1, 2026 edition. Each reference opens with later orders to check. Do not present these historical files as current compilations.
 
 ## Establish the governing version

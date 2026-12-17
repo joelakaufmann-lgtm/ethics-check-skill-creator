@@ -66,7 +66,7 @@ See rpc.md for Rule 407, disciplinary-procedure.md for Rule 413 and admission-di
         (dest / (key + '.md')).write_text(header + '\n\n'.join(pages) + '\n', encoding='utf-8')
     (dest / 'opinions-index.md').write_text(OPINIONS, encoding='utf-8')
     (dest / 'opinions-full.md').write_text(
-        '# South Carolina · no opinion texts\n\nAs of December 16, 2026 the skill includes only '
+        '# South Carolina Bar · no full opinion texts\n\nFive historical [State Ethics Commission texts](state-ethics.md) address public lawyers. The separate Bar series has '
         'three locators in [the index](opinions-index.md). Reuse rights were not established. '
         f'Consult the [South Carolina Bar]({BAR}) for originals and current status.\n', encoding='utf-8')
 

@@ -6,30 +6,30 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 23 Complete and 33 Partial. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
+As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 30 Complete and 26 Partial. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
 
 ### Finish what is started
 
 | Jurisdiction | What is missing | What is in the way |
 |---|---|---|
 | Hawaii | Separate trust accounting rules, examiner procedures and amendment checks | The three court compilations and linked Board opinions are [on file](example-skills/ethics-check-hi/BUILD-NOTES.md). Judiciary updates require browser saves. |
-| Northern Mariana Islands | **Obtain the signed February 12, 2026 Rule 5(d) amendment order** and check for local ethics opinions. | The [Judiciary confirmed adoption](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [bundled 2015 discipline rules](example-skills/ethics-check-mp/BUILD-NOTES.md) end Rule 5 at (c). |
+| Northern Mariana Islands | **Obtain the signed February 12, 2026 Rule 5(d) amendment order** and check for local ethics opinions. | The [Judiciary confirmed adoption](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [2015 order and September 2019 compilation](example-skills/ethics-check-mp/BUILD-NOTES.md) end Rule 5 at (c). |
 | California | Verify amendments since the 2026 editions, remaining State Bar divisions, Rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions). | Check operative dates. The former opinion host restricts automated collection. |
 | Nevada | Updated conduct and Supreme Court rules | The [official editions](example-skills/ethics-check-nv/BUILD-NOTES.md) postdate both bundled texts. |
 | New York | Consolidated Parts 1200 and 1240, Part 520, registration, IOLA and modern opinions | [15 Senate sections, Part 6000 and 45 historical NYCLA answers](example-skills/ethics-check-ny/BUILD-NOTES.md) are on file. Check the July rules against the signed orders. Consult NYSBA comments and sample materials at the publisher. |
-| Arizona | Verbatim Ethical Rules and Supreme Court Rules; full text of 297 opinions; post-2016 Ethics Advisory Committee opinions | The State Bar's rules and opinions database returned server errors on 2026-12-09; retry, or use the court's publication |
+| Arizona | Verbatim Ethical Rules and Supreme Court Rules; full text of 297 opinions; texts for ten court committee listings and any later opinions | The State Bar's rules and opinions database returned server errors on 2026-12-09; retry, or use the court's publication |
 | Florida | Professional Ethics Committee opinions, omitted Bar chapters and sanctions standards | The [October admission rules and three court-approved unlicensed practice advisories](example-skills/ethics-check-fl/BUILD-NOTES.md) have a different scope. Check the December 21 admission changes and obtain permission for restricted Bar publications. |
 | Illinois | ISBA opinion text; Rules of the ARDC | ISBA and ARDC terms both prohibit copying without written consent; permission letters drafted |
 | Texas | State Bar Act (Gov't Code ch. 81) and State Bar Rules | The statutes site needs a browser; download by hand |
-| District of Columbia | Current consolidated conduct rules, Rule XI and Bar ethics opinions | [Selected orders and Rule 49 materials](example-skills/ethics-check-dc/BUILD-NOTES.md) include seven newly searchable opinion scans and a letter. Compare the images and verify later amendments. |
+| District of Columbia | Current consolidated conduct rules, Rule XI and Bar ethics opinions | [Selected orders and Rule 49 materials](example-skills/ethics-check-dc/BUILD-NOTES.md) include seven searchable opinion scans and a letter. The 2016 Rule XI compilation and the 2015 and 2025 conduct orders require current checks. |
 
 ### Next checks for the five recently built skills
 
 Use the [court publications and download checklist](docs/us-completion-plan.md) to extend each skill independently.
 
-1. **Oklahoma and Maryland.** Obtain the complete Oklahoma conduct and disciplinary rules. Reconcile Maryland’s Title 19 orders and errata, particularly the response timing in Rule 19-728.
+1. **Oklahoma and Maryland.** Verify the selected Oklahoma Title 5 sections and obtain the complete conduct and disciplinary rules. Reconcile Maryland’s Title 19 orders and errata, particularly the response timing in Rule 19-728.
 2. **U.S. Virgin Islands and Vermont.** Trace amendments to each historical edition. Confirm the disciplinary body under Virgin Islands Rule 207. Check Vermont’s 2026 screening and confidentiality changes and separate the January 2027 admission rules.
-3. **South Carolina.** Check the unofficial Part IV copy against the court’s order history, recover omitted appendices and reconcile the three opinion locators with the full Bar index.
+3. **South Carolina.** Check the unofficial Part IV copy against the court’s order history, recover omitted appendices and reconcile the three opinion locators with the full Bar index. The five historical State Ethics Commission opinions address government lawyers separately.
 
 ### Lessons from the first builds
 

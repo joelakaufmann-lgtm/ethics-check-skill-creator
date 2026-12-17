@@ -1,6 +1,6 @@
 # South Carolina · December 16, 2026
 
-**Partial.** The [Supreme Court’s Part IV](https://www.sccourts.org/resources/judicial-community/court-rules/) is represented by 151 HTML-derived entries in a supplied December 12, 2026 Markdown capture. This is an unofficial research copy. It excludes eight separately captured appendices, application forms, cases, statutes, separate orders and full ethics opinions. No certification of current law or independent professional review.
+**Complete by category, with a limited public-lawyer series.** The [Supreme Court’s Part IV](https://www.sccourts.org/resources/judicial-community/court-rules/) is represented by 151 HTML-derived entries in a supplied December 12, 2026 Markdown capture. This is an unofficial research copy. It excludes eight separately captured appendices, application forms, cases, statutes, separate orders and full Bar ethics opinions. No certification of current law or independent professional review.
 
 | File | Coverage and checks |
 | --- | --- |
@@ -21,6 +21,14 @@ The [November 12, 2026 order](https://www.sccourts.org/media/courtOrders/PDFs/20
 
 **Rebuild.** Run `python3 -I tools/build_sc.py /path/to/sc-practice-of-law STAGE/ethics-check-sc/references` with a new reference directory, then `python3 -I tools/build_skillmd.py STAGE sc`. See the builder for the SHA-256 of manifest.json and the ordered digest of the 151 input digests. Compare all five references, the packaged entry point and notices before release.
 
+## Additional sources checked December 16, 2026
+
+[state-ethics](references/state-ethics.md) — Five historical State Ethics Commission opinions on public lawyers’ representation, conflicts and firm interests. Read the entire Commission ruling. Check the statutory restrictions independently of RPC 1.7, 1.9, 1.10 and 1.11. Never treat statutory recusal as resolving professional conflicts or the separate Bar advisory series.
+
+The [Commission](https://ethics.sc.gov/advisory-opinions) distinguishes binding formal rulings from staff advice. [SEC AO92-015](https://ethics.sc.gov/sites/ethics/files/Documents/Advisory%20Opinions/Advisory%20Opinion%20Topics/1992/AO92015N.NEW.pdf) describes the historical reliance conditions. Compare [§ 8-13-320(11)](https://www.scstatehouse.gov/code/t08c013) for the applicable period. The five published Commission texts are included as formal administrative rulings under the [Copyright Office’s government-edicts guidance, § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This analysis does not clear staff correspondence, Bar content or other site materials. The PDF dates span November 1991 to December 1992. AO93-048 is marked revised. Preserve the printed wording and verify amendments. Office path footers were dropped.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [South Carolina Ethics Advisory Opinion 22-01](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/ethics-advsory-opinion-22-01/) — For an unsolicited email from an adverse party, reconstruct any invitation to consult and the sender’s expectations under Rule 1.18, comment 2. The advisory opinion turns on the particular interaction. Check the Bar’s current text and publication terms.
@@ -28,3 +36,7 @@ The [November 12, 2026 order](https://www.sccourts.org/media/courtOrders/PDFs/20
 ## Opinion reuse review
 
 [South Carolina Bar ethics advisory opinions](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/) — Consult Opinion 26-03 on lawyer supervision of recordation in real estate closings. Check the complete facts and later South Carolina authority at the Bar’s archive. Obtain the Bar’s permission before distributing full copies because no applicable reprint grant was confirmed.
+
+## Authority and scope review
+
+[South Carolina State Ethics Commission, SEC AO92-169](https://ethics.sc.gov/sites/ethics/files/Documents/Advisory%20Opinions/Advisory%20Opinion%20Topics/1992/AO92169N.NEW.pdf) — Five 1991–92 public ethics rulings address attorneys representing private clients, agency departures or firm interests. Check the requester’s facts, reliance and subsequent law before applying any ruling. The Commission applies the ethics statute. Three separate Bar opinions remain links only.

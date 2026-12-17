@@ -114,17 +114,27 @@ def render_indexes(notes):
 
     reviewed = checks('December 16, 2026 source check')
     opinions = checks('Opinion reuse review')
-    changes = [n for n, _ in opinions if n['coverage'] == 'Complete']
-    home.extend([f"**[Opinion reuse review](reuse/index.md)** · {len(opinions)} skills reviewed · "
+    authority = checks('Authority and scope review')
+    changes = [n for n, _ in authority if n['coverage'] == 'Complete']
+    home.extend([f"**[Authority and scope review](authority/index.md)** · {len(authority)} skills reviewed · "
                  f"{len(changes)} now complete by category", '', links(changes, ''), '',
-                 'New York has historical answers only. Florida covers unlicensed practice and Alabama '
-                 'includes informal replies. See the review for publisher terms and series limits.', '',
+                 'Check the issuing body before using an opinion. Some collections cover public lawyers '
+                 'only. Iowa and Montana have historical advice, and D.C. has selected conduct rules.', '',
+                 f'[Opinion reuse review](reuse/index.md) · {len(opinions)} earlier opinion checks · '
                  f'[U.S. coverage review](coverage/index.md) · {len(reviewed)} earlier source checks', ''])
-    reuse = ['# Opinion reuse review', '',
+    scope = ['# Authority and scope review', '',
              '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
              '[Remaining research](../../docs/jurisdictions-needed.md)', '',
-             f'December 16, 2026 · **{len(opinions)} previously partial skills** reviewed. '
+             f'December 16, 2026 · **{len(authority)} previously partial skills** reviewed. '
              f'The U.S. directory now lists **{counts["Complete"]} complete** and **{counts["Partial"]} partial**.', '',
+             'Complete means at least some conduct, admission, discipline and advisory material is included. '
+             'For public lawyers, check statutory restrictions separately from professional conduct rules. '
+             'Confirm the date, issuer, scope and [reuse conditions](../../example-skills/TERMS-AUDIT.md).']
+    reuse = ['# Opinion reuse review', '',
+             '[Home](../index.md) · [Latest authority review](../authority/index.md) · '
+             '[Remaining research](../../docs/jurisdictions-needed.md)', '',
+             f'December 16, 2026 · **{len(opinions)} previously partial skills** reviewed. '
+             'These earlier findings are grouped by current coverage. Open a jurisdiction for subsequent recoveries.', '',
              'Complete means the download includes some material in each of four categories. '
              'Check the issuer and time period before using an opinion. Court decisions discussing advice '
              'and links to an index alone do not fill the opinion category.', '',
@@ -139,7 +149,7 @@ def render_indexes(notes):
                 'An index alone leaves a gap. Check the date, issuing body, amendments and any limits on reuse. '
                 'Select the jurisdiction to inspect its references or download the package directly.']
     for status, heading in [('Complete', 'Now complete by category'), ('Partial', 'Still partial')]:
-        for page, rows in [(coverage, reviewed), (reuse, opinions)]:
+        for page, rows in [(coverage, reviewed), (reuse, opinions), (scope, authority)]:
             group = [(n, point) for n, point in rows if n['coverage'] == status]
             page.extend(['', f'## {heading} · {len(group)}', '',
                          '| Jurisdiction | Source and next check |', '|---|---|'])
@@ -154,7 +164,7 @@ def render_indexes(notes):
                  f"**{counts['Complete']} complete** by category · **{counts['Partial']} partial** · "
                  f"**{len(us)-len(stubs)} installable**. Check edition limits even when every category has material.", ''])
     directory = ['# Jurisdiction and skill directory', '',
-                 '[Home](../index.md) · [Opinion reuse review](../reuse/index.md) · [U.S. coverage review](../coverage/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
+                 '[Home](../index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
                  '## United States', '',
                  'Choose a jurisdiction to see its files. “Texts” means at least some opinion material '
                  'is present, possibly for a specialist committee only. Check revisions and gaps. '
@@ -190,10 +200,11 @@ def render_indexes(notes):
     review.extend(['', '## Where a source is missing', ''])
     if stubs:
         review.extend(['**Stubs** — ' + links(stubs), ''])
-    review.extend(['**U.S. coverage** — [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
+    review.extend(['**U.S. coverage** — [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
                    '**Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), '
                    '[Missouri](../jurisdictions/mo.md) and [New Jersey](../jurisdictions/nj.md) '
-                   'have conduct text awaiting confirmation. '
+                   'have conduct text awaiting confirmation. Also verify New Jersey’s Part I rules '
+                   'and [New Hampshire’s](../jurisdictions/nh.md) discipline and admission rules against the courts. '
                    '[Georgia](../jurisdictions/ga.md) flags five judicial research copies. '
                    'See the [library warnings](../../example-skills/README.md).', '',
                    '**International source gaps** — the [collection record](../../example-skills/INTERNATIONAL-COLLECTION.md) '
@@ -224,7 +235,8 @@ def render_indexes(notes):
         sources.append(f'| {entry(n)} | {records} |')
     return {key: '\n'.join(value).strip()+'\n' for key,value in {
         'index.md':home, 'topics/index.md':guides, 'jurisdictions/index.md':directory,
-        'coverage/index.md':coverage, 'reuse/index.md':reuse, 'review/index.md':review,
+        'coverage/index.md':coverage, 'reuse/index.md':reuse, 'authority/index.md':scope,
+        'review/index.md':review,
         'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
 
 

@@ -1,10 +1,10 @@
-# New Hampshire Supreme Court Rules on Trust Accounts (Rules 50 and 50-A); Admission Rules Not on File
+# New Hampshire Supreme Court Rules on Trust Accounts (Rules 50 and 50-A)
 
-<!-- MATERIALS STATUS (2026-12-10): ON FILE: Supreme Court Rule 50 (Trust Accounts) and Rule 50-A (Trust Accounting Certification Requirement). NOT ON FILE: Rule 42 and Rules 42A to 42E (admission), and every other Supreme Court rule. -->
+<!-- MATERIALS STATUS (2026-12-10): ON FILE: Supreme Court Rule 50 (Trust Accounts) and Rule 50-A (Trust Accounting Certification Requirement). For admission use the separate court rule supplement. -->
 
 **Source:** New Hampshire Judicial Branch, "Rules of The Supreme Court of the State of New Hampshire", https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire, read 2026-12-10 through a web browser. The page prints no edition date for the rule set. The court's "Court Rules" page says: "This is not an official publication of the court rules." Spacing normalized as in `rpc.md`; `##` markers added (the words "Supreme Court" in the markers are this file's). Nothing reworded.
 
-**Not on file.** The same court page carries the rules listed below. They were not copied in this build. Do not quote or characterize them from memory; read them at https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire .
+**Related rules.** See [court-rules.md](court-rules.md) for unconfirmed copies of Rules 42 and 42A through 42E. Other entries in the table are external. Do not quote or characterize them from memory; read them at https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire .
 
 | Rule (heading as printed on the court's page) |
 |---|

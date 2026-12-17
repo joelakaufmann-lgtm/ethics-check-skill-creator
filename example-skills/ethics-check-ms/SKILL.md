@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check Mississippi Bar Opinion 267 in The Mississippi Lawyer and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Mississippi Judiciary conduct rules, code comparisons and comments, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Mississippi-specific legal-ethics analysis. Every answer must be grounded in **Mississippi** authority: the Mississippi Rules of Professional Conduct, the Rules of Discipline for the Mississippi State Bar and the Rules Governing Admission to the Mississippi Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Mississippi authority where Mississippi is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the State of Mississippi Judiciary's "MS Rules of Court" page (PDFs saved 2026-12-10): the Mississippi Rules of Professional Conduct with the Comment and Code Comparison printed after each rule, the Rules of Discipline for the Mississippi State Bar and the Rules Governing Admission to the Mississippi Bar. The court's "Rule Amendments" page was not compared. **Not on file:** every ethics opinion, the Mississippi Rules and Regulations for Mandatory Continuing Legal Education, the Mississippi Law Student Limited Practice Rule, the Rules of the Mississippi Lawyers and Judges Assistance Program, the Code of Judicial Conduct, the Mississippi Rules of Appellate Procedure, the Mississippi Code, and case law.
@@ -48,7 +50,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Mississippi Rules of Professional Conduct: Preamble, Scope, Terminology and Rules 1.1 to 8.5, each with its Comment and Code Comparison. | Always when a rule is implicated. |
 | `admission-discipline.md` | Rules Governing Admission to the Mississippi Bar, Rules I to XIV, including admission by comity and reciprocity (Rule VI) and the Committee on Character and Fitness (Rule VIII). | Admission, bar examination, character and fitness, comity. |
 | `disciplinary-procedure.md` | Rules of Discipline for the Mississippi State Bar: Grounds for Discipline and Rules 1 to 29. | Grievances, Complaint Tribunal, reprimands, suspension, disbarment, resignation, reciprocal discipline, reinstatement, incapacity. |
-| `opinions-index.md` | Where ethics opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | 33 Bar numbers and an Opinion 80 supplement cited in the court rule publication. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -73,7 +75,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where to look. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+The court rule notes supply numbers only. For Opinion 80 read both the citation under Rule 1.7 and the supplement lead under Rule 4.3. Retrieve both texts independently. Open `opinions-index.md` for where to look. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

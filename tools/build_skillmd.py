@@ -144,7 +144,17 @@ def source_check(xx):
     return (f'**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. '
             f'For questions involving {match[1]}, follow the December 16 source check and verify the '
             'original text and subsequent changes. State which materials you could not verify.\n\n'
-            + opinion_review(text))
+            + opinion_review(text) + authority_review(text))
+
+
+def authority_review(text):
+    review = re.search(r'^## Authority and scope review\n\n\[([^\]\n]+)\]\(https://', text, re.M)
+    if not review:
+        return ''
+    return (f'**Authority and scope.** For {review[1]}, consult the latest '
+            '[authority review](BUILD-NOTES.md). Identify who issued the document, whom it '
+            'covers, the date and any superseding action. Apply statutory ethics restrictions '
+            'and professional conduct rules separately.\n\n')
 
 
 def opinion_review(text):

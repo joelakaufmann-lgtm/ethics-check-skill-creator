@@ -1,6 +1,6 @@
 # ethics-check-wi — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_wi.py`, `tools/jurisdictions/wi.py`). **Status: Partial.** Conduct rules, lawyer regulation rules and admission rules are on file in full. No ethics opinions.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_wi.py`, `tools/jurisdictions/wi.py`). **Status: Partial.** Conduct rules, lawyer regulation rules and admission rules are on file in full. Three opinion identifiers are indexed, with no opinion text.
 
 ## Sources
 
@@ -21,7 +21,7 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers removed; markers
 
 ## Known gaps and cautions
 
-1. **No ethics opinions**, for the rights reason above.
+1. **No State Bar opinion text**, for the rights reason above.
 2. **No printed edition date.** The court's documents carry none. The release date in the court's table for chapters 20A and 20B (Jul 01, 2023) is earlier than the files' own creation date (May 19, 2026); the same is true of SCR 10. Which is the date of last amendment was not determined. The text was not compared against the court's rule orders (https://www.wicourts.gov/scrules/orders.htm), which list orders amending SCR 20:8.4, SCR 20:1.15 and SCR 20:1.0.
 3. In SCR 20:8.4 the court's document prints a "WISCONSIN COMMENT" between paragraphs (b) and (c). This was checked against a rendered image of the page; it is the source's layout, not an extraction error.
 4. Not on file: SCR chapter 30 (Board of Bar Examiners), the Board's own rules, SCR chapters 14 and 50, Wisconsin statutes, circuit court rules, case law.
@@ -34,6 +34,10 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers removed; markers
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the court's rule orders; any check of State Bar opinions.
 
+## Advisory sources checked December 16, 2026
+
+The [Chapter 20 notes](references/rpc.md) identify E-93-4, E-95-4 and E-01-01. The [three-entry index](references/opinions-index.md) preserves the numbers and rule context, with original research questions. E-95-4 breaks over two lines in the court compilation. Consult the Bar’s original and any later treatment. No Bar text is reproduced.
+
 ## December 16, 2026 source check
 
 [Wisconsin Formal Ethics Opinion EF-21-02](https://www.wisbar.org/formembers/ethics/Ethics%20Opinions/EF-21-02%20Working%20Remotely.pdf) — For remote practice, map who can see or hear client communications and how staff are supervised. Compare SCR 20:1.6, 20:5.1 and 20:5.3 with the actual controls. Consult the State Bar’s original because its terms restrict copying.
@@ -41,3 +45,7 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers removed; markers
 ## Opinion reuse review
 
 [State v. Dorgay, court discussion of EF-20-01](https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=806115#page=9) — The Wisconsin Court of Appeals discusses the Bar’s 2020 guidance in footnote 5. Check the specific conflict and representation after a grievance, then verify the decision’s publication and citation status. The opinion itself remains with the State Bar, whose terms restrict copying.
+
+## Authority and scope review
+
+[Wisconsin Supreme Court Chapter 20 notes](https://www.wicourts.gov/supreme/sc_rules.jsp) — Use the citations in SCR 20:1.5, 20:1.16 and 20:8.3 to locate E-93-4, E-95-4 and E-01-01 respectively. Check the fee type, surrender of client papers or reporting obligations against later authority. The State Bar’s reuse limits still apply.

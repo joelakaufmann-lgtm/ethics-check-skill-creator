@@ -46,6 +46,14 @@ Both PDFs had embedded text. Checked all eight safekeeping pages for folios and 
 - **When must a lawyer answer a formal disciplinary complaint?** Locate RGDP §6.4, obtain the complaint, service evidence and effective provisions. The local index does not supply the deadline.
 - **Does No. 242 resolve a referral-service question?** The two addresses disagree. Require the original publication before relying on either.
 
+## Additional sources checked December 16, 2026
+
+[title-5](references/title-5.md) — Selected Title 5 statutes from the locally supplied PDF. Edition unconfirmed. For duties, collections and liens, check the dated statutory text against session laws. Sections 5-12 and 5-13 do not replace the disciplinary rules.
+
+The supplied os5.pdf is a legislative text. Its metadata alone cannot establish provenance or currency. The publication checked online differed in bytes. The OSCN browser returned a challenge page, so no court rules were obtained from that request.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [Oklahoma Supreme Court amendment to Rule 6.2A](https://law.justia.com/cases/oklahoma/supreme-court/2023/2023-ok-37.html) — The order at 2023 OK 37 addresses interim suspension under Rule 6.2A. Check the verified complaint, required concurrence and alleged immediate harm against the latest signed order. This third-party copy is a research lead only, so verify later changes through authorized court access.
@@ -53,3 +61,7 @@ Both PDFs had embedded text. Checked all eight safekeeping pages for folios and 
 ## Opinion reuse review
 
 [Oklahoma Legal Ethics Advisory Panel rules](https://www.okbar.org/advisory-rules/) — Identify the panel, the question about prospective conduct and the date before relying on an opinion. Distinguish informal Ethics Counsel advice. The 332 URL locators remain unverified and the panel’s process does not establish a reprint licence.
+
+## Authority and scope review
+
+[Oklahoma Title 5, Attorneys and State Bar](https://oksenate.gov/publications/oklahoma-statutes) — The local statutory copy identifies attorney duties, receipts, liens and admission powers. It lacks the full conduct and discipline appendices. Verify statutory revisions and check each Bar identifier individually. No reprint grant was confirmed for the advisory series.

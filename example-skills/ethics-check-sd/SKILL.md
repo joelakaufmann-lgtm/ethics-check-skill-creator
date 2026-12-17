@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check South Dakota Ethics Committee 2023-05 and 2023-03 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For South Dakota State Bar year tabs, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces South Dakota-specific legal-ethics analysis. Every answer must be grounded in **South Dakota** authority: the South Dakota Rules of Professional Conduct (Appendix to SDCL Chapter 16-18) and SDCL chapters 16-16 through 16-19. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate South Dakota authority where South Dakota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, as the South Dakota Legislature publishes them: the Rules of Professional Conduct (58 rule headings, Preamble and Scope; no comments are printed), SDCL chapter 16-19 with its appendix, and SDCL chapters 16-16, 16-17 and 16-18. **Not on file:** every State Bar ethics opinion, any comments to the rules, and case law.
@@ -48,7 +50,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | South Dakota Rules of Professional Conduct (Appendix to SDCL Chapter 16-18), full text. | Always when a rule is implicated. |
 | `admission-discipline.md` | SDCL chapters 16-16, 16-17 and 16-18 (sections), full text, with the Board of Bar Examiners regulations and State Bar by-laws printed as appendices. | Admission, pro hac vice, State Bar membership, statutory duties of attorneys, trust accounting records, attorney's liens. |
 | `disciplinary-procedure.md` | SDCL chapter 16-19 and the Disciplinary Board rules of procedure, full text. | Complaints, investigation, kinds of discipline, reciprocal discipline, reinstatement, confidentiality. |
-| `opinions-index.md` | Where ethics opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Where ethics opinions are published. See also the separate locator table. | When an opinion might exist. |
+| `opinion-locators.md` | 148 opinion number lines across 34 year tabs with selected numerical rule clues. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -73,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of South Dakota ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Use `opinion-locators.md` to narrow the search. Use the 2025 tab to locate 2025-01 on conflicts in postconviction representations. Verify current and former client duties and the exact proceeding. Public redistribution of Bar opinion text remains restricted. No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of South Dakota ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

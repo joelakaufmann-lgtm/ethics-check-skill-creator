@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check North Dakota 2002-01 under Rule 1.15 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For SBAND ethics opinion directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces North Dakota-specific legal-ethics analysis. Every answer must be grounded in **North Dakota** authority: the North Dakota Rules of Professional Conduct, the North Dakota Rules for Lawyer Discipline, the North Dakota Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate North Dakota authority where North Dakota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the North Dakota Court System's rule pages (retrieved 2026-12-09): the Rules of Professional Conduct with comments, the Rules for Lawyer Discipline, the Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. Each rule carries the "Effective Date" the court prints on its page. SBAND opinion links are indexed by rule. **Not on file:** ethics opinion texts, the Rules on Limited Practice of Law by Law Students, continuing legal education rules, the Code of Judicial Conduct, North Dakota Century Code provisions, and case law.
@@ -49,6 +51,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Admission to Practice Rules 1 to 18, including pro hac vice admission and registration of nonresident lawyers (Rule 3). | Admission, pro hac vice, temporary license, admission by motion. |
 | `disciplinary-procedure.md` | Rules for Lawyer Discipline (Rules 1.0 to 6.8) and Standards for Imposing Lawyer Sanctions. | Complaints, inquiry committees, hearing panels, sanctions, reciprocal discipline, reinstatement, diversion. |
 | `opinions-index.md` | 359 SBAND references by rule to 226 distinct PDF links. | When an opinion might exist. |
+| `opinion-locators.md` | A separate check of ambiguous labels and links across 359 SBAND entries. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -73,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Find candidate links by rule and identifier in `opinions-index.md`. Keep repeated entries and check for different filenames or versions. Compare the current court rule with the historic topic heading, especially Rule 1.18. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Use `opinion-locators.md` to narrow the search. Five exact labels lead to multiple PDF addresses. One address carries both 15-02 and 2015-02. Compare PDF captions, dates and revisions before combining records. Reprint rights remain unconfirmed. Find candidate links by rule and identifier in `opinions-index.md`. Keep repeated entries and check for different filenames or versions. Compare the current court rule with the historic topic heading, especially Rule 1.18. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

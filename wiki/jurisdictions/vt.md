@@ -3,21 +3,21 @@ type: Checklist
 title: Vermont
 description: Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
 tags: [ethics, us, partial, vt]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-vt-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/BUILD-NOTES.md
     title: Vermont build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 6d6d0c15974146f2863350473e066cfc22e23990c89ec208eb9a9bc94a1dc2fa
+    sha256: a8f26ed077473383b4704a6b80a8d1b933f91415965fd611b5c47e0e2849eba4
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-vt-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/SKILL.md
     title: Vermont skill
     pinpoint: Local authority and research workflow
-    sha256: 0b38c2510b26301b469747eff91dd8fd9ac74b09b6f4d83958727debdf12be60
+    sha256: 4980675b16e03d8efac222be2f3530ac39c73a237f53a9d5844e8761173aa666
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Vermont
@@ -35,7 +35,7 @@ opinions: Index only
 
 **Partial** · [ethics-check-vt](../../example-skills/ethics-check-vt/SKILL.md) · [Build notes](../../example-skills/ethics-check-vt/BUILD-NOTES.md)
 
-The historical conduct and discipline texts have separate amendment notes. The July 2026 admission publication is a third edition with its own timeline. A later order may affect only one paragraph. The Vermont Supreme Court’s decision in two professional responsibility proceedings involving false statements. [Library entry](../../example-skills/README.md)
+The historical conduct and discipline texts have separate amendment notes. The July 2026 admission publication is a third edition with its own timeline. A later order may affect only one paragraph. The Vermont Supreme Court’s decision in two professional responsibility proceedings involving false statements. Verified the two 98-13 destinations as identical by SHA-256. [Library entry](../../example-skills/README.md)
 
 > **Open question.** Which edition governed the event? Check the 2022 confidentiality and pooled-account changes and the 2026 changes to A.O. 9. Keep the January 1, 2027 admission changes separate until effective.
 
@@ -47,9 +47,15 @@ For confidential information, start with Rule 1.6 and read the dated additions b
 
 [Vermont Advisory Ethics Opinion 00-03](https://www.vtbar.org/wp-content/uploads/2021/03/00-03.pdf) — When a client discharges appointed counsel before a hearing, check the appointment order and whether the court has allowed withdrawal. Compare this historical opinion with current Rule 1.16 and the tribunal’s procedural rules. Read the Bar PDF directly pending reuse review.
 
+## Authority and scope review
+
+[Vermont Bar Association Opinion 98-13](https://www.vtbar.org/wp-content/uploads/2021/03/98-13.pdf) — Both indexed PDFs for 98-13 were byte-identical, each 110,933 bytes. Count one document. Check the conflict between representing a criminal defendant and a separate client appearing as a prosecution witness against the current rules. This file comparison establishes neither continuing validity nor reuse rights.
+
 ## Opinion reuse review
 
 [Vermont Supreme Court, 2009 VT 115](https://www.vtcourts.gov/sites/default/files/documents/2008-214.pdf) — Check the court’s treatment of false statements separately from any ethics committee guidance discussed in the decision. The 145 Bar conflict identifiers remain links only. Resolve the multiple destinations for 98-13 and obtain permission before distributing association texts.
+
+The preceding reuse check records the earlier search. Use the [latest review](../authority/index.md) for subsequent changes.
 
 ## Where to search
 

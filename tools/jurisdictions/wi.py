@@ -16,9 +16,9 @@ DATA = dict(
     files="""| `rpc.md` | SCR chapter 20, full text with comments, in two parts (Preamble through SCR 20:1.18; SCR 20:2.1 through SCR 20:8.5). | Always when a rule is implicated. |
 | `admission-discipline.md` | SCR chapters 40 (admission), 31 (continuing legal education), 10 (State Bar, including SCR 10.03 on membership, nonresident counsel and in-house counsel), 11, 12 (client protection), 13 (IOLTA program), 23 (unauthorized practice). | Admission, CLE, membership, pro hac vice, in-house registration, client protection fund, practice-of-law definition. |
 | `disciplinary-procedure.md` | SCR chapters 21 and 22, full text. | Grievances, office of lawyer regulation, referees, suspension, reciprocal discipline, reinstatement, duties after suspension or revocation. |
-| `opinions-index.md` | Where State Bar ethics opinions are published and why none are bundled. No opinion list. | When an ethics opinion might exist. |
+| `opinions-index.md` | Three State Bar opinion identifiers cited by the court’s notes. | When an ethics opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of Wisconsin ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. The notes in `rpc.md` mention a few opinions; treat those as pointers only.""",
+    opinions_step="""Use E-93-4, E-95-4 and E-01-01 as historical leads only. Read the corresponding SCR 20:1.5, 20:1.16 and 20:8.3 notes and verify later authority before applying them. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of Wisconsin ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. The notes in `rpc.md` mention a few opinions; treat those as pointers only.""",
     committee_short='the State Bar of Wisconsin',
     report_rule='SCR 20:8.3',
     citations="""- **Rules of professional conduct:** as the court prints them, `SCR 20:1.7(a)`, `SCR 20:1.15(b)(1)`.

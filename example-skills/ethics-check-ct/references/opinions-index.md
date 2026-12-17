@@ -1,16 +1,15 @@
-# Connecticut Ethics Opinions: Where to Find Them
+# Connecticut · Government lawyers and outside work
 
-<!-- MATERIALS STATUS (2026-12-09): NO opinions indexed or bundled. -->
+The [Office of State Ethics](https://portal.ct.gov/ethics/advisory-opinions/numerical-list-and-summaries/advisory-opinions---summaries) publishes these Citizens’ Ethics Advisory Board rulings. They interpret the state ethics code for public officials and employees. Consult [Conn. Gen. Stat. § 1-81(a)(3)](https://www.cga.ct.gov/current/pub/chap_010.htm#sec_1-81) for their effect on the Board, judicial review and the conditions on reliance. Check the original petition facts, later amendments and any revocation. Read the separate lawyer conduct rules on conflicts, confidentiality and transitions from public service, including Rules 1.6, 1.7 and 1.11.
 
-No ethics opinion is listed or reproduced here.
+No Connecticut Bar Association opinions or Statewide Grievance Committee advertising opinions are included. Consult the [Bar Committee on Professional Ethics](https://www.ctbar.org/news/CBAPublications/informal-ethics-opinions) and Practice Book § 2-28B for those separate inquiries. Never extrapolate a statutory public-service determination to a disciplinary clearance.
 
-| Body | What it issues | Where | Why not bundled |
+Sources checked December 16, 2026. PDF page breaks and indentation are normalized. The signature image, seals and graphic layout are omitted. Compare citations and footnotes with the originals before quoting.
+
+See [ruling texts](opinions-full.md). Dates are issue dates.
+
+| Number | Date | Research topic | Source |
 |---|---|---|---|
-| Connecticut Bar Association, Committee on Professional Ethics | "Informal Opinions" and, on occasion, "Formal Opinions" | https://www.ctbar.org/news/CBAPublications/informal-ethics-opinions (read 2026-12-09; the page lists Informal Opinions by year) | Written by a bar association, not a court body; no terms-of-use page could be read (see BUILD-NOTES), and the site's robots file asks for 120 seconds between requests. |
-| Statewide Grievance Committee (Practice Book Sec. 2-33) | Advisory opinions on attorney advertising under Practice Book Sec. 2-28B | Connecticut Judicial Branch, https://www.jud.ct.gov/ (exact page not confirmed in this build) | Not located and listed in this build. |
-
-The Connecticut Bar Association's page describes the status of its opinions in these words: "The Formal and Informal Opinions are advisory opinions. Although the Connecticut Supreme Court has on occasion referred to them as well reasoned, the advisory opinions are not authoritative and are not binding on the Statewide Grievance Committee or the courts."
-
-Practice Book Sec. 2-28B (in `admission-discipline.md`) sets out the advertising advisory opinion procedure; read it before describing that procedure.
-
-Do not state the number, date or holding of any Connecticut ethics opinion from memory. Tell the user an opinion may exist and must be read at the source.
+| 2025-3 | September 18, 2025 | Outside mediation and estate drafting by a public agency lawyer | [Original](https://portal.ct.gov/-/media/ethics/advisory_opinions/2025/advisory-opinion-no-2025-3.pdf?rev=9dceed3d7cfa416692fc584758aee8d8&hash=E1BFCBC386C0797A0B0A1B9C30994EC0) |
+| 2014-7 | October 23, 2014 | Former assistant attorney general changing sides | [Original](https://portal.ct.gov/-/media/ethics/advisory_opinions/2014/advisoryopinion20147pdf.pdf?rev=9b22262ba8c7459793c05201ecb05f76&hash=47C2C6C15686ABAAAFB8DE399B13965F) |
+| 2013-2 | April 18, 2013 | Caucus counsel representing a legislator before the FOI Commission | [Original](https://portal.ct.gov/-/media/ethics/advisory_opinions/2013/advisoryopinion20132pdf.pdf?rev=333b687065224963b75d8bec64dbc9b4&hash=29B21D89BF385E2AC4F92E4F97374F36) |

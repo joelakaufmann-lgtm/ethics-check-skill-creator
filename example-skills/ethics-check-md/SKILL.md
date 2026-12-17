@@ -16,6 +16,8 @@ description: >
 
 **Opinion coverage.** Check Maryland State Bar Association opinion index and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For 87 Opinions of the Maryland Attorney General 126 (2002), consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 **Partial coverage · December 16, 2026.** These materials identify what specific Maryland orders establish and where further verification matters. They cannot establish every intervening amendment. A verified passage supports the proposition it addresses at the stated date only.
 
 ## Start with the conduct and forum

@@ -1,6 +1,6 @@
 # ethics-check-pr — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pr.py`, `tools/jurisdictions/pr.py`). **Status: Partial.** Conduct rules (with comentarios), disciplinary procedure and admission rules are on file in Spanish. One [disciplinary decision](references/ethics-ruling.md) under the former code is included. No advisory opinions are bundled.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pr.py`, `tools/jurisdictions/pr.py`). **Status: Partial.** Conduct rules (with comentarios), disciplinary procedure and admission rules are on file in Spanish. Two [2026 rulings](references/discipline-2026.md) supplement the earlier [disciplinary decision](references/ethics-ruling.md) under the former code is included. No advisory opinions are bundled.
 
 ## Which rules are in force (established from the Tribunal Supremo's site)
 
@@ -37,6 +37,14 @@ The original December 9 build contains rules and regulations adopted by the Trib
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the bound Decisiones de Puerto Rico; review of amendments after the compilation dates.
 
+## Additional sources checked December 16, 2026
+
+[discipline-2026](references/discipline-2026.md) — The Spanish judicial texts of 2026 TSPR 21 and 114. Identify the date of each act, including any later court requirement to respond. Compare Reglas 3.3, 8.1 and 8.4 with the former Canons. Use decisions as judicial authority and verify later history.
+
+Only judicial writings or court rules from the linked publications are included. Third-party summaries and annotations are excluded. Check the original text, extraction and later amendments before relying on this copy.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [Puerto Rico ER-2025-02 special education requirement](https://poderjudicial.pr/tribunal-supremo/programa-de-educacion-juridica-continua/requisito-especial/) — The court’s program describes a one-time six-credit requirement on the new conduct rules, with exceptions. Check the lawyer’s status, qualifying courses and proof of compliance by December 31, 2026, even if ordinary credits are complete. Confirm any extension directly with the program.
@@ -44,3 +52,7 @@ The original December 9 build contains rules and regulations adopted by the Trib
 ## Opinion reuse review
 
 [In re Santiago Maldonado, 2024 TSPR 118](https://dts.poderjudicial.pr/ts/2024/2024tspr118.pdf) — This disciplinary decision applies the former Canons. Use the body and judgment in Spanish to check the cited Canons, then identify the rules governing the date at issue. Check separately with the Colegio for any published Comisión de Ética consultations and reuse terms. No redistributable advisory collection was confirmed.
+
+## Authority and scope review
+
+[In re Matías Balaguer, 2026 TSPR 21](https://dts.poderjudicial.pr/ts/2026/2026tspr21.pdf) — Separate the original complaint from the date of a later court order or response. Compare 2026 TSPR 114 on repeated noncompliance. The two Spanish disciplinary decisions illustrate the transition to the new rules. A locally published advisory series with redistribution permission remains unverified.

@@ -28,7 +28,7 @@ def conduct_ids(last_numbers, extra):
 
 
 class NewUSSkills(unittest.TestCase):
-    def test_installable_partial_snapshots(self):
+    def test_installable_snapshots(self):
         for code in CODES:
             with self.subTest(code=code):
                 skill = folder(code)
@@ -37,7 +37,8 @@ class NewUSSkills(unittest.TestCase):
                     self.assertTrue((skill / name).read_text(encoding='utf-8').strip(), name)
                 instructions = (skill / 'SKILL.md').read_text(encoding='utf-8')
                 self.assertIn(f'name: {skill.name}\n', instructions)
-                self.assertRegex(instructions, r'(?i)\bpartial\b')
+                self.assertIn('Complete by category' if code == 'sc' else 'partial',
+                              instructions if code == 'sc' else instructions.lower())
                 self.assertRegex(instructions, r'(?i)\b(?:verify|check|confirm)\b')
                 for name in REFERENCES:
                     self.assertIn(f'{name}.md', instructions)

@@ -23,9 +23,11 @@ description: >
 
 **Opinion coverage.** Check In re Santiago Maldonado, 2024 TSPR 118 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For In re Matías Balaguer, 2026 TSPR 21, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Puerto Rico-specific legal-ethics analysis. Every answer must be grounded in **Puerto Rico** authority: the Reglas de Conducta Profesional de Puerto Rico adopted by the Tribunal Supremo de Puerto Rico, and the Tribunal's rules on admission and discipline. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Puerto Rico authority where Puerto Rico is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status: Partial.** On file in full, in Spanish: the Reglas de Conducta Profesional de Puerto Rico with comentarios (56 reglas); Reglas 12 to 15 of the Reglamento del Tribunal Supremo; the Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría (revised to October 2022); and the former Código de Ética Profesional (1970). Also on file is 2024 TSPR 118. **Not on file:** advisory opinions, other decisions of the Tribunal Supremo, the Ley Notarial and Reglamento Notarial, the Reglamento del Programa de Educación Jurídica Continua, and statutes.
+**Materials status: Partial.** On file in full, in Spanish: the Reglas de Conducta Profesional de Puerto Rico with comentarios (56 reglas); Reglas 12 to 15 of the Reglamento del Tribunal Supremo; the Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría (revised to October 2022); and the former Código de Ética Profesional (1970). Also on file are 2024 TSPR 118 and 2026 TSPR 21 and 114. **Not on file:** advisory opinions, other decisions of the Tribunal Supremo, the Ley Notarial and Reglamento Notarial, the Reglamento del Programa de Educación Jurídica Continua, and statutes.
 
 **Language.** The bundled sources are in Spanish and are the only authoritative text here. Answer in the user's language, but quote rules in Spanish exactly as bundled and keep rule titles in Spanish. If you offer an English rendering, label it as your own unofficial translation. Do not quote the court's English version from memory; it is not bundled.
 
@@ -35,7 +37,7 @@ This skill produces Puerto Rico-specific legal-ethics analysis. Every answer mus
 
 Cite in this order. Do not skip up the ladder.
 
-1. **Tribunal Supremo de Puerto Rico** decisions, including disciplinary decisions. Only 2024 TSPR 118 is included. Verify later history before citing. Decisions that apply the Cánones were decided under the former code.
+1. **Tribunal Supremo de Puerto Rico** decisions, including disciplinary decisions. Read 2024 TSPR 118 and 2026 TSPR 21 and 114 for their distinct periods. Verify later history before citing. Decisions that apply the Cánones were decided under the former code.
 2. **Reglas de Conducta Profesional de Puerto Rico** (conduct on or after January 1, 2026). Full Spanish text with comentarios: `references/rpc.md`. The Alcance section says the comentarios are interpretive guides and the text of each regla is the authority.
 3. **Código de Ética Profesional (1970)** (conduct before January 1, 2026 only): `references/codigo-etica-1970.md`.
 4. **Reglamento del Tribunal Supremo, Reglas 14 and 15** (quejas, disciplinary procedure, incapacidad mental): `references/disciplinary-procedure.md`.
@@ -50,6 +52,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [In re Matías Balaguer, 2026 TSPR 21](references/discipline-2026.md) | The Spanish judicial texts of 2026 TSPR 21 and 114. | Identify the date of each act, including any later court requirement to respond. Compare Reglas 3.3, 8.1 and 8.4 with the former Canons. Use decisions as judicial authority and verify later history. |
 | `rpc.md` | Reglas de Conducta Profesional de Puerto Rico, Spanish text with comentarios and fe de errata; header quotes the effective-date statements. | Always when a regla is implicated (conduct from January 1, 2026). |
 | `codigo-etica-1970.md` | Former Código de Ética Profesional (1970), 38 cánones, Spanish. | Only for conduct before January 1, 2026. |
 | `admission-discipline.md` | Reglas 12 and 13 of the Reglamento del Tribunal Supremo; Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría. | Admission, admisión por cortesía, notarial admission, bar examination. |

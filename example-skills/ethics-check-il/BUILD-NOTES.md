@@ -36,7 +36,11 @@ ARDC Commission Rules (https://www.iardc.org/); ISBA opinion text; case law.
 
 ## ARDC Commission Rules (checked 2026-12-09)
 
-The Rules of the ARDC are published at https://www.iardc.org/Files/Rules_of_the_ARDC.pdf (linked from https://www.iardc.org/Home/Rules). They were **not downloaded or bundled**: the ARDC Website Terms of Use prohibit using any automatic or manual process to copy material on the site without prior written consent. The skill points to the official link. A permission request is drafted in `docs/permission-requests/ardc.md`.
+The Rules of the ARDC are published at https://www.iardc.org/Files/Rules_of_the_ARDC.pdf (linked from https://www.iardc.org/Home/Rules). The December 9 collection excluded them. The ARDC Website Terms of Use prohibit using any automatic or manual process to copy material on the site without prior written consent. The skill points to the official link. A permission request is drafted in `docs/permission-requests/ardc.md`.
+
+## Advisory sources checked December 16, 2026
+
+The [January 2026 Commission rules](https://iardc.org/Files/Rules_of_the_ARDC.pdf) distinguish telephone research assistance from published opinions. Review Rules 603–606 on the nature of a request, response, evidentiary limits and record handling. The program does not provide a public opinion archive. The skill retains publisher directions only.
 
 ## December 16, 2026 source check
 
@@ -45,3 +49,7 @@ The Rules of the ARDC are published at https://www.iardc.org/Files/Rules_of_the_
 ## Opinion reuse review
 
 [ISBA Opinion 89-04, July 1989](https://www.isba.org/ethics/opinions/8904) — The ISBA addresses a prosecutor’s communication with a represented defendant who initiated contact. Verify the opinion’s status and compare the historical provisions with current Rule 4.2. ISBA terms require express permission for redistribution, so use the existing 389-entry index and consult the full opinion at the source.
+
+## Authority and scope review
+
+[Illinois ARDC Rules 603–606](https://iardc.org/Files/Rules_of_the_ARDC.pdf) — Rule 604 distinguishes ethics inquiry research assistance from advisory opinions. Use hypothetical facts for an inquiry and check Rules 605–606 before assuming a record will exist or a response can be offered in discipline proceedings. The separate ISBA series still requires a permission check.

@@ -3,14 +3,14 @@ type: Checklist
 title: South Dakota
 description: Check the codified appendix against later orders and account for omitted comments.
 tags: [ethics, us, partial, sd]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-sd-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sd/BUILD-NOTES.md
     title: South Dakota build notes
     pinpoint: Sources, edition and coverage
-    sha256: 5f8c18cbd08fccd106a0a3af4d356164d88359b82a1dea6d92d93c530f2c1105
+    sha256: f606e1b54ec9052ad26189ba4b7e713c9fa0390470817ad348013948e36f84a8
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: South Dakota
@@ -19,7 +19,7 @@ trigger: Check the codified appendix against later orders and account for omitte
 origin: seeded
 code: sd
 coverage: Partial
-opinions: No texts
+opinions: Index only
 ---
 
 # South Dakota
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-sd](../../example-skills/ethics-check-sd/SKILL.md) · [Build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md)
 
-Conduct, discipline, admission and State Bar chapters. Rule 1.8(e) checked against the March 2025 order. No opinion texts. [Library entry](../../example-skills/README.md)
+Conduct, discipline, admission and State Bar chapters. Rule 1.8(e) checked against the March 2025 order. No opinion texts. 148 opinion number lines across 34 year tabs with selected numerical rule clues. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Trace changes to the Chapter 16-18 appendix after Supreme Court Rule 25-06 and a
 ## December 16, 2026 source check
 
 [Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.
+
+## Authority and scope review
+
+[South Dakota State Bar year tabs](https://www.statebarofsouthdakota.com/ethics-opinions/) — Use the 2025 tab to locate 2025-01 on conflicts in postconviction representations. Verify current and former client duties and the exact proceeding. Public redistribution of Bar opinion text remains restricted.
 
 ## Opinion reuse review
 
@@ -51,7 +55,8 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-sd/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-sd/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-sd/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-sd/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-sd/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-sd/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-sd/references/opinions-full.md) | 148 numbered listings across 34 years, in the separate locator file |
+| [Opinion locators](../../example-skills/ethics-check-sd/references/opinion-locators.md) | 148 opinion number lines across 34 year tabs with selected numerical rule clues. |
 
 ## Compare
 

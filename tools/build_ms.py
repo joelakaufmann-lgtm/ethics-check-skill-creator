@@ -100,15 +100,9 @@ open(f'{out}/admission-discipline.md', 'w').write(head('Rules Governing Admissio
     'Rules Governing Admission to the Mississippi Bar', 'rules_admission_msbar.pdf', n, made,
     f'The title page reads "Adopted November 1, 1979 Including Amendments Through May 30, 2019"; one bracketed note in the body reads "[Amended effective November 10, 2022.]". The court\'s "Rule Amendments" page was not compared. Every rule in the table of rules was matched to a heading in the body ({len(keys)} of {len(toc)}). The `##` markers read "Admission Rule N"; the prefix is this file\'s, not the source\'s. **Not on file** (each is listed on the same "MS Rules of Court" page): Mississippi Rules and Regulations for Mandatory Continuing Legal Education, Mississippi Law Student Limited Practice Rule, Rules of the Mississippi Lawyers and Judges Assistance Program, Code of Judicial Conduct; also the Mississippi Code and case law.') + text)
 
-# ---------- opinions: pointer files only
-open(f'{out}/opinions-index.md', 'w').write(f"""# Mississippi Ethics Opinions: Where to Find Them
-
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
-
-No ethics opinion is listed or reproduced here. The Mississippi Bar's site is https://www.msbar.org/ . Its robots file (read 2026-12-09) disallows named AI agents, so this build did not open the site at all: no list of opinions was read, and the site's terms of use were not read. Nothing about the opinions (their name, numbering, issuing committee or status) is confirmed in this build.
-
-Do not state the number, date or holding of any opinion from memory. Tell the user an opinion may exist and that it must be read at the source.
-""")
+# Review the issuer and scope independently from the rule publication.
+from build_midwest33 import write_opinions
+write_opinions('ms', out)
 open(f'{out}/opinions-full.md', 'w').write(f"""# Mississippi Ethics Opinions: Full Text
 
 <!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->

@@ -22,6 +22,8 @@ description: >
 
 **Opinion coverage.** Check Pennsylvania Disciplinary Board attorney resources and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Philadelphia Board of Ethics General Counsel 2015-504, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Pennsylvania-specific legal-ethics analysis. Every answer must be grounded in **Pennsylvania** authority: the Pennsylvania Rules of Professional Conduct, the Pennsylvania Rules of Disciplinary Enforcement, the Pennsylvania Bar Admission Rules and the Pennsylvania Rules for Continuing Legal Education. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Pennsylvania authority where Pennsylvania is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: 204 Pa. Code Chapter 81 (Rules of Professional Conduct with comments, and the IOLTA rules), Chapter 83 (Rules of Disciplinary Enforcement), Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). **Index only:** PBA 2020-300 and Joint Formal Opinion 2024-200. **Not on file:** opinion texts, the Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, and case law.

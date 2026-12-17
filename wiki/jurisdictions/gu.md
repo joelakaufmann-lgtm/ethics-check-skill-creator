@@ -3,14 +3,14 @@ type: Checklist
 title: Guam
 description: Check the 2011 CLE order against its scan and later amendments.
 tags: [ethics, us, partial, gu]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-gu-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-gu/BUILD-NOTES.md
     title: Guam build notes
     pinpoint: Sources, edition and coverage
-    sha256: 4c783be5a3fecffcf3b586867c454e58ccac20d7a28ac34942e297ed747f7987
+    sha256: aaebb05c7c5257b5824446b4ad18cca8d9d9d306986fbeefee0079f9b531e250
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Guam
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-gu](../../example-skills/ethics-check-gu/SKILL.md) · [Build notes](../../example-skills/ethics-check-gu/BUILD-NOTES.md)
 
-Conduct, discipline and admission rules plus a historical 2011 CLE order. Verify the scan and later amendments. No opinion text. [Library entry](../../example-skills/README.md)
+Conduct, discipline and admission rules accompany a historical CLE order and the court’s conflict analysis in 2026 Guam 4. No local advisory series was confirmed. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Search the conduct file directly for Rules 1.0 and 1.18. The contents omit both 
 ## December 16, 2026 source check
 
 [Guam Promulgation Order 11-004-01 on continuing education](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — Section 3(a) of this historical scan sets an annual ten-hour requirement for active members including two hours of ethics or professionalism. Check partial-year calculations against the image and verify amendments and exemptions before counting credits. The education order supplies no advisory opinions.
+
+## Authority and scope review
+
+[People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54](https://guamcourts.gov/sites/default/files/SupremeCourtOpinions/Opinion%20%282026%20Guam%204%29.pdf) — Trace the imputation analysis from appointed counsel to the alternate defender’s office. Compare the different role of the Attorney General in 2024 Guam 18. A judicial ruling cannot establish that a separate committee issued advice. No reusable Bar series was verified.
 
 ## Opinion reuse review
 
@@ -52,6 +56,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Admission and related materials](../../example-skills/ethics-check-gu/references/admission-discipline.md) | See the 2011 CLE order |
 | [Discipline](../../example-skills/ethics-check-gu/references/disciplinary-procedure.md) | Procedure and source notes |
 | [Opinion leads](../../example-skills/ethics-check-gu/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-gu/references/opinions-full.md) | No opinion texts bundled |
+| [Crisostomo, 2026 Guam 4](../../example-skills/ethics-check-gu/references/imputation.md) | Paragraphs 30–54 only |
 
 ## Compare
 

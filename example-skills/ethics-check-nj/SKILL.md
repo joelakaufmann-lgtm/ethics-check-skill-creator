@@ -6,13 +6,13 @@ description: >
   that accompany some rules). IMPORTANT: the rule text came through the Descrybe
   connector on 2026-12-09, not from the official njcourts.gov page, and is
   unconfirmed: it was not compared against the official text and no
-  effective-date check was run. Discipline rules (R. 1:20), admission rules and
-  ethics opinions are not bundled; the skill points to them. Does not treat ABA
-  Model Rules as primary New Jersey authority. TRIGGERS: New Jersey ethics, NJ
-  RPC, Rules of Professional Conduct, RPC 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.13
-  litigation control group, 1.15, 1.18, 3.3, 4.2, 4.4, 5.5, 7.1, 7.3, 7.5, 8.3,
-  8.4, confidentiality, conflict of interest, screening, public entity consent,
-  trust account, fee agreement, attorney advertising, reporting misconduct.
+  effective-date check was run. Includes selected unconfirmed Part I rules and
+  five ACPE texts including the 735 Supplement. Does not treat ABA Model Rules
+  as primary New Jersey authority. TRIGGERS: New Jersey ethics, NJ RPC, Rules of
+  Professional Conduct, RPC 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.13 litigation
+  control group, 1.15, 1.18, 3.3, 4.2, 4.4, 5.5, 7.1, 7.3, 7.5, 8.3, 8.4,
+  confidentiality, conflict of interest, screening, public entity consent, trust
+  account, fee agreement, attorney advertising, reporting misconduct.
 ---
 
 # New Jersey Legal Ethics Analyst (ethics-check-nj)
@@ -21,9 +21,11 @@ description: >
 
 **Opinion coverage.** Check New Jersey Supreme Court review of Opinion 745 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For New Jersey ACPE Opinion 735 Supplement, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces New Jersey-specific legal-ethics analysis. Every answer must be grounded in **New Jersey** authority: the New Jersey Rules of Professional Conduct (RPC), in a copy obtained through the Descrybe legal research connector and not yet confirmed against the official page. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Jersey authority where New Jersey is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through the Descrybe legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Not on file:** the discipline rules (R. 1:20), admission and practice rules, recordkeeping rule R. 1:21-6, every ethics opinion, and other case law.
+**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through the Descrybe legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Complete by category only.** December 16 additions include 32 similarly unconfirmed Part I documents, four ACPE opinions and one supplement. Verify subsequent orders and all omitted rules.
 
 ## Authority Hierarchy
 
@@ -31,8 +33,8 @@ Cite in this order. Do not skip up the ladder.
 
 1. **Supreme Court of New Jersey** decisions interpreting the rules. See `references/court-review.md` for two unconfirmed judicial copies. Verify the originals before citing.
 2. **New Jersey Rules of Professional Conduct (RPC)** with history notes and Official Comments: `references/rpc.md`. Unconfirmed connector copy; see the header of that file.
-3. **Court rules on discipline, admission, practice and recordkeeping.** Not on file; see `references/disciplinary-procedure.md` and `references/admission-discipline.md`.
-4. **New Jersey ethics opinions.** **None are bundled**, and the issuing bodies were not confirmed in this build; see `references/opinions-index.md`.
+3. **Court rules on discipline, admission, practice and recordkeeping.** Selected unconfirmed extracts only. See `references/disciplinary-procedure.md` and `references/admission-discipline.md`.
+4. **New Jersey ethics opinions.** For ACPE 735, its December 2025 Supplement and joint opinions 740–742, see `references/opinions-index.md`.
 5. **ABA Model Rules and comments** — interpretive only, and only where New Jersey is silent or ambiguous. New Jersey's text differs from the Model Rules in many places, and most New Jersey rules carry no comment.
 6. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -43,11 +45,11 @@ Cite in this order. Do not skip up the ladder.
 | File | Contents | When to Load |
 |---|---|---|
 | `rpc.md` | New Jersey Rules of Professional Conduct, 57 rule documents with history notes and Official Comments. Connector copy, not confirmed against the official page. | Always when a rule is implicated. |
-| `admission-discipline.md` | Status note: what is not on file and where it is published. | Admission, practice, recordkeeping and trust-account questions. |
-| `disciplinary-procedure.md` | Status note: discipline rules are not on file. | Grievance and discipline questions. |
+| `admission-discipline.md` | R. 1:19-6, 1:21-1, 1:21-6 and 1:24-1 through -4, unconfirmed. | Admission, practice, recordkeeping and trust-account questions. |
+| `disciplinary-procedure.md` | R. 1:20 glossary and 24 discipline rule documents, unconfirmed. | Grievance and discipline questions. |
 | `court-review.md` | Supreme Court review of Opinion 635 and Docket 22-95. | Read the two court modifications together and check the distinction between endorsement and fee deduction. |
-| `opinions-index.md` | Where to start looking for opinions. No opinion list. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-index.md` | Five entries from the State Library, including the December 2025 Supplement. | When an opinion might exist. |
+| `opinions-full.md` | ACPE 735, 735 Supplement, 740, 741 and 742. | Keyword ads, referrals, UPL and remote work. |
 
 ## Workflow
 
@@ -71,7 +73,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-For Opinion 635 and Docket 22-95 use `court-review.md` to check what the Supreme Court modified, vacated or sustained. Verify the reporter independently. Read the two court modifications together and check the distinction between endorsement and fee deduction. Original committee texts remain separate. No ethics opinions are bundled, and this build did not confirm which bodies issue them. Open `opinions-index.md`. Say plainly that an opinion may address the question and must be found and read at the official source. Never state the number, date or holding of an opinion from memory. The rule text itself names a "Committee on Attorney Advertising" (RPC 7.1(b), RPC 7.3) and cites "In re ACPE Opinion 705" (comment under RPC 1.11); treat those as pointers only.
+For Opinion 635 and Docket 22-95 use `court-review.md` to check what the Supreme Court modified, vacated or sustained. Verify the reporter independently. Read the two court modifications together and check the distinction between endorsement and fee deduction. For the later opinions open `opinions-index.md` and `opinions-full.md`. Verify the effect of published ACPE opinions under Rule 1:19-6 and check court review separately. Never rely on the original Opinion 735 without its May 2025 court modification and December 2025 Supplement. Identify the landing page and required disclosure. Check later orders for all joint opinions.
 
 ### Step 4 — Analyze in CREAC
 
@@ -87,12 +89,12 @@ For Opinion 635 and Docket 22-95 use `court-review.md` to check what the Supreme
 Close every substantive answer with:
 - **Risk posture** (low, moderate or high, with basis).
 - **Remedial or prophylactic steps** (concrete actions).
-- **Escalation triggers** (when to seek an opinion from the responsible New Jersey advisory committee (not confirmed in this build; see `opinions-index.md`), consult outside ethics counsel, or report under RPC 8.3).
+- **Escalation triggers** (when to seek an opinion from the responsible New Jersey advisory committee (see `opinions-index.md`), consult outside ethics counsel, or report under RPC 8.3).
 
 ## Citation Format
 
 - **Rules:** `RPC 1.7(a)`, the form the rules themselves use; in documents for other jurisdictions add "N.J." before it.
-- **Court rules:** `R. 1:21-6`, the form the rules themselves use (not on file; read at the source before citing).
+- **Court rules:** `R. 1:21-6`, the form the rules themselves use (unconfirmed copy, check the publisher before citing).
 - **Ethics opinions:** only after reading the opinion at the source; no citation form was confirmed in this build.
 - **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
@@ -128,7 +130,7 @@ Each point below is a pointer to text in `rpc.md`. Read the text before stating 
 - **RPC 1.8(k)** (sexual relations with a client) is recorded as added July 23, 2026 to be effective September 1, 2026; RPC 1.8(l) covers lawyers employed by a public entity.
 - **Screening.** "Screened" is defined in RPC 1.0(l) by reference to RPC 1.10(f); see RPC 1.10(c), RPC 1.9(b), RPC 1.11(c), RPC 1.12(b) and RPC 1.18(c).
 - **Litigation control group.** RPC 1.13(a) defines it; RPC 4.2 and RPC 4.3 apply it, with Official Comments to RPC 4.2.
-- **RPC 1.15** requires records to be preserved "for a period of seven years" and compliance with R. 1:21-6 ("Recordkeeping"), which is not on file.
+- **RPC 1.15** requires records to be preserved "for a period of seven years" and compliance with R. 1:21-6 ("Recordkeeping"), in `admission-discipline.md`.
 - **RPC 1.16(d):** "No lawyer shall assert a common law retaining lien."
 - **RPC 2.2** is "(Reserved)".
 - **RPC 3.4(g)** addresses criminal charges used "to obtain an improper advantage in a civil matter"; **RPC 3.5(d)** addresses discussions about a judge's post-retirement employment.
@@ -154,7 +156,7 @@ Each point below is a pointer to text in `rpc.md`. Read the text before stating 
 
 ## Currency
 
-Rules of Professional Conduct: text obtained through the Descrybe legal research connector on 2026-12-09; it carries no edition date, was not compared against the official page, and no effective-date check was run. The latest amendment recorded in the bundled history notes is "July 23, 2026 to be effective September 1, 2026" (RPC 1.8 and RPC 1.13). Discipline rules, admission rules and opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: text obtained through the Descrybe legal research connector on 2026-12-09; it carries no edition date, was not compared against the official page, and no effective-date check was run. The latest amendment recorded in the bundled history notes is "July 23, 2026 to be effective September 1, 2026" (RPC 1.8 and RPC 1.13). Part I research copies retrieved December 16, 2026. Committee texts dated 2019–25. Check subsequent developments. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

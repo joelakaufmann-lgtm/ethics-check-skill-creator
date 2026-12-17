@@ -2100,9 +2100,9 @@ Comment
 
 ## Rule 3-5.8
 
-Rule 3-5.8. Fee sharing between lawyers
+**Court supplement · December 16, 2026.** The chapter webpage ends mid-sentence in paragraph (b). Use the court’s [clean text](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rule-5.8-CLEAN-11.01.2026.pdf) below. The companion [signed order](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rules-1.0-1.4-1.5-5.4-new-rule-5.8-and-8.4-effective-11-1-26-signed.pdf) follows the comments. Check later changes and distinguish the comments from the operative provisions.
 
-Effective: 11/1/2026
+Rule 5.8. Fee sharing between lawyers.
 
 (a) Fee sharing is only permissible if:
 
@@ -2112,7 +2112,41 @@ Effective: 11/1/2026
 
 (3) the client agrees to the arrangement, including the share each lawyer will receive, and the agreement is confirmed in writing.
 
-(b) A lawyer’s portion of a fee must be reasonable relative to the total fee that ultimately may be earned. The factors to be considered in determining the reasonableness of a shared fee include the factors listed in
+(b) A lawyer’s portion of a fee must be reasonable relative to the total fee that ultimately may be earned. The factors to be considered in determining the reasonableness of a shared fee include the factors listed in Rule 1.5 and the amount of work the lawyer anticipated versus the amount of work the lawyer actually performed.
+
+Comment
+
+[1] A lawyer should only refer a matter to another lawyer whom the referring lawyer reasonably believes is competent to handle the matter diligently. See Rules 1.1 and 1.3.
+
+[2] Fee sharing with nonlawyers is permitted only in accordance with Rule 5.4 and Supreme Court Standing Order No. 15.
+
+[3] In the case of a contingent fee matter, no lawyer may receive any portion of the fee until at least one of the lawyers is entitled to receive the contingent fee, which may be at the conclusion of the matter.
+
+[4] Paragraph (a)(2) prohibits a lawyer with a fee sharing arrangement from charging a client a higher fee, or from seeking payment of greater costs, than the lawyer charges other clients where the fee is not shared. For the definitions of “informed consent,” “confirmed in writing,” “lawyer,” and “legal fee,” see Rule 1.0.
+
+[5] A fee sharing arrangement may be appropriate when a lawyer or law firm replaces prior counsel in a matter.
+
+[6] This rule is not part of the ABA Model Rules.
+
+Effective date: November 1, 2026
+
+### Order adopting the amendments
+
+IN THE SUPREME COURT OF THE STATE OF UTAH
+
+----oo0oo----
+
+In re: proposed amendments to Rule 1.0. Terminology, Rule 1.4. Communication, Rule 1.5. Fees, Rule 5.4. Professional independence of a lawyer, Rule 8.4. Misconduct and proposed new Rule 5.8. Fee sharing between lawyers, of the RULES OF PROFESSIONAL CONDUCT, of the SUPREME COURT RULES OF PROFESSIONAL PRACTICE.
+
+-----
+
+ORDER
+
+IT IS HEREBY ORDERED that the proposed amendments to Rule 1.0. Terminology, Rule 1.4. Communication, Rule 1.5. Fees, Rule 5.4. Professional independence of a lawyer, Rule 8.4. Misconduct and proposed new Rule 5.8. Fee sharing between lawyers, of the RULES OF PROFESSIONAL CONDUCT, of the SUPREME COURT RULES OF PROFESSIONAL PRACTICE are adopted and promulgated effective November 1, 2026.
+
+FOR THE COURT:
+
+July 31, 2026 Date Jill M. Pohlman Associate Chief Justice
 
 ## Rule 3-6.1
 

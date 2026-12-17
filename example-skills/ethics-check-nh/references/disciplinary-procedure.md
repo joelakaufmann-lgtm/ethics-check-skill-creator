@@ -1,8 +1,8 @@
 # New Hampshire Attorney Discipline Rules
 
-<!-- MATERIALS STATUS (2026-12-10): NOT ON FILE. -->
+<!-- MATERIALS STATUS (2026-12-10): See December 16 supplement court-rules.md. -->
 
-Nothing in this category is on file. Do not quote or characterize these rules from memory.
+Read the [unconfirmed copies of Rules 37 and 37A](court-rules.md), then compare the current rules and orders before applying a procedure or deadline. Do not quote or characterize these rules from memory.
 
 | Source (heading as printed on the court's page) | Where |
 |---|---|

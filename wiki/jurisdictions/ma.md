@@ -1,34 +1,34 @@
 ---
 type: Checklist
 title: Massachusetts
-description: Check the compilation against the court’s editions and obtain the IOLTA guidelines.
-tags: [ethics, us, partial, ma]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+description: Check historical state ethics rulings on public lawyers moving to private practice.
+tags: [ethics, us, complete, ma]
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-ma-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ma/BUILD-NOTES.md
     title: Massachusetts build notes
     pinpoint: Sources, edition and coverage
-    sha256: e7baf23f9fd4180840c926a6226cb5ddc48f7332643dc3d97ef95959cfd63014
+    sha256: 9f997a946e16cfd37476640c0520e266de2c191231de6a877c7a76ecfe945b3c
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Massachusetts
 document_kind: research-guide
-trigger: Check the compilation against the court’s editions and obtain the IOLTA guidelines.
+trigger: Check historical state ethics rulings on public lawyers moving to private practice.
 origin: seeded
 code: ma
-coverage: Partial
-opinions: No texts
+coverage: Complete
+opinions: Texts
 ---
 
 # Massachusetts
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-ma](../../example-skills/ethics-check-ma/SKILL.md) · [Build notes](../../example-skills/ethics-check-ma/BUILD-NOTES.md)
+**Complete** · [ethics-check-ma](../../example-skills/ethics-check-ma/SKILL.md) · [Build notes](../../example-skills/ethics-check-ma/BUILD-NOTES.md)
 
-The Trial Court Law Libraries compilation includes amendments effective August 1, 2026. Verify it against official publications. Board of Bar Overseers rules and opinions are absent. [Library entry](../../example-skills/README.md)
+Check the Trial Court Law Libraries compilation, including changes effective August 1, 2026, against the official publications. Three historical public employment opinions are included. The separate Board of Bar Overseers rules and association guidance remain external. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -38,9 +38,15 @@ Obtain the IOLTA Guidelines separately. Rule 3:07 ends with only a dated referen
 
 [Massachusetts Board of Bar Overseers rules](https://bbopublic.massbbo.org/web/f/BBORules.pdf) — The Board publishes separate procedural rules, including §§ 2.11–2.12 on admonition and a respondent’s demand for a hearing. Compare the PDF’s amendment date and later orders with the bundled SJC Rule 4:01 before calculating a deadline. Check republication terms before copying the Board’s compilation.
 
+## Authority and scope review
+
+[Massachusetts State Ethics Commission EC-COI-87-34](https://www.mass.gov/opinion/ec-coi-87-34) — Read this historical ruling about private work on a regulatory matter after government service with the current statute and Rule 1.11. Three Commission rulings are included as administrative determinations under G.L. c. 268B, § 3(g). No modern bar opinion series is included.
+
 ## Opinion reuse review
 
 [Boston Bar Ethics Committee Opinion 2012-01](https://bostonbar.org/wp-content/uploads/2022/06/opinion-2012-1.pdf) — The committee discusses a prospective client’s consent to a referral-service callback. Identify who initiated the contact, how the referral was made and exactly what the client authorized, then compare the historical citation with the current Rule 7.3. The Boston Bar’s PDF is available to read, with no verified republication licence.
+
+The preceding reuse check records the earlier search. Use the [latest review](../authority/index.md) for subsequent changes.
 
 ## Where to search
 
@@ -51,7 +57,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-ma/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-ma/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-ma/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-ma/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ma/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion index](../../example-skills/ethics-check-ma/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-ma/references/opinions-full.md) | Three historical State Ethics Commission opinions |
 
 ## Compare
 

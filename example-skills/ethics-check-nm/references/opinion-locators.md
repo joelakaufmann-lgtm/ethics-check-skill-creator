@@ -1,0 +1,112 @@
+# New Mexico · Advisory opinion directory
+
+[Publisher directory](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) · [Earlier inventory](opinions-index.md) · December 16, 2026.
+
+The 275 visible PDF links collapse to 102 distinct number and URL pairs, 100 printed labels and 97 destinations. Preserve all variants. The labels 1984-5 and 2001-1 each lead to two files. Some URLs also have multiple labels. Compare each PDF caption with its directory entry before citing the year or number.
+
+Identifiers only. Read the original, confirm the issuer and check amendment, withdrawal, applicable rules and subsequent treatment before describing advice. Public access alone does not establish a right to reproduce the text.
+
+| Listed identifier | Labels pointing to this address | Publisher file |
+| --- | --- | --- |
+| 2024-4 | 2024-004, 2024-4 | <https://www.sbnm.org/Portals/NMBAR/GenAI%20Formal%20Opinion%20-%20Sept_2024_FINAL.pdf?ver=5uRiJtLGRjm0qR_niws94Q%3d%3d> |
+| 2024-1 | 2024-001, 2024-1 | <https://www.sbnm.org/Portals/NMBAR/FINAL%20Virtual%20Practice%20Opinion_%20January%2017%202024.pdf?ver=m7mJy5mxXAUAmpQAsWvDpg%3d%3d> |
+| 2024-004 | 2024-004, 2024-4 | <https://www.sbnm.org/Portals/NMBAR/GenAI%20Formal%20Opinion%20-%20Sept_2024_FINAL.pdf?ver=5uRiJtLGRjm0qR_niws94Q%3d%3d> |
+| 2024-001 | 2024-001, 2024-1 | <https://www.sbnm.org/Portals/NMBAR/FINAL%20Virtual%20Practice%20Opinion_%20January%2017%202024.pdf?ver=m7mJy5mxXAUAmpQAsWvDpg%3d%3d> |
+| 2023-01 | 2023-001, 2023-01 | <https://www.sbnm.org/Portals/NMBAR/EAC%20Formal%20Opinion%20Re%20Succession%20Planning%20FINAL_091423%20(002).pdf?ver=pLwWSs6zIp-fpjyYPSxDGA%3d%3d> |
+| 2023-001 | 2023-001, 2023-01 | <https://www.sbnm.org/Portals/NMBAR/EAC%20Formal%20Opinion%20Re%20Succession%20Planning%20FINAL_091423%20(002).pdf?ver=pLwWSs6zIp-fpjyYPSxDGA%3d%3d> |
+| 2021-001 | 2021-001 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2021/2021-001.pdf?ver=Z-xfV0tfoCUiQFdtkRtjLw%3d%3d> |
+| 2020-01 | 2020-01 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2011-2020/2020-01.pdf?ver=XEfMTWJ_BiUORYAfBmpTxg%3d%3d> |
+| 2017-01 | 2017-01 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2011-2020/2017-01.pdf?ver=rtF04wDOAsuxziY8Kz_h-A%3d%3d> |
+| 2015-01 | 2015-01 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2011-2020/2015-01.pdf?ver=EquoAEQ0MSjuVlaFvOsT6g%3d%3d> |
+| 2013-01 | 2013-01 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2011-2020/2013-01.pdf?ver=EquoAEQ0MSjuVlaFvOsT6g%3d%3d> |
+| 2011-01 | 2011-01 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2011-2020/2011-1.pdf?ver=rtF04wDOAsuxziY8Kz_h-A%3d%3d> |
+| 2009-01 | 2009-01 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2007-2009/2009-01.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2008-01 | 2008-01 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2007-2009/2008-01.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2006-2 | 2006-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2005-2006/2006-2.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2006-1 | 2006-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2005-2006/2006-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2005-3 | 2005-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2005-2006/2005-3.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2005-2 | 2005-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2005-2006/2005-2.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2005-1 | 2005-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2005-2006/2005-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2002-1 | 2002-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2000-2002/2002-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2001-1 | 2001-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2000-2002/2001-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2001-1 | 2000-1, 2001-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2000-2002/2000-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2000-2 | 2000-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2000-2002/2000-2.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 2000-1 | 2000-1, 2001-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/2000-2002/2000-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1996-2 | 1996-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1993-95-96/1996-2.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1996-1 | 1996-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1993-95-96/1996-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1995-2 | 1995-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1993-95-96/1995-2.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1995-1 | 1995-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1993-95-96/1995-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1993-1 | 1993-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1993-95-96/1993-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1992-2 | 1992-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1990-92/1992-2.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1992-1 | 1992-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1990-92/1992-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1990-5 | 1990-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1990-92/1990-5.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1990-4 | 1990-4 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1990-92/1990-4.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1990-3 | 1990-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1990-92/1990-3.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1990-2 | 1990-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1990-92/1990-2.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1990-1 | 1990-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1990-92/1990-1.pdf?ver=4scesHNgjHi1Pm-MrgygQA%3d%3d> |
+| 1989-2 | 1989-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1989/1989-2.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1989-1 | 1989-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1989/1989-1.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-9 | 1988-9 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-9.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-8 | 1988-8 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-8.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-7 | 1988-7 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-7.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-6 | 1988-6 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-6.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-5 | 1988-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-5.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-4 | 1988-4 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-4.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-3 | 1988-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-3.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-2 | 1988-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-2.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-10 | 1988-10 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-10.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1988-1 | 1988-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-1.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-9 | 1987-9 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-9.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-8 | 1987-8 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-8.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-7 | 1987-7 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-7.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-6 | 1987-6 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-6.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-5 | 1987-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-5.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-4 | 1987-4 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-4.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-3 | 1987-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-3.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-2 | 1987-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-2.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-12 | 1987-12 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-12.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-11 | 1987-11 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-11.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-10 | 1987-10 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-10.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1987-1 | 1987-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1987/1987-1.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3d%3d> |
+| 1986-9 | 1986-9 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-9.pdf?ver=uUliy2BAIZQ-o6Icj2ntiw%3d%3d> |
+| 1986-8 | 1986-8 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-8.pdf?ver=uUliy2BAIZQ-o6Icj2ntiw%3d%3d> |
+| 1986-7 | 1986-7 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-7.pdf?ver=uUliy2BAIZQ-o6Icj2ntiw%3d%3d> |
+| 1986-6 | 1986-6 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-6.pdf?ver=uUliy2BAIZQ-o6Icj2ntiw%3d%3d> |
+| 1986-5 | 1986-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-5.pdf?ver=uUliy2BAIZQ-o6Icj2ntiw%3d%3d> |
+| 1986-4 | 1986-4 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-4.pdf?ver=uUliy2BAIZQ-o6Icj2ntiw%3d%3d> |
+| 1986-3 | 1986-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-3.pdf?ver=uUliy2BAIZQ-o6Icj2ntiw%3d%3d> |
+| 1986-2 | 1986-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-2.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1986-11 | 1986-11 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-11.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1986-10 | 1986-10 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-10.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1986-1 | 1986-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1986/1986-1.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-9 | 1985-9 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-9.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-8 | 1985-8 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-8.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-7 | 1985-7 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-7.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-6 | 1985-6 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-6.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-5 | 1985-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-5.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-4 | 1985-4 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-4.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-3 | 1985-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-3.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-2 | 1985-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-2.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-12 | 1985-12 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-12.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-11 | 1985-11 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-11.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-10 | 1985-10 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-10.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1985-1 | 1985-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1985/1985-1.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-9 | 1984-9 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-9.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-8 | 1984-8 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-8.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-6 | 1984-6 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-6.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-5 | 1984-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-5.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-5 | 1984-1, 1984-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-1.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-4 | 1984-4 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-4.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-3 | 1984-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-3.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-2 | 1984-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-2.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-13 | 1984-13 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-13.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-12 | 1984-12 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-12.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-11 | 1984-11 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-11.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-10 | 1984-10 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-10.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1984-1 | 1984-1, 1984-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1984/1984-1.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1983-6 | 1983-6 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1983/1983-6.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1983-5 | 1983-5 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1983/1983-5.pdf?ver=CEP7Vcl1-P6F--j2csMziw%3d%3d> |
+| 1983-4 | 1983-4 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1983/1983-4.pdf?ver=Bcux0npKMeuHNnMeiun_ig%3d%3d> |
+| 1983-3 | 1983-3 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1983/1983-3.pdf?ver=Bcux0npKMeuHNnMeiun_ig%3d%3d> |
+| 1983-2 | 1983-2 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1983/1983-2.pdf?ver=Bcux0npKMeuHNnMeiun_ig%3d%3d> |
+| 1983-1 | 1983-1 | <https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1983/1983-1.pdf?ver=Bcux0npKMeuHNnMeiun_ig%3d%3d> |

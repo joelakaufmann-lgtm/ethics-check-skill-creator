@@ -9,7 +9,9 @@ DATA = dict(
     opinions. Partial coverage. Includes an Oklahoma Bar Foundation copy of Rule 1.15, the
     May 2025 Board admission rules with a later Rule Five alert, court index links and an OBA
     opinion locator. Verify the current court text before applying any rule.""",
-    body="""**Partial collection reviewed December 16, 2026.** Only the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules have text here. Check the newer Rule Five order separately. All other professional conduct and disciplinary provisions are locators. No ethics opinion texts or disciplinary decisions are bundled.
+    body="""**Partial collection reviewed December 16, 2026.** Selected statutory sections accompany the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules. Check the newer Rule Five order separately. Other conduct and disciplinary court rules remain locators. No ethics opinion texts or disciplinary decisions are bundled.
+
+**Additional authority.** [Oklahoma Title 5, Attorneys and State Bar](references/title-5.md). For duties, collections and liens, check the dated statutory text against session laws. Sections 5-12 and 5-13 do not replace the disciplinary rules.
 
 ## Establish the scope
 

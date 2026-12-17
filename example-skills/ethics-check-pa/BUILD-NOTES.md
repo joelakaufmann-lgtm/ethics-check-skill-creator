@@ -39,3 +39,7 @@ The site's footer states: "No part of the information on this site may be reprod
 ## Opinion reuse review
 
 [Pennsylvania Disciplinary Board attorney resources](https://www.padisciplinaryboard.org/for-attorneys/resources) — The Board and Office of Disciplinary Counsel decline case-specific ethics advice and direct lawyers to other resources, including the Pennsylvania Bar Association. Check the named issuer of a joint opinion such as 2024-200 and obtain publication terms from the participating associations. The Board’s case search covers a different collection.
+
+## Authority and scope review
+
+[Philadelphia Board of Ethics General Counsel 2015-504](https://www.phila.gov/ethicsboard/Advisory%20Opinions/GC.Op.2015-504.pdf) — The published municipal advice concerns a private attorney considering city board service. Identify contacts with the City, the lawyer’s clients and the forum before applying local law or statewide conflict rules. The municipal source is distinct from PBA guidance. Reprint authority remains unconfirmed.

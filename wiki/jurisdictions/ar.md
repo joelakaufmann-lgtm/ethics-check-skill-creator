@@ -3,14 +3,14 @@ type: Checklist
 title: Arkansas
 description: Check three historical advisory opinion leads against later rule changes.
 tags: [ethics, us, partial, ar]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-ar-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ar/BUILD-NOTES.md
     title: Arkansas build notes
     pinpoint: Sources, edition and coverage
-    sha256: 8864f23414a225f0b4f3a9db956ab3a15cb19856d262e06a73be3b2101245069
+    sha256: 8311cce0e2313f2299a4306215350d54ef24c400a20d2b233466f63dd43f62e9
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Arkansas
@@ -37,6 +37,10 @@ Use 2025 Ark. 221 to check Preamble paragraph [22] and Rule 5.3. The local text 
 ## December 16, 2026 source check
 
 [Arkansas Bar Association Advisory Opinion 92-01](https://higherlogicdownload.s3.amazonaws.com/ARKBAR/b431bcc7-935d-4530-8c1b-4e305fa123c6/UploadedImages/Ethics%20Advisory%20Opinions/92-01_Referral_Fees.pdf) — For referral fees, start with the 1992 advisory opinion and compare current Rule 1.5(e) before relying on its analysis. Identify the recipients, work allocation, responsibility and client agreement. The association’s opinion remains external pending reuse clearance.
+
+## Authority and scope review
+
+[Arkansas Supreme Court, 2021 Ark. 123](https://law.justia.com/cases/arkansas/supreme-court/2021/2021-ark-123.html) — Compare paragraphs 11 and 12 of the unauthorized practice committee rule. Identify whether the document is an advisory opinion, a cease-and-desist letter or an order on review. The rule does not establish permission to copy separate Bar advisories.
 
 ## Opinion reuse review
 

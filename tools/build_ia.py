@@ -109,20 +109,6 @@ Chapter 31 covers admission to the bar, including admission pro hac vice (rule 3
 
 """ + '\n---\n\n'.join(texts))
 
-# ---------- opinions (pointer)
-open(f'{out}/opinions-index.md', 'w').write(f"""# Iowa Ethics Opinions: Where to Find Them
-
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
-
-No ethics opinion is listed or reproduced here. The Iowa State Bar Association's page https://www.iowabar.org/?pg=EthicsOpinions (read {RET}) says that "The ISBA Ethics and Practice Guidelines Committee issues advisory opinions on the proper interpretation of the Iowa Rules of Professional Conduct. Legal ethics opinions are advisory only and are not binding upon any member of the ISBA or any attorney licensed to practice in the state of Iowa." The same page states that the Association's advisory opinions and practice guidelines "do not have the force of law and are not binding on the Iowa Supreme Court".
-
-**Why not bundled.** The Association is a bar association, not a court body or state agency. Its Terms and Conditions page (https://www.iowabar.org/?pg=TermsandConditions, read {RET}) includes: "You agree not to reproduce, duplicate, copy, sell, trade, resell, or exploit for any purpose, any portion or information from your use of the Services". Whether that reaches the opinions is unclear, so they were left out.
-
-Do not state the number, date or holding of any Iowa ethics opinion from memory. Tell the user an opinion may exist and must be read at the Association's page above.
-""")
-open(f'{out}/opinions-full.md', 'w').write(f"""# Iowa Ethics Opinions: Full Text
-
-<!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
-
-No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any Iowa ethics opinion from memory.
-""")
+# Review the issuer and scope independently from the rule publication.
+from build_midwest33 import write_opinions
+write_opinions('ia', out)

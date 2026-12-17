@@ -40,6 +40,15 @@ Method: direct download with `curl` and a generic client name, one request at a 
 - Rebuild with `ut15.pdf` (Poppler pdftotext required) and the original first page `bar_ops.html` beside the chapter files. The builder pins the order hash, checks for 17 nonempty pages and requires 15 unique opinion identifiers.
 - Not done: comparison against the Supreme Court's rule-amendment orders.
 
+## Rule 5.8 recovered · December 16, 2026
+
+The [approved rules notice](https://legacy.utcourts.gov/utc/rules-approved/2026/10/21/rules-of-professional-conduct-effective-november-1-2026/) provides both the clean Rule 5.8 and the July 31 order. This supersedes the earlier note below about retrieving the order. [Conduct reference](references/rpc.md) now contains both, effective November 1, 2026. The chapter truncation was confirmed by comparing every word of the available HTML through “include” with the clean text. Paragraph (b) continues with Rule 1.5 factors and a comparison of anticipated with actual work. Six comments follow. Distinguish the rule from commentary and a dated Bar opinion discussing the proposal.
+
+- [Clean Rule 5.8](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rule-5.8-CLEAN-11.01.2026.pdf) · SHA-256 `c9b08eeab585516a8804e5541a5388f4136c0238ea66ad12a941dc24c28a1c36`
+- [Signed adoption order](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rules-1.0-1.4-1.5-5.4-new-rule-5.8-and-8.4-effective-11-1-26-signed.pdf) · SHA-256 `7c97eec78d9a370b7c5872e12eb5762c72b838fe9ed2d73a60dced50b2f6a9e7`
+
+The public Utah Supreme Court publications were retrieved December 16, 2026. The builder patches the known truncated extract with the court texts, normalized with Poppler and reflowed paragraphs. The signature image is omitted. Recheck the official PDFs on a change of source. Other amendments adopted together require their own verification.
+
 ## December 16, 2026 source check
 
 [Standing Order 15](https://legacy.utcourts.gov/rules/urapdocs/15.pdf) — Read the September 2022 order with Rules 3-1.5 and 4-802 and check for amendments. Review pages 2–18 of the Bar directory and verify permission before collecting opinion text.
@@ -47,3 +56,7 @@ Method: direct download with `curl` and a generic client name, one request at a 
 ## Opinion reuse review
 
 [Utah Opinion 25-02 and later Rule 3-5.8](https://legacy.utcourts.gov/rules/view.php?rule=3-5.8&type=scrp) — The August 2025 referral-fee PDF flags a proposal that preceded Rule 3-5.8, effective November 1, 2026. The court webpage and local rule both break off in paragraph (b), so obtain the signed order before advising. The Bar offers no express redistribution grant for the opinion.
+
+## Authority and scope review
+
+[Utah Supreme Court Rule 5.8, final clean PDF](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rule-5.8-CLEAN-11.01.2026.pdf) — The July 31 order and clean text resolve the earlier truncation. Compare anticipated and actual work under paragraph (b) and Rule 1.5. Read all six comments and check later orders before using 25-02. Bar opinion texts remain external.

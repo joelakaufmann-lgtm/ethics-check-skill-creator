@@ -1,6 +1,6 @@
 # ethics-check-dc — Build Notes
 
-**Status: Partial.** The December 10 court archive includes admission and practice rules, 17 native-text UPL opinions, seven scanned opinions and one scanned letter. The December 16 supplement adds OCR and historical conduct and disciplinary amendments. The current consolidated conduct and disciplinary rules and D.C. Bar opinions remain external.
+**Complete by category, with historical rules and Rule 49 opinions only.** The December 10 court archive includes admission and practice rules, 17 native-text UPL opinions, seven scanned opinions and one scanned letter. The December 16 supplement adds OCR and historical conduct and disciplinary amendments. The current consolidated conduct and disciplinary rules and D.C. Bar opinions remain external.
 
 Run `python3 -I tools/build_dc.py BROWSER STAGE` for the base and `python3 -I tools/build_advisories.py dc BROWSER NEW_STAGE` for the three supplements. Use separate stage directories. The latter reads PDFs already in the same court archive, records SHA-256 digests, and uses Poppler and Tesseract English at 300 dpi. OCR may vary by version. The first pages of the scans were visually checked for identifiers and dates. Verify all passages against the linked images. Conduct excerpts use only designated clean pages from court promulgation orders, excluding proposed and redlined text. The April order was filed April 7 and listed April 8. The July correction is linked alongside the April material.
 
@@ -26,8 +26,8 @@ Method for PDFs: embedded text via `pdftotext -layout`; bare page numbers remove
 
 ## Known gaps and cautions
 
-1. **Current conduct rules external.** See `references/conduct-orders.md` for historical excerpts. Verify current text at https://www.dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct .
-2. **Current Rule XI external.** M-230-07 in `references/rule-xi-2008.md` omits unchanged provisions and is subject to later amendments.
+1. **Current conduct rules external.** See `references/conduct-orders.md` and `references/conduct-2015.md` for historical texts. Verify current text at https://www.dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct .
+2. **Current Rule XI external.** Use the January 2016 compilation with the deletion effective March 1 and subsequent orders. M-230-07 in `references/rule-xi-2008.md` omits unchanged provisions and is subject to later amendments.
 3. **No D.C. Bar Legal Ethics Committee opinions,** not even an index.
 4. **Eight Committee on Unauthorized Practice of Law documents are scanned images** with no text layer: Opinions 14-04, 15-05, 16-05, 17-06, 18-06, 19-07, 20-08 and the Advisory Letter Concerning Executive Branch Lobbying. See `references/upl-scans.md` for unverified OCR.
 5. The opinions quote Rule 49 as it read when each was issued (for example a "360 day" period and earlier subsection numbers). The court's page gives no status for any opinion.
@@ -42,6 +42,14 @@ Method for PDFs: embedded text via `pdftotext -layout`; bare page numbers remove
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison of rule text against amendment orders; reading of the scanned opinions; any check of the D.C. Bar's current pages.
 
+## Additional sources checked December 16, 2026
+
+[conduct-2015](references/conduct-2015.md) · [discipline-2016](references/discipline-2016.md) — Historical Rule XI and its later deletion order, plus conduct materials on imputation, safekeeping and communications. Read the March 1, 2016 deletion first and confirm all later amendments. Use [the 2015 order](references/conduct-2015.md) for the historical texts of Rules 1.10, 1.15 and 7.1. The current compilations remain external.
+
+Only judicial writings or court rules from the linked publications are included. Third-party summaries and annotations are excluded. Check the original text, extraction and later amendments before relying on this copy.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [D.C. Bar Ethics Opinion 388](https://www.dcbar.org/for-lawyers/legal-ethics/ethics-opinions-210-present/ethics-opinion-388) — For generative AI use, check retention, access and reuse of client information against D.C. Rules 1.1 and 1.6. Obtain the current rules separately from the D.C. Bar and distinguish this advisory opinion from the court’s Rule 49 opinions. The Bar restricts republication.
@@ -49,3 +57,7 @@ Method for PDFs: embedded text via `pdftotext -layout`; bare page numbers remove
 ## Opinion reuse review
 
 [D.C. Court of Appeals UPL Committee Opinion 20-08](https://www.dccourts.gov/sites/default/files/matters-docs/rule49_opinion20-08.pdf) — Opinion 20-08 addresses notices of bar status under former Rule 49(c)(8). The court’s archived UPL materials and promulgation orders provide historical guidance, with scanned pages requiring visual verification. D.C. Bar publication restrictions leave the full current conduct and disciplinary compilations and the Bar’s separate ethics opinions external.
+
+## Authority and scope review
+
+[D.C. Court of Appeals, M-250-15](https://www.dccourts.gov/sites/default/files/2017-06/M-250-15.pdf) — The court publication contains all 22 Rule XI section headings for January 31, 2016. Apply the March 1 deletion of § 19(f) and verify later orders before using any provision. The 2015 conduct texts supplement the 2025 orders. Only court committee Rule 49 opinions are bundled. Consult the Bar’s separate conduct opinions online.

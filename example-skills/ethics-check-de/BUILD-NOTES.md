@@ -59,3 +59,7 @@ A browser-saved copy of the DSBA opinion PDFs would not by itself allow bundling
 ## Opinion reuse review
 
 [Delaware State Bar Association Committee on Professional Ethics](https://www.dsba.org/sections-committees/standing-committees/professional-ethics/) — The association distinguishes its committee from the Supreme Court. Keep the 80 opinion numbers as locators pending reuse permission. The restriction on advisory opinions by the court’s unauthorized practice board concerns a different body.
+
+## Authority and scope review
+
+[Delaware Public Integrity Commission 00-09](https://depic.delaware.gov/wp-content/uploads/sites/48/2024/12/1991-2023-Personal-or-Private-Interest.pdf) — For a government board adviser whose own lawyer appears before the board, compare the discussion at 00-09 with current conflict rules. Under 29 Del. C. § 5807(d)(4) the Commission publishes summaries. These do not establish the complete advice or rights to reprint the separate DSBA series.

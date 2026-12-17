@@ -22,6 +22,8 @@ description: >
 
 **Opinion coverage.** Check KBA Legal Ethics Opinion 15-01, September 28, 2015 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Kansas Attorney General Opinion 79-25, March 8, 1979, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Kansas-specific legal-ethics analysis. Every answer must be grounded in **Kansas** authority: the Kansas Rules of Professional Conduct (Kansas Supreme Court Rule 240) and the Kansas Supreme Court Rules Relating to Discipline of Attorneys. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Kansas authority where Kansas is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, as printed in the Kansas Supreme Court's 2026 rule book (amendments through January 1, 2026): Rule 240 (the Kansas Rules of Professional Conduct with comments), Rules 200 to 239 with the Internal Operating Rules of the Kansas Board for Discipline of Attorneys, Rules 700 to 726, Rules 800 to 812, and Rule 241. **Index only:** KBA opinions 92-5 and 15-01. **Not on file:** opinion texts, amendments after January 1, 2026, the rest of the rule book, Kansas statutes, and case law.
@@ -72,7 +74,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Open the handbook pages linked from `opinions-index.md`. Read KBA 92-5 for copying costs or 15-01 for retention and destruction. Verify current KRPC text and later KBA guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.
+For simultaneous municipal and county representation, consult the separate historical Attorney General lead in the build notes. Analyze client identity and each present conflict under KRPC 1.7, 1.11 and 1.13 before advising. Open the handbook pages linked from `opinions-index.md`. Read KBA 92-5 for copying costs or 15-01 for retention and destruction. Verify current KRPC text and later KBA guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.
 
 ### Step 4 — Analyze in CREAC
 

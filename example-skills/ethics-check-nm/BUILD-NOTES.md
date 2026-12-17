@@ -37,6 +37,12 @@ Method: embedded PDF text via `pdftotext -layout`; `## Rule` markers added; noth
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison of rule headings against a separate table of contents (the PDFs print none); comparison with Supreme Court rule orders.
 
+## Finding opinions · December 16, 2026
+
+[Additional locators](references/opinion-locators.md) · [New Mexico State Bar advisory opinion directory](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions). 102 distinct identifier and URL pairs with duplicate label and destination checks. Reviewed the public publisher directory in Chrome. The earlier index is retained as a record of the base collection. Only factual identifiers, links or navigation clues are provided. Repeated links, topic headings, dates and withdrawal labels are search leads. Check each underlying PDF and current treatment separately. No opinion texts added.
+
+Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `nm.links` SHA-256 `87e5e26369a045b9b349ce7e2a93dd661968a1f124bbac2095f1ce3aa6f87863`.
+
 ## December 16, 2026 source check
 
 [New Mexico Ethics Advisory Opinion 2000-1](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) — The committee’s index identifies Opinion 2000-1 on credit-card funding of trust retainers. Check who absorbs processor charges, which account faces chargebacks and how the present agreement fits Rule 16-115 NMRA. Verify later guidance and use the publisher’s copy while redistribution terms remain unclear.
@@ -44,3 +50,7 @@ Method: embedded PDF text via `pdftotext -layout`; `## Rule` markers added; noth
 ## Opinion reuse review
 
 [New Mexico Advisory Opinion 1988-8](https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-8.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3D%3D) — The committee examined knowledge in misconduct reporting. Compare the facts supporting knowledge, seriousness and any confidentiality limits with current Rule 16-803 and the operative definitions. The Bar’s Terms page displayed no reuse grant in Chrome.
+
+## Authority and scope review
+
+[New Mexico State Bar advisory opinion directory](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) — The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located.

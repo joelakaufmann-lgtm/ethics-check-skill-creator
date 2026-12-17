@@ -5,9 +5,8 @@ description: >
   Professional Conduct with official Commentaries, and Chapter 2 (Attorneys) of
   the Superior Court rules, Sections 2-1 through 2-83 (admission, registration,
   MCLE, grievance procedure, discipline, client security fund), all from the
-  Official 2026 Connecticut Practice Book. Connecticut Bar Association ethics
-  opinions and Statewide Grievance Committee advertising advisory opinions are
-  not bundled; the skill points to them. Does not treat ABA Model Rules as
+  Official 2026 Connecticut Practice Book. Three government-lawyer rulings. Bar
+  and advertising opinions remain external. Does not treat ABA Model Rules as
   primary Connecticut authority. TRIGGERS: Connecticut ethics, Connecticut Rules
   of Professional Conduct, Practice Book, Statewide Grievance Committee,
   grievance panel, disciplinary counsel, presentment, Rule 1.5, 1.6, 1.7, 1.8,
@@ -23,9 +22,11 @@ description: >
 
 **Opinion coverage.** Check Connecticut Bar Informal Opinion 24-1 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Connecticut Advisory Opinion 2025-3, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Connecticut-specific legal-ethics analysis. Every answer must be grounded in **Connecticut** authority: the Connecticut Rules of Professional Conduct and Chapter 2 (Attorneys) of the Superior Court rules, both as printed in the Official 2026 Connecticut Practice Book. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Connecticut authority where Connecticut is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Official 2026 Connecticut Practice Book: the Rules of Professional Conduct with Preamble, Scope and Commentaries; Practice Book Chapter 2, Sections 2-1 through 2-83. Amendments to Sections 2-36, 2-38 and 2-47 adopted June 11, 2026, to take effect January 1, 2027, are not shown. **Not on file:** every ethics opinion, the Bar Examining Committee's regulations, the rest of the Practice Book, the General Statutes, and case law.
+**Materials status.** On file in full, from the Official 2026 Connecticut Practice Book: the Rules of Professional Conduct with Preamble, Scope and Commentaries; Practice Book Chapter 2, Sections 2-1 through 2-83. Amendments to Sections 2-36, 2-38 and 2-47 adopted June 11, 2026, to take effect January 1, 2027, are not shown. **Public-service opinions only.** Three Citizens’ Ethics Advisory Board rulings on government lawyers, representation and outside practice. **Not on file:** bar-association opinions and advertising opinions, the Bar Examining Committee's regulations, the rest of the Practice Book, the General Statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -35,7 +36,7 @@ Cite in this order. Do not skip up the ladder.
 2. **Rules of Professional Conduct** (Connecticut Practice Book). Full text with official Commentaries: `references/rpc.md`. The Scope section says the Commentaries "are intended as guides to interpretation, but the text of each Rule is authoritative."
 3. **Practice Book Chapter 2, Sections 2-29 through 2-83** (grievance procedure, discipline, inactive status, client security fund): `references/disciplinary-procedure.md`.
 4. **Practice Book Chapter 2, Sections 2-1 through 2-28B** (admission, registration, MCLE, advertising filings): `references/admission-discipline.md`.
-5. **Ethics opinions** of the Connecticut Bar Association and advertising advisory opinions of the Statewide Grievance Committee. **None are bundled**; see `references/opinions-index.md`.
+5. **Ethics opinions** of the Connecticut Bar Association and advertising advisory opinions of the Statewide Grievance Committee. Bar guidance must be obtained separately. For statutory conflicts in public service, see the Citizens’ Ethics Advisory Board in `references/opinions-index.md`.
 6. **ABA Model Rules and comments** — interpretive only, and only where Connecticut is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -48,8 +49,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Rules of Professional Conduct, full text with Preamble, Scope, history notes and Commentaries. | Always when a rule is implicated. |
 | `admission-discipline.md` | Practice Book Chapter 2 section list and Secs. 2-1 through 2-28B. | Admission, pro hac vice (Sec. 2-16), authorized house counsel (Sec. 2-15A), registration and clients' funds (Sec. 2-27), MCLE (Sec. 2-27A), advertising filings (Secs. 2-28A, 2-28B). |
 | `disciplinary-procedure.md` | Practice Book Secs. 2-29 through 2-83. | Complaints, grievance panels, Statewide Grievance Committee, sanctions, presentments, interim suspension, reinstatement, client security fund. |
-| `opinions-index.md` | Where ethics opinions are published and why none are bundled. No opinion list. | When an ethics opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-index.md` | Three public-service rulings, sources and reliance limits. | Government practice or transitions. |
+| `opinions-full.md` | Three Citizens’ Ethics Advisory Board rulings on government lawyers, representation and outside practice. | Check the public ethics statute and the published decision before reliance. |
 
 ## Workflow
 
@@ -73,7 +74,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a Connecticut Bar Association opinion or a Statewide Grievance Committee advertising advisory opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+For a current or former public lawyer, open `opinions-index.md` and `opinions-full.md` for the Citizens’ Ethics Advisory Board rulings. Identify the matter, employer, role and dates. Verify the published decision, statutory coverage, material facts, later authority and limits on reliance. Analyze Rules 1.6, 1.7 and 1.11 separately as applicable. These statutory opinions do not clear conduct under the professional rules. Obtain any relevant bar opinion from its issuer. Do not infer a holding or number from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -148,7 +149,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct and Practice Book Chapter 2: Official 2026 Connecticut Practice Book. Amendments adopted June 11, 2026 (effective January 1, 2027) are not included. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct and Practice Book Chapter 2: Official 2026 Connecticut Practice Book. Amendments adopted June 11, 2026 (effective January 1, 2027) are not included. Three Citizens’ Ethics Advisory Board rulings on government lawyers, representation and outside practice. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

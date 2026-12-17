@@ -44,6 +44,10 @@ After many rules the PDFs print, in small two-column type, a "History:" note and
 - For Part 4, save the order as `rule10-2026.pdf` in the source directory. The builder checks the digest, the five pages, the seven superseded paragraph letters and all ten current paragraph headings. Reviewed the marked pages against the rendered PDF. Underlining is removed and the struck letters omitted.
 - Not done: comparison against all other individual amending orders; no check of the left-out annotations.
 
+## Historical publication route · December 16, 2026
+
+The [Wyoming Supreme Court order of July 10, 2003](https://www.wyocourts.gov/app/uploads/2025/01/bardis_2003071000-1.pdf) adopted a revised Disciplinary Code effective November 1 of that year. Page images 1 and 33 were checked against the publication. The text on printed page 32 refers to possible publication at the Board’s request in Wyoming Lawyer or another State Bar periodical. It does not establish that any particular opinion was published. The 2003 order, section 25 (printed page 32), addressed written Bar Counsel advice and distinguished the requester from another lawyer. Consult the cited historical source in BUILD-NOTES.md. The later disciplinary Rule 25 concerns expenses and costs. Establish which law governed at the time, who requested the advice, and whether a written opinion was approved before discussing reliance. Keep hotline advice separate. No Bar content is reproduced.
+
 ## December 16, 2026 source check
 
 [Wyoming Rule 10 amendment effective January 26, 2026](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) — The older compilation omits nonprofit corporations from Rule 10(a). Check the order’s new subsection (c) for board composition, ownership, compensation and professional independence before applying Rule 5.4. The order supplies court text only and leaves advisory opinion coverage unresolved.
@@ -51,3 +55,7 @@ After many rules the PDFs print, in small two-column type, a "History:" note and
 ## Opinion reuse review
 
 [Wyoming State Bar client-file retention guidance](https://www.wyomingbar.org/for-lawyers/lawyer-resources/client-file-retention/) — Check Rule 1.15A against the file type, client instructions and preservation duties. The Bar describes its Ethics Hotline as informational and nonbinding. No public series of formal lawyer opinions cleared for redistribution was verified.
+
+## Authority and scope review
+
+[Wyoming Supreme Court 2003 order, printed page 32](https://www.wyocourts.gov/app/uploads/2025/01/bardis_2003071000-1.pdf) — Historical section 25 describes written advice, Board approval and possible publication in Wyoming Lawyer. Distinguish the requester’s reliance from another lawyer’s. The later disciplinary Rule 25 addresses costs. Verify the operative authority before claiming a defense. No redistributable opinion series confirmed.

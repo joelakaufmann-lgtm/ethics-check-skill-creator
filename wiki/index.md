@@ -10,13 +10,13 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 
 > **Coverage is a snapshot.** Verify the governing authority, forum and edition for the date of conduct. The labels below describe the library. [Maine](jurisdictions/me.md) has conflicting coverage labels.
 
-**[Opinion reuse review](reuse/index.md)** · 38 skills reviewed · 5 now complete by category
+**[Authority and scope review](authority/index.md)** · 33 skills reviewed · 7 now complete by category
 
-[Alabama](jurisdictions/al.md) · [Florida](jurisdictions/fl.md) · [New York](jurisdictions/ny.md) · [North Carolina](jurisdictions/nc.md) · [Oregon](jurisdictions/or.md)
+[Connecticut](jurisdictions/ct.md) · [District of Columbia](jurisdictions/dc.md) · [Iowa](jurisdictions/ia.md) · [Massachusetts](jurisdictions/ma.md) · [Montana](jurisdictions/mt.md) · [New Jersey](jurisdictions/nj.md) · [South Carolina](jurisdictions/sc.md)
 
-New York has historical answers only. Florida covers unlicensed practice and Alabama includes informal replies. See the review for publisher terms and series limits.
+Check the issuing body before using an opinion. Some collections cover public lawyers only. Iowa and Montana have historical advice, and D.C. has selected conduct rules.
 
-[U.S. coverage review](coverage/index.md) · 47 earlier source checks
+[Opinion reuse review](reuse/index.md) · 38 earlier opinion checks · [U.S. coverage review](coverage/index.md) · 47 earlier source checks
 
 ## Start with a question
 
@@ -31,7 +31,7 @@ New York has historical answers only. Florida covers unlicensed practice and Ala
 
 ## United States
 
-**23 complete** by category · **33 partial** · **56 installable**. Check edition limits even when every category has material.
+**30 complete** by category · **26 partial** · **56 installable**. Check edition limits even when every category has material.
 
 - [Alabama](jurisdictions/al.md) · Complete — Distinguish two informal letters from the 141 formal listings.
 - [Alaska](jurisdictions/ak.md) · Partial — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
@@ -40,9 +40,9 @@ New York has historical answers only. Florida covers unlicensed practice and Ala
 - [Arkansas](jurisdictions/ar.md) · Partial — Check three historical advisory opinion leads against later rule changes.
 - [California](jurisdictions/ca.md) · Complete — Compare the 2026 conduct rules, the State Bar Act and the November procedure rules.
 - [Colorado](jurisdictions/co.md) · Partial — Read the 2023 volume together with the later rule change orders.
-- [Connecticut](jurisdictions/ct.md) · Partial — Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
+- [Connecticut](jurisdictions/ct.md) · Complete — Separate the public ethics statute from professional duties in outside work.
 - [Delaware](jurisdictions/de.md) · Partial — Distinguish the date of an order from the effective date of the amended rule.
-- [District of Columbia](jurisdictions/dc.md) · Partial — Locate the scanned Rule 49 opinions and confirm the current rules independently.
+- [District of Columbia](jurisdictions/dc.md) · Complete — Check Rule XI against its amendments and use Rule 49 guidance for unauthorized practice.
 - [Florida](jurisdictions/fl.md) · Complete — Compare three court-approved unlicensed practice opinions with the separate Bar series.
 - [Georgia](jurisdictions/ga.md) · Complete — Check five Supreme Court advisory appendices and their approval history.
 - [Guam](jurisdictions/gu.md) · Partial — Check the 2011 CLE order against its scan and later amendments.
@@ -50,22 +50,22 @@ New York has historical answers only. Florida covers unlicensed practice and Ala
 - [Idaho](jurisdictions/id.md) · Complete — Check opinion scans against page images, particularly the missing page in Opinion 81.
 - [Illinois](jurisdictions/il.md) · Partial — Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
 - [Indiana](jurisdictions/in.md) · Complete — Match all 13 Commission opinions and distinguish the separate ISBA series.
-- [Iowa](jurisdictions/ia.md) · Partial — Check the commission rules and verify the Chapter 44 forms in the official PDF.
+- [Iowa](jurisdictions/ia.md) · Complete — Compare a 1925 county attorney conflict advisory with current client duties.
 - [Kansas](jurisdictions/ks.md) · Partial — Trace older references to Rule 226 through the renumbering record.
 - [Kentucky](jurisdictions/ky.md) · Partial — Keep the July 2027 order separate from the missing current safekeeping rule.
 - [Louisiana](jurisdictions/la.md) · Complete — Read Rule XIX and its appendices with the relevant court orders.
 - [Maine](jurisdictions/me.md) · Complete — Reconcile the directory rating with the build’s warning about incomplete opinions.
 - [Maryland](jurisdictions/md.md) · Partial — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
-- [Massachusetts](jurisdictions/ma.md) · Partial — Check the compilation against the court’s editions and obtain the IOLTA guidelines.
+- [Massachusetts](jurisdictions/ma.md) · Complete — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Michigan](jurisdictions/mi.md) · Complete — Check the 396 indexed opinions against the wider directory and MCR 8.126.
 - [Minnesota](jurisdictions/mn.md) · Complete — Distinguish the 11 opinion texts from the 15 repeal entries.
 - [Mississippi](jurisdictions/ms.md) · Partial — Reconcile the 56-item list with 57 conduct headings.
 - [Missouri](jurisdictions/mo.md) · Partial — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
-- [Montana](jurisdictions/mt.md) · Partial — Resolve the conflicting date signals in the discipline reprint.
+- [Montana](jurisdictions/mt.md) · Complete — Check the vintage of three county attorney advisories and the discipline rules.
 - [Nebraska](jurisdictions/ne.md) · Complete — Check both versions of Opinion 81-1 against their different index descriptions.
 - [Nevada](jurisdictions/nv.md) · Complete — Compare historical NRPC and SCR editions and resolve conflicting IOLTA references.
-- [New Hampshire](jurisdictions/nh.md) · Partial — Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
-- [New Jersey](jurisdictions/nj.md) · Partial — Confirm the connector text and locate separate recordkeeping rules.
+- [New Hampshire](jurisdictions/nh.md) · Partial — Verify unconfirmed discipline and admission copies against the court’s rules.
+- [New Jersey](jurisdictions/nj.md) · Complete — Trace ACPE 735 through its supplement and verify the court rules.
 - [New Mexico](jurisdictions/nm.md) · Partial — Verify the withdrawal history behind empty rule headings.
 - [New York](jurisdictions/ny.md) · Complete — Read historical NYCLA answers separately from modern rules and association guidance.
 - [North Carolina](jurisdictions/nc.md) · Complete — Search 48 adopted opinions and check admission and discipline provisions separately.
@@ -77,7 +77,7 @@ New York has historical answers only. Florida covers unlicensed practice and Ala
 - [Pennsylvania](jurisdictions/pa.md) · Partial — Resolve the duplicate Rule 403 headings in Chapter 83.
 - [Puerto Rico](jurisdictions/pr.md) · Partial — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) · Complete — Compare 29 numbered Panel opinions with the separate general series.
-- [South Carolina](jurisdictions/sc.md) · Partial — Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping.
+- [South Carolina](jurisdictions/sc.md) · Complete — Distinguish public lawyer conflicts from separate Bar advice on client matters.
 - [South Dakota](jurisdictions/sd.md) · Partial — Check the codified appendix against later orders and account for omitted comments.
 - [Tennessee](jurisdictions/tn.md) · Complete — Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163.
 - [Texas](jurisdictions/tx.md) · Complete — Search the committee series by number to catch entries without topic tags.

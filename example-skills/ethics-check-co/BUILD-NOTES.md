@@ -44,6 +44,12 @@ Method: the 2023 volume prints comments and annotations in two columns, so it wa
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text by search.
 - Not done: comparison with the LexisNexis consolidated text; reading every page by eye.
 
+## Finding opinions · December 16, 2026
+
+[Additional locators](references/opinion-locators.md) · [Colorado Bar Association status directory](https://www.cobar.org/ethicsopinions). 124 formal opinion number entries with dates and status clues, including 12 withdrawal flags. Reviewed the public publisher directory in Chrome. The earlier index is retained as a record of the base collection. Only factual identifiers, links or navigation clues are provided. Repeated links, topic headings, dates and withdrawal labels are search leads. Check each underlying PDF and current treatment separately. No opinion texts added.
+
+Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `co.txt` SHA-256 `b852fddb386f9f45998a33276929da9546da7f50846e68eee0b580322896919d`.
+
 ## December 16, 2026 source check
 
 [Colorado Bar Formal Opinions 148 and 115](https://www.cobar.org/ethicsopinions) — For a reply-all involving a represented party, locate Opinion 148 and check Rule 4.2 against the actual recipients and any consent. Review status before relying on the directory, which marks Opinion 115 withdrawn on December 13, 2025. The listed reproduction permissions are limited.
@@ -51,3 +57,7 @@ Method: the 2023 volume prints comments and annotations in two columns, so it wa
 ## Opinion reuse review
 
 [Colorado Formal Opinions 65 and 66](https://www.cobar.org/ethicsopinions) — The directory marks witness-contact Opinion 65 withdrawn October 10, 2020 and finance-charge Opinion 66 revised October 5, 2016. Check the cited version before relying. Copying permissions for specified library, practitioner and classroom uses do not expressly include general online redistribution.
+
+## Authority and scope review
+
+[Colorado Bar Association status directory](https://www.cobar.org/ethicsopinions) — The first list flags 12 withdrawals. Check 136 alongside the directory’s note on ABA 496. Confirm dates for 151 against the actual PDF. The classroom, practitioner and library copying terms do not expressly authorize public redistribution.

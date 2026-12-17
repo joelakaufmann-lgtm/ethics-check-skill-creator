@@ -3,14 +3,14 @@ type: Checklist
 title: Missouri
 description: Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 tags: [ethics, us, partial, mo]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-mo-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mo/BUILD-NOTES.md
     title: Missouri build notes
     pinpoint: Sources, edition and coverage
-    sha256: a0e8f8cefdd5bebf5e28ca955a7dd90736c21bc38aa8463809a3824f1017ce15
+    sha256: 81dae8b30cbee798adeeefe7f2807ee8b807b0170dffe2c085e099320bf7bf9e
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Missouri
@@ -19,7 +19,7 @@ trigger: Compare the unconfirmed Rule 4 sequence with the court’s contents and
 origin: seeded
 code: mo
 coverage: Partial
-opinions: No texts
+opinions: Index only
 ---
 
 # Missouri
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-mo](../../example-skills/ethics-check-mo/SKILL.md) · [Build notes](../../example-skills/ethics-check-mo/BUILD-NOTES.md)
 
-The unconfirmed Descrybe copy of Supreme Court Rule 4 includes the Preamble, 64 rule numbers and comments. Admission, discipline and opinion texts are absent. [Library entry](../../example-skills/README.md)
+The unconfirmed Descrybe copy of Supreme Court Rule 4 includes the Preamble, 64 rule numbers and comments. Admission, discipline and opinion texts are absent. 13 links to committee formal opinions with guidance on subsequent changes and the separate informal service. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Compare Descrybe’s sequence against the court’s Rule 4 contents, especially 
 ## December 16, 2026 source check
 
 [Missouri Advisory Committee formal opinions](https://mo-legal-ethics.org/formal-opinions-search/) — The Committee identifies formal opinions under Rule 5.30(a) as binding and lists Opinion 128 on nonrefundable fees as amended October 24, 2018. Check that version against Rules 4-1.5 and 4-1.15 and distinguish informal guidance. Consult the publisher’s text directly pending reuse clearance.
+
+## Authority and scope review
+
+[Missouri Advisory Committee Formal Opinion 125](https://mo-legal-ethics.org/formal-opinion/125/) — Read the reference note on later trust-account amendments before using an older formal opinion. Thirteen formal links are indexed. The absence of 116 from that list cannot establish withdrawal. Verify Rule 5.30(a) separately and obtain permission before copying the committee texts.
 
 ## Opinion reuse review
 
@@ -51,7 +55,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-mo/references/rpc.md) | 4-1.6 · 4-1.7 · 4-1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-mo/references/admission-discipline.md) | Gap record |
 | [Discipline](../../example-skills/ethics-check-mo/references/disciplinary-procedure.md) | Gap record |
-| [Opinion leads](../../example-skills/ethics-check-mo/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-mo/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-mo/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-mo/references/opinions-full.md) | 13 formal opinion links only |
 
 ## Compare
 

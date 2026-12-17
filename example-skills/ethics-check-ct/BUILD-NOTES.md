@@ -1,6 +1,6 @@
 # ethics-check-ct — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ct.py`, `tools/jurisdictions/ct.py`). **Status: Partial.** Conduct rules with commentaries and all of Practice Book Chapter 2 (admission and discipline) are on file in full. No ethics opinions.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ct.py`, `tools/jurisdictions/ct.py`). **Status: Complete by category, public-service opinions only.** Conduct rules with commentaries and all of Practice Book Chapter 2 (admission and discipline) are on file in full. Three Citizens’ Ethics Advisory Board rulings on government lawyers, representation and outside practice.
 
 ## Sources
 
@@ -24,7 +24,7 @@ Method: the Practice Book is printed in two columns. `pdftotext`'s reading-order
 
 ## Known gaps and cautions
 
-1. **No ethics opinions.**
+1. **No bar or advertising opinions.**
 2. **Amendments effective January 1, 2027 are not included.** The Connecticut Law Journal notice of June 23, 2026 (https://www.jud.ct.gov/legalresources/Docs/LJDocs/Misc/2026/26/pblj_8752.pdf) lists amendments to Secs. 2-36, 2-38 and 2-47, adopted June 11, 2026. It lists no amendment to the Rules of Professional Conduct. Other 2026 notices on the Practice Book page (appellate rules) were not read.
 3. Source oddities kept as printed: the heading of Rule 5.5 has no period after the number; Sec. 2-83 prints "af-ter" and "pur-suant" (confirmed against a rendered page image).
 4. Not on file: Bar Examining Committee regulations, the rest of the Practice Book (including the Code of Judicial Conduct), the General Statutes, case law.
@@ -34,7 +34,15 @@ Method: the Practice Book is printed in two columns. `pdftotext`'s reading-order
 
 - All 60 rules in the list printed before Rule 1.0 were matched, in order, to a heading whose words agree with the listed title; all 98 sections in Chapter 2's list likewise (the build fails otherwise).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: comparison against the Connecticut Law Journal publications of the amendments; any check of ethics opinions.
+- Not done: comparison against the Connecticut Law Journal publications of the amendments; any check of bar opinion holdings.
+
+## Public-service advisory rulings · December 16, 2026
+
+[Three indexed rulings](references/opinions-index.md) and [their texts](references/opinions-full.md) cover 2013-2, 2014-7 and 2025-3. Consult the original links, issue dates and jurisdictional limits in the index. The statute treats the advisory decisions as binding on the Board until amended or revoked and as final decisions for appeal. Check statutory conditions, including the identity and good faith of anyone claiming a reliance defense. The 23 PDF pages are reproduced as extracted text without seals, signature images or graphic layout.
+
+The project treats the Citizens’ Ethics Advisory Board rulings as official administrative rulings interpreting the ethics statute under [Conn. Gen. Stat. § 1-81(a)(3)](https://www.cga.ct.gov/current/pub/chap_010.htm#sec_1-81). The basis is the [Copyright Office Compendium § 313.6(C)(2), pp. 37–38](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf), which addresses government edicts including administrative rulings. This assessment is limited to the ruling text. It grants no rights to privately authored material or other website content. Check the statutory scope before using a ruling and consult the relevant bar and lawyer conduct rules separately.
+
+Use the named originals and filenames in `tools/build_east33.py`. Rebuild into a new directory with `python3 -I tools/build_east33.py ct CAPTURES STAGE` and compare both files with the published references. Content checks cover the ruling text or source PDFs. They do not establish current status.
 
 ## December 16, 2026 source check
 
@@ -43,3 +51,7 @@ Method: the Practice Book is printed in two columns. `pdftotext`'s reading-order
 ## Opinion reuse review
 
 [Connecticut Bar Informal Opinion 24-1](https://www.ctbar.org/docs/default-source/publications/ethics-opinions-informal-opinions/2024-opinions/ethics-opinion-2024-01-on-cba-letterhead.pdf) — The committee addresses Rule 3.7 in a child-protection matter involving a fundraising campaign. Test whether counsel would be a necessary witness and compare the exceptions. Consult the PDF online pending reuse clearance, and distinguish the separate advertising process in Practice Book § 2-28B.
+
+## Authority and scope review
+
+[Connecticut Advisory Opinion 2025-3](https://portal.ct.gov/-/media/ethics/advisory_opinions/2025/advisory-opinion-no-2025-3.pdf?rev=9dceed3d7cfa416692fc584758aee8d8&hash=E1BFCBC386C0797A0B0A1B9C30994EC0) — The Citizens’ Ethics Advisory Board considered a public agency attorney’s private mediation and document drafting. The package includes three rulings under § 1-81(a)(3) as official administrative decisions. Apply the lawyer conduct rules separately. Bar and advertising opinions remain external.

@@ -2,7 +2,7 @@
 
 This skill is a software and research aid. It is not legal advice, and using it does not create an attorney-client relationship with the author or any contributor.
 
-This partial snapshot contains an unofficial December 2026 Part IV capture and three opinion locators. It omits appendices, full opinions, case law and separate orders. Confirm current authority and applicable dates against primary sources before relying on any output. See [build notes](BUILD-NOTES.md) for coverage and limitations.
+This research snapshot includes an unofficial December 2026 Part IV capture and five historical State Ethics Commission rulings on public lawyers. Bar opinion texts and some appendices remain outside the skill. Verify current authority, later orders and subsequent history.
 
 The skill is intended to support a lawyer's independent professional judgment. It does not replace primary-source research, conflict checks, firm policies, client consent requirements, local court rules, bar guidance, or consultation with qualified ethics counsel.
 

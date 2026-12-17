@@ -3,21 +3,21 @@ type: Checklist
 title: Maryland
 description: Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 tags: [ethics, us, partial, md]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-md-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/BUILD-NOTES.md
     title: Maryland build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 93cd44e478c2c014ca43b44f07c109a4a285fe95207805ed561e329c506d5b5a
+    sha256: 81afa74169ec60bd1e7c77d3e18adc85ae0b689b8ec8310eb8ff796104e7249a
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-md-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/SKILL.md
     title: Maryland skill
     pinpoint: Local authority and research workflow
-    sha256: a4c2b6ef2b7212ab0fa7c567a1a4bca3022d19a539f426a48ad3d2bc2c8a7ef5
+    sha256: 87357efa7400206bb2627472b3f868e01e70acfa67c67e17272d32a000c6204e
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Maryland
@@ -46,6 +46,10 @@ For an advance payment, separate the date of receipt from when the fee was earne
 ## December 16, 2026 source check
 
 [MSBA Ethics Docket 2020-01 on subscription fees](https://www.msba.org/site/content/Resources-and-Tools-Content/Ethics-Opinions/2020/2020-01.aspx) — The committee addresses recurring fees and the difference between availability and advance payment for services. Compare the agreement, receipt date and withdrawal date against Rule 19-301.15 as amended in July 2025. Read the opinion at the source pending a reuse review.
+
+## Authority and scope review
+
+[87 Opinions of the Maryland Attorney General 126 (2002)](https://oag.maryland.gov/resources-info/Documents/pdfs/Opinions/2002/87oag126.pdf) — When a county law office supplies both an advocate and an adviser to the tribunal, check file separation, staff confidentiality and restrictions on ex parte communications. This is an Attorney General opinion. Verify current court rules and the weight of the advice. No separate reprint permission was confirmed.
 
 ## Opinion reuse review
 

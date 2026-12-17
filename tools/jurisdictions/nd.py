@@ -17,8 +17,9 @@ DATA = dict(
 | `admission-discipline.md` | Admission to Practice Rules 1 to 18, including pro hac vice admission and registration of nonresident lawyers (Rule 3). | Admission, pro hac vice, temporary license, admission by motion. |
 | `disciplinary-procedure.md` | Rules for Lawyer Discipline (Rules 1.0 to 6.8) and Standards for Imposing Lawyer Sanctions. | Complaints, inquiry committees, hearing panels, sanctions, reciprocal discipline, reinstatement, diversion. |
 | `opinions-index.md` | 359 SBAND references by rule to 226 distinct PDF links. | When an opinion might exist. |
+| `opinion-locators.md` | A separate check of ambiguous labels and links across 359 SBAND entries. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""Find candidate links by rule and identifier in `opinions-index.md`. Keep repeated entries and check for different filenames or versions. Compare the current court rule with the historic topic heading, especially Rule 1.18. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    opinions_step="""Use `opinion-locators.md` to narrow the search. Five exact labels lead to multiple PDF addresses. One address carries both 15-02 and 2015-02. Compare PDF captions, dates and revisions before combining records. Reprint rights remain unconfirmed. Find candidate links by rule and identifier in `opinions-index.md`. Keep repeated entries and check for different filenames or versions. Compare the current court rule with the historic topic heading, especially Rule 1.18. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
     committee_short='the State Bar Association of North Dakota',
     report_rule='Rule 8.3',
     citations="""- **Rules:** Rule 9.1 says the rules "may be cited as "N.D.R. Prof. Conduct."": `N.D.R. Prof. Conduct 1.7(a)`; short form `Rule 1.7(a)`.

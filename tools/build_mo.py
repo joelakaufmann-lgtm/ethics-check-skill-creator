@@ -138,14 +138,11 @@ Nothing in this category is on file: not Rule 8 (admission to the bar), and not 
 
 The conduct rules on file name some of these rules (search `rpc.md` for "Rule 8", "Rule 8.105", "Rule 6.01", "Rule 9" and "Rule 15"); those references are pointers only. Trust-account rules (Rules 4-1.145, 4-1.15 and 4-1.155) are part of Rule 4 and are in `rpc.md`. Disciplinary procedure: see `disciplinary-procedure.md`.
 """)
-note('opinions-index.md', f"""# Missouri Ethics Opinions: Where to Find Them
 
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
-
-No ethics opinion is listed or reproduced here, by number or otherwise. An earlier build attempt recorded that formal opinions and informal opinions are published at https://mo-legal-ethics.org/ (search pages https://mo-legal-ethics.org/formal-opinions-search/ and https://mo-legal-ethics.org/informal-opinions-search/) and that the site's pages carry an "All Rights Reserved" notice. Nothing was retrieved from that site in this build, and which body issues each series and what weight it has were not confirmed in this build.
-
-Do not state the number, date or holding of any Missouri ethics opinion from memory. Tell the user an opinion may exist and where to look.
-""")
+# Review the issuer and scope independently from the rule publication.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_midwest33 import write_opinions
+write_opinions('mo', out)
 note('opinions-full.md', f"""# Missouri Ethics Opinions: Full Text
 
 <!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->

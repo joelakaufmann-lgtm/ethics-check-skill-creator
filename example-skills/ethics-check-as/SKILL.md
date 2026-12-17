@@ -22,17 +22,19 @@ description: >
 
 **Opinion coverage.** Check American Samoa Government v. Amani and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Haleck v. TRT, Inc., CA No. 20-02, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces American Samoa-specific legal-ethics analysis. Every answer must be grounded in **American Samoa** authority: the High Court Rules of the High Court of American Samoa, including HCR 104, which adopts the American Bar Association Model Rules of Professional Conduct by reference. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate American Samoa authority where American Samoa is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status: Partial.** American Samoa adopts model text by reference. HCR 104 provides that the conduct of attorneys and legal practitioners "shall be governed by the American Bar Association Model Rules of Professional Conduct." **The Model Rules themselves are NOT bundled in this skill** (they are an American Bar Association publication under ABA copyright). For the substance of any conduct question you must read the Model Rule at the ABA's own site and say that you are doing so; do not quote Model Rule text from memory. The bundled page does not say which edition of the Model Rules applies.
 
-On file: High Court Rules 1-5 (general provisions), 101-106 (Rules of Conduct), 131-147 (Rules of Admission) and 151-183 (Disciplinary Rules), as reproduced on the American Samoa Bar Association site. Whether that copy is current is not confirmed. **Not on file:** the Model Rules, ethics opinions, the American Samoa Code Annotated, and case law.
+On file: High Court Rules 1-5 (general provisions), 101-106 (Rules of Conduct), 131-147 (Rules of Admission) and 151-183 (Disciplinary Rules), as reproduced on the American Samoa Bar Association site. Whether that copy is current is not confirmed. **Not on file:** the Model Rules, ethics opinions, the American Samoa Code Annotated, and case law beyond the two High Court orders.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
-1. **High Court of American Samoa** decisions. None are bundled; verify before citing.
+1. **High Court of American Samoa** decisions. Two trial orders are on file. Verify subsequent history before citing.
 2. **High Court Rules of Conduct, HCR 101-106**, including the adopting rule HCR 104: `references/rpc.md`.
 3. **American Bar Association Model Rules of Professional Conduct**, which HCR 104 makes the governing conduct standard. **Not bundled.** Read them at the ABA; state the edition you read and that the bundled High Court page does not name an edition.
 4. **High Court Disciplinary Rules, HCR 151-183**: `references/disciplinary-procedure.md`.
@@ -46,6 +48,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [Haleck v. TRT, Inc., CA No. 20-02](references/trial-orders.md) | Two High Court orders on disqualification and withdrawal. | Separate representation of a corporation from representation of directors. Identify who can give consent. For withdrawal, check court permission and prejudice. Verify current HCR 104 and the incorporated edition separately. |
 | `rpc.md` | HCR 1-5 and the Rules of Conduct, HCR 101-106, including HCR 104 (adoption of the ABA Model Rules by reference). No Model Rule text. | Always. |
 | `admission-discipline.md` | Rules of Admission, HCR 131-147. | Admission, moral character, reciprocity, integrated bar, legal practitioners, pro hac vice. |
 | `disciplinary-procedure.md` | Disciplinary Rules, HCR 151-183. | Complaints, informal hearing, formal proceedings, hearing panel, forms of discipline, appeal, reinstatement. |

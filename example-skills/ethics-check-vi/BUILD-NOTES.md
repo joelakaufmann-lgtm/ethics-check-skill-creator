@@ -23,6 +23,14 @@ The recovered Word files match the earlier checksums. Both show a February 5, 20
 
 **Reuse and replay.** The four rule publications are supplemented by one court decision, project analysis and links. No site content, Bar opinions or ABA commentary collected for distribution. Check applicable source terms before reuse. The exact SHA-256 digests of the four inputs are pinned in tools/build_vi.py. Save the PDFs as 211.pdf and 212.pdf with the two Word files using the names above. Run `python3 -I tools/build_vi.py SOURCE STAGE/ethics-check-vi/references` with pdftotext available, then `python3 -I tools/build_skillmd.py STAGE vi`. Use a fresh destination and compare the generated files and notices before packaging.
 
+## Additional sources checked December 16, 2026
+
+[territorial-rule](references/territorial-rule.md) — An annotated comparison with the text of former Territorial Court Rule 303, with publisher case notes excluded. Do not direct present filings under this historical rule. Compare Supreme Court Rules 207.2 and 207.28 and verify all subsequent orders.
+
+Only judicial writings or court rules from the linked publications are included. Third-party summaries and annotations are excluded. Check the original text, extraction and later amendments before relying on this copy.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [Virgin Islands Supreme Court Rule 212](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Court%20Rules/Amendments%20to%20212%2012-2-14.pdf) — Rule 212.1(b) bars the unauthorized-practice Board from issuing advisory opinions. For decisions, check the permanent file under Rule 212.26 and verify confidentiality and later orders before use. This rule does not resolve whether another body issues lawyer ethics guidance.
@@ -30,3 +38,7 @@ The recovered Word files match the earlier checksums. Both show a February 5, 20
 ## Opinion reuse review
 
 [Sekou v. Moorhead, 2020 VI 4](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Opinions/Published/2020/FINAL%20OPINION%20Sekou%20v_%20Moorhead%20_Civ%202018-0011%20%28003%29%20%28WS%29.pdf) — Read the disqualification ruling separately from Justice Swan’s discussion of Rule 211.1.7. The unauthorized practice board’s limit on advisory opinions in Rule 212.1(b) applies to that board. A written disposition in the Rule 212.26 file would require its own access and confidentiality review. No public advisory series was verified.
+
+## Authority and scope review
+
+[Historical Territorial Court Rule 303](https://superior.vicourts.org/court_rules/part_ix_virgin_islands_bar/rule_303_professional_responsibility) — A legacy Superior Court page retains the Territorial Court’s disciplinary framework and committee terminology. Start with Supreme Court Rule 207.2 and the transition in 207.28. Verify current intake with Disciplinary Counsel. The historic rule supplies no authority to distribute advisory files.

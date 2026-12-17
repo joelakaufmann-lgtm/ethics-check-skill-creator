@@ -51,6 +51,20 @@ Older collections may contain only search pages for a later build. Full replay r
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
 
+### December 16 authority and scope review
+
+The [authority review](../wiki/authority/index.md) collects the findings for 33 jurisdictions. Keep the “Authority and scope review” paragraph in each wiki note aligned with its build record. Check the scope notice beside each upgraded download. The label describes category coverage. It does not certify currency or rights for an entire series.
+
+Run each offline builder from the repository root with `python3 -I tools/` followed by its command below. Use a fresh output directory and the source names in the module. Compare all outputs to the corresponding references before packaging. Preserve the source edition and check for later court action. Keep source captures outside the published tree.
+
+| Command or module | Inputs and checks |
+|---|---|
+| `build_public_ethics.py SOURCE STAGE [as dc gu mp ok pr sc vi]` | Hash-checked source editions. Compare the nine staged court, legislative and commission files, including both D.C. supplements. Keep the March 2016 deletion ahead of the earlier Rule XI text. |
+| `build_east33.py ct\|ma\|nh SOURCE NEW_REFERENCE_DIR` | Use one lowercase code per run. Check the official public-service opinions separately from the unconfirmed New Hampshire rule copies. |
+| `build_nj_east33.py SOURCE NEW_REFERENCE_DIR` | Use the State Library PDFs and the court rule JSON format described in the module. Verify the supplement to Opinion 735 alongside the original. |
+| `build_west33.py SOURCE STAGE` | Six finding aids from browser text, link pairs and the North Dakota rule index. Exclude private summaries. |
+| `build_midwest33.py` | Imported by the IA, KY, MO, MS and WI builders. Check the Iowa transcription against printed page 103 and compare each other set of identifiers with the issuing directory. |
+
 ### December 16 opinion and reuse review
 
 The [opinion review](../wiki/reuse/index.md) draws each finding from the matching jurisdiction note. Keep its “Opinion reuse review” paragraph identical to the packaged build notes. Regenerate the jurisdiction instructions after editing a note and check the imported NY and AZ skills separately. Consult the [permissions audit](../example-skills/TERMS-AUDIT.md) before reusing any text.
@@ -134,4 +148,4 @@ Follow this in order. Worked examples: `build_oh.py` + `jurisdictions/oh.py` (co
 6. Write `tools/jurisdictions/<xx>.py` (copy the shape of `oh.py` or `va.py`; description under 1,024 characters) and run `python3 -I -B tools/build_skillmd.py outputs/staging <xx>`. Compare the result against any existing skill before copying reviewed changes into the library.
 7. Add `DISCLAIMER.md` (copy another skill's, change the snapshot paragraph), `LICENSE.md` (copy `example-skills/LICENSE.md`), `BUILD-NOTES.md` (status, sources table, rights check, known gaps, verification done and not done). Delete the folder's `STATUS.md`.
 8. Run `python3 -I tools/verify.py` and read the lines for your folder; use `python3 scripts/package_skill.py path/to/ethics-check-xx output-directory` for a local archive after review.
-9. Use **Complete** for coverage of all core categories, disclosing omissions. Use **Partial** for narrower usable coverage, even where conduct rules are missing (D.C.). Identify unsupported questions explicitly. Keep a stub when there is no usable scope.
+9. Use **Complete** for coverage of all core categories, disclosing omissions. Use **Partial** for narrower usable coverage, even where conduct rules are missing. Identify unsupported questions explicitly. Keep a stub when there is no usable scope.

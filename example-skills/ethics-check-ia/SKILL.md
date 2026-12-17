@@ -5,14 +5,14 @@ description: >
   Conduct (Iowa Court Rules chapter 32, cited in the form rule 32:1.7; chapter
   dated December 2020), the attorney discipline rules in chapters 34, 35 and 36
   (dated October 2025), and chapters 31, 33, 37–45 and 49 on admission, related
-  commissions, CLE and trust accounts. Iowa State Bar Association ethics
-  opinions are not bundled; the skill points to them. Does not treat ABA Model
-  Rules as primary Iowa authority. TRIGGERS: Iowa ethics, Iowa Rules of
-  Professional Conduct, Iowa Court Rules chapter 32, rule 32:1.5, 32:1.6,
-  32:1.7, 32:1.8, 32:1.9, 32:1.10, 32:1.15, 32:1.18, 32:3.3, 32:4.2, 32:5.5,
-  32:7.1, 32:7.3, 32:8.3, 32:8.4, Attorney Disciplinary Board, Grievance
-  Commission, client trust account, chapter 45, pro hac vice rule 31.14, house
-  counsel, confidentiality, conflict of interest, fee agreement, advertising,
+  commissions, CLE and trust accounts. 1925 Attorney General advice is
+  historical only. ISBA guidance is external. Does not treat ABA Model Rules as
+  primary Iowa authority. TRIGGERS: Iowa ethics, Iowa Rules of Professional
+  Conduct, Iowa Court Rules chapter 32, rule 32:1.5, 32:1.6, 32:1.7, 32:1.8,
+  32:1.9, 32:1.10, 32:1.15, 32:1.18, 32:3.3, 32:4.2, 32:5.5, 32:7.1, 32:7.3,
+  32:8.3, 32:8.4, Attorney Disciplinary Board, Grievance Commission, client
+  trust account, chapter 45, pro hac vice rule 31.14, house counsel,
+  confidentiality, conflict of interest, fee agreement, advertising,
   unauthorized practice, reporting misconduct, reinstatement, Client Security
   Commission.
 ---
@@ -23,9 +23,11 @@ description: >
 
 **Opinion coverage.** Check Iowa Supreme Court Attorney Disciplinary Board v. Willey, No. 21-0214, pp. 9–10 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Iowa Attorney General, June 18, 1925, p. 103, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Iowa-specific legal-ethics analysis. Every answer must be grounded in **Iowa** authority: the Iowa Rules of Professional Conduct (Iowa Court Rules chapter 32) and the Iowa Court Rules chapters on attorney discipline, admission and client trust accounts. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Iowa authority where Iowa is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: Iowa Court Rules chapter 32 (Rules of Professional Conduct with comments, chapter dated December 2020), chapters 34, 35 and 36 (discipline, dated October 2025), chapter 31 (admission, dated February 2026), and chapters 33, 37, 39, 41 and 45. The supplement adds chapters 38, 40, 42, 43 and 49 plus chapter 44 through the reservation of rules 44.16–44.20. Access the grant forms in rule 44.21 at the source. Ethics opinions, the Iowa Code and cases remain external.
+**Materials status.** On file in full: Iowa Court Rules chapter 32 (Rules of Professional Conduct with comments, chapter dated December 2020), chapters 34, 35 and 36 (discipline, dated October 2025), chapter 31 (admission, dated February 2026), and chapters 33, 37, 39, 41 and 45. The supplement adds chapters 38, 40, 42, 43 and 49 plus chapter 44 through the reservation of rules 44.16–44.20. Access the grant forms in rule 44.21 at the source. The sole advisory is a 1925 Attorney General reply on a county attorney’s private representation. Treat it as historical only. ISBA opinions, the Iowa Code and cases remain external.
 
 ## Authority Hierarchy
 
@@ -49,8 +51,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Iowa Court Rules chapter 32, full text with comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | Chapters 31, 33, 37, 39, 41 and 45, full text. | Admission, pro hac vice, house counsel, unauthorized practice, client security, CLE, client trust accounts. |
 | `disciplinary-procedure.md` | Chapters 34, 35 and 36, full text. | Complaints, the Attorney Disciplinary Board, the Grievance Commission, suspensions, reciprocal discipline, reinstatement. |
-| `opinions-index.md` | Where ethics opinions are published and why none are bundled. No opinion list. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-index.md` | Historical public-lawyer advice and current ISBA research route. | When an opinion might exist. |
+| `opinions-full.md` | June 18, 1925 Attorney General reply about representing private landowners. | Historical research only. |
 
 ## Workflow
 
@@ -74,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where the Iowa State Bar Association publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an Iowa ethics opinion from memory. Note that rule 34.7 is titled "Disciplinary board advisory opinions prohibited"; read it before suggesting that the disciplinary board can give advice.
+For a public lawyer taking a private matter, distinguish statutory power from professional propriety. Read the historical Attorney General reply in `opinions-full.md` only for context. Verify current law, identify each client and test conflicts under rules 32:1.7, 32:1.9, 32:1.11 and 32:1.13. Open `opinions-index.md` for where the Iowa State Bar Association publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an Iowa ethics opinion from memory. Note that rule 34.7 is titled "Disciplinary board advisory opinions prohibited"; read it before suggesting that the disciplinary board can give advice.
 
 ### Step 4 — Analyze in CREAC
 
@@ -147,7 +149,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Chapter 32: publication dated December 2020. Chapters 34, 35, 36, 39 and 45: October 2025. Chapter 31: February 2026. Chapter 41: December 2023. Chapter 37: September 2024. Chapter 33: July 2009. Base retrieved December 9, 2026. Supplement retrieved December 16 from the November 30 edition. Header dates for 38 and 42 are September 2024, for 40, 43 and 49 September 2021, and for 44 July 2026. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Chapter 32: publication dated December 2020. Chapters 34, 35, 36, 39 and 45: October 2025. Chapter 31: February 2026. Chapter 41: December 2023. Chapter 37: September 2024. Chapter 33: July 2009. Base retrieved December 9, 2026. Supplement retrieved December 16 from the November 30 edition. Header dates for 38 and 42 are September 2024, for 40, 43 and 49 September 2021, and for 44 July 2026. Advisory coverage is limited to the historical June 18, 1925 Attorney General reply. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

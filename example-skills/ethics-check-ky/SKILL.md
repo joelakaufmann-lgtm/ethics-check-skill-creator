@@ -19,6 +19,8 @@ description: >
 
 **Opinion coverage.** Check Kentucky Bar Association ethics opinions and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Kentucky Bar Association E-458, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Kentucky-specific legal-ethics analysis. Every answer must be grounded in **Kentucky** authority: the Kentucky Rules of Professional Conduct, Supreme Court Rule 3.130 (SCR 3.130). ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Kentucky authority where Kentucky is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** Establish the date of conduct before choosing a rule. **Future only.** Supreme Court Order 2026-42 in `references/future-order-2027.md` takes effect July 1, 2027, subject to further order. Never apply these amendments to earlier conduct. For later dates check intervening orders and the then-operative official rules. The order is an amendment instrument and cannot fill gaps in the earlier snapshot. **December 2026 baseline.** On file: the rule text of 64 rules of SCR 3.130 plus the Preamble and Scope, **obtained through the Descrybe legal research connector on 2026-12-09 and 2026-12-10, not from the official publication, and not compared against it. No effective-date check was run.** Tell the user this whenever you quote a rule, and tell them to confirm the text at https://govt.westlaw.com/kyrules/Index before relying on it. **Not on file:** the Supreme Court Commentary to every rule; SCR 3.130(1.15) (safekeeping property; searched for on both days, no record returned) and SCR 3.130(2.2) (no record returned; whether Kentucky uses that number was not confirmed); possibly other rules in the 7.x series; all other Supreme Court Rules (discipline, admission, membership); every Kentucky Bar Association ethics opinion; statutes and other case law. **Trust accounts: SCR 3.130(1.15) is not on file, so this skill cannot answer a question about safekeeping of client property or client trust accounts from the bundled text.** Say so, do not state the rule's content from memory, and send the user to the official site. Do the same for any other rule that is not on file.
@@ -45,7 +47,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Status note: nothing on file; where the rules are published. | Admission, membership, CLE questions. |
 | `disciplinary-procedure.md` | Status note: nothing on file; where the rules are published. | Complaints, Inquiry Commission, Board of Governors, reinstatement. |
 | `court-review.md` | Supreme Court review of E-423 and E-435. | Separate the partial vacatur of E-423 on grand jury practice from the ruling on ineffective-assistance waivers in E-435. |
-| `opinions-index.md` | Where Kentucky Bar Association ethics opinions are listed. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | 385 KBA identifiers and links to check against later court review. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -70,7 +72,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-For E-423 and E-435 use `court-review.md` to check what the Supreme Court modified, vacated or sustained. Verify the reporter independently. Separate the partial vacatur of E-423 on grand jury practice from the ruling on ineffective-assistance waivers in E-435. Original committee texts remain separate. No ethics opinions are bundled. Open `opinions-index.md` for where the Kentucky Bar Association lists them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. SCR 3.130(7.03) separately provides for advisory opinions on advertisements from the Attorneys' Advertising Commission; none are on file.
+For E-458, identify the legal basis of a third-party claim, the disputed amount and the governing trust rule. Retrieve current SCR 3.130(1.15) separately. For E-423 and E-435 use `court-review.md` to check what the Supreme Court modified, vacated or sustained. Verify the reporter independently. Separate the partial vacatur of E-423 on grand jury practice from the ruling on ineffective-assistance waivers in E-435. Original committee texts remain separate. No ethics opinions are bundled. Open `opinions-index.md` for where the Kentucky Bar Association lists them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. SCR 3.130(7.03) separately provides for advisory opinions on advertisements from the Attorneys' Advertising Commission; none are on file.
 
 ### Step 4 — Analyze in CREAC
 

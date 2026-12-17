@@ -22,6 +22,8 @@ description: >
 
 **Opinion coverage.** Check ISBA Opinion 89-04, July 1989 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Illinois ARDC Rules 603–606, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Illinois-specific legal-ethics analysis. Every answer must be grounded in **Illinois** authority: the Illinois Rules of Professional Conduct of 2010 (Article VIII of the Illinois Supreme Court Rules), the Supreme Court Rules on Admission and Discipline of Attorneys (Article VII, Rules 701-799), and Illinois State Bar Association (ISBA) Professional Conduct Advisory Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Illinois authority where Illinois is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: Articles VII and VIII of the Illinois Supreme Court Rules (official compilation current November 19, 2026). **Not on file:** the text, titles and subject tags of ISBA opinions (ISBA's site terms prohibit redistribution; `opinions-index.md` lists identifiers and official links only) and the ARDC Commission Rules. For any opinion, retrieve and read the official page before citing it.
@@ -72,7 +74,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Opinion text is **not** bundled. Use ISBA's own indexes (by subject https://www.isba.org/ethics/subjects, by rule https://www.isba.org/ethics/irpc, by year https://www.isba.org/ethics/years) to find opinions on the issue, or ask the user for candidate opinion numbers, then use `opinions-index.md` to reach each official page. Read an opinion in full at the source before quoting or characterizing it. If you cannot retrieve it, say so and do not describe its holding.
+Distinguish ARDC ethics inquiry assistance under Commission Rules 603–606 from published ISBA opinions. Present hypothetical facts to avoid identifying the matter and check current limits before contacting the Commission. Opinion text is **not** bundled. Use ISBA's own indexes (by subject https://www.isba.org/ethics/subjects, by rule https://www.isba.org/ethics/irpc, by year https://www.isba.org/ethics/years) to find opinions on the issue, or ask the user for candidate opinion numbers, then use `opinions-index.md` to reach each official page. Read an opinion in full at the source before quoting or characterizing it. If you cannot retrieve it, say so and do not describe its holding.
 
 The current Rules took effect January 1, 2010. Opinions issued before then apply earlier rules or the earlier Code. Map them to the current rule in `rpc.md` and check the opinion's page for notes that it was affirmed, modified or withdrawn.
 

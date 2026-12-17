@@ -44,9 +44,9 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Switzerland](jurisdictions/che.md) — Identify the registering canton and verify the language and local implementation.
 - [Mainland China](jurisdictions/chn.md) — Match the Lawyers Law edition to the conduct date before using local decisions.
 - [Colorado](jurisdictions/co.md) — Read the 2023 volume together with the later rule change orders.
-- [Connecticut](jurisdictions/ct.md) — Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
+- [Connecticut](jurisdictions/ct.md) — Separate the public ethics statute from professional duties in outside work.
 - [Cayman Islands](jurisdictions/cym.md) — Check commencement separately for each provision and for entity obligations.
-- [District of Columbia](jurisdictions/dc.md) — Locate the scanned Rule 49 opinions and confirm the current rules independently.
+- [District of Columbia](jurisdictions/dc.md) — Check Rule XI against its amendments and use Rule 49 guidance for unauthorized practice.
 - [Delaware](jurisdictions/de.md) — Distinguish the date of an order from the effective date of the amended rule.
 - [Germany](jurisdictions/deu.md) — Identify the chamber and professional status before applying local or cross-border materials.
 - [Florida](jurisdictions/fl.md) — Compare three court-approved unlicensed practice opinions with the separate Bar series.
@@ -58,7 +58,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Guam](jurisdictions/gu.md) — Check the 2011 CLE order against its scan and later amendments.
 - [Hawaiʻi](jurisdictions/hi.md) — Check competing Board dates, opinion status and the missing accounting rules.
 - [Hong Kong (SAR of China)](jurisdictions/hkg.md) — Consult solicitor and barrister sources live and retain only permitted research notes.
-- [Iowa](jurisdictions/ia.md) — Check the commission rules and verify the Chapter 44 forms in the official PDF.
+- [Iowa](jurisdictions/ia.md) — Compare a 1925 county attorney conflict advisory with current client duties.
 - [Idaho](jurisdictions/id.md) — Check opinion scans against page images, particularly the missing page in Opinion 81.
 - [Illinois](jurisdictions/il.md) — Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
 - [Indiana](jurisdictions/in.md) — Match all 13 Commission opinions and distinguish the separate ISBA series.
@@ -67,7 +67,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Kentucky](jurisdictions/ky.md) — Keep the July 2027 order separate from the missing current safekeeping rule.
 - [Louisiana](jurisdictions/la.md) — Read Rule XIX and its appendices with the relevant court orders.
 - [Luxembourg](jurisdictions/lux.md) — Identify the professional list and distinguish Luxembourg and Diekirch sources.
-- [Massachusetts](jurisdictions/ma.md) — Check the compilation against the court’s editions and obtain the IOLTA guidelines.
+- [Massachusetts](jurisdictions/ma.md) — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Maryland](jurisdictions/md.md) — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 - [Maine](jurisdictions/me.md) — Reconcile the directory rating with the build’s warning about incomplete opinions.
 - [Michigan](jurisdictions/mi.md) — Check the 396 indexed opinions against the wider directory and MCR 8.126.
@@ -75,12 +75,12 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Missouri](jurisdictions/mo.md) — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 - [Northern Mariana Islands](jurisdictions/mp.md) — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
-- [Montana](jurisdictions/mt.md) — Resolve the conflicting date signals in the discipline reprint.
+- [Montana](jurisdictions/mt.md) — Check the vintage of three county attorney advisories and the discipline rules.
 - [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) — Match 359 topic references to 226 distinct opinion links.
 - [Nebraska](jurisdictions/ne.md) — Check both versions of Opinion 81-1 against their different index descriptions.
-- [New Hampshire](jurisdictions/nh.md) — Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
-- [New Jersey](jurisdictions/nj.md) — Confirm the connector text and locate separate recordkeeping rules.
+- [New Hampshire](jurisdictions/nh.md) — Verify unconfirmed discipline and admission copies against the court’s rules.
+- [New Jersey](jurisdictions/nj.md) — Trace ACPE 735 through its supplement and verify the court rules.
 - [Netherlands](jurisdictions/nld.md) — Compare the local deken, Dutch conduct materials and the appeal record.
 - [New Mexico](jurisdictions/nm.md) — Verify the withdrawal history behind empty rule headings.
 - [Nevada](jurisdictions/nv.md) — Compare historical NRPC and SCR editions and resolve conflicting IOLTA references.
@@ -91,7 +91,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Pennsylvania](jurisdictions/pa.md) — Resolve the duplicate Rule 403 headings in Chapter 83.
 - [Puerto Rico](jurisdictions/pr.md) — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) — Compare 29 numbered Panel opinions with the separate general series.
-- [South Carolina](jurisdictions/sc.md) — Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping.
+- [South Carolina](jurisdictions/sc.md) — Distinguish public lawyer conflicts from separate Bar advice on client matters.
 - [South Dakota](jurisdictions/sd.md) — Check the codified appendix against later orders and account for omitted comments.
 - [Singapore](jurisdictions/sgp.md) — Check registration, type of work and the account holder before selecting sources.
 - [Tennessee](jurisdictions/tn.md) — Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163.
@@ -133,10 +133,10 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [British Virgin Islands](jurisdictions/vgb.md) — Find the applicable part of Schedule 4 and verify the consolidated edition.
 - [Washington](jurisdictions/wa.md) — Inspect the 1,492 advisory opinion sections for missing text and status flags.
 - [Western Australia (Australia)](jurisdictions/aus-wa.md) — Follow the Legal Practice Board’s local application and amendment sources.
-- [District of Columbia](jurisdictions/dc.md) — Locate the scanned Rule 49 opinions and confirm the current rules independently.
+- [District of Columbia](jurisdictions/dc.md) — Check Rule XI against its amendments and use Rule 49 guidance for unauthorized practice.
 - [Maryland](jurisdictions/md.md) — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 - [Oklahoma](jurisdictions/ok.md) — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
-- [South Carolina](jurisdictions/sc.md) — Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping.
+- [South Carolina](jurisdictions/sc.md) — Distinguish public lawyer conflicts from separate Bar advice on client matters.
 - [Vermont](jurisdictions/vt.md) — Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
 - [Which skill code should I use?](topics/skill-codes.md) — Distinguish similar place names and codes when choosing a jurisdiction folder.
 - [Which rule edition is in the skill?](topics/editions.md) — Match an event to the rule compilation and later orders using a worked example.
@@ -149,24 +149,24 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [American Samoa](jurisdictions/as.md) — Follow High Court Rule 104 to the separate model text and establish its edition.
 - [Arizona](jurisdictions/az.md) — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
 - [Colorado](jurisdictions/co.md) — Read the 2023 volume together with the later rule change orders.
-- [Connecticut](jurisdictions/ct.md) — Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
+- [Connecticut](jurisdictions/ct.md) — Separate the public ethics statute from professional duties in outside work.
 - [Florida](jurisdictions/fl.md) — Compare three court-approved unlicensed practice opinions with the separate Bar series.
 - [Georgia](jurisdictions/ga.md) — Check five Supreme Court advisory appendices and their approval history.
 - [Guam](jurisdictions/gu.md) — Check the 2011 CLE order against its scan and later amendments.
-- [Iowa](jurisdictions/ia.md) — Check the commission rules and verify the Chapter 44 forms in the official PDF.
+- [Iowa](jurisdictions/ia.md) — Compare a 1925 county attorney conflict advisory with current client duties.
 - [Illinois](jurisdictions/il.md) — Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
 - [Indiana](jurisdictions/in.md) — Match all 13 Commission opinions and distinguish the separate ISBA series.
 - [Kansas](jurisdictions/ks.md) — Trace older references to Rule 226 through the renumbering record.
 - [Louisiana](jurisdictions/la.md) — Read Rule XIX and its appendices with the relevant court orders.
-- [Massachusetts](jurisdictions/ma.md) — Check the compilation against the court’s editions and obtain the IOLTA guidelines.
+- [Massachusetts](jurisdictions/ma.md) — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Michigan](jurisdictions/mi.md) — Check the 396 indexed opinions against the wider directory and MCR 8.126.
 - [Missouri](jurisdictions/mo.md) — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 - [Northern Mariana Islands](jurisdictions/mp.md) — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
-- [Montana](jurisdictions/mt.md) — Resolve the conflicting date signals in the discipline reprint.
+- [Montana](jurisdictions/mt.md) — Check the vintage of three county attorney advisories and the discipline rules.
 - [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) — Match 359 topic references to 226 distinct opinion links.
-- [New Jersey](jurisdictions/nj.md) — Confirm the connector text and locate separate recordkeeping rules.
+- [New Jersey](jurisdictions/nj.md) — Trace ACPE 735 through its supplement and verify the court rules.
 - [New Mexico](jurisdictions/nm.md) — Verify the withdrawal history behind empty rule headings.
 - [Oregon](jurisdictions/or.md) — Check the status and reuse terms of 194 formal opinion texts.
 - [Pennsylvania](jurisdictions/pa.md) — Resolve the duplicate Rule 403 headings in Chapter 83.
@@ -178,5 +178,5 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Virginia](jurisdictions/va.md) — Trace LEO approvals, amendments and vacatur by order date.
 - [Wisconsin](jurisdictions/wi.md) — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 - [Wyoming](jurisdictions/wy.md) — Compare Rule 10 in the older compilation with the January 2026 amendment.
-- [New Hampshire](jurisdictions/nh.md) — Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
+- [New Hampshire](jurisdictions/nh.md) — Verify unconfirmed discipline and admission copies against the court’s rules.
 - [New York](jurisdictions/ny.md) — Read historical NYCLA answers separately from modern rules and association guidance.

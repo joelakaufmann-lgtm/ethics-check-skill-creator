@@ -60,7 +60,7 @@ open(f'{out}/rpc.md', 'w', encoding='utf-8').write(f"""# New Hampshire Rules of 
 
 """ + body)
 
-# ---------- admission-discipline.md (trust-account rules on file; admission rules not)
+# ---------- admission-discipline.md (trust-account rules on file; admission rules in the supplement)
 t5 = joined('r50')
 p5 = pages(t5, '##')
 o = []
@@ -69,13 +69,13 @@ for h, lines in p5:
     o += [f'## Supreme Court Rule {m.group(1)}' if m else '## Appendix to Supreme Court Rule 50-A', '', h, '', para(lines), '']
 assert len(p5) == 3
 print('rule 50/50-A: pages', len(p5), 'chars in', len(t5))
-open(f'{out}/admission-discipline.md', 'w', encoding='utf-8').write(f"""# New Hampshire Supreme Court Rules on Trust Accounts (Rules 50 and 50-A); Admission Rules Not on File
+open(f'{out}/admission-discipline.md', 'w', encoding='utf-8').write(f"""# New Hampshire Supreme Court Rules on Trust Accounts (Rules 50 and 50-A)
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: Supreme Court Rule 50 (Trust Accounts) and Rule 50-A (Trust Accounting Certification Requirement). NOT ON FILE: Rule 42 and Rules 42A to 42E (admission), and every other Supreme Court rule. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE: Supreme Court Rule 50 (Trust Accounts) and Rule 50-A (Trust Accounting Certification Requirement). For admission use the separate court rule supplement. -->
 
 **Source:** New Hampshire Judicial Branch, "Rules of The Supreme Court of the State of New Hampshire", {SCT_URL}, read {RET} through a web browser. The page prints no edition date for the rule set. The court's "Court Rules" page says: "This is not an official publication of the court rules." Spacing normalized as in `rpc.md`; `##` markers added (the words "Supreme Court" in the markers are this file's). Nothing reworded.
 
-**Not on file.** The same court page carries the rules listed below. They were not copied in this build. Do not quote or characterize them from memory; read them at {SCT_URL} .
+**Related rules.** See [court-rules.md](court-rules.md) for unconfirmed copies of Rules 42 and 42A through 42E. Other entries in the table are external. Do not quote or characterize them from memory; read them at {SCT_URL} .
 
 | Rule (heading as printed on the court's page) |
 |---|
@@ -98,9 +98,9 @@ open(f'{out}/admission-discipline.md', 'w', encoding='utf-8').write(f"""# New Ha
 # ---------- disciplinary-procedure.md: status note
 open(f'{out}/disciplinary-procedure.md', 'w', encoding='utf-8').write(f"""# New Hampshire Attorney Discipline Rules
 
-<!-- MATERIALS STATUS ({RET}): NOT ON FILE. -->
+<!-- MATERIALS STATUS ({RET}): See December 16 supplement court-rules.md. -->
 
-Nothing in this category is on file. Do not quote or characterize these rules from memory.
+Read the [unconfirmed copies of Rules 37 and 37A](court-rules.md), then compare the current rules and orders before applying a procedure or deadline. Do not quote or characterize these rules from memory.
 
 | Source (heading as printed on the court's page) | Where |
 |---|---|

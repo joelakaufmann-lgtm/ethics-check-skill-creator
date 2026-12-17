@@ -5,8 +5,10 @@ DATA = dict(
     confidentiality, adverse clients, liens and disputed settlement proceeds, ACH payments,
     trust records under Rule 417, Rule 412 IOLTA, admission and pro hac vice, Rule 413
     disciplinary procedure and selected South Carolina Bar ethics opinion locators.
-    Partial December 2026 snapshot. Confirm official text and effective dates before reliance.""",
-    body="""Use the South Carolina Supreme Court’s rules, orders and controlling decisions for the relevant date. This partial collection reproduces a December 12, 2026 capture of the [Judicial Branch’s Part IV](https://www.sccourts.org/resources/judicial-community/court-rules/). Confirm changes in the [orders directory](https://www.sccourts.org/opinions-orders/court-orders/court-rule-maintenance/). Forms, appendices, full opinions, statutes, case law and later changes require separate research.
+    Selected historical public-lawyer conflict rulings. Complete by category. Confirm official text and effective dates before reliance.""",
+    body="""Use the South Carolina Supreme Court’s rules, orders and controlling decisions for the relevant date. This collection reproduces a December 12, 2026 capture of the [Judicial Branch’s Part IV](https://www.sccourts.org/resources/judicial-community/court-rules/). Confirm changes in the [orders directory](https://www.sccourts.org/opinions-orders/court-orders/court-rule-maintenance/). Forms, appendices, full opinions, statutes, case law and later changes require separate research.
+
+**Additional authority.** [South Carolina State Ethics Commission, SEC AO92-169](references/state-ethics.md). Read the entire Commission ruling. Check the statutory restrictions independently of RPC 1.7, 1.9, 1.10 and 1.11. Never treat statutory recusal as resolving professional conflicts or the separate Bar advisory series.
 
 ## Identify the relationship
 
@@ -24,6 +26,6 @@ Get an anonymized timeline, the lawyer’s role and admission, each client or pr
 
 ## Give a bounded answer
 
-Use `references/opinions-index.md` to locate selected South Carolina Bar Ethics Advisory Committee publications. `references/opinions-full.md` explains the gap. Read the original, verify later action and distinguish advisory views from court authority. Do not infer a holding from a locator or import judicial ethics opinions.
+Use `references/opinions-index.md` to locate selected South Carolina Bar Ethics Advisory Committee publications. `references/opinions-full.md` distinguishes those locators from the State Ethics Commission texts. Read the original, verify later action and distinguish advisory views from court authority. Do not infer a holding from a locator or import judicial ethics opinions.
 
 Give counsel a direct provisional answer, material assumptions, controlling text with exact pinpoints and edition, application to each element, plausible counterarguments and immediate protective steps. Separate verified requirements from recommendations. Identify missing documents and unresolved questions. Avoid names, client files and financial identifiers. Escalate urgent exposure to qualified local counsel.""")

@@ -16,9 +16,10 @@ DATA = dict(
     files="""| `rpc.md` | Rule Set 16 NMRA: preamble, scope, 62 rule headings (six marked Withdrawn) with committee commentary. No annotations. | Always when a rule is implicated. |
 | `admission-discipline.md` | Rule Set 15 (admission, limited licenses, character and fitness), Rule Set 17A (Client Protection Fund), Rule Set 17B (unauthorized practice of law). | Admission, limited license, client protection fund and unauthorized practice questions. |
 | `disciplinary-procedure.md` | Rule Set 17: Disciplinary Board, disciplinary counsel, registration, trust accounting, grounds and types of discipline, procedure, reinstatement. | Complaints, discipline procedure, trust accounts, reciprocal discipline, reinstatement. |
-| `opinions-index.md` | Where ethics advisory opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Where ethics advisory opinions are published. See also the separate locator table. | When an opinion might exist. |
+| `opinion-locators.md` | 102 distinct identifier and URL pairs with duplicate label and destination checks. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    opinions_step="""Use `opinion-locators.md` to narrow the search. The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located. No ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
     committee_short="the State Bar of New Mexico's Ethics Advisory Committee",
     report_rule='Rule 16-803 NMRA',
     citations="""- **Rules:** as the text prints them: `Rule 16-107 NMRA`. Subdivisions are lettered paragraphs with numbered subparagraphs, cited in the text's own form, for example "Subparagraph (2) of Paragraph A of Rule 16-104 NMRA".

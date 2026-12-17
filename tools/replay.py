@@ -15,17 +15,26 @@ LIBRARY = TOOLS.parent / 'example-skills'
 # Compare the legacy builders with just the files they produce. Virginia’s
 # remaining references are regenerated separately by build_court_updates.
 MANUAL = {
+    'ct': set(), 'ma': set(), 'mt': set(),
+    'nj': {'admission-discipline.md', 'disciplinary-procedure.md'},
     'nc': {'admission-discipline.md', 'disciplinary-procedure.md'},
     'or': set(),
     'pa': set(), 'va': {'admission-discipline.md'},
 }
 # Other builders take separate inputs for publications recovered later.
 SUPPLEMENTS = {
+    'as': {'trial-orders.md'}, 'gu': {'imputation.md'}, 'ok': {'title-5.md'},
+    'sc': {'state-ethics.md'}, 'nh': {'court-rules.md'},
+    **{code: {'opinion-locators.md'} for code in ('ak', 'co', 'nd', 'nm', 'sd')},
     'al': {'ogc-letters.md'},
     'fl': {'court-advisories.md', 'court-admission.md'},
-    'dc': {'upl-scans.md', 'rule-xi-2008.md', 'conduct-orders.md'},
+    'dc': {'upl-scans.md', 'rule-xi-2008.md', 'conduct-orders.md',
+           'discipline-2016.md', 'conduct-2015.md'},
     'nj': {'court-review.md'},
-    **{code: {'ethics-ruling.md'} for code in ('mp', 'pr', 'vi', 'vt')},
+    'mp': {'ethics-ruling.md', 'discipline-2019.md'},
+    'pr': {'ethics-ruling.md', 'discipline-2026.md'},
+    'vi': {'ethics-ruling.md', 'territorial-rule.md'},
+    'vt': {'ethics-ruling.md'},
     'ga': {'admission-rules.md', 'opinions-full.md'},
     'in': {'series-review.md'},
     'mi': {'series-review.md', 'temporary-admission.md'},

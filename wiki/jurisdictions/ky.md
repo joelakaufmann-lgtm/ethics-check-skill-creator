@@ -3,14 +3,14 @@ type: Checklist
 title: Kentucky
 description: Keep the July 2027 order separate from the missing current safekeeping rule.
 tags: [ethics, us, partial, ky]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-ky-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ky/BUILD-NOTES.md
     title: Kentucky build notes
     pinpoint: Sources, edition and coverage
-    sha256: f3d27e835e526742478aeb703fc13e062f3245e254d99d939996df44167035e8
+    sha256: eb3787a66070439bb3965a139cf3104306f22b7c389a29e975233c86930b2899
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Kentucky
@@ -19,7 +19,7 @@ trigger: Keep the July 2027 order separate from the missing current safekeeping 
 origin: seeded
 code: ky
 coverage: Partial
-opinions: No texts
+opinions: Index only
 ---
 
 # Kentucky
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-ky](../../example-skills/ethics-check-ky/SKILL.md) · [Build notes](../../example-skills/ethics-check-ky/BUILD-NOTES.md)
 
-64 unconfirmed conduct rules via Descrybe. Current Rules 1.15 and 2.2 missing. Order 2026-42 is separate and scheduled for July 1, 2027. Two Kentucky Supreme Court reviews of formal ethics opinions. [Library entry](../../example-skills/README.md)
+64 unconfirmed conduct rules via Descrybe. Current Rules 1.15 and 2.2 missing. Order 2026-42 is separate and scheduled for July 1, 2027. Two Kentucky Supreme Court reviews of formal ethics opinions. 385 identifiers and links to KBA opinion PDFs. No opinion text. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Obtain the court’s SCR 3.130 contents and confirm the numbering and text of th
 ## December 16, 2026 source check
 
 [Kentucky Supreme Court Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=51) — The order renumbers SCR 3.130(1.15) as 3.06(1.15) effective July 1, 2027, subject to further order. For earlier conduct, obtain the applicable safekeeping text separately. The future text cannot fill the current trust-account gap.
+
+## Authority and scope review
+
+[Kentucky Bar Association E-458](https://kybar.org/Portals/0/Admin/Ethics%20Opinions/KBA%20E-458.pdf?ver=a96G8kBH-UZb9QXwPYYH_w%3d%3d) — The new index links 385 numbered PDFs. For a third-party claim on client funds, read E-458 with the missing current SCR 3.130(1.15) and check the basis of the claimed interest. The directory does not resolve status or grant permission to reproduce the texts.
 
 ## Opinion reuse review
 
@@ -51,7 +55,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-ky/references/rpc.md) | 3.130(1.6) · 3.130(1.7) · 1.15 missing |
 | [Admission and related materials](../../example-skills/ethics-check-ky/references/admission-discipline.md) | Gap record |
 | [Discipline](../../example-skills/ethics-check-ky/references/disciplinary-procedure.md) | Gap record |
-| [Opinion leads](../../example-skills/ethics-check-ky/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ky/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-ky/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-ky/references/opinions-full.md) | 385 numbered PDF links only |
 | [Review of ethics opinions](../../example-skills/ethics-check-ky/references/court-review.md) | Two Supreme Court decisions. Check the underlying committee opinion separately. |
 | [Order 2026-42, scheduled for July 1, 2027 only](../../example-skills/ethics-check-ky/references/future-order-2027.md) | Supplement · verify scope and date |
 

@@ -31,6 +31,12 @@ Method: the Legislature's site is a script-driven page; the text was taken from 
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: section-by-section comparison of chapter tables of contents with body headings (repealed and transferred ranges are printed only in the tables of contents); exhaustive comparison against Supreme Court rule orders.
 
+## Finding opinions · December 16, 2026
+
+[Additional locators](references/opinion-locators.md) · [South Dakota State Bar year tabs](https://www.statebarofsouthdakota.com/ethics-opinions/). 148 opinion number lines across 34 year tabs with selected numerical rule clues. Reviewed the public publisher directory in Chrome. The earlier index is retained as a record of the base collection. Only factual identifiers, links or navigation clues are provided. Repeated links, topic headings, dates and withdrawal labels are search leads. Check each underlying PDF and current treatment separately. No opinion texts added.
+
+Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `sdy.json` SHA-256 `df6e0aeff77ad549d33d63c474aae2c41ddcd828866dba60e258d5ac691d2ba6`.
+
 ## December 16, 2026 source check
 
 [Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.
@@ -38,3 +44,7 @@ Method: the Legislature's site is a script-driven page; the text was taken from 
 ## Opinion reuse review
 
 [South Dakota Ethics Committee 2023-05 and 2023-03](https://www.statebarofsouthdakota.com/ethics-opinions/) — For an out-of-state deposition, compare 2023-05 with the admission requirements of the forum. For sales-tax reserves from structured fees, check ownership under 2023-03 and Rule 1.15. The Bar restricts distribution of its materials.
+
+## Authority and scope review
+
+[South Dakota State Bar year tabs](https://www.statebarofsouthdakota.com/ethics-opinions/) — Use the 2025 tab to locate 2025-01 on conflicts in postconviction representations. Verify current and former client duties and the exact proceeding. Public redistribution of Bar opinion text remains restricted.

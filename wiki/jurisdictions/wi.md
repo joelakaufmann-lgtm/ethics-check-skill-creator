@@ -3,14 +3,14 @@ type: Checklist
 title: Wisconsin
 description: Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 tags: [ethics, us, partial, wi]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-wi-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wi/BUILD-NOTES.md
     title: Wisconsin build notes
     pinpoint: Sources, edition and coverage
-    sha256: 25a63733bb49801684bdfe14326d9ae27f23215094c101102f6ccdd07b09d8be
+    sha256: 4eaf451472395fcee9eee95ab382ceb8fc26c4de9ebcb8731b723ca565628e58
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Wisconsin
@@ -19,7 +19,7 @@ trigger: Distinguish Chapter 20 and its appendices from Chapters 21–22 on disc
 origin: seeded
 code: wi
 coverage: Partial
-opinions: No texts
+opinions: Index only
 ---
 
 # Wisconsin
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-wi](../../example-skills/ethics-check-wi/SKILL.md) · [Build notes](../../example-skills/ethics-check-wi/BUILD-NOTES.md)
 
-SCR ch. 20 with comments, ch. 21-22, admission, CLE and State Bar chapters. No opinions are bundled. [Library entry](../../example-skills/README.md)
+SCR ch. 20 with comments, ch. 21-22, admission, CLE and State Bar chapters. No opinion texts are bundled. Three historical State Bar identifiers matched to Supreme Court rule commentary. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Trace amendments to SCR 20:1.15, 20:1.0 and 20:8.4 through court orders. The cou
 ## December 16, 2026 source check
 
 [Wisconsin Formal Ethics Opinion EF-21-02](https://www.wisbar.org/formembers/ethics/Ethics%20Opinions/EF-21-02%20Working%20Remotely.pdf) — For remote practice, map who can see or hear client communications and how staff are supervised. Compare SCR 20:1.6, 20:5.1 and 20:5.3 with the actual controls. Consult the State Bar’s original because its terms restrict copying.
+
+## Authority and scope review
+
+[Wisconsin Supreme Court Chapter 20 notes](https://www.wicourts.gov/supreme/sc_rules.jsp) — Use the citations in SCR 20:1.5, 20:1.16 and 20:8.3 to locate E-93-4, E-95-4 and E-01-01 respectively. Check the fee type, surrender of client papers or reporting obligations against later authority. The State Bar’s reuse limits still apply.
 
 ## Opinion reuse review
 
@@ -51,7 +55,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-wi/references/rpc.md) | 20:1.6 · 20:1.7 · 20:1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-wi/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-wi/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-wi/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-wi/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-wi/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-wi/references/opinions-full.md) | Three identifiers in rule commentary, no texts |
 
 ## Compare
 

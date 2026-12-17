@@ -22,16 +22,18 @@ description: >
 
 **Opinion coverage.** Check Utah Opinion 25-02 and later Rule 3-5.8 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Utah Supreme Court Rule 5.8, final clean PDF, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Utah-specific legal-ethics analysis. Every answer must be grounded in **Utah** authority: the Utah Rules of Professional Conduct and the other Supreme Court Rules of Professional Practice on file. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Utah authority where Utah is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file as posted by the Utah State Courts on December 9, 2026: Chapter 3 (Rules of Professional Conduct, with comments), Chapter 1 rules 1-501 to 1-591 (discipline and disability), Chapter 4 (Rules Governing the Utah State Bar), and Chapter 1 rules 1-601 to 1-619 (MCLE) and 1-701 to 1-705 (Legal Services Innovation). Also included are Standing Order No. 15 (amended September 21, 2022) and a first-page Bar opinion index. **Not on file:** Bar opinion texts, Chapter 5 (Licensed Paralegal Practitioners), Chapter 2 (Code of Judicial Conduct), Utah Code provisions, and case law.
+**Materials status.** Added the complete Rule 5.8, six comments and the July 31 order on December 16. On file as posted by the Utah State Courts on December 9, 2026: Chapter 3 (Rules of Professional Conduct, with comments), Chapter 1 rules 1-501 to 1-591 (discipline and disability), Chapter 4 (Rules Governing the Utah State Bar), and Chapter 1 rules 1-601 to 1-619 (MCLE) and 1-701 to 1-705 (Legal Services Innovation). Also included are Standing Order No. 15 (amended September 21, 2022) and a first-page Bar opinion index. **Not on file:** Bar opinion texts, Chapter 5 (Licensed Paralegal Practitioners), Chapter 2 (Code of Judicial Conduct), Utah Code provisions, and case law.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
 1. **Utah Supreme Court** decisions in disciplinary cases and other decisions interpreting the rules. None are bundled; verify before citing.
-2. **Utah Rules of Professional Conduct** (Supreme Court Rules of Professional Practice, Chapter 3). Court text with comments. Rule 3-5.8(b) is truncated in the publication. Check the signed order before relying. See `references/rpc.md`.
+2. **Utah Rules of Professional Conduct** (Supreme Court Rules of Professional Practice, Chapter 3). Court text with comments. Rule 3-5.8 includes the full clean PDF text and the adopting order. See `references/rpc.md`.
 3. **Lawyer discipline and disability rules** (Rules 1-501 to 1-591), including sanctions and presumptive sanctions: `references/disciplinary-procedure.md`.
 4. **Rules Governing the Utah State Bar** (Chapter 4), MCLE rules, Legal Services Innovation rules and Supreme Court Standing Order No. 15: `references/admission-discipline.md`.
 5. **Utah State Bar ethics advisory opinions.** Partial index only. See `references/opinions-index.md`. Rule 1-522 states that no court is bound by an ethics opinion's interpretation of the Rules of Professional Conduct, and that the OPC may not prosecute a Lawyer for conduct that complies with an ethics advisory opinion that has not been withdrawn at the time of the conduct.
@@ -125,7 +127,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 - **Numbering.** The rules sit in the Supreme Court Rules of Professional Practice. The site notes that Rule 3-1.0 "was previously UCJA Rule 13-1.0", and one discipline rule is headed "Rule 1-511 [fka Rule 11-511]"; older authorities use that numbering.
 - **Licensed paralegal practitioners.** The preamble's preliminary note says the term "lawyer" in the rules includes licensed paralegal practitioners where consistent with their permitted scope of practice.
 - **Rule 5.4 and the sandbox.** Rule 3-5.4 (Professional Independence of a Lawyer) is Utah-specific. Rule 3-1.5(e) says fee sharing is permitted as provided in Rules 5.4 and 5.8 and Supreme Court Standing Order No. 15. Read Part 4 of `admission-discipline.md`, including conditional expiration on PDF p. 1. Verify the live order, any extension and the provider’s specific authorization before concluding the activity is permitted. Rules 1-701 to 1-705 describe the Office of Legal Services Innovation and a "pilot legal regulatory sandbox".
-- **Rule 5.8 (Fee sharing between lawyers).** The index lists 2025-02, printed 25-02 on the Bar PDF. Its caution concerns a proposed rule. Check Rule 3-5.8 effective November 1, 2026. Both the chapter and individual court page stop mid-sentence in paragraph (b). Obtain the final court order and check later changes before assessing a fee division. Do not fill the missing cross-reference from memory or a draft.
+- **Rule 5.8 (Fee sharing between lawyers).** The index lists 2025-02, printed 25-02 on the Bar PDF. Its caution concerns a proposed rule. Check Rule 3-5.8 effective November 1, 2026. Both the chapter and individual court page stop mid-sentence in paragraph (b). Use the clean PDF and signed adoption order now in `rpc.md`. Test the Rule 1.5 factors and compare the work anticipated with the work performed. Check for subsequent amendments.
 - **Advertising.** Rule 3-7.1 is the only communications rule in the active set; there are no active rules 7.2 through 7.5. Rule 3-7.6 (political contributions) appears in the full chapter view.
 - **No Rule 2.2** in the active set.
 - **Rule 8.3** refers to "another legal professional"; read the text.

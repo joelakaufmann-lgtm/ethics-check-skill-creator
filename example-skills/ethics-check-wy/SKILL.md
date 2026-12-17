@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check Wyoming State Bar client-file retention guidance and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Wyoming Supreme Court 2003 order, printed page 32, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Wyoming-specific legal-ethics analysis. Every answer must be grounded in **Wyoming** authority: the Wyoming Rules of Professional Conduct for Attorneys at Law, the Wyoming Rules of Disciplinary Procedure, the Rules and Procedures Governing Admission to the Practice of Law, the Rules Governing the Wyoming State Bar and the Authorized Practice of Law, and the Rules Governing Contingent Fees for Members of the Wyoming State Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Wyoming authority where Wyoming is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file, from the Wyoming Judicial Branch court-rules pages (retrieved 2026-12-09): the Rules of Professional Conduct for Attorneys at Law with comments and history notes (PDF named "Eff. 9-21-26"); the Wyoming Rules of Disciplinary Procedure; the admission rules (PDF named "eff 8.12.26"); the Rules Governing the Wyoming State Bar and the Authorized Practice of Law (PDF named "Nov-2021", supplemented by the Rule 10 order effective 1/26/2026, retrieved 12/16/2026); and the contingent fee rules (from a 2016 printer's proof). The case annotations and editor's notes printed in those PDFs are left out. **Not on file:** any ethics opinion, continuing legal education rules, unauthorized practice procedure rules, fee arbitration rules, client protection fund rules, Wyoming statutes, and case law.
@@ -73,7 +75,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled, and no list of formal opinions was found in this build. Open `opinions-index.md` for what was found. Say plainly that guidance may exist and must be read at the source. Never state the number, date or holding of an opinion from memory.
+The 2003 order, section 25 (printed page 32), addressed written Bar Counsel advice and distinguished the requester from another lawyer. Consult the cited historical source in BUILD-NOTES.md. The later disciplinary Rule 25 concerns expenses and costs. Establish which law governed at the time, who requested the advice, and whether a written opinion was approved before discussing reliance. No ethics opinions are bundled, and no list of formal opinions was found in this build. Open `opinions-index.md` for what was found. Say plainly that guidance may exist and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

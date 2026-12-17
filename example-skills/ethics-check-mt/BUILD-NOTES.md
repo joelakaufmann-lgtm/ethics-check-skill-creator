@@ -1,6 +1,6 @@
 # ethics-check-mt — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_mt.py`, `tools/jurisdictions/mt.py`). **Status: Partial.** Conduct rules, disciplinary rules and admission rules are on file in full. No ethics opinions.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_mt.py`, `tools/jurisdictions/mt.py`). **Status: Complete by category, historical Attorney General opinions only.** Conduct rules, disciplinary rules and admission rules are on file in full. Three historical public-lawyer opinions, no Bar texts.
 
 ## Sources
 
@@ -21,7 +21,7 @@ Method: PDFs downloaded directly with a generic client; embedded text via `pdfto
 
 ## Known gaps and cautions
 
-1. **No ethics opinions**, for the rights reason above. Pointer in `references/opinions-index.md`.
+1. **No State Bar ethics opinions**, for the rights reason above. Pointer in `references/opinions-index.md`.
 2. **Currency of the conduct rules not confirmed.** The State Law Library cover page gives 29OCT2020 as the date of last amendment. That was not checked against the Supreme Court's later orders. The Office of Disciplinary Counsel's site labels its copy "2020 Montana Rules of Professional Conduct".
 3. **Disciplinary rules come from a reprint.** The only machine-readable copy found is a two-column reprint with the footer "©2021 Lawyers' Deskbook & Directory"; the court's own order (AF 06-0628, October 2020) is posted only as a scanned image. The reprint was read column by column and checked two ways (below). Its opening paragraph still says the rules "shall be referred to as the Rules For Lawyer Disciplinary Enforcement (2002)". The line "(The Office of Disciplinary Counsel can be reached at ...)" under the title belongs to the reprint.
 4. Not on file: Rules for Continuing Legal Education, Rules on Arbitration of Fee Disputes, Student Practice Rules, Montana Code Annotated provisions, case law.
@@ -33,6 +33,16 @@ Method: PDFs downloaded directly with a generic client; embedded text via `pdfto
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the Supreme Court's rule orders after the printed dates.
 
+## County attorney advisories · December 16, 2026
+
+The [index](references/opinions-index.md) and [texts](references/opinions-full.md) identify three Montana Attorney General opinions addressing adverse representation, billing and private clients of a county attorney. The [State Law Library](https://courts.mt.gov/library/mr/AGOpinions/) lists volume 8 under 1918–1920, volume 10 under 1922–1924 and volume 11 under 1924–1926. The opinion beginning on page 175 has no visible date. Cite the volume period separately. These are historical U.S. printings preceding the [Copyright Office’s public-domain cutoff](https://www.copyright.gov/what-is-copyright/). No permission for the separate Bar series is inferred.
+
+- [mt08-266.pdf](https://courts.mt.gov/external/ag-opinions/08/266.pdf) · SHA-256 `db9fdfa429b2cabe42293a6c8ff842f140e9fc6601f859cae511c9aa8c3417e3`
+- [mt10-175.pdf](https://courts.mt.gov/external/ag-opinions/10/175.pdf) · SHA-256 `59cd2e1573aadbad076daa0ae42f4c5318cbcec3643171147657da4517ca4dc8`
+- [mt11-247.pdf](https://courts.mt.gov/external/ag-opinions/11/247.pdf) · SHA-256 `9b9b422de3400d36bfaa8d5c2a5ba22f2ff2ccd90e299ecd2dee8ed797c0492f`
+
+The reference pair is curated separately from the rules builder. The scans were read locally with Poppler and Tesseract at 2330 pixels on the long side, compared with all eight page images and corrected manually. Check the original before quoting, particularly the damaged statutory date on page 268. The blank regions in the images of pages 175 and 177 fall outside the selected opinion. No later treatment search or professional review has been completed.
+
 ## December 16, 2026 source check
 
 [Montana advisory opinion 001029](https://www.montanabar.org/Portals/MONTANA/001029%20elected%20disposition%20of%20practice.pdf) — The State Bar Ethics Committee addresses a lawyer’s election to public office and disposition of the practice. Verify the office’s restrictions, pending matters and any ongoing interest in the firm against current rules. The Bar’s terms reserve rights, so consult the opinion at the source.
@@ -40,3 +50,7 @@ Method: PDFs downloaded directly with a generic client; embedded text via `pdfto
 ## Opinion reuse review
 
 [State v. Landis, 2002 MT 45, paragraph 45](https://law.justia.com/cases/montana/supreme-court/2002/54370af8-89bc-467b-a3ad-07aac4bd8dd1.html) — The court discusses the advisory weight of Opinions 950721 and 881130. Check the lawyer’s role and distinguish recusal authority from a Bar committee opinion. The decision does not reproduce both opinions and Bar terms reserve rights.
+
+## Authority and scope review
+
+[Montana Attorney General, volume 10, pages 175–177](https://courts.mt.gov/external/ag-opinions/10/175.pdf) — Three historical opinions discuss adverse government clients, dual representation and mileage billing by county attorneys. The pre-1931 printed texts are included for historical research only. Check the scan and modern law separately. State Bar opinions remain external.

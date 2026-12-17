@@ -108,18 +108,4 @@ open(f'{out}/admission-discipline.md', 'w').write(head('Massachusetts Admission,
     'ON FILE in full: S.J.C. Rules 3:01 (Attorneys), 3:02, 3:03, 3:04, 3:05, 3:06, 3:15, 3:16 (repealed), 4:02, 4:03, 4:04, 4:05, 4:06, 4:07, 4:08 and 4:09. NOT on file: Rules of the Board of Bar Examiners; other S.J.C. rules and orders.',
     'Sixteen rules, in the order of the compilation. Markers of the form "Rule N:NN, Section N" are this file\'s. **Not on file:** the Rules of the Board of Bar Examiners (referred to in Rule 3:01), S.J.C. Rules 3:09 to 3:14 (judicial conduct, assignment of counsel, clerks), Chapters One and Two of the S.J.C. rules other than Rule 2:23, the Orders of the Supreme Judicial Court printed at the end of the compilation, the General Laws, and case law.') + ad)
 
-# ---------- opinions: pointer files only
-open(f'{out}/opinions-index.md', 'w').write(f"""# Massachusetts Ethics Opinions: Where to Find Them
-
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
-
-No ethics opinion is listed or reproduced here. In this build no bar-association site was opened and no opinion list was read, so this file names no opinion and no committee from its own knowledge. The court's Rule 3:07 page links, under "Related", the Massachusetts Board of Bar Overseers ( https://www.massbbo.org/ ); that site is a script-only application and none of its content was read in this build. Voluntary bar associations in Massachusetts publish ethics opinions on their own sites; their terms of use were not read, so nothing from them is bundled.
-
-Do not state the number, date or holding of any opinion from memory. Tell the user an opinion may exist and must be read at its publisher's site.
-""")
-open(f'{out}/opinions-full.md', 'w').write(f"""# Massachusetts Ethics Opinions: Full Text
-
-<!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
-
-No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any opinion from memory.
-""")
+# Build the two advisory ruling files separately with tools/build_east33.py.

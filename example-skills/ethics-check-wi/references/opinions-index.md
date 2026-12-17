@@ -1,9 +1,9 @@
-# Wisconsin Ethics Opinions: Where to Find Them
+# Wisconsin · State Bar opinion locators
 
-<!-- MATERIALS STATUS (2026-12-09): NO opinions indexed or bundled. -->
+The [Wisconsin Supreme Court’s Chapter 20](https://www.wicourts.gov/supreme/sc_rules.jsp) notes in [the local copy](rpc.md) provide three leads, checked December 16, 2026. These citations supply no assurance about subsequent history. Obtain the original opinion and check status with the State Bar of Wisconsin. Publication restrictions prevent including the Bar texts here.
 
-No ethics opinion is listed or reproduced here. The State Bar of Wisconsin publishes ethics opinions and other ethics guidance for its members on its site (wisbar.org, "Ethics" section, which lists "Ethics Opinions", "Ethics FAQs", "Ethics Advice" and "Ethics Committee"; seen 2026-12-09).
-
-They are not bundled because the State Bar's Terms of Use (read 2026-12-09) state that no part of the site and no content "may be copied, reproduced, republished, uploaded, posted, publicly displayed, encoded, translated, transmitted or distributed in any way" without the State Bar's "express prior written consent", and forbid automated access to the site. The Terms of Use also restrict linking to the site, so only the site name is given here.
-
-The rule text in `rpc.md` itself mentions some ethics opinions in its notes; treat those as pointers only. Do not state the number, date or holding of any Wisconsin ethics opinion from memory. Tell the user an opinion may exist and must be read at the State Bar of Wisconsin.
+| Number as printed | Court rule | Question to investigate |
+|---|---|---|
+| E-93-4 | SCR 20:1.5 | How does a retainer differ from a fee paid for future work? |
+| E-95-4 | SCR 20:1.16 | What rights, if any, permit withholding client papers for nonpayment? |
+| E-01-01 | SCR 20:8.3 | How do reporting duties interact with settlement negotiations? |

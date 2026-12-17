@@ -38,6 +38,14 @@ Read: the robots file of asbar.org (no path disallowed). The site footer reads "
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against any copy held by the Clerk of the High Court.
 
+## Additional sources checked December 16, 2026
+
+[trial-orders](references/trial-orders.md) — Two High Court orders on disqualification and withdrawal. Separate representation of a corporation from representation of directors. Identify who can give consent. For withdrawal, check court permission and prejudice. Verify current HCR 104 and the incorporated edition separately.
+
+Only judicial writings or court rules from the linked publications are included. Third-party summaries and annotations are excluded. Check the original text, extraction and later amendments before relying on this copy.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [American Samoa High Court Rule 104](https://asbar.org/high-court-rules/) — Rule 104 makes the ABA Model Rules governing standards for attorneys and legal practitioners. This copy does not identify a specific edition. Confirm the applicable edition and local modifications with the High Court and consult the authorized ABA text for any quotation.
@@ -45,3 +53,7 @@ Read: the robots file of asbar.org (no path disallowed). The site footer reads "
 ## Opinion reuse review
 
 [American Samoa Government v. Amani](https://asbar.org/case-law/2asr3d71/) — Use the High Court decision to research appointed counsel, conflicts and withdrawal. The Bar’s grievance page points researchers to ABA services. Neither source establishes a locally issued advisory collection or permission to copy ABA opinions.
+
+## Authority and scope review
+
+[Haleck v. TRT, Inc., CA No. 20-02](https://asbar.org/case-law/7asr3d133-d26/) — The High Court used HCR 104 to examine joint representation of a corporation and its directors. Compare the 2003 order with the 2004 Majhor withdrawal order. These judicial decisions neither establish a current model-rule edition nor supply local advisory opinions.

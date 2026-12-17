@@ -35,6 +35,12 @@ Method: each set's index page was fetched, then every rule page it links, one at
 - For replay, use the original `sband_ethics.html` and save each linked public topic page under `nd/<last URL segment>.html` in the source directory. The builder checks every PDF link count by page and the distinct URL count. The directory was captured December 9, 2026 and individual subject pages December 16.
 - No exhaustive comparison against rule orders or independent verification of every linked PDF.
 
+## Finding opinions · December 16, 2026
+
+[Additional locators](references/opinion-locators.md) · [SBAND ethics opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions). A separate check of ambiguous labels and links across 359 SBAND entries. Checked the existing eight SBAND topic-page extracts in opinions-index.md. The earlier index is retained as a record of the base collection. Only factual identifiers, links or navigation clues are provided. Repeated links, topic headings, dates and withdrawal labels are search leads. Check each underlying PDF and current treatment separately. No opinion texts added.
+
+Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `opinions-index.md` SHA-256 `7f1c544c41f382506ca22438e08a32cb10ac4e59799860d30667b2f263d08982`.
+
 ## December 16, 2026 source check
 
 [State Bar opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) — Cross-check 359 topic listings against 226 distinct PDF links. For Rule 1.18 try both prospective and potential client. Read the dated opinion at the publisher and confirm permission before republication.
@@ -42,3 +48,7 @@ Method: each set's index page was fetched, then every rule page it links, one at
 ## Opinion reuse review
 
 [North Dakota 2002-01 under Rule 1.15](https://www.sband.org/for-lawyers/legal-resources/client-lawyer-relationship) — For an appeal bond returned after a client’s death, start with 2002-01. Check the owner, search for heirs, current unclaimed-property provisions and the reliance conditions in disciplinary Rule 1.2. No public distribution grant for the SBAND opinion was located.
+
+## Authority and scope review
+
+[SBAND ethics opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) — Five exact labels lead to multiple PDF addresses. One address carries both 15-02 and 2015-02. Compare PDF captions, dates and revisions before combining records. Reprint rights remain unconfirmed.

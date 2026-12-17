@@ -18,7 +18,7 @@ DATA = dict(
 | `disciplinary-procedure.md` | Rules 200 to 239 and the Board's Internal Operating Rules. | Registration, complaints, investigation, diversion, hearings, discipline, probation, reinstatement. |
 | `opinions-index.md` | KBA opinions 92-5 and 15-01. | Copying, retention and destruction of client files. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""Open the handbook pages linked from `opinions-index.md`. Read KBA 92-5 for copying costs or 15-01 for retention and destruction. Verify current KRPC text and later KBA guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.""",
+    opinions_step="""For simultaneous municipal and county representation, consult the separate historical Attorney General lead in the build notes. Analyze client identity and each present conflict under KRPC 1.7, 1.11 and 1.13 before advising. Open the handbook pages linked from `opinions-index.md`. Read KBA 92-5 for copying costs or 15-01 for retention and destruction. Verify current KRPC text and later KBA guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.""",
     committee_short='the Kansas Bar Association',
     report_rule='KRPC 8.3 and Rule 210',
     citations="""- **Rules of Professional Conduct:** `KRPC 1.7(a)` (the Prefatory Rule to Rule 240 gives this form).

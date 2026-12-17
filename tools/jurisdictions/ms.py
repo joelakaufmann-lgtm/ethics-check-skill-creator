@@ -16,9 +16,9 @@ DATA = dict(
     files="""| `rpc.md` | Mississippi Rules of Professional Conduct: Preamble, Scope, Terminology and Rules 1.1 to 8.5, each with its Comment and Code Comparison. | Always when a rule is implicated. |
 | `admission-discipline.md` | Rules Governing Admission to the Mississippi Bar, Rules I to XIV, including admission by comity and reciprocity (Rule VI) and the Committee on Character and Fitness (Rule VIII). | Admission, bar examination, character and fitness, comity. |
 | `disciplinary-procedure.md` | Rules of Discipline for the Mississippi State Bar: Grounds for Discipline and Rules 1 to 29. | Grievances, Complaint Tribunal, reprimands, suspension, disbarment, resignation, reciprocal discipline, reinstatement, incapacity. |
-| `opinions-index.md` | Where ethics opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | 33 Bar numbers and an Opinion 80 supplement cited in the court rule publication. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No ethics opinions are bundled. Open `opinions-index.md` for where to look. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    opinions_step="""The court rule notes supply numbers only. For Opinion 80 read both the citation under Rule 1.7 and the supplement lead under Rule 4.3. Retrieve both texts independently. Open `opinions-index.md` for where to look. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
     committee_short='The Mississippi Bar',
     report_rule='Rule 8.3',
     citations="""- **Rules:** the bundled conduct rules print no citation form. The Rules of Discipline abbreviate them "MRPC" (for example "their 8.3, MRPC, obligation"). Write the name out on first use: `Mississippi Rules of Professional Conduct, Rule 1.7(a)`; short form `Rule 1.7(a)`.

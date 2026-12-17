@@ -16,7 +16,11 @@ description: >
 
 **Opinion coverage.** Check Sekou v. Moorhead, 2020 VI 4 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Historical Territorial Court Rule 303, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 Start with the Supreme Court of the Virgin Islands, the applicable statutes, orders and controlling decisions. This partial collection contains **historical court texts** without a complete amendment history. Check the [rules library](https://www.vicourts.org/rules) and [promulgation orders](https://supreme.vicourts.org/offices_of_the_court/office_of_the_clerk/promulgation_and_administrative_orders) for the relevant dates. A file date cannot establish which version governs.
+
+**Additional authority.** [Historical Territorial Court Rule 303](references/territorial-rule.md). Do not direct present filings under this historical rule. Compare Supreme Court Rules 207.2 and 207.28 and verify all subsequent orders.
 
 ## Establish coverage and authority
 

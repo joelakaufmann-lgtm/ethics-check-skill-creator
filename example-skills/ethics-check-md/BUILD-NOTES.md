@@ -34,3 +34,7 @@ Test the two routes below after each refresh.
 ## Opinion reuse review
 
 [Maryland State Bar Association opinion index](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx) — The MSBA index identifies opinions 2025-01 and 2025-02. Check the committee’s full answers and later Title 19 changes before applying either. Request reprint terms from MSBA because no permission covering redistribution in a downloadable archive was confirmed.
+
+## Authority and scope review
+
+[87 Opinions of the Maryland Attorney General 126 (2002)](https://oag.maryland.gov/resources-info/Documents/pdfs/Opinions/2002/87oag126.pdf) — When a county law office supplies both an advocate and an adviser to the tribunal, check file separation, staff confidentiality and restrictions on ex parte communications. This is an Attorney General opinion. Verify current court rules and the weight of the advice. No separate reprint permission was confirmed.

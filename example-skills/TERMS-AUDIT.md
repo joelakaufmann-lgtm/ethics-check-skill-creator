@@ -4,6 +4,22 @@ The [international guides](INTERNATIONAL.md) include source links, research inst
 
 The [international review](INTERNATIONAL-REVIEW.md) covers the [separate research holdings](INTERNATIONAL-COLLECTION.md). The [instrument inventory](international-instruments.csv) identifies 120 open-terms candidates and seven official-text candidates. Check the exact source, exclusions, notices and version before distributing any text. Keep restricted originals, personal records and working transcriptions outside releases.
 
+## Authority review · December 16, 2026
+
+[Read the findings for all 33 skills](../wiki/authority/index.md) · [Browse the review and downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)
+
+Seven more skills have material in all four categories. For formal administrative rulings and court texts, the project relies on the [Copyright Office Compendium, § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a limited assessment of each official text. It gives no permission for staff advice, private commentary, publisher material, separate Bar publications or other website content. The historical publications below rely on [expiration of U.S. copyright](https://www.copyright.gov/what-is-copyright/). Verify the edition and any later additions separately.
+
+| Jurisdiction | Basis for inclusion | Limits |
+|---|---|---|
+| [Connecticut](ethics-check-ct/BUILD-NOTES.md) | The Citizens’ Ethics Advisory Board interprets the ethics statute under [§ 1-81(a)(3)](https://www.cga.ct.gov/current/pub/chap_010.htm#sec_1-81). | Three public-service rulings from 2013, 2014 and 2025. Consult Bar and advertising sources separately. |
+| [District of Columbia](ethics-check-dc/BUILD-NOTES.md) | Court texts include [historical Rule XI](https://www.dccourts.gov/sites/default/files/2017-06/M-250-15.pdf), its [§ 19(f) repeal](https://www.dccourts.gov/sites/default/files/2017-06/M-251-15-order-2016.pdf) and selected conduct orders. | Verify the current compilations and OCR. The 24 court committee opinions and one letter cover unauthorized practice only. Separate Bar content remains excluded. |
+| [Iowa](ethics-check-ia/BUILD-NOTES.md) | A 1925 Attorney General advisory printed in the [1926 state report](https://publications.iowa.gov/36929/). | Historical county attorney conflict only. Association opinions require a separate rights check. |
+| [Massachusetts](ethics-check-ma/BUILD-NOTES.md) | State Ethics Commission rulings on public employment under [G.L. c. 268B, § 3(g)](https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter268B/Section3). | Three historical texts from 1980, 1987 and 1988. Check statutory changes and current lawyer duties separately. |
+| [Montana](ethics-check-mt/BUILD-NOTES.md) | Three printed Attorney General opinions from pre-1931 volumes, including [10-175](https://courts.mt.gov/external/ag-opinions/10/175.pdf). | Historical public-lawyer conflicts and fees only. Verify the undated opinion against its volume. State Bar advice remains external. |
+| [New Jersey](ethics-check-nj/BUILD-NOTES.md) | The [Supreme Court](https://www.njcourts.gov/system/files/court-opinions/2025/a_44_23.pdf) explains how published committee opinions bind ethics committees under Rule 1:19-6. | ACPE 735, 740, 741, 742 and the supplement to 735. Read 735 with the May 2025 modification. Compare 32 Part I and 57 conduct research copies to the originals. |
+| [South Carolina](ethics-check-sc/BUILD-NOTES.md) | The [State Ethics Commission](https://ethics.sc.gov/advisory-opinions) distinguishes formal binding rulings from staff advice. Check the conditions of reliance in [§ 8-13-320(11)](https://www.scstatehouse.gov/code/t08c013). | Five 1991–92 rulings on representation by government lawyers. Verify the law at the relevant time. Three Bar opinion links remain separate. |
+
 ## Opinion review · December 16, 2026
 
 [Read the 38 jurisdiction findings](../wiki/reuse/index.md) · [Browse the interactive review](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reuse/index.md)
@@ -66,6 +82,6 @@ The December 9 review did not cover the New York City Bar or NYCLA. The later hi
 | Texas | Opinions issued by a Supreme Court-appointed statutory committee; host site has a general copyright notice and no reuse terms | Opinions bundled in full |
 | Florida | The Florida Bar: no copying or redistribution without permission, except as copyright law allows | Standalone Bar ethics series linked only. The three court-approved unlicensed practice advisories are included in the judicial texts. |
 | Illinois | ISBA: materials may not be reproduced, distributed, or used to create other publications or online services without written consent | Opinions: identifiers and links only |
-| District of Columbia | D.C. Bar: content may not be included in another work without prior written consent | The court archive covers 24 Rule 49 opinions and one letter. Seven opinions and the letter require scan checks. Selected promulgation orders leave the full conduct and Rule XI compilations and Bar opinions outstanding. |
+| District of Columbia | D.C. Bar: content may not be included in another work without prior written consent | The court archive covers 24 Rule 49 opinions and one letter. Seven opinions and the letter require scan checks. The historical Rule XI and selected conduct orders still leave the current compilations and Bar opinions outstanding. |
 
 Draft permission requests are in [`docs/permission-requests/`](../docs/permission-requests/).

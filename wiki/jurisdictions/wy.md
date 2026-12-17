@@ -3,14 +3,14 @@ type: Checklist
 title: Wyoming
 description: Compare Rule 10 in the older compilation with the January 2026 amendment.
 tags: [ethics, us, partial, wy]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-wy-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wy/BUILD-NOTES.md
     title: Wyoming build notes
     pinpoint: Sources, edition and coverage
-    sha256: 42ba64e69387f304e5feb7771f79c0cc149a99ea5019a255ffa30fa2e277023a
+    sha256: 76b9c3c414dae8d9294a390c974904249147f4a60ae6ce74f3a3c196a60949d2
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Wyoming
@@ -37,6 +37,10 @@ Part 2 retains the earlier edition. Compare the redline in Part 4 and check for 
 ## December 16, 2026 source check
 
 [Wyoming Rule 10 amendment effective January 26, 2026](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) — The older compilation omits nonprofit corporations from Rule 10(a). Check the order’s new subsection (c) for board composition, ownership, compensation and professional independence before applying Rule 5.4. The order supplies court text only and leaves advisory opinion coverage unresolved.
+
+## Authority and scope review
+
+[Wyoming Supreme Court 2003 order, printed page 32](https://www.wyocourts.gov/app/uploads/2025/01/bardis_2003071000-1.pdf) — Historical section 25 describes written advice, Board approval and possible publication in Wyoming Lawyer. Distinguish the requester’s reliance from another lawyer’s. The later disciplinary Rule 25 addresses costs. Verify the operative authority before claiming a defense. No redistributable opinion series confirmed.
 
 ## Opinion reuse review
 

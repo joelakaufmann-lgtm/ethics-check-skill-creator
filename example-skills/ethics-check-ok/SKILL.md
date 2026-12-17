@@ -16,7 +16,11 @@ description: >
 
 **Opinion coverage.** Check Oklahoma Legal Ethics Advisory Panel rules and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Partial collection reviewed December 16, 2026.** Only the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules have text here. Check the newer Rule Five order separately. All other professional conduct and disciplinary provisions are locators. No ethics opinion texts or disciplinary decisions are bundled.
+**Authority and scope.** For Oklahoma Title 5, Attorneys and State Bar, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Partial collection reviewed December 16, 2026.** Selected statutory sections accompany the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules. Check the newer Rule Five order separately. Other conduct and disciplinary court rules remain locators. No ethics opinion texts or disciplinary decisions are bundled.
+
+**Additional authority.** [Oklahoma Title 5, Attorneys and State Bar](references/title-5.md). For duties, collections and liens, check the dated statutory text against session laws. Sections 5-12 and 5-13 do not replace the disciplinary rules.
 
 ## Establish the scope
 

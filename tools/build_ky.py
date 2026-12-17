@@ -121,14 +121,11 @@ Nothing in this category is on file. Do not quote or characterize these sources 
 
 The selected discipline rules that are on file are in `disciplinary-procedure.md`. Rule text in `rpc.md` and `disciplinary-procedure.md` cites other SCR rules by number; treat those as pointers only.
 """)
-open(f'{out}/opinions-index.md', 'w').write(f"""# Kentucky Bar Association Ethics Opinions: Where to Find Them
 
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
-
-No ethics opinion is listed or reproduced here. The Kentucky Bar Association lists its ethics opinions at https://kybar.org/For-Members/Rules-Ethics-Information/Ethics-Opinions . The Association's terms page (https://kybar.org/Terms) read on {RET}, states "All contents of the Kentucky Bar Association Web Site are: Copyright 2022 by My Website and/or its suppliers. All rights reserved.", so opinion text was not copied and no opinion list was made.
-
-Do not state the number, date or holding of any Kentucky ethics opinion from memory. Tell the user an opinion may exist and where to look.
-""")
+# Review the issuer and scope independently from the rule publication.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_midwest33 import write_opinions
+write_opinions('ky', out)
 open(f'{out}/opinions-full.md', 'w').write(f"""# Kentucky Bar Association Ethics Opinions: Full Text
 
 <!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->

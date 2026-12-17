@@ -1,4 +1,4 @@
-"""Build New Jersey reference files (conduct rules only; the rest are status notes).
+"""Build New Jersey reference files (conduct rules only).
 Usage: python3 -I tools/build_nj.py <src dir> <out references dir>
 
 <src dir> holds one rpc_<number>.json per rule. Each file is the text a legal research
@@ -77,49 +77,4 @@ court_rules = sorted(set(court_rules), key=lambda rule: (num(rule), rule))
 print('court rules named in the RPC text', court_rules)
 named = ', '.join('R. ' + c for c in court_rules)
 
-open(os.path.join(out, 'disciplinary-procedure.md'), 'w', encoding='utf-8').write(f"""# New Jersey Disciplinary Procedure
-
-<!-- MATERIALS STATUS ({RET}): NOT ON FILE. -->
-
-No disciplinary procedure rule is on file. Do not quote or characterize the discipline rules from memory.
-
-The official publisher is the New Jersey Judiciary's rules page, {OFFICIAL} , which refuses scripted access (HTTP 403). The research connector used for `rpc.md` lists a court rule "R. 1:20", titled "Discipline of Members of the Bar", with the stated source address https://www.njcourts.gov/attorneys/rules-of-court?id=1%3A20&search=discipline-of-members-of-the-bar&section=Part%201 . Its text was not retrieved in this build: the rule set is long and was left out to keep within the request budget. The sections of that rule, their numbering and their current wording were not confirmed.
-
-The bundled conduct rules refer to it in two places a reader may need: RPC 5.5(c) requires an out-of-state lawyer to "comply with R. 1:20-1(b) and (c)", and RPC 8.5 states the reach of New Jersey's disciplinary authority. Read both in `rpc.md`, then read the discipline rules at the official address.
-""")
-
-open(os.path.join(out, 'admission-discipline.md'), 'w', encoding='utf-8').write(f"""# New Jersey Admission, Practice and Related Court Rules
-
-<!-- MATERIALS STATUS ({RET}): NOT ON FILE. -->
-
-Nothing in this category is on file. Do not quote or characterize these rules from memory.
-
-| Source | Where |
-|---|---|
-| New Jersey court rules, Part 1 (the connector's addresses place the conduct rules and the court rules named below under "Part 1") | New Jersey Judiciary, {OFFICIAL} (refuses scripted access; open it in a browser) |
-
-The bundled conduct rules name these court rules without reproducing them: {named}. That list comes from a search of the text in `rpc.md`; it is not a list of every relevant court rule, and what each rule provides was not confirmed in this build. RPC 1.15(d) calls R. 1:21-6 "Recordkeeping".
-
-Disciplinary procedure: see `disciplinary-procedure.md` (also not on file).
-""")
-
-open(os.path.join(out, 'opinions-index.md'), 'w', encoding='utf-8').write(f"""# New Jersey Ethics Opinions: Where to Find Them
-
-<!-- MATERIALS STATUS ({RET}): NO opinions indexed or bundled. -->
-
-No ethics opinion is listed or reproduced here. The issuing bodies, their names, the numbering of their opinions and where the opinions are published were **not confirmed in this build**, because the New Jersey Judiciary's site, https://www.njcourts.gov/ , refuses scripted access (HTTP 403). Start there in a browser, or use the `research-assistant` skill.
-
-What the bundled rule text itself shows, and no more:
-
-- RPC 7.1(b) and RPC 7.3(b)(5)(iv) name a "Committee on Attorney Advertising"; RPC 7.1(b) refers to "Rule 1:19A-3(d)".
-- The Court's comment under RPC 1.11 cites "In re ACPE Opinion 705", 192 N.J. 46 (2007). The opinion itself is not on file.
-
-Do not state the number, date or holding of any opinion from memory. Tell the user an opinion may exist and must be read at the source.
-""")
-
-open(os.path.join(out, 'opinions-full.md'), 'w', encoding='utf-8').write(f"""# New Jersey Ethics Opinions: Full Text
-
-<!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
-
-No opinion text is on file. See `opinions-index.md`. Do not quote or characterize any opinion from memory.
-""")
+# Build court rules and opinion texts separately with tools/build_nj_east33.py.

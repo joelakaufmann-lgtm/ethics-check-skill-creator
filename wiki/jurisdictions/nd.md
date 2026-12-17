@@ -3,14 +3,14 @@ type: Checklist
 title: North Dakota
 description: Match 359 topic references to 226 distinct opinion links.
 tags: [ethics, us, partial, nd]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-nd-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nd/BUILD-NOTES.md
     title: North Dakota build notes
     pinpoint: Sources, edition and coverage
-    sha256: bfdc564fec845dbbfcb6b96d621d65d3b79482d51d041b59dd1ea45c305bff99
+    sha256: 50a9ce9b41058d80e4c0b53c5bf4b51fbf4781e252fb804dec94326be95bb404
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: North Dakota
@@ -28,7 +28,7 @@ opinions: Index only
 
 **Partial** · [ethics-check-nd](../../example-skills/ethics-check-nd/SKILL.md) · [Build notes](../../example-skills/ethics-check-nd/BUILD-NOTES.md)
 
-Conduct, discipline, admission and sanctions standards. The eight-topic opinion index points to 226 distinct PDFs. No opinion text. [Library entry](../../example-skills/README.md)
+Conduct, discipline, admission and sanctions standards. The eight-topic opinion index points to 226 distinct PDFs. No opinion text. A separate check of ambiguous labels and links across 359 SBAND entries. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Search Rule 1.18 under both “potential client” and “prospective client” 
 ## December 16, 2026 source check
 
 [State Bar opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) — Cross-check 359 topic listings against 226 distinct PDF links. For Rule 1.18 try both prospective and potential client. Read the dated opinion at the publisher and confirm permission before republication.
+
+## Authority and scope review
+
+[SBAND ethics opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) — Five exact labels lead to multiple PDF addresses. One address carries both 15-02 and 2015-02. Compare PDF captions, dates and revisions before combining records. Reprint rights remain unconfirmed.
 
 ## Opinion reuse review
 
@@ -52,6 +56,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Admission and related materials](../../example-skills/ethics-check-nd/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-nd/references/disciplinary-procedure.md) | Procedure and source notes |
 | [Opinion leads](../../example-skills/ethics-check-nd/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-nd/references/opinions-full.md) | Eight topics, links only |
+| [Opinion locators](../../example-skills/ethics-check-nd/references/opinion-locators.md) | A separate check of ambiguous labels and links across 359 SBAND entries. |
 
 ## Compare
 

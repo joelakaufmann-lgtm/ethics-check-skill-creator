@@ -16,7 +16,7 @@ Save the document as `202642.pdf` and run `python3 -I tools/build_court_suppleme
 |---|---|---|
 | `references/rpc.md` | Descrybe legal research connector, records cited "SCR 3.130" and "SCR 3.130(n.n)", read 2026-12-09 (SCR 3.130(8.4) and (8.5) on 2026-12-10). Each record names a page under https://govt.westlaw.com/kyrules/Document/ as its source; the address is printed with each rule. Official publication: https://govt.westlaw.com/kyrules/Index | 65 records: Preamble and Scope (paragraphs I to XXII) and 64 rules; 225 passages; 98,254 characters by the connector's count. `rpc.md` is 121,884 characters. |
 | `references/disciplinary-procedure.md`, `admission-discipline.md` | Status notes only | |
-| `references/opinions-index.md`, `opinions-full.md` | Pointer and status note only | |
+| `references/opinions-index.md`, `opinions-full.md` | 385 KBA opinion locators, no committee texts | |
 
 **Why a connector.** The Kentucky Court of Justice (https://www.kycourts.gov/Courts/Supreme-Court/Pages/default.aspx) and the Kentucky Bar Association (https://kybar.org/For-Members/Rules-Ethics-Information) both link to https://govt.westlaw.com/kyrules/Index for the Supreme Court Rules. That site answered scripted requests with HTTP 403 and a script challenge, including for its robots file, and no other official copy was found (see the earlier stub's notes, now replaced by this file). The repository owner asked for the rule set to be taken through the connector in this situation; `tools/README.md` step 2 allows it with labelling.
 
@@ -74,6 +74,10 @@ A browser save (or official PDF) of SCR 3.130 with Commentary from https://govt.
 
 Two [Supreme Court decisions](references/court-review.md) address E-423 and E-435. Separate the partial vacatur of E-423 on grand jury practice from the ruling on ineffective-assistance waivers in E-435. These are judicial opinions, separate from the committees’ own publications. The skill remains Partial. Only court text is reproduced. Verify against the final reporter and check subsequent treatment before quoting. Descrybe copies are unconfirmed. The case IDs and PDF hashes are in the supplement. Rebuild with `tools/build_advisories.py ky SOURCE STAGE` using Poppler and the Descrybe research copies named by case ID with the .pdf extension.
 
+## Advisory sources checked December 16, 2026
+
+The [KBA directory](https://kybar.org/For-Members/Rules-Ethics-Information/Ethics-Opinions) returned 385 unique links with KBA E-series labels and 385 distinct destinations when checked in Chrome. The [factual index](references/opinions-index.md) preserves the displayed numbers and addresses. All pairs were compared to the captured directory. The 73 other numbers in the range 001–458 had no matching numbered PDF link in that check. Do not infer withdrawal or assume a link verifies a holding. Directory entries and the large unconfirmed rule collection require independent source review. The builder records the missing numbers and the four nonstandard addresses at the end of the list.
+
 ## December 16, 2026 source check
 
 [Kentucky Supreme Court Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=51) — The order renumbers SCR 3.130(1.15) as 3.06(1.15) effective July 1, 2027, subject to further order. For earlier conduct, obtain the applicable safekeeping text separately. The future text cannot fill the current trust-account gap.
@@ -81,3 +85,7 @@ Two [Supreme Court decisions](references/court-review.md) address E-423 and E-43
 ## Opinion reuse review
 
 [Kentucky Bar Association ethics opinions](https://kybar.org/For-Members/Rules-Ethics-Information/Ethics-Opinions) — The Kentucky Supreme Court vacated parts of E-423 on grand jury practice and upheld E-435 on plea waivers. The included judicial opinions are court texts from Descrybe and require comparison to final copies. The KBA opinions themselves require separate reuse clearance.
+
+## Authority and scope review
+
+[Kentucky Bar Association E-458](https://kybar.org/Portals/0/Admin/Ethics%20Opinions/KBA%20E-458.pdf?ver=a96G8kBH-UZb9QXwPYYH_w%3d%3d) — The new index links 385 numbered PDFs. For a third-party claim on client funds, read E-458 with the missing current SCR 3.130(1.15) and check the basis of the claimed interest. The directory does not resolve status or grant permission to reproduce the texts.

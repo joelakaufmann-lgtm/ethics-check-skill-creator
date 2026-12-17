@@ -3,14 +3,14 @@ type: Checklist
 title: Illinois
 description: Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
 tags: [ethics, us, partial, il]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-il-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-il/BUILD-NOTES.md
     title: Illinois build notes
     pinpoint: Sources, edition and coverage
-    sha256: 4f9edce3e49d44c4d1ce5d76ba3d590f810a06f563b358db1079535f073191e6
+    sha256: d320b898fcdcdbe866179e98f9d380c480f7722b3d2b613e6a3a146c2bee8072
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Illinois
@@ -37,6 +37,10 @@ For registration or discipline, start with Article VII, Part B and follow the se
 ## December 16, 2026 source check
 
 [Illinois State Bar Association Opinion 26-01](https://www.isba.org/ethics/opinions/2601) — When co-counsel is removed from the Master Roll for MCLE noncompliance, verify the dates and reinstatement status. Evaluate client notice, continued work and Rule 8.3 reporting separately. ISBA’s terms restrict redistribution of the opinion.
+
+## Authority and scope review
+
+[Illinois ARDC Rules 603–606](https://iardc.org/Files/Rules_of_the_ARDC.pdf) — Rule 604 distinguishes ethics inquiry research assistance from advisory opinions. Use hypothetical facts for an inquiry and check Rules 605–606 before assuming a record will exist or a response can be offered in discipline proceedings. The separate ISBA series still requires a permission check.
 
 ## Opinion reuse review
 

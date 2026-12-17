@@ -7,14 +7,14 @@ description: >
   Disciplinary Enforcement (effective January 1, 2021), the Commission on
   Practice Operating Rules, and the admission rules (Rules for Admission to the
   Bar of Montana, Board of Bar Examiners' Rules, Character and Fitness rules).
-  State Bar of Montana ethics opinions are not bundled; the skill points to
-  them. Does not treat ABA Model Rules as primary Montana authority. TRIGGERS:
-  Montana ethics, Montana Rules of Professional Conduct, MRPC, Office of
-  Disciplinary Counsel, ODC, Commission on Practice, RLDE, Review Panel,
-  Adjudicatory Panel, Rule 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18 IOLTA, 1.20
-  prospective clients, 3.3, 4.2, 5.5, 7.1, 7.3, 8.3, 8.4, 8.5, confidentiality,
-  conflict of interest, trust account, fees, advertising, reporting misconduct,
-  grievance, reinstatement, pro hac vice.
+  Historical county attorney advice only. Consult Bar opinions separately. Does
+  not treat ABA Model Rules as primary Montana authority. TRIGGERS: Montana
+  ethics, Montana Rules of Professional Conduct, MRPC, Office of Disciplinary
+  Counsel, ODC, Commission on Practice, RLDE, Review Panel, Adjudicatory Panel,
+  Rule 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18 IOLTA, 1.20 prospective
+  clients, 3.3, 4.2, 5.5, 7.1, 7.3, 8.3, 8.4, 8.5, confidentiality, conflict of
+  interest, trust account, fees, advertising, reporting misconduct, grievance,
+  reinstatement, pro hac vice.
 ---
 
 # Montana Legal Ethics Analyst (ethics-check-mt)
@@ -23,9 +23,11 @@ description: >
 
 **Opinion coverage.** Check State v. Landis, 2002 MT 45, paragraph 45 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Montana Attorney General, volume 10, pages 175–177, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Montana-specific legal-ethics analysis. Every answer must be grounded in **Montana** authority: the Montana Rules of Professional Conduct, the Rules for Lawyer Disciplinary Enforcement and the Montana admission rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Montana authority where Montana is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: the Montana Rules of Professional Conduct (59 rule headings; the copy prints no comments), the Rules for Lawyer Disciplinary Enforcement (35 rules), the Commission on Practice Operating Rules, and four admission and practice rule sets. **Not on file:** every State Bar ethics opinion and the State Bar's annotations, the Rules for Continuing Legal Education, the Rules on Arbitration of Fee Disputes, Montana Code Annotated provisions, and case law.
+**Complete by category, historical public-lawyer opinions only.** On file in full: the Montana Rules of Professional Conduct (59 rule headings; the copy prints no comments), the Rules for Lawyer Disciplinary Enforcement (35 rules), the Commission on Practice Operating Rules, and four admission and practice rule sets. The three Attorney General opinions are for historical research only. **Not on file:** State Bar ethics opinions and the State Bar's annotations, the Rules for Continuing Legal Education, the Rules on Arbitration of Fee Disputes, Montana Code Annotated provisions, and case law.
 
 ## Authority Hierarchy
 
@@ -48,8 +50,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Montana Rules of Professional Conduct, full text. | Always when a rule is implicated. |
 | `admission-discipline.md` | Four admission and practice rule sets, full text; note of what is not on file. | Admission, bar examination, character and fitness, practice by out-of-state lawyers. |
 | `disciplinary-procedure.md` | Rules for Lawyer Disciplinary Enforcement and Commission on Practice Operating Rules, full text. | Grievances, panels, sanctions, reciprocal discipline, reinstatement, trustees. |
-| `opinions-index.md` | Where ethics opinions are published. No opinion list. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-index.md` | Three historical Attorney General opinion locators and a route to the Bar. | When an opinion might exist. |
+| `opinions-full.md` | County attorney conflicts and billing, 1919–26. | Historical analysis only. |
 
 ## Workflow
 
@@ -73,7 +75,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of Montana ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Use `opinions-index.md` and `opinions-full.md` for historical research on county attorney conflicts and billing only. Attribute each to the Attorney General by volume, printed page and date if shown. Never describe the historical opinions as current rules or State Bar advice. Say plainly that a State Bar of Montana ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -145,7 +147,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: State Law Library copy, date of last amendment printed as 29OCT2020, retrieved 2026-12-09; not checked against later court orders. Rules for Lawyer Disciplinary Enforcement: effective January 1, 2021. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: State Law Library copy, date of last amendment printed as 29OCT2020, retrieved 2026-12-09; not checked against later court orders. Rules for Lawyer Disciplinary Enforcement: effective January 1, 2021. Three historical Attorney General opinions on file. State Bar opinions external. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

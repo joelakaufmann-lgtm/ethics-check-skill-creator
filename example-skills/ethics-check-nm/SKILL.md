@@ -22,6 +22,8 @@ description: >
 
 **Opinion coverage.** Check New Mexico Advisory Opinion 1988-8 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For New Mexico State Bar advisory opinion directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces New Mexico-specific legal-ethics analysis. Every answer must be grounded in **New Mexico** authority: the New Mexico Rules of Professional Conduct (Rule Set 16 NMRA) and the other Supreme Court rule sets on file. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Mexico authority where New Mexico is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file, from the New Mexico Compilation Commission's NMOneSource.com on December 9, 2026: Rule Set 16 (Rules of Professional Conduct, with preamble, scope and committee commentary), Rule Set 17 (Rules Governing Discipline), Rule Set 15 (Rules Governing Admission to the Bar), Rule Set 17A (Client Protection Fund) and Rule Set 17B (Unauthorized Practice of Law). The publisher's "ANNOTATIONS" blocks (compiler's notes and case notes) were left out of every file. **Not on file:** every ethics advisory opinion, the annotations, Rule Sets 18, 19, 20 and 24, statutes, and case law.
@@ -47,7 +49,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Rule Set 16 NMRA: preamble, scope, 62 rule headings (six marked Withdrawn) with committee commentary. No annotations. | Always when a rule is implicated. |
 | `admission-discipline.md` | Rule Set 15 (admission, limited licenses, character and fitness), Rule Set 17A (Client Protection Fund), Rule Set 17B (unauthorized practice of law). | Admission, limited license, client protection fund and unauthorized practice questions. |
 | `disciplinary-procedure.md` | Rule Set 17: Disciplinary Board, disciplinary counsel, registration, trust accounting, grounds and types of discipline, procedure, reinstatement. | Complaints, discipline procedure, trust accounts, reciprocal discipline, reinstatement. |
-| `opinions-index.md` | Where ethics advisory opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Where ethics advisory opinions are published. See also the separate locator table. | When an opinion might exist. |
+| `opinion-locators.md` | 102 distinct identifier and URL pairs with duplicate label and destination checks. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -72,7 +75,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Use `opinion-locators.md` to narrow the search. The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located. No ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

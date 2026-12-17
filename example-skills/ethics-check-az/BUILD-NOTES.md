@@ -23,6 +23,12 @@ The project treats operative court rules as judicial materials under the [govern
 
 Obtain an authoritative, dated Rule 42 compilation, admission and disciplinary rules and relevant amendment orders. Verify the three imported transcriptions against those sources. Obtain any necessary reproduction permissions for opinions, including the separate unauthorized practice series. Confirm whether any historical number was revised, withdrawn, vacated or superseded before relying on it.
 
+## Finding opinions · December 16, 2026
+
+[Additional locators](references/opinion-locators.md) · [Ethics Advisory Committee court directory](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee). Ten Arizona Supreme Court Ethics Advisory Committee PDF listings, separate from the State Bar series. Reviewed the public publisher directory in Chrome. The earlier index is retained as a record of the base collection. Only factual identifiers, links or navigation clues are provided. Repeated links, topic headings, dates and withdrawal labels are search leads. Check each underlying PDF and current treatment separately. No opinion texts added.
+
+Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `az.links` SHA-256 `d6f8805bb309db80a1774c0da25eb3e3e4dc377c43d55dd0268b5b86f908fc6d`.
+
 ## December 16, 2026 source check
 
 [Arizona Supreme Court EAC EO-19-0004/0005/0007](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee) — The court’s Ethics Advisory Committee addresses disputed property under ER 1.15(f). Check the current rule, identify each known claimant and reconstruct notice and response dates before assessing a proposed distribution. This newer court series is separate from the historical State Bar index.
@@ -30,3 +36,7 @@ Obtain an authoritative, dated Rule 42 compilation, admission and disciplinary r
 ## Opinion reuse review
 
 [Arizona Supreme Court committee EO-20-0001](https://www.azcourts.gov/Portals/0/26/AEA%20Committee/Issued%20Opinions/EO-20-0001.pdf) — For a disputed withdrawal, read EO-20-0001 with EO-19-0009 and check what the lawyer may tell the tribunal. This newer committee guidance is separate from the 1985–2016 Bar series. The court site reserves rights and no grant covering this advisory text was found.
+
+## Authority and scope review
+
+[Ethics Advisory Committee court directory](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee) — Check the court’s combined 19-0004/0005/0007 document and confirm the final status of 19-0010 because the file name refers to a draft. The ten court listings are separate from the State Bar inventory. No grant to reprint these opinions was found.

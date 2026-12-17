@@ -23,15 +23,17 @@ description: >
 
 **Opinion coverage.** Check Guam Bar Association’s 2019 regulatory report and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Guam-specific legal-ethics analysis. Every answer must be grounded in **Guam** authority: the Guam Rules of Professional Conduct, the Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings and the Guam Rules Governing Admission to the Practice of Law, all promulgated by the Supreme Court of Guam. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Guam authority where Guam is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status: Partial.** On file in full: the Guam Rules of Professional Conduct (58 rules, preamble and scope; the court's publication has no comments), the lawyer disciplinary rules (Rules 1 through 34) and the admission rules (Rules 1 through 9 and Appendix A). The attached 2011 mandatory continuing legal education rule is included as a historical search copy. **Not on file:** ethics opinions, the CLE certification form, Appendix 1 to the disciplinary rules (the ABA Standards for Imposing Lawyer Sanctions), Appendices B and C to the admission rules, Guam statutes on attorneys, and case law.
+**Materials status: Partial.** On file in full: the Guam Rules of Professional Conduct (58 rules, preamble and scope; the court's publication has no comments), the lawyer disciplinary rules (Rules 1 through 34) and the admission rules (Rules 1 through 9 and Appendix A). The attached 2011 mandatory continuing legal education rule is included as a historical search copy. **Not on file:** ethics opinions, the CLE certification form, Appendix 1 to the disciplinary rules (the ABA Standards for Imposing Lawyer Sanctions), Appendices B and C to the admission rules, Guam statutes on attorneys, and case law beyond the Crisostomo excerpt.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
-1. **Supreme Court of Guam** decisions and disciplinary decisions interpreting the rules. None are bundled; verify before citing.
+1. **Supreme Court of Guam** decisions and disciplinary decisions interpreting the rules. One extract is bundled. Verify the full case and subsequent history.
 2. **Guam Rules of Professional Conduct.** Full text as published by the court (rules only): `references/rpc.md`.
 3. **Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings.** `references/disciplinary-procedure.md`.
 4. **Guam Rules Governing Admission to the Practice of Law.** `references/admission-discipline.md`.
@@ -45,6 +47,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54](references/imputation.md) | Selected Supreme Court analysis of an actual conflict, imputation and withdrawal. | Compare individual representation with office-wide imputation, screening and timing of withdrawal. Retrieve the entire decision for the facts and result. |
 | `rpc.md` | Guam Rules of Professional Conduct, full text of the rules, preamble and scope. No comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | Guam Rules Governing Admission to the Practice of Law, Rules 1 through 9 and Appendix A, followed by historical CLE sections 1–9. | CLE, admission, bar examination, character and fitness, pro hac vice, temporary practice. |
 | `disciplinary-procedure.md` | Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings, Rules 1 through 34. | Complaints, investigation, hearings, sanctions, reciprocal discipline, reinstatement, trust-account overdraft notification. |

@@ -23,7 +23,7 @@ The PDFs print no edition date. The Court Rules page calls them the "Complete un
 
 ## Known gaps and cautions
 
-1. **No opinion text and no titles or topics.** The index gives number, notes and link. Two entries (2025-1, 2025-2) carry no parenthetical note on the Bar's page.
+1. **No opinion text or titles. See the separate topical locator file.** The index gives number, notes and link. Two entries (2025-1, 2025-2) carry no parenthetical note on the Bar's page.
 2. Not on file: Bylaws of the Alaska Bar Association, Alaska Statutes, Code of Judicial Conduct, case law.
 3. Bar Rules 11.1 and 43.5 are printed without the period after the rule number that the other headings have.
 4. Parts IV and VI of the Bar Rules have no title in the source; the heading "PART VI." appears only in the table of contents.
@@ -37,6 +37,12 @@ The PDFs print no edition date. The Court Rules page calls them the "Complete un
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against individual Supreme Court Orders; no opinion was read.
 
+## Finding opinions · December 16, 2026
+
+[Additional locators](references/opinion-locators.md) · [Alaska Bar topical directory](https://alaskabar.org/ethics-discipline/ethics-opinions/adopted-ethics-opinions-topical/). 148 number strings grouped under 60 topics, reconciled with the 144-entry chronological index. Reviewed the public publisher directory in Chrome. The earlier index is retained as a record of the base collection. Only factual identifiers, links or navigation clues are provided. Repeated links, topic headings, dates and withdrawal labels are search leads. Check each underlying PDF and current treatment separately. No opinion texts added.
+
+Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `ak.txt` SHA-256 `15c11c3c11a656da2b262c8af927890ede90f1b635d06eb4d40be845ed3472c8`.
+
 ## December 16, 2026 source check
 
 [Alaska Bar Ethics Opinion 2026-1](https://alaskabar.org/wp-content/uploads/2026-1.pdf) — A motion to withdraw can put a client’s confidences at risk. Check Rule 1.16 and the tribunal’s requirements, then test each proposed disclosure under Rule 1.6 before explaining good cause. The Bar’s PDF remains external pending reuse clearance.
@@ -44,3 +50,7 @@ The PDFs print no edition date. The Court Rules page calls them the "Complete un
 ## Opinion reuse review
 
 [Alaska Bar Opinion 2003-2 and earlier 91-2](https://alaskabar.org/wp-content/uploads/2003-2.pdf) — The Bar marks 91-2 modified by 2003-2. For estate representation, read both versions and distinguish the personal representative from the heirs before using an older citation. The Bar reserves rights and no redistribution grant for either text was located.
+
+## Authority and scope review
+
+[Alaska Bar topical directory](https://alaskabar.org/ethics-discipline/ethics-opinions/adopted-ethics-opinions-topical/) — Cross-check 2001-1, 2022-1, 2023-1 and 76-4 against the chronological index. Each is present only as a number string in the topical results. A different format or a cross-reference may explain an apparent gap. Bar reprint permission remains unconfirmed.

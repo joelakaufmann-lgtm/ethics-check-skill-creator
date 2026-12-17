@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check State v. Dorgay, court discussion of EF-20-01 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Wisconsin Supreme Court Chapter 20 notes, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Wisconsin-specific legal-ethics analysis. Every answer must be grounded in **Wisconsin** authority: the Wisconsin Supreme Court Rules: SCR chapter 20 (Rules of Professional Conduct for Attorneys), SCR chapters 21 and 22 (lawyer regulation), and SCR chapters 40, 31, 10, 11, 12, 13 and 23. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Wisconsin authority where Wisconsin is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Wisconsin Supreme Court's current rules page as retrieved December 9, 2026: SCR chapter 20 with the comments the court prints; SCR chapters 21 and 22; SCR chapters 40, 31, 10, 11, 12, 13 and 23. The court's documents print no edition date; see each file's Source paragraph. **Not on file:** every State Bar of Wisconsin ethics opinion, SCR chapter 30 and the Board of Bar Examiners' own rules, Wisconsin statutes, circuit court rules, and case law.
@@ -48,7 +50,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | SCR chapter 20, full text with comments, in two parts (Preamble through SCR 20:1.18; SCR 20:2.1 through SCR 20:8.5). | Always when a rule is implicated. |
 | `admission-discipline.md` | SCR chapters 40 (admission), 31 (continuing legal education), 10 (State Bar, including SCR 10.03 on membership, nonresident counsel and in-house counsel), 11, 12 (client protection), 13 (IOLTA program), 23 (unauthorized practice). | Admission, CLE, membership, pro hac vice, in-house registration, client protection fund, practice-of-law definition. |
 | `disciplinary-procedure.md` | SCR chapters 21 and 22, full text. | Grievances, office of lawyer regulation, referees, suspension, reciprocal discipline, reinstatement, duties after suspension or revocation. |
-| `opinions-index.md` | Where State Bar ethics opinions are published and why none are bundled. No opinion list. | When an ethics opinion might exist. |
+| `opinions-index.md` | Three State Bar opinion identifiers cited by the court’s notes. | When an ethics opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -73,7 +75,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of Wisconsin ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. The notes in `rpc.md` mention a few opinions; treat those as pointers only.
+Use E-93-4, E-95-4 and E-01-01 as historical leads only. Read the corresponding SCR 20:1.5, 20:1.16 and 20:8.3 notes and verify later authority before applying them. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of Wisconsin ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. The notes in `rpc.md` mention a few opinions; treat those as pointers only.
 
 ### Step 4 — Analyze in CREAC
 

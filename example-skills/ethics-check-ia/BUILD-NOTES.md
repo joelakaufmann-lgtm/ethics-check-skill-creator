@@ -1,6 +1,6 @@
 # ethics-check-ia — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ia.py`, `tools/jurisdictions/ia.py`). **Status: Partial.** Conduct rules, discipline rules and admission rules are on file in full. No ethics opinions are bundled (pointer file).
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ia.py`, `tools/jurisdictions/ia.py`). **Status: Complete by category, historical Attorney General advice only.** Conduct rules, discipline rules and admission rules are on file in full. One historical public-lawyer advisory is included. The Iowa State Bar Association series remains external.
 
 ## December 16, 2026 supplement
 
@@ -33,7 +33,7 @@ All from the Iowa Court Rules as published by the Iowa Legislature, listing page
 | | 39, Client Security Commission | October 2025 | 18 |
 | | 41, Continuing Legal Education for Lawyers | December 2023 | 13 |
 | | 45, Client Trust Account Rules | October 2025 | 11 |
-| `references/opinions-index.md`, `opinions-full.md` | Pointer and status note only | | |
+| `references/opinions-index.md`, `opinions-full.md` | Historical Attorney General advisory and ISBA publication leads | | |
 
 Method: direct download with `curl` (generic client name, one request at a time); embedded PDF text via `pdftotext -layout`; running headers and page numbers removed; `## Rule` markers added. No research connector was used.
 
@@ -44,7 +44,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 
 ## Known gaps and cautions
 
-1. **No ethics opinions.** See above. The Association's page links opinions as individual PDFs, some hosted on a bare numeric address (`http://205.209.45.153/iabar/IowaEthicsOpinions.nsf/...`); those links were not fetched or tested.
+1. **No ISBA opinion text.** See above. The Association's page links opinions as individual PDFs, some hosted on a bare numeric address (`http://205.209.45.153/iabar/IowaEthicsOpinions.nsf/...`); those links were not fetched or tested.
 2. Grant application forms in rule 44.21, the Iowa Code and case law remain external.
 3. The header date is each chapter's last republication date, not an effective date. Effective dates are in the bracketed "[Court Order ...]" notes after each rule.
 4. Chapter 32's header date (December 2020) is six years old. It is the copy the Legislature's site served on the retrieval date, and each chapter showed a single header date on every dated page.
@@ -55,7 +55,13 @@ Method: direct download with `curl` (generic client name, one request at a time)
 
 - For every chapter, the rule numbers in the chapter's contents list were matched to headings in the body: all matched, none missing, none extra (counts in the table above).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: comparison against the Iowa Supreme Court's own orders; reading any ethics opinion.
+- Not done: comparison against the Iowa Supreme Court's own orders; reviewing the full ISBA advisory series.
+
+## Advisory sources checked December 16, 2026
+
+The Iowa State Library’s [1926 report record](https://publications.iowa.gov/36929/) and scan identify the State of Iowa’s publication of Attorney General Ben J. Gibson’s Sixteenth Biennial Report. The [June 18, 1925 reply](https://publications.iowa.gov/36929/1/Sixteenth_Biennial_Attorney_General_1926_.pdf#page=52) to the County Attorney in Corning addresses representation of property owners before a board that retained other counsel. The office expressed doubts about propriety despite its conclusion under the drainage statute then in force. Do not infer permission for any present representation.
+
+The report was printed in the United States before the [Copyright Office’s public-domain cutoff](https://www.copyright.gov/what-is-copyright/). The publisher’s catalog and the rendered scan were checked. Source PDF SHA-256 `b6d790c594b76771c7829b7f1ab8b7b8126a661cd2cf9f6387f3d891b4c6319b`. The [transcript](references/opinions-full.md) follows printed p. 103, right side of PDF page 52, beginning at DRAINAGE DISTRICT and ending before TRADE NAME STATUTE. Compare the scan before quoting. `tools/build_midwest33.py` retains the checked transcription and research index. No authority is inferred for modern association text.
 
 ## December 16, 2026 source check
 
@@ -64,3 +70,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 ## Opinion reuse review
 
 [Iowa Supreme Court Attorney Disciplinary Board v. Willey, No. 21-0214, pp. 9–10](https://www.iowacourts.gov/courtcases/13956/embed/SupremeCourtOpinion#page=9) — Willey addresses Iowa State Bar Ethics Opinion 15-03 on privilege and distinguishes the former court board’s pre-July 2005 authority from the voluntary association’s guidance. Check current Rule 34.7 before identifying the issuer. The court’s discussion does not supply the full advisory text, and Bar reuse remains restricted.
+
+## Authority and scope review
+
+[Iowa Attorney General, June 18, 1925, p. 103](https://publications.iowa.gov/36929/1/Sixteenth_Biennial_Attorney_General_1926_.pdf#page=52) — An advisory to the county attorney in Corning separates the statute then in force from the propriety of appearing for private landowners. The full answer comes from a 1926 public-domain report. Use it for historical research only. Check present law and public-client conflicts separately. Modern Iowa Bar texts remain external.

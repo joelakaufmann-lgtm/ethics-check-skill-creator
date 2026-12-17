@@ -3,14 +3,14 @@ type: Checklist
 title: Pennsylvania
 description: Resolve the duplicate Rule 403 headings in Chapter 83.
 tags: [ethics, us, partial, pa]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-pa-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-pa/BUILD-NOTES.md
     title: Pennsylvania build notes
     pinpoint: Sources, edition and coverage
-    sha256: 05243c18516637423597d1bdda861f20192ceeff23f9384d330dd2c781db734e
+    sha256: fbbff0213085fb724db317e4e2d90576da16bb601f71a1368c90bd679a65362e
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Pennsylvania
@@ -37,6 +37,10 @@ Verify Chapter 83’s two Rule 403 headings, one reserved and one for emeritus s
 ## December 16, 2026 source check
 
 [Pennsylvania and Philadelphia Joint Formal Opinion 2024-200](https://www.padisciplinaryboard.org/attorney-news-june-2024) — The Disciplinary Board’s June 2024 bulletin links the two associations’ AI opinion and identifies it as advisory. Before filing, verify each citation against the original decision and apply Pennsylvania Rule 3.3. Obtain the full opinion from the publisher and check reuse terms.
+
+## Authority and scope review
+
+[Philadelphia Board of Ethics General Counsel 2015-504](https://www.phila.gov/ethicsboard/Advisory%20Opinions/GC.Op.2015-504.pdf) — The published municipal advice concerns a private attorney considering city board service. Identify contacts with the City, the lawyer’s clients and the forum before applying local law or statewide conflict rules. The municipal source is distinct from PBA guidance. Reprint authority remains unconfirmed.
 
 ## Opinion reuse review
 

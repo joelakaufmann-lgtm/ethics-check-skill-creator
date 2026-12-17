@@ -22,6 +22,8 @@ description: >
 
 **Opinion coverage.** Check In re Office of Ethics Counsel, 2023 Ark. 118 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Arkansas Supreme Court, 2021 Ark. 123, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Arkansas-specific legal-ethics analysis. Every answer must be grounded in **Arkansas** authority: the Arkansas Rules of Professional Conduct and the Procedures of the Arkansas Supreme Court Regulating Professional Conduct of Attorneys at Law. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Arkansas authority where Arkansas is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Arkansas Judiciary's Court Rules collection: the Arkansas Rules of Professional Conduct with comments, the Procedures Regulating Professional Conduct of Attorneys at Law, the Rules Governing Admission to the Bar (headed current through June 11, 2026), the Rules for Minimum Continuing Legal Education, the Rules of Court Creating Committee on the Unauthorized Practice of Law, and the Rules of the Client Security Fund Committee. Three historical advisory opinions have external links. **Not on file:** ethics opinion texts, attorney-disciplinary decisions, administrative orders (including Administrative Order No. 25), the Continuing Legal Education Board's regulations, the Arkansas Code, and case law.
@@ -73,7 +75,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinion texts are bundled. Read `advisory-leads.md` for three historical sources and `opinions-index.md` for the search limits. Say plainly that an opinion may address the question and must be obtained and read at the source. Never state the number, date or holding of an Arkansas ethics opinion from memory. Attorney-disciplinary decisions of the Committee on Professional Conduct are not advisory opinions and are not on file.
+When researching unauthorized practice, read paragraphs 11 and 12 of the UPL Committee Rule in `admission-discipline.md`. Separate a Committee opinion from a court order, a cease-and-desist letter and the respondent’s appeal route. No ethics opinion texts are bundled. Read `advisory-leads.md` for three historical sources and `opinions-index.md` for the search limits. Say plainly that an opinion may address the question and must be obtained and read at the source. Never state the number, date or holding of an Arkansas ethics opinion from memory. Attorney-disciplinary decisions of the Committee on Professional Conduct are not advisory opinions and are not on file.
 
 ### Step 4 — Analyze in CREAC
 

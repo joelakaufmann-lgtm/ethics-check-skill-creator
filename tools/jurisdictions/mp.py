@@ -14,6 +14,8 @@ DATA = dict(
     federal district court.""",
     body="""**Partial coverage.** On file are the 2015 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, advisory opinions and all cases except 1999 MP 3 are missing.
 
+**Additional authority.** [Law Revision Commission, attorney discipline rules effective September 17, 2019](references/discipline-2019.md). Use this compilation alongside the 2015 order. It predates Rule 5(d). Obtain the signed 2026 order before advising about voluntary assistance.
+
 **Known amendment.** The [Judiciary reports that Rule 5(d) took effect](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The Court issued an adoption order on February 12, 2026 concerning the Lawyer Assistance Program. The bundled Rule 5 ends at (c). Obtain the order or an updated compilation to determine the exact coverage, exceptions and effective date. Never infer a confidentiality or immunity guarantee from the announcement.
 
 ## Establish the governing authority

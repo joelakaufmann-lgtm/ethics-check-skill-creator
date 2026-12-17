@@ -3,14 +3,14 @@ type: Checklist
 title: Delaware
 description: Distinguish the date of an order from the effective date of the amended rule.
 tags: [ethics, us, partial, de]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-17T07:38:05Z }
 sources:
   - id: example-skills-ethics-check-de-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-de/BUILD-NOTES.md
     title: Delaware build notes
     pinpoint: Sources, edition and coverage
-    sha256: ef6ae905dffe13fd46b187ddb23b20957ebe8594c21dd13288d3d9252419695e
+    sha256: 113a7749418dfd4d0fd1c623bd8947031faf94fd3aa06178dd8a7b97bf5ed343
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Delaware
@@ -37,6 +37,10 @@ Compare Rule 1.15 with the November 18, 2025 order. The file title carries the o
 ## December 16, 2026 source check
 
 [Supreme Court amendment, paragraph 2](https://courts.delaware.gov/forms/download.aspx?id=297268) — Compare the redline in Rule 5.5(d)(1) with the clean reference to Rule 55.1 as a whole. Obtain the applicable Bar opinion from its publisher and confirm reuse rights.
+
+## Authority and scope review
+
+[Delaware Public Integrity Commission 00-09](https://depic.delaware.gov/wp-content/uploads/sites/48/2024/12/1991-2023-Personal-or-Private-Interest.pdf) — For a government board adviser whose own lawyer appears before the board, compare the discussion at 00-09 with current conflict rules. Under 29 Del. C. § 5807(d)(4) the Commission publishes summaries. These do not establish the complete advice or rights to reprint the separate DSBA series.
 
 ## Opinion reuse review
 

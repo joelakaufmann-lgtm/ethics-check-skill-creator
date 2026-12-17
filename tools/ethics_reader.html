@@ -206,13 +206,20 @@ function downloadButton(path,compact=false){
  return a;
 }
 function downloadControls(){
- const review=['coverage/index.md','reuse/index.md'].includes(current);
+ const review=['coverage/index.md','reuse/index.md','authority/index.md'].includes(current);
  const directory=review||current==='jurisdictions/index.md',home=current==='index.md';
  const limits={
    al:'Informal letters only. Formal opinions indexed.',
+   ct:'Government lawyer rulings only. Check statutory scope.',
+   dc:'Rule 49 advice only. Selected historical conduct and discipline texts.',
    fl:'Court-approved unlicensed practice opinions only.',
+   ia:'Historical county attorney advice from 1925 only.',
+   ma:'Historical public employment rulings, 1980–88.',
+   mt:'Historical public lawyer advice, 1919–26.',
    nc:'Selected adopted opinions. Credit the State Bar.',
+   nj:'Selected ACPE opinions. Verify rule copies with the court.',
    ny:'Historical opinions only, reprinted in 1919.',
+   sc:'State Ethics Commission rulings on public lawyers, 1991–92.',
    or:'Informational, noncommercial use only. Keep the entire OSB notice.'
  };
  function addLimit(target,code){

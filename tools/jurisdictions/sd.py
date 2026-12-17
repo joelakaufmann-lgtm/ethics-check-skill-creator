@@ -16,9 +16,10 @@ DATA = dict(
     files="""| `rpc.md` | South Dakota Rules of Professional Conduct (Appendix to SDCL Chapter 16-18), full text. | Always when a rule is implicated. |
 | `admission-discipline.md` | SDCL chapters 16-16, 16-17 and 16-18 (sections), full text, with the Board of Bar Examiners regulations and State Bar by-laws printed as appendices. | Admission, pro hac vice, State Bar membership, statutory duties of attorneys, trust accounting records, attorney's liens. |
 | `disciplinary-procedure.md` | SDCL chapter 16-19 and the Disciplinary Board rules of procedure, full text. | Complaints, investigation, kinds of discipline, reciprocal discipline, reinstatement, confidentiality. |
-| `opinions-index.md` | Where ethics opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Where ethics opinions are published. See also the separate locator table. | When an opinion might exist. |
+| `opinion-locators.md` | 148 opinion number lines across 34 year tabs with selected numerical rule clues. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of South Dakota ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    opinions_step="""Use `opinion-locators.md` to narrow the search. Use the 2025 tab to locate 2025-01 on conflicts in postconviction representations. Verify current and former client duties and the exact proceeding. Public redistribution of Bar opinion text remains restricted. No ethics opinions are bundled. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of South Dakota ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
     committee_short='the State Bar of South Dakota (see `opinions-index.md`)',
     report_rule='Rule 8.3',
     citations="""- **Rules:** the source prints "Rule 1.7." inside the "Appendix to Chapter 16-18" of the South Dakota Codified Laws. Cite `S.D. R. Prof'l Conduct 1.7(a) (SDCL ch. 16-18, App.)`; short form `Rule 1.7(a)`.

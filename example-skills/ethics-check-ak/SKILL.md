@@ -23,6 +23,8 @@ description: >
 
 **Opinion coverage.** Check Alaska Bar Opinion 2003-2 and earlier 91-2 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Alaska Bar topical directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces Alaska-specific legal-ethics analysis. Every answer must be grounded in **Alaska** authority: the Alaska Rules of Professional Conduct and the Alaska Bar Rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Alaska authority where Alaska is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Alaska Court System's Court Rules page (retrieved 2026-12-09): the Alaska Rules of Professional Conduct with comments (PDF file dated Oct 7, 2026) and the Alaska Bar Rules (PDF file dated Oct 23, 2026; history notes run through SCO 2054). The PDFs print no edition date. **Index only:** 144 Alaska Bar Association ethics opinions by number, with the Bar's status notes and links; no opinion text or titles. **Not on file:** the Bylaws of the Alaska Bar Association, Alaska Statutes, the Code of Judicial Conduct, and case law.
@@ -49,6 +51,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Alaska Bar Rules table of contents; Part I (Rules 1 to 8, admissions); Part III (Rules 34 to 42, attorney fee dispute resolution); Part IV (Rules 43 to 44.1, waivers, legal interns, foreign law consultants); Part V (Rules 45 to 60, Lawyers' Fund for Client Protection); Part VI (Rules 61 onward, including continuing legal education). | Admission, waivers to practice, fee arbitration, client protection fund, membership fees, CLE. |
 | `disciplinary-procedure.md` | Alaska Bar Rules Part II (Rules 9 to 33.2): misconduct, disability, miscellaneous. | Grievances, Bar Counsel, hearing committees, Disciplinary Board, discipline, reciprocal discipline, reinstatement, trust account overdraft notification (Rule 15.1). |
 | `opinions-index.md` | 144 ethics opinions: number, the Bar's notes (adoption date, "Modified By", "See", withdrawals), link to the official PDF. No titles or topics. | To find an opinion's official PDF and check the Bar's status note. |
+| `opinion-locators.md` | 148 number strings grouped under 60 topics, reconciled with the 144-entry chronological index. | Check the source before citing. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -73,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No opinion text is bundled and the index has no titles or topics. Use the Bar's topical index (address in `opinions-index.md`) to find candidates, then check each candidate's row in `opinions-index.md` for the Bar's status note and its official PDF. Say plainly that the opinion must be read at the source. Never state the holding of an opinion from memory.
+Use `opinion-locators.md` to narrow the search. Cross-check 2001-1, 2022-1, 2023-1 and 76-4 against the chronological index. Each is present only as a number string in the topical results. A different format or a cross-reference may explain an apparent gap. Bar reprint permission remains unconfirmed. No opinion text is bundled and the index has no titles or topics. Use the Bar's topical index (address in `opinions-index.md`) to find candidates, then check each candidate's row in `opinions-index.md` for the Bar's status note and its official PDF. Say plainly that the opinion must be read at the source. Never state the holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

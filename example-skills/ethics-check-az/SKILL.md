@@ -20,6 +20,8 @@ description: >
 
 **Opinion coverage.** Check Arizona Supreme Court committee EO-20-0001 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For Ethics Advisory Committee court directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 ## Authority and sources
 
 Start with Arizona Supreme Court rules, applicable statutes and controlling decisions. Check the authority and local rules of the actual tribunal. Federal, tribal and administrative forums may impose separate requirements. Analyze choice of law and disciplinary authority under ER 8.5 when conduct crosses borders. Cite the rule within Rule 42, for example `Ariz. R. Sup. Ct. 42, ER 1.7(a)`.
@@ -31,6 +33,7 @@ Use the [Arizona Court Rules Forum](https://www.azcourts.gov/rules) to check Cur
 | [Ethical Rules](references/rpc.md) | Issue prompts and historical text of ERs 1.0, 1.5 and 1.15. Check all provisions against the court edition. |
 | [Admission and related duties](references/admission-discipline.md) | Questions for practice authority, membership, continuing education and trust accounts. |
 | [Disciplinary procedure](references/disciplinary-procedure.md) | Procedural stages, decision makers and checks for time-sensitive work. |
+| [Court committee listings](references/opinion-locators.md) | Ten Arizona Supreme Court Ethics Advisory Committee PDF listings, separate from the State Bar series. Verify draft status and the issuer’s final text. |
 | [Historical opinions](references/opinions-index.md) | 297 State Bar of Arizona opinion numbers and recorded years from 1985–2016. Verify the issuer, date and subsequent treatment. |
 | [Opinion verification](references/opinions-full.md) | How to obtain and check historical and later committee guidance. |
 | [Unauthorized practice](references/upl-opinions.md) | A separate checklist for unauthorized practice of law, including work across jurisdictions. |

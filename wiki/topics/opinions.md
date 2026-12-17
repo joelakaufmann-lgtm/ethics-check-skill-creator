@@ -3,7 +3,7 @@ type: Checklist
 title: Finding an ethics opinion you can verify
 description: Check the issuer, identifier, source text and status before using an opinion.
 tags: [ethics, research, opinions]
-generated: { by: Codex, at: 2026-12-17T06:40:25Z }
+generated: { by: Codex, at: 2026-12-17T07:38:28Z }
 sources:
   - id: example-skills-ethics-check-ne-references-opinions-index
     kind: authorised-local
@@ -75,6 +75,55 @@ sources:
     pinpoint: Opinion coverage and publication terms
     sha256: 6401fde1301d28448b80cd5bf8968cee40d279aeca465ed242feefeba441be97
     last_checked: 2026-12-16
+  - id: example-skills-ethics-check-ct-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ct/BUILD-NOTES.md
+    title: Connecticut build notes
+    pinpoint: Issuing body, status and scope of authority
+    sha256: d62d067188991ea87b9b021b23ae57993354adf13cf779f680323cea6568cf90
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-dc-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-dc/BUILD-NOTES.md
+    title: District of Columbia build notes
+    pinpoint: Issuing body, status and scope of authority
+    sha256: 1ae31195b82589656d19b83fa9c7b7e5bd96319be262078340e76746e42f9e5a
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-ia-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ia/BUILD-NOTES.md
+    title: Iowa build notes
+    pinpoint: Issuing body, status and scope of authority
+    sha256: 56bbbb7af1f62ed367e4a000647f494792908fa67ca4741777a83739a7bd2411
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-ma-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ma/BUILD-NOTES.md
+    title: Massachusetts build notes
+    pinpoint: Issuing body, status and scope of authority
+    sha256: 9f997a946e16cfd37476640c0520e266de2c191231de6a877c7a76ecfe945b3c
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-mt-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-mt/BUILD-NOTES.md
+    title: Montana build notes
+    pinpoint: Issuing body, status and scope of authority
+    sha256: 278cf5e19ff068205360b907ccf9f3dfa17ef2f25663de263afcaf55de58d507
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-nj-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-nj/BUILD-NOTES.md
+    title: New Jersey build notes
+    pinpoint: Issuing body, status and scope of authority
+    sha256: e2e23a30e95995b5c907d12fb8859a25ad6bcb65cdbdf42cb2324a26491f0ffe
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-sc-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-sc/BUILD-NOTES.md
+    title: South Carolina build notes
+    pinpoint: Issuing body, status and scope of authority
+    sha256: 22ae0a3a0fe410b99610ff03e2b288d98195c18ecd0cbac2103dd9ffb3b783e4
+    last_checked: 2026-12-16
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Check the issuer, identifier, source text and status before using an opinion.
@@ -86,6 +135,14 @@ origin: seeded
 [Wiki index](../index.md) · [Rule editions](editions.md) · [Client funds](client-funds.md)
 
 An opinion search can return the wrong issuer, a misleading summary or a status entry with no text. Track the **issuer, number, document, revision and status date** separately. These examples come from the local library.
+
+## Which authority applies to the lawyer?
+
+Ask who would decide the issue and what role the lawyer held on the relevant date. The [authority review](../authority/index.md) includes both public-sector ethics rulings and lawyer-specific opinions.
+
+- For agency employment or a public lawyer’s private client, check [Connecticut](../jurisdictions/ct.md), [Massachusetts](../jurisdictions/ma.md) and [South Carolina](../jurisdictions/sc.md) for administrative rulings. Test statutory jurisdiction, reliance and subsequent changes. Analyze professional conflicts and consent separately.
+- The Attorney General materials in [Iowa](../jurisdictions/ia.md) and [Montana](../jurisdictions/mt.md) address public lawyers in the early twentieth century. Use them for historical questions. Locate current authority before discussing a proposed representation.
+- For an opinion subject to court action, read [New Jersey’s 735 supplement](../jurisdictions/nj.md) before relying on the earlier position. In [D.C.](../jurisdictions/dc.md), distinguish the court’s Rule 49 committee from the Bar’s Legal Ethics Committee.
 
 ## Which texts can I share?
 

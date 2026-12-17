@@ -39,6 +39,14 @@ Read: the robots file of guamcourts.gov (disallows administrative and system pat
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against the promulgation orders themselves.
 
+## Additional sources checked December 16, 2026
+
+[imputation](references/imputation.md) — Selected Supreme Court analysis of an actual conflict, imputation and withdrawal. Compare individual representation with office-wide imputation, screening and timing of withdrawal. Retrieve the entire decision for the facts and result.
+
+Only judicial writings or court rules from the linked publications are included. Third-party summaries and annotations are excluded. Check the original text, extraction and later amendments before relying on this copy.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [Guam Promulgation Order 11-004-01 on continuing education](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — Section 3(a) of this historical scan sets an annual ten-hour requirement for active members including two hours of ethics or professionalism. Check partial-year calculations against the image and verify amendments and exemptions before counting credits. The education order supplies no advisory opinions.
@@ -46,3 +54,7 @@ Read: the robots file of guamcourts.gov (disallows administrative and system pat
 ## Opinion reuse review
 
 [Guam Bar Association’s 2019 regulatory report](https://guambar.org/sites/default/files/3242_20190607-FINAL-REPORT-GUAM-TO-COURT-1.pdf) — The report suggests forming a Bar committee to issue nonbinding advice. Verify whether the committee was formed and published any opinions. Distinguish the restriction on Regulation Counsel in disciplinary Rule 5(c). No public series with reprint terms was located.
+
+## Authority and scope review
+
+[People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54](https://guamcourts.gov/sites/default/files/SupremeCourtOpinions/Opinion%20%282026%20Guam%204%29.pdf) — Trace the imputation analysis from appointed counsel to the alternate defender’s office. Compare the different role of the Attorney General in 2024 Guam 18. A judicial ruling cannot establish that a separate committee issued advice. No reusable Bar series was verified.

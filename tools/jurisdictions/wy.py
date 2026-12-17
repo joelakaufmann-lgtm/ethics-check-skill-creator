@@ -18,7 +18,7 @@ DATA = dict(
 | `disciplinary-procedure.md` | Wyoming Rules of Disciplinary Procedure, Rules 1 to 27 (two versions of ten rules). | Complaints, Bar Counsel, the BPR, the ROC, discipline, reciprocal discipline, reinstatement. |
 | `opinions-index.md` | Where ethics guidance is published. No opinion list. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No ethics opinions are bundled, and no list of formal opinions was found in this build. Open `opinions-index.md` for what was found. Say plainly that guidance may exist and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    opinions_step="""The 2003 order, section 25 (printed page 32), addressed written Bar Counsel advice and distinguished the requester from another lawyer. Consult the cited historical source in BUILD-NOTES.md. The later disciplinary Rule 25 concerns expenses and costs. Establish which law governed at the time, who requested the advice, and whether a written opinion was approved before discussing reliance. No ethics opinions are bundled, and no list of formal opinions was found in this build. Open `opinions-index.md` for what was found. Say plainly that guidance may exist and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
     committee_short='Bar Counsel of the Wyoming State Bar',
     report_rule='Rule 8.3',
     citations="""- **Rules:** the rule text on file prints no citation form of its own. Use `Wyo. R. Prof. Conduct 1.7(a)` (a conventional form); short form `Rule 1.7(a)`.

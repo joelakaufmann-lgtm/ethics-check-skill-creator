@@ -51,3 +51,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 ## Opinion reuse review
 
 [In re Office of Ethics Counsel, 2023 Ark. 118](https://law.justia.com/cases/arkansas/supreme-court/2023/2023-ark-118.html) — The Supreme Court ordered the office closed effective August 1, 2023 and placed archived files with the clerk under the confidentiality provisions of OEC Rule 11.B. Do not treat that advice as a public opinion archive. Seek permission for the separate Arkansas Bar Association series, including 94-01 and 95-01.
+
+## Authority and scope review
+
+[Arkansas Supreme Court, 2021 Ark. 123](https://law.justia.com/cases/arkansas/supreme-court/2021/2021-ark-123.html) — Compare paragraphs 11 and 12 of the unauthorized practice committee rule. Identify whether the document is an advisory opinion, a cease-and-desist letter or an order on review. The rule does not establish permission to copy separate Bar advisories.

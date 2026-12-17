@@ -42,12 +42,26 @@ The U.S. library covers 50 states, D.C. and five territories.
 
 | Status | Count | Jurisdictions |
 |---|---|---|
-| Complete | 23 | Alabama, California, Florida, Georgia, Hawaii, Idaho, Indiana, Louisiana, Maine, Michigan, Minnesota, Nebraska, Nevada, New York, North Carolina, Ohio, Oregon, Rhode Island, Tennessee, Texas, Virginia, Washington, West Virginia |
-| Partial | 33 | See the [U.S. directory](example-skills/README.md) |
+| Complete | 30 | Alabama, California, Connecticut, District of Columbia, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Montana, Nebraska, Nevada, New Jersey, New York, North Carolina, Ohio, Oregon, Rhode Island, South Carolina, Tennessee, Texas, Virginia, Washington, West Virginia |
+| Partial | 26 | See the [U.S. directory](example-skills/README.md) |
 
-**[Explore the opinion review and download the 38 updated skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reuse/index.md)**
+**[Review the 33 skills and download them individually](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)** · [Sources and limits](wiki/authority/index.md)
 
-Five more skills have material in all four categories. **Complete** describes coverage of conduct, admission or related rules, discipline and opinion texts. Check the kind of opinion and the edition before use.
+Seven more skills now have material for conduct, admission or related rules, discipline and opinions. This category test permits historical or narrowly focused opinions. For a government lawyer, check the public-service statute and the professional conduct rules separately. A complete rating gives no assurance that a specific rule or opinion is current.
+
+| Skill | What changed or remains limited |
+|---|---|
+| [Connecticut](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ct.md) | Three Citizens’ Ethics Advisory Board rulings on government lawyers, outside work and representation. |
+| [District of Columbia](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/dc.md) | Historical Rule XI, all 22 sections as of January 31, 2016, and the March 1 deletion of § 19(f). Selected 2015 and 2025 conduct orders. Only 24 Rule 49 opinions and one letter on unauthorized practice. |
+| [Iowa](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ia.md) | One 1925 Attorney General advisory on a county attorney representing private landowners. Historical research only. |
+| [Massachusetts](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ma.md) | Three historical State Ethics Commission rulings on public employment and conflicts, from 1980, 1987 and 1988. |
+| [Montana](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/mt.md) | Three historical Attorney General opinions on public lawyers from volumes covering 1919–26. |
+| [New Jersey](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/nj.md) | Four Supreme Court Advisory Committee opinions and a supplement to 735, plus 32 unconfirmed Part I rule copies. |
+| [South Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/sc.md) | Five State Ethics Commission opinions from 1991–92 on representation by government lawyers. The three Bar opinions remain links only. |
+
+**[Explore the earlier opinion review and download the 38 updated skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reuse/index.md)**
+
+The preceding review added these five collections.
 
 | Skill | Scope of the additional material |
 |---|---|
@@ -57,7 +71,7 @@ Five more skills have material in all four categories. **Complete** describes co
 | [North Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/nc.md) | 48 adopted formal opinions, 54 disciplinary rules and 29 admission and related rules. Retain attribution. |
 | [Oregon](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/or.md) | 194 formal opinions. Use only for informational, noncommercial purposes and preserve the entire State Bar notice with each copy or excerpt. |
 
-The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete. The [directory](example-skills/README.md) counts Maine as Complete. Following its more cautious build notes gives 22 Complete and 34 Partial.
+The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete. The [directory](example-skills/README.md) counts Maine as Complete. Following its more cautious build notes gives 29 Complete and 27 Partial.
 
 All U.S. downloads are dated snapshots. Check the [directory](example-skills/README.md) and each skill’s build notes before relying on the local text.
 
@@ -216,4 +230,4 @@ If you are not sure whether a particular set of source materials, a particular t
 
 ## Version
 
-**December 16, 2026** — Reviewed opinion sources and reuse terms for all 38 remaining Partial U.S. skills. Five gained coverage in all four categories. The 40 international guides remain available separately.
+**December 16, 2026** — Reviewed the 33 U.S. skills still rated Partial after the previous review of 38. Seven more now cover all four categories. The 40 international guides remain available separately.

@@ -21,6 +21,8 @@ def fail(msg): fails.append(msg)
 # Match opinion identifiers, including revisions and separately listed supplements.
 # These are checks on navigation, not a claim that every record contains usable text.
 HEADINGS = {
+    'ct': r'CEAB (\d{4}-\d+) · ', 'ma': r'EC-COI-(\d{2}-\d+) · ',
+    'mt': r'Montana AG (\d+-\d+) · ', 'nj': r'ACPE (\d+(?: Supplement)?) · ',
     'az': r'Op\. (\S+)', 'ca': r'CAL_(\d{4}-\d+)', 'dc': r'Opinion (\S+)',
     'hi': r'Formal Opinion No\. (.+)',
     'id': r'Formal Opinion (\d+)', 'in': r'Disciplinary Commission Opinion (#\S+)',

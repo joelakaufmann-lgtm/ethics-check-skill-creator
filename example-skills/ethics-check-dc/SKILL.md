@@ -1,20 +1,19 @@
 ---
 name: ethics-check-dc
 description: >
-  District of Columbia legal-ethics analyst, PARTIAL: only selected historical
-  D.C. conduct and Rule XI disciplinary amendments are bundled, verify conduct
-  questions externally. D.C. Courts archive: D.C. App. R. 46 (admission to the
-  Bar), 46-A, 46-B (military spouse attorneys), 48 (law students) and 49
-  (unauthorized practice of law, with Commentary), and 24 opinions of the Court
-  of Appeals Committee on Unauthorized Practice of Law (17 native text, 7
-  unverified OCR) plus a scanned letter. D.C. Bar Legal Ethics Committee
-  opinions are not bundled. Does not treat ABA Model Rules as D.C. authority.
-  TRIGGERS: D.C. ethics, District of Columbia Bar, D.C. App. R. 49, Rule 49,
-  unauthorized practice of law, UPL, practice law in the District of Columbia,
-  hold out, pro hac vice, in-house counsel, bar application pending, pro bono,
-  temporary practice, telework, community justice worker, Rule 46, admission,
-  special legal consultant, law students, D.C. Rules of Professional Conduct,
-  Rule XI.
+  District of Columbia legal-ethics analyst, selected historical conduct rules
+  and a dated Rule XI compilation, verify conduct questions externally. D.C.
+  Courts archive: D.C. App. R. 46 (admission to the Bar), 46-A, 46-B (military
+  spouse attorneys), 48 (law students) and 49 (unauthorized practice of law,
+  with Commentary), and 24 opinions of the Court of Appeals Committee on
+  Unauthorized Practice of Law (17 native text, 7 unverified OCR) plus a scanned
+  letter. D.C. Bar Legal Ethics Committee opinions are not bundled. Does not
+  treat ABA Model Rules as D.C. authority. TRIGGERS: D.C. ethics, District of
+  Columbia Bar, D.C. App. R. 49, Rule 49, unauthorized practice of law, UPL,
+  practice law in the District of Columbia, hold out, pro hac vice, in-house
+  counsel, bar application pending, pro bono, temporary practice, telework,
+  community justice worker, Rule 46, admission, special legal consultant, law
+  students, D.C. Rules of Professional Conduct, Rule XI.
 ---
 
 # District of Columbia Legal Ethics Analyst (ethics-check-dc)
@@ -23,9 +22,11 @@ description: >
 
 **Opinion coverage.** Check D.C. Court of Appeals UPL Committee Opinion 20-08 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
+**Authority and scope.** For D.C. Court of Appeals, M-250-15, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
 This skill produces District of Columbia-specific legal-ethics analysis. Every answer must be grounded in **District of Columbia** authority: the rules of the District of Columbia Court of Appeals that are on file here (D.C. App. R. 46, 46-A, 46-B, 48 and 49 with its Commentary) and the opinions of the court's Committee on Unauthorized Practice of Law. **The current consolidated D.C. Rules of Professional Conduct are external.** A question that turns on a conduct rule (confidentiality, conflicts, fees, trust accounts, candor, advertising, reporting misconduct and the rest) cannot be answered from this skill's text: say so at the top of the answer, do not supply rule text from memory or from the ABA Model Rules, and send the user to the official source named in `references/rpc.md`. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate District of Columbia authority where District of Columbia is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status: Partial.** On file, from the District of Columbia Courts site (saved through a browser on 2026-12-10): D.C. App. R. 46, 46-A, 46-B, 48 and 49 with the Rule 49 Commentary, 17 native-text opinions, unverified OCR of seven more and one letter, and historical conduct and discipline amendments. The rule PDFs print no edition date; amendment orders were not compared. **Not on file:** the current compilations of the D.C. Rules of Professional Conduct and their comments, D.C. Bar Rule XI (Disciplinary Proceedings) and the rest of the Rules Governing the District of Columbia Bar, every D.C. Bar Legal Ethics Committee opinion, the D.C. Code, and case law.
+**Complete by category, with historical rules and Rule 49 advice only.** On file, from the District of Columbia Courts site (saved through a browser on 2026-12-10): D.C. App. R. 46, 46-A, 46-B, 48 and 49 with the Rule 49 Commentary, 17 native-text opinions, unverified OCR of seven more and one letter, historical conduct orders, Rule XI for January 31, 2016 and the subsequent deletion of § 19(f). The rule PDFs print no edition date; full amendment histories remain unverified. **Not on file:** the current compilations of the D.C. Rules of Professional Conduct and their comments, D.C. Bar Rule XI (Disciplinary Proceedings) and the rest of the Rules Governing the District of Columbia Bar, every D.C. Bar Legal Ethics Committee opinion, the D.C. Code, and case law.
 
 ## Authority Hierarchy
 
@@ -46,6 +47,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [D.C. Court of Appeals, M-250-15](references/discipline-2016.md) | Historical Rule XI and its later deletion order, plus conduct materials on imputation, safekeeping and communications. | Read the March 1, 2016 deletion first and confirm all later amendments. Use [the 2015 order](references/conduct-2015.md) for the historical texts of Rules 1.10, 1.15 and 7.1. The current compilations remain external. |
 | `rpc.md` | Status note: the consolidated conduct rules are external; where they are published; the court's list of its orders about them; the one-page 2006 order. | First, whenever a conduct rule is implicated, to tell the user what is missing. |
 | `admission-discipline.md` | D.C. App. R. 46, 46-A, 46-B, 48 and 49 with the Rule 49 Commentary, full text. | Admission, special legal consultants, law students, unauthorized practice, pro hac vice, in-house counsel, temporary practice. |
 | `disciplinary-procedure.md` | Status note: the current Rule XI is external; where it is published; the court's list of its orders about the Rules Governing the Bar. | Any question about complaints, Disciplinary Counsel, the Board on Professional Responsibility, sanctions or reinstatement. |

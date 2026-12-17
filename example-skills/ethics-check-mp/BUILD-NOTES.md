@@ -31,6 +31,14 @@ The [Law Revision Commission](https://cnmilaw.gov/court-rules) restricts named a
 
 The 22 numbered headings matched the table of contents in order. All nine Rule 3 grounds were identified. The extracted introduction and rule text matched the continuous PDF text after excluding navigation, editorial notes and whitespace. Checked the Rule 3 and examination order page images. Tested retrieval for reciprocal discipline and the gaps for Rule 5(d) and client confidentiality. No independent legal review or comprehensive amendment check was performed.
 
+## Additional sources checked December 16, 2026
+
+[discipline-2019](references/discipline-2019.md) — The September 2019 discipline compilation with all 22 rules. Use this compilation alongside the 2015 order. It predates Rule 5(d). Obtain the signed 2026 order before advising about voluntary assistance.
+
+Only judicial writings or court rules from the linked publications are included. Third-party summaries and annotations are excluded. Check the original text, extraction and later amendments before relying on this copy.
+
+The repository’s `tools/build_public_ethics.py` records input digests and extracts the selected texts from local captures. See the new reference for dates, source links and limits.
+
 ## December 16, 2026 source check
 
 [Northern Mariana Islands Rule 5(d) adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary confirms a February 12, 2026 adoption order for confidentiality in voluntary lawyer assistance. Obtain the signed order and check exceptions and reporting duties before advising on disclosure. The announcement cannot establish the rule’s precise scope.
@@ -38,3 +46,7 @@ The 22 numbered headings matched the table of contents in order. All nine Rule 3
 ## Opinion reuse review
 
 [In re Feliciano, 1999 MP 3](https://cnmilaw.gov/docs/supreme/1999-MP-03.pdf) — Compare the former-client and imputed-conflict analysis with the version of Rules 1.9 and 1.10 applicable to the matter. This is judicial analysis. A local advisory series, the operative Rule 5(d) order and permission for incorporated model text still need verification.
+
+## Authority and scope review
+
+[Law Revision Commission, attorney discipline rules effective September 17, 2019](https://www.cnmilaw.gov/docs/courtrules/R07.pdf) — The later compilation includes 22 rules. Rule 5 still ends with subdivision (c), before the 2026 Lawyer Assistance Program change. Confirm the signed order, incorporated model text and any Bar advice independently. No cleared advisory series was found.

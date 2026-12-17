@@ -46,3 +46,7 @@ Method: direct download of the PDF with `curl` (generic client name); embedded t
 ## Opinion reuse review
 
 [KBA Legal Ethics Opinion 15-01, September 28, 2015](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=99) — The Kansas court’s succession handbook reproduces the KBA’s file-retention opinion. Compare confidentiality, original property and any continuing need for records under Rules 1.6 and 1.15 before choosing a destruction date. Obtain the KBA’s redistribution terms separately because inclusion in a handbook does not establish reuse rights.
+
+## Authority and scope review
+
+[Kansas Attorney General Opinion 79-25, March 8, 1979](https://ksag.washburnlaw.edu/opinions/1979/1979-025.pdf) — For a lawyer holding both county and city offices, separate statutory compatibility of the offices from matter-specific conflicts. This public-lawyer advisory predates the current KRPC. Verify present rules and later authority. A public copy alone does not establish redistribution rights.

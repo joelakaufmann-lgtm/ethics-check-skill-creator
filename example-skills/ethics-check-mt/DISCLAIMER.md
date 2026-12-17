@@ -9,3 +9,5 @@ The skill is intended to support a lawyer's independent professional judgment. I
 Do not enter personal, client, privileged, confidential, or matter-identifying information into prompts unless the deployment environment satisfies all applicable confidentiality, privilege, data-protection, and professional-responsibility obligations.
 
 The author and contributors disclaim all warranties, express or implied, and accept no liability for decisions made in reliance on the skill or outputs generated with it. See `LICENSE.md`.
+
+Three historical Attorney General opinions on county attorney conflicts and fees were added December 16, 2026. Do not use them to establish present law or describe them as State Bar advice.

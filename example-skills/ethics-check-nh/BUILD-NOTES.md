@@ -1,14 +1,14 @@
 # ethics-check-nh — Build Notes
 
-Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_nh.py`, `tools/jurisdictions/nh.py`). **Status: Partial.** On file: the text of the Rules of Professional Conduct with the court's own comments, and Supreme Court Rules 50 and 50-A. Not on file: bar-authored and ABA comments, the discipline rules, the admission rules, and all ethics opinions.
+Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_nh.py`, `tools/jurisdictions/nh.py`). **Status: Partial.** On file: the text of the Rules of Professional Conduct with the court's own comments, and Supreme Court Rules 50 and 50-A. Not on file: bar-authored and ABA comments, and all ethics opinions. Eight discipline and admission provisions are available as unconfirmed Descrybe copies.
 
 ## Sources
 
 | Reference file | Source | Contents |
 |---|---|---|
 | `references/rpc.md` | New Hampshire Judicial Branch, "New Hampshire Rules of Professional Conduct", https://www.courts.nh.gov/new-hampshire-rules-professional-conduct | Statement of Purpose and 62 rules (Rule 1.0 to Rule 8.5), rule text and court comments; 102,460 characters copied. No edition date is printed on the page |
-| `references/admission-discipline.md` | "Rules of The Supreme Court of the State of New Hampshire", https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire | Rule 50, Rule 50-A and the repealed appendix heading; 19,778 characters copied. No edition date is printed. Also a list of rules that are not on file |
-| `references/disciplinary-procedure.md` | status note | Rules 37 and 37A are not on file |
+| `references/admission-discipline.md` | "Rules of The Supreme Court of the State of New Hampshire", https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire | Rule 50, Rule 50-A and the repealed appendix heading; 19,778 characters copied. No edition date is printed. Also a list of related rules |
+| `references/disciplinary-procedure.md` | source guide | Unconfirmed Rules 37 and 37A in the supplement |
 | `references/opinions-index.md`, `opinions-full.md` | pointer files | no opinions |
 
 ## Method (browser, 2026-12-10)
@@ -33,7 +33,7 @@ The browser tool returns at most about 1,000 characters per call, so the text wa
 
 ## Known gaps and cautions
 
-1. **Not on file:** Supreme Court Rule 37 (Attorney Discipline System) and Rule 37A (Rules and Procedures of Attorney Discipline System), about 96,000 and 75,000 characters on the court's page; Rule 42 and Rules 42A to 42E (admission), about 88,000 characters. They were not copied because of the 1,000-character limit on each read. All are at https://www.courts.nh.gov/rules-supreme-court-state-new-hampshire . A saved copy of that page would let them be added.
+1. **Unconfirmed.** Verify Rules 37, 37A, 42 and 42A through 42E with the court. See the supplement below.
 2. **No comments other than the court's own.** The Ethics Committee Comments explain where New Hampshire departs from the Model Rules; read them on the court's page.
 3. **No ethics opinions**, not even an index. They are at https://www.nhbar.org/ethics-opinions2/ .
 4. **No edition date.** Neither court page prints one. Amendment orders were not checked.
@@ -49,6 +49,12 @@ The browser tool returns at most about 1,000 characters per call, so the text wa
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against Supreme Court rule orders or the printed rules; no opinion review.
 
+## Court rule supplement · December 16, 2026
+
+The [eight rule extracts](references/court-rules.md) add Supreme Court Rules 37, 37A and 42 through 42E. The court site refused a Chrome request (HTTP 403). The [discipline office](https://www.nhattyreg.org/) links to the same discipline locators. These are unconfirmed Descrybe copies of court rules, treated as judicial enactments with no permission inferred for private commentary. Verify every applicable version, amendment and deadline separately.
+
+Run `python3 -I tools/build_east33.py nh CAPTURES STAGE` on document-order JSONs named nh37.json through nh42E.json using the same fields as the New Jersey supplement. The builder checks citation, rule headings, locator, passage count and rejoined lengths within one character. This technical comparison does not establish currency or completeness.
+
 ## December 16, 2026 source check
 
 [NHBA advisory opinion 2012-13/04 on cloud computing](https://www.nhbar.org/ethics/opinion-2012-13-04/) — This advisory opinion addresses safeguarding client information when a lawyer uses cloud services. Check the provider’s access, retention and deletion terms against current Rules 1.6 and 5.3. Consult the Bar’s text directly and check later guidance before relying on this older opinion.
@@ -56,3 +62,7 @@ The browser tool returns at most about 1,000 characters per call, so the text wa
 ## Opinion reuse review
 
 [NHBA Ethics Committee notice on opinions and articles](https://www.nhbar.org/a-note-about-ethics-materials/) — Distinguish the Bar’s responses to specific inquiries from practical ethics articles and from the court’s disciplinary committee. Before using an older opinion, verify the rule version and later amendments. No general right to redistribute committee material was confirmed, and key court rules are also missing.
+
+## Authority and scope review
+
+[New Hampshire Bar Opinion 2005-06/04](https://www.nhbar.org/ethics/opinion-2005-06-04/) — For a town manager also serving as counsel, check whether the lawyer would review their own conduct or contract. Compare Rules 1.7 and 2.1 with office incompatibility law. The Bar text remains external. Check the eight unconfirmed discipline and admission texts against court publications.

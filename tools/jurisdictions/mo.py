@@ -13,16 +13,16 @@ DATA = dict(
     hierarchy="""1. **Supreme Court of Missouri** decisions interpreting the rules. None are bundled; verify before citing.
 2. **Rule 4, Rules of Professional Conduct**, with comments: Preamble and Rules 4-1.0 through 4-9.1. On file **from the Descrybe research connector, unconfirmed; confirm against the official text**: `references/rpc.md`.
 3. **Discipline and admission rules (Rules 5, 6, 8 and the Court's other rules).** Not on file; see `references/disciplinary-procedure.md` and `references/admission-discipline.md`.
-4. **Missouri ethics opinions.** **None are bundled or listed**; see `references/opinions-index.md`.
+4. **Missouri ethics opinions.** **Thirteen formal links, no texts**; see `references/opinions-index.md`.
 5. **ABA Model Rules and comments** — interpretive only, and only where Missouri is silent or ambiguous. Never use a Model Rule to stand in for a Missouri rule.
 6. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
     files="""| `rpc.md` | Rule 4: Preamble and Rules 4-1.0 through 4-9.1 with comments (65 records), from the Descrybe research connector, unconfirmed. Its header states what was and was not checked. | Always when a rule is implicated. |
 | `admission-discipline.md` | Status note: nothing on file, and where the rules are published. | Admission and related questions. |
 | `disciplinary-procedure.md` | Status note: Rule 5 is not on file, and where it is published. | Complaints and discipline questions. |
-| `opinions-index.md` | Where opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | 13 Advisory Committee formal opinion locators and separate informal search. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No Missouri ethics opinion is bundled or listed. Open `opinions-index.md` for where they are published. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
-    committee_short='the body that issues Missouri ethics opinions (not confirmed in this build; see `opinions-index.md`)',
+    opinions_step="""For a formal opinion verify Rule 5.30(a), any revision or withdrawal and the rules in force for the matter. Keep informal guidance separate. No opinion text is bundled. Open `opinions-index.md` for where they are published. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    committee_short='the Missouri Advisory Committee (formal opinions only)',
     report_rule='Rule 4-8.3 (Reporting Professional Misconduct), as on file from the connector and unconfirmed',
     citations="""- **Rules of Professional Conduct:** the rules cite themselves as `Rule 4-1.7(a)`; keep that form.
 - **Ethics opinions:** cite only after reading the opinion at the source, in the form the source uses.""",

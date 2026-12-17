@@ -6,7 +6,7 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 12, 2026, 9 skills are complete, 42 are partial and 5 remain stubs. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
+As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists nine Complete and 47 Partial. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
 
 ### Finish what is started
 
@@ -23,13 +23,13 @@ As of December 12, 2026, 9 skills are complete, 42 are partial and 5 remain stub
 | Texas | State Bar Act (Gov't Code ch. 81) and State Bar Rules | The statutes site needs a browser; download by hand |
 | District of Columbia | Conduct rules, Rule XI and Bar ethics opinions | Court admission, practice and 17 unauthorized-practice opinions are on file. See [build notes](example-skills/ethics-check-dc/BUILD-NOTES.md) for scans and Bar reuse restrictions. |
 
-### Build order for the stubs
+### Next checks for the five new partial skills
 
-Follow the [seven-jurisdiction plan and download checklist](docs/us-completion-plan.md) from December 12, 2026.
+Use the [court publications and download checklist](docs/us-completion-plan.md) to extend each skill independently.
 
-1. Start with the U.S. Virgin Islands’ Rule 211. Trace Vermont and Maryland amendments against the court publications identified in the plan.
-2. Review combined files or browser saves from South Carolina and Oklahoma against the court directories.
-3. Review and release each usable skill independently. Track remaining rules, opinions and permissions in the [collection list](example-skills/DOWNLOADS-NEEDED.md).
+1. **Oklahoma and Maryland.** Obtain the complete Oklahoma conduct and disciplinary rules. Reconcile Maryland’s Title 19 orders and errata, particularly the response timing in Rule 19-728.
+2. **U.S. Virgin Islands and Vermont.** Trace amendments to each historical edition. Confirm the disciplinary body under Virgin Islands Rule 207. Check Vermont’s 2026 screening and confidentiality changes and separate the January 2027 admission rules.
+3. **South Carolina.** Check the unofficial Part IV copy against the court’s order history, recover omitted appendices and reconcile the three opinion locators with the full Bar index.
 
 ### Lessons from the first builds
 

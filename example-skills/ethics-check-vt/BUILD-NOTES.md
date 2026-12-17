@@ -1,0 +1,51 @@
+# Vermont build notes
+
+**Partial · December 16, 2026.** Use these texts to identify relevant provisions and trace changes. The Judiciary’s older files omit later amendments. Selected order summaries appear before the historical text. This collection does not provide a consolidated current code.
+
+## Scope
+
+- [V.R.Pr.C.](references/rpc.md) covers the 63 rule identifiers in the 157-page PDF, including repeal entries at 1.15C and 2.2. It reflects changes effective May 9, 2016, with no verified final currency date. Later orders for 2017, 2018, 2019 and 2022 are linked separately. Check 1.6(c) and (d), 1.15A(b) and 8.4(g) in particular before relying on the older language.
+- [Discipline](references/disciplinary-procedure.md) covers A.O. 9 Rules 1–28 through April 1, 2021. Read the 2025 and 2026 changes to screening, independent review, public access, filing, service and notices first.
+- [Admission](references/admission-discipline.md) covers Rules 1–29 from the Board’s July 1, 2026 unofficial edition. The October 27, 2026 order removing exam attempt restrictions takes effect January 1, 2027. Check for further orders and individual transition issues.
+- [Conflict opinion index](references/opinions-index.md) contains 145 linked identifiers from one Vermont Bar Association topic page. There were 246 link occurrences and 172 distinct destinations. We retained multiple links for 27 labels. We have not checked the individual PDFs, issue dates, holdings, revisions or current status. No opinion texts, disciplinary decisions or reported cases are bundled.
+
+## Collection and reuse
+
+Downloaded public Judiciary PDFs and Bar HTML individually on December 16, 2026. Checked the [Judiciary access file](https://www.vtcourts.gov/robots.txt), [website policies](https://www.vtcourts.gov/about-vermont-judiciary/terms-use) and [Bar access file](https://www.vtbar.org/robots.txt). The Judiciary warns updates may lag and reserves rights in its site. Following the project’s treatment of court-adopted rules, the extracts cover the numbered public rules. They omit site content, separate editorial annotations, comments, reporter and board notes, and the preamble. Inline rule history markers remain. The amendment guides are project summaries. Bar text reuse was not established, so the index contains identifiers and links only. The Bar crawl delay was observed. No commercial database extracts were used.
+
+Consult the [court portal](https://www.vtcourts.gov/attorneys/rules), [promulgation list](https://www.vtcourts.gov/attorneys/rules/promulgated) and [archived memos](https://www.vtcourts.gov/about-vermont-judiciary/memos-vermont-bar). Reconcile intervening orders and any errata, check current official text, read applicable comments separately, and check licensing, CLE, local admission rules and governing decisions. No exhaustive amendment review or independent legal review was performed.
+
+## Private inputs for reproduction
+
+Use the following filenames in a private source directory. We checked each PDF’s SHA-256. Changes require renewed edition and extraction review.
+
+| File and source | SHA-256 |
+|---|---|
+| [misconduct2017.pdf](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATEDVRPrP8.4%28g%29.pdf) | b6f73a43f573348567bcb370fbc6c2af1a055483d01aa20c667cea00da422fda |
+| [competence2019.pdf](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATEDV.R.Pr_.C.%201_0_0.pdf) | 2c77cc131a1fd7497daa7adc6c2323e6dba5e4316991f5eb5a0fdf8c18937f54 |
+| [rpc.pdf](https://www.vtcourts.gov/sites/default/files/documents/VermontRulesofProfessionalConduct.pdf) | 3ca3a975514d7e5f312ad18f98bd5749c72b43858c833810b9ae15e71d061c0f |
+| [ao9.pdf](https://www.vtcourts.gov/sites/default/files/documents/A.O.%209%20-%204.1.21.pdf) | 197e46773fa4ebf821e30fc24b5fe9835a5c71619af8e575cff78e1f57d4ce42 |
+| [admit.pdf](https://www.vtcourts.gov/sites/default/files/documents/900-00014%20-%20Rules%20of%20Admission%202026.07.01.pdf) | 9461cdd02c8e384e979cf4d9783642aaf7ccba09b4db7a7a81ab2c69831113e2 |
+| [discipline2026.pdf](https://www.vtcourts.gov/PROMULGATED-AO9Rules13D15A16B17C18and27A--STAMPED) | 37f624330e261164c1c84463b08aa3933abe41a3baac78f7ecfe466a4cf461ea |
+| [admit2027.pdf](https://www.vtcourts.gov/PROMULGATEDRulesofAdmission9band13STAMPED) | 5298636c8153ee28649047413cf9eb7dc767aa00037ad872238111e57f53378a |
+| [conflict2018.pdf](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATED%20V.R.Pr_.C.%201.7%20and%201.8.pdf) | c26a9d01b33a61984d45de76165e4c61c7a024d9243d54f51450a9bab3629e40 |
+| [conduct2022.pdf](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATEDVRPrC1.2%201.6%201.15A%203.1%204.4%205.3%205.5%208.3%20and%208.4--STAMPED.pdf) | 444f33ddc7b84bc70e337d687928eb13bdcb46290c4bd0086e1540e0686a391a |
+| [discipline2025a.pdf](https://www.vtcourts.gov/PROMULGATED--AO9Rule12D--STAMPED) | e42c71663c940d000c63018954cae5254544b5de403056fa1b632671ecca37cb |
+| [discipline2025b.pdf](https://www.vtcourts.gov/PROMULGATED--AO9Rules256CDand12--STAMPED) | ef9eb46ea24364a66b17e24f9e0be3275af8d7dbfc026cedd5a4439ee557d924 |
+| [admit2026.pdf](https://www.vtcourts.gov/PROMULGATEDRulesofAdmission2I913band14STAMPED) | 65445908694d0c0127e251afa4b7d1b7bd19101d05b618d53fdff7ed89d2b895 |
+
+Save the [Bar conflicts page](https://www.vtbar.org/advisory_ethics/conflict-of-interest/) as `bar-conflicts.html`. Original page SHA-256 was `0ca2577175ac88d47d5c936201e7f938c43f6ca113895769449d5d27bb8330da`. The builder checks a digest of the ordered label and href pairs to tolerate dynamic page markup. Review all labels, revised links and any status flags before accepting a new version.
+
+From the repository root, use a fresh staging directory. Poppler 26.04.0 produced the published text. Use the standard example licence, Vermont disclaimer and these build notes when assembling the skill.
+
+```sh
+python3 -I tools/build_vt.py INPUT_DIR STAGING/ethics-check-vt/references
+python3 -I -B tools/build_skillmd.py STAGING vt
+```
+
+## Checks
+
+The builder checks source digests, PDF page totals, conduct and admission heading order against both tables of contents, and the 28-rule A.O. 9 sequence. We checked that every extracted rule occurred in the corresponding PDF text after normalizing whitespace and removing page furniture, including the full historical Rules 1.6, 1.7 and 1.15–1.15B. Inspected selected order page images for additions and deletions. These checks do not certify completeness or prove all printed characters survived extraction.
+
+- For a lateral conflict check, consult the 2022 order at page 3. The historical Rule 1.6 lacks the later (c)(5) privilege and prejudice restrictions and (d) safeguards.
+- For a request for a holding in opinion 98-13, point to both listings. Withhold a conclusion until the originals and later authority have been verified.

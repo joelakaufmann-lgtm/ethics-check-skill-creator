@@ -4,7 +4,7 @@
 
 ## United States
 
-Choose a jurisdiction to see its files. “Texts” means at least some opinion material is present, possibly for a specialist committee only. Check revisions and gaps. “Index only” includes number lists. Stubs have no installable skill.
+Choose a jurisdiction to see its files. “Texts” means at least some opinion material is present, possibly for a specialist committee only. Check revisions and gaps. “Index only” includes number lists and links to the original publications.
 
 | Jurisdiction | Code | Coverage | Opinions | Research check |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Kentucky](../jurisdictions/ky.md) | `ky` | Partial | No texts | Verify the connector copy and obtain the missing safekeeping provision separately. |
 | [Louisiana](../jurisdictions/la.md) | `la` | Partial | Texts | Match two labels for one opinion and locate Rule XIX separately. |
 | [Maine](../jurisdictions/me.md) | `me` | Complete | Texts | Reconcile the directory rating with the build’s warning about incomplete opinions. |
-| [Maryland](../jurisdictions/md.md) | `md` | Stub | — | Reconstruct Title 19 from the 2016 attachments, amendments and errata. |
+| [Maryland](../jurisdictions/md.md) | `md` | Partial | No texts | Trace advance fees to the July 2025 change and check competing versions of Rule 19-728. |
 | [Massachusetts](../jurisdictions/ma.md) | `ma` | Partial | No texts | Check the compilation against the court’s editions and obtain the IOLTA guidelines. |
 | [Michigan](../jurisdictions/mi.md) | `mi` | Partial | Texts | Check the MRPC list against separate State Bar opinion records. |
 | [Minnesota](../jurisdictions/mn.md) | `mn` | Complete | Texts | Distinguish the 11 opinion texts from the 15 repeal entries. |
@@ -47,18 +47,18 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [North Dakota](../jurisdictions/nd.md) | `nd` | Partial | No texts | Search for both prospective and potential clients when locating Rule 1.18. |
 | [Northern Mariana Islands](../jurisdictions/mp.md) | `mp` | Partial | No texts | Check the Rule 5(d) order, incorporated text and conflicting exam citations. |
 | [Ohio](../jurisdictions/oh.md) | `oh` | Complete | Texts | Separate the status list cutoff from the date of an advisory opinion. |
-| [Oklahoma](../jurisdictions/ok.md) | `ok` | Stub | — | Locate the conduct and discipline appendices missing from the short Title 5 file. |
+| [Oklahoma](../jurisdictions/ok.md) | `ok` | Partial | Index only | Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers. |
 | [Oregon](../jurisdictions/or.md) | `or` | Partial | No texts | Recover the comparison tables for older disciplinary rule numbers. |
 | [Pennsylvania](../jurisdictions/pa.md) | `pa` | Partial | No texts | Resolve the duplicate Rule 403 headings in Chapter 83. |
 | [Puerto Rico](../jurisdictions/pr.md) | `pr` | Partial | No texts | Compare the Spanish 2026 conduct materials with the former code and later orders. |
 | [Rhode Island](../jurisdictions/ri.md) | `ri` | Partial | Texts | Trace older numbering in the general opinions and find numbered opinions separately. |
-| [South Carolina](../jurisdictions/sc.md) | `sc` | Stub | — | Locate the nested Rule 407 provisions and the separate recordkeeping rules. |
+| [South Carolina](../jurisdictions/sc.md) | `sc` | Partial | Index only | Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping. |
 | [South Dakota](../jurisdictions/sd.md) | `sd` | Partial | No texts | Check the codified appendix against later orders and account for omitted comments. |
 | [Tennessee](../jurisdictions/tn.md) | `tn` | Partial | Texts | Resolve conflicting status flags before counting distinct Board opinions. |
 | [Texas](../jurisdictions/tx.md) | `tx` | Complete | Texts | Search the committee series by number to catch entries without topic tags. |
-| [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Stub | — | Reconcile Rule 211 with the earlier search record and the recovered Rules 201–207. |
+| [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Partial | No texts | Match Rule 211 and Rules 201–207 to the conduct date and current disciplinary body. |
 | [Utah](../jurisdictions/ut.md) | `ut` | Partial | No texts | Compare chapter numbering and index labels for rules with missing dates. |
-| [Vermont](../jurisdictions/vt.md) | `vt` | Stub | — | Check the separate effective dates for discipline and admission changes. |
+| [Vermont](../jurisdictions/vt.md) | `vt` | Partial | Index only | Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition. |
 | [Virginia](../jurisdictions/va.md) | `va` | Partial | No texts | Find Rule 6.5 directly in the text and check Paragraph 13 for discipline. |
 | [Washington](../jurisdictions/wa.md) | `wa` | Complete | Texts | Inspect the 1,492 advisory opinion sections for missing text and status flags. |
 | [West Virginia](../jurisdictions/wv.md) | `wv` | Partial | Index only | Check the 2012 vacatur order before relying on an older scanned opinion. |

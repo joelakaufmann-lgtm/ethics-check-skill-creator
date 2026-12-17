@@ -33,7 +33,9 @@ For permitted public HTML sequences use `bash tools/fetch.sh DIRECTORY 'https://
 
 Keep a durable, private copy of the original downloads outside Git. Use one directory per jurisdiction and date. Keep source filenames, requested and final URLs, dates, SHA-256 checksums, any access or reuse restrictions, and the exact builder command. Do not treat temporary storage as an archive. Verify checksums before rebuilding and inspect failed responses even when their extensions look right.
 
-For the December layout, run `python3 -I tools/replay.py /path/to/December` in a repository checkout. Append codes such as `ma ms dc` for a subset. This runs local builders on temporary copies and compares generated references byte for byte. It skips hand-written pointers, imported examples, stubs and skill packaging. It checks reproducibility only. A match does not establish legal accuracy, completeness, currency or reuse rights.
+For the December layout, run `python3 -I tools/replay.py /path/to/December` in a repository checkout. Append codes such as `ma ms dc` for a subset. This runs local builders on temporary copies and compares generated references byte for byte. It skips hand-written pointers, imported examples and skill packaging. A match does not establish legal accuracy, completeness, currency or reuse rights.
+
+Older collections may contain only search pages for a later build. Full replay reports and skips HI, MP, OK, SC, VI or VT when none of that build’s identifying source files are present. If any are present, the builder runs and reports incomplete or changed inputs. An explicit request for a missing source set fails. Maryland always runs from the notes in its builder.
 
 | Input relative to December | Builder use |
 |---|---|
@@ -47,7 +49,21 @@ For the December layout, run `python3 -I tools/replay.py /path/to/December` in a
 | `fl/src/` and `probe/` | Florida takes the probe directory as its third argument |
 | `pkg/` | Earlier .skill archives. Check contents against the chosen revision before using them. |
 
-The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes. A recovered file for a stub does not establish that a skill was built.
+The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
+
+### December 16 inputs for the five partial U.S. builds
+
+Use a separate private archive directory for each collection. Leave previous downloads intact. These snapshots have different coverage limits. Review the linked build notes and source dates before using a new edition.
+
+| Jurisdiction | Inputs relative to the archive root |
+|---|---|
+| [Maryland](../example-skills/ethics-check-md/BUILD-NOTES.md) | No input files. The builder renders selected Title 19 research notes and citations. Regeneration does not recheck the court orders. |
+| [Oklahoma](../example-skills/ethics-check-ok/BUILD-NOTES.md) | In `ok/src/`, keep the archived court index `t5.html`, Foundation copy `trust.pdf`, Board compilation `rules.pdf` and OBA files `post-sitemap1.xml` through `post-sitemap10.xml`. The two PDFs cover Rule 1.15 and historical admission rules. Check the later Rule Five order separately. |
+| [South Carolina](../example-skills/ethics-check-sc/BUILD-NOTES.md) | Copy the contents of `sc-practice-of-law/` to `sc/src/` so that `sc/src/manifest.json` sits alongside the Part IV rule files. Preserve nested directories including Rule 407. The builder excludes the appendices. |
+| [U.S. Virgin Islands](../example-skills/ethics-check-vi/BUILD-NOTES.md) | Put `211.pdf`, `VI Bar Rules.docx` and `VI SCt Rules - Atty Discipline.docx` directly in `vi/src/`. Keep the historical court files separate from the obsolete compilation. Check subsequent orders. |
+| [Vermont](../example-skills/ethics-check-vt/BUILD-NOTES.md) | Use `vt/src/` with the twelve PDFs named in the build notes and `bar-conflicts.html`. Retain the historical texts, amendment orders and future changes separately. The Bar file supplies conflict opinion locators. |
+
+Run `python3 -I tools/replay.py /path/to/archive md ok sc vi vt` to require all five. To regenerate the analyst instructions separately, use `python3 -I -B tools/build_skillmd.py outputs/staging md ok sc vi vt`. When calling the reference builders directly, supply the source folder and a fresh output path ending in `references`. Maryland takes only that output path. For example, use `python3 -I tools/build_md.py outputs/staging/ethics-check-md/references` and `python3 -I tools/build_sc.py /path/to/sc-practice-of-law outputs/staging/ethics-check-sc/references`. Let the builders create those output directories.
 
 ### December 12 inputs for Hawaiʻi and the Northern Mariana Islands
 

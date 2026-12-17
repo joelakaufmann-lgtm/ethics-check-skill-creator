@@ -1,26 +1,22 @@
-# Ethics jurisdictions still needed
+# Ethics jurisdiction coverage and remaining work
 
 December 16, 2026 · [U.S. inventory](../example-skills/README.md) · [International inventory](../example-skills/INTERNATIONAL.md) · [Wiki](../wiki/index.md)
 
-## Five U.S. jurisdictions still need a first skill
+**All 56 U.S. jurisdictions have installable skills.** The directory rates 47 Partial and nine Complete. There are no remaining U.S. stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
 
-Four states and one territory have research notes only. **Start with the U.S. Virgin Islands.** The [completion plan](us-completion-plan.md) already identifies court publications for the main comparison.
+[Download a skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Review the source checklist](us-completion-plan.md) · [Check collection priorities](../example-skills/DOWNLOADS-NEEDED.md) · [Check publisher terms](../example-skills/TERMS-AUDIT.md)
 
-| Jurisdiction | Next step before packaging |
-| --- | --- |
-| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | Compare the 35-page Rule 211 and recovered Rules 201–207 with promulgation orders since adoption. Exclude the obsolete 2008 compilation. |
-| [Vermont](../wiki/jurisdictions/vt.md) | Reconcile the older conduct rules and Administrative Order 9 with subsequent orders, including the July 2026 discipline changes. Keep the January 2027 admission changes separate from the July 2026 edition. |
-| [Maryland](../wiki/jurisdictions/md.md) | Trace Title 19 from the 2016 adopting order through amendments and errata by effective date. Start with Chapters 300, 400 and 700. Test the July 2025 change to Rule 19-301.15. |
-| [South Carolina](../wiki/jurisdictions/sc.md) | Verify the unofficial Part IV compilation against court publications and later orders, especially Rules 407, 413, 402 and 417. Check reuse terms and locate Bar ethics opinions separately. |
-| [Oklahoma](../wiki/jurisdictions/ok.md) | The short Title 5 statute compilation omits the court rules. Seek permitted copies of Chapter 1, Appendices 3-A and 1-A. Check the separate admission rules for May 2025 amendments. |
+## 47 U.S. skills rated Partial
 
-## What the library covers
+### Five newly installable skills
 
-Of 56 U.S. entries, **51 have installable skills**. The directory rates 42 Partial and nine Complete. Another **40 international research guides** bring the total to **91 installable jurisdiction entries**, excluding the skill creator. The labels describe project materials. They do not certify current law, accuracy or permission to reproduce sources.
-
-The tables give a starting task for each existing U.S. skill. Follow the jurisdiction links for build notes and sources. Check [collection priorities](../example-skills/DOWNLOADS-NEEDED.md) and [publisher terms](../example-skills/TERMS-AUDIT.md) before adding text. Use links where reuse is restricted.
-
-## 42 U.S. skills rated Partial
+| Jurisdiction | Available now | Next check |
+| --- | --- | --- |
+| [Maryland](../wiki/jurisdictions/md.md) | Selected Title 19 provisions and dated orders. | Reconcile Rule 19-728 under the 227th and 228th orders and erratum before calculating a response deadline. Resolve the Rule 19-414 index omission. |
+| [Oklahoma](../wiki/jurisdictions/ok.md) | Rule 1.15 working copy, admission compilation and links to court rules and Bar opinions. | Check 1.6, 1.7 and 1.15 against the court’s text. Obtain the disciplinary rules and compare the May 2025 admission edition with the later Rule Five order. |
+| [South Carolina](../wiki/jurisdictions/sc.md) | 151 entries from an unofficial Part IV capture and three advisory opinion locators. | Reconcile Part IV with court orders and omitted appendices. Check the November 2026 change to Rule 1.15 Comment 4 when evaluating a charging lien. |
+| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | 65 Rule 211 headings, 11 entries for Rules 201–206 including 202.1–202.5, and 29 Rule 207 sections. | Compare promulgation orders, resolve the Board and committee naming discrepancy under Rule 207 and locate any local advisory opinions. |
+| [Vermont](../wiki/jurisdictions/vt.md) | Historical conduct and discipline texts, July 2026 admission rules, selected amendments and 145 conflicts opinion identifiers. | Reconcile intervening orders. Check the 2022 confidentiality and pooled-account changes, 2026 discipline changes and January 2027 admission transition. Verify duplicate opinion links. |
 
 ### Verify or locate the governing conduct rules · 8
 
@@ -88,7 +84,7 @@ These skills lack bundled opinion texts. Confirm whether an opinion series exist
 
 ## Nine U.S. skills rated Complete still need checks
 
-**Maine has conflicting ratings.** The directory counts it as Complete. Its [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) say Partial. Using the latter would change the split to eight Complete and 43 Partial, with the same 51 installable U.S. skills.
+**Maine has conflicting ratings.** The directory counts it as Complete. Its [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) say Partial. Using the latter would change the split to eight Complete and 48 Partial, with the same 56 installable U.S. skills.
 
 | Jurisdiction | Remaining check |
 | --- | --- |

@@ -1,0 +1,52 @@
+# wiki-version: topics/client-funds.md @ 20261217T053214Z
+---
+type: Checklist
+title: Where to look for client funds and trust accounting
+description: Follow client money and trust account references across conduct and accounting files.
+tags: [ethics, research, client-funds]
+generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+sources:
+  - id: example-skills-ethics-check-nv-skill
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-nv/SKILL.md
+    title: Nevada instructions
+    pinpoint: Authority Hierarchy, item 3
+    sha256: efa2fc56b010e2252931b25efe775446b83124d2a118569bdeebf898762d1402
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-nv-references-scr
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-nv/references/scr.md
+    title: Nevada Supreme Court Rules
+    pinpoint: History of 78.5 and rules 78, 79 and 217
+    sha256: b524eae38a3613c0dda1fef50201f69ea5a40f8355a106bd195be509273d08b4
+    last_checked: 2026-12-16
+practice_area: professional-responsibility
+document_kind: research-guide
+trigger: Follow client money and trust account references across conduct and accounting files.
+origin: seeded
+---
+
+# Where to look for client funds and trust accounting
+
+[Wiki index](../index.md) · [Rule editions](editions.md) · [Ethics opinions](opinions.md)
+
+Break the question into parts. Who owns the funds? Is the issue an advance fee, a disputed payment, interest on a trust account, an overdraft or recordkeeping? The conduct rule and the banking procedures can live in different publications. For work outside the U.S., [identify the regulator and professional role](choosing-a-forum.md) before selecting a guide.
+
+## Follow the cross-references
+
+| Jurisdiction | Starting point | Where the trail leads |
+|---|---|---|
+| [Nebraska](../jurisdictions/ne.md) | [§ 3-501.15](../../example-skills/ethics-check-ne/references/rpc.md) covers safekeeping in the saved conduct rules. | Open [Article 9](../../example-skills/ethics-check-ne/references/admission-discipline.md) for interest-bearing accounts (§ 3-903), overdraft notices (§ 3-904), certification (§ 3-905) and audits (§ 3-906). The [build notes](../../example-skills/ethics-check-ne/BUILD-NOTES.md) report no edition cutoff. |
+| [Colorado](../jurisdictions/co.md) | The [conduct file](../../example-skills/ethics-check-co/references/rpc.md) points from the old 1.15 heading to 1.15A through 1.15E. | For account use, records or approved institutions, look at C, D or E respectively. Compare A and B with Rule Change 2024(18) in Part 1. Check the [limits of the compilation](../../example-skills/ethics-check-co/BUILD-NOTES.md). |
+| [Hawaiʻi](../jurisdictions/hi.md) | [HRPC 1.15(a)](../../example-skills/ethics-check-hi/references/rpc.md) points to [Supreme Court Rule 11](../../example-skills/ethics-check-hi/references/admission-discipline.md) and a separate accounting publication. | The [build record](../../example-skills/ethics-check-hi/BUILD-NOTES.md) lists the Rules Governing Trust Accounting as outstanding. Retrieve Rule 4 of that publication before addressing bookkeeping. |
+
+## A citation to check in Nevada
+
+The [Nevada](../jurisdictions/nv.md) [skill’s authority list](../../example-skills/ethics-check-nv/SKILL.md) points to SCR 78.5 for interest on lawyers’ trust accounts (IOLTA) and SCR 79 for trust account audits. The [bundled Supreme Court rules](../../example-skills/ethics-check-nv/references/scr.md) go directly from Rule 78 on financial institutions and overdrafts to Rule 79 on member disclosures. Rule 217 covers interest-bearing accounts and itself refers to 78.5.
+
+**Leave the discrepancy open.** The history table marks 78.5 with an R on August 22, 2019. Its key defines R as repealed. Obtain the court orders and check the cross-reference. Compare [NRPC 1.15](../../example-skills/ethics-check-nv/references/nrpc.md) and the Supreme Court rules for the event date using the [publication links](../../example-skills/ethics-check-nv/BUILD-NOTES.md). Both local compilations stop in 2024.
+
+## When the main rule is missing
+
+- [Kentucky](../jurisdictions/ky.md) has [unconfirmed connector text](../../example-skills/ethics-check-ky/references/rpc.md). Other provisions mention trust accounts, but the search for SCR 3.130(1.15) failed. Check the official table of contents, numbering and text through the [source record](../../example-skills/ethics-check-ky/BUILD-NOTES.md).
+- The [Northern Mariana Islands](../jurisdictions/mp.md) [conduct file](../../example-skills/ethics-check-mp/references/rpc.md) contains a local reference to the ABA Model Rules. The [gaps list](../../example-skills/ethics-check-mp/BUILD-NOTES.md) identifies missing model text and trust materials. Establish the relevant edition, local modifications and separate accounting sources before proceeding.

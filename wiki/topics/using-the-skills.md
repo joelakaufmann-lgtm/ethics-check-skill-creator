@@ -3,7 +3,7 @@ type: Checklist
 title: Choose, use or refresh a skill
 description: Choose an analyst skill, international guide or creator workflow and test a gap.
 tags: [ethics, research, using-the-skills]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:32:13Z }
 sources:
   - id: skill
     kind: authorised-local
@@ -30,8 +30,8 @@ Use the [creator](../../SKILL.md) to build or audit a skill. Use a jurisdictionâ
 |---|---|---|
 | Search an existing U.S. snapshot | The jurisdiction page, then its skill and build notes | A **Complete** label covers categories. [Maine](../jurisdictions/me.md) still has a missing opinion. A **Partial** skill may answer only part of a search, as [D.C.](../jurisdictions/dc.md) illustrates. |
 | Find the regulator and publications | The [forum guide](choosing-a-forum.md) and the relevant professional role | International **Source guides** contain research instructions. Obtain the controlling originals. A successful access check can describe a directory. |
-| Fill a gap | The [review queue](../review/index.md), build notes and [collection checklist](../../references/source-materials-checklist.md) | A **Stub** supplies leads only. The [completion plan](../../docs/us-completion-plan.md) may be newer than the initial search record. |
-| Install a skill | The [library instructions](../../example-skills/README.md) and the chosen folder | Keep the complete folder, including references, build notes, licence and disclaimer. Leave stubs out. |
+| Fill a gap | The [review queue](../review/index.md), build notes and [collection checklist](../../references/source-materials-checklist.md) | The [coverage report](../../docs/jurisdictions-needed.md) lists the next check for each U.S. entry. |
+| Install a skill | The [library instructions](../../example-skills/README.md) and the chosen folder | Use **Download .skill** in the interactive directory. Keep all references, build notes, licence and disclaimer together. |
 | Refresh or package | The [creator workflow](../../SKILL.md), [builder documentation](../../tools/README.md) and [contribution guide](../../CONTRIBUTING.md) | Preserve prior editions. Review permissions, run the library checks and test a missing-source question before distributing. |
 
 ## Try a research question

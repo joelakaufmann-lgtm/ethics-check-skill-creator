@@ -1,0 +1,38 @@
+---
+name: ethics-check-vi
+description: >
+  Use for lawyer ethics in the United States Virgin Islands (USVI), including
+  Supreme Court Rule 211 confidentiality, conflicts, trust accounts, IOLTA,
+  reporting, admission and practice under Rules 201–206, and attorney discipline
+  under Rule 207. Historical court texts. Confirm later orders, territorial and
+  federal forum rules and operative dates. Excludes British Virgin Islands law
+  and advisory opinion texts.
+---
+
+# U.S. Virgin Islands Legal Ethics Analyst (ethics-check-vi)
+
+Start with the Supreme Court of the Virgin Islands, the applicable statutes, orders and controlling decisions. This partial collection contains **historical court texts** without a complete amendment history. Check the [rules library](https://www.vicourts.org/rules) and [promulgation orders](https://supreme.vicourts.org/offices_of_the_court/office_of_the_clerk/promulgation_and_administrative_orders) for the relevant dates. A file date cannot establish which version governs.
+
+## Establish coverage and authority
+
+1. Obtain anonymized roles, client relationships, admission category, place, date, forum, pending proceedings and where the conduct has its predominant effect. Distinguish the territory from the British Virgin Islands and from practice in the federal District Court. Check that court’s local rules and admission requirements independently.
+2. Open `references/admission-discipline.md`. Rule 203(a) identifies Rule 211 as effective February 1, 2014 and addresses prior conduct, pro hac vice lawyers and the extent of applicable ABA interpretive material. For earlier conduct retrieve the earlier standard. Verify the relevant commentary before using it. Never substitute a modern Model Rule for the territorial text.
+3. In `references/rpc.md`, apply both parts of Rule 211.8.5. Separate who may discipline from which conduct rules apply. Check the tribunal’s own rules before relying on its location. For other conduct evaluate location, predominant effect and the reasonable-belief qualification.
+
+## Research the question
+
+| Issue | Route through the snapshot |
+| --- | --- |
+| Disclosure and reporting | Identify the protected information and test consent, authorization and the specific exceptions and necessity limit in 211.1.6. Check 211.8.3(a)–(c) separately for knowledge, seriousness and protected information. Distinguish privilege and check any independent legal duty. |
+| Concurrent clients | Test adversity and significant risk of material limitation under 211.1.7(a). Apply all four conditions of (b), including the tribunal restriction, before relying on a writing. Verify informed consent and confirmation under 211.1.0, then specific restrictions, former clients, imputation and prospective clients under 211.1.8–10 and 211.1.18. |
+| Entrusted funds and records | Separate advances, earned fees, competing claims and undisputed amounts under 211.1.15(a)–(e). Identify notice, accounting, delivery and segregation issues. For records check 211.1.15-1 and for client files check -2 separately. Trace account choice, permitted uses, approved institutions and IOLTA through -3 to -6. Verify current institution lists, forms and any longer preservation duties before action. |
+| Authority to practice | Check 211.5.5 with 201 (pro hac vice), 202 and 202.1–202.5 (special and limited routes), 203, 204 (regular admission), 205 and 206 (membership and status). Verify restrictions, sponsorship, current forms, fees and separate orders. A conduct rule alone cannot establish admission. |
+| Discipline | Start with `references/disciplinary-procedure.md`. Identify the actors under 207.1–4, jurisdiction under .5, grounds and sanctions under .7–8, procedure and service under .9 and .11, access under .13, and the transition in .28. For discipline elsewhere read .18 in full, obtain the underlying order and verify notice, scope and exceptions. Never calculate time from the snapshot alone. |
+
+**Conflicting institutional descriptions.** The [Supreme Court](https://supreme.vicourts.org/offices_of_the_court/office_of_disciplinary_counsel/attorney_discipline) and Rule 207.2 identify the Board on Professional Responsibility. A [general Judiciary page](https://www.vicourts.org/professional_regulation/office_of_disciplinary_counsel/attorney_discipline) describes a Bar committee. Do not merge the two descriptions. Verify the current rule, official recipient and filing method with the Office of Disciplinary Counsel.
+
+## Advise within the evidence
+
+Read `references/opinions-index.md` and `references/opinions-full.md` for research leads and omissions. No public series of lawyer advisory opinions was confirmed for this build. Distinguish adjudicated discipline from advice. Check later treatment before citing a decision.
+
+Provide the provisional answer, relevant facts and unknowns, exact local pinpoints and edition, competing readings, risks, protective steps and sources still needed. Label what comes only from the historical copy. Never invent quotations, permissions, deadlines or opinion holdings. Keep client identifiers out of the analysis and refer unresolved urgent issues to qualified territorial counsel.

@@ -3,14 +3,28 @@ type: Checklist
 title: Which rule edition is in the skill?
 description: Match an event to the rule compilation and later orders using a worked example.
 tags: [ethics, research, editions]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-17T05:32:13Z }
 sources:
   - id: example-skills-downloads-needed
     kind: authorised-local
     resource: ../example-skills/DOWNLOADS-NEEDED.md
     title: Outstanding U.S. sources
     pinpoint: Orders and newer compilations
-    sha256: bc62dbc14de2163259aedc86fa36325c57288e7c343b9e336541dc50f47e27fd
+    sha256: 148e8f21522e39dea831b7815b0853e0750f348ee11ce5bdc6aa0d5bf7dd3780
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-md-disciplinary-procedure
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-md/references/disciplinary-procedure.md
+    title: Maryland disciplinary procedure
+    pinpoint: Rule 19-728(c) order comparison
+    sha256: a0962e84c9fa76c6cc775fb0fdd0362c430015380d48e6027ee2b214dbaa0fb8
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-vt-admission-discipline
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-vt/references/admission-discipline.md
+    title: Vermont admission discipline
+    pinpoint: July 2026 edition and January 2027 change
+    sha256: 6140a4b87c28f05e0233f45c1237c9d2c9fd00feb94cede4d563079c6eccba49
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 document_kind: research-guide
@@ -33,6 +47,11 @@ Which files would you open to research an event on September 15, 2026?
 | [Colorado](../jurisdictions/co.md) | The [conduct reference](../../example-skills/ethics-check-co/references/rpc.md) lists Rule Change 2026(14) for Rule 6.5 with adoption on September 10 and an effective date of October 1. | September 15 falls between those dates. Start with Part 2’s 2023 text, trace the relevant orders in Part 1 and confirm the version then in force. The [build notes](../../example-skills/ethics-check-co/BUILD-NOTES.md) explain why coverage between the volume and the first listed order remains uncertain. |
 | [New York](../jurisdictions/ny.md) | The [conduct file](../../example-skills/ethics-check-ny/references/rpc.md) carries a June 1, 2026 label and a November 10, 2025 internal heading. The [order review](../../example-skills/ethics-check-ny/BUILD-NOTES.md) flags a Rule 1.16 amendment effective July 1, 2026. | September 15 falls after both file dates and the recorded amendment. Retrieve the signed order and check all intervening amendments. A separate [Part 1240 warning](../../example-skills/ethics-check-ny/references/disciplinary-procedure.md) identifies a missing 2021 change to § 1240.18(f). |
 | [Nevada](../jurisdictions/nv.md) | The [May 2026 build](../../example-skills/ethics-check-nv/BUILD-NOTES.md) contains [conduct rules](../../example-skills/ethics-check-nv/references/nrpc.md) through January 12, 2024 and [Supreme Court rules](../../example-skills/ethics-check-nv/references/scr.md) through August 5, 2024. | Both editions predate the event. The December source review located newer compilations. Check each publication and later orders separately, including the [trust account citations](client-funds.md). |
+
+## When two publications give different answers
+
+- [Maryland](../jurisdictions/md.md) has [two printed versions of Rule 19-728(c)](../../example-skills/ethics-check-md/references/disciplinary-procedure.md). Compare the announced change with the actual text and errata before advising on a response to a motion.
+- [Vermont](../jurisdictions/vt.md) separates the [July 2026 admission compilation](../../example-skills/ethics-check-vt/references/admission-discipline.md) from changes effective January 1, 2027. Determine which application and event the transition covers.
 
 ## When the missing evidence is an order
 

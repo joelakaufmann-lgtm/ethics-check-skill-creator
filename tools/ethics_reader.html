@@ -143,6 +143,7 @@ const notes=Object.entries(pages).filter(([,n])=>n.note).map(([id,n])=>{
  const body=textFromHTML(n.html).replace(/\s+/g,' ');
  return {...n,id,body,titleKey:normal(n.title),index:normal([n.title,n.code,n.category,n.summary,body].join(' '))};
 }).sort((a,b)=>a.title.localeCompare(b.title));
+if(!notes.some(n=>n.category==='Stub'))Array.from(scope.options).find(o=>o.value==='Stub')?.remove();
 let current='';
 function drawer(show){
  document.body.classList.toggle('browse',show);
@@ -198,7 +199,7 @@ function downloadControls(){
  if(!downloads[current]&&!home&&!directory&&current!=='review/index.md')return;
  const bar=document.createElement('div');bar.className='downloads';
  const report=document.createElement('a');report.className='report';
- report.href=sourceRoot+'docs/jurisdictions-needed.md';report.textContent='Jurisdictions still needed ↗';
+ report.href=sourceRoot+'docs/jurisdictions-needed.md';report.textContent='Coverage and remaining research ↗';
  if(home){
    const browse=document.createElement('a');browse.href='#/jurisdictions/index.md';
    browse.className='download';browse.textContent='Browse '+Object.keys(downloads).filter(p=>p.startsWith('jurisdictions/')).length+' skill downloads';

@@ -18,7 +18,7 @@ Separate representation, disclosure and evidence questions using local search te
 
 Check the issuer, identifier, source text and status before using an opinion.
 
-[District of Columbia](../jurisdictions/dc.md) · [Hawaiʻi](../jurisdictions/hi.md) · [Nebraska](../jurisdictions/ne.md) · [Ohio](../jurisdictions/oh.md)
+[District of Columbia](../jurisdictions/dc.md) · [Hawaiʻi](../jurisdictions/hi.md) · [Nebraska](../jurisdictions/ne.md) · [Ohio](../jurisdictions/oh.md) · [Oklahoma](../jurisdictions/ok.md) · [South Carolina](../jurisdictions/sc.md) · [Vermont](../jurisdictions/vt.md)
 
 ## [How to read disciplinary decisions](../topics/disciplinary-lessons.md)
 
@@ -30,7 +30,7 @@ Compare conflicts, undertakings, payments and transfers while tracing each outco
 
 Follow client money and trust account references across conduct and accounting files.
 
-[Colorado](../jurisdictions/co.md) · [Hawaiʻi](../jurisdictions/hi.md) · [Kentucky](../jurisdictions/ky.md) · [Nebraska](../jurisdictions/ne.md) · [Nevada](../jurisdictions/nv.md) · [Northern Mariana Islands](../jurisdictions/mp.md)
+[Colorado](../jurisdictions/co.md) · [Hawaiʻi](../jurisdictions/hi.md) · [Kentucky](../jurisdictions/ky.md) · [Maryland](../jurisdictions/md.md) · [Nebraska](../jurisdictions/ne.md) · [Nevada](../jurisdictions/nv.md) · [Northern Mariana Islands](../jurisdictions/mp.md) · [Oklahoma](../jurisdictions/ok.md) · [South Carolina](../jurisdictions/sc.md) · [U.S. Virgin Islands](../jurisdictions/vi.md) · [Vermont](../jurisdictions/vt.md)
 
 ## [Which international guide fits the work?](../topics/choosing-a-forum.md)
 
@@ -42,7 +42,7 @@ Identify the forum, regulator and professional role across overlapping systems.
 
 Match an event to the rule compilation and later orders using a worked example.
 
-[Colorado](../jurisdictions/co.md) · [Nevada](../jurisdictions/nv.md) · [New York](../jurisdictions/ny.md) · [Northern Mariana Islands](../jurisdictions/mp.md)
+[Colorado](../jurisdictions/co.md) · [Maryland](../jurisdictions/md.md) · [Nevada](../jurisdictions/nv.md) · [New York](../jurisdictions/ny.md) · [Northern Mariana Islands](../jurisdictions/mp.md) · [Vermont](../jurisdictions/vt.md)
 
 ## [Which skill code should I use?](../topics/skill-codes.md)
 

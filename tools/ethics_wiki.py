@@ -87,6 +87,7 @@ def render_indexes(notes):
     us = [n for n in places if n['coverage'] != 'Source guide']
     intl = [n for n in places if n['coverage'] == 'Source guide']
     counts = Counter(n['coverage'] for n in us)
+    stubs = [n for n in us if n['coverage'] == 'Stub']
     markets = len({n['code'].split('-')[0] for n in intl})
     roles = sum(int(n['roles']) for n in intl)
     lessons = sum(int(n['lessons']) for n in intl)
@@ -105,8 +106,11 @@ def render_indexes(notes):
             '[Open questions](review/index.md) · [Sources](sources/index.md) · [History](log.md)', '',
             '> **Coverage is a snapshot.** Verify the governing authority, forum and edition for the '
             'date of conduct. The labels below describe the library. '
-            '[Maine](jurisdictions/me.md) has conflicting coverage labels.', '',
-            '## Start with a question', '']
+            '[Maine](jurisdictions/me.md) has conflicting coverage labels.', '']
+    new_us = [n for n in us if n['code'] in {'md', 'ok', 'sc', 'vi', 'vt'} and n not in stubs]
+    if new_us:
+        home.extend(['**New U.S. skills** · ' + ' · '.join(entry(n, '') for n in new_us), ''])
+    home.extend(['## Start with a question', ''])
     guides = ['# Research topics', '', '[Home](../index.md) · [Jurisdictions](../jurisdictions/index.md)', '']
     for n in topics:
         home.append(f"- {entry(n, '')} — {n['description']}")
@@ -114,14 +118,13 @@ def render_indexes(notes):
                        links(p for p in places if '../' + p['path'] in n['body']), ''])
     home.extend(['', '## United States', '',
                  f"**{counts['Complete']} complete** by category · **{counts['Partial']} partial** · "
-                 f"**{counts['Stub']} stubs** with source leads only. "
-                 'Check edition limits even when every category has material.', ''])
+                 f"**{len(us)-len(stubs)} installable**. Check edition limits even when every category has material.", ''])
     directory = ['# Jurisdiction and skill directory', '',
                  '[Home](../index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
                  '## United States', '',
                  'Choose a jurisdiction to see its files. “Texts” means at least some opinion material '
                  'is present, possibly for a specialist committee only. Check revisions and gaps. '
-                 '“Index only” includes number lists. Stubs have no installable skill.', '',
+                 '“Index only” includes number lists and links to the original publications.', '',
                  '| Jurisdiction | Code | Coverage | Opinions | Research check |',
                  '|---|---|---|---|---|']
     for n in us:
@@ -145,13 +148,15 @@ def render_indexes(notes):
 
     review = ['# Open questions', '', '[Home](../index.md) · [All source records](../sources/index.md)', '',
               'Start here before quoting from a snapshot. Each entry links to the files needed to '
-              'resolve the question. The original library remains unchanged.', '', '## Conflicting or incomplete records', '']
+              'resolve the question.', '', '## Conflicting or incomplete records', '']
     for n in places:
         for line in n['body'].splitlines():
             if line.startswith(OPEN):
                 review.append(f"- **{entry(n)}** — {line[len(OPEN):]}")
-    review.extend(['', '## Where a source is missing', '',
-                   '**Stubs** — ' + links(n for n in us if n['coverage'] == 'Stub') + '. See the [completion plan](../../docs/us-completion-plan.md).', '',
+    review.extend(['', '## Where a source is missing', ''])
+    if stubs:
+        review.extend(['**Stubs** — ' + links(stubs), ''])
+    review.extend(['**U.S. coverage** — [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
                    '**Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), '
                    '[Missouri](../jurisdictions/mo.md), [New Jersey](../jurisdictions/nj.md) and '
                    '[Tennessee](../jurisdictions/tn.md) have conduct text awaiting confirmation. '

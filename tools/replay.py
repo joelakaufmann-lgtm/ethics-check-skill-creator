@@ -19,9 +19,22 @@ MANUAL = {
     'pa': set(), 'ut': set(), 'va': {'admission-discipline.md'},
 }
 BROWSER = {'ms', 'ma', 'dc', 'nh'}
+# Older recoveries can contain search pages for a later build without any
+# of its source documents. If any new marker is present, run the builder so
+# damaged or incomplete inputs remain visible.
+LATER_INPUTS = {
+    'hi': ('hrpcond_ada.pdf', 'rsch_ada.pdf', 'rdb_ada.pdf', 'db_fo.html'),
+    'mp': ('court_rule-r07-u72.pdf', 'Rules of Admission. 2025.08.04.pdf', 'nextgen-order.pdf'),
+    'ok': ('trust.pdf', 'rules.pdf', 'post-sitemap*.xml'),
+    'sc': ('manifest.json', 'rule-407-*'),
+    'vi': ('211.pdf', 'VI Bar Rules.docx', 'VI SCt Rules - Atty Discipline.docx'),
+    'vt': ('*.pdf', 'bar-conflicts.html'),
+}
 
 
 def inputs(code):
+    if code == 'md':
+        return [('md', None)]  # The reviewed notes live in the builder.
     if code == 'tx':
         return [('tx_rules', 'tx/src'), ('tx_opinions', 'tx/ops')]
     if code in {'hi', 'mi'}:
@@ -40,12 +53,16 @@ def copy_input(src, dst):
 def compare(code, archive, work):
     refs = LIBRARY / ('ethics-check-' + code) / 'references'
     out = work / 'references'
-    out.mkdir()
+    if code not in {'md', 'sc', 'vi'}:
+        out.mkdir()
     for script, folder in inputs(code):
-        local = work / folder
-        if not local.exists():
-            copy_input(archive / folder, local)
-        cmd = [sys.executable, '-I', '-B', TOOLS / f'build_{script}.py', local, out]
+        cmd = [sys.executable, '-I', '-B', TOOLS / f'build_{script}.py']
+        if folder is not None:
+            local = work / folder
+            if not local.exists():
+                copy_input(archive / folder, local)
+            cmd.append(local)
+        cmd.append(out)
         if code == 'fl':
             copy_input(archive / 'probe', work / 'probe')
             cmd.append(work / 'probe')
@@ -67,12 +84,18 @@ def main():
                    if (LIBRARY / f'ethics-check-{p.stem}' / 'SKILL.md').is_file())
     if not codes or set(args.codes) - set(codes):
         parser.error('Use the repository checkout and a supported two-letter builder code.')
-    total = failed = 0
+    total = failed = skipped = 0
     for code in args.codes or codes:
-        # The original December recovery predates these two builds.
-        if not args.codes and code in {'hi', 'mp'} and not (args.archive / code).exists():
-            print(code, 'skipped (no local archive for December 12 build)')
-            continue
+        if code in LATER_INPUTS:
+            source = args.archive / code / 'src'
+            if not any(path for pattern in LATER_INPUTS[code] for path in source.glob(pattern)):
+                if args.codes:
+                    print(f'{code}: missing inputs in {source}. See tools/README.md.', file=sys.stderr)
+                    failed += 1
+                else:
+                    print(code, 'skipped (no inputs for later build)')
+                    skipped += 1
+                continue
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 count, problems = compare(code, args.archive.resolve(), Path(tmp))
@@ -82,7 +105,7 @@ def main():
         except (OSError, ValueError, subprocess.SubprocessError) as exc:
             print(code, exc, file=sys.stderr)
             failed += 1
-    print(f'{total} identical files, {failed} jurisdictions with errors or differences')
+    print(f'{total} identical files, {skipped} skipped, {failed} jurisdictions with errors or differences')
     return int(bool(failed))
 
 

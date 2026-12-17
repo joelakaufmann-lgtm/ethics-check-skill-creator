@@ -6,7 +6,7 @@ Rules of professional conduct are amended, opinions are issued and withdrawn, an
 
 1. **Fix something stale.** A rule was amended, an opinion was withdrawn, a link died. Open an issue or a pull request that cites the primary source.
 2. **Complete a partial skill.** Each `example-skills/ethics-check-<xx>/BUILD-NOTES.md` lists what is missing.
-3. **Build a stub.** Pick a folder in `example-skills/` that has only a `STATUS.md`, run the base skill against official materials, and replace the stub.
+3. **Expand source coverage.** Check the [coverage report](docs/jurisdictions-needed.md) for missing texts, unverified amendments and opinion indexes.
 4. **Improve the base skill.** Templates, extraction guidance and state notes live in `SKILL.md` and `references/`.
 5. **Improve international guides.** Follow the [international workflow](references/international.md) and update the profile, access log and [library directory](example-skills/INTERNATIONAL.md). Check the [roadmap](ROADMAP.md) for further regimes.
 

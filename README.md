@@ -6,9 +6,9 @@ Build, review and package lawyer ethics skills grounded in the applicable legal 
 
 ## Start Here
 
-**[Browse the interactive ethics wiki](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/)** · [Download by jurisdiction](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Jurisdictions still needed](docs/jurisdictions-needed.md) · [Open questions](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/review/index.md)
+**[Browse the interactive ethics wiki](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/)** · [Download by jurisdiction](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Coverage and remaining research](docs/jurisdictions-needed.md) · [Open questions](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/review/index.md)
 
-Choose **Download .skill** in the directory or on a jurisdiction page. Each package includes its build notes, licence and disclaimer. Check the [reuse review](example-skills/TERMS-AUDIT.md), especially for Arizona and New York. Stubs have no download. The [creator .skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/ethics-check-skill-creator.skill) is available separately. [SHA-256 checksums](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/SHA256SUMS.txt) cover all downloads in the current deployment.
+Choose **Download .skill** in the directory or on a jurisdiction page. Each package includes its build notes, licence and disclaimer. Check the [reuse review](example-skills/TERMS-AUDIT.md), especially for Arizona and New York. The [creator .skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/ethics-check-skill-creator.skill) is available separately. [SHA-256 checksums](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/SHA256SUMS.txt) cover all downloads in the current deployment.
 
 Open the [lawyer ethics wiki](wiki/index.md) to [find a jurisdiction](wiki/jurisdictions/index.md), [compare research questions](wiki/topics/index.md) or [review gaps and conflicting records](wiki/review/index.md). Each entry links to the original project files. Open the repository root as an Obsidian vault to keep those links within the vault.
 
@@ -16,7 +16,7 @@ For a searchable offline reader, run `python3 tools/ethics_wiki.py refresh` from
 
 The [Pages workflow](.github/workflows/ethics-wiki.yml) builds the reader on pushes to `main`. It publishes `outputs/pages/index.html` and the validated packages and checksum list in `outputs/pages/skills/`. Source links open the matching revision on GitHub. Keep private downloads and working files outside the public checkout.
 
-Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 91 installable skills and 5 U.S. stubs.
+Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 96 installable jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) identifies the sources each one still needs.
 
 ### International source guides
 
@@ -43,8 +43,9 @@ The U.S. library covers 50 states, D.C. and five territories.
 | Status | Count | Jurisdictions |
 |---|---|---|
 | Complete | 9 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine, Hawaii |
-| Partial | 42 | See the table in `example-skills/README.md` |
-| Stub (starting points only) | 5 | Maryland, Oklahoma, South Carolina, Vermont, U.S. Virgin Islands |
+| Partial | 47 | See the [U.S. directory](example-skills/README.md) |
+
+**New partial downloads** · [Maryland](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/md.md) · [Oklahoma](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ok.md) · [South Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/sc.md) · [U.S. Virgin Islands](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/vi.md) · [Vermont](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/vt.md)
 
 The complete and partial skills can be installed as they are, but they are snapshots. Treat them as worked examples and as a head start, not as a substitute for building from current sources. Details and per-jurisdiction notes are in [`example-skills/README.md`](example-skills/README.md).
 
@@ -58,7 +59,7 @@ If you practice in a jurisdiction covered here, you are the person best placed t
 
 - open an issue or pull request when a rule or opinion has changed, citing the primary source;
 - finish a partial skill (each folder's `BUILD-NOTES.md` lists what is missing);
-- build your own jurisdiction from a stub and contribute it back; or
+- contribute a verified source for an uncovered topic, or
 - improve the base skill's templates and guidance.
 
 [`CONTRIBUTING.md`](CONTRIBUTING.md) has the ground rules. The short version: primary sources only, verbatim text, declared gaps, no client information.

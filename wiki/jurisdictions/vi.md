@@ -1,53 +1,59 @@
 ---
 type: Checklist
 title: U.S. Virgin Islands
-description: Reconcile Rule 211 with the earlier search record and the recovered Rules 201–207.
-tags: [ethics, us, stub, vi]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+description: Match Rule 211 and Rules 201–207 to the conduct date and current disciplinary body.
+tags: [ethics, us, partial, vi]
+generated: { by: Codex, at: 2026-12-17T05:31:34Z }
 sources:
-  - id: example-skills-ethics-check-vi-status
+  - id: example-skills-ethics-check-vi-build-notes
     kind: authorised-local
-    resource: ../example-skills/ethics-check-vi/STATUS.md
-    title: U.S. Virgin Islands search record
-    pinpoint: Source leads and omissions
-    sha256: 106bec3e143308b72c37e9266259e7b7c691369029597b3a99ad432c733bcd57
+    resource: ../example-skills/ethics-check-vi/BUILD-NOTES.md
+    title: U.S. Virgin Islands build notes
+    pinpoint: Coverage, editions and verification limits
+    sha256: ef85a642101a0e03d58bb7ee7274179b4ae4cdc742f5df87e08123a12b9c61cd
     last_checked: 2026-12-16
-  - id: docs-us-completion-plan
+  - id: example-skills-ethics-check-vi-skill
     kind: authorised-local
-    resource: ../docs/us-completion-plan.md
-    title: U.S. completion plan
-    pinpoint: U.S. Virgin Islands
-    sha256: d923c26b0da10be89801c5b9e192511fecfa92613433de931a95d0218394b1b6
+    resource: ../example-skills/ethics-check-vi/SKILL.md
+    title: U.S. Virgin Islands skill
+    pinpoint: Local authority and research workflow
+    sha256: ad1586b78f2715be338f03e1ae7ada1a6c1b1cfe5541b3a1481910b78b42f1cd
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: U.S. Virgin Islands
 document_kind: research-guide
-trigger: Reconcile Rule 211 with the earlier search record and the recovered Rules 201–207.
+trigger: Match Rule 211 and Rules 201–207 to the conduct date and current disciplinary body.
 origin: seeded
 code: vi
-coverage: Stub
+coverage: Partial
+opinions: No texts
 ---
 
 # U.S. Virgin Islands
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Stub** · [Search record](../../example-skills/ethics-check-vi/STATUS.md) · No installable skill
+**Partial** · [ethics-check-vi](../../example-skills/ethics-check-vi/SKILL.md) · [Build notes](../../example-skills/ethics-check-vi/BUILD-NOTES.md)
 
-> **Open question.** The later completion plan located Rule 211 after an earlier search came up empty. This folder still has no installable skill.
+The recovered court documents cover admission, membership and discipline. A separate 35-page Judiciary PDF supplies the previously missing conduct rules. The Word file dates do not establish a consolidated edition. Exclude the obsolete 2008 compilation. [Library entry](../../example-skills/README.md)
 
-The later search located a court copy of Rule 211. Check it and recovered Rules 201–207 against subsequent orders. [Library entry](../../example-skills/README.md)
+> **Open question.** Rule 207.2 and the Supreme Court page identify the Board on Professional Responsibility. A general Judiciary page describes a Bar committee. Confirm the current body and filing route directly.
 
 ## What to verify
 
-Compare the 35-page Rule 211 and recovered Rules 201–207 with promulgation orders from adoption onward. Exclude the obsolete 2008 compilation and verify the edition independently of file timestamps. [Source record](../../docs/us-completion-plan.md)
+Read Rule 203(a) for the February 1, 2014 transition and Rule 211.8.5 for forum and choice of law. For client funds, compare 211.1.15(e) on competing claims with the separate records and IOLTA provisions. Verify intervening promulgation orders. Check federal District Court rules separately. [Source checks](../../example-skills/ethics-check-vi/BUILD-NOTES.md)
 
-## How to proceed
+## Where to search
 
-Compare the [completion plan](../../docs/us-completion-plan.md) with the [source checklist](../../references/source-materials-checklist.md). Verify the local edition, amendments and reuse conditions before building a skill. A lead alone cannot support a conduct answer.
+| Subject | Local starting point |
+|---|---|
+| [Conduct](../../example-skills/ethics-check-vi/references/rpc.md) | 65 headings in Rule 211, including 211.1.15-1 through -6 |
+| [Admission and related materials](../../example-skills/ethics-check-vi/references/admission-discipline.md) | Rules 201–206, including the five limited routes under 202.1–202.5 |
+| [Discipline](../../example-skills/ethics-check-vi/references/disciplinary-procedure.md) | 29 Rule 207 sections. Check the July 2014 transition and later amendments |
+| [Opinion leads](../../example-skills/ethics-check-vi/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-vi/references/opinions-full.md) | No verified advisory opinion series. A disciplinary decision is a separate source |
 
 ## Compare
 
-[Check similar skill codes](../topics/skill-codes.md) · [Choose, use or refresh a skill](../topics/using-the-skills.md)
+[Client funds](../topics/client-funds.md) · [Rule editions](../topics/editions.md) · [Opinion checks](../topics/opinions.md) · [Source collection plan](../../docs/us-completion-plan.md)
 
-[South Carolina](sc.md) · [Oklahoma](ok.md) · [Maryland](md.md) · [Vermont](vt.md) · [Cayman Islands](cym.md) · [British Virgin Islands](vgb.md)
+[Maryland](md.md) · [Oklahoma](ok.md) · [South Carolina](sc.md) · [Vermont](vt.md) · [British Virgin Islands](vgb.md)

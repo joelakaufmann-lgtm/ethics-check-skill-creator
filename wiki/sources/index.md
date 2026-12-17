@@ -17,11 +17,11 @@ Use the build or status record to see the publisher, edition, omissions and acce
 |---|---|
 | [Choose, use or refresh a skill](../topics/using-the-skills.md) | [Ethics skill creator](../../SKILL.md) |
 | [Confidentiality, privilege and conflicts](../topics/confidentiality-and-conflicts.md) | [Washington conduct rules](../../example-skills/ethics-check-wa/references/rpc.md) · [Nevada privilege reference](../../example-skills/ethics-check-nv/references/privilege.md) |
-| [Finding an ethics opinion you can verify](../topics/opinions.md) | [Nebraska opinion index](../../example-skills/ethics-check-ne/references/opinions-index.md) · [Nebraska opinion texts](../../example-skills/ethics-check-ne/references/opinions-full.md) |
+| [Finding an ethics opinion you can verify](../topics/opinions.md) | [Nebraska opinion index](../../example-skills/ethics-check-ne/references/opinions-index.md) · [Nebraska opinion texts](../../example-skills/ethics-check-ne/references/opinions-full.md) · [Oklahoma opinions index](../../example-skills/ethics-check-ok/references/opinions-index.md) · [Vermont opinions index](../../example-skills/ethics-check-vt/references/opinions-index.md) · [South Carolina opinions index](../../example-skills/ethics-check-sc/references/opinions-index.md) |
 | [How to read disciplinary decisions](../topics/disciplinary-lessons.md) | [International practice lessons](../../example-skills/INTERNATIONAL-PRINCIPLES.md) |
-| [Where to look for client funds and trust accounting](../topics/client-funds.md) | [Nevada instructions](../../example-skills/ethics-check-nv/SKILL.md) · [Nevada Supreme Court Rules](../../example-skills/ethics-check-nv/references/scr.md) |
+| [Where to look for client funds and trust accounting](../topics/client-funds.md) | [Nevada instructions](../../example-skills/ethics-check-nv/SKILL.md) · [Nevada Supreme Court Rules](../../example-skills/ethics-check-nv/references/scr.md) · [Maryland rpc](../../example-skills/ethics-check-md/references/rpc.md) · [Oklahoma rpc](../../example-skills/ethics-check-ok/references/rpc.md) · [South Carolina rpc](../../example-skills/ethics-check-sc/references/rpc.md) · [U.S. Virgin Islands rpc](../../example-skills/ethics-check-vi/references/rpc.md) · [Vermont rpc](../../example-skills/ethics-check-vt/references/rpc.md) · [South Carolina admission discipline](../../example-skills/ethics-check-sc/references/admission-discipline.md) |
 | [Which international guide fits the work?](../topics/choosing-a-forum.md) | [International build directory](../../references/international.md) |
-| [Which rule edition is in the skill?](../topics/editions.md) | [Outstanding U.S. sources](../../example-skills/DOWNLOADS-NEEDED.md) |
+| [Which rule edition is in the skill?](../topics/editions.md) | [Outstanding U.S. sources](../../example-skills/DOWNLOADS-NEEDED.md) · [Maryland disciplinary procedure](../../example-skills/ethics-check-md/references/disciplinary-procedure.md) · [Vermont admission discipline](../../example-skills/ethics-check-vt/references/admission-discipline.md) |
 | [Which skill code should I use?](../topics/skill-codes.md) | [International build directory](../../references/international.md) · [Example skill directory](../../example-skills/README.md) |
 | [Abu Dhabi Global Market (United Arab Emirates)](../jurisdictions/are-adgm.md) | [Abu Dhabi Global Market (United Arab Emirates) build notes](../../example-skills/ethics-check-are-adgm/BUILD-NOTES.md) · [Abu Dhabi Global Market (United Arab Emirates) profile](../../references/international/are-adgm.md) |
 | [Alabama](../jurisdictions/al.md) | [Alabama build notes](../../example-skills/ethics-check-al/BUILD-NOTES.md) |
@@ -62,7 +62,7 @@ Use the build or status record to see the publisher, edition, omissions and acce
 | [Maine](../jurisdictions/me.md) | [Maine build notes](../../example-skills/ethics-check-me/BUILD-NOTES.md) |
 | [Mainland China](../jurisdictions/chn.md) | [Mainland China build notes](../../example-skills/ethics-check-chn/BUILD-NOTES.md) · [Mainland China profile](../../references/international/chn.md) |
 | [Manitoba (Canada)](../jurisdictions/can-mb.md) | [Manitoba (Canada) build notes](../../example-skills/ethics-check-can-mb/BUILD-NOTES.md) · [Manitoba (Canada) profile](../../references/international/can-mb.md) |
-| [Maryland](../jurisdictions/md.md) | [Maryland search record](../../example-skills/ethics-check-md/STATUS.md) · [U.S. completion plan](../../docs/us-completion-plan.md) |
+| [Maryland](../jurisdictions/md.md) | [Maryland build notes](../../example-skills/ethics-check-md/BUILD-NOTES.md) · [Maryland skill](../../example-skills/ethics-check-md/SKILL.md) |
 | [Massachusetts](../jurisdictions/ma.md) | [Massachusetts build notes](../../example-skills/ethics-check-ma/BUILD-NOTES.md) |
 | [Michigan](../jurisdictions/mi.md) | [Michigan build notes](../../example-skills/ethics-check-mi/BUILD-NOTES.md) |
 | [Minnesota](../jurisdictions/mn.md) | [Minnesota build notes](../../example-skills/ethics-check-mn/BUILD-NOTES.md) · [Minnesota opinion index](../../example-skills/ethics-check-mn/references/opinions-index.md) |
@@ -88,7 +88,7 @@ Use the build or status record to see the publisher, edition, omissions and acce
 | [Nova Scotia (Canada)](../jurisdictions/can-ns.md) | [Nova Scotia (Canada) build notes](../../example-skills/ethics-check-can-ns/BUILD-NOTES.md) · [Nova Scotia (Canada) profile](../../references/international/can-ns.md) |
 | [Nunavut (Canada)](../jurisdictions/can-nu.md) | [Nunavut (Canada) build notes](../../example-skills/ethics-check-can-nu/BUILD-NOTES.md) · [Nunavut (Canada) profile](../../references/international/can-nu.md) |
 | [Ohio](../jurisdictions/oh.md) | [Ohio build notes](../../example-skills/ethics-check-oh/BUILD-NOTES.md) |
-| [Oklahoma](../jurisdictions/ok.md) | [Oklahoma search record](../../example-skills/ethics-check-ok/STATUS.md) |
+| [Oklahoma](../jurisdictions/ok.md) | [Oklahoma build notes](../../example-skills/ethics-check-ok/BUILD-NOTES.md) · [Oklahoma skill](../../example-skills/ethics-check-ok/SKILL.md) |
 | [Ontario (Canada)](../jurisdictions/can-on.md) | [Ontario (Canada) build notes](../../example-skills/ethics-check-can-on/BUILD-NOTES.md) · [Ontario (Canada) profile](../../references/international/can-on.md) |
 | [Oregon](../jurisdictions/or.md) | [Oregon build notes](../../example-skills/ethics-check-or/BUILD-NOTES.md) |
 | [Pennsylvania](../jurisdictions/pa.md) | [Pennsylvania build notes](../../example-skills/ethics-check-pa/BUILD-NOTES.md) |
@@ -101,16 +101,16 @@ Use the build or status record to see the publisher, edition, omissions and acce
 | [Scotland (United Kingdom)](../jurisdictions/gbr-sct.md) | [Scotland (United Kingdom) build notes](../../example-skills/ethics-check-gbr-sct/BUILD-NOTES.md) · [Scotland (United Kingdom) profile](../../references/international/gbr-sct.md) |
 | [Singapore](../jurisdictions/sgp.md) | [Singapore build notes](../../example-skills/ethics-check-sgp/BUILD-NOTES.md) · [Singapore profile](../../references/international/sgp.md) |
 | [South Australia (Australia)](../jurisdictions/aus-sa.md) | [South Australia (Australia) build notes](../../example-skills/ethics-check-aus-sa/BUILD-NOTES.md) · [South Australia (Australia) profile](../../references/international/aus-sa.md) |
-| [South Carolina](../jurisdictions/sc.md) | [South Carolina search record](../../example-skills/ethics-check-sc/STATUS.md) · [U.S. completion plan](../../docs/us-completion-plan.md) |
+| [South Carolina](../jurisdictions/sc.md) | [South Carolina build notes](../../example-skills/ethics-check-sc/BUILD-NOTES.md) · [South Carolina skill](../../example-skills/ethics-check-sc/SKILL.md) |
 | [South Dakota](../jurisdictions/sd.md) | [South Dakota build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md) |
 | [Switzerland](../jurisdictions/che.md) | [Switzerland build notes](../../example-skills/ethics-check-che/BUILD-NOTES.md) · [Switzerland profile](../../references/international/che.md) |
 | [Tasmania (Australia)](../jurisdictions/aus-tas.md) | [Tasmania (Australia) build notes](../../example-skills/ethics-check-aus-tas/BUILD-NOTES.md) · [Tasmania (Australia) profile](../../references/international/aus-tas.md) |
 | [Tennessee](../jurisdictions/tn.md) | [Tennessee build notes](../../example-skills/ethics-check-tn/BUILD-NOTES.md) |
 | [Texas](../jurisdictions/tx.md) | [Texas build notes](../../example-skills/ethics-check-tx/BUILD-NOTES.md) |
-| [U.S. Virgin Islands](../jurisdictions/vi.md) | [U.S. Virgin Islands search record](../../example-skills/ethics-check-vi/STATUS.md) · [U.S. completion plan](../../docs/us-completion-plan.md) |
+| [U.S. Virgin Islands](../jurisdictions/vi.md) | [U.S. Virgin Islands build notes](../../example-skills/ethics-check-vi/BUILD-NOTES.md) · [U.S. Virgin Islands skill](../../example-skills/ethics-check-vi/SKILL.md) |
 | [United Arab Emirates (onshore)](../jurisdictions/are-onshore.md) | [United Arab Emirates (onshore) build notes](../../example-skills/ethics-check-are-onshore/BUILD-NOTES.md) · [United Arab Emirates (onshore) profile](../../references/international/are-onshore.md) |
 | [Utah](../jurisdictions/ut.md) | [Utah build notes](../../example-skills/ethics-check-ut/BUILD-NOTES.md) |
-| [Vermont](../jurisdictions/vt.md) | [Vermont search record](../../example-skills/ethics-check-vt/STATUS.md) · [U.S. completion plan](../../docs/us-completion-plan.md) |
+| [Vermont](../jurisdictions/vt.md) | [Vermont build notes](../../example-skills/ethics-check-vt/BUILD-NOTES.md) · [Vermont skill](../../example-skills/ethics-check-vt/SKILL.md) |
 | [Victoria (Australia)](../jurisdictions/aus-vic.md) | [Victoria (Australia) build notes](../../example-skills/ethics-check-aus-vic/BUILD-NOTES.md) · [Victoria (Australia) profile](../../references/international/aus-vic.md) |
 | [Virginia](../jurisdictions/va.md) | [Virginia build notes](../../example-skills/ethics-check-va/BUILD-NOTES.md) |
 | [Washington](../jurisdictions/wa.md) | [Washington build notes](../../example-skills/ethics-check-wa/BUILD-NOTES.md) |

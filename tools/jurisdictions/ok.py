@@ -1,0 +1,31 @@
+"""Oklahoma ethics resources include a trust rule, dated admission rules and source locators."""
+
+DATA = dict(
+    xx='ok',
+    STATE='Oklahoma',
+    desc="""Use for Oklahoma lawyer ethics research, client money, settlement checks, disputed
+    fees, earmarked funds, IOLTA, trust records, overdrafts, Oklahoma bar admission, character
+    and fitness, UBE transitions, professional discipline and Oklahoma Bar Association ethics
+    opinions. Partial coverage. Includes an Oklahoma Bar Foundation copy of Rule 1.15, the
+    May 2025 Board admission rules with a later Rule Five alert, court index links and an OBA
+    opinion locator. Verify the current court text before applying any rule.""",
+    body="""**Partial collection reviewed December 16, 2026.** Only the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules have text here. Check the newer Rule Five order separately. All other professional conduct and disciplinary provisions are locators. No ethics opinion texts or disciplinary decisions are bundled.
+
+## Establish the scope
+
+1. Ask for anonymous roles, client identity by role, forum, admission status, dates of conduct and any pending proceedings. For payment questions identify the payer, owner, payee, purpose, source of any dispute and when the money was received, earned or disbursed. Do not request account numbers or identifying documents.
+2. Determine whether Oklahoma law governs. Check Oklahoma Rule of Professional Conduct (ORPC) 8.5, each court’s rules and any separate federal, tribal or other jurisdiction’s authority. Do not infer authorization to practice from an ethics provision or a pending application.
+3. Use the [Oklahoma State Courts Network](https://www.oscn.net/applications/oscn/Index.asp?ftdb=STOKST05&level=1) for Supreme Court rules, amendments and decisions. Compare the rule effective on the relevant date with current requirements and applicable legislation. Verify the original order, subsequent history and any transition provisions. Distinguish rule text from comments, bar articles, administrative announcements and advisory opinions. Do not fill gaps with ABA text or assume another state's numbering controls.
+
+## Select the authority and identify the missing evidence
+
+- **Client funds.** Read the status and all relevant paragraphs in `references/rpc.md`. Under the included ORPC 1.15, check segregation and records in (a), permitted lawyer deposits in (b), advances in (c), notice, delivery and accounting in (d), disputed portions in (e) and specified uses in (f). For an earmarked payment, check the instructions and any change in authority before treating funds as available for a fee. Check (g)–(o) for reporting, IOLTA, other deposits, overdraft arrangements and institution eligibility. Verify the current approved list separately.
+- **Disclosures or adverse interests.** Use the Appendix 3-A links in the same file for 1.6 and 1.7. Identify the information, recipient, purpose, any disclosure authority and protective measures. For conflicts, identify all clients, direct adversity, material limitations and any bar to consent before considering informed consent and documentation. Obtain the complete applicable provisions before recommending disclosure or joint representation.
+- **Admission.** Open `references/admission-discipline.md`. Read the candor preamble and Rule One before the specific pathway. Check Rule Two for motion, Rules Three through Seven for examination matters and Rule Eleven for an adverse character or fitness decision. Resolve the unfilled date in Rule Two §6 and the later NextGen amendment to Rule Five with the Board and Supreme Court. Never use the May 2025 text alone to decide current eligibility, fees, passing scores or filing deadlines.
+- **Grievances.** Use `references/disciplinary-procedure.md` for the Rules Governing Disciplinary Proceedings (RGDP). Identify the issuing body, instrument, service method, dates and stage. Distinguish the investigation, formal complaint and emergency interim suspension. Obtain the actual notice, orders, procedural text and time computation rules before giving a deadline. Flag urgent unresolved deadlines immediately.
+- **Oklahoma Bar Association (OBA) opinions.** Open `references/opinions-index.md` and read `references/opinions-full.md` for limits. A number in a URL cannot establish identity, date, status or holding. Compare the signed or published original, issuer, authority, date, revisions, withdrawals and later rule changes. In particular, resolve the inconsistent No. 242 pages before citing either.
+
+## Report the result
+
+Lead with the answer supported by verified material and identify any immediate preservation or deadline issue. Apply the rule to the facts, including any disputed facts and unresolved exceptions. Cite the specific paragraph, source date and relevant order, for example ORPC 1.15(f), 5 O.S. ch. 1, app. 3-A. Cite disciplinary provisions under Appendix 1-A and admission provisions under Appendix 5. Give the source link and separate verified text, historical text and unverified leads. If an essential authority is missing, name the exact provision and retrieval route and withhold that conclusion. Offer practical next steps for review by Oklahoma counsel.""",
+)

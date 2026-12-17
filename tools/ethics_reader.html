@@ -206,9 +206,23 @@ function downloadButton(path,compact=false){
  return a;
 }
 function downloadControls(){
- const review=['coverage/index.md','reuse/index.md','authority/index.md'].includes(current);
+ const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md'].includes(current);
  const directory=review||current==='jurisdictions/index.md',home=current==='index.md';
  const limits={
+   il:'Cook County volunteer legal services only, 2013. No ISBA opinions.',
+   ar:'Historical lawyer-legislator conflict advice adopted by the Ethics Commission.',
+   az:'1920 county counsel advice. Selected court rules only.',
+   co:'Part-time judges and law practice. Judicial code only.',
+   de:'Judicial opinions on winding down firm interests only.',
+   ks:'Two historical opinions on local government conflicts.',
+   md:'Public lawyer advice from 1980–81. Selected Title 19 material only.',
+   mo:'Eight formal opinions. Verify the court rules and subsequent changes.',
+   ms:'Three public-service opinions. Check the requester’s facts.',
+   nd:'Attorney General opinions on public lawyers only.',
+   ok:'Judicial candidates and former clients. Historical and selected rule excerpts.',
+   ut:'Two judicial opinions on lawyers in dual roles.',
+   vt:'Probate judges in criminal practice. No Bar texts.',
+   wi:'Public-service advice only. Check predecessor provisions.',
    al:'Informal letters only. Formal opinions indexed.',
    ct:'Government lawyer rulings only. Check statutory scope.',
    dc:'Rule 49 advice only. Selected historical conduct and discipline texts.',

@@ -23,7 +23,7 @@ def fail(msg): fails.append(msg)
 HEADINGS = {
     'ct': r'CEAB (\d{4}-\d+) · ', 'ma': r'EC-COI-(\d{2}-\d+) · ',
     'mt': r'Montana AG (\d+-\d+) · ', 'nj': r'ACPE (\d+(?: Supplement)?) · ',
-    'az': r'Op\. (\S+)', 'ca': r'CAL_(\d{4}-\d+)', 'dc': r'Opinion (\S+)',
+    'ca': r'CAL_(\d{4}-\d+)', 'dc': r'Opinion (\S+)',
     'hi': r'Formal Opinion No\. (.+)',
     'id': r'Formal Opinion (\d+)', 'in': r'Disciplinary Commission Opinion (#\S+)',
     'la': r'Opinion (\S+)', 'me': r'Opinion (#\d+)', 'mi': r'([A-Z]+-\d+)',
@@ -35,12 +35,60 @@ HEADINGS = {
     'wa': r'WSBA Advisory Op\. (\S+)',
 }
 
+# These editions keep the original Bar directory in opinions-index.md. Most
+# supplemental texts belong to a different issuer. Do not compare their
+# numbers to a private Bar series or count missing Bar numbers as opinions.
+SEPARATE_SERIES = {
+    'il': ['Cook County Board of Ethics'],
+    'ar': ['Attorney General Opinion 89-E-19'],
+    'co': ['2025-02', '2023-01', '2022-04'],
+    'ks': ['Opinion 1997-15', 'Opinion 2001-03'],
+    'ms': ['20-050-E', '23-027-E', '26-002-E'],
+    'nd': ['95-L-154', '2001-L-37', '2002-L-10'],
+    'ut': ['07-2', '96-1'],
+    'wi': ['2017 ETH 01', '2010 GAB 01'],
+}
+
+
 def check_opinions(d, index, full):
     code = d[-2:]
-    if code == 'az' and '**Index only.**' in full:
+    # Old U.S. snapshots may contain just the original Bar directory. An
+    # explicit path to a current copy must still exercise all release checks.
+    notes = Path(E, d, 'BUILD-NOTES.md')
+    archived = (len(sys.argv) > 1 and notes.is_file()
+                and 'Status: Complete by category' not in notes.read_text(encoding='utf-8'))
+    if code == 'az':
         rows = re.findall(r'^\| (\d{2}-\d{2}) \| \d{4} \|$', index, re.M)
-        if len(rows) != 297 or len(set(rows)) != len(rows) or re.search(r'^## Op\. ', full, re.M):
-            fail(f'{d}: expected 297 distinct historical identifiers and no reproduced opinions')
+        headers = re.findall(r'^## (.+)$', full, re.M)
+        if len(rows) != 297 or len(set(rows)) != len(rows) or '**Index only.**' not in index:
+            fail(f'{d}: expected 297 distinct historical State Bar identifiers')
+        if archived and '**Index only.**' in full and not headers:
+            return  # Archived index before the Attorney General supplement.
+        if headers != ['County attorney advice · June 17, 1920'] or 'Yuma County.' not in full:
+            fail(f'{d}: expected only the historical county attorney letter')
+        return
+    if code in SEPARATE_SERIES:
+        if archived and not re.search(r'^## ', full, re.M):
+            return  # An archived directory may predate the public series.
+        labels = [h.split(' · ')[0] for h in re.findall(r'^## (.+)$', full, re.M)
+                  if h != 'Opinion index']
+        if labels != SEPARATE_SERIES[code]:
+            fail(f'{d}: reconcile supplemental opinion headings {labels[:10]}')
+        if code in {'co', 'nd', 'ut'}:
+            links = re.findall(r'^- \[([^\]]+) · [^\]]+\]\((https://[^)]+)\)', full, re.M)
+            sources = re.findall(r'^\[Original publication\]\((https://[^)]+)\)', full, re.M)
+            if links != list(zip(labels, sources)) or len(sources) != len(labels):
+                fail(f'{d}: supplemental directory and original publication links differ')
+        return
+    if code == 'mo':
+        headers = re.findall(r'^## Formal Opinion (\d+)$', full, re.M)
+        if archived and not headers and '## Public authority supplement' not in index:
+            return
+        rows = re.findall(r'^\| (\d+) \| \[Issuer\]\((https://[^)]+)\)', index, re.M)
+        sources = re.findall(r'^\[Committee publication\]\((https://[^)]+)\)', full, re.M)
+        if (len(rows) != 13 or len(dict(rows)) != 13 or headers != ['115', *map(str, range(122, 129))]
+                or sources != [dict(rows).get(number) for number in headers]):
+            fail(f'{d}: selected Committee opinions do not match the issuer directory')
         return
     if code == 'nc':
         rows = re.findall(r'^\| \[(\d{4} FEO \d+)\]', index, re.M)

@@ -3,15 +3,15 @@ type: Checklist
 title: Guam
 description: Check the 2011 CLE order against its scan and later amendments.
 tags: [ethics, us, partial, gu]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-17T08:13:37Z }
 sources:
   - id: example-skills-ethics-check-gu-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-gu/BUILD-NOTES.md
     title: Guam build notes
     pinpoint: Sources, edition and coverage
-    sha256: aaebb05c7c5257b5824446b4ad18cca8d9d9d306986fbeefee0079f9b531e250
-    last_checked: 2026-12-16
+    sha256: 5ebf58a72fc30adcaff82765a3fee0d6f1207862bd9a46610b938d47a4c45f18
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Guam
 document_kind: research-guide
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-gu](../../example-skills/ethics-check-gu/SKILL.md) · [Build notes](../../example-skills/ethics-check-gu/BUILD-NOTES.md)
 
-Conduct, discipline and admission rules accompany a historical CLE order and the court’s conflict analysis in 2026 Guam 4. No local advisory series was confirmed. [Library entry](../../example-skills/README.md)
+Conduct, discipline and admission rules accompany a historical CLE order and 2026 Guam 4. The public employment statutes explain how to assess reliance on Commission advice. No lawyer advisory text is included. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Search the conduct file directly for Rules 1.0 and 1.18. The contents omit both 
 ## December 16, 2026 source check
 
 [Guam Promulgation Order 11-004-01 on continuing education](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — Section 3(a) of this historical scan sets an annual ten-hour requirement for active members including two hours of ethics or professionalism. Check partial-year calculations against the image and verify amendments and exemptions before counting credits. The education order supplies no advisory opinions.
+
+## Advisory opinion review
+
+[Guam Compiler of Laws, 4 GCA chapter 15](https://col.guamcourts.gov/sites/default/files/04gc015_Q.pdf) — Before taking paid representation, check the employee’s authority, agency, duties and separation date. Section 15401(a)(2) addresses requester reliance. The Commission’s 2026-001 concerns a school fundraiser and supplies no lawyer opinion.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -56,6 +62,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Admission and related materials](../../example-skills/ethics-check-gu/references/admission-discipline.md) | See the 2011 CLE order |
 | [Discipline](../../example-skills/ethics-check-gu/references/disciplinary-procedure.md) | Procedure and source notes |
 | [Opinion leads](../../example-skills/ethics-check-gu/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-gu/references/opinions-full.md) | No opinion texts bundled |
+| [Public employment restrictions](../../example-skills/ethics-check-gu/references/public-service.md) | Selected statutes on conflicts, post-employment work and reliance on advice. |
 | [Crisostomo, 2026 Guam 4](../../example-skills/ethics-check-gu/references/imputation.md) | Paragraphs 30–54 only |
 
 ## Compare

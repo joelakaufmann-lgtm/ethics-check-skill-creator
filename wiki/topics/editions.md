@@ -3,29 +3,29 @@ type: Checklist
 title: Which rule edition is in the skill?
 description: Match an event to the rule compilation and later orders using a worked example.
 tags: [ethics, research, editions]
-generated: { by: Codex, at: 2026-12-17T07:38:28Z }
+generated: { by: Codex, at: 2026-12-17T08:12:41Z }
 sources:
   - id: example-skills-downloads-needed
     kind: authorised-local
     resource: ../example-skills/DOWNLOADS-NEEDED.md
     title: Outstanding U.S. sources
     pinpoint: Orders and newer compilations
-    sha256: 41e29e0bf326f175283c022d9457082f18e3394a00489aa1905ab5622a34e4d4
-    last_checked: 2026-12-16
+    sha256: 41527e49aca6ec31e050a90bb6e8a406aa280aaa7db5e682d17a1d88a618ba1c
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-md-disciplinary-procedure
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/references/disciplinary-procedure.md
     title: Maryland disciplinary procedure
     pinpoint: Rule 19-728(c) order comparison
     sha256: a0962e84c9fa76c6cc775fb0fdd0362c430015380d48e6027ee2b214dbaa0fb8
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-vt-admission-discipline
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/references/admission-discipline.md
     title: Vermont admission discipline
     pinpoint: July 2026 edition and January 2027 change
     sha256: 6140a4b87c28f05e0233f45c1237c9d2c9fd00feb94cede4d563079c6eccba49
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Match an event to the rule compilation and later orders using a worked example.

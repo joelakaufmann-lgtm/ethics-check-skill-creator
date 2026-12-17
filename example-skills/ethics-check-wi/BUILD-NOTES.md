@@ -1,6 +1,8 @@
 # ethics-check-wi — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_wi.py`, `tools/jurisdictions/wi.py`). **Status: Partial.** Conduct rules, lawyer regulation rules and admission rules are on file in full. Three opinion identifiers are indexed, with no opinion text.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_wi.py`, `tools/jurisdictions/wi.py`). **Status: Complete by category.** Conduct rules, lawyer regulation rules and admission rules are on file in full. Three State Bar opinion identifiers are indexed, with no Bar text.
+
+Two public-service rulings on advertising and an of-counsel role, including predecessor guidance.
 
 ## Sources
 
@@ -49,3 +51,13 @@ The [Chapter 20 notes](references/rpc.md) identify E-93-4, E-95-4 and E-01-01. T
 ## Authority and scope review
 
 [Wisconsin Supreme Court Chapter 20 notes](https://www.wicourts.gov/supreme/sc_rules.jsp) — Use the citations in SCR 20:1.5, 20:1.16 and 20:8.3 to locate E-93-4, E-95-4 and E-01-01 respectively. Check the fee type, surrender of client papers or reporting obligations against later authority. The State Bar’s reuse limits still apply.
+
+## December 16 supplemental sources and reuse
+
+The [Commission](https://ethics.wi.gov/Pages/Resources/RequestAdvice.aspx) issues statutory advice. Check Wis. Stat. § 19.46(2), including the conditions on reliance and any later modifications. [2017 ETH 01](https://ethics.wi.gov/Resources/17-01ImproperUseOfOffice.pdf) is the Commission ruling on firm advertising. The email chain is excluded. [2010 GAB 01](https://ethics.wi.gov/Resources/10_01_OfficialsAndLegalAdvice.pdf) is earlier Government Accountability Board guidance on a lawyer-legislator’s of-counsel relationship. The PDF heading controls the identifier for this copy. Verify continuing effect with the successor agency.
+
+The limited reuse basis for these official rulings or court enactments is the government edicts principle described in [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a source-specific assessment. No general website or private association license is claimed. Rebuild the supplement with `tools/build_central26.py`. Whitespace was normalized. Check original pagination, symbols, dates and subsequent action.
+
+## Advisory opinion review
+
+[Wisconsin Ethics Commission 2017 ETH 01](https://ethics.wi.gov/Resources/17-01ImproperUseOfOffice.pdf) — Compare a firm advertisement with a résumé listing public office. Separately examine an of-counsel arrangement under 2010 GAB 01 and check current Commission guidance, client duties and statutory reliance. Both rulings concern public service. State Bar texts remain external.

@@ -23,7 +23,9 @@ description: >
 
 **Opinion coverage.** Check Alaska Bar Opinion 2003-2 and earlier 91-2 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Alaska Bar topical directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Alaska Bar topical directory, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Alaska Bar 89-2, withdrawal cross-reference. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Alaska-specific legal-ethics analysis. Every answer must be grounded in **Alaska** authority: the Alaska Rules of Professional Conduct and the Alaska Bar Rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Alaska authority where Alaska is silent or ambiguous, and any such reliance must be flagged explicitly.
 
@@ -76,7 +78,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Use `opinion-locators.md` to narrow the search. Cross-check 2001-1, 2022-1, 2023-1 and 76-4 against the chronological index. Each is present only as a number string in the topical results. A different format or a cross-reference may explain an apparent gap. Bar reprint permission remains unconfirmed. No opinion text is bundled and the index has no titles or topics. Use the Bar's topical index (address in `opinions-index.md`) to find candidates, then check each candidate's row in `opinions-index.md` for the Bar's status note and its official PDF. Say plainly that the opinion must be read at the source. Never state the holding of an opinion from memory.
+Review the four cross-references in the build notes. The chronological 89-2 entry lists 76-4 as withdrawn. Check 2001-1 against 2001-01.pdf and compare the targets for 2022-1 and 2023-1 before normalizing identifiers. See the external source check in `BUILD-NOTES.md`. Use `opinion-locators.md` to narrow the search. Bar reprint permission remains unconfirmed. No opinion text is bundled and the index has no titles or topics. Use the Bar's topical index (address in `opinions-index.md`) to find candidates, then check each candidate's row in `opinions-index.md` for the Bar's status note and its official PDF. Say plainly that the opinion must be read at the source. Never state the holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

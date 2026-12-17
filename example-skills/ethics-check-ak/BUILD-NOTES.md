@@ -54,3 +54,20 @@ Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `ak.
 ## Authority and scope review
 
 [Alaska Bar topical directory](https://alaskabar.org/ethics-discipline/ethics-opinions/adopted-ethics-opinions-topical/) — Cross-check 2001-1, 2022-1, 2023-1 and 76-4 against the chronological index. Each is present only as a number string in the topical results. A different format or a cross-reference may explain an apparent gap. Bar reprint permission remains unconfirmed.
+
+## Additional verification · December 16, 2026
+
+Compare the two recorded directories by URL as well as number. Three topical labels are linked as follows. These matches describe the earlier public link capture. Confirm the printed captions and current status independently.
+
+| Topic label | Link target | Check |
+| --- | --- | --- |
+| 2001-1 | [2001-01.pdf](https://alaskabar.org/wp-content/uploads/2001-01.pdf) | Record the printed identifier before normalizing the zero. |
+| 2022-1 | [2022-1-1.pdf](https://alaskabar.org/wp-content/uploads/2022-1-1.pdf) | Do not infer a revision from the final filename suffix. |
+| 2023-1 | [2023-1.pdf](https://alaskabar.org/wp-content/uploads/2023-1.pdf) | Two topical links have a single target. |
+| 76-4 | [89-2.pdf](https://alaskabar.org/wp-content/uploads/89-2.pdf) | The [chronological row](references/opinions-index.md) for 89-2 expressly records withdrawal of 76-4. This is a cross-reference. |
+
+The Bar’s reserved rights remain unresolved. This check used the preserved links and index. The PDF bodies were not confirmed and no Bar material is republished beyond identifiers and locators.
+
+## Advisory opinion review
+
+[Alaska Bar 89-2, withdrawal cross-reference](https://alaskabar.org/wp-content/uploads/89-2.pdf) — The chronological entry for 89-2 lists 76-4 as withdrawn. The other three topical labels have direct PDF targets. Verify dates, captions, amendments and reuse permission before treating them as additions to the chronological inventory.

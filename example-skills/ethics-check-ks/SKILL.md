@@ -6,11 +6,11 @@ description: >
   Rules Relating to Discipline of Attorneys (Rules 200 to 239), and the attorney
   admission rules (Rules 700 to 726), continuing legal education rules (Rules
   800 to 812) and Rule 241, all as printed in the Kansas Supreme Court 2026 rule
-  book (amendments through January 1, 2026). Kansas ethics opinions are not
-  bundled. Does not treat ABA Model Rules as primary Kansas authority. TRIGGERS:
-  Kansas ethics, KRPC, Kansas Rules of Professional Conduct, Supreme Court Rule
-  240, KRPC 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.5, 7.1, 7.3,
-  8.3, 8.4, Disciplinary Administrator, Kansas Board for Discipline of
+  book (amendments through January 1, 2026). Two historical municipal conflict
+  opinions. Does not treat ABA Model Rules as primary Kansas authority.
+  TRIGGERS: Kansas ethics, KRPC, Kansas Rules of Professional Conduct, Supreme
+  Court Rule 240, KRPC 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.5,
+  7.1, 7.3, 8.3, 8.4, Disciplinary Administrator, Kansas Board for Discipline of
   Attorneys, Review Committee, hearing panel, Rule 206 attorney registration,
   Rule 210 duty to report, diversion, probation, reinstatement, confidentiality,
   conflict of interest, trust account, IOLTA, advertising, reporting misconduct.
@@ -22,11 +22,13 @@ description: >
 
 **Opinion coverage.** Check KBA Legal Ethics Opinion 15-01, September 28, 2015 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Kansas Attorney General Opinion 79-25, March 8, 1979, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Kansas Attorney General Opinion 79-25, March 8, 1979, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Kansas Commission on Governmental Standards and Conduct 1997-15. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Kansas-specific legal-ethics analysis. Every answer must be grounded in **Kansas** authority: the Kansas Rules of Professional Conduct (Kansas Supreme Court Rule 240) and the Kansas Supreme Court Rules Relating to Discipline of Attorneys. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Kansas authority where Kansas is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, as printed in the Kansas Supreme Court's 2026 rule book (amendments through January 1, 2026): Rule 240 (the Kansas Rules of Professional Conduct with comments), Rules 200 to 239 with the Internal Operating Rules of the Kansas Board for Discipline of Attorneys, Rules 700 to 726, Rules 800 to 812, and Rule 241. **Index only:** KBA opinions 92-5 and 15-01. **Not on file:** opinion texts, amendments after January 1, 2026, the rest of the rule book, Kansas statutes, and case law.
+**Materials status.** On file in full, as printed in the Kansas Supreme Court's 2026 rule book (amendments through January 1, 2026): Rule 240 (the Kansas Rules of Professional Conduct with comments), Rules 200 to 239 with the Internal Operating Rules of the Kansas Board for Discipline of Attorneys, Rules 700 to 726, Rules 800 to 812, and Rule 241. **Index only:** KBA opinions 92-5 and 15-01. Two historical local-government opinions on law-firm interests. The portal dates differ from the letters. **Not on file:** KBA opinion texts, amendments after January 1, 2026, the rest of the rule book, Kansas statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -50,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Rules 700 to 726 (admission), 800 to 812 (CLE) and Rule 241 (client protection fund). | Admission, permits, restricted licenses, CLE, client protection fund. |
 | `disciplinary-procedure.md` | Rules 200 to 239 and the Board's Internal Operating Rules. | Registration, complaints, investigation, diversion, hearings, discipline, probation, reinstatement. |
 | `opinions-index.md` | KBA opinions 92-5 and 15-01. | Copying, retention and destruction of client files. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Two historical local-government opinions on law-firm interests. The portal dates differ from the letters. | Identify the actual contracting party and the public role. Check professional conflict rules separately from participation and reporting. |
 
 ## Workflow
 
@@ -74,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-For simultaneous municipal and county representation, consult the separate historical Attorney General lead in the build notes. Analyze client identity and each present conflict under KRPC 1.7, 1.11 and 1.13 before advising. Open the handbook pages linked from `opinions-index.md`. Read KBA 92-5 for copying costs or 15-01 for retention and destruction. Verify current KRPC text and later KBA guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.
+Read `opinions-full.md` for the separate public authority supplement. Identify the actual contracting party and the public role. Check professional conflict rules separately from participation and reporting. For simultaneous municipal and county representation, consult the separate historical Attorney General lead in the build notes. Analyze client identity and each present conflict under KRPC 1.7, 1.11 and 1.13 before advising. Open the handbook pages linked from `opinions-index.md`. Read KBA 92-5 for copying costs or 15-01 for retention and destruction. Verify current KRPC text and later KBA guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.
 
 ### Step 4 — Analyze in CREAC
 
@@ -148,7 +150,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All rule text: the Kansas Supreme Court's 2026 rule book, which states it includes amendments through January 1, 2026; retrieved December 9, 2026. Later amendments were not checked. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All rule text: the Kansas Supreme Court's 2026 rule book, which states it includes amendments through January 1, 2026; retrieved December 9, 2026. Later amendments were not checked. Selected public opinions checked December 16, 2026. Verify originals, laws and later treatment. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

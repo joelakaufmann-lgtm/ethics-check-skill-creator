@@ -57,3 +57,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [Haleck v. TRT, Inc., CA No. 20-02](https://asbar.org/case-law/7asr3d133-d26/) — The High Court used HCR 104 to examine joint representation of a corporation and its directors. Compare the 2003 order with the 2004 Majhor withdrawal order. These judicial decisions neither establish a current model-rule edition nor supply local advisory opinions.
+
+## Public source supplement · December 17, 2026
+
+[American Samoa Government v. Amani, 2 A.S.R.3d 71](references/multiple-clients.md) · Chrome retrieved the March 24, 1998 Trial Division order on December 16. Only the High Court order and footnotes are retained as judicial text. Publisher headnotes and commentary are excluded. The [Bar committee page](https://asbar.org/ethics-and-grievance-committee/) directs complaints to the committee without providing an opinion archive.
+
+## Advisory opinion review
+
+[American Samoa Government v. Amani, 2 A.S.R.3d 71](https://asbar.org/case-law/2asr3d71/) — Track which public defender represented each co-defendant. The trial court allowed one lawyer to withdraw and denied the other two requests. Compare HCR 104 and the later Majhor order. The incorporated edition and a local advisory series remain unverified.

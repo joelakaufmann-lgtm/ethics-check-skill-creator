@@ -1,13 +1,13 @@
 # Vermont build notes
 
-**Partial · December 16, 2026.** Use these texts to identify relevant provisions and trace changes. The Judiciary’s older files omit later amendments. Selected order summaries appear before the historical text. This collection does not provide a consolidated current code.
+**Complete by category · December 16, 2026.** Use these texts to identify relevant provisions and trace changes. The Judiciary’s older files omit later amendments. Selected order summaries appear before the historical text. This collection does not provide a consolidated current code.
 
 ## Scope
 
 - [V.R.Pr.C.](references/rpc.md) covers the 63 rule identifiers in the 157-page PDF, including repeal entries at 1.15C and 2.2. It reflects changes effective May 9, 2016, with no verified final currency date. Later orders for 2017, 2018, 2019 and 2022 are linked separately. Check 1.6(c) and (d), 1.15A(b) and 8.4(g) in particular before relying on the older language.
 - [Discipline](references/disciplinary-procedure.md) covers A.O. 9 Rules 1–28 through April 1, 2021. Read the 2025 and 2026 changes to screening, independent review, public access, filing, service and notices first.
 - [Admission](references/admission-discipline.md) covers Rules 1–29 from the Board’s July 1, 2026 unofficial edition. The October 27, 2026 order removing exam attempt restrictions takes effect January 1, 2027. Check for further orders and individual transition issues.
-- [Conflict opinion index](references/opinions-index.md) contains 145 linked identifiers from one Vermont Bar Association topic page. There were 246 link occurrences and 172 distinct destinations. We retained multiple links for 27 labels. Except for the two URLs behind 98-13, we have not compared the individual PDFs. No general issue date, revision, holding or status check was conducted. No advisory opinion texts are bundled. The [Supreme Court decision, 2009 VT 115](references/ethics-ruling.md) is a separate disciplinary adjudication.
+- [Conflict opinion index](references/opinions-index.md) contains 145 linked identifiers from one Vermont Bar Association topic page. There were 246 link occurrences and 172 distinct destinations. We retained multiple links for 27 labels. Except for the two URLs behind 98-13, we have not compared the individual PDFs. No general issue date, revision, holding or status check was conducted. The private Bar texts remain external. Two Judicial Ethics Committee opinions cover practicing probate judges. The [Supreme Court decision, 2009 VT 115](references/ethics-ruling.md) is a separate disciplinary adjudication.
 
 ## Collection and reuse
 
@@ -67,3 +67,15 @@ The pair was requested concurrently before the archived Bar access record was co
 ## Authority and scope review
 
 [Vermont Bar Association Opinion 98-13](https://www.vtbar.org/wp-content/uploads/2021/03/98-13.pdf) — Both indexed PDFs for 98-13 were byte-identical, each 110,933 bytes. Count one document. Check the conflict between representing a criminal defendant and a separate client appearing as a prosecution witness against the current rules. This file comparison establishes neither continuing validity nor reuse rights.
+
+## December 16, 2026 · Additional sources and reuse
+
+[JEC 30 and 32](references/public-advisories.md) are two court-published 2024 responses for practicing probate judges. [Administrative Order 35](https://www.vtcourts.gov/sites/default/files/documents/Committee-AO35.pdf) directs publication of redacted opinions, preserves confidentiality of the other records and permits consideration of reliance without immunity. See the [Judiciary index](https://www.vtcourts.gov/about-vermont-judiciary/boards-and-committees/judicial-ethics). The [access notice](https://www.vtcourts.gov/robots.txt) permits the two media paths. The site retains its general rights. Only the public rulings are reproduced. Electronic envelope identifiers and signatures were omitted. This follow-up used no Bar requests.
+
+The project treats the identified rulings as official texts under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This limited assessment does not grant a licence to the issuing site, other opinions, editorial material or private bar guidance. Consult the original before quoting and verify current law and subsequent treatment.
+
+The [offline builder](../../tools/build_east26.py) checks the PDF editions. Verify all OCR, especially numbers, punctuation and omissions at redactions. The stage omits signature graphics. No attempt was made to identify requesters.
+
+## Advisory opinion review
+
+[Vermont Judicial Ethics Committee Opinion 32](https://www.vtcourts.gov/media/18627) — Compare serving as deputy prosecutor in another county with criminal defense association membership under Opinion 30. The advice concerns practicing probate judges. Reliance gives no immunity under Administrative Order 35. The Bar texts remain external and rule compilations are historical.

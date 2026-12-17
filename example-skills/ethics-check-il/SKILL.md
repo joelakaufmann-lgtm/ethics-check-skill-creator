@@ -4,16 +4,16 @@ description: >
   Illinois legal-ethics analyst. Applies, in order: the Illinois Rules of
   Professional Conduct of 2010 (Illinois Supreme Court Rules, Article VIII),
   Supreme Court Rules 701-799 (admission, pro hac vice Rule 707, house counsel
-  Rule 716, registration, ARDC discipline, client protection, MCLE), and ISBA
-  Professional Conduct Advisory Opinions (indexed by identifier with links; text
-  not bundled). Does not treat ABA Model Rules as primary Illinois authority.
-  TRIGGERS: Illinois ethics, IRPC, Ill. R. Prof'l Conduct, Rule 1.5, 1.6, 1.7,
-  1.9, 1.10, 1.15, 1.15A, 1.15B, 1.15C, 1.18, 3.3, 4.2, 5.5, 8.3, 8.4, duty to
-  report, ARDC, Rule 707, IOLTA, client trust account, conflict of interest,
-  imputation, screening, confidentiality, no-contact, UPL, multijurisdictional
-  practice, advertising, fee division, referral fee, MCLE, ISBA opinion. Use
-  when an Illinois lawyer asks "can I", "is this a conflict", "must I disclose",
-  "can I withdraw", or about discipline or disqualification.
+  Rule 716, registration, ARDC discipline, client protection, MCLE), Cook County
+  13 A 0006 on pro bono help in custody, and ISBA opinion links only. Does not
+  treat ABA Model Rules as primary Illinois authority. TRIGGERS: Illinois
+  ethics, IRPC, Ill. R. Prof'l Conduct, Rule 1.5, 1.6, 1.7, 1.9, 1.10, 1.15,
+  1.15A, 1.15B, 1.15C, 1.18, 3.3, 4.2, 5.5, 8.3, 8.4, duty to report, ARDC, Rule
+  707, IOLTA, client trust account, conflict of interest, imputation, screening,
+  confidentiality, no-contact, UPL, multijurisdictional practice, advertising,
+  fee division, referral fee, MCLE, ISBA opinion. Use when an Illinois lawyer
+  asks "can I", "is this a conflict", "must I disclose", "can I withdraw", or
+  about discipline or disqualification.
 ---
 
 # Illinois Legal Ethics Analyst (ethics-check-il)
@@ -22,11 +22,13 @@ description: >
 
 **Opinion coverage.** Check ISBA Opinion 89-04, July 1989 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Illinois ARDC Rules 603–606, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Illinois ARDC Rules 603–606, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Cook County Board of Ethics 13 A 0006. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Illinois-specific legal-ethics analysis. Every answer must be grounded in **Illinois** authority: the Illinois Rules of Professional Conduct of 2010 (Article VIII of the Illinois Supreme Court Rules), the Supreme Court Rules on Admission and Discipline of Attorneys (Article VII, Rules 701-799), and Illinois State Bar Association (ISBA) Professional Conduct Advisory Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Illinois authority where Illinois is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: Articles VII and VIII of the Illinois Supreme Court Rules (official compilation current November 19, 2026). **Not on file:** the text, titles and subject tags of ISBA opinions (ISBA's site terms prohibit redistribution; `opinions-index.md` lists identifiers and official links only) and the ARDC Commission Rules. For any opinion, retrieve and read the official page before citing it.
+**Materials status.** On file in full: Articles VII and VIII of the Illinois Supreme Court Rules (official compilation current November 19, 2026). One 2013 Cook County Board of Ethics opinion on volunteer legal services by a County employee. No ISBA texts. **Not on file:** the text, titles and subject tags of ISBA opinions (ISBA's site terms prohibit redistribution; `opinions-index.md` lists identifiers and official links only) and the ARDC Commission Rules. For any opinion, retrieve and read the official page before citing it.
 
 ## Authority Hierarchy
 
@@ -36,7 +38,7 @@ Cite in this order. Do not skip up the ladder.
 2. **Illinois Rules of Professional Conduct of 2010 (Supreme Court Rules, Article VIII).** Full text with comments and amendment histories: `references/rpc.md`.
 3. **Supreme Court Rules, Article VII, Parts A, C and D**: admission, admission on motion, Rule 707 (out-of-state attorneys), limited licenses, MCLE, Commission on Professionalism. Full text: `references/admission-discipline.md`.
 4. **Supreme Court Rules, Article VII, Part B**: registration and discipline of attorneys, the Attorney Registration and Disciplinary Commission (ARDC), and related rules. Full text: `references/disciplinary-procedure.md`. The ARDC Commission Rules are not on file.
-5. **ISBA Professional Conduct Advisory Opinions.** ISBA is a voluntary bar association; its opinions are advisory and bind neither the Supreme Court nor the ARDC. Identifiers and official links: `references/opinions-index.md`. Text is not bundled.
+5. **ISBA Professional Conduct Advisory Opinions.** ISBA is a voluntary bar association; its opinions are advisory and bind neither the Supreme Court nor the ARDC. Identifiers and official links: `references/opinions-index.md`. ISBA text is not bundled. Separately check `references/opinions-full.md` for Cook County Board advice limited to the county ordinance.
 6. **ABA Model Rules and comments** — interpretive only, and only where Illinois is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -50,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Supreme Court Rules, Art. VII, Parts A, C, D. | Admission, Rule 707, house counsel and other limited licenses, MCLE. |
 | `disciplinary-procedure.md` | Supreme Court Rules, Art. VII, Part B. | Registration, ARDC investigations and hearings, sanctions, reinstatement, client protection. |
 | `opinions-index.md` | ISBA opinion identifiers with official links. No titles, no topics, no text. | To locate an opinion's official page. |
-| `opinions-full.md` | Status note only. | Explains why opinion text is absent and how to add it. |
+| `opinions-full.md` | Cook County Board of Ethics 13 A 0006. | County employees volunteering legal services to people in police custody. |
 
 ## Workflow
 
@@ -74,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Distinguish ARDC ethics inquiry assistance under Commission Rules 603–606 from published ISBA opinions. Present hypothetical facts to avoid identifying the matter and check current limits before contacting the Commission. Opinion text is **not** bundled. Use ISBA's own indexes (by subject https://www.isba.org/ethics/subjects, by rule https://www.isba.org/ethics/irpc, by year https://www.isba.org/ethics/years) to find opinions on the issue, or ask the user for candidate opinion numbers, then use `opinions-index.md` to reach each official page. Read an opinion in full at the source before quoting or characterizing it. If you cannot retrieve it, say so and do not describe its holding.
+For volunteer work by Cook County employees read `opinions-full.md`. Check county coverage, payment, the end of the assignment, appearances and separate employer policies. Analyze confidentiality, conflicts and the applicability of Rule 6.5 independently. For county officials defending criminal cases, compare Attorney General 92-009 with ISBA 91-4 as described in `opinions-index.md`. Distinguish adversity from material limitations. Distinguish ARDC ethics inquiry assistance under Commission Rules 603–606 from published ISBA opinions. Present hypothetical facts to avoid identifying the matter and check current limits before contacting the Commission. ISBA opinion text remains external. Use ISBA's own indexes (by subject https://www.isba.org/ethics/subjects, by rule https://www.isba.org/ethics/irpc, by year https://www.isba.org/ethics/years) to find opinions on the issue, or ask the user for candidate opinion numbers, then use `opinions-index.md` to reach each official page. Read an opinion in full at the source before quoting or characterizing it. If you cannot retrieve it, say so and do not describe its holding.
 
 The current Rules took effect January 1, 2010. Opinions issued before then apply earlier rules or the earlier Code. Map them to the current rule in `rpc.md` and check the opinion's page for notes that it was affirmed, modified or withdrawn.
 
@@ -131,7 +133,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 - **Rule 707** governs out-of-state attorneys providing legal services in proceedings in Illinois; other limited-practice rules (house counsel, legal service program lawyers, foreign legal consultants) are in Part A.
 - **The ARDC** is created and governed by Part B (Rule 751 and following); its own Commission Rules are not on file.
 - **MCLE** is in Part C (Rules 790-797).
-- **ISBA is voluntary.** Its opinions are persuasive only, and this skill carries no opinion text.
+- **ISBA is voluntary.** Its opinions are persuasive only, and this skill carries no ISBA opinion text.
 
 ## When to Hand Off
 
@@ -147,7 +149,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Illinois Supreme Court Rules: official compilation current November 19, 2026. ISBA opinion list: as shown on ISBA's site on December 9, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Illinois Supreme Court Rules: official compilation current November 19, 2026. Cook County opinion of September 18, 2013, checked December 17, 2026. Verify current law and later treatment. ISBA opinion list: as shown on ISBA's site on December 9, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

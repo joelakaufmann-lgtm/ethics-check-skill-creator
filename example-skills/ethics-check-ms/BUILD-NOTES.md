@@ -1,6 +1,8 @@
 # ethics-check-ms — Build Notes
 
-Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ms.py`, `tools/jurisdictions/ms.py`). **Status: Partial.** Conduct rules, discipline rules and admission rules are on file in full. No Bar opinion texts. The court-rule citations are indexed.
+Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ms.py`, `tools/jurisdictions/ms.py`). **Status: Complete by category.** Conduct rules, discipline rules and admission rules are on file in full. No Bar opinion texts. The court-rule citations are indexed.
+
+Three Commission rulings, excluding the fact submissions. Check each requestor’s circumstances.
 
 ## Sources
 
@@ -11,7 +13,7 @@ All three are linked from the State of Mississippi Judiciary's "MS Rules of Cour
 | `references/rpc.md` | "Mississippi Rules of Professional Conduct", https://courts.ms.gov/research/rules/msrulesofcourt/rules_of_professional_conduct.pdf (143 pages, 613,842 bytes, file date Jul 6, 2026, SHA-256 `be2e0b1c67718d2edc43369e88da59569874d8888ef4b75c4ff81c7e5cff6fad`) | Preamble, Scope, Terminology, 57 rules (Rule 1.1 to Rule 8.5), Comment and Code Comparison after each rule; 355,267 characters of text. Headed "Effective July 1, 1987"; latest amendment note July 1, 2026 |
 | `references/disciplinary-procedure.md` | "Rules of Discipline for the Mississippi State Bar", https://courts.ms.gov/research/rules/msrulesofcourt/rules_of_discipline.pdf (40 pages, 213,163 bytes, file date Nov 23, 2026, SHA-256 `322b7485670e656f029aec18cdb94ccee0d77414efd179ab8dbadbc8575da7ca`) | Grounds for Discipline and 29 rules; 90,815 characters. Headed "Effective January 1, 1984" |
 | `references/admission-discipline.md` | "Rules Governing Admission to the Mississippi Bar", https://courts.ms.gov/research/rules/msrulesofcourt/rules_admission_msbar.pdf (42 pages, 310,804 bytes, file date Mar 18, 2026, SHA-256 `b83c713a3f117dc9f61d87b0acb7b907167428542faf911b2e5a10a5e693a104`) | Rules I to XIV; 108,317 characters. Title page "Including Amendments Through May 30, 2019"; one note "[Amended effective November 10, 2022.]" |
-| `references/opinions-index.md`, `opinions-full.md` | court references | 33 numbers, one supplement, no opinion texts |
+| `references/opinions-index.md`, `opinions-full.md` | court references | 33 Bar numbers and one Bar supplement, with separate Commission rulingss |
 
 Method: the court site refuses scripted requests (HTTP 403 with a browser-challenge page on 2026-12-09), so the pages were read in a web browser on 2026-12-10. No challenge asking for proof of being human appeared. The three PDFs were saved by the browser itself as whole files (not copied as text in slices, so no slice hashes apply); the SHA-256 values above are of the saved files. Text was extracted with `pdftotext -layout`; page numbers were removed and `##` markers added. Nothing else was changed.
 
@@ -54,3 +56,13 @@ The [index](references/opinions-index.md) extracts 33 distinct MSB opinion numbe
 ## Authority and scope review
 
 [Mississippi Judiciary conduct rules, code comparisons and comments](https://www.courts.ms.gov/research/rules/msrulesofcourt/rules_of_professional_conduct.pdf) — The court publication cites 33 MSB opinion numbers and a separate supplement. For No. 80 compare the Rule 1.7 reference with the Rule 4.3 supplement citation. Obtain both originals and later treatment from the issuer. These citations provide no permission for copying Bar texts.
+
+## December 16 supplemental sources and reuse
+
+See the [Mississippi Ethics Commission process](https://www.ethics.ms.gov/ethicslaws/opinion-process) and [Title 25, Chapter 4](https://www.ethics.ms.gov/ethicsingovernmentlaws), especially § 25-4-17(i). Statutory protection depends on the individual and facts presented. These are issued Commission opinions, not private submissions or unratified staff correspondence. [20-050-E](https://www.ms.gov/msec/ethics/Opinion/Document/20050.pdf), [23-027-E](https://www.ms.gov/msec/ethics/Opinion/Document/23027.pdf) and [26-002-E](https://www.ms.gov/msec/ethics/Opinion/Document/26002.pdf) are dated December 4, 2020, January 12, 2024 and March 6, 2026. Publication years and identifiers can differ. The question, answer, legal provisions and analysis are retained. Read omitted Section II in the original before applying.
+
+The limited reuse basis for these official rulings or court enactments is the government edicts principle described in [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a source-specific assessment. No general website or private association license is claimed. Rebuild the supplement with `tools/build_central26.py`. Whitespace was normalized. Check original pagination, symbols, dates and subsequent action.
+
+## Advisory opinion review
+
+[Mississippi Ethics Commission 20-050-E](https://www.ms.gov/msec/ethics/Opinion/Document/20050.pdf) — Three statutory rulings concern public legal work, contracting authority and financial interests. Read the redacted facts in each original before using the analysis. Section II is omitted from the research copies. Bar opinions remain external.

@@ -40,3 +40,7 @@ Verify the underlying opinion, any supplement and later authority through The Mi
 | 104 | 1.15 |
 | 105 | 1.16 |
 | 106 | 1.9 |
+
+## Public authority supplement
+
+Three Commission rulings, excluding the fact submissions. Check each requestor’s circumstances. See [selected texts](opinions-full.md) and the [scope and source record](../BUILD-NOTES.md). Read the omitted facts in the original and check actual authority over the public contract, the work dates and financial relationships.

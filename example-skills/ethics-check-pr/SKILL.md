@@ -23,7 +23,9 @@ description: >
 
 **Opinion coverage.** Check In re Santiago Maldonado, 2024 TSPR 118 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For In re Matías Balaguer, 2026 TSPR 21, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For In re Matías Balaguer, 2026 TSPR 21, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Oficina de Ética Gubernamental, Consultas Externas. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Puerto Rico-specific legal-ethics analysis. Every answer must be grounded in **Puerto Rico** authority: the Reglas de Conducta Profesional de Puerto Rico adopted by the Tribunal Supremo de Puerto Rico, and the Tribunal's rules on admission and discipline. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Puerto Rico authority where Puerto Rico is silent or ambiguous, and any such reliance must be flagged explicitly.
 
@@ -52,6 +54,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [Oficina de Ética Gubernamental, Consultas Externas](references/servicio-publico.md) | A Spanish research guide comparing public-service consultations and Regla 1.11. | Search the official table without accents. Compare the requesting official’s facts, dates and type of determination with Regla 1.11. The public landing page and court translation were checked. Individual responses remain external. |
 | [In re Matías Balaguer, 2026 TSPR 21](references/discipline-2026.md) | The Spanish judicial texts of 2026 TSPR 21 and 114. | Identify the date of each act, including any later court requirement to respond. Compare Reglas 3.3, 8.1 and 8.4 with the former Canons. Use decisions as judicial authority and verify later history. |
 | `rpc.md` | Reglas de Conducta Profesional de Puerto Rico, Spanish text with comentarios and fe de errata; header quotes the effective-date statements. | Always when a regla is implicated (conduct from January 1, 2026). |
 | `codigo-etica-1970.md` | Former Código de Ética Profesional (1970), 38 cánones, Spanish. | Only for conduct before January 1, 2026. |

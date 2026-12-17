@@ -54,3 +54,13 @@ Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `nm.
 ## Authority and scope review
 
 [New Mexico State Bar advisory opinion directory](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) — The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located.
+
+## Additional verification · December 16, 2026
+
+The [Commission’s February 2, 2024 minutes, agenda item 5](https://www.sec.nm.gov/wp-content/uploads/2024/03/Meeting-Minutes-for-2024-02-02.pdf) identify 2023-07 and 2024-01. For public outside counsel, verify procurement authority, the selection process and the actual fee arrangement. Compare both final opinions with the law in force on the engagement date, then address fees, conflicts and independence separately under the lawyer rules. The record describes changes before approval, so do not quote an earlier meeting packet as adopted text.
+
+The [Commission’s publication policy](https://www.sec.nm.gov/advisory-opinions/) distinguishes public formal rulings with conditional effect from confidential staff responses. Final texts were unavailable from the linked database in this review. No unverified draft, confidential request, informal response or Bar text is included.
+
+## Advisory opinion review
+
+[New Mexico State Ethics Commission, February 2, 2024 minutes](https://www.sec.nm.gov/wp-content/uploads/2024/03/Meeting-Minutes-for-2024-02-02.pdf) — For contingent-fee contracts check both formal opinions and the procurement law on the engagement date. The minutes record edits before adoption of 2024-01. The meeting packet cannot substitute for the final text. Bar advice remains separate.

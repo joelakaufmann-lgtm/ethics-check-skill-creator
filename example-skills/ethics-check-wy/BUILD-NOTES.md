@@ -59,3 +59,15 @@ The [Wyoming Supreme Court order of July 10, 2003](https://www.wyocourts.gov/app
 ## Authority and scope review
 
 [Wyoming Supreme Court 2003 order, printed page 32](https://www.wyocourts.gov/app/uploads/2025/01/bardis_2003071000-1.pdf) — Historical section 25 describes written advice, Board approval and possible publication in Wyoming Lawyer. Distinguish the requester’s reliance from another lawyer’s. The later disciplinary Rule 25 addresses costs. Verify the operative authority before claiming a defense. No redistributable opinion series confirmed.
+
+## Additional verification · December 16, 2026
+
+[May 10, 1983, AGO 1983-008](https://wyoleg.gov/InterimCommittee/2019/05-20191024AGOpiniononCountyBoardRep.pdf) appears in Wyoming legislative committee materials. Read the opening question, then locate the particular board by name. The discussion of a weed and pest control district at the end is a useful comparison for statutory independence. Confirm who has authority to instruct counsel, how the entity was formed, whether litigation could put the two clients in opposition and who can consent. Compare the current enabling statute, public-lawyer restrictions and Wyoming Rules 1.7, 1.11 and 1.13 before advising.
+
+Only a research pointer is provided. A formal opinion in a public meeting record alone did not establish permission or sufficient legal effect for republication. Confirm the scan before citing. This is separate from Bar Counsel advice.
+
+See [the index](references/opinions-index.md) for the second locator, the rule version and the separate Attorney General lead. Searchable court materials confirmed the subject and limited reliance rule. The court’s access file returned HTTP 403, so no court copy was taken.
+
+## Advisory opinion review
+
+[Wyoming Judicial Ethics Advisory Committee 2016-03](https://www.wyocourts.gov/app/uploads/2025/02/201603.pdf) — Identify the municipal judge’s own court and the scope of the criminal defense practice. Compare the December 2025 version of Rule 6(d) before asserting good-faith reliance. The separate county-client question is addressed in AGO 1983-008. Both remain external.

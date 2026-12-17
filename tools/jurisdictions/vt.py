@@ -8,9 +8,9 @@ DATA = dict(
     practice, Vermont bar admission and UBE transfer, legal interns, Professional
     Responsibility Program complaints, A.O. 9 procedure and Vermont Bar Association
     conflict opinion research. Includes historical rule texts, selected later court
-    orders by effective date and an index of conflicts opinion links. Partial
-    coverage. Verify amendments, current authority and full opinions independently.""",
-    body="""**Partial research collection, December 16, 2026.** The conduct PDF includes 2016 changes. The discipline PDF ends April 1, 2021. The admission rules are an unofficial July 1, 2026 edition. Each reference opens with later orders to check. Do not present these historical files as current compilations.
+    orders by effective date and an index of conflicts opinion links. Two 2024 judicial opinions cover practicing
+    probate judges. Verify amendments, current authority and full opinions independently.""",
+    body="""**Complete by category with historical rules and practicing probate judge opinions only, December 16, 2026.** The conduct PDF includes 2016 changes. The discipline PDF ends April 1, 2021. The admission rules are an unofficial July 1, 2026 edition. Each reference opens with later orders to check. Do not present these historical files as current compilations.
 
 ## Establish the governing version
 
@@ -27,7 +27,8 @@ DATA = dict(
 - **Admission.** Open `references/admission-discipline.md`. Distinguish examination, score transfer, admission without examination, character and fitness, and intern supervision. For attempt limits compare Rules 9 and 13 with the order effective January 1, 2027. Verify the applicable date and paragraph lettering. Do not extrapolate to federal admission or pro hac vice.
 - **Discipline.** Open `references/disciplinary-procedure.md`. Distinguish screening, assistance, referral, dismissal, formal charges and review. Locate the written decision and check the applicable version of Rule 12.D before computing a deadline. For proceedings from July 2026, verify amended Rules 13.D, 15, 16.B, 17.C, 18 and 27.A on filing, confidentiality, service and notice. Consult counsel immediately if a deadline or disclosure risk is imminent.
 - **Discipline decision.** Read `references/ethics-ruling.md` for 2009 VT 115. Distinguish recording a witness from falsely denying the recording. Compare Rules 4.1 and 8.4(c) in the majority with the separate opinions at ¶¶ 26 and 30. Verify later amendments.
-- **Advisory opinions.** `references/opinions-index.md` covers only the Vermont Bar Association conflicts topic. `references/opinions-full.md` explains the missing texts and points to disciplinary decisions. Follow each relevant link, compare duplicate versions, verify the original date, rules applied, subsequent changes and status before citing. If a text is missing, report a research lead only. Never infer a holding from a title, topic or identifier.
+- **Practicing judges.** See `references/public-advisories.md` for JEC 30 and 32. Distinguish criminal defense association membership from serving as prosecutor in a separate county. Verify the scans, Judicial Code, statutes and Administrative Order 35 before relying on advice. Check client duties separately.
+- **Bar advisory opinions.** `references/opinions-index.md` covers only the Vermont Bar Association conflicts topic. `references/opinions-full.md` explains the missing texts and points to disciplinary decisions. Follow each relevant link, compare duplicate versions, verify the original date, rules applied, subsequent changes and status before citing. If a text is missing, report a research lead only. Never infer a holding from a title, topic or identifier.
 
 ## Respond
 

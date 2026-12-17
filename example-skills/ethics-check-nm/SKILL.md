@@ -22,7 +22,9 @@ description: >
 
 **Opinion coverage.** Check New Mexico Advisory Opinion 1988-8 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For New Mexico State Bar advisory opinion directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For New Mexico State Bar advisory opinion directory, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for New Mexico State Ethics Commission, February 2, 2024 minutes. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces New Mexico-specific legal-ethics analysis. Every answer must be grounded in **New Mexico** authority: the New Mexico Rules of Professional Conduct (Rule Set 16 NMRA) and the other Supreme Court rule sets on file. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Mexico authority where New Mexico is silent or ambiguous, and any such reliance must be flagged explicitly.
 
@@ -75,7 +77,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Use `opinion-locators.md` to narrow the search. The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located. No ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+For public contingent-fee engagements, compare final State Ethics Commission opinions 2023-07 and 2024-01. The meeting minutes record changes to the draft. Verify procurement law, fee limits and independent judgment separately. See the external source check in `BUILD-NOTES.md`. Use `opinion-locators.md` to narrow the search. The 275 PDF links yield 100 printed labels and 97 URLs. The labels 1984-5 and 2001-1 each lead to two addresses. Verify the PDF captions independently before citing. No public reprint grant was located. No ethics advisory opinions are bundled. Open `opinions-index.md` for where the State Bar of New Mexico publishes them. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

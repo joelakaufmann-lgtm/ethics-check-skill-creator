@@ -4,7 +4,7 @@
 
 Use the exact identifier, including leading zeros. Compare the first page and later treatment with an authorized copy before identifying a holding. Pay particular attention to the unusual entries 01-93, 01-94 and 02-94. Their dates and numbering need independent confirmation. A listed number can refer to guidance that was withdrawn, vacated or superseded in whole or in part. Absence from this list carries no implication about publication or status.
 
-For later guidance consult the [Arizona Supreme Court Attorney Ethics Advisory Committee](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee). Keep its EO numbers separate from the entries below. See [opinion verification](opinions-full.md) and the separate [unauthorized practice checklist](upl-opinions.md).
+For later guidance consult the [Arizona Supreme Court Attorney Ethics Advisory Committee](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee). Keep its EO numbers separate from the entries below. For a different series see the [historical Attorney General letter](opinions-full.md) and the separate [unauthorized practice checklist](upl-opinions.md).
 
 | Opinion | Recorded year |
 |---|---|

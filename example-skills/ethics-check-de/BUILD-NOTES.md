@@ -1,6 +1,6 @@
 # ethics-check-de — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_de.py`, `tools/jurisdictions/de.py`). **Status: Partial.** Conduct rules with comments, disciplinary procedure, and admission and related rules are on file. No ethics opinion text is bundled; the Delaware State Bar Association's opinions are listed by number with links.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_de.py`, `tools/jurisdictions/de.py`). **Status: Complete by category.** Conduct rules with comments, disciplinary procedure, and admission and related rules are on file. JEAC 2004-2 and 2026-1 address entering judicial office. The Delaware State Bar Association's opinions are listed by number with links.
 
 ## Sources
 
@@ -30,7 +30,7 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers, running page he
 
 ## Known gaps and cautions
 
-1. **No ethics opinion text.** 80 opinion numbers are listed (1979-3 to 2021-1); two of them (1983-2, 1998-2) have no link on the publisher's page. For eight rows (those two and six others) the rule references could not be separated from the summary, and the row says "see the index page". The links were not tested.
+1. **No State Bar Association opinion text.** 80 opinion numbers are listed (1979-3 to 2021-1); two of them (1983-2, 1998-2) have no link on the publisher's page. For eight rows (those two and six others) the rule references could not be separated from the summary, and the row says "see the index page". The links were not tested.
 2. The index page says the Committee issued no opinions for 2002, 2005 and 2012 to 2020.
 3. **No case annotations**, as explained above. Delaware disciplinary decisions are not on file.
 4. The conduct rules print no edition date; the "as amended through 11-18-25" label comes from the file's embedded title.
@@ -63,3 +63,15 @@ A browser-saved copy of the DSBA opinion PDFs would not by itself allow bundling
 ## Authority and scope review
 
 [Delaware Public Integrity Commission 00-09](https://depic.delaware.gov/wp-content/uploads/sites/48/2024/12/1991-2023-Personal-or-Private-Interest.pdf) — For a government board adviser whose own lawyer appears before the board, compare the discussion at 00-09 with current conflict rules. Under 29 Del. C. § 5807(d)(4) the Commission publishes summaries. These do not establish the complete advice or rights to reprint the separate DSBA series.
+
+## December 16, 2026 · Additional sources and reuse
+
+[JEAC 2026-1 and 2004-2](references/public-advisories.md) are [court-published advisory opinions](https://courts.delaware.gov/jeac/). [Court on the Judiciary Rule 18](https://courts.delaware.gov/jeac/rules.aspx) specifies the voting and publication process, and gives the relying requester a limited evidentiary use. These are judicial ethics texts for lawyers entering judicial office. The remaining firm’s responsibilities and the DSBA opinion series require separate checks. The [court access notice](https://courts.delaware.gov/robots.txt) does not list these forms as excluded. Use the 2026 source image to verify the redactions and Rule 2.11 language. The 2004 publication predates renumbering.
+
+The project treats the identified rulings as official texts under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This limited assessment does not grant a licence to the issuing site, other opinions, editorial material or private bar guidance. Consult the original before quoting and verify current law and subsequent treatment.
+
+The [offline builder](../../tools/build_east26.py) checks the PDF editions. Verify all OCR, especially numbers, punctuation and omissions at redactions. The stage omits signature graphics. No attempt was made to identify requesters.
+
+## Advisory opinion review
+
+[Delaware JEAC 2026-1](https://courts.delaware.gov/forms/download.aspx?id=347998) — Compare JEAC 2004-2 before using this 2026 opinion about payment of fees after leaving a law firm for the bench. Check financial ties, case-specific disqualification and who may invoke Rule 18(c). The DSBA series remains external.

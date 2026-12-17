@@ -2,33 +2,33 @@
 type: Checklist
 title: Kansas
 description: Trace older references to Rule 226 through the renumbering record.
-tags: [ethics, us, partial, ks]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+tags: [ethics, us, complete, ks]
+generated: { by: Codex, at: 2026-12-17T08:07:05Z }
 sources:
   - id: example-skills-ethics-check-ks-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ks/BUILD-NOTES.md
     title: Kansas build notes
     pinpoint: Sources, edition and coverage
-    sha256: edb00ae3806bb768b5adf6ad59a1e8d4138414f461848c18fe0650b9bfda3dc0
-    last_checked: 2026-12-16
+    sha256: e1557646758f83d49819783c0b54cf9276d20fa31091de2eb7780321720ee666
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Kansas
 document_kind: research-guide
 trigger: Trace older references to Rule 226 through the renumbering record.
 origin: seeded
 code: ks
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Kansas
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-ks](../../example-skills/ethics-check-ks/SKILL.md) · [Build notes](../../example-skills/ethics-check-ks/BUILD-NOTES.md)
+**Complete** · [ethics-check-ks](../../example-skills/ethics-check-ks/SKILL.md) · [Build notes](../../example-skills/ethics-check-ks/BUILD-NOTES.md)
 
-The 2026 court rule book includes conduct, admission, discipline and CLE rules. Two published opinions have links only. [Library entry](../../example-skills/README.md)
+Read the recodification record before using a historical rule number. Two local conflict opinions address relationships between government office and law practice. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ For an older reference to Rule 226, consult the renumbering history under Rule 2
 ## December 16, 2026 source check
 
 [Kansas Bar Legal Ethics Opinion 92-5](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=95) — The court’s succession handbook reproduces this 1992 opinion on copying a client file. Check whether counsel was paid in full, discharged and facing any pending action before comparing the file request with current KRPC 1.16(d). Court hosting alone does not establish reuse rights for the bar opinion.
+
+## Advisory opinion review
+
+[Kansas Commission on Governmental Standards and Conduct 1997-15](https://www.kansas.gov/kpdc-opinion/opinion/view/971) — Two historical local-conflict opinions concern a city attorney’s law partner and a municipal judge’s continuing firm work. Check which person or firm contracts with the city and distinguish statutory disclosures from professional or judicial disqualification. Consult KBA texts separately.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -55,7 +61,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-ks/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-ks/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-ks/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-ks/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ks/references/opinions-full.md) | KBA 92-5 and 15-01, links only |
+| [Opinion leads](../../example-skills/ethics-check-ks/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-ks/references/opinions-full.md) | Two historical local-government opinions on law-firm interests. The portal dates differ from the letters. |
 
 ## Compare
 

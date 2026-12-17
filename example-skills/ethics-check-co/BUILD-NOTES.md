@@ -1,6 +1,6 @@
 # ethics-check-co — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_co.py`, `tools/jurisdictions/co.py`). **Status: Partial.** Conduct, discipline and admission rules are on file from official sources, but the conduct and discipline rules are a 2023 official volume plus the later court orders, not one consolidated current text. No ethics opinions.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_co.py`, `tools/jurisdictions/co.py`). **Status: Complete by category.** Three Colorado Supreme Court board opinions on lawyers serving as part-time judges. The separate Colorado Bar Association series remains external. Conduct, discipline and admission rules are on file from official sources, but the conduct and discipline rules are a 2023 official volume plus the later court orders, not one consolidated current text. No Colorado Bar Association opinion texts.
 
 ## Why the rule text is in two parts
 
@@ -15,7 +15,7 @@ The Colorado Supreme Court's current consolidated rules are published through Le
 | `references/disciplinary-procedure.md` Part 2 | Same 2023 volume, Colorado Rules of Civil Procedure, Chapter 20 | C.R.C.P. 241 to 244, 65 headings |
 | `references/disciplinary-procedure.md` Part 1 | Rule Changes 2025(24), 2025(27), 2026(03), same list | Clean version of each order |
 | `references/admission-discipline.md` | Office of Attorney Regulation Counsel, "Chapter 18—Rules Governing Admission to the Practice of Law in Colorado", stamped "Updated through Rule Changes 2026(04)", https://www.coloradolegalregulation.com/PDF/BLE/Colorado%20Rules%20of%20Admission%20March%202026.pdf ; Rule Change 2026(15) from the court's list | 46 rule headings; one later order |
-| `references/opinions-index.md`, `opinions-full.md` | Pointer only | none |
+| `references/opinions-index.md` | Pointer only | none |
 
 Method: the 2023 volume prints comments and annotations in two columns, so it was extracted with `pdftotext -raw`, which reads column by column and keeps end-of-line hyphens; running heads and page numbers were removed; print line breaks were kept. The volume's "ANNOTATION" blocks (case notes and law-review lists) and the law-review notes under part headings are left out; source notes, editor's notes and comments are kept. Orders and the admission PDF were extracted with `pdftotext -layout`. Each order prints a marked-up version and then a clean version; the builder keeps the second half, found where the first heading recurs. Requests were made one at a time; the regulator's site asks for a ten-second crawl delay, which was observed.
 
@@ -23,7 +23,7 @@ Method: the 2023 volume prints comments and annotations in two columns, so it wa
 
 - Rules and orders are court-adopted. The 2023 volume is a state legislative publication; `content.leg.colorado.gov/robots.txt` does not disallow the file path. `coloradojudicial.gov/robots.txt` and `coloradolegalregulation.com/robots.txt` do not disallow the files used.
 - Case annotations in the 2023 volume were left out as a precaution and to keep the file usable.
-- **Opinions: not bundled.** The Colorado Bar Association's Formal Ethics Opinions page (https://www.cobar.org/ethicsopinions) permits reproduction by libraries, by practitioners for their own and their firm's use, and for classroom teaching, and states "All other copyright interests are expressly reserved". The site footer reads "Copyright © 2026. Colorado Bar Association" with a "License Agreement" link that leads nowhere. A pointer file is shipped.
+- **Association opinions remain external.** The Colorado Bar Association's Formal Ethics Opinions page (https://www.cobar.org/ethicsopinions) permits reproduction by libraries, by practitioners for their own and their firm's use, and for classroom teaching, and states "All other copyright interests are expressly reserved". The site footer reads "Copyright © 2026. Colorado Bar Association" with a "License Agreement" link that leads nowhere. A pointer file is shipped.
 
 ## Known gaps and cautions
 
@@ -61,3 +61,15 @@ Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `co.
 ## Authority and scope review
 
 [Colorado Bar Association status directory](https://www.cobar.org/ethicsopinions) — The first list flags 12 withdrawals. Check 136 alongside the directory’s note on ABA 496. Confirm dates for 151 against the actual PDF. The classroom, practitioner and library copying terms do not expressly authorize public redistribution.
+
+## Additional official texts · December 16, 2026
+
+[Source index and texts](references/opinions-full.md) · Three Colorado Supreme Court board opinions on lawyers serving as part-time judges. The separate Colorado Bar Association series remains external.
+
+[Chief Justice Directive 94-01, amended August 13, 2024, XIII(A)](https://www.coloradojudicial.gov/sites/default/files/2024-08/CJD%2094-01%20Judicial%20Ethics%20Advisory%20Board%20Amended%20August%2013%202024.pdf) assigns evidentiary effect to compliance with a written Board opinion in showing a good-faith effort. Neither the Colorado Commission on Judicial Discipline nor the Supreme Court is bound. The [court directory](https://www.coloradojudicial.gov/judicial-ethics-advisory-board) links the issued texts. The selections concern legal work by dual-role lawyers. They cannot resolve a separate lawyer discipline issue. The limited reuse assessment covers the formally issued government legal texts and their specific legal effect under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a project assessment. Separate bar publications, editorial material and private guidance remain excluded.
+
+Rebuild this supplement separately with `python3 -I tools/build_west26.py SOURCE NEW_STAGE`. Use the pinned PDF editions and Chrome body text captures in the builder. The earlier opinion status notes describe the base collection. Verify against the published source and check subsequent action before quotation or reliance.
+
+## Advisory opinion review
+
+[Colorado Judicial Ethics Advisory Board 2025-02](https://www.coloradojudicial.gov/sites/default/files/2025-07/C.J.E.A.B.%20Ad.%20Op.%202025-02.pdf) — Compare 2025-02 and 2023-01 for prosecutorial work in the same and adjoining districts and 2022-04 for former-client assistance. These opinions apply the judicial code. A written opinion can support good faith. Verify lawyer conflicts independently.

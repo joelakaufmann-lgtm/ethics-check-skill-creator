@@ -1,6 +1,6 @@
 # U.S. Virgin Islands · December 16, 2026
 
-**Partial.** Four court rule publications and [Sekou v. Moorhead, 2020 VI 4](references/ethics-ruling.md) are available as research copies. No complete order history, current compilation, agency forms, federal local rules, advisory opinions, statutes or other case law. No independent practitioner review.
+**Partial.** Four court rule publications and [Sekou v. Moorhead, 2020 VI 4](references/ethics-ruling.md) are available as research copies. No complete order history, current compilation, agency forms, federal local rules, advisory opinions, statutes or comprehensive case law. See the later 2021 VI 24 research note below. No independent practitioner review.
 
 ## Inputs and checks
 
@@ -42,3 +42,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [Historical Territorial Court Rule 303](https://superior.vicourts.org/court_rules/part_ix_virgin_islands_bar/rule_303_professional_responsibility) — A legacy Superior Court page retains the Territorial Court’s disciplinary framework and committee terminology. Start with Supreme Court Rule 207.2 and the transition in 207.28. Verify current intake with Disciplinary Counsel. The historic rule supplies no authority to distribute advisory files.
+
+## Public source supplement · December 17, 2026
+
+[In re Virgin Islands Bar Association, 2021 VI 24](references/multijurisdictional.md) · Chrome retrieved the court PDF and Rule 211 from the judiciary. The searchable text of the opinion has OCR errors. Added a paragraph guide and direct link only. The rulemaking decision is separate from a lawyer ethics advisory.
+
+## Advisory opinion review
+
+[In re Virgin Islands Bar Association, 2021 VI 24](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Opinions/Published/2021/Opinion-In%20Re%20Virgin%20Islands%20Bar%20Association%20SCT-Misc-2021-0024.pdf) — Read paragraphs 13–15 for work before the oath, including communication with local counsel and limits on appearances and demand letters. Check paragraph 19 and later amendments before relying on a temporary-practice exception.

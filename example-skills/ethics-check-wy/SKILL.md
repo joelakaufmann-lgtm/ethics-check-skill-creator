@@ -23,7 +23,9 @@ description: >
 
 **Opinion coverage.** Check Wyoming State Bar client-file retention guidance and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Wyoming Supreme Court 2003 order, printed page 32, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Wyoming Supreme Court 2003 order, printed page 32, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Wyoming Judicial Ethics Advisory Committee 2016-03. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Wyoming-specific legal-ethics analysis. Every answer must be grounded in **Wyoming** authority: the Wyoming Rules of Professional Conduct for Attorneys at Law, the Wyoming Rules of Disciplinary Procedure, the Rules and Procedures Governing Admission to the Practice of Law, the Rules Governing the Wyoming State Bar and the Authorized Practice of Law, and the Rules Governing Contingent Fees for Members of the Wyoming State Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Wyoming authority where Wyoming is silent or ambiguous, and any such reliance must be flagged explicitly.
 
@@ -50,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | Rules of Professional Conduct for Attorneys at Law: Preamble, Scope, Rules 1.0 to 8.5 and Appendix I, with comments and history notes. Two versions each of Rule 1.15 and Rule 6.1. | Always when a rule is implicated. |
 | `admission-discipline.md` | Part 1 admission rules; Part 2 State Bar and authorized-practice rules (including Rule 8, pro hac vice admission); Part 3 contingent fee rules and Part 4 State Bar Rule 10 amendment. Read the cautions in its header. | Admission, pro hac vice, authorization to practice, contingent fee agreements. |
 | `disciplinary-procedure.md` | Wyoming Rules of Disciplinary Procedure, Rules 1 to 27 (two versions of ten rules). | Complaints, Bar Counsel, the BPR, the ROC, discipline, reciprocal discipline, reinstatement. |
-| `opinions-index.md` | Where ethics guidance is published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Two public-source locators and Bar guidance routes. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -75,7 +77,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-The 2003 order, section 25 (printed page 32), addressed written Bar Counsel advice and distinguished the requester from another lawyer. Consult the cited historical source in BUILD-NOTES.md. The later disciplinary Rule 25 concerns expenses and costs. Establish which law governed at the time, who requested the advice, and whether a written opinion was approved before discussing reliance. No ethics opinions are bundled, and no list of formal opinions was found in this build. Open `opinions-index.md` for what was found. Say plainly that guidance may exist and must be read at the source. Never state the number, date or holding of an opinion from memory.
+For a municipal judge’s defense practice, check 2016-03 and Committee Rule 6(d) in the index. For government counsel, compare the historical county-client analysis in AGO 1983-008 with the current enabling statute. Distinguish appointment power, authority to direct counsel, adversity and consent. See the external source check in `BUILD-NOTES.md`. The 2003 order, section 25 (printed page 32), addressed written Bar Counsel advice and distinguished the requester from another lawyer. Consult the cited historical source in BUILD-NOTES.md. The later disciplinary Rule 25 concerns expenses and costs. Establish which law governed at the time, who requested the advice, and whether a written opinion was approved before discussing reliance. No ethics opinions are bundled, and no list of formal opinions was found in this build. Open `opinions-index.md` for what was found. Say plainly that guidance may exist and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

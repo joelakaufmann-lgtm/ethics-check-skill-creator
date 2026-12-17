@@ -11,6 +11,12 @@ ROOT = Path(__file__).resolve().parents[1]
 CODES = ('md', 'ok', 'sc', 'vi', 'vt')
 REFERENCES = ('rpc', 'admission-discipline', 'disciplinary-procedure',
               'opinions-index', 'opinions-full')
+PUBLIC_SERIES = {
+    'md': ('public-advisories', ['80-3', '80-23', '81-20']),
+    'ok': ('candidate', ['2007 OK JUD ETH 2', '2010 OK JUD ETH 1']),
+    'sc': ('state-ethics', ['AO92-008', 'AO92-169', 'AO92-217', 'AO93-002', 'AO93-048']),
+    'vt': ('public-advisories', ['JEC 32', 'JEC 30']),
+}
 
 
 def folder(code):
@@ -37,8 +43,8 @@ class NewUSSkills(unittest.TestCase):
                     self.assertTrue((skill / name).read_text(encoding='utf-8').strip(), name)
                 instructions = (skill / 'SKILL.md').read_text(encoding='utf-8')
                 self.assertIn(f'name: {skill.name}\n', instructions)
-                self.assertIn('Complete by category' if code == 'sc' else 'partial',
-                              instructions if code == 'sc' else instructions.lower())
+                self.assertIn('complete by category' if code in PUBLIC_SERIES else 'partial',
+                              instructions.lower())
                 self.assertRegex(instructions, r'(?i)\b(?:verify|check|confirm)\b')
                 for name in REFERENCES:
                     self.assertIn(f'{name}.md', instructions)
@@ -47,6 +53,12 @@ class NewUSSkills(unittest.TestCase):
                 full = reference(code, 'opinions-full')
                 self.assertRegex(full, r'(?i)\bno (?:full |opinion )+texts?\b')
                 self.assertNotRegex(full, r'(?im)^## (?:formal |advisory |ethics )?opinion [#\d]')
+                if code in PUBLIC_SERIES:
+                    name, labels = PUBLIC_SERIES[code]
+                    self.assertIn(f'{name}.md', instructions)
+                    public = reference(code, name)
+                    for label in labels:
+                        self.assertIn(label, public)
 
     def test_instructions_match_jurisdiction_modules(self):
         with tempfile.TemporaryDirectory() as tmp:

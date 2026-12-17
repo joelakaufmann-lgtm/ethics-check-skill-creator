@@ -56,3 +56,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [In re Matías Balaguer, 2026 TSPR 21](https://dts.poderjudicial.pr/ts/2026/2026tspr21.pdf) — Separate the original complaint from the date of a later court order or response. Compare 2026 TSPR 114 on repeated noncompliance. The two Spanish disciplinary decisions illustrate the transition to the new rules. A locally published advisory series with redistribution permission remains unverified.
+
+## Public source supplement · December 17, 2026
+
+[Oficina de Ética Gubernamental, Consultas Externas](references/servicio-publico.md) · Chrome retrieved the Office’s public instructions and the Supreme Court translation of ER-2025-02. The table host excludes automated retrieval. The guide links to the original publications and summarizes how to verify the record. No consultation text or translated court commentary was copied.
+
+## Advisory opinion review
+
+[Oficina de Ética Gubernamental, Consultas Externas](https://www.eticapr.com/asesoramiento) — Search the official table without accents. Compare the requesting official’s facts, dates and type of determination with Regla 1.11. The public landing page and court translation were checked. Individual responses remain external.

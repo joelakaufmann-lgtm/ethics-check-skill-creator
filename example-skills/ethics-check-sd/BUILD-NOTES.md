@@ -48,3 +48,13 @@ Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `sdy
 ## Authority and scope review
 
 [South Dakota State Bar year tabs](https://www.statebarofsouthdakota.com/ethics-opinions/) — Use the 2025 tab to locate 2025-01 on conflicts in postconviction representations. Verify current and former client duties and the exact proceeding. Public redistribution of Bar opinion text remains restricted.
+
+## Additional verification · December 16, 2026
+
+[Attorney General Official Opinion 24-01, March 12, 2024](https://atg.sd.gov/OfficialOpinions/Official%20Opinion%2024-01.pdf) addresses full-time state’s attorneys. Page 1 prints § 7-16-9 in the question, then § 7-16-19 and § 7-16-9 in the answer. Check both in the applicable code and read the conclusion on printed page 3 before relying on either number. Identify whether the work involves a private party, compensation, a pending matter and a state court. Independently evaluate personal interests, client adversity, former government work and nonpublic information.
+
+The [issuing office](https://atg.sd.gov/OurOffice/OfficialOpinions/) cautions that later treatment and obsolescence require independent review. Public access and statewide significance did not establish republication rights. No advisory text is included.
+
+## Advisory opinion review
+
+[South Dakota Attorney General Official Opinion 24-01](https://atg.sd.gov/OfficialOpinions/Official%20Opinion%2024-01.pdf) — Compare the printed citations to §§ 7-16-9 and 7-16-19 before applying the March 2024 opinion. Separate courtroom representation from other private work and check conflicts independently. The link does not establish redistribution rights.

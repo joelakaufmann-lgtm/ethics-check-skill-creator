@@ -89,6 +89,14 @@ open(f'{OUT}/opinions-index.md', 'w').write(f"""# Illinois Ethics Opinions — I
 | Identifier | Official page |
 |---|---|
 {rows}
+
+## County board member representing an accused person
+
+[Attorney General 92-009](https://illinoisattorneygeneral.gov/dA/eb4e801c06/1992%2092-009%20GOVERNMENTAL%20ETHICS%20AND%20CONFLICT%20OF%20INTEREST%20County%20Board%20Member%20Lawyer%20Representing%20Criminal%20Defendant.pdf) · For county board members serving as defense counsel, compare page 8 with ISBA Opinion 91-4. The Attorney General questioned the assumption that the county is an adverse party. Identify actual parties and current material limitations under Rule 1.7. Both texts remain external. Check the affected decision maker, control over prosecution expenses, client consent and whether the lawyer could exercise independent judgment. Review the current rule before drawing an analogy.
+
+## Cook County employee volunteering legal services
+
+[Cook County Board of Ethics 13 A 0006](opinions-full.md) addresses the local ordinance only. Check whether compensation, court appearances or work after custody change the facts. Verify separate professional duties under the current Illinois rules.
 """)
 open(f'{OUT}/opinions-full.md', 'w').write("""# Illinois Ethics Opinions — Full Text
 

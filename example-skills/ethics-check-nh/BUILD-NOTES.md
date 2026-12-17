@@ -35,7 +35,7 @@ The browser tool returns at most about 1,000 characters per call, so the text wa
 
 1. **Unconfirmed.** Verify Rules 37, 37A, 42 and 42A through 42E with the court. See the supplement below.
 2. **No comments other than the court's own.** The Ethics Committee Comments explain where New Hampshire departs from the Model Rules; read them on the court's page.
-3. **No ethics opinions**, not even an index. They are at https://www.nhbar.org/ethics-opinions2/ .
+3. **No Bar opinion texts.** The December 16 locator list identifies candidate URLs only. They are at https://www.nhbar.org/ethics-opinions2/ .
 4. **No edition date.** Neither court page prints one. Amendment orders were not checked.
 5. The court's page is, by its own statement, not the official publication.
 6. Rule 1.2(g)(1) on the page refers to "The form set forth in section (g) of this Rule" while the form is printed under paragraph (h); Rules 1.16(e) and 4.2 refer to "Rule 1.2(f)(1)". The text is reproduced as the page prints it.
@@ -47,7 +47,7 @@ The browser tool returns at most about 1,000 characters per call, so the text wa
 - Chunk hashes and whole-text hashes passed, as above.
 - No line "Ethics Committee Comment" and no ABA comment heading remains in `rpc.md` (the build asserts the first).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
-- Not done: comparison against Supreme Court rule orders or the printed rules; no opinion review.
+- Not done: comparison against Supreme Court rule orders or the printed rules; no systematic opinion status review.
 
 ## Court rule supplement · December 16, 2026
 
@@ -66,3 +66,11 @@ Run `python3 -I tools/build_east33.py nh CAPTURES STAGE` on document-order JSONs
 ## Authority and scope review
 
 [New Hampshire Bar Opinion 2005-06/04](https://www.nhbar.org/ethics/opinion-2005-06-04/) — For a town manager also serving as counsel, check whether the lawyer would review their own conduct or contract. Compare Rules 1.7 and 2.1 with office incompatibility law. The Bar text remains external. Check the eight unconfirmed discipline and admission texts against court publications.
+
+## December 16, 2026 · Additional sources and reuse
+
+The [Bar post sitemap](https://www.nhbar.org/post-sitemap.xml), listed in the [access file](https://www.nhbar.org/robots.txt), supplied 163 matching path occurrences including one exact repeat. The [offline builder](../../tools/build_east26.py) generated [162 candidate links](references/opinion-locators.md) grouped under 159 number strings. They are leads only. Check the printed number, revision and status of each original. Three groups point to more than one path and several older paths contain only a number. No summaries or Bar texts were copied. No general reproduction permission was verified.
+
+## Advisory opinion review
+
+[NHBA Opinion 2022-23/02](https://www.nhbar.org/2022-23-02-public-prosecutors-and-referral-fees/) — For a prosecutor offered referral fees, verify the role, source of the referral and applicable fee and conflict rules. The 162 candidate links come from the public sitemap. Three number strings have multiple paths. Read each original before citing. No Bar text is included.

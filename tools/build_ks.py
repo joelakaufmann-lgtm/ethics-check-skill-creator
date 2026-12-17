@@ -142,6 +142,10 @@ open(f'{out}/opinions-index.md', 'w').write("""# Kansas legal ethics opinions
 | [15-01, September 28, 2015](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=99) | Retaining and destroying files | Identify original property, continuing needs and duties of confidentiality. Read KRPC 1.15 and 1.6 before choosing a retention period for the particular file. |
 
 Treat the opinions as advisory. Check for later amendments or withdrawals with the [Kansas Bar Association](https://www.ksbar.org/). Distinguish the separate ABA opinion in the handbook from Kansas advice.
+
+## Public authority supplement
+
+Two historical local-government opinions on law-firm interests. The portal dates differ from the letters. See [selected texts](opinions-full.md) and the [scope and source record](../BUILD-NOTES.md). Identify the actual contracting party and the public role. Check professional conflict rules separately from participation and reporting.
 """)
 open(f'{out}/opinions-full.md', 'w').write(f"""# Kansas Ethics Opinions: Full Text
 

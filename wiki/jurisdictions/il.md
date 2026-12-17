@@ -1,34 +1,34 @@
 ---
 type: Checklist
 title: Illinois
-description: Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
-tags: [ethics, us, partial, il]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+description: Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
+tags: [ethics, us, complete, il]
+generated: { by: Codex, at: 2026-12-17T08:12:41Z }
 sources:
   - id: example-skills-ethics-check-il-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-il/BUILD-NOTES.md
     title: Illinois build notes
     pinpoint: Sources, edition and coverage
-    sha256: d320b898fcdcdbe866179e98f9d380c480f7722b3d2b613e6a3a146c2bee8072
-    last_checked: 2026-12-16
+    sha256: 4b86e9a519fe2901c5c1c0702257d71c12ce64f71f0ac1accc91f7f1e1da49a2
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Illinois
 document_kind: research-guide
-trigger: Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
+trigger: Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
 origin: seeded
 code: il
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Illinois
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-il](../../example-skills/ethics-check-il/SKILL.md) · [Build notes](../../example-skills/ethics-check-il/BUILD-NOTES.md)
+**Complete** · [ethics-check-il](../../example-skills/ethics-check-il/SKILL.md) · [Build notes](../../example-skills/ethics-check-il/BUILD-NOTES.md)
 
-The November 19, 2026 court compilation covers Articles VII and VIII. ISBA opinions and ARDC rules are links only. [Library entry](../../example-skills/README.md)
+Articles VII and VIII accompany a 2013 Cook County opinion on volunteer legal work. Confirm the ordinance, employment role and any later change. ISBA opinion texts remain external. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ For registration or discipline, start with Article VII, Part B and follow the se
 ## December 16, 2026 source check
 
 [Illinois State Bar Association Opinion 26-01](https://www.isba.org/ethics/opinions/2601) — When co-counsel is removed from the Master Roll for MCLE noncompliance, verify the dates and reinstatement status. Evaluate client notice, continued work and Rule 8.3 reporting separately. ISBA’s terms restrict redistribution of the opinion.
+
+## Advisory opinion review
+
+[Cook County Board of Ethics 13 A 0006](https://opendocs.cookcountyil.gov/ethics/advisory-opinions/13-A-0006-ADVISORY-OPINION-Providing-Volunteer-Legal-Services-to-Persons-in-Chicago-Policy-Custody-Redacted-for-Publication.pdf) — Check whether the County employee volunteers without pay, enters an appearance or continues after custody. Rule 4.11 limits reliance on this Cook County opinion. Analyze professional duties and office policy separately. ISBA opinions remain external.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -55,7 +61,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-il/references/rpc.md) | 1.6 · 1.7 · 1.15 through 1.15C |
 | [Admission and related materials](../../example-skills/ethics-check-il/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-il/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-il/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-il/references/opinions-full.md) | Identifiers or links only |
+| [Opinion leads](../../example-skills/ethics-check-il/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-il/references/opinions-full.md) | One 2013 Cook County Board of Ethics opinion on volunteer legal services by a County employee. No ISBA texts. |
 
 ## Compare
 

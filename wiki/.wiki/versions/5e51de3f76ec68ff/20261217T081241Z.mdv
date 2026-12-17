@@ -1,0 +1,71 @@
+# wiki-version: jurisdictions/il.md @ 20261217T081241Z
+---
+type: Checklist
+title: Illinois
+description: Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
+tags: [ethics, us, partial, il]
+generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+sources:
+  - id: example-skills-ethics-check-il-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-il/BUILD-NOTES.md
+    title: Illinois build notes
+    pinpoint: Sources, edition and coverage
+    sha256: 0f26fbf7263c99f2e12bf337632acb3d8d389abb9b068b3fdc300c217c1c122a
+    last_checked: 2026-12-17
+practice_area: professional-responsibility
+jurisdiction: Illinois
+document_kind: research-guide
+trigger: Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
+origin: seeded
+code: il
+coverage: Partial
+opinions: Index only
+---
+
+# Illinois
+
+[All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
+
+**Partial** · [ethics-check-il](../../example-skills/ethics-check-il/SKILL.md) · [Build notes](../../example-skills/ethics-check-il/BUILD-NOTES.md)
+
+The November 19, 2026 court compilation covers Articles VII and VIII. ISBA opinions and ARDC rules are links only. A comparison of two historical approaches to the county board conflict. No permission to publish the association text. [Library entry](../../example-skills/README.md)
+
+## What to verify
+
+For registration or discipline, start with Article VII, Part B and follow the separate ARDC link for the Commission Rules. The build records a draft permission request for those rules. [Source record](../../example-skills/ethics-check-il/BUILD-NOTES.md)
+
+## December 16, 2026 source check
+
+[Illinois State Bar Association Opinion 26-01](https://www.isba.org/ethics/opinions/2601) — When co-counsel is removed from the Master Roll for MCLE noncompliance, verify the dates and reinstatement status. Evaluate client notice, continued work and Rule 8.3 reporting separately. ISBA’s terms restrict redistribution of the opinion.
+
+## Advisory opinion review
+
+[Illinois Attorney General 92-009, May 26, 1992](https://illinoisattorneygeneral.gov/dA/eb4e801c06/1992%2092-009%20GOVERNMENTAL%20ETHICS%20AND%20CONFLICT%20OF%20INTEREST%20County%20Board%20Member%20Lawyer%20Representing%20Criminal%20Defendant.pdf) — For county board members serving as defense counsel, compare page 8 with ISBA Opinion 91-4. The Attorney General questioned the assumption that the county is an adverse party. Identify actual parties and current material limitations under Rule 1.7. Both texts remain external.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
+
+## Authority and scope review
+
+[Illinois ARDC Rules 603–606](https://iardc.org/Files/Rules_of_the_ARDC.pdf) — Rule 604 distinguishes ethics inquiry research assistance from advisory opinions. Use hypothetical facts for an inquiry and check Rules 605–606 before assuming a record will exist or a response can be offered in discipline proceedings. The separate ISBA series still requires a permission check.
+
+## Opinion reuse review
+
+[ISBA Opinion 89-04, July 1989](https://www.isba.org/ethics/opinions/8904) — The ISBA addresses a prosecutor’s communication with a represented defendant who initiated contact. Verify the opinion’s status and compare the historical provisions with current Rule 4.2. ISBA terms require express permission for redistribution, so use the existing 389-entry index and consult the full opinion at the source.
+
+## Where to search
+
+Conduct search terms follow this order — confidentiality, current-client conflicts and client property. Check the full version and later amendments.
+
+| Subject | Local starting point |
+|---|---|
+| [Conduct](../../example-skills/ethics-check-il/references/rpc.md) | 1.6 · 1.7 · 1.15 through 1.15C |
+| [Admission and related materials](../../example-skills/ethics-check-il/references/admission-discipline.md) | Local rules and coverage notes |
+| [Discipline](../../example-skills/ethics-check-il/references/disciplinary-procedure.md) | Procedure and source notes |
+| [Opinion leads](../../example-skills/ethics-check-il/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-il/references/opinions-full.md) | Identifiers or links only |
+
+## Compare
+
+[Finding an ethics opinion you can verify](../topics/opinions.md)
+
+[Florida](fl.md) · [Georgia](ga.md)

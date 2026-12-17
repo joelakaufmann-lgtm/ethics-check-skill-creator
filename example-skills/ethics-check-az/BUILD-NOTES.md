@@ -1,6 +1,6 @@
 # Arizona ethics skill · build notes
 
-**Status: Partial. Opinion coverage: Index only.** Imported December 9, 2026. The December 16, 2026 revision limits the opinion inventory to numbers and recorded years and retains three historical court rule texts.
+**Status: Complete by category.** A historical Attorney General letter on county counsel’s duties, Rules 31 through 31.3, the 2026 Rule 35 and selected Rule 55 screening text. Imported December 9, 2026. The December 16, 2026 revision limits the State Bar opinion inventory to numbers and recorded years and retains three historical court rule texts.
 
 ## Contents and verification
 
@@ -10,7 +10,9 @@
 | [Admission and related rules](references/admission-discipline.md) | Research checklist for admission, authorization, member duties and trust accounts. Obtain the operative text of Rule 43 separately. |
 | [Discipline](references/disciplinary-procedure.md) | Original procedural checklist. Consult the [Presiding Disciplinary Judge](https://www.azcourts.gov/pdj) and the applicable court rules. |
 | [Opinion index](references/opinions-index.md) | 297 distinct historical number and year pairs in the imported 1985–2016 inventory. The dates, unusual numbering and later treatment require independent confirmation. |
-| [Opinion verification](references/opinions-full.md) | Guidance for finding historical and current opinions. No texts or summaries. |
+| [Public counsel letter](references/opinions-full.md) | Attorney General, June 17, 1920. |
+| [Authorization](references/authorization.md) | Historical Rules 31 through 31.3 and Rule 35. |
+| [Screening](references/screening.md) | Historical Rule 55 amendment excerpt. |
 | [Unauthorized practice](references/upl-opinions.md) | Separate research instructions. No advisory texts or index. |
 
 ## Publication limits
@@ -40,3 +42,15 @@ Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `az.
 ## Authority and scope review
 
 [Ethics Advisory Committee court directory](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Opinions-Issued-by-the-Committee) — Check the court’s combined 19-0004/0005/0007 document and confirm the final status of 19-0010 because the file name refers to a draft. The ten court listings are separate from the State Bar inventory. No grant to reprint these opinions was found.
+
+## Additional official texts · December 16, 2026
+
+[Source index and texts](references/opinions-full.md) · A historical Attorney General letter on county counsel’s duties, Rules 31 through 31.3, the 2026 Rule 35 and selected Rule 55 screening text.
+
+The [1919–1920 Biennial Report](https://archive.org/download/biennialreporta11offigoog/biennialreporta11offigoog.pdf#page=155), printed pages 144–145, is a pre-1931 U.S. publication. The original Attorney General letter was transcribed against the two page images. Reuse rests on expiration of the U.S. term for this text, excluding scan presentation and publisher matter. Only adopted court material is used from [R-20-0034](https://www.azcourts.gov/Portals/0/215/Documents/082720FOrderR-20-0034LPABS.pdf) and [R-25-0024](https://www.azcourts.gov/Portals/0/20/2008-2025%20Rule%20Minutes-Orders/2025%20Rules/R-25-0024%20FinalRulesOrder.PDF). The 2020 order’s attachment 1 is reproduced as printed, including apparent repetitions. For Rule 55 compare the redline on page 75. One struck phrase was removed and the additions retained. Rule 35 is attachment A of the 2025 order. Rule 42 committee and State Bar materials remain external.
+
+Rebuild this supplement separately with `python3 -I tools/build_west26.py SOURCE NEW_STAGE`. Use the pinned PDF editions and Chrome body text captures in the builder. The earlier opinion status notes describe the base collection. Verify against the published source and check subsequent action before quotation or reliance.
+
+## Advisory opinion review
+
+[Arizona Attorney General, June 17, 1920, pp. 144–145](https://archive.org/download/biennialreporta11offigoog/biennialreporta11offigoog.pdf#page=155) — The county attorney letter concerns protecting public funds and identifying the client. Use it only for history. Practice authority and screening are dated January 2021. Verify all three imported Ethical Rules and obtain current committee opinions separately.

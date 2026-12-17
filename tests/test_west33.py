@@ -1,5 +1,6 @@
 """Regression checks for the court rule repair and historical advisory series."""
 from pathlib import Path
+from hashlib import sha256
 import re
 import unittest
 
@@ -11,6 +12,20 @@ def read(code, name='opinion-locators'):
 
 
 class WestResearch(unittest.TestCase):
+    def test_arizona_historical_inventory_stays_separate(self):
+        index = read('az', 'opinions-index')
+        rows = re.findall(r'^\| (\d{2}-\d{2}) \| (\d{4}) \|$', index, re.M)
+        self.assertEqual(len(rows), 297)
+        self.assertEqual(len({number for number, year in rows}), 297)
+        pairs = '\n'.join(number + ' ' + year for number, year in sorted(rows))
+        self.assertEqual(sha256(pairs.encode()).hexdigest(),
+                         '6578aac267043fe23c383dcef805cfafded59e315573787c9e09027f7a9928fd')
+        self.assertIn('**Index only.**', index)
+        self.assertEqual(re.findall(r'^## (.+)$', read('az', 'opinions-full'), re.M),
+                         ['County attorney advice · June 17, 1920'])
+        for name in ('opinions-index', 'opinions-full', 'opinion-locators'):
+            self.assertNotIn('azbar.org', read('az', name).lower())
+
     def test_historical_public_lawyer_opinions(self):
         index = read('mt', 'opinions-index')
         texts = read('mt', 'opinions-full')

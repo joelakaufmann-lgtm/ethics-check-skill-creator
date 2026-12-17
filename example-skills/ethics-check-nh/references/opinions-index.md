@@ -1,8 +1,8 @@
 # New Hampshire Ethics Opinions: Where to Find Them
 
-<!-- MATERIALS STATUS (2026-12-10): NO opinions indexed or bundled. -->
+<!-- MATERIALS STATUS (2026-12-10): No Bar opinion texts bundled. -->
 
-No ethics opinion is listed or reproduced here. The New Hampshire Bar Association (NHBA) Ethics Committee publishes its opinions, Practical Ethics Articles and Ethics Corner articles on the bar's site:
+See [the December 16, 2026 locator list](opinion-locators.md) for 162 candidate links selected by URL pattern. The New Hampshire Bar Association (NHBA) Ethics Committee publishes its opinions, Practical Ethics Articles and Ethics Corner articles on the bar's site:
 
 | What | Where |
 |---|---|

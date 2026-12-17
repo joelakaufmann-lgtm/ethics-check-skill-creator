@@ -2,7 +2,7 @@
 
 This skill is a software and research aid. It is not legal advice, and using it does not create an attorney-client relationship with the author or any contributor.
 
-This partial collection includes historical Vermont conduct and disciplinary texts, an unofficial July 2026 admission edition and a selection of later court orders summarized separately. The conflicts index links to advisory opinions without verifying their texts or status. Check current primary sources and the edition applicable to each event before relying on any answer. See [build notes](BUILD-NOTES.md).
+This selected collection includes historical Vermont conduct and disciplinary texts, an unofficial July 2026 admission edition and a selection of later court orders summarized separately. The two judicial ethics opinions concern probate judges in criminal practice. The Bar conflicts index links to advisory opinions without verifying their texts or status. Check current primary sources and the edition applicable to each event before relying on any answer. See [build notes](BUILD-NOTES.md).
 
 The skill is intended to support a lawyer's independent professional judgment. It does not replace primary-source research, conflict checks, firm policies, client consent requirements, local court rules, bar guidance, or consultation with qualified ethics counsel.
 

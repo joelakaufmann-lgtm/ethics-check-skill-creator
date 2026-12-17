@@ -2,33 +2,33 @@
 type: Checklist
 title: Arkansas
 description: Check three historical advisory opinion leads against later rule changes.
-tags: [ethics, us, partial, ar]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+tags: [ethics, us, complete, ar]
+generated: { by: Codex, at: 2026-12-17T08:07:05Z }
 sources:
   - id: example-skills-ethics-check-ar-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ar/BUILD-NOTES.md
     title: Arkansas build notes
     pinpoint: Sources, edition and coverage
-    sha256: 8311cce0e2313f2299a4306215350d54ef24c400a20d2b233466f63dd43f62e9
-    last_checked: 2026-12-16
+    sha256: f1288a4f488946a36232f06ab6a92185c1de1750ea55c6116363e154324f5142
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Arkansas
 document_kind: research-guide
 trigger: Check three historical advisory opinion leads against later rule changes.
 origin: seeded
 code: ar
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Arkansas
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-ar](../../example-skills/ethics-check-ar/SKILL.md) · [Build notes](../../example-skills/ethics-check-ar/BUILD-NOTES.md)
+**Complete** · [ethics-check-ar](../../example-skills/ethics-check-ar/SKILL.md) · [Build notes](../../example-skills/ethics-check-ar/BUILD-NOTES.md)
 
-Conduct, admission, procedure and MCLE. Three historical advisory opinion locators from 1992–95, no opinion text. [Library entry](../../example-skills/README.md)
+Conduct, admission, procedure and CLE materials accompany three opinion leads and historical public-lawyer advice adopted by the Arkansas Ethics Commission. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Use 2025 Ark. 221 to check Preamble paragraph [22] and Rule 5.3. The local text 
 ## December 16, 2026 source check
 
 [Arkansas Bar Association Advisory Opinion 92-01](https://higherlogicdownload.s3.amazonaws.com/ARKBAR/b431bcc7-935d-4530-8c1b-4e305fa123c6/UploadedImages/Ethics%20Advisory%20Opinions/92-01_Referral_Fees.pdf) — For referral fees, start with the 1992 advisory opinion and compare current Rule 1.5(e) before relying on its analysis. Identify the recipients, work allocation, responsibility and client agreement. The association’s opinion remains external pending reuse clearance.
+
+## Advisory opinion review
+
+[Arkansas Ethics Commission 91-EC-006, attachment 89-E-19](https://www.arkansasethics.com/wp-content/uploads/2020/01/91-EC-006.pdf#page=7) — The Commission adopted the 1989 opinion’s conclusions in 1991. For a lawyer voting on legislation that affects a firm client, separate disclosure from abstention and test loyalty and confidentiality under the current rules. Bar association opinions remain external.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -55,7 +61,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-ar/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-ar/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-ar/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-ar/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ar/references/opinions-full.md) | Three locators in the separate advisory leads below |
+| [Opinion leads](../../example-skills/ethics-check-ar/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-ar/references/opinions-full.md) | Historical Attorney General advice on a lawyer-legislator’s financial interest, adopted by the Ethics Commission. |
 | [Three external opinions, 1992–95](../../example-skills/ethics-check-ar/references/advisory-leads.md) | Supplement · verify scope and date |
 
 ## Compare

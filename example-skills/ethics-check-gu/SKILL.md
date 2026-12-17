@@ -23,7 +23,9 @@ description: >
 
 **Opinion coverage.** Check Guam Bar Association’s 2019 regulatory report and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Guam Compiler of Laws, 4 GCA chapter 15. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Guam-specific legal-ethics analysis. Every answer must be grounded in **Guam** authority: the Guam Rules of Professional Conduct, the Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings and the Guam Rules Governing Admission to the Practice of Law, all promulgated by the Supreme Court of Guam. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Guam authority where Guam is silent or ambiguous, and any such reliance must be flagged explicitly.
 
@@ -47,6 +49,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [Guam Compiler of Laws, 4 GCA chapter 15](references/public-service.md) | Selected statutes on conflicts, post-employment work and reliance on advice. | Before taking paid representation, check the employee’s authority, agency, duties and separation date. Section 15401(a)(2) addresses requester reliance. The Commission’s 2026-001 concerns a school fundraiser and supplies no lawyer opinion. |
 | [People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54](references/imputation.md) | Selected Supreme Court analysis of an actual conflict, imputation and withdrawal. | Compare individual representation with office-wide imputation, screening and timing of withdrawal. Retrieve the entire decision for the facts and result. |
 | `rpc.md` | Guam Rules of Professional Conduct, full text of the rules, preamble and scope. No comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | Guam Rules Governing Admission to the Practice of Law, Rules 1 through 9 and Appendix A, followed by historical CLE sections 1–9. | CLE, admission, bar examination, character and fitness, pro hac vice, temporary practice. |

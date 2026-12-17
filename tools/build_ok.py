@@ -174,10 +174,10 @@ Check status and later rule changes separately. Dates below identify the reviewe
 
 {opinions}
 """)
-    write('opinions-full', 'Oklahoma ethics opinion texts', 'No full texts.', f"""
+    write('opinions-full', 'Oklahoma Bar Association ethics opinion texts', 'No full texts from the OBA.', f"""
 {source}
 
-See the [locator index](opinions-index.md). No permission to redistribute the opinions was established. Do not infer a holding or treat an advisory opinion as a court decision.
+Read the separate [Judicial Ethics Advisory Panel texts](candidate.md) for lawyer candidates and former clients. See the OBA [locator index](opinions-index.md). No permission to redistribute the opinions was established. Do not infer a holding or treat an advisory opinion as a court decision.
 """)
 
 

@@ -9,6 +9,8 @@ DATA = dict(
     and operative dates. Excludes British Virgin Islands law and advisory opinion texts.""",
     body="""Start with the Supreme Court of the Virgin Islands, the applicable statutes, orders and controlling decisions. This partial collection contains **historical court texts** without a complete amendment history. Check the [rules library](https://www.vicourts.org/rules) and [promulgation orders](https://supreme.vicourts.org/offices_of_the_court/office_of_the_clerk/promulgation_and_administrative_orders) for the relevant dates. A file date cannot establish which version governs.
 
+**Research update.** [In re Virgin Islands Bar Association, 2021 VI 24](references/multijurisdictional.md). Read paragraphs 13–15 for work before the oath, including communication with local counsel and limits on appearances and demand letters. Check paragraph 19 and later amendments before relying on a temporary-practice exception.
+
 **Additional authority.** [Historical Territorial Court Rule 303](references/territorial-rule.md). Do not direct present filings under this historical rule. Compare Supreme Court Rules 207.2 and 207.28 and verify all subsequent orders.
 
 ## Establish coverage and authority

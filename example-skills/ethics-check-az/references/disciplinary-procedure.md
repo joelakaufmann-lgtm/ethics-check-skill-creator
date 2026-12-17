@@ -10,3 +10,5 @@ This procedural outline contains no verbatim discipline rules. Obtain the govern
 | Disposition and review | Read the signed order, verify finality and effective date, check Arizona Supreme Court review procedures and identify any stay, reporting, compliance or reinstatement obligations. |
 
 Never calculate a response deadline from this outline. Record the governing provision, triggering event, method of service and any extension or local calendar rule. If a deadline may be running, say so immediately and recommend prompt review by qualified Arizona discipline counsel. Keep nonpublic records and client details out of public searches.
+
+For the dated court material, read the [Rule 55 supplement](screening.md) with later orders.

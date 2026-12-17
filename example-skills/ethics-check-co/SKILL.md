@@ -23,11 +23,13 @@ description: >
 
 **Opinion coverage.** Check Colorado Formal Opinions 65 and 66 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Colorado Bar Association status directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Colorado Bar Association status directory, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Colorado Judicial Ethics Advisory Board 2025-02. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Colorado-specific legal-ethics analysis. Every answer must be grounded in **Colorado** authority: the Colorado Rules of Professional Conduct, the Colorado Supreme Court rule-change orders that amend them, and C.R.C.P. Chapters 18 and 20. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Colorado authority where Colorado is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** This is a partial skill and its rule text is **not a single consolidated current text**. On file: the Colorado Rules of Professional Conduct and comments as printed in the Colorado General Assembly's Colorado Court Rules 2023 volume, with the clean text of every conduct-rule order on the Colorado Supreme Court's adopted-orders list (Rule Change 2023(17) through 2026(14)); C.R.C.P. 241 to 244 from the same volume with Rule Changes 2025(24), 2025(27) and 2026(03); and C.R.C.P. Chapter 18 as published by the Office of Attorney Regulation Counsel (updated through Rule Change 2026(04)) with Rule Change 2026(15). The volume's case annotations are left out. **Not on file:** every ethics opinion, the Colorado Licensed Legal Paraprofessional Rules of Professional Conduct, the unauthorized practice rules (Chapter 19), C.R.C.P. 250 and later (continuing education, client protection fund, lawyer assistance), statutes and case law.
+**Complete by category.** Three Colorado Supreme Court board opinions on lawyers serving as part-time judges. The separate Colorado Bar Association series remains external. The rule text is **not a single consolidated current text**. On file: the Colorado Rules of Professional Conduct and comments as printed in the Colorado General Assembly's Colorado Court Rules 2023 volume, with the clean text of every conduct-rule order on the Colorado Supreme Court's adopted-orders list (Rule Change 2023(17) through 2026(14)); C.R.C.P. 241 to 244 from the same volume with Rule Changes 2025(24), 2025(27) and 2026(03); and C.R.C.P. Chapter 18 as published by the Office of Attorney Regulation Counsel (updated through Rule Change 2026(04)) with Rule Change 2026(15). The volume's case annotations are left out. **Not on file:** Colorado Bar Association opinion texts, the Colorado Licensed Legal Paraprofessional Rules of Professional Conduct, the unauthorized practice rules (Chapter 19), C.R.C.P. 250 and later (continuing education, client protection fund, lawyer assistance), statutes and case law.
 
 ## Authority Hierarchy
 
@@ -52,7 +54,7 @@ Cite in this order. Do not skip up the ladder.
 | `disciplinary-procedure.md` | Table of later orders; Part 1, three orders (2025 to 2026); Part 2, C.R.C.P. 241 to 244 from the 2023 volume. | Requests for investigation, Regulation Committee, Presiding Disciplinary Judge, forms of discipline, reinstatement, disability, protective appointment of counsel. |
 | `opinions-index.md` | Where Formal Ethics Opinions are published and why they are not bundled. See also the separate locator table. | When an opinion might exist. |
 | `opinion-locators.md` | 124 formal opinion number entries with dates and status clues, including 12 withdrawal flags. | Check the source before citing. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Three Colorado Supreme Court board opinions on lawyers serving as part-time judges. The separate Colorado Bar Association series remains external. | Check issuer, scope and current law. |
 
 ## Workflow
 
@@ -76,7 +78,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Use `opinion-locators.md` to narrow the search. The first list flags 12 withdrawals. Check 136 alongside the directory’s note on ABA 496. Confirm dates for 151 against the actual PDF. The classroom, practitioner and library copying terms do not expressly authorize public redistribution. No ethics opinions are bundled. Open `opinions-index.md` for where the Colorado Bar Association publishes its Formal Ethics Opinions. Say plainly that an opinion may address the question and must be read at the source, and that the publisher describes the opinions as advisory and not binding. Never state the number, date or holding of an opinion from memory.
+For dual-role counsel, compare 2025-02, 2023-01 and 2022-04 in the judicial series. Check lawyer duties separately. Use `opinion-locators.md` to narrow the search. The first list flags 12 withdrawals. Check 136 alongside the directory’s note on ABA 496. Confirm dates for 151 against the actual PDF. The classroom, practitioner and library copying terms do not expressly authorize public redistribution. No Association opinions are bundled. Open `opinions-index.md` for where the Colorado Bar Association publishes its Formal Ethics Opinions. Say plainly that an opinion may address the question and must be read at the source, and that the publisher describes the opinions as advisory and not binding. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -99,7 +101,8 @@ Close every substantive answer with:
 - **Rules:** `Colo. RPC 1.6(b)` (Rule 9: the rules "shall be known and cited as the Colorado Rules of Professional Conduct or Colo. RPC").
 - **Rule-change orders:** `Rule Change 2025(07)`, with the adoption line the order prints.
 - **Discipline and admission:** `C.R.C.P. 242.10(a)`, `C.R.C.P. 205.3`.
-- **Ethics opinions:** `CBA Formal Ethics Op. <number>` (only after reading it at the source).
+- **Official supplemental opinions:** cite the issuing body, number, date and original page or paragraph.
+- **Bar ethics opinions:** `CBA Formal Ethics Op. <number>` (only after reading it at the source).
 - **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
@@ -149,7 +152,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Conduct rules: 2023 volume plus orders through Rule Change 2026(14) (effective October 1, 2026). Discipline rules: 2023 volume plus orders through Rule Change 2026(03). Admission rules: through Rule Change 2026(15). Checked against the court's adopted-orders list on 2026-12-09. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Conduct rules: 2023 volume plus orders through Rule Change 2026(14) (effective October 1, 2026). Discipline rules: 2023 volume plus orders through Rule Change 2026(03). Admission rules: through Rule Change 2026(15). Checked against the court's adopted-orders list on 2026-12-09. Three judicial board opinions through 2025, checked December 16, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

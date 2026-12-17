@@ -60,7 +60,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Hong Kong (SAR of China)](jurisdictions/hkg.md) — Consult solicitor and barrister sources live and retain only permitted research notes.
 - [Iowa](jurisdictions/ia.md) — Compare a 1925 county attorney conflict advisory with current client duties.
 - [Idaho](jurisdictions/id.md) — Check opinion scans against page images, particularly the missing page in Opinion 81.
-- [Illinois](jurisdictions/il.md) — Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
+- [Illinois](jurisdictions/il.md) — Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
 - [Indiana](jurisdictions/in.md) — Match all 13 Commission opinions and distinguish the separate ISBA series.
 - [Japan](jurisdictions/jpn.md) — Use the Japanese original and check local deposit rules and registration class.
 - [Kansas](jurisdictions/ks.md) — Trace older references to Rule 226 through the renumbering record.
@@ -88,7 +88,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Ohio](jurisdictions/oh.md) — Separate the status list cutoff from the date of an advisory opinion.
 - [Oklahoma](jurisdictions/ok.md) — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 - [Oregon](jurisdictions/or.md) — Check the status and reuse terms of 194 formal opinion texts.
-- [Pennsylvania](jurisdictions/pa.md) — Resolve the duplicate Rule 403 headings in Chapter 83.
+- [Pennsylvania](jurisdictions/pa.md) — Distinguish the historical Rule 403 reservation from the later emeritus rule.
 - [Puerto Rico](jurisdictions/pr.md) — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) — Compare 29 numbered Panel opinions with the separate general series.
 - [South Carolina](jurisdictions/sc.md) — Distinguish public lawyer conflicts from separate Bar advice on client matters.
@@ -154,7 +154,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Georgia](jurisdictions/ga.md) — Check five Supreme Court advisory appendices and their approval history.
 - [Guam](jurisdictions/gu.md) — Check the 2011 CLE order against its scan and later amendments.
 - [Iowa](jurisdictions/ia.md) — Compare a 1925 county attorney conflict advisory with current client duties.
-- [Illinois](jurisdictions/il.md) — Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
+- [Illinois](jurisdictions/il.md) — Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
 - [Indiana](jurisdictions/in.md) — Match all 13 Commission opinions and distinguish the separate ISBA series.
 - [Kansas](jurisdictions/ks.md) — Trace older references to Rule 226 through the renumbering record.
 - [Louisiana](jurisdictions/la.md) — Read Rule XIX and its appendices with the relevant court orders.
@@ -169,7 +169,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [New Jersey](jurisdictions/nj.md) — Trace ACPE 735 through its supplement and verify the court rules.
 - [New Mexico](jurisdictions/nm.md) — Verify the withdrawal history behind empty rule headings.
 - [Oregon](jurisdictions/or.md) — Check the status and reuse terms of 194 formal opinion texts.
-- [Pennsylvania](jurisdictions/pa.md) — Resolve the duplicate Rule 403 headings in Chapter 83.
+- [Pennsylvania](jurisdictions/pa.md) — Distinguish the historical Rule 403 reservation from the later emeritus rule.
 - [Puerto Rico](jurisdictions/pr.md) — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) — Compare 29 numbered Panel opinions with the separate general series.
 - [South Dakota](jurisdictions/sd.md) — Check the codified appendix against later orders and account for omitted comments.

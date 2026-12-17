@@ -195,8 +195,8 @@ Use these numbers only to locate candidates. Verify issuer, exact number, date, 
     for label, urls in links.items():
         files = ' · '.join(f'[PDF {i}]({url})' for i, url in enumerate(urls, 1))
         index += f'| {label} | {files} |\n'
-    full = header('Vermont advisory ethics opinions', 'No opinion text bundled.')
-    full += f"""Source — [Vermont Bar Association conflicts listing]({BAR}), checked via public HTML on December 16, 2026. No full opinions were retrieved for republication. Use the [partial index](opinions-index.md) for locators only. Read the issuing body’s complete opinion and verify its continuing applicability before referring to a holding. Separately check the [Professional Responsibility Board’s decisions](https://www.vtcourts.gov/about-vermont-judiciary/boards-and-commitees/professional-responsibility/prb-decisions) and Supreme Court decisions for disciplinary authority.
+    full = header('Vermont Bar Association advisory opinions', 'No opinion text bundled for the Bar series.')
+    full += f"""Source — [Vermont Bar Association conflicts listing]({BAR}), checked via public HTML on December 16, 2026. No full opinions were retrieved for republication. The separate [Judicial Ethics Committee texts](public-advisories.md) concern practicing probate judges. Use the [partial index](opinions-index.md) for locators only. Read the issuing body’s complete opinion and verify its continuing applicability before referring to a holding. Separately check the [Professional Responsibility Board’s decisions](https://www.vtcourts.gov/about-vermont-judiciary/boards-and-commitees/professional-responsibility/prb-decisions) and Supreme Court decisions for disciplinary authority.
 """
     return index, full
 

@@ -5,8 +5,8 @@ description: >
   confidences, concurrent conflicts, waivers after an unexpected conflict,
   advance fees, Maryland trust accounts, IOLTA, complaints to Bar Counsel,
   disciplinary post-hearing proceedings, and transitions in Maryland admission
-  rules. Dated, partial research guide with selected court-order passages and
-  source checks. Verify the applicable text, later orders and errata. No
+  rules. Three 1980–81 public-lawyer rulings and selected court-order passages
+  and source checks. Verify the applicable text, later orders and errata. No
   complete code, case database or MSBA opinions.
 ---
 
@@ -16,9 +16,11 @@ description: >
 
 **Opinion coverage.** Check Maryland State Bar Association opinion index and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For 87 Opinions of the Maryland Attorney General 126 (2002), consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For 87 Opinions of the Maryland Attorney General 126 (2002), consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
 
-**Partial coverage · December 16, 2026.** These materials identify what specific Maryland orders establish and where further verification matters. They cannot establish every intervening amendment. A verified passage supports the proposition it addresses at the stated date only.
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Maryland State Ethics Commission Opinion 80-3. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
+
+**Complete by category with selected court passages and historical State Ethics Commission advice only · December 16, 2026.** These materials identify what specific Maryland orders establish and where further verification matters. They cannot establish every intervening amendment. A verified passage supports the proposition it addresses at the stated date only.
 
 ## Start with the conduct and forum
 
@@ -33,7 +35,8 @@ description: >
 - **Money.** Start with 19-301.15 in `references/rpc.md` and Chapter 400 in `references/admission-discipline.md`. Classify each payment, when it was received and earned, disputed interests, account and ledger. For an advance after July 1, 2025, challenge any argument resting solely on written permission to use an operating account. Preserve records and flag unresolved ownership before suggesting a transfer.
 - **Admission.** Use `references/admission-discipline.md` to separate exam cohorts. Check current eligibility and filing instructions with the Board. Determine whether special admission, a pending application or reapplication changes the analysis.
 - **Discipline.** Use `references/disciplinary-procedure.md`. Identify intake, inquiry, docketing, hearing or review. Flag the inconsistent motion language in the two 2026 orders before giving a response date. For reporting, reciprocal discipline, confidentiality of proceedings or sanctions, obtain the specific governing text and case order.
-- **Bar guidance.** Follow `references/opinions-index.md` and `references/opinions-full.md`. Verify the original, issuer, status, governing version and weight. No opinion holding is established by this package.
+- **Public service.** Read `references/public-advisories.md` for rulings 80-3, 80-23 and 81-20. Separate board membership from outside representation. Check current disclosure obligations and lawyer conflicts independently.
+- **Bar guidance.** Follow `references/opinions-index.md` and `references/opinions-full.md`. Verify the original, issuer, status, governing version and weight. No MSBA holding is established by this package.
 
 ## Answer for counsel
 

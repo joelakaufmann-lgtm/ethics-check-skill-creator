@@ -2,33 +2,33 @@
 type: Checklist
 title: North Dakota
 description: Match 359 topic references to 226 distinct opinion links.
-tags: [ethics, us, partial, nd]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+tags: [ethics, us, complete, nd]
+generated: { by: Codex, at: 2026-12-17T08:07:05Z }
 sources:
   - id: example-skills-ethics-check-nd-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nd/BUILD-NOTES.md
     title: North Dakota build notes
     pinpoint: Sources, edition and coverage
-    sha256: 50a9ce9b41058d80e4c0b53c5bf4b51fbf4781e252fb804dec94326be95bb404
-    last_checked: 2026-12-16
+    sha256: f860a537b2d9388cd1e37d16af6e04fdb8d070a4f2ceddac7d2eea9e13bdc518
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: North Dakota
 document_kind: research-guide
 trigger: Match 359 topic references to 226 distinct opinion links.
 origin: seeded
 code: nd
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # North Dakota
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-nd](../../example-skills/ethics-check-nd/SKILL.md) · [Build notes](../../example-skills/ethics-check-nd/BUILD-NOTES.md)
+**Complete** · [ethics-check-nd](../../example-skills/ethics-check-nd/SKILL.md) · [Build notes](../../example-skills/ethics-check-nd/BUILD-NOTES.md)
 
-Conduct, discipline, admission and sanctions standards. The eight-topic opinion index points to 226 distinct PDFs. No opinion text. A separate check of ambiguous labels and links across 359 SBAND entries. [Library entry](../../example-skills/README.md)
+Three Attorney General opinions address public lawyers’ statutory duties. The separate SBAND index maps 359 topic references to 226 distinct links. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Search Rule 1.18 under both “potential client” and “prospective client” 
 ## December 16, 2026 source check
 
 [State Bar opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) — Cross-check 359 topic listings against 226 distinct PDF links. For Rule 1.18 try both prospective and potential client. Read the dated opinion at the publisher and confirm permission before republication.
+
+## Advisory opinion review
+
+[North Dakota Attorney General 95-L-154](https://attorneygeneral.nd.gov/wp-content/uploads/2023/03/95burk03.pdf) — Check the former prosecutor’s role and the distinction between a parole letter and defense work. Separate criminal exposure from duties to former clients. Compare 2001-L-37 and 2002-L-10 on county authority and who controls representation.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -55,7 +61,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-nd/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-nd/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-nd/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-nd/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-nd/references/opinions-full.md) | Eight topics, links only |
+| [Opinion leads](../../example-skills/ethics-check-nd/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-nd/references/opinions-full.md) | Three North Dakota Attorney General opinions on a former prosecutor, outside counsel and insurance defense appointments. No SBAND texts. |
 | [Opinion locators](../../example-skills/ethics-check-nd/references/opinion-locators.md) | A separate check of ambiguous labels and links across 359 SBAND entries. |
 
 ## Compare

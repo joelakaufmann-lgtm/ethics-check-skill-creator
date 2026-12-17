@@ -1,6 +1,8 @@
 # ethics-check-ar — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ar.py`, `tools/jurisdictions/ar.py`). **Status: Partial.** Conduct rules, disciplinary procedures and admission rules are on file in full. No ethics opinions are bundled, and no public official collection of them was found.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ar.py`, `tools/jurisdictions/ar.py`). **Status: Complete by category.** Conduct rules, disciplinary procedures and admission rules are on file in full. The association sources remain external.
+
+Historical Attorney General advice on a lawyer-legislator’s financial interest, adopted by the Ethics Commission.
 
 ## December 16, 2026 supplement
 
@@ -18,7 +20,7 @@ All from the Arkansas Judiciary's Court Rules collection, https://opinions.arcou
 | | Rules for Minimum Continuing Legal Education (1888) | 06/12/2025 | 7 rules |
 | | Rules of Court Creating Committee on the Unauthorized Practice of Law (1881) | 06/12/2025 | 15 numbered paragraphs |
 | | Rules of the Client Security Fund Committee (1873) | 06/12/2025 | 10 rules |
-| `references/opinions-index.md`, `opinions-full.md` | Pointer and status note only | | |
+| `references/opinions-index.md`, `opinions-full.md` | Association leads and public authority supplement | | |
 
 Method: direct download with `curl` (generic client name, one request at a time); embedded PDF text via `pdftotext -layout`; page numbers removed; `##` markers added. No research connector was used.
 
@@ -55,3 +57,13 @@ Method: direct download with `curl` (generic client name, one request at a time)
 ## Authority and scope review
 
 [Arkansas Supreme Court, 2021 Ark. 123](https://law.justia.com/cases/arkansas/supreme-court/2021/2021-ark-123.html) — Compare paragraphs 11 and 12 of the unauthorized practice committee rule. Identify whether the document is an advisory opinion, a cease-and-desist letter or an order on review. The rule does not establish permission to copy separate Bar advisories.
+
+## December 16 supplemental sources and reuse
+
+The [Commission packet](https://www.arkansasethics.com/wp-content/uploads/2020/01/91-EC-006.pdf) at page 1 expressly adopts the conclusions of 89-E-19 and 89-E-31. Only the first attached opinion about the lawyer’s client, 89-E-19 at PDF pages 7–8, is transcribed. This is the historical interpretation of a public disclosure enactment formally adopted by the state agency, not a private association publication. Check the [Commission’s procedure, § 1-401](https://www.arkansasethics.com/wp-content/uploads/2025/03/CAR-RPP.pdf) and the statutes currently in force. The scan was checked visually, including the unclosed quotation and the word “company”. No finding of current effect.
+
+The limited reuse basis for these official rulings or court enactments is the government edicts principle described in [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a source-specific assessment. No general website or private association license is claimed. Rebuild the supplement with `tools/build_central26.py`. Whitespace was normalized. Check original pagination, symbols, dates and subsequent action.
+
+## Advisory opinion review
+
+[Arkansas Ethics Commission 91-EC-006, attachment 89-E-19](https://www.arkansasethics.com/wp-content/uploads/2020/01/91-EC-006.pdf#page=7) — The Commission adopted the 1989 opinion’s conclusions in 1991. For a lawyer voting on legislation that affects a firm client, separate disclosure from abstention and test loyalty and confidentiality under the current rules. Bar association opinions remain external.

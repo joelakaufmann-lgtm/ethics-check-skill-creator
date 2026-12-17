@@ -3,7 +3,7 @@ type: Checklist
 title: Finding an ethics opinion you can verify
 description: Check the issuer, identifier, source text and status before using an opinion.
 tags: [ethics, research, opinions]
-generated: { by: Codex, at: 2026-12-17T07:38:28Z }
+generated: { by: Codex, at: 2026-12-17T08:13:37Z }
 sources:
   - id: example-skills-ethics-check-ne-references-opinions-index
     kind: authorised-local
@@ -11,119 +11,217 @@ sources:
     title: Nebraska opinion index
     pinpoint: 81-1 and 81-1_1.pdf
     sha256: e92e3889bbabff6426f8564c29f472ba56aa4baa06c9c71ffd637bcc9cb50163
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-ne-references-opinions-full
     kind: authorised-local
     resource: ../example-skills/ethics-check-ne/references/opinions-full.md
     title: Nebraska opinion texts
     pinpoint: Both 81-1 headings
     sha256: dc575948d511cf71daa7e4cb05517aa5e4ead234a787ecf4d8b7a751ef1420ff
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-ok-opinions-index
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/references/opinions-index.md
     title: Oklahoma opinions index
     pinpoint: 242 and 242-2
     sha256: 5ce795df8f87b9a3d9d86f0d68077e6e9ff71686c071953ebfe8ac8579756054
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-vt-opinions-index
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/references/opinions-index.md
     title: Vermont opinions index
     pinpoint: Conflicts index and duplicate links
     sha256: d6b0db542569a5f32fbbba590770ac5bf88061ef17c5851700c309bcb0625c49
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-sc-opinions-index
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/references/opinions-index.md
     title: South Carolina opinions index
     pinpoint: 25-01 and related locators
     sha256: 216c93b297ad1139c73c1742e08a94f2359616a538b612b62a7d05fde4f16a9f
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-al-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-al/BUILD-NOTES.md
     title: Alabama build notes
     pinpoint: Opinion coverage and publication terms
     sha256: 712e55cb25227e976ea3900eeb10e8575bdad6af4342cee02dc82f34159b071e
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-fl-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-fl/BUILD-NOTES.md
     title: Florida build notes
     pinpoint: Opinion coverage and publication terms
     sha256: ce482a7f33ef2093ee7bd5cbbb02edfe17ba33a12cb939a0ff40b3ca6de81754
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-nc-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nc/BUILD-NOTES.md
     title: North Carolina build notes
     pinpoint: Opinion coverage and publication terms
     sha256: 35e8192b48eabd60dcf07d29bc89b019a5655fe213d4b6cbe9dce68cf8289c6a
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-ny-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ny/BUILD-NOTES.md
     title: New York build notes
     pinpoint: Opinion coverage and publication terms
     sha256: 19f4d4ba4e064715ffd754547aab3b45ed5728e780bc3e15188fc84ba7cc3faf
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-or-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-or/BUILD-NOTES.md
     title: Oregon build notes
     pinpoint: Opinion coverage and publication terms
     sha256: 6401fde1301d28448b80cd5bf8968cee40d279aeca465ed242feefeba441be97
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-ct-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ct/BUILD-NOTES.md
     title: Connecticut build notes
     pinpoint: Issuing body, status and scope of authority
     sha256: d62d067188991ea87b9b021b23ae57993354adf13cf779f680323cea6568cf90
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-dc-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-dc/BUILD-NOTES.md
     title: District of Columbia build notes
     pinpoint: Issuing body, status and scope of authority
     sha256: 1ae31195b82589656d19b83fa9c7b7e5bd96319be262078340e76746e42f9e5a
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-ia-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ia/BUILD-NOTES.md
     title: Iowa build notes
     pinpoint: Issuing body, status and scope of authority
     sha256: 56bbbb7af1f62ed367e4a000647f494792908fa67ca4741777a83739a7bd2411
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-ma-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ma/BUILD-NOTES.md
     title: Massachusetts build notes
     pinpoint: Issuing body, status and scope of authority
     sha256: 9f997a946e16cfd37476640c0520e266de2c191231de6a877c7a76ecfe945b3c
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-mt-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mt/BUILD-NOTES.md
     title: Montana build notes
     pinpoint: Issuing body, status and scope of authority
     sha256: 278cf5e19ff068205360b907ccf9f3dfa17ef2f25663de263afcaf55de58d507
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-nj-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nj/BUILD-NOTES.md
     title: New Jersey build notes
     pinpoint: Issuing body, status and scope of authority
     sha256: e2e23a30e95995b5c907d12fb8859a25ad6bcb65cdbdf42cb2324a26491f0ffe
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-sc-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/BUILD-NOTES.md
     title: South Carolina build notes
     pinpoint: Issuing body, status and scope of authority
     sha256: 22ae0a3a0fe410b99610ff03e2b288d98195c18ecd0cbac2103dd9ffb3b783e4
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-ar-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ar/BUILD-NOTES.md
+    title: Arkansas build notes
+    pinpoint: Advisory review and role limits
+    sha256: f1288a4f488946a36232f06ab6a92185c1de1750ea55c6116363e154324f5142
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-az-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-az/BUILD-NOTES.md
+    title: Arizona build notes
+    pinpoint: Advisory review and role limits
+    sha256: f6985b7b8de4d4e0966c8804cb153b4e56b7c0ccf51968eb5d0a38c9bbe4f4db
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-co-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-co/BUILD-NOTES.md
+    title: Colorado build notes
+    pinpoint: Advisory review and role limits
+    sha256: 3c10e5e2057ca43589558137b6ab153eaf6875c8f6287415fb50f1f0e12281e2
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-de-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-de/BUILD-NOTES.md
+    title: Delaware build notes
+    pinpoint: Advisory review and role limits
+    sha256: 154cd86260285f5c85589fa2c40ee61bc429315f7e9b0028a74589f2c7ec45c6
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-ks-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ks/BUILD-NOTES.md
+    title: Kansas build notes
+    pinpoint: Advisory review and role limits
+    sha256: e1557646758f83d49819783c0b54cf9276d20fa31091de2eb7780321720ee666
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-md-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-md/BUILD-NOTES.md
+    title: Maryland build notes
+    pinpoint: Advisory review and role limits
+    sha256: 7b8152a96745232affd2487844796d9e8ae8100ef736a08f051559ce33d0b581
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-mo-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-mo/BUILD-NOTES.md
+    title: Missouri build notes
+    pinpoint: Advisory review and role limits
+    sha256: a770bf2818aaedab23c08ee2fe0ea2cdaf9685259f2c69536c71e622a1759091
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-ms-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ms/BUILD-NOTES.md
+    title: Mississippi build notes
+    pinpoint: Advisory review and role limits
+    sha256: 4c2d72866aea2005676ae1b3ca41bae7f0c4d8e4d526bb934ed0ef074a05dd6a
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-nd-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-nd/BUILD-NOTES.md
+    title: North Dakota build notes
+    pinpoint: Advisory review and role limits
+    sha256: f860a537b2d9388cd1e37d16af6e04fdb8d070a4f2ceddac7d2eea9e13bdc518
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-ok-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ok/BUILD-NOTES.md
+    title: Oklahoma build notes
+    pinpoint: Advisory review and role limits
+    sha256: 161b0aa5e9a97ca37617e41bc2e9fbbdecded6e8f073ec153f662490321fcb1c
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-ut-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ut/BUILD-NOTES.md
+    title: Utah build notes
+    pinpoint: Advisory review and role limits
+    sha256: e68b347c6757ec76dd71cbcabb038ec84d541a00a2ea966d29a488384ee7b8ee
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-vt-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-vt/BUILD-NOTES.md
+    title: Vermont build notes
+    pinpoint: Advisory review and role limits
+    sha256: 468361982f64d90279faab93e0c5e5b5537f827fca7c835abe5702e2594a4ca1
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-wi-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-wi/BUILD-NOTES.md
+    title: Wisconsin build notes
+    pinpoint: Advisory review and role limits
+    sha256: e5c1f01ab3bbb89dbf65c2b0578e98eae4fe9e447403a3b201e4029336c9741b
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-il-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-il/BUILD-NOTES.md
+    title: Illinois build notes
+    pinpoint: Cook County volunteer services under the local ordinance
+    sha256: 4b86e9a519fe2901c5c1c0702257d71c12ce64f71f0ac1accc91f7f1e1da49a2
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Check the issuer, identifier, source text and status before using an opinion.
@@ -135,6 +233,14 @@ origin: seeded
 [Wiki index](../index.md) · [Rule editions](editions.md) · [Client funds](client-funds.md)
 
 An opinion search can return the wrong issuer, a misleading summary or a status entry with no text. Track the **issuer, number, document, revision and status date** separately. These examples come from the local library.
+
+## When a lawyer holds two roles
+
+Start with the [advisory opinion review](../advisories/index.md). Match the speaker, the person asking and the date before applying an answer.
+
+- For a lawyer considering judicial office, compare [Oklahoma’s candidate opinion](../jurisdictions/ok.md) with [Delaware’s guidance on leaving a firm](../jurisdictions/de.md). For continuing law practice, check the different roles addressed in [Colorado](../jurisdictions/co.md), [Utah](../jurisdictions/ut.md) and [Vermont](../jurisdictions/vt.md).
+- For a government lawyer, ask who the client is, which body employs the lawyer and who pays the firm. Check [Arkansas](../jurisdictions/ar.md), [Illinois](../jurisdictions/il.md) for Cook County volunteer work, [Kansas](../jurisdictions/ks.md), [Maryland](../jurisdictions/md.md), [Mississippi](../jurisdictions/ms.md), [North Dakota](../jurisdictions/nd.md) and [Wisconsin](../jurisdictions/wi.md). [Arizona’s 1920 letter](../jurisdictions/az.md) has historical value only.
+- For a general conduct question, [Missouri’s formal opinions](../jurisdictions/mo.md) have a distinct review mechanism. Verify Rule 5.30, later court action and the rule version addressed in the opinion.
 
 ## Which authority applies to the lawyer?
 

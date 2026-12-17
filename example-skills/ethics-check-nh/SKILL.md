@@ -22,7 +22,9 @@ description: >
 
 **Opinion coverage.** Check NHBA Ethics Committee notice on opinions and articles and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For New Hampshire Bar Opinion 2005-06/04, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For New Hampshire Bar Opinion 2005-06/04, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for NHBA Opinion 2022-23/02. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces New Hampshire-specific legal-ethics analysis. Every answer must be grounded in **New Hampshire** authority: the New Hampshire Rules of Professional Conduct and New Hampshire Supreme Court Rules 50 and 50-A. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Hampshire authority where New Hampshire is silent or ambiguous, and any such reliance must be flagged explicitly.
 
@@ -50,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Supreme Court Rules 50 (Trust Accounts) and 50-A (Trust Accounting Certification Requirement), full text; additional rule locators. | Trust accounts, IOLTA, record keeping, annual certification. See the court supplement for admission. |
 | `disciplinary-procedure.md` | Locators for Rules 37 and 37A. | Any grievance or disciplinary-procedure question. |
 | `court-rules.md` | Unconfirmed Rules 37, 37A, 42 and 42A to 42E. | Discipline proceedings and admission. |
-| `opinions-index.md` | Where the bar's Ethics Committee opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Where the bar's Ethics Committee opinions are published. See `opinion-locators.md` for 162 candidate links. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -75,7 +77,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for where the New Hampshire Bar Association Ethics Committee publishes them. Say plainly that an opinion or an Ethics Committee Comment may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+No ethics opinions are bundled. Search `opinion-locators.md` for candidate URLs. Verify the actual number in each source, particularly when multiple paths share a number string. Open `opinions-index.md` for where the New Hampshire Bar Association Ethics Committee publishes them. Say plainly that an opinion or an Ethics Committee Comment may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 

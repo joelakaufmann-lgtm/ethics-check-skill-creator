@@ -2,33 +2,33 @@
 type: Checklist
 title: Delaware
 description: Distinguish the date of an order from the effective date of the amended rule.
-tags: [ethics, us, partial, de]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+tags: [ethics, us, complete, de]
+generated: { by: Codex, at: 2026-12-17T08:07:05Z }
 sources:
   - id: example-skills-ethics-check-de-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-de/BUILD-NOTES.md
     title: Delaware build notes
     pinpoint: Sources, edition and coverage
-    sha256: 113a7749418dfd4d0fd1c623bd8947031faf94fd3aa06178dd8a7b97bf5ed343
-    last_checked: 2026-12-16
+    sha256: 154cd86260285f5c85589fa2c40ee61bc429315f7e9b0028a74589f2c7ec45c6
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Delaware
 document_kind: research-guide
 trigger: Distinguish the date of an order from the effective date of the amended rule.
 origin: seeded
 code: de
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Delaware
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-de](../../example-skills/ethics-check-de/SKILL.md) · [Build notes](../../example-skills/ethics-check-de/BUILD-NOTES.md)
+**Complete** · [ethics-check-de](../../example-skills/ethics-check-de/SKILL.md) · [Build notes](../../example-skills/ethics-check-de/BUILD-NOTES.md)
 
-Conduct, discipline, admission and related rules. Rule 5.5 cross-reference checked. 80 opinion numbers only. [Library entry](../../example-skills/README.md)
+The skill covers conduct, discipline and admission and includes two judicial opinions on keeping or winding down interests in a former firm. The 80 Bar numbers remain locators. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Compare Rule 1.15 with the November 18, 2025 order. The file title carries the o
 ## December 16, 2026 source check
 
 [Supreme Court amendment, paragraph 2](https://courts.delaware.gov/forms/download.aspx?id=297268) — Compare the redline in Rule 5.5(d)(1) with the clean reference to Rule 55.1 as a whole. Obtain the applicable Bar opinion from its publisher and confirm reuse rights.
+
+## Advisory opinion review
+
+[Delaware JEAC 2026-1](https://courts.delaware.gov/forms/download.aspx?id=347998) — Compare JEAC 2004-2 before using this 2026 opinion about payment of fees after leaving a law firm for the bench. Check financial ties, case-specific disqualification and who may invoke Rule 18(c). The DSBA series remains external.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -55,7 +61,8 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-de/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-de/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-de/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-de/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-de/references/opinions-full.md) | Identifiers or links only |
+| [Opinion leads](../../example-skills/ethics-check-de/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-de/references/opinions-full.md) | Two judicial opinions on lawyers joining the bench |
+| [Official advisory texts](../../example-skills/ethics-check-de/references/public-advisories.md) | Two judicial opinions on lawyers joining the bench |
 
 ## Compare
 

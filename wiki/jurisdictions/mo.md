@@ -2,33 +2,33 @@
 type: Checklist
 title: Missouri
 description: Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
-tags: [ethics, us, partial, mo]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+tags: [ethics, us, complete, mo]
+generated: { by: Codex, at: 2026-12-17T08:07:05Z }
 sources:
   - id: example-skills-ethics-check-mo-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mo/BUILD-NOTES.md
     title: Missouri build notes
     pinpoint: Sources, edition and coverage
-    sha256: 81dae8b30cbee798adeeefe7f2807ee8b807b0170dffe2c085e099320bf7bf9e
-    last_checked: 2026-12-16
+    sha256: a770bf2818aaedab23c08ee2fe0ea2cdaf9685259f2c69536c71e622a1759091
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Missouri
 document_kind: research-guide
 trigger: Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 origin: seeded
 code: mo
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Missouri
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-mo](../../example-skills/ethics-check-mo/SKILL.md) · [Build notes](../../example-skills/ethics-check-mo/BUILD-NOTES.md)
+**Complete** · [ethics-check-mo](../../example-skills/ethics-check-mo/SKILL.md) · [Build notes](../../example-skills/ethics-check-mo/BUILD-NOTES.md)
 
-The unconfirmed Descrybe copy of Supreme Court Rule 4 includes the Preamble, 64 rule numbers and comments. Admission, discipline and opinion texts are absent. 13 links to committee formal opinions with guidance on subsequent changes and the separate informal service. [Library entry](../../example-skills/README.md)
+Eight formal committee opinions accompany conduct rules and 48 admission and discipline records from Descrybe. Compare all rule copies with the court before relying on them. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Compare Descrybe’s sequence against the court’s Rule 4 contents, especially 
 ## December 16, 2026 source check
 
 [Missouri Advisory Committee formal opinions](https://mo-legal-ethics.org/formal-opinions-search/) — The Committee identifies formal opinions under Rule 5.30(a) as binding and lists Opinion 128 on nonrefundable fees as amended October 24, 2018. Check that version against Rules 4-1.5 and 4-1.15 and distinguish informal guidance. Consult the publisher’s text directly pending reuse clearance.
+
+## Advisory opinion review
+
+[Missouri Supreme Court Advisory Committee, Formal Opinion 127](https://mo-legal-ethics.org/formal-opinion/127/) — Read 127 with 115 on electronic copies, originals and client ownership. Eight binding formal opinions are included. Check for Supreme Court review under Rule 5.30(b). Verify the unconfirmed Descrybe copies of Rules 4, 5 and 8 independently. Informal advice and website commentary remain external.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -53,9 +59,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | Subject | Local starting point |
 |---|---|
 | [Conduct](../../example-skills/ethics-check-mo/references/rpc.md) | 4-1.6 · 4-1.7 · 4-1.15 |
-| [Admission and related materials](../../example-skills/ethics-check-mo/references/admission-discipline.md) | Gap record |
-| [Discipline](../../example-skills/ethics-check-mo/references/disciplinary-procedure.md) | Gap record |
-| [Opinion leads](../../example-skills/ethics-check-mo/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-mo/references/opinions-full.md) | 13 formal opinion links only |
+| [Admission and related materials](../../example-skills/ethics-check-mo/references/admission-discipline.md) | 17 unconfirmed admission records |
+| [Discipline](../../example-skills/ethics-check-mo/references/disciplinary-procedure.md) | 31 unconfirmed discipline records |
+| [Opinion leads](../../example-skills/ethics-check-mo/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-mo/references/opinions-full.md) | Eight formal opinions. Check the status of all 13 locators. |
 
 ## Compare
 

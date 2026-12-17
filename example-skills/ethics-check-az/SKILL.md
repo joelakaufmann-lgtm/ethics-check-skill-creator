@@ -14,13 +14,15 @@ description: >
 
 # Arizona lawyer ethics research
 
-**Partial coverage.** Begin with the proposed action and the date it would occur. For past conduct, use the authorities in force on that date. The local rule selections have no verified edition date. Opinion coverage is **index only**. No opinion text is included.
+**Complete by category, with selected and historical texts.** Begin with the proposed action and the date it would occur. For past conduct, use the authorities in force on that date. The three imported Ethical Rules have no verified edition date. The only included opinion is historical public-lawyer advice. Verify current practice authorization, admission and disciplinary rules separately.
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Arizona Supreme Court EAC EO-19-0004/0005/0007, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Arizona Supreme Court committee EO-20-0001 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Ethics Advisory Committee court directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Ethics Advisory Committee court directory, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Arizona Attorney General, June 17, 1920, pp. 144–145. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 ## Authority and sources
 
@@ -35,7 +37,9 @@ Use the [Arizona Court Rules Forum](https://www.azcourts.gov/rules) to check Cur
 | [Disciplinary procedure](references/disciplinary-procedure.md) | Procedural stages, decision makers and checks for time-sensitive work. |
 | [Court committee listings](references/opinion-locators.md) | Ten Arizona Supreme Court Ethics Advisory Committee PDF listings, separate from the State Bar series. Verify draft status and the issuer’s final text. |
 | [Historical opinions](references/opinions-index.md) | 297 State Bar of Arizona opinion numbers and recorded years from 1985–2016. Verify the issuer, date and subsequent treatment. |
-| [Opinion verification](references/opinions-full.md) | How to obtain and check historical and later committee guidance. |
+| [Historical public counsel advice](references/opinions-full.md) | June 17, 1920 letter on official duties and county charges. Compare client identity and independent judgment under current law. |
+| [Court orders](references/authorization.md) | Rules 31 through 31.3 and 35 as adopted for January 2021 and January 2026 respectively. |
+| [Screening](references/screening.md) | Rule 55 as amended for January 2021. The unchanged passages are omitted. Verify the full rule before calculating any deadline. |
 | [Unauthorized practice](references/upl-opinions.md) | A separate checklist for unauthorized practice of law, including work across jurisdictions. |
 
 ## Research workflow

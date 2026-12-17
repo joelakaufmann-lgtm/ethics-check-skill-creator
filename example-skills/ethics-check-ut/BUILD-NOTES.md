@@ -1,6 +1,6 @@
 # ethics-check-ut — Build Notes
 
-Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_ut.py`, `tools/jurisdictions/ut.py`). **Status: Partial.** Conduct rules, discipline rules and bar and admission rules are on file in full. Standing Order No. 15 is on file. Bar advisory opinion coverage is limited to a partial index.
+Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_ut.py`, `tools/jurisdictions/ut.py`). **Status: Complete by category.** Two historical judicial ethics opinions on combining law practice with a referee or justice court role. No State Bar texts. Conduct rules, discipline rules and bar and admission rules are on file in full. Standing Order No. 15 is on file. Bar advisory opinion coverage is limited to a partial index.
 
 ## Sources
 
@@ -12,7 +12,7 @@ Chapter texts from the Utah State Courts rules site, Supreme Court Rules of Prof
 | `references/disciplinary-procedure.md` | Chapter 1, https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=01 | 56 rules, 1-501 through 1-591 |
 | `references/admission-discipline.md` | Chapter 4, https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=04 ; and Chapter 1 as above | Chapter 4, 96 rules (4-101 through 4-1120); rules 1-601 to 1-619 (19); rules 1-701 to 1-705 (5) |
 | `references/admission-discipline.md`, Part 4 | [Utah Supreme Court Standing Order No. 15](https://legacy.utcourts.gov/rules/urapdocs/15.pdf) | 17 pages, amended September 21, 2022. Downloaded December 16, 2026. |
-| `references/opinions-index.md`, `references/opinions-full.md` | [Utah State Bar](https://www.utahbar.org/ethics-opinions/) | 15 first-page PDF links, identifiers and listed issue dates only. |
+| `references/opinions-index.md` | [Utah State Bar](https://www.utahbar.org/ethics-opinions/) | 15 first-page PDF links, identifiers and listed issue dates only. |
 
 Method: direct download with `curl` and a generic client name, one request at a time; each rule's heading, printed effective date and body converted to plain text; the site's "Rule printed on ..." notice dropped; `##` markers added. No research connector was used for Utah.
 
@@ -23,7 +23,7 @@ Method: direct download with `curl` and a generic client name, one request at a 
 
 ## Known gaps and cautions
 
-1. **No ethics advisory opinion texts.** Rule 1-522 gives a non-withdrawn opinion protective effect, so this gap matters; the skill tells the user to check the Bar's site.
+1. **No State Bar advisory opinion texts.** Rule 1-522 gives a non-withdrawn opinion protective effect, so this gap matters; the skill tells the user to check the Bar's site.
 2. **Supreme Court Standing Order No. 15** (cited in Rule 3-1.5(e) and Rule 4-802) is included as linked by the [court’s standing order list](https://legacy.utcourts.gov/rules/urap-scso.php). Check the conditional expiration on p. 1 and any later orders or provider-specific authorizations.
 3. Not on file: Chapter 1 rules 1-101 to 1-401, Chapter 2 (Code of Judicial Conduct), Chapter 5 (Licensed Paralegal Practitioners), Utah Code provisions, case law.
 4. The chapter view shows only currently active rules; repealed, renumbered and reserved rules are hidden by the site.
@@ -60,3 +60,15 @@ The public Utah Supreme Court publications were retrieved December 16, 2026. The
 ## Authority and scope review
 
 [Utah Supreme Court Rule 5.8, final clean PDF](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rule-5.8-CLEAN-11.01.2026.pdf) — The July 31 order and clean text resolve the earlier truncation. Compare anticipated and actual work under paragraph (b) and Rule 1.5. Read all six comments and check later orders before using 25-02. Bar opinion texts remain external.
+
+## Additional official texts · December 16, 2026
+
+[Source index and texts](references/opinions-full.md) · Two historical judicial ethics opinions on combining law practice with a referee or justice court role. No State Bar texts.
+
+[UCJA 3-109(9)](https://legacy.utcourts.gov/rules/view.php?rule=3-109&type=UCJA) expressly assigns evidentiary effect to compliance with an informal written opinion under the judicial code. The two informal judicial opinions are historical. They lack the binding effect of formal Council opinions. The separate lawyer opinion protections of Rule 1-522 do not apply to this set. The official court pages were read in Chrome after the command-line client received 406. The current site access record consulted through the web reader did not exclude these publication pages. The limited reuse assessment covers the formally issued government legal texts and their specific legal effect under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a project assessment. Separate bar publications, editorial material and private guidance remain excluded.
+
+Rebuild this supplement separately with `python3 -I tools/build_west26.py SOURCE NEW_STAGE`. Use the pinned PDF editions and Chrome body text captures in the builder. The earlier opinion status notes describe the base collection. Verify against the published source and check subsequent action before quotation or reliance.
+
+## Advisory opinion review
+
+[Utah Ethics Advisory Committee, Informal Opinion 07-2](https://www.utcourts.gov/en/court-records-publications/publications/judicial-ethics-opinions/ethics-opinions/2007/07-2.html) — Identify the judicial role, court and type of law practiced before applying 07-2 or 96-1. Compliance with an informal judicial opinion is evidence of good faith under UCJA 3-109(9). Check the separate lawyer opinion process under Rule 1-522.

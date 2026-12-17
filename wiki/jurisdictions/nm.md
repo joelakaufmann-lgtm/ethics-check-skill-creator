@@ -3,15 +3,15 @@ type: Checklist
 title: New Mexico
 description: Verify the withdrawal history behind empty rule headings.
 tags: [ethics, us, partial, nm]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-17T08:13:37Z }
 sources:
   - id: example-skills-ethics-check-nm-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nm/BUILD-NOTES.md
     title: New Mexico build notes
     pinpoint: Sources, edition and coverage
-    sha256: 650eea45e3a8b294dee7bcfc71b2a37a0a57d2dc3dcec5e8b73d237ede73f831
-    last_checked: 2026-12-16
+    sha256: 7c06a1577c2e54cac3cad6284bdf0c282cb8bf9d6b02964d44ff5d7548644199
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: New Mexico
 document_kind: research-guide
@@ -28,7 +28,7 @@ opinions: Index only
 
 **Partial** · [ethics-check-nm](../../example-skills/ethics-check-nm/SKILL.md) · [Build notes](../../example-skills/ethics-check-nm/BUILD-NOTES.md)
 
-Conduct rules with committee commentary, discipline and admission rule sets (annotations omitted). No opinion texts are bundled. 102 distinct identifier and URL pairs with duplicate label and destination checks. [Library entry](../../example-skills/README.md)
+The directory has 102 distinct number and link pairs. For a government client retaining outside counsel, check the status of State Ethics Commission opinions 2023-07 and 2024-01. Texts remain external. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Look up the original withdrawal notices for Rules 16-202, 16-300 and 16-704 thro
 ## December 16, 2026 source check
 
 [New Mexico Ethics Advisory Opinion 2000-1](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) — The committee’s index identifies Opinion 2000-1 on credit-card funding of trust retainers. Check who absorbs processor charges, which account faces chargebacks and how the present agreement fits Rule 16-115 NMRA. Verify later guidance and use the publisher’s copy while redistribution terms remain unclear.
+
+## Advisory opinion review
+
+[New Mexico State Ethics Commission, February 2, 2024 minutes](https://www.sec.nm.gov/wp-content/uploads/2024/03/Meeting-Minutes-for-2024-02-02.pdf) — For contingent-fee contracts check both formal opinions and the procurement law on the engagement date. The minutes record edits before adoption of 2024-01. The meeting packet cannot substitute for the final text. Bar advice remains separate.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 

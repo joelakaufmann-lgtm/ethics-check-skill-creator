@@ -1,6 +1,8 @@
 # ethics-check-mo — Build Notes
 
-First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_mo.py`, `tools/jurisdictions/mo.py`). **Status: Partial.** On file: Supreme Court Rule 4 (Rules of Professional Conduct) with comments, Preamble and Rules 4-1.0 through 4-9.1, **from the Descrybe research connector, unconfirmed: confirm against the official text at https://www.courts.mo.gov/page.jsp?id=46 before relying on it.** Not on file: discipline and admission rules (Rules 5, 6, 8 and the Court's other rules), all Missouri ethics opinions.
+First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_mo.py`, `tools/jurisdictions/mo.py`). **Status: Complete by category.** On file: Supreme Court Rule 4 (Rules of Professional Conduct) with comments, Preamble and Rules 4-1.0 through 4-9.1, **from the Descrybe research connector, unconfirmed: confirm against the official text at https://www.courts.mo.gov/page.jsp?id=46 before relying on it.** See the selected Rule 5 and 8 and binding formal opinion supplements below.
+
+Eight formal Advisory Committee texts and 48 unconfirmed discipline and admission rule records.
 
 ## Sources
 
@@ -8,7 +10,8 @@ First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`t
 |---|---|---|
 | `references/rpc.md` | **Not from the official page.** Read through the Descrybe legal research connector, one record per rule (citations "Mo. Sup. Ct. R. 4-preamble", "Mo. Sup. Ct. R. 4-1.0" ...), each in document order. Preamble and Rules 4-1.0 to 4-1.8 on 2026-12-09; everything else on 2026-12-10. The connector names a Missouri Courts page as each record's source (printed under each rule heading); its stated address for the rule set is https://www.courts.mo.gov/page.jsp?id=198902. Official rules index: https://www.courts.mo.gov/page.jsp?id=46 | 68 connector records: the Preamble; 64 rule records (4-1.0 to 4-1.18, 4-1.145, 4-1.155, 4-1.22; 4-2.1 to 4-2.4, with 4-2.2 shown as reserved; 4-3.1 to 4-3.9; 4-4.1 to 4-4.4; 4-5.1 to 4-5.7; 4-6.1 to 4-6.6; 4-7.1 to 4-7.6; 4-8.1 to 4-8.5; 4-9.1), with comments; and 3 heading records ("4-3", "4-4", "4-8.1 to 4-9.1"). 214 passages, 472,156 characters as counted by the connector. `rpc.md` is 455,793 characters. |
 | `references/opinions-index.md` | Advisory Committee formal directory | 13 links |
-| remaining reference files | none | status notes and pointers only |
+| Rule 5 and Rule 8 | Descrybe | 48 unconfirmed records |
+| Formal opinions | Advisory Committee | Eight texts |
 
 ## Why the connector was used, and what was not used
 
@@ -27,7 +30,7 @@ An earlier build attempt had saved scripted copies of the rule pages before that
 
 ## Rights check (2026-12-09)
 
-The rules are rules of the Supreme Court of Missouri (court-adopted). The comments were returned as part of each rule record, as was the "Overdraft Reporting" advisory committee regulation printed in the Rule 4-1.15 record. No bar-authored material is bundled. Opinions: an earlier attempt recorded an "All Rights Reserved" notice on the opinions site; no opinion text is bundled, and the earlier attempt's opinion list (taken from the scripted copy) was not used.
+The rules are rules of the Supreme Court of Missouri (court-adopted). The comments were returned as part of each rule record, as was the "Overdraft Reporting" advisory committee regulation printed in the Rule 4-1.15 record. No bar-authored material is bundled. Opinions: an earlier attempt recorded an "All Rights Reserved" notice on the opinions site; the base build included no opinion text, and the earlier attempt's opinion list (taken from the scripted copy) was not used.
 
 ## Known gaps and cautions
 
@@ -37,7 +40,7 @@ The rules are rules of the Supreme Court of Missouri (court-adopted). The commen
 4. Rule 4-1.2: the body of the "Notice and Consent to Limited Representation" form is not in the connector's record (heading only, plus a link to a file on the court site). Nothing was added.
 5. Oddities kept as returned: Rule 4-1.5 "determination.." and "Rule 4-1..8(a)"; Rule 4-1.7 comment [23] "co plaintiffs" and a doubled full stop; Rule 4-1.8 comment [13] "fee- shifting"; Rule 4-1.11(b) "Rule 4-11(a)"; Rule 4-1.15 "adversary committee", "thee are", "maybe held"; Rule 4-6.5 "Rule family" line cut short; Rule 4-7.2 "in a which" and "lanquage"; Rule 4-8.4 comment [1] missing full stop before "Rule 4-8.4(a)"; a mix of curly and straight quotation marks.
 6. Paragraph breaks follow the connector's passages and may fall where the official page has none.
-7. Discipline and admission rules, other Supreme Court Rules, statutes and case law: not on file. The conduct rules on file name "Rule 5" (Rules 4-1.15 and 4-1.22), "Rule 5.26", "Rule 6.01(m)", "Rule 8" and "Rule 8.105", "Rule 9" and "Rule 15"; what each of those rules covers beyond what Rule 4 says of it is not confirmed from bundled text. The labels "discipline" for Rule 5 and "admission" for Rule 8 in the status-note files come from the build instructions.
+7. Check the separate discipline and admission extracts, especially Rule 5.26 for trustees and Rule 8.105 for in-house counsel. The conduct rules also refer to Rules 6.01(m), 9 and 15, which remain external. Statutes and case law are absent.
 8. The Advisory Committee formal index supplies identifiers only. Check the originals and distinguish informal guidance.
 9. To finish: compare `rpc.md` against the official pages in a browser, check for amendments, and save the discipline and admission rules.
 
@@ -63,3 +66,15 @@ The [Advisory Committee formal directory](https://mo-legal-ethics.org/formal-opi
 ## Authority and scope review
 
 [Missouri Advisory Committee Formal Opinion 125](https://mo-legal-ethics.org/formal-opinion/125/) — Read the reference note on later trust-account amendments before using an older formal opinion. Thirteen formal links are indexed. The absence of 116 from that list cannot establish withdrawal. Verify Rule 5.30(a) separately and obtain permission before copying the committee texts.
+
+## December 16 supplemental sources and reuse
+
+The [Advisory Committee directory](https://mo-legal-ethics.org/formal-opinions-search/) identifies formal opinions as binding. The separate [Rule 5.30 research copy](references/disciplinary-procedure.md) now supplies the governing distinction. Paragraph (a) makes formal opinions binding and directs publication, (b) provides for Supreme Court review and (c) distinguishes nonbinding informal opinions. The separate publication site carries a general copyright reservation. The limited basis here covers the court committee’s binding official legal texts only. No authority is claimed over its design, index descriptions, subject labels, reference notes, informal opinions or commentary. No automated request was made to the Missouri Courts website. Compare the eight opinions (115 and 122–128) against the official journal, especially 115 as amended, the text of 125 after the 2013 and 2021 rule changes and the October 24, 2018 amendment of 128. The reference notes are omitted and their original footnote markers can remain. The research copies do not settle subsequent judicial treatment.
+
+Selected discipline and admission rule copies came from Descrybe in document order. The source URLs and version identifiers accompany each record. No summaries or third-party annotations were requested for publication. These are unconfirmed research copies. Verify numbering, completeness, punctuation, operative text and amendments before quoting. A series of identifiers does not establish that no intervening rules exist.
+
+The limited reuse basis for these official rulings or court enactments is the government edicts principle described in [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a source-specific assessment. No general website or private association license is claimed. Rebuild the supplement with `tools/build_central26.py`. Whitespace was normalized. Check original pagination, symbols, dates and subsequent action.
+
+## Advisory opinion review
+
+[Missouri Supreme Court Advisory Committee, Formal Opinion 127](https://mo-legal-ethics.org/formal-opinion/127/) — Read 127 with 115 on electronic copies, originals and client ownership. Eight binding formal opinions are included. Check for Supreme Court review under Rule 5.30(b). Verify the unconfirmed Descrybe copies of Rules 4, 5 and 8 independently. Informal advice and website commentary remain external.

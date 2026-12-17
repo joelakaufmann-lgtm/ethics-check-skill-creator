@@ -105,7 +105,7 @@ The 1925 opinion distinguishes statutory permission from concerns over professio
 
 [Advisory Committee formal directory](https://mo-legal-ethics.org/formal-opinions-search/) checked December 16, 2026. Thirteen distinct links appeared. The absence of 116 does not establish its status. The formal series has distinct treatment under Rule 5.30(a). Verify the operative rule and subsequent decisions, amendments and withdrawals before relying. Keep [informal guidance](https://mo-legal-ethics.org/informal-opinions-search/) separate.
 
-For 125 check the later reference note on trust account rules. For 128 check the 2018 amendment. No grant to distribute the full texts was identified.
+For 125 check the later reference note on trust account rules. For 128 check the 2018 amendment. The separate court-rule check below explains the limited inclusion of binding formal texts.
 
 | Formal number | Publication |
 |---|---|"""
@@ -128,7 +128,12 @@ The [Wisconsin Supreme Court’s Chapter 20](https://www.wicourts.gov/supreme/sc
 
 def write_opinions(code, folder):
     path = Path(folder)
-    text = index(code, path)
+    additions = {
+        'mo': '\n## Public authority supplement\n\nEight formal Advisory Committee texts and 48 unconfirmed discipline and admission rule records. See [selected texts](opinions-full.md) and the [scope and source record](../BUILD-NOTES.md). Check 115 with 127 on paper originals, ownership and electronic copies. For 125 and 128 verify later rule amendments before applying the opinion.',
+        'ms': '\n## Public authority supplement\n\nThree Commission rulings, excluding the fact submissions. Check each requestor’s circumstances. See [selected texts](opinions-full.md) and the [scope and source record](../BUILD-NOTES.md). Read the omitted facts in the original and check actual authority over the public contract, the work dates and financial relationships.',
+        'wi': '\n## Public authority supplement\n\nTwo public-service rulings on advertising and an of-counsel role, including predecessor guidance. See [selected texts](opinions-full.md) and the [scope and source record](../BUILD-NOTES.md). Compare an official title in a résumé with its use in a firm advertisement. For outside practice, verify updated guidance and client duties.',
+    }
+    text = index(code, path).strip() + '\n' + additions.get(code, '')
     (path / 'opinions-index.md').write_text(text.strip() + '\n', encoding='utf-8')
     if code == 'ia':
         (path / 'opinions-full.md').write_text(IOWA, encoding='utf-8')

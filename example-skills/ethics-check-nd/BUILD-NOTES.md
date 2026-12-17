@@ -1,6 +1,6 @@
 # ethics-check-nd — Build Notes
 
-Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_nd.py`, `tools/jurisdictions/nd.py`). **Status: Partial.** Conduct rules, discipline rules, sanctions standards and admission rules are on file in full. SBAND opinions are indexed by rule. No opinion texts are bundled.
+Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/build_nd.py`, `tools/jurisdictions/nd.py`). **Status: Complete by category.** Three North Dakota Attorney General opinions on a former prosecutor, outside counsel and insurance defense appointments. No SBAND texts. Conduct rules, discipline rules, sanctions standards and admission rules are on file in full. SBAND opinions are indexed by rule. No SBAND texts are bundled.
 
 ## Sources
 
@@ -9,7 +9,7 @@ Built 2026-12-09, expanded 2026-12-16 with `ethics-check-skill-creator` (`tools/
 | `references/rpc.md` | North Dakota Court System, "North Dakota Rules of Professional Conduct", https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct | Preamble, Scope, 60 rules (Rule 1.0 to Rule 9.1), comments and reference notes; 62 pages. Latest "Effective Date" printed: 9/1/2026 |
 | `references/disciplinary-procedure.md` | "North Dakota Rules for Lawyer Discipline", https://www.ndcourts.gov/legal-resources/rules/ndrlawyerdiscipl ; "North Dakota Standards for Imposing Lawyer Sanctions", https://www.ndcourts.gov/legal-resources/rules/ndstdsimposinglawyersanctions | 29 discipline rules (latest date 9/1/2026); 12 standards pages (latest date 8/1/2004) |
 | `references/admission-discipline.md` | "Admission to Practice Rules", https://www.ndcourts.gov/legal-resources/rules/admissiontopracticer | 22 rules (latest date 11/1/2026) |
-| `references/opinions-index.md`, `opinions-full.md` | [SBAND Ethics and Opinions](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) | 359 rule references across eight linked pages, 226 distinct PDF URLs. Index only. |
+| `references/opinions-index.md` | [SBAND Ethics and Opinions](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) | 359 rule references across eight linked pages, 226 distinct PDF URLs. Index only. |
 
 Method: each set's index page was fetched, then every rule page it links, one at a time, with a generic client name. The rule body (`<article class="rule content-item">`) was converted to plain text, one paragraph per block; a `##` marker was added at each page heading. The "Effective Date" line of each page is kept.
 
@@ -20,7 +20,7 @@ Method: each set's index page was fetched, then every rule page it links, one at
 
 ## Known gaps and cautions
 
-1. **No opinion texts.** The eight topic pages are public links from the SBAND directory. The build now extracts only factual identifiers, rule numbers and addresses. One URL can carry multiple labels and one label can point to several URLs. Check the PDF, effective rule and later treatment before citing.
+1. **No SBAND texts.** The eight topic pages are public links from the SBAND directory. The build now extracts only factual identifiers, rule numbers and addresses. One URL can carry multiple labels and one label can point to several URLs. Check the PDF, effective rule and later treatment before citing.
 2. Not on file: Rules on Limited Practice of Law by Law Students, continuing legal education rules, Code of Judicial Conduct, North Dakota Century Code, case law.
 3. The index page of the conduct rules gives some rule titles in a different wording from the rule pages (for example the index reads "Rule 1.18 Duties to Potential Client" and the rule page reads "RULE 1.18 DUTIES TO PROSPECTIVE CLIENT"). The reference file carries the rule pages' own headings.
 4. The discipline rules include "RULE 6.7. [Deleted]." as a page; it is counted among the 29.
@@ -52,3 +52,17 @@ Rebuild the supplement with `tools/build_west33.py SOURCE NEW_STAGE`. Input `opi
 ## Authority and scope review
 
 [SBAND ethics opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) — Five exact labels lead to multiple PDF addresses. One address carries both 15-02 and 2015-02. Compare PDF captions, dates and revisions before combining records. Reprint rights remain unconfirmed.
+
+## Additional official texts · December 16, 2026
+
+[Source index and texts](references/opinions-full.md) · Three North Dakota Attorney General opinions on a former prosecutor, outside counsel and insurance defense appointments. No SBAND texts.
+
+The [Attorney General’s legal opinions page](https://attorneygeneral.nd.gov/attorney-generals-office/legal-opinions/) explains that an opinion governs public officials until the courts decide the question. The three numbered statutory letters are preserved as issued, including historical statutory quotations. Confirm the effect in the relevant proceeding and check subsequent legislation, court decisions, supersession and the independent lawyer rules. The limited reuse assessment covers the formally issued government legal texts and their specific legal effect under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a project assessment. Separate bar publications, editorial material and private guidance remain excluded.
+
+Rebuild this supplement separately with `python3 -I tools/build_west26.py SOURCE NEW_STAGE`. Use the pinned PDF editions and Chrome body text captures in the builder. The earlier opinion status notes describe the base collection. Verify against the published source and check subsequent action before quotation or reliance.
+
+The research copy of 95-L-154 marks each omission of a private individual’s name. Consult the unmodified public source for exact quotation.
+
+## Advisory opinion review
+
+[North Dakota Attorney General 95-L-154](https://attorneygeneral.nd.gov/wp-content/uploads/2023/03/95burk03.pdf) — Check the former prosecutor’s role and the distinction between a parole letter and defense work. Separate criminal exposure from duties to former clients. Compare 2001-L-37 and 2002-L-10 on county authority and who controls representation.

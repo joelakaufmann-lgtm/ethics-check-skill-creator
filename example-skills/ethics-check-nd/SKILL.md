@@ -23,11 +23,13 @@ description: >
 
 **Opinion coverage.** Check North Dakota 2002-01 under Rule 1.15 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For SBAND ethics opinion directory, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For SBAND ethics opinion directory, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for North Dakota Attorney General 95-L-154. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces North Dakota-specific legal-ethics analysis. Every answer must be grounded in **North Dakota** authority: the North Dakota Rules of Professional Conduct, the North Dakota Rules for Lawyer Discipline, the North Dakota Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate North Dakota authority where North Dakota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the North Dakota Court System's rule pages (retrieved 2026-12-09): the Rules of Professional Conduct with comments, the Rules for Lawyer Discipline, the Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. Each rule carries the "Effective Date" the court prints on its page. SBAND opinion links are indexed by rule. **Not on file:** ethics opinion texts, the Rules on Limited Practice of Law by Law Students, continuing legal education rules, the Code of Judicial Conduct, North Dakota Century Code provisions, and case law.
+**Complete by category.** Three North Dakota Attorney General opinions on a former prosecutor, outside counsel and insurance defense appointments. No SBAND texts. On file in full, from the North Dakota Court System's rule pages (retrieved 2026-12-09): the Rules of Professional Conduct with comments, the Rules for Lawyer Discipline, the Standards for Imposing Lawyer Sanctions and the Admission to Practice Rules. Each rule carries the "Effective Date" the court prints on its page. SBAND opinion links are indexed by rule. **Not on file:** SBAND opinion texts, the Rules on Limited Practice of Law by Law Students, continuing legal education rules, the Code of Judicial Conduct, North Dakota Century Code provisions, and case law.
 
 ## Authority Hierarchy
 
@@ -52,7 +54,7 @@ Cite in this order. Do not skip up the ladder.
 | `disciplinary-procedure.md` | Rules for Lawyer Discipline (Rules 1.0 to 6.8) and Standards for Imposing Lawyer Sanctions. | Complaints, inquiry committees, hearing panels, sanctions, reciprocal discipline, reinstatement, diversion. |
 | `opinions-index.md` | 359 SBAND references by rule to 226 distinct PDF links. | When an opinion might exist. |
 | `opinion-locators.md` | A separate check of ambiguous labels and links across 359 SBAND entries. | Check the source before citing. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Three North Dakota Attorney General opinions on a former prosecutor, outside counsel and insurance defense appointments. No SBAND texts. | Check issuer, scope and current law. |
 
 ## Workflow
 
@@ -76,7 +78,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Use `opinion-locators.md` to narrow the search. Five exact labels lead to multiple PDF addresses. One address carries both 15-02 and 2015-02. Compare PDF captions, dates and revisions before combining records. Reprint rights remain unconfirmed. Find candidate links by rule and identifier in `opinions-index.md`. Keep repeated entries and check for different filenames or versions. Compare the current court rule with the historic topic heading, especially Rule 1.18. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+For public counsel, read 95-L-154 on the parole letter and 2001-L-37 with 2002-L-10 on retaining counsel. Check current statutes independently. Use `opinion-locators.md` to narrow the search. Five exact labels lead to multiple PDF addresses. One address carries both 15-02 and 2015-02. Compare PDF captions, dates and revisions before combining records. Reprint rights remain unconfirmed. Find candidate links by rule and identifier in `opinions-index.md`. Keep repeated entries and check for different filenames or versions. Compare the current court rule with the historic topic heading, especially Rule 1.18. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -100,7 +102,8 @@ Close every substantive answer with:
 - **Discipline rules:** Rule 6.8 says they "may be cited as "N.D.R. Lawyer Discipl."": `N.D.R. Lawyer Discipl. 3.1`.
 - **Admission rules:** Rule 18 says they "may be cited as "Admission to Practice R."": `Admission to Practice R. 3`.
 - **Sanctions standards:** their title-and-citation section says they "may be cited as "N.D. Stds. Imposing Lawyer Sanctions."": `N.D. Stds. Imposing Lawyer Sanctions 9.0`.
-- **Ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.
+- **Official supplemental opinions:** cite the issuing body, number, date and original page or paragraph.
+- **Bar ethics opinions:** cite only after reading the opinion at the source, in the form the opinion itself uses.
 - **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
@@ -154,7 +157,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All rule sets: North Dakota Court System pages retrieved 2026-12-09; the latest effective date printed on a conduct rule or discipline rule is 9/1/2026, and on an admission rule 11/1/2026. Opinions: SBAND subject pages indexed 2026-12-16. No texts bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All rule sets: North Dakota Court System pages retrieved 2026-12-09; the latest effective date printed on a conduct rule or discipline rule is 9/1/2026, and on an admission rule 11/1/2026. Opinions: SBAND subject pages indexed 2026-12-16. Three Attorney General letters from 1995–2002, checked December 16, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

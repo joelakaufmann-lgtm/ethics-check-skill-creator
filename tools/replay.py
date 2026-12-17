@@ -23,18 +23,19 @@ MANUAL = {
 }
 # Other builders take separate inputs for publications recovered later.
 SUPPLEMENTS = {
-    'as': {'trial-orders.md'}, 'gu': {'imputation.md'}, 'ok': {'title-5.md'},
-    'sc': {'state-ethics.md'}, 'nh': {'court-rules.md'},
+    'as': {'trial-orders.md', 'multiple-clients.md'}, 'gu': {'imputation.md', 'public-service.md'},
+    'ok': {'title-5.md', 'candidate.md'}, 'md': {'public-advisories.md'}, 'de': {'public-advisories.md'},
+    'sc': {'state-ethics.md'}, 'nh': {'court-rules.md', 'opinion-locators.md'},
     **{code: {'opinion-locators.md'} for code in ('ak', 'co', 'nd', 'nm', 'sd')},
     'al': {'ogc-letters.md'},
     'fl': {'court-advisories.md', 'court-admission.md'},
     'dc': {'upl-scans.md', 'rule-xi-2008.md', 'conduct-orders.md',
            'discipline-2016.md', 'conduct-2015.md'},
     'nj': {'court-review.md'},
-    'mp': {'ethics-ruling.md', 'discipline-2019.md'},
-    'pr': {'ethics-ruling.md', 'discipline-2026.md'},
-    'vi': {'ethics-ruling.md', 'territorial-rule.md'},
-    'vt': {'ethics-ruling.md'},
+    'mp': {'postemployment.md', 'ethics-ruling.md', 'discipline-2019.md'},
+    'pr': {'servicio-publico.md', 'ethics-ruling.md', 'discipline-2026.md'},
+    'vi': {'multijurisdictional.md', 'ethics-ruling.md', 'territorial-rule.md'},
+    'vt': {'ethics-ruling.md', 'public-advisories.md'},
     'ga': {'admission-rules.md', 'opinions-full.md'},
     'in': {'series-review.md'},
     'mi': {'series-review.md', 'temporary-admission.md'},
@@ -43,6 +44,11 @@ SUPPLEMENTS = {
     'ky': {'future-order-2027.md', 'court-review.md'},
     'ar': {'advisory-leads.md'},
 }
+# The later builders replace these earlier placeholder files. Compare the
+# other base outputs normally, including their separate opinion indexes.
+REPLACED = {code: {'opinions-full.md'} for code in ('ar', 'il', 'ks', 'ms', 'wi', 'co', 'nd', 'ut')}
+REPLACED['mo'] = {'admission-discipline.md', 'disciplinary-procedure.md', 'opinions-full.md'}
+REPLACED['ky'] = {'admission-discipline.md', 'disciplinary-procedure.md'}
 BROWSER = {'ms', 'ma', 'dc', 'nh'}
 # Older recoveries can contain search pages for a later build without any
 # of its source documents. If any new marker is present, run the builder so
@@ -100,6 +106,8 @@ def compare(code, archive, work):
     if code in MANUAL:
         expected -= MANUAL[code] | {'opinions-full.md', 'opinions-index.md'}
     actual = {p.name for p in out.glob('*.md')}
+    expected -= REPLACED.get(code, set())
+    actual -= REPLACED.get(code, set())
     matches = {n for n in expected & actual if (out / n).read_bytes() == (refs / n).read_bytes()}
     return len(matches), sorted((expected | actual) - matches)
 

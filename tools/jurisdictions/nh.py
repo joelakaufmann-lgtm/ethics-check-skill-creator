@@ -17,9 +17,9 @@ DATA = dict(
 | `admission-discipline.md` | Supreme Court Rules 50 (Trust Accounts) and 50-A (Trust Accounting Certification Requirement), full text; additional rule locators. | Trust accounts, IOLTA, record keeping, annual certification. See the court supplement for admission. |
 | `disciplinary-procedure.md` | Locators for Rules 37 and 37A. | Any grievance or disciplinary-procedure question. |
 | `court-rules.md` | Unconfirmed Rules 37, 37A, 42 and 42A to 42E. | Discipline proceedings and admission. |
-| `opinions-index.md` | Where the bar's Ethics Committee opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | Where the bar's Ethics Committee opinions are published. See `opinion-locators.md` for 162 candidate links. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No ethics opinions are bundled. Open `opinions-index.md` for where the New Hampshire Bar Association Ethics Committee publishes them. Say plainly that an opinion or an Ethics Committee Comment may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
+    opinions_step="""No ethics opinions are bundled. Search `opinion-locators.md` for candidate URLs. Verify the actual number in each source, particularly when multiple paths share a number string. Open `opinions-index.md` for where the New Hampshire Bar Association Ethics Committee publishes them. Say plainly that an opinion or an Ethics Committee Comment may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.""",
     committee_short='the New Hampshire Bar Association Ethics Committee',
     report_rule='Rule 8.3',
     citations="""- **Rules:** the bundled court text does not prescribe a citation form. Use a descriptive form such as `N.H. Rules of Professional Conduct, Rule 1.7(a)`; short form `Rule 1.7(a)`. Confirm the form a court expects before filing.

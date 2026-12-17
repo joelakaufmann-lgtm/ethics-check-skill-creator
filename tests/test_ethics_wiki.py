@@ -16,6 +16,9 @@ import ethics_wiki as wiki
 sys.path.pop(0)
 
 
+ADVISORY_UPGRADES = set('ar az co de il ks md mo ms nd ok ut vt wi'.split())
+
+
 class EthicsWiki(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -93,9 +96,9 @@ class EthicsWiki(unittest.TestCase):
                     completed.add(code)
         # The earlier findings remain available, grouped by current coverage.
         self.assertEqual(completed, {'al', 'fl', 'ny', 'nc', 'or',
-                                     'ct', 'dc', 'ia', 'ma', 'mt', 'nj', 'sc'})
+                                     'ct', 'dc', 'ia', 'ma', 'mt', 'nj', 'sc'} | ADVISORY_UPGRADES)
         self.assertIn('[Opinion reuse review](reuse/index.md)', self.pages['index.md'])
-        self.assertEqual(self.notes['jurisdictions/az.md']['opinions'], 'Index only')
+        self.assertEqual(self.notes['jurisdictions/az.md']['opinions'], 'Texts')
 
     def test_scope_review_matches_packages(self):
         review = self.pages['authority/index.md']
@@ -103,8 +106,8 @@ class EthicsWiki(unittest.TestCase):
         self.assertEqual(len(rows), 33)
         upgrades = {'ct', 'dc', 'ia', 'ma', 'mt', 'nj', 'sc'}
         partial = {p['code'] for p in self.notes.values() if p.get('coverage') == 'Partial'}
-        self.assertEqual(len(partial), 26)
-        self.assertEqual(set(dict(rows)), partial | upgrades)
+        self.assertEqual(len(partial), 12)
+        self.assertEqual(set(dict(rows)), partial | upgrades | ADVISORY_UPGRADES)
         self.assertIn('[Authority and scope review](authority/index.md)', self.pages['index.md'])
         for code, finding in rows:
             with self.subTest(code=code):
@@ -114,6 +117,27 @@ class EthicsWiki(unittest.TestCase):
                 self.assertIn(record, (folder / 'BUILD-NOTES.md').read_text(encoding='utf-8'))
                 self.assertIn('[authority review](BUILD-NOTES.md)',
                               (folder / 'SKILL.md').read_text(encoding='utf-8'))
+
+    def test_advisory_review_matches_packages(self):
+        review = self.pages['advisories/index.md']
+        rows = re.findall(r'^\| \[.+?\]\(\.\./jurisdictions/([a-z]{2})\.md\) \| (.+) \|$', review, re.M)
+        partial = {p['code'] for p in self.notes.values() if p.get('coverage') == 'Partial'}
+        self.assertEqual(len(rows), 26)
+        self.assertEqual(set(dict(rows)), partial | ADVISORY_UPGRADES)
+        self.assertIn('[Advisory opinion review](advisories/index.md)', self.pages['index.md'])
+        for code, finding in rows:
+            with self.subTest(code=code):
+                folder = wiki.LIB / f'ethics-check-{code}'
+                record = '## Advisory opinion review\n\n' + finding
+                page = self.notes[f'jurisdictions/{code}.md']
+                self.assertIn(record, page['body'])
+                self.assertIn(record, (folder / 'BUILD-NOTES.md').read_text(encoding='utf-8'))
+                self.assertIn('[advisory opinion review](BUILD-NOTES.md)',
+                              (folder / 'SKILL.md').read_text(encoding='utf-8'))
+                if code in ADVISORY_UPGRADES:
+                    self.assertEqual(page['opinions'], 'Texts')
+                    self.assertEqual(page['coverage'], 'Complete')
+                    self.assertIn(f"{code}:'", (ROOT / 'tools/ethics_reader.html').read_text())
 
     def test_downloads_match_installable_skills(self):
         expected = {'topics/using-the-skills.md': ROOT}

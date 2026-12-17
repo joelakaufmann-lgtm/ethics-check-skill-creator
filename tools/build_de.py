@@ -195,9 +195,9 @@ Do not state the holding of any opinion from memory.
 |---|---|---|
 {rowsmd}
 """)
-open(f'{out}/opinions-full.md', 'w').write(f"""# Delaware Ethics Opinions: Full Text
+open(f'{out}/opinions-full.md', 'w').write(f"""# Delaware State Bar Association · full texts
 
 <!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
 
-No opinion text is on file. `opinions-index.md` lists the Delaware State Bar Association Committee on Professional Ethics opinions by number with links. Do not quote or characterize any opinion from memory.
+No opinion text is on file for the Bar series. See [JEAC 2004-2 and 2026-1](public-advisories.md) for the separate public judicial opinions on leaving a firm. `opinions-index.md` lists the Delaware State Bar Association Committee on Professional Ethics opinions by number with links. Do not quote or characterize any opinion from memory.
 """)

@@ -2,33 +2,33 @@
 type: Checklist
 title: Wisconsin
 description: Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
-tags: [ethics, us, partial, wi]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+tags: [ethics, us, complete, wi]
+generated: { by: Codex, at: 2026-12-17T08:07:05Z }
 sources:
   - id: example-skills-ethics-check-wi-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wi/BUILD-NOTES.md
     title: Wisconsin build notes
     pinpoint: Sources, edition and coverage
-    sha256: 4eaf451472395fcee9eee95ab382ceb8fc26c4de9ebcb8731b723ca565628e58
-    last_checked: 2026-12-16
+    sha256: e5c1f01ab3bbb89dbf65c2b0578e98eae4fe9e447403a3b201e4029336c9741b
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Wisconsin
 document_kind: research-guide
 trigger: Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 origin: seeded
 code: wi
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Wisconsin
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-wi](../../example-skills/ethics-check-wi/SKILL.md) · [Build notes](../../example-skills/ethics-check-wi/BUILD-NOTES.md)
+**Complete** · [ethics-check-wi](../../example-skills/ethics-check-wi/SKILL.md) · [Build notes](../../example-skills/ethics-check-wi/BUILD-NOTES.md)
 
-SCR ch. 20 with comments, ch. 21-22, admission, CLE and State Bar chapters. No opinion texts are bundled. Three historical State Bar identifiers matched to Supreme Court rule commentary. [Library entry](../../example-skills/README.md)
+Chapters 20 through 22 and related rules accompany two public-service opinions on legal advertising and an of-counsel role. No State Bar opinions are reproduced. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Trace amendments to SCR 20:1.15, 20:1.0 and 20:8.4 through court orders. The cou
 ## December 16, 2026 source check
 
 [Wisconsin Formal Ethics Opinion EF-21-02](https://www.wisbar.org/formembers/ethics/Ethics%20Opinions/EF-21-02%20Working%20Remotely.pdf) — For remote practice, map who can see or hear client communications and how staff are supervised. Compare SCR 20:1.6, 20:5.1 and 20:5.3 with the actual controls. Consult the State Bar’s original because its terms restrict copying.
+
+## Advisory opinion review
+
+[Wisconsin Ethics Commission 2017 ETH 01](https://ethics.wi.gov/Resources/17-01ImproperUseOfOffice.pdf) — Compare a firm advertisement with a résumé listing public office. Separately examine an of-counsel arrangement under 2010 GAB 01 and check current Commission guidance, client duties and statutory reliance. Both rulings concern public service. State Bar texts remain external.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -55,7 +61,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-wi/references/rpc.md) | 20:1.6 · 20:1.7 · 20:1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-wi/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-wi/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-wi/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-wi/references/opinions-full.md) | Three identifiers in rule commentary, no texts |
+| [Opinion leads](../../example-skills/ethics-check-wi/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-wi/references/opinions-full.md) | Two public-service rulings on advertising and an of-counsel role, including predecessor guidance. |
 
 ## Compare
 

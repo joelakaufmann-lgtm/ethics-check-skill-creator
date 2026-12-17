@@ -7,14 +7,13 @@ description: >
   chapters 21 and 22), and the admission, continuing legal education, State Bar,
   client protection, IOLTA and unauthorized practice rules (SCR chapters 40, 31,
   10, 11, 12, 13, 23), all from the Wisconsin Supreme Court copies retrieved
-  December 9, 2026. State Bar of Wisconsin ethics opinions are not bundled; the
-  skill points to them. Does not treat ABA Model Rules as primary Wisconsin
-  authority. TRIGGERS: Wisconsin ethics, SCR 20, SCR chapter 20, Supreme Court
-  Rules, Office of Lawyer Regulation, OLR, State Bar of Wisconsin, SCR 20:1.5
-  advanced fee, flat fee, SCR 20:1.6, 1.7, 1.8, 1.9, 1.10, SCR 20:1.15 trust
-  account, IOLTA, 3.3, 4.2, 4.5 guardian ad litem, 5.5, 5.7, 7.1, 7.3, 8.3, 8.4,
-  grievance, referee, reinstatement, diploma privilege, pro hac vice, in-house
-  counsel.
+  December 9, 2026. Two public-service rulings. No State Bar texts. Does not
+  treat ABA Model Rules as primary Wisconsin authority. TRIGGERS: Wisconsin
+  ethics, SCR 20, SCR chapter 20, Supreme Court Rules, Office of Lawyer
+  Regulation, OLR, State Bar of Wisconsin, SCR 20:1.5 advanced fee, flat fee,
+  SCR 20:1.6, 1.7, 1.8, 1.9, 1.10, SCR 20:1.15 trust account, IOLTA, 3.3, 4.2,
+  4.5 guardian ad litem, 5.5, 5.7, 7.1, 7.3, 8.3, 8.4, grievance, referee,
+  reinstatement, diploma privilege, pro hac vice, in-house counsel.
 ---
 
 # Wisconsin Legal Ethics Analyst (ethics-check-wi)
@@ -23,11 +22,13 @@ description: >
 
 **Opinion coverage.** Check State v. Dorgay, court discussion of EF-20-01 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Wisconsin Supreme Court Chapter 20 notes, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Wisconsin Supreme Court Chapter 20 notes, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Wisconsin Ethics Commission 2017 ETH 01. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Wisconsin-specific legal-ethics analysis. Every answer must be grounded in **Wisconsin** authority: the Wisconsin Supreme Court Rules: SCR chapter 20 (Rules of Professional Conduct for Attorneys), SCR chapters 21 and 22 (lawyer regulation), and SCR chapters 40, 31, 10, 11, 12, 13 and 23. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Wisconsin authority where Wisconsin is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Wisconsin Supreme Court's current rules page as retrieved December 9, 2026: SCR chapter 20 with the comments the court prints; SCR chapters 21 and 22; SCR chapters 40, 31, 10, 11, 12, 13 and 23. The court's documents print no edition date; see each file's Source paragraph. **Not on file:** every State Bar of Wisconsin ethics opinion, SCR chapter 30 and the Board of Bar Examiners' own rules, Wisconsin statutes, circuit court rules, and case law.
+**Materials status.** On file in full, from the Wisconsin Supreme Court's current rules page as retrieved December 9, 2026: SCR chapter 20 with the comments the court prints; SCR chapters 21 and 22; SCR chapters 40, 31, 10, 11, 12, 13 and 23. The court's documents print no edition date; see each file's Source paragraph. Two public-service rulings on advertising and an of-counsel role, including predecessor guidance. **Not on file:** every State Bar of Wisconsin ethics opinion, SCR chapter 30 and the Board of Bar Examiners' own rules, Wisconsin statutes, circuit court rules, and case law.
 
 ## Authority Hierarchy
 
@@ -51,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | SCR chapters 40 (admission), 31 (continuing legal education), 10 (State Bar, including SCR 10.03 on membership, nonresident counsel and in-house counsel), 11, 12 (client protection), 13 (IOLTA program), 23 (unauthorized practice). | Admission, CLE, membership, pro hac vice, in-house registration, client protection fund, practice-of-law definition. |
 | `disciplinary-procedure.md` | SCR chapters 21 and 22, full text. | Grievances, office of lawyer regulation, referees, suspension, reciprocal discipline, reinstatement, duties after suspension or revocation. |
 | `opinions-index.md` | Three State Bar opinion identifiers cited by the court’s notes. | When an ethics opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Two public-service rulings on advertising and an of-counsel role, including predecessor guidance. | Compare an official title in a résumé with its use in a firm advertisement. For outside practice, verify updated guidance and client duties. |
 
 ## Workflow
 
@@ -75,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Use E-93-4, E-95-4 and E-01-01 as historical leads only. Read the corresponding SCR 20:1.5, 20:1.16 and 20:8.3 notes and verify later authority before applying them. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of Wisconsin ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. The notes in `rpc.md` mention a few opinions; treat those as pointers only.
+Read `opinions-full.md` for the separate public authority supplement. Compare an official title in a résumé with its use in a firm advertisement. For outside practice, verify updated guidance and client duties. Use E-93-4, E-95-4 and E-01-01 as historical leads only. Read the corresponding SCR 20:1.5, 20:1.16 and 20:8.3 notes and verify later authority before applying them. Open `opinions-index.md` for where they are published. Say plainly that a State Bar of Wisconsin ethics opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory. The notes in `rpc.md` mention a few opinions; treat those as pointers only.
 
 ### Step 4 — Analyze in CREAC
 
@@ -148,7 +149,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All rules: Wisconsin Supreme Court current rules page (marked "Updated: January 6, 2026") as retrieved December 9, 2026; the documents print no edition date. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All rules: Wisconsin Supreme Court current rules page (marked "Updated: January 6, 2026") as retrieved December 9, 2026; the documents print no edition date. Selected public opinions checked December 16, 2026. Verify originals, laws and later treatment. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

@@ -6,12 +6,14 @@ DATA = dict(
     desc="""Use for Oklahoma lawyer ethics research, client money, settlement checks, disputed
     fees, earmarked funds, IOLTA, trust records, overdrafts, Oklahoma bar admission, character
     and fitness, UBE transitions, professional discipline and Oklahoma Bar Association ethics
-    opinions. Partial coverage. Includes an Oklahoma Bar Foundation copy of Rule 1.15, the
+    opinions. Selected historical Rule 8.2, judicial candidates and client transitions, Rule 1.15, the
     May 2025 Board admission rules with a later Rule Five alert, court index links and an OBA
     opinion locator. Verify the current court text before applying any rule.""",
-    body="""**Partial collection reviewed December 16, 2026.** Selected statutory sections accompany the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules. Check the newer Rule Five order separately. Other conduct and disciplinary court rules remain locators. No ethics opinion texts or disciplinary decisions are bundled.
+    body="""**Complete by category with narrow, historical coverage.** Selected statutory sections accompany the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules. Check the newer Rule Five order separately. Use the 2007 and 2010 Judicial Ethics Advisory Panel materials only for judicial roles. OBA lawyer opinions remain links. Obtain the current rule text and later decisions.
 
 **Additional authority.** [Oklahoma Title 5, Attorneys and State Bar](references/title-5.md). For duties, collections and liens, check the dated statutory text against session laws. Sections 5-12 and 5-13 do not replace the disciplinary rules.
+
+**Lawyer candidates and judges.** Read [the court extracts](references/candidate.md) for historical Rule 8.2, Opinion 2007-2 replacing 98-16, the unanswered costs question in 2010-1 and selected 2023 disciplinary provisions. Check the date of the governing judicial code, the precise request and subsequent treatment. Do not use these excerpts to compute deadlines.
 
 ## Establish the scope
 

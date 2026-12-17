@@ -1,6 +1,8 @@
 # ethics-check-ky — Build Notes
 
-First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ky.py`, `tools/jurisdictions/ky.py`). **Status: Partial.** On file: the rule text of 64 rules of the Kentucky Rules of Professional Conduct (SCR 3.130) plus the Preamble and Scope, **read through the Descrybe legal research connector, not from the official publication, and not compared against it (unconfirmed)**. No Supreme Court Commentary. Two rule numbers missing or unconfirmed: SCR 3.130(1.15) (safekeeping property), so the skill cannot answer trust-account questions from bundled text, and (2.2). No discipline rules, admission rules or ethics opinions in that baseline. The later supplement is prospective only.
+First built 2026-12-09, rebuilt 2026-12-10 with `ethics-check-skill-creator` (`tools/build_ky.py`, `tools/jurisdictions/ky.py`). **Status: Partial.** On file: the rule text of 64 rules of the Kentucky Rules of Professional Conduct (SCR 3.130) plus the Preamble and Scope, **read through the Descrybe legal research connector, not from the official publication, and not compared against it (unconfirmed)**. No Supreme Court Commentary. Two rule numbers missing or unconfirmed: SCR 3.130(1.15) (safekeeping property), so the skill cannot answer trust-account questions from bundled text, and (2.2). No discipline rules, admission rules or ethics opinions in that baseline. Order 2026-42 is prospective. The separate admission and discipline supplements are unconfirmed.
+
+Twelve unconfirmed Descrybe records supplement the conduct rules. No Bar opinion text.
 
 ## December 16, 2026 supplement
 
@@ -15,7 +17,7 @@ Save the document as `202642.pdf` and run `python3 -I tools/build_court_suppleme
 | Reference file | Source | Contents |
 |---|---|---|
 | `references/rpc.md` | Descrybe legal research connector, records cited "SCR 3.130" and "SCR 3.130(n.n)", read 2026-12-09 (SCR 3.130(8.4) and (8.5) on 2026-12-10). Each record names a page under https://govt.westlaw.com/kyrules/Document/ as its source; the address is printed with each rule. Official publication: https://govt.westlaw.com/kyrules/Index | 65 records: Preamble and Scope (paragraphs I to XXII) and 64 rules; 225 passages; 98,254 characters by the connector's count. `rpc.md` is 121,884 characters. |
-| `references/disciplinary-procedure.md`, `admission-discipline.md` | Status notes only | |
+| `references/disciplinary-procedure.md`, `admission-discipline.md` | Unconfirmed Descrybe copies | SCR 2.010, 2.014, 2.090, 2.110–2.113, 3.160–3.162, 3.370 and 3.380 |
 | `references/opinions-index.md`, `opinions-full.md` | 385 KBA opinion locators, no committee texts | |
 
 **Why a connector.** The Kentucky Court of Justice (https://www.kycourts.gov/Courts/Supreme-Court/Pages/default.aspx) and the Kentucky Bar Association (https://kybar.org/For-Members/Rules-Ethics-Information) both link to https://govt.westlaw.com/kyrules/Index for the Supreme Court Rules. That site answered scripted requests with HTTP 403 and a script challenge, including for its robots file, and no other official copy was found (see the earlier stub's notes, now replaced by this file). The repository owner asked for the rule set to be taken through the connector in this situation; `tools/README.md` step 2 allows it with labelling.
@@ -49,11 +51,11 @@ The rule list was discovered from search results and cross-references, **not** f
 ## Known gaps and cautions
 
 1. **Unconfirmed text.** Not compared against the official page. Oddities in the connector's text were kept as returned and may or may not be in the official text, for example "Rules 1. 6" in 1.10(b), "third-part neutral" in 1.12(b), "private public body" in 1.11(b)(2), "another lawyers violation" in 5.1(c), "salesperson-in any visual" in 5.7(a)(4), "the persons own insurers" in 7.60.
-2. **No effective-date check.** The connector gave no dates; Supreme Court amendment orders were not checked.
+2. **No comprehensive effective-date check.** Verify the court’s full amendment history separately, including the prospective order discussed above.
 3. **No Commentary.**
 4. **Missing rules** as listed above: the safekeeping rule, SCR 3.130(1.15), and (2.2). The skill says it cannot answer trust-account questions from bundled text and tells the user to read the rule at the official site.
-5. **No discipline rules.** The SCR 3 rules on complaints, the Inquiry Commission, Board of Governors proceedings and reinstatement were not retrieved: the connector's rate limit ended the run before they were reached. The connector does hold SCR 3 records (for example SCR 3.150 "Access to disciplinary information" and SCR 3.450 "Recovery of Costs" appeared in search results); none was read in full or bundled.
-6. Not on file: admission and membership rules, KBA ethics opinions, Attorneys' Advertising Commission regulations and advisory opinions, statutes, case law.
+5. **Selected discipline rules only.** The five unconfirmed texts on file leave gaps in the procedural sequence. Obtain the complete rule set and effective orders before calculating time or acting on a complaint.
+6. Not on file: the balance of admission and membership rules, KBA ethics opinions, Attorneys' Advertising Commission regulations and advisory opinions, statutes, case law.
 
 ## Connector use
 
@@ -89,3 +91,19 @@ The [KBA directory](https://kybar.org/For-Members/Rules-Ethics-Information/Ethic
 ## Authority and scope review
 
 [Kentucky Bar Association E-458](https://kybar.org/Portals/0/Admin/Ethics%20Opinions/KBA%20E-458.pdf?ver=a96G8kBH-UZb9QXwPYYH_w%3d%3d) — The new index links 385 numbered PDFs. For a third-party claim on client funds, read E-458 with the missing current SCR 3.130(1.15) and check the basis of the claimed interest. The directory does not resolve status or grant permission to reproduce the texts.
+
+## December 16 supplemental sources and reuse
+
+The public access file for the Kentucky Executive Branch Ethics Commission returned HTTP 403. No usable opinion was recovered from that route. The [Kentucky Public Service Commission recusal notice](https://psc.ky.gov/PSCSCF/2016%20cases/2016-00142/20180227_PSC%20Notice%20Regarding%20Recusal.pdf) references Executive Branch Ethics Commission 08-20. Read the [original ruling](https://ethics.ky.gov/Advisory%20Opinions/08-20.pdf) before relying on it. Neither a reference in a recusal notice nor the earlier judicial decisions supply the missing advisory series. KBA material remains external under its terms.
+
+Selected discipline and admission rule copies came from Descrybe in document order. The source URLs and version identifiers accompany each record. No summaries or third-party annotations were requested for publication. These are unconfirmed research copies. Verify numbering, completeness, punctuation, operative text and amendments before quoting. A series of identifiers does not establish that no intervening rules exist.
+
+The limited reuse basis for these official rulings or court enactments is the government edicts principle described in [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a source-specific assessment. No general website or private association license is claimed. Rebuild the supplement with `tools/build_central26.py`. Whitespace was normalized. Check original pagination, symbols, dates and subsequent action.
+
+## Lawyer commissioners · December 17
+
+The [Kentucky Judicial Ethics Committee](https://www.kycourts.gov/Courts/Judicial-Ethics/Pages/default.aspx) describes the effect of reliance under SCR 4.310. Its public archive retains withdrawn opinions and legacy canon numbers. Check the current status and subsequent court review before applying either [JE-54](https://www.kycourts.gov/Courts/Judicial-Ethics/Judicial%20Ethics%20Opinions/JE_054.pdf) on a trial commissioner’s private office or [JE-61](https://www.kycourts.gov/Courts/Judicial-Ethics/Judicial%20Ethics%20Opinions/JE_061.pdf) on appearances by a master commissioner or a partner. The judicial series is separate from KBA advice. Searchable court material confirmed the subjects. Chrome could not obtain the access file, so no court copies are included from this check.
+
+## Advisory opinion review
+
+[Kentucky Supreme Court Rule 3.160, source locator](https://govt.westlaw.com/kyrules/Document/NB633D110B59011ECB0EBBCB8C7078B8C?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=%28sc.Default%29) — Compare the five disciplinary and seven admission rule copies with the court’s publication. Distinguish initiation, processing and informal admonition under SCR 3.160 through 3.162. Obtain the current trust-account rule and permission for Bar opinion texts.

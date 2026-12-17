@@ -1,6 +1,6 @@
 # Oklahoma build notes
 
-**Partial · December 16, 2026.** This release covers a Foundation copy of the safekeeping rule and the Board’s May 2025 admission compilation. Court index links cover the rest of professional conduct and disciplinary procedure. The opinion index contains publisher URL identifiers only.
+**Complete by category · December 17, 2026.** Only historical Rule 8.2, a Foundation Rule 1.15 copy, selected 2023 procedural provisions, the May 2025 admission compilation and narrow judicial-panel advice. The separate OBA series remains external. Verify the operative rules and amendments.
 
 ## Sources and checks
 
@@ -65,3 +65,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [Oklahoma Title 5, Attorneys and State Bar](https://oksenate.gov/publications/oklahoma-statutes) — The local statutory copy identifies attorney duties, receipts, liens and admission powers. It lacks the full conduct and discipline appendices. Verify statutory revisions and check each Bar identifier individually. No reprint grant was confirmed for the advisory series.
+
+## Public source supplement · December 17, 2026
+
+[Oklahoma Judicial Ethics Advisory Panel 2007-2](references/candidate.md) · Descrybe supplied primary passages on December 16. Used c4061825 (2007-2, paragraphs 1–6 with supersession notice and signatures), c2601778 (2010-1, paragraphs 1–5 only, OCR numbering repaired), c2637124 (2007 OK 22, historical Rule 8.2 excerpt, normalized paragraph marker), c9449273 and c9449274 (2023 OK 37 and 38, selected procedure only). The court expressly ratified the panel’s authority and requires publication. Under [2020 OK 33, Rules 8–9](https://law.justia.com/cases/oklahoma/supreme-court/2020/2020-ok-33.html), reliance can matter in disciplinary review but cannot bind the disciplinary bodies. Official panel and court texts only under the project government-edicts assessment. Excluded editorial summaries and separate OBA opinions. Verify against original orders before quoting. The April 2011 judicial code postdates both opinions. Chrome also located eight State Ethics Commission opinion links. None was used as lawyer authority.
+
+## Advisory opinion review
+
+[Oklahoma Judicial Ethics Advisory Panel 2007-2](https://openjurist.org/162/p3d/985/judicial-ethics-opinion-2007-2-5324872) — Check the replacement of 98-16 before analyzing acknowledgements to campaign contributors. Historical lawyer Rule 8.2(b) connects candidates to the judicial code. Opinion 2010-1 addresses a departing lawyer’s former clients and leaves costs unanswered. Verify the post-2011 code and current disciplinary rules.

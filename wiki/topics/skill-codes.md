@@ -3,7 +3,7 @@ type: Checklist
 title: Which skill code should I use?
 description: Distinguish similar place names and codes when choosing a jurisdiction folder.
 tags: [ethics, research, codes]
-generated: { by: Codex, at: 2026-12-17T07:38:28Z }
+generated: { by: Codex, at: 2026-12-17T08:12:41Z }
 sources:
   - id: references-international
     kind: authorised-local
@@ -11,14 +11,14 @@ sources:
     title: International build directory
     pinpoint: Select the profile
     sha256: c2ad7e489b94c0828fd1ece1902df867ab6cb848de075d7f8e5dde0a1af1b581
-    last_checked: 2026-12-16
+    last_checked: 2026-12-17
   - id: example-skills-readme
     kind: authorised-local
     resource: ../example-skills/README.md
     title: Example skill directory
     pinpoint: U.S. coverage
-    sha256: 6d09da282a1d8e8c9697f51f7aa200db616d943e4ff382d19155a0de4d58d9c5
-    last_checked: 2026-12-16
+    sha256: ad950468bcb4d4a630c31e9db425fe85f03bf866714b7cc64667b7d5bb1b317f
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Distinguish similar place names and codes when choosing a jurisdiction folder.

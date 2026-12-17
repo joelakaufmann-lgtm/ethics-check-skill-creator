@@ -22,11 +22,13 @@ description: >
 
 **Opinion coverage.** Check Pennsylvania Disciplinary Board attorney resources and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Philadelphia Board of Ethics General Counsel 2015-504, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Philadelphia Board of Ethics General Counsel 2015-504, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Philadelphia Board of Ethics General Counsel 2024-502. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Pennsylvania-specific legal-ethics analysis. Every answer must be grounded in **Pennsylvania** authority: the Pennsylvania Rules of Professional Conduct, the Pennsylvania Rules of Disciplinary Enforcement, the Pennsylvania Bar Admission Rules and the Pennsylvania Rules for Continuing Legal Education. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Pennsylvania authority where Pennsylvania is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: 204 Pa. Code Chapter 81 (Rules of Professional Conduct with comments, and the IOLTA rules), Chapter 83 (Rules of Disciplinary Enforcement), Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). **Index only:** PBA 2020-300 and Joint Formal Opinion 2024-200. **Not on file:** opinion texts, the Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, and case law.
+**Materials status.** On file in full: 204 Pa. Code Chapter 81 (Rules of Professional Conduct with comments, and the IOLTA rules), Chapter 83 (Rules of Disciplinary Enforcement), Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). **Index only:** PBA 2020-300, Joint Formal Opinion 2024-200 and four Philadelphia municipal sources. **Not on file:** opinion texts, the Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -49,7 +51,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | 204 Pa. Code Chapter 81: Rules of Professional Conduct with comments; IOLTA rules and related regulations. | Always when a rule is implicated. |
 | `admission-discipline.md` | Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). | Admission, reciprocity, pro hac vice (Pa.B.A.R. 301), in-house counsel license, CLE. |
 | `disciplinary-procedure.md` | Chapter 83, Rules of Disciplinary Enforcement. | Complaints, discipline types, procedure, convictions, reciprocal discipline, formerly admitted attorneys, reinstatement, annual registration, client security fund. |
-| `opinions-index.md` | PBA 2020-300 and Joint Formal Opinion 2024-200. | Remote work and generative AI. |
+| `opinions-index.md` | PBA 2020-300, Joint Formal Opinion 2024-200 and four city opinions. | Remote work, AI and Philadelphia lawyers in government. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -74,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Use `opinions-index.md` to locate PBA 2020-300 on remote work and the Pennsylvania and Philadelphia bar committees’ Joint Formal Opinion 2024-200 on generative AI. Verify current rules and later guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.
+Use `opinions-index.md` to locate PBA 2020-300 on remote work and the Pennsylvania and Philadelphia bar committees’ Joint Formal Opinion 2024-200 on generative AI. Verify current rules and later guidance before relying on either advisory opinion. For municipal practice, check the separate city links and identify the requester, role and facts before considering any reliance under city law. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.
 
 ### Step 4 — Analyze in CREAC
 
@@ -128,6 +130,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 - **Rule 1.6** has mandatory and permissive disclosure paragraphs; read (b) and (c) separately.
 - **Rule 7.7** is reserved.
 - **Pa.R.D.E. 203 and 204** set grounds and types of discipline; **208** is procedure; **214** convictions; **216** reciprocal discipline; **217** duties of formerly admitted attorneys; **218** reinstatement; **219** annual registration and administrative suspension; **402** confidentiality of disciplinary information.
+- **Emeritus practice.** In Chapter 83, use the second Rule 403 heading for eligibility, scope and renewal. The first records a 1980 reservation. Check the 2023 amendment and later orders before confirming status.
 - **Admission.** Pa.B.A.R. 204 (reciprocity), 206 (score transfer), 301 (pro hac vice), 302 (limited in-house corporate counsel license).
 - **Source notes.** Each section ends with the Pennsylvania Code's "Source" note giving its amendment history; use it to date a provision.
 

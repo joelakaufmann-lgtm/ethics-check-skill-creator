@@ -10,13 +10,13 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 
 > **Coverage is a snapshot.** Verify the governing authority, forum and edition for the date of conduct. The labels below describe the library. [Maine](jurisdictions/me.md) has conflicting coverage labels.
 
-**[Authority and scope review](authority/index.md)** · 33 skills reviewed · 7 now complete by category
+**[Advisory opinion review](advisories/index.md)** · 26 skills reviewed · 14 now complete by category
 
-[Connecticut](jurisdictions/ct.md) · [District of Columbia](jurisdictions/dc.md) · [Iowa](jurisdictions/ia.md) · [Massachusetts](jurisdictions/ma.md) · [Montana](jurisdictions/mt.md) · [New Jersey](jurisdictions/nj.md) · [South Carolina](jurisdictions/sc.md)
+[Arizona](jurisdictions/az.md) · [Arkansas](jurisdictions/ar.md) · [Colorado](jurisdictions/co.md) · [Delaware](jurisdictions/de.md) · [Illinois](jurisdictions/il.md) · [Kansas](jurisdictions/ks.md) · [Maryland](jurisdictions/md.md) · [Mississippi](jurisdictions/ms.md) · [Missouri](jurisdictions/mo.md) · [North Dakota](jurisdictions/nd.md) · [Oklahoma](jurisdictions/ok.md) · [Utah](jurisdictions/ut.md) · [Vermont](jurisdictions/vt.md) · [Wisconsin](jurisdictions/wi.md)
 
-Check the issuing body before using an opinion. Some collections cover public lawyers only. Iowa and Montana have historical advice, and D.C. has selected conduct rules.
+Check the issuing body and the lawyer’s role. Some opinions cover public employment, judicial candidates or part-time judges. The download notices identify these limits.
 
-[Opinion reuse review](reuse/index.md) · 38 earlier opinion checks · [U.S. coverage review](coverage/index.md) · 47 earlier source checks
+[Authority and scope review](authority/index.md) · 33 earlier checks · [Opinion reuse review](reuse/index.md) · 38 earlier opinion checks · [U.S. coverage review](coverage/index.md) · 47 earlier source checks
 
 ## Start with a question
 
@@ -31,36 +31,36 @@ Check the issuing body before using an opinion. Some collections cover public la
 
 ## United States
 
-**30 complete** by category · **26 partial** · **56 installable**. Check edition limits even when every category has material.
+**44 complete** by category · **12 partial** · **56 installable**. Check edition limits even when every category has material.
 
 - [Alabama](jurisdictions/al.md) · Complete — Distinguish two informal letters from the 141 formal listings.
 - [Alaska](jurisdictions/ak.md) · Partial — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
 - [American Samoa](jurisdictions/as.md) · Partial — Follow High Court Rule 104 to the separate model text and establish its edition.
-- [Arizona](jurisdictions/az.md) · Partial — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
-- [Arkansas](jurisdictions/ar.md) · Partial — Check three historical advisory opinion leads against later rule changes.
+- [Arizona](jurisdictions/az.md) · Complete — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
+- [Arkansas](jurisdictions/ar.md) · Complete — Check three historical advisory opinion leads against later rule changes.
 - [California](jurisdictions/ca.md) · Complete — Compare the 2026 conduct rules, the State Bar Act and the November procedure rules.
-- [Colorado](jurisdictions/co.md) · Partial — Read the 2023 volume together with the later rule change orders.
+- [Colorado](jurisdictions/co.md) · Complete — Read the 2023 volume together with the later rule change orders.
 - [Connecticut](jurisdictions/ct.md) · Complete — Separate the public ethics statute from professional duties in outside work.
-- [Delaware](jurisdictions/de.md) · Partial — Distinguish the date of an order from the effective date of the amended rule.
+- [Delaware](jurisdictions/de.md) · Complete — Distinguish the date of an order from the effective date of the amended rule.
 - [District of Columbia](jurisdictions/dc.md) · Complete — Check Rule XI against its amendments and use Rule 49 guidance for unauthorized practice.
 - [Florida](jurisdictions/fl.md) · Complete — Compare three court-approved unlicensed practice opinions with the separate Bar series.
 - [Georgia](jurisdictions/ga.md) · Complete — Check five Supreme Court advisory appendices and their approval history.
 - [Guam](jurisdictions/gu.md) · Partial — Check the 2011 CLE order against its scan and later amendments.
 - [Hawaiʻi](jurisdictions/hi.md) · Complete — Check competing Board dates, opinion status and the missing accounting rules.
 - [Idaho](jurisdictions/id.md) · Complete — Check opinion scans against page images, particularly the missing page in Opinion 81.
-- [Illinois](jurisdictions/il.md) · Partial — Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
+- [Illinois](jurisdictions/il.md) · Complete — Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
 - [Indiana](jurisdictions/in.md) · Complete — Match all 13 Commission opinions and distinguish the separate ISBA series.
 - [Iowa](jurisdictions/ia.md) · Complete — Compare a 1925 county attorney conflict advisory with current client duties.
-- [Kansas](jurisdictions/ks.md) · Partial — Trace older references to Rule 226 through the renumbering record.
+- [Kansas](jurisdictions/ks.md) · Complete — Trace older references to Rule 226 through the renumbering record.
 - [Kentucky](jurisdictions/ky.md) · Partial — Keep the July 2027 order separate from the missing current safekeeping rule.
 - [Louisiana](jurisdictions/la.md) · Complete — Read Rule XIX and its appendices with the relevant court orders.
 - [Maine](jurisdictions/me.md) · Complete — Reconcile the directory rating with the build’s warning about incomplete opinions.
-- [Maryland](jurisdictions/md.md) · Partial — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
+- [Maryland](jurisdictions/md.md) · Complete — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 - [Massachusetts](jurisdictions/ma.md) · Complete — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Michigan](jurisdictions/mi.md) · Complete — Check the 396 indexed opinions against the wider directory and MCR 8.126.
 - [Minnesota](jurisdictions/mn.md) · Complete — Distinguish the 11 opinion texts from the 15 repeal entries.
-- [Mississippi](jurisdictions/ms.md) · Partial — Reconcile the 56-item list with 57 conduct headings.
-- [Missouri](jurisdictions/mo.md) · Partial — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
+- [Mississippi](jurisdictions/ms.md) · Complete — Reconcile the 56-item list with 57 conduct headings.
+- [Missouri](jurisdictions/mo.md) · Complete — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 - [Montana](jurisdictions/mt.md) · Complete — Check the vintage of three county attorney advisories and the discipline rules.
 - [Nebraska](jurisdictions/ne.md) · Complete — Check both versions of Opinion 81-1 against their different index descriptions.
 - [Nevada](jurisdictions/nv.md) · Complete — Compare historical NRPC and SCR editions and resolve conflicting IOLTA references.
@@ -69,12 +69,12 @@ Check the issuing body before using an opinion. Some collections cover public la
 - [New Mexico](jurisdictions/nm.md) · Partial — Verify the withdrawal history behind empty rule headings.
 - [New York](jurisdictions/ny.md) · Complete — Read historical NYCLA answers separately from modern rules and association guidance.
 - [North Carolina](jurisdictions/nc.md) · Complete — Search 48 adopted opinions and check admission and discipline provisions separately.
-- [North Dakota](jurisdictions/nd.md) · Partial — Match 359 topic references to 226 distinct opinion links.
+- [North Dakota](jurisdictions/nd.md) · Complete — Match 359 topic references to 226 distinct opinion links.
 - [Northern Mariana Islands](jurisdictions/mp.md) · Partial — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 - [Ohio](jurisdictions/oh.md) · Complete — Separate the status list cutoff from the date of an advisory opinion.
-- [Oklahoma](jurisdictions/ok.md) · Partial — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
+- [Oklahoma](jurisdictions/ok.md) · Complete — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 - [Oregon](jurisdictions/or.md) · Complete — Check the status and reuse terms of 194 formal opinion texts.
-- [Pennsylvania](jurisdictions/pa.md) · Partial — Resolve the duplicate Rule 403 headings in Chapter 83.
+- [Pennsylvania](jurisdictions/pa.md) · Partial — Distinguish the historical Rule 403 reservation from the later emeritus rule.
 - [Puerto Rico](jurisdictions/pr.md) · Partial — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) · Complete — Compare 29 numbered Panel opinions with the separate general series.
 - [South Carolina](jurisdictions/sc.md) · Complete — Distinguish public lawyer conflicts from separate Bar advice on client matters.
@@ -82,12 +82,12 @@ Check the issuing body before using an opinion. Some collections cover public la
 - [Tennessee](jurisdictions/tn.md) · Complete — Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163.
 - [Texas](jurisdictions/tx.md) · Complete — Search the committee series by number to catch entries without topic tags.
 - [U.S. Virgin Islands](jurisdictions/vi.md) · Partial — Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings.
-- [Utah](jurisdictions/ut.md) · Partial — Check Standing Order 15 and the first page of advisory opinion listings.
-- [Vermont](jurisdictions/vt.md) · Partial — Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
+- [Utah](jurisdictions/ut.md) · Complete — Check Standing Order 15 and the first page of advisory opinion listings.
+- [Vermont](jurisdictions/vt.md) · Complete — Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
 - [Virginia](jurisdictions/va.md) · Complete — Trace LEO approvals, amendments and vacatur by order date.
 - [Washington](jurisdictions/wa.md) · Complete — Inspect the 1,492 advisory opinion sections for missing text and status flags.
 - [West Virginia](jurisdictions/wv.md) · Complete — Search 488 OCR pages and verify vacaturs against the Board scans.
-- [Wisconsin](jurisdictions/wi.md) · Partial — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
+- [Wisconsin](jurisdictions/wi.md) · Complete — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 - [Wyoming](jurisdictions/wy.md) · Partial — Compare Rule 10 in the older compilation with the January 2026 amendment.
 
 ## International source guides

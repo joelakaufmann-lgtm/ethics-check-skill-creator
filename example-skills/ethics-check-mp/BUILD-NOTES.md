@@ -50,3 +50,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [Law Revision Commission, attorney discipline rules effective September 17, 2019](https://www.cnmilaw.gov/docs/courtrules/R07.pdf) — The later compilation includes 22 rules. Rule 5 still ends with subdivision (c), before the 2026 Lawyer Assistance Program change. Confirm the signed order, incorporated model text and any Bar advice independently. No cleared advisory series was found.
+
+## Public source supplement · December 17, 2026
+
+[CNMI Office of the Public Auditor 2015-03](references/postemployment.md) · Chrome retrieved the [public advisory directory](https://opa.cnmi.gov/ethics-opinions/) and the public scan. Checked the subject using OCR. Retained only a locator to this opinion and official statutory text from the Law Revision Commission. Verify the PDF images because the statutory PDFs produced optional-layer warnings in Poppler. The signed Rule 5(d) order remains outstanding.
+
+## Advisory opinion review
+
+[CNMI Office of the Public Auditor 2015-03](https://opa.cnmi.gov/wp-content/uploads/2026/03/72815-GovernmentEthicsCodeAdvisoryOpinionon2015-03.pdf) — Compare the former regulator’s involvement in permit proceedings with post-employment assistance under 1 CMC § 8543. Counsel requested the opinion, but the former employees’ status as lawyers is unconfirmed. Use it as a statutory research lead only.

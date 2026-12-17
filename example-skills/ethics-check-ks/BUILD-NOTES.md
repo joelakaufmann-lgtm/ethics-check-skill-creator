@@ -1,6 +1,8 @@
 # ethics-check-ks — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ks.py`, `tools/jurisdictions/ks.py`). **Status: Partial.** Conduct rules, discipline rules and admission rules are on file in full as of January 1, 2026. No ethics opinions are bundled, and amendments after January 1, 2026 were not checked.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_ks.py`, `tools/jurisdictions/ks.py`). **Status: Complete by category.** Conduct rules, discipline rules and admission rules are on file in full as of January 1, 2026. KBA opinions remain external and amendments after January 1, 2026 were not checked.
+
+Two historical local-government opinions on law-firm interests. The portal dates differ from the letters.
 
 ## Sources
 
@@ -13,7 +15,7 @@ One source: Kansas Supreme Court, "Reports of Rules Adopted by the Supreme Court
 | `references/admission-discipline.md` | Rules Relating to Admission of Attorneys, Rules 700 to 726 | 27 |
 | | Rules Relating to Continuing Legal Education, Rules 800 to 812 | 13 |
 | | Rule 241, Lawyers' Fund for Client Protection | 1 |
-| `references/opinions-index.md`, `opinions-full.md` | Two advisory opinion links and a text availability note | |
+| `references/opinions-index.md`, `opinions-full.md` | Two KBA links and two historical public opinions | |
 
 Method: direct download of the PDF with `curl` (generic client name); embedded text via `pdftotext -layout`; each page's running header and page numbers removed; `##` markers added. End-of-line hyphenation is left as printed.
 
@@ -28,7 +30,7 @@ Method: direct download of the PDF with `curl` (generic client name); embedded t
 ## Known gaps and cautions
 
 1. **Currency.** Text is current through January 1, 2026 by the book's own statement. Rule changes ordered during 2026 are not reflected and could not be checked because the court's rules and orders pages refused scripted access.
-2. **No ethics opinion texts.** Two Kansas Bar Association opinions are indexed.
+2. **No KBA opinion texts.** Two Kansas Bar Association opinions are indexed.
 3. Not on file: the rest of the rule book (appellate, eCourt, district court rules, including the rules on out-of-state attorneys that Rule 202 refers to), judicial conduct rules, Kansas statutes, case law, and the case annotations the book's preface says are published online.
 4. Words hyphenated at the end of a printed line stay split in the text, which can defeat an exact-phrase search.
 5. The STATUS stub said rule numbers were reorganized: confirmed in the text. Rule 200 says the discipline rules are numbered 200 through 240 effective January 1, 2021, and the Rule 240 history note says former Rule 226 was renumbered to Rule 240.
@@ -50,3 +52,13 @@ Method: direct download of the PDF with `curl` (generic client name); embedded t
 ## Authority and scope review
 
 [Kansas Attorney General Opinion 79-25, March 8, 1979](https://ksag.washburnlaw.edu/opinions/1979/1979-025.pdf) — For a lawyer holding both county and city offices, separate statutory compatibility of the offices from matter-specific conflicts. This public-lawyer advisory predates the current KRPC. Verify present rules and later authority. A public copy alone does not establish redistribution rights.
+
+## December 16 supplemental sources and reuse
+
+The [Kansas Public Disclosure Commission portal](https://kpdc.kansas.gov/opinions/) publishes prior commissions’ statutory interpretations. Under [K.S.A. 75-4303a(a)](https://www.kslegislature.gov/media/statute/075_000_0000_chapter/075_043_0000_article/075_043_0003a_section/075_043_0003a_k.pdf), verify the requester, facts, conduct consistent with the opinion and applicable statutory version before invoking the presumption of compliance. The actual letters [1997-15](https://www.kansas.gov/kpdc-opinion/opinion/view/971) and [2001-03](https://www.kansas.gov/kpdc-opinion/opinion/view/1153) bear April 10, 1997 and February 15, 2001 dates, respectively. The directory displays January dates. Verify the adopted text, the individual’s role, the party to each contract and the current law before relying. Names in these historical responses identify the original inquiries. Mailing addresses and repeating page headers were omitted.
+
+The limited reuse basis for these official rulings or court enactments is the government edicts principle described in [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This is a source-specific assessment. No general website or private association license is claimed. Rebuild the supplement with `tools/build_central26.py`. Whitespace was normalized. Check original pagination, symbols, dates and subsequent action.
+
+## Advisory opinion review
+
+[Kansas Commission on Governmental Standards and Conduct 1997-15](https://www.kansas.gov/kpdc-opinion/opinion/view/971) — Two historical local-conflict opinions concern a city attorney’s law partner and a municipal judge’s continuing firm work. Check which person or firm contracts with the city and distinguish statutory disclosures from professional or judicial disqualification. Consult KBA texts separately.

@@ -1,3 +1,3 @@
-# Maryland · full opinions
+# Maryland State Bar Association · full opinions
 
-December 16, 2026. No opinion texts were obtained for distribution. Consult the [Maryland State Bar Association](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx) under its access terms and follow the [verification procedure](opinions-index.md). No permission to redistribute member content has been established. If the original and subsequent status cannot be checked, identify the gap and rely only on verified primary authority.
+December 16, 2026. No opinion texts were obtained for distribution from the Bar. The [State Ethics Commission texts](public-advisories.md) concern historical public-service conflicts and disclosure. Consult the [Maryland State Bar Association](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx) under its access terms and follow the [verification procedure](opinions-index.md). No permission to redistribute member content has been established. If the original and subsequent status cannot be checked, identify the gap and rely only on verified primary authority.

@@ -23,11 +23,13 @@ description: >
 
 **Opinion coverage.** Check Delaware State Bar Association Committee on Professional Ethics and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Delaware Public Integrity Commission 00-09, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Delaware Public Integrity Commission 00-09, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Delaware JEAC 2026-1. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Delaware-specific legal-ethics analysis. Every answer must be grounded in **Delaware** authority: the Delaware Lawyers' Rules of Professional Conduct, the Delaware Lawyers' Rules of Disciplinary Procedure, and the Rules of the Supreme Court of the State of Delaware, Part V. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Delaware authority where Delaware is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: the Delaware Lawyers' Rules of Professional Conduct with comments (Delaware Judiciary copy, latest history note "effective Nov. 20, 2025"); the Delaware Lawyers' Rules of Disciplinary Procedure ("as amended through October 8, 2025"); Supreme Court Rules Part V (Rules 51 to 74); the Board of Bar Examiners Rules ("As amended through September 12, 2023"); the Rules for Continuing Legal Education; the Lawyers' Fund for Client Protection Rules; the Unauthorized Practice of Law Subcommittee Rules; the Principles of Professionalism for Delaware Lawyers. **Not on file:** the case annotations ("Notes to Decisions") printed in the court's copy of the conduct rules, every ethics opinion, the rest of the Supreme Court Rules, the Delaware Code, and case law.
+**Complete by category.** Judicial advice only on law partners taking the bench. On file in full: the Delaware Lawyers' Rules of Professional Conduct with comments (Delaware Judiciary copy, latest history note "effective Nov. 20, 2025"); the Delaware Lawyers' Rules of Disciplinary Procedure ("as amended through October 8, 2025"); Supreme Court Rules Part V (Rules 51 to 74); the Board of Bar Examiners Rules ("As amended through September 12, 2023"); the Rules for Continuing Legal Education; the Lawyers' Fund for Client Protection Rules; the Unauthorized Practice of Law Subcommittee Rules; the Principles of Professionalism for Delaware Lawyers. **Not on file:** the case annotations ("Notes to Decisions") printed in the court's copy of the conduct rules, all State Bar Association opinion texts, the rest of the Supreme Court Rules, the Delaware Code, and case law.
 
 ## Authority Hierarchy
 
@@ -52,7 +54,8 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Supreme Court Rules 51 to 74; Board of Bar Examiners Rules; CLE Rules; Lawyers' Fund Rules; Unauthorized Practice of Law Subcommittee Rules; Principles of Professionalism. | Admission, in-house counsel (Rule 55.1), pro hac vice (Rules 71 and 72), registration (Rule 69), CLE, client protection, UPL questions. |
 | `disciplinary-procedure.md` | Delaware Lawyers' Rules of Disciplinary Procedure, Rules 1 to 28 and 22.1. | Complaints, ODC, the Preliminary Review Committee, the Board on Professional Responsibility, sanctions, reinstatement. |
 | `opinions-index.md` | List of Delaware State Bar Association ethics opinions by number, with the rules listed by the publisher and links. No text. | When a bar opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Bar series unavailable. | Check Bar sources directly. |
+| `public-advisories.md` | JEAC 2004-2 and 2026-1. | Lawyers moving from a firm to the bench. |
 
 ## Workflow
 
@@ -76,7 +79,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinion text is bundled. `opinions-index.md` lists the Delaware State Bar Association Committee on Professional Ethics opinions by number (1979 to 2021) with the rule references the publisher prints and a link to each. Search the "Rules" column for the rule in issue, tell the user which opinion numbers may be relevant, and say that each must be read at the source. Entries before the current rules cite the former Code (DR and EC numbers). Never state the holding of an opinion from memory. Also tell the user that the Office of Disciplinary Counsel offers informal, non-binding guidance on a lawyer's contemplated, prospective conduct through its ethics hotline (see `opinions-index.md`).
+Use `public-advisories.md` for the judicial officer’s duty when winding up interests in a law firm. Check current disqualification grounds and reliance under Court on the Judiciary Rule 18. Verify all OCR. Assess the firm’s and lawyer’s professional obligations separately. `opinions-index.md` lists the Delaware State Bar Association Committee on Professional Ethics opinions by number (1979 to 2021) with the rule references the publisher prints and a link to each. Search the "Rules" column for the rule in issue, tell the user which opinion numbers may be relevant, and say that each must be read at the source. Entries before the current rules cite the former Code (DR and EC numbers). Never state the holding of an opinion from memory. Also tell the user that the Office of Disciplinary Counsel offers informal, non-binding guidance on a lawyer's contemplated, prospective conduct through its ethics hotline (see `opinions-index.md`).
 
 ### Step 4 — Analyze in CREAC
 
@@ -153,7 +156,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: no edition date is printed; the file's embedded title reads "as amended through 11-18-25" and the latest history note is "effective Nov. 20, 2025". Rules of Disciplinary Procedure: "as amended through October 8, 2025". Supreme Court Rules: file title "as amended through 2-2-26". Board of Bar Examiners Rules: "As amended through September 12, 2023". Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: no edition date is printed; the file's embedded title reads "as amended through 11-18-25" and the latest history note is "effective Nov. 20, 2025". Rules of Disciplinary Procedure: "as amended through October 8, 2025". Supreme Court Rules: file title "as amended through 2-2-26". Board of Bar Examiners Rules: "As amended through September 12, 2023". Judicial opinions from 2004 and 2026 only. DSBA texts remain external. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

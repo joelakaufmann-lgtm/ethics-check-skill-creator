@@ -4,10 +4,10 @@ description: >
   Use for Oklahoma lawyer ethics research, client money, settlement checks,
   disputed fees, earmarked funds, IOLTA, trust records, overdrafts, Oklahoma bar
   admission, character and fitness, UBE transitions, professional discipline and
-  Oklahoma Bar Association ethics opinions. Partial coverage. Includes an
-  Oklahoma Bar Foundation copy of Rule 1.15, the May 2025 Board admission rules
-  with a later Rule Five alert, court index links and an OBA opinion locator.
-  Verify the current court text before applying any rule.
+  Oklahoma Bar Association ethics opinions. Selected historical Rule 8.2,
+  judicial candidates and client transitions, Rule 1.15, the May 2025 Board
+  admission rules with a later Rule Five alert, court index links and an OBA
+  opinion locator. Verify the current court text before applying any rule.
 ---
 
 # Oklahoma Legal Ethics Analyst (ethics-check-ok)
@@ -16,11 +16,15 @@ description: >
 
 **Opinion coverage.** Check Oklahoma Legal Ethics Advisory Panel rules and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Oklahoma Title 5, Attorneys and State Bar, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Oklahoma Title 5, Attorneys and State Bar, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
 
-**Partial collection reviewed December 16, 2026.** Selected statutory sections accompany the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules. Check the newer Rule Five order separately. Other conduct and disciplinary court rules remain locators. No ethics opinion texts or disciplinary decisions are bundled.
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Oklahoma Judicial Ethics Advisory Panel 2007-2. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
+
+**Complete by category with narrow, historical coverage.** Selected statutory sections accompany the Foundation copy of Oklahoma Rule of Professional Conduct 1.15 and the Board’s historical admission rules. Check the newer Rule Five order separately. Use the 2007 and 2010 Judicial Ethics Advisory Panel materials only for judicial roles. OBA lawyer opinions remain links. Obtain the current rule text and later decisions.
 
 **Additional authority.** [Oklahoma Title 5, Attorneys and State Bar](references/title-5.md). For duties, collections and liens, check the dated statutory text against session laws. Sections 5-12 and 5-13 do not replace the disciplinary rules.
+
+**Lawyer candidates and judges.** Read [the court extracts](references/candidate.md) for historical Rule 8.2, Opinion 2007-2 replacing 98-16, the unanswered costs question in 2010-1 and selected 2023 disciplinary provisions. Check the date of the governing judicial code, the precise request and subsequent treatment. Do not use these excerpts to compute deadlines.
 
 ## Establish the scope
 

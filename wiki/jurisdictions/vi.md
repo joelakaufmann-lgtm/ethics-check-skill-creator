@@ -3,22 +3,22 @@ type: Checklist
 title: U.S. Virgin Islands
 description: Distinguish Rule 207 discipline from Rule 212 unauthorized-practice proceedings.
 tags: [ethics, us, partial, vi]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-17T08:13:37Z }
 sources:
   - id: example-skills-ethics-check-vi-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-vi/BUILD-NOTES.md
     title: U.S. Virgin Islands build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 281e7c7f0b06dc1e72b3dd1553719db8ad1f80b9d6150f9720ae5362667f71f7
-    last_checked: 2026-12-16
+    sha256: d688bc4337a3f2e12ac065e283bf2b7af2024aeb014578df2310833734549247
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-vi-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-vi/SKILL.md
     title: U.S. Virgin Islands skill
     pinpoint: Local authority and research workflow
-    sha256: 03307893bf337645fd5bafc89b9ffe2718e2883300f2ecad2dfad0689840e2b4
-    last_checked: 2026-12-16
+    sha256: 12bfaf2659b53b4ed964467637345039aada481cae94951c90af0f29a20f42eb
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: U.S. Virgin Islands
 document_kind: research-guide
@@ -35,7 +35,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-vi](../../example-skills/ethics-check-vi/SKILL.md) · [Build notes](../../example-skills/ethics-check-vi/BUILD-NOTES.md)
 
-Court copies of Rules 201–207, 211 and 212, including the unauthorized-practice Board procedures. No advisory opinion series verified. The 2020 Virgin Islands Supreme Court decision and separate opinion on disqualification. An annotated comparison with the text of former Territorial Court Rule 303, with publisher case notes excluded. [Library entry](../../example-skills/README.md)
+Check territorial admission, Rule 207 discipline and Rule 212 unauthorized practice procedures. For proposed work before the oath, consult the guide to 2021 VI 24. Local Bar advisory texts remain unavailable. [Library entry](../../example-skills/README.md)
 
 > **Open question.** Rule 207.2 and the Supreme Court page identify the Board on Professional Responsibility. A general Judiciary page describes a Bar committee. Confirm the current body and filing route directly.
 
@@ -46,6 +46,12 @@ Read Rule 203(a) for the February 1, 2014 transition and Rule 211.8.5 for forum 
 ## December 16, 2026 source check
 
 [Virgin Islands Supreme Court Rule 212](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Court%20Rules/Amendments%20to%20212%2012-2-14.pdf) — Rule 212.1(b) bars the unauthorized-practice Board from issuing advisory opinions. For decisions, check the permanent file under Rule 212.26 and verify confidentiality and later orders before use. This rule does not resolve whether another body issues lawyer ethics guidance.
+
+## Advisory opinion review
+
+[In re Virgin Islands Bar Association, 2021 VI 24](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Opinions/Published/2021/Opinion-In%20Re%20Virgin%20Islands%20Bar%20Association%20SCT-Misc-2021-0024.pdf) — Read paragraphs 13–15 for work before the oath, including communication with local counsel and limits on appearances and demand letters. Check paragraph 19 and later amendments before relying on a temporary-practice exception.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -63,6 +69,7 @@ Read Rule 203(a) for the February 1, 2014 transition and Rule 211.8.5 for forum 
 | [Admission and related materials](../../example-skills/ethics-check-vi/references/admission-discipline.md) | Rules 201–206 and 212 |
 | [Discipline](../../example-skills/ethics-check-vi/references/disciplinary-procedure.md) | 29 Rule 207 sections. Check the July 2014 transition and later amendments |
 | [Opinion leads](../../example-skills/ethics-check-vi/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-vi/references/opinions-full.md) | No verified advisory opinion series. A disciplinary decision is a separate source |
+| [2021 VI 24 · pre-admission work](../../example-skills/ethics-check-vi/references/multijurisdictional.md) | A source guide on pre-admission work under Rule 211.5.5 and the 2021 rulemaking petition. |
 | [Territorial Court Rule 303](../../example-skills/ethics-check-vi/references/territorial-rule.md) | Historical comparison only |
 | [Court decision](../../example-skills/ethics-check-vi/references/ethics-ruling.md) | Sekou v. Moorhead, 2020 VI 4 |
 

@@ -58,3 +58,11 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [People v. Crisostomo, 2026 Guam 4, ¶¶ 30–54](https://guamcourts.gov/sites/default/files/SupremeCourtOpinions/Opinion%20%282026%20Guam%204%29.pdf) — Trace the imputation analysis from appointed counsel to the alternate defender’s office. Compare the different role of the Attorney General in 2024 Guam 18. A judicial ruling cannot establish that a separate committee issued advice. No reusable Bar series was verified.
+
+## Public source supplement · December 17, 2026
+
+[Guam Compiler of Laws, 4 GCA chapter 15](references/public-service.md) · Chrome retrieved the compiler PDF marked May 5, 2026. Retained statutory text only for §§ 15203–15205, 15210 and 15401(a)(2), omitting annotations and running headings. No Commission text was copied. Compare with the separate GRPC coverage and check later law.
+
+## Advisory opinion review
+
+[Guam Compiler of Laws, 4 GCA chapter 15](https://col.guamcourts.gov/sites/default/files/04gc015_Q.pdf) — Before taking paid representation, check the employee’s authority, agency, duties and separation date. Section 15401(a)(2) addresses requester reliance. The Commission’s 2026-001 concerns a school fundraiser and supplies no lawyer opinion.

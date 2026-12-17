@@ -6,14 +6,14 @@ description: >
   December 11, 2025 amendments on non-human assistance and Rule 5.3), the
   Procedures of the Arkansas Supreme Court Regulating Professional Conduct of
   Attorneys at Law (Sections 1 to 28), and the Rules Governing Admission to the
-  Bar, MCLE rules and Client Security Fund rules. Arkansas ethics opinions are
-  not bundled. Does not treat ABA Model Rules as primary Arkansas authority.
-  TRIGGERS: Arkansas ethics, Arkansas Rules of Professional Conduct, Committee
-  on Professional Conduct, Office of Professional Conduct, Rule 1.5, 1.6, 1.7,
-  1.8, 1.9, 1.10, 1.15 IOLTA trust account, 1.18, 1.19 client files, 3.3, 4.2,
-  5.3 nonlawyer assistance, 5.5, 7.1, 7.3, 8.3, 8.4, confidentiality, conflict
-  of interest, advertising, artificial intelligence, pro hac vice, unauthorized
-  practice, reporting misconduct, sanctions, reinstatement.
+  Bar, MCLE rules and Client Security Fund rules. Historical legislative
+  conflict advice only. Does not treat ABA Model Rules as primary Arkansas
+  authority. TRIGGERS: Arkansas ethics, Arkansas Rules of Professional Conduct,
+  Committee on Professional Conduct, Office of Professional Conduct, Rule 1.5,
+  1.6, 1.7, 1.8, 1.9, 1.10, 1.15 IOLTA trust account, 1.18, 1.19 client files,
+  3.3, 4.2, 5.3 nonlawyer assistance, 5.5, 7.1, 7.3, 8.3, 8.4, confidentiality,
+  conflict of interest, advertising, artificial intelligence, pro hac vice,
+  unauthorized practice, reporting misconduct, sanctions, reinstatement.
 ---
 
 # Arkansas Legal Ethics Analyst (ethics-check-ar)
@@ -22,11 +22,13 @@ description: >
 
 **Opinion coverage.** Check In re Office of Ethics Counsel, 2023 Ark. 118 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Arkansas Supreme Court, 2021 Ark. 123, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Arkansas Supreme Court, 2021 Ark. 123, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Arkansas Ethics Commission 91-EC-006, attachment 89-E-19. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Arkansas-specific legal-ethics analysis. Every answer must be grounded in **Arkansas** authority: the Arkansas Rules of Professional Conduct and the Procedures of the Arkansas Supreme Court Regulating Professional Conduct of Attorneys at Law. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Arkansas authority where Arkansas is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Arkansas Judiciary's Court Rules collection: the Arkansas Rules of Professional Conduct with comments, the Procedures Regulating Professional Conduct of Attorneys at Law, the Rules Governing Admission to the Bar (headed current through June 11, 2026), the Rules for Minimum Continuing Legal Education, the Rules of Court Creating Committee on the Unauthorized Practice of Law, and the Rules of the Client Security Fund Committee. Three historical advisory opinions have external links. **Not on file:** ethics opinion texts, attorney-disciplinary decisions, administrative orders (including Administrative Order No. 25), the Continuing Legal Education Board's regulations, the Arkansas Code, and case law.
+**Materials status.** On file in full, from the Arkansas Judiciary's Court Rules collection: the Arkansas Rules of Professional Conduct with comments, the Procedures Regulating Professional Conduct of Attorneys at Law, the Rules Governing Admission to the Bar (headed current through June 11, 2026), the Rules for Minimum Continuing Legal Education, the Rules of Court Creating Committee on the Unauthorized Practice of Law, and the Rules of the Client Security Fund Committee. Three historical advisory opinions have external links. Historical Attorney General advice on a lawyer-legislator’s financial interest, adopted by the Ethics Commission. **Not on file:** Bar opinion texts, attorney-disciplinary decisions, administrative orders (including Administrative Order No. 25), the Continuing Legal Education Board's regulations, the Arkansas Code, and case law.
 
 ## Authority Hierarchy
 
@@ -36,7 +38,7 @@ Cite in this order. Do not skip up the ladder.
 2. **Arkansas Rules of Professional Conduct.** Full text with comments: `references/rpc.md`.
 3. **Procedures of the Arkansas Supreme Court Regulating Professional Conduct of Attorneys at Law**, Sections 1 to 28: `references/disciplinary-procedure.md`.
 4. **Rules Governing Admission to the Bar, Rules for Minimum Continuing Legal Education, the unauthorized practice committee rule and the Client Security Fund rules:** `references/admission-discipline.md`.
-5. **Ethics opinions.** The Arkansas Bar Association has published advisory opinions. Three historical links appear in `references/advisory-leads.md`. Opinion texts remain external.
+5. **Ethics opinions.** The Arkansas Bar Association has published advisory opinions. Three historical links appear in `references/advisory-leads.md`. Association texts remain external.
 6. **ABA Model Rules and comments** — interpretive only, and only where Arkansas is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -51,7 +53,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Admission rules, MCLE rules, unauthorized practice committee rule, Client Security Fund rules. | Admission, comity and pro hac vice, student practice, CLE, unauthorized practice, client security fund. |
 | `disciplinary-procedure.md` | The Procedures, Sections 1 to 28. | Complaints, the Committee on Professional Conduct and its panels, hearings, sanctions, interim suspension, reinstatement, trust account overdraft notification. |
 | `opinions-index.md` | What was checked for ethics opinions. No opinion list. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Historical Attorney General advice on a lawyer-legislator’s financial interest, adopted by the Ethics Commission. | For votes affecting a firm client, distinguish disclosure from abstention and check loyalty and confidentiality separately. |
 
 ## Workflow
 
@@ -75,7 +77,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-When researching unauthorized practice, read paragraphs 11 and 12 of the UPL Committee Rule in `admission-discipline.md`. Separate a Committee opinion from a court order, a cease-and-desist letter and the respondent’s appeal route. No ethics opinion texts are bundled. Read `advisory-leads.md` for three historical sources and `opinions-index.md` for the search limits. Say plainly that an opinion may address the question and must be obtained and read at the source. Never state the number, date or holding of an Arkansas ethics opinion from memory. Attorney-disciplinary decisions of the Committee on Professional Conduct are not advisory opinions and are not on file.
+Read `opinions-full.md` for the separate public authority supplement. For votes affecting a firm client, distinguish disclosure from abstention and check loyalty and confidentiality separately. When researching unauthorized practice, read paragraphs 11 and 12 of the UPL Committee Rule in `admission-discipline.md`. Separate a Committee opinion from a court order, a cease-and-desist letter and the respondent’s appeal route. No private Bar opinion texts are bundled. Read `advisory-leads.md` for three historical sources and `opinions-index.md` for the search limits. Say plainly that an opinion may address the question and must be obtained and read at the source. Never state the number, date or holding of an Arkansas ethics opinion from memory. Attorney-disciplinary decisions of the Committee on Professional Conduct are not advisory opinions and are not on file.
 
 ### Step 4 — Analyze in CREAC
 
@@ -151,7 +153,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: the Arkansas Judiciary's current copy, labelled "Rule Current To 06/12/2025" on the site but including the per curiam amendments of December 11, 2025. Procedures, MCLE, unauthorized practice and Client Security Fund rules: labelled current to 06/12/2025. Admission rules: current through June 11, 2026. Retrieved December 9, 2026. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: the Arkansas Judiciary's current copy, labelled "Rule Current To 06/12/2025" on the site but including the per curiam amendments of December 11, 2025. Procedures, MCLE, unauthorized practice and Client Security Fund rules: labelled current to 06/12/2025. Admission rules: current through June 11, 2026. Retrieved December 9, 2026. Selected public opinions checked December 16, 2026. Verify originals, laws and later treatment. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

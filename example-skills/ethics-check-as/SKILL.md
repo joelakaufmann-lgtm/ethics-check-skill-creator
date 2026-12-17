@@ -22,7 +22,9 @@ description: >
 
 **Opinion coverage.** Check American Samoa Government v. Amani and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Haleck v. TRT, Inc., CA No. 20-02, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Haleck v. TRT, Inc., CA No. 20-02, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for American Samoa Government v. Amani, 2 A.S.R.3d 71. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces American Samoa-specific legal-ethics analysis. Every answer must be grounded in **American Samoa** authority: the High Court Rules of the High Court of American Samoa, including HCR 104, which adopts the American Bar Association Model Rules of Professional Conduct by reference. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate American Samoa authority where American Samoa is silent or ambiguous, and any such reliance must be flagged explicitly.
 
@@ -34,7 +36,7 @@ On file: High Court Rules 1-5 (general provisions), 101-106 (Rules of Conduct), 
 
 Cite in this order. Do not skip up the ladder.
 
-1. **High Court of American Samoa** decisions. Two trial orders are on file. Verify subsequent history before citing.
+1. **High Court of American Samoa** decisions. Three trial orders are on file. Verify subsequent history before citing.
 2. **High Court Rules of Conduct, HCR 101-106**, including the adopting rule HCR 104: `references/rpc.md`.
 3. **American Bar Association Model Rules of Professional Conduct**, which HCR 104 makes the governing conduct standard. **Not bundled.** Read them at the ABA; state the edition you read and that the bundled High Court page does not name an edition.
 4. **High Court Disciplinary Rules, HCR 151-183**: `references/disciplinary-procedure.md`.
@@ -48,6 +50,7 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [American Samoa Government v. Amani, 2 A.S.R.3d 71](references/multiple-clients.md) | The 1998 Amani order on representing co-defendants in the same office. | Track which public defender represented each co-defendant. The trial court allowed one lawyer to withdraw and denied the other two requests. Compare HCR 104 and the later Majhor order. The incorporated edition and a local advisory series remain unverified. |
 | [Haleck v. TRT, Inc., CA No. 20-02](references/trial-orders.md) | Two High Court orders on disqualification and withdrawal. | Separate representation of a corporation from representation of directors. Identify who can give consent. For withdrawal, check court permission and prejudice. Verify current HCR 104 and the incorporated edition separately. |
 | `rpc.md` | HCR 1-5 and the Rules of Conduct, HCR 101-106, including HCR 104 (adoption of the ABA Model Rules by reference). No Model Rule text. | Always. |
 | `admission-discipline.md` | Rules of Admission, HCR 131-147. | Admission, moral character, reciprocity, integrated bar, legal practitioners, pro hac vice. |

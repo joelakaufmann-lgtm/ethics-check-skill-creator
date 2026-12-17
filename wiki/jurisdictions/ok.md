@@ -2,40 +2,40 @@
 type: Checklist
 title: Oklahoma
 description: Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
-tags: [ethics, us, partial, ok]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+tags: [ethics, us, complete, ok]
+generated: { by: Codex, at: 2026-12-17T08:13:37Z }
 sources:
   - id: example-skills-ethics-check-ok-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/BUILD-NOTES.md
     title: Oklahoma build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 1e7871238aea33c15a36d8f8604bfaf11c54c1606136a4c0aa9de1addd49c74c
-    last_checked: 2026-12-16
+    sha256: 161b0aa5e9a97ca37617e41bc2e9fbbdecded6e8f073ec153f662490321fcb1c
+    last_checked: 2026-12-17
   - id: example-skills-ethics-check-ok-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/SKILL.md
     title: Oklahoma skill
     pinpoint: Local authority and research workflow
-    sha256: b3c16d6ab068ad95e5afe6ad19c3ec546aca6a6c8402f42171a32124da1ecc9f
-    last_checked: 2026-12-16
+    sha256: be63b32a4dfae52785588f472ce028eab3fb973ee06b83d02dde82c2dafb0954
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Oklahoma
 document_kind: research-guide
 trigger: Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 origin: seeded
 code: ok
-coverage: Partial
-opinions: Index only
+coverage: Complete
+opinions: Texts
 ---
 
 # Oklahoma
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-ok](../../example-skills/ethics-check-ok/SKILL.md) · [Build notes](../../example-skills/ethics-check-ok/BUILD-NOTES.md)
+**Complete** · [ethics-check-ok](../../example-skills/ethics-check-ok/SKILL.md) · [Build notes](../../example-skills/ethics-check-ok/BUILD-NOTES.md)
 
-Compare statutory duties in the local Title 5 copy with the Foundation’s Rule 1.15 and 59 conduct and 98 discipline locators. Verify all versions independently. [Library entry](../../example-skills/README.md)
+Check the Rule 1.15 working copy, historical Rule 8.2 and May 2025 admission compilation against later orders. Two selected judicial advisories and 2023 procedure extracts have narrow coverage. The Bar series remains external. [Library entry](../../example-skills/README.md)
 
 > **Open question.** Two Oklahoma Bar pages use 242 and 242-2 for different subjects. Match the actual question and original opinion before treating a suffix as a revision.
 
@@ -46,6 +46,12 @@ For funds entrusted for a specific purpose, record who imposed the restriction a
 ## December 16, 2026 source check
 
 [Oklahoma Supreme Court amendment to Rule 6.2A](https://law.justia.com/cases/oklahoma/supreme-court/2023/2023-ok-37.html) — The order at 2023 OK 37 addresses interim suspension under Rule 6.2A. Check the verified complaint, required concurrence and alleged immediate harm against the latest signed order. This third-party copy is a research lead only, so verify later changes through authorized court access.
+
+## Advisory opinion review
+
+[Oklahoma Judicial Ethics Advisory Panel 2007-2](https://openjurist.org/162/p3d/985/judicial-ethics-opinion-2007-2-5324872) — Check the replacement of 98-16 before analyzing acknowledgements to campaign contributors. Historical lawyer Rule 8.2(b) connects candidates to the judicial code. Opinion 2010-1 addresses a departing lawyer’s former clients and leaves costs unanswered. Verify the post-2011 code and current disciplinary rules.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -62,7 +68,8 @@ For funds entrusted for a specific purpose, record who imposed the restriction a
 | [Conduct](../../example-skills/ethics-check-ok/references/rpc.md) | Working text of 1.15(a)–(o) and Appendix 3-A locators |
 | [Admission and related materials](../../example-skills/ethics-check-ok/references/admission-discipline.md) | May 2025 admission rules. Verify the later Rule Five order for NextGen |
 | [Discipline](../../example-skills/ethics-check-ok/references/disciplinary-procedure.md) | Appendix 1-A locators. No complete procedural text |
-| [Opinion leads](../../example-skills/ethics-check-ok/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-ok/references/opinions-full.md) | 332 Bar URLs under 328 numeric stems. No opinion texts |
+| [Opinion leads](../../example-skills/ethics-check-ok/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-ok/references/opinions-full.md) | Judicial panel texts in the supplement. No OBA opinion texts. |
+| [Judicial candidates and former clients](../../example-skills/ethics-check-ok/references/candidate.md) | 2007-2, part of 2010-1, historical Rule 8.2 and selected discipline provisions |
 | [Selected Title 5 statutes](../../example-skills/ethics-check-ok/references/title-5.md) | Unconfirmed local copy |
 
 ## Compare

@@ -5,16 +5,15 @@ description: >
   Professional Conduct with the Comment and Code Comparison printed after each
   rule (State of Mississippi Judiciary PDF saved 2026-12-10; latest amendment
   note July 1, 2026), the Rules of Discipline for the Mississippi State Bar and
-  the Rules Governing Admission to the Mississippi Bar. Mississippi Bar ethics
-  opinions are not bundled; the skill points to the bar. Does not treat ABA
-  Model Rules as primary Mississippi authority. TRIGGERS: Mississippi ethics,
-  Mississippi Rules of Professional Conduct, MRPC, Mississippi Bar, Rules of
-  Discipline, Office of General Counsel, Committee on Professional
-  Responsibility, Complaint Tribunal, Board of Bar Admissions, Committee on
-  Character and Fitness, Rule 1.6, 1.7, 1.15 IOLTA, 2.2 intermediary, 5.5, 7.5
-  advertisement submission, 8.3, 8.4, confidentiality, conflict of interest,
-  trust account, fees, advertising, reciprocal discipline, reinstatement,
-  admission by comity.
+  the Rules Governing Admission to the Mississippi Bar. Three public-service
+  opinions. No Bar opinions. Does not treat ABA Model Rules as primary
+  Mississippi authority. TRIGGERS: Mississippi ethics, Mississippi Rules of
+  Professional Conduct, MRPC, Mississippi Bar, Rules of Discipline, Office of
+  General Counsel, Committee on Professional Responsibility, Complaint Tribunal,
+  Board of Bar Admissions, Committee on Character and Fitness, Rule 1.6, 1.7,
+  1.15 IOLTA, 2.2 intermediary, 5.5, 7.5 advertisement submission, 8.3, 8.4,
+  confidentiality, conflict of interest, trust account, fees, advertising,
+  reciprocal discipline, reinstatement, admission by comity.
 ---
 
 # Mississippi Legal Ethics Analyst (ethics-check-ms)
@@ -23,11 +22,13 @@ description: >
 
 **Opinion coverage.** Check Mississippi Bar Opinion 267 in The Mississippi Lawyer and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
-**Authority and scope.** For Mississippi Judiciary conduct rules, code comparisons and comments, consult the latest [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+**Authority and scope.** For Mississippi Judiciary conduct rules, code comparisons and comments, consult the earlier [authority review](BUILD-NOTES.md). Identify who issued the document, whom it covers, the date and any superseding action. Apply statutory ethics restrictions and professional conduct rules separately.
+
+**Advisory review.** Read the [advisory opinion review](BUILD-NOTES.md) for Mississippi Ethics Commission 20-050-E. Confirm the role of the lawyer, the issuing body’s authority and whether the text is included. Separate the duties of a judge or public employee from obligations to a client.
 
 This skill produces Mississippi-specific legal-ethics analysis. Every answer must be grounded in **Mississippi** authority: the Mississippi Rules of Professional Conduct, the Rules of Discipline for the Mississippi State Bar and the Rules Governing Admission to the Mississippi Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Mississippi authority where Mississippi is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the State of Mississippi Judiciary's "MS Rules of Court" page (PDFs saved 2026-12-10): the Mississippi Rules of Professional Conduct with the Comment and Code Comparison printed after each rule, the Rules of Discipline for the Mississippi State Bar and the Rules Governing Admission to the Mississippi Bar. The court's "Rule Amendments" page was not compared. **Not on file:** every ethics opinion, the Mississippi Rules and Regulations for Mandatory Continuing Legal Education, the Mississippi Law Student Limited Practice Rule, the Rules of the Mississippi Lawyers and Judges Assistance Program, the Code of Judicial Conduct, the Mississippi Rules of Appellate Procedure, the Mississippi Code, and case law.
+**Materials status.** On file in full, from the State of Mississippi Judiciary's "MS Rules of Court" page (PDFs saved 2026-12-10): the Mississippi Rules of Professional Conduct with the Comment and Code Comparison printed after each rule, the Rules of Discipline for the Mississippi State Bar and the Rules Governing Admission to the Mississippi Bar. The court's "Rule Amendments" page was not compared. Three Commission rulings, excluding the fact submissions. Check each requestor’s circumstances. **Not on file:** Mississippi Bar opinions, the Mississippi Rules and Regulations for Mandatory Continuing Legal Education, the Mississippi Law Student Limited Practice Rule, the Rules of the Mississippi Lawyers and Judges Assistance Program, the Code of Judicial Conduct, the Mississippi Rules of Appellate Procedure, the Mississippi Code, and case law.
 
 ## Authority Hierarchy
 
@@ -51,7 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Rules Governing Admission to the Mississippi Bar, Rules I to XIV, including admission by comity and reciprocity (Rule VI) and the Committee on Character and Fitness (Rule VIII). | Admission, bar examination, character and fitness, comity. |
 | `disciplinary-procedure.md` | Rules of Discipline for the Mississippi State Bar: Grounds for Discipline and Rules 1 to 29. | Grievances, Complaint Tribunal, reprimands, suspension, disbarment, resignation, reciprocal discipline, reinstatement, incapacity. |
 | `opinions-index.md` | 33 Bar numbers and an Opinion 80 supplement cited in the court rule publication. | When an opinion might exist. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Three Commission rulings, excluding the fact submissions. Check each requestor’s circumstances. | Read the omitted facts in the original and check actual authority over the public contract, the work dates and financial relationships. |
 
 ## Workflow
 
@@ -75,7 +76,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-The court rule notes supply numbers only. For Opinion 80 read both the citation under Rule 1.7 and the supplement lead under Rule 4.3. Retrieve both texts independently. Open `opinions-index.md` for where to look. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
+Read `opinions-full.md` for the separate public authority supplement. Read the omitted facts in the original and check actual authority over the public contract, the work dates and financial relationships. The court rule notes supply numbers only. For Opinion 80 read both the citation under Rule 1.7 and the supplement lead under Rule 4.3. Retrieve both texts independently. Open `opinions-index.md` for where to look. Say plainly that an opinion may address the question and must be read at the source. Never state the number, date or holding of an opinion from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -150,7 +151,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Conduct rules: court PDF saved 2026-12-10 (file date Jul 6, 2026), headed "Effective July 1, 1987", latest amendment note July 1, 2026. Discipline rules: PDF file date Nov 23, 2026, headed "Effective January 1, 1984". Admission rules: title page "Including Amendments Through May 30, 2019", one note dated November 10, 2022. The court's Rule Amendments page was not compared. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Conduct rules: court PDF saved 2026-12-10 (file date Jul 6, 2026), headed "Effective July 1, 1987", latest amendment note July 1, 2026. Discipline rules: PDF file date Nov 23, 2026, headed "Effective January 1, 1984". Admission rules: title page "Including Amendments Through May 30, 2019", one note dated November 10, 2022. The court's Rule Amendments page was not compared. Selected public opinions checked December 16, 2026. Verify originals, laws and later treatment. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

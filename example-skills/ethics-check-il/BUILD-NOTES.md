@@ -1,6 +1,8 @@
 # ethics-check-il — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator`. **Status: Partial** (rules complete; opinion text not bundled).
+Built 2026-12-09 with `ethics-check-skill-creator`. **Status: Complete by category.** One 2013 Cook County Board of Ethics opinion on volunteer legal services by a County employee. No ISBA texts.
+
+A comparison of two historical approaches to the county board conflict. No permission to publish the association text.
 
 ## Sources
 
@@ -10,9 +12,9 @@ Built 2026-12-09 with `ethics-check-skill-creator`. **Status: Partial** (rules c
 | `references/admission-discipline.md` | Same | Same | Article VII, Parts A (admission), C (MCLE), D (Commission on Professionalism) |
 | `references/disciplinary-procedure.md` | Same | Same | Article VII, Part B (registration and discipline) |
 | `references/opinions-index.md` | Illinois State Bar Association, "Browse Ethics Opinions by Year", https://www.isba.org/ethics/years | Link list only | 389 opinion identifiers with official addresses; no titles, topics or text |
-| `references/opinions-full.md` | — | — | Status note only |
+| `references/opinions-full.md` | Cook County Board of Ethics | Public redacted PDF, OCR and visual check | 13 A 0006 |
 
-## Why the opinions are not bundled
+## Why ISBA opinions are not bundled
 
 ISBA's Terms and Conditions (https://www.isba.org/terms) state that materials on its site are ISBA's copyrighted property, may not be reproduced or distributed without ISBA's express permission, and may not be used to create other publications or online services without its express written consent. Nothing beyond each opinion's identifier and address was taken.
 
@@ -53,3 +55,17 @@ The [January 2026 Commission rules](https://iardc.org/Files/Rules_of_the_ARDC.pd
 ## Authority and scope review
 
 [Illinois ARDC Rules 603–606](https://iardc.org/Files/Rules_of_the_ARDC.pdf) — Rule 604 distinguishes ethics inquiry research assistance from advisory opinions. Use hypothetical facts for an inquiry and check Rules 605–606 before assuming a record will exist or a response can be offered in discipline proceedings. The separate ISBA series still requires a permission check.
+
+## December 16 supplemental sources and reuse
+
+The [Attorney General’s policy](https://illinoisattorneygeneral.gov/Page-Attachments/opinionpolicy.pdf) identifies the office’s statutory advisees. [Official Opinion 92-009](https://illinoisattorneygeneral.gov/dA/eb4e801c06/1992%2092-009%20GOVERNMENTAL%20ETHICS%20AND%20CONFLICT%20OF%20INTEREST%20County%20Board%20Member%20Lawyer%20Representing%20Criminal%20Defendant.pdf) concerns a board member’s defense practice. Compare pages 1–2, 7 and 8 with the then-effective conduct rules and obtain ISBA 91-4 independently. The public scan’s text layer has significant recognition errors. Check the images. No redistribution grant was confirmed for the letter. The ISBA restriction remains in place. The original question and comparison are provided as a research aid only.
+
+## December 17, 2026 · Cook County formal opinion
+
+The [Cook County Board of Ethics](https://www.cookcountyil.gov/service/board-ethics-advisory-opinions) explains that the opinions it publishes are formal, binding on those covered by the ordinance and redacted when appropriate. Its [procedural rules §§ 4.10–4.12](https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2025-04/Ethics%20Procedural%20Rules_Approved04242025.pdf#page=15) limit reliance to the activity addressed or one indistinguishable in all material respects. Check for reconsideration, amendment or supersession before use. The [public directory](https://datacatalog.cookcountyil.gov/resource/vs34-eczv.json) identifies [13 A 0006](https://opendocs.cookcountyil.gov/ethics/advisory-opinions/13-A-0006-ADVISORY-OPINION-Providing-Volunteer-Legal-Services-to-Persons-in-Chicago-Policy-Custody-Redacted-for-Publication.pdf) as the September 18, 2013 opinion. The directory uses “Policy” in the title. The scanned ruling uses “Police”. The lawyer’s specific County job is redacted. No identification was attempted.
+
+The local ruling is included as an official administrative determination under the [government edicts principle, Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). The ruling itself reserves application of other law and office policy. It grants no rights to reproduce the Board’s graphics or a private bar publication. Only the public text is transcribed. The posted four-page scan has SHA-256 `941056f151c418e67c3cd51d626813453c453443412e7cfcfa4c77431490e2aa`. OCR was compared against all four page images and the redactions preserved. To regenerate, run `python3 -I tools/build_il26.py PATH_TO_REDACTED_PDF NEW_REFERENCE_DIR` and compare `opinions-full.md` with this revision.
+
+## Advisory opinion review
+
+[Cook County Board of Ethics 13 A 0006](https://opendocs.cookcountyil.gov/ethics/advisory-opinions/13-A-0006-ADVISORY-OPINION-Providing-Volunteer-Legal-Services-to-Persons-in-Chicago-Policy-Custody-Redacted-for-Publication.pdf) — Check whether the County employee volunteers without pay, enters an appearance or continues after custody. Rule 4.11 limits reliance on this Cook County opinion. Analyze professional duties and office policy separately. ISBA opinions remain external.

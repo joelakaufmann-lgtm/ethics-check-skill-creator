@@ -51,6 +51,20 @@ Older collections may contain only search pages for a later build. Full replay r
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
 
+### December 17 advisory opinion review
+
+The [advisory review](../wiki/advisories/index.md) covers 26 U.S. skills. Keep each “Advisory opinion review” paragraph identical in the wiki note and packaged build record. Regenerate the instructions, update the imported Arizona skill manually and verify the limits next to the downloads. Check the source editions and [publication conditions](../example-skills/TERMS-AUDIT.md).
+
+Run each builder as `python3 -I tools/BUILDER.py SOURCE NEW_STAGE`. Use the local captures named in each module. Keep original downloads outside the repository. Compare the staged references with the individual skill files. The base replay excludes replaced files and supplemental sources checked separately.
+
+| Builder | What to check |
+|---|---|
+| `build_central26.py` | Five public opinion sets, plus Kentucky and Missouri court-rule research copies. Confirm Missouri’s formal series against the opinion index. |
+| `build_il26.py` | For this builder pass the redacted Cook County PDF and a new references directory. Verify that all three redactions are intact. |
+| `build_east26.py` | Maryland, Vermont and Delaware public advisory texts and the New Hampshire candidate directory. Track ambiguous numbers separately. |
+| `build_west26.py` | Arizona court orders and historical transcription, Colorado and Utah judicial advice, and North Dakota Attorney General letters. Preserve the marked name omission in 95-L-154. |
+| `build_territories26.py` | Statutory excerpts for Guam and the Northern Mariana Islands, the American Samoa trial order and the Oklahoma judicial panel and court passages. Check PDF extraction against the originals. The Puerto Rico and Virgin Islands guides are original research notes. |
+
 ### December 16 authority and scope review
 
 The [authority review](../wiki/authority/index.md) collects the findings for 33 jurisdictions. Keep the “Authority and scope review” paragraph in each wiki note aligned with its build record. Check the scope notice beside each upgraded download. The label describes category coverage. It does not certify currency or rights for an entire series.

@@ -6,9 +6,15 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 30 Complete and 26 Partial. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
+As of December 17, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 44 Complete and 12 Partial. The [advisory opinion review](wiki/advisories/index.md) ([26 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)) added 14 entries to Complete by category. Several contain advice limited to specific public or judicial roles. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
 
-### Finish what is started
+### Priorities for the 12 Partial jurisdictions
+
+- **Five territories.** Check for publicly distributable lawyer advisory texts. Verify American Samoa’s incorporated rules, Guam’s public service restrictions, the Northern Mariana Islands’ signed amendment, Puerto Rico’s consultations and the Virgin Islands’ temporary practice exceptions.
+- **Kentucky, New Hampshire and Pennsylvania.** Reconcile court publications and restricted Bar materials. Confirm Kentucky’s missing trust rule and New Hampshire’s three ambiguous identifier groups before expanding those indexes.
+- **Alaska, New Mexico, South Dakota and Wyoming.** Check changes in status, public-lawyer advice, underlying statutes and specific republication terms.
+
+### Additional checks for existing skills
 
 | Jurisdiction | What is missing | What is in the way |
 |---|---|---|
@@ -17,9 +23,9 @@ As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The 
 | California | Verify amendments since the 2026 editions, remaining State Bar divisions, Rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions). | Check operative dates. The former opinion host restricts automated collection. |
 | Nevada | Updated conduct and Supreme Court rules | The [official editions](example-skills/ethics-check-nv/BUILD-NOTES.md) postdate both bundled texts. |
 | New York | Consolidated Parts 1200 and 1240, Part 520, registration, IOLA and modern opinions | [15 Senate sections, Part 6000 and 45 historical NYCLA answers](example-skills/ethics-check-ny/BUILD-NOTES.md) are on file. Check the July rules against the signed orders. Consult NYSBA comments and sample materials at the publisher. |
-| Arizona | Verbatim Ethical Rules and Supreme Court Rules; full text of 297 opinions; texts for ten court committee listings and any later opinions | The State Bar's rules and opinions database returned server errors on 2026-12-09; retry, or use the court's publication |
+| Arizona | Verify the imported Ethical Rules, intervening court changes and the dated screening text. Seek current committee guidance. | Rule 31 materials and a 1920 letter are available. The 297 earlier identifiers and ten court committee listings still require source checks. |
 | Florida | Professional Ethics Committee opinions, omitted Bar chapters and sanctions standards | The [October admission rules and three court-approved unlicensed practice advisories](example-skills/ethics-check-fl/BUILD-NOTES.md) have a different scope. Check the December 21 admission changes and obtain permission for restricted Bar publications. |
-| Illinois | ISBA opinion text; Rules of the ARDC | ISBA and ARDC terms both prohibit copying without written consent; permission letters drafted |
+| Illinois | ISBA opinion text; Rules of the ARDC | The separate Cook County ruling covers only the local ordinance. ISBA and ARDC terms require written consent to copy their texts. |
 | Texas | State Bar Act (Gov't Code ch. 81) and State Bar Rules | The statutes site needs a browser; download by hand |
 | District of Columbia | Current consolidated conduct rules, Rule XI and Bar ethics opinions | [Selected orders and Rule 49 materials](example-skills/ethics-check-dc/BUILD-NOTES.md) include seven searchable opinion scans and a letter. The 2016 Rule XI compilation and the 2015 and 2025 conduct orders require current checks. |
 

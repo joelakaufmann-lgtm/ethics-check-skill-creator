@@ -3,15 +3,15 @@ type: Checklist
 title: South Dakota
 description: Check the codified appendix against later orders and account for omitted comments.
 tags: [ethics, us, partial, sd]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-17T08:13:37Z }
 sources:
   - id: example-skills-ethics-check-sd-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sd/BUILD-NOTES.md
     title: South Dakota build notes
     pinpoint: Sources, edition and coverage
-    sha256: f606e1b54ec9052ad26189ba4b7e713c9fa0390470817ad348013948e36f84a8
-    last_checked: 2026-12-16
+    sha256: 16209d39d452c533c4acb3ed76cc027e4f019e6dad5daaa2abd51615e9def6d3
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: South Dakota
 document_kind: research-guide
@@ -28,7 +28,7 @@ opinions: Index only
 
 **Partial** · [ethics-check-sd](../../example-skills/ethics-check-sd/SKILL.md) · [Build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md)
 
-Conduct, discipline, admission and State Bar chapters. Rule 1.8(e) checked against the March 2025 order. No opinion texts. 148 opinion number lines across 34 year tabs with selected numerical rule clues. [Library entry](../../example-skills/README.md)
+The skill covers conduct, discipline and admission. Look up the 148 numbered listings in the State Bar source. Check the Attorney General’s guidance separately for private work by a full-time state’s attorney. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Trace changes to the Chapter 16-18 appendix after Supreme Court Rule 25-06 and a
 ## December 16, 2026 source check
 
 [Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.
+
+## Advisory opinion review
+
+[South Dakota Attorney General Official Opinion 24-01](https://atg.sd.gov/OfficialOpinions/Official%20Opinion%2024-01.pdf) — Compare the printed citations to §§ 7-16-9 and 7-16-19 before applying the March 2024 opinion. Separate courtroom representation from other private work and check conflicts independently. The link does not establish redistribution rights.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 

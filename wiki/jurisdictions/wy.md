@@ -3,15 +3,15 @@ type: Checklist
 title: Wyoming
 description: Compare Rule 10 in the older compilation with the January 2026 amendment.
 tags: [ethics, us, partial, wy]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-17T08:13:37Z }
 sources:
   - id: example-skills-ethics-check-wy-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wy/BUILD-NOTES.md
     title: Wyoming build notes
     pinpoint: Sources, edition and coverage
-    sha256: 76b9c3c414dae8d9294a390c974904249147f4a60ae6ce74f3a3c196a60949d2
-    last_checked: 2026-12-16
+    sha256: 3a7de00a41aeca51550b76a895bd46a8ce414edfb5c442e0105582923e513f15
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Wyoming
 document_kind: research-guide
@@ -19,7 +19,7 @@ trigger: Compare Rule 10 in the older compilation with the January 2026 amendmen
 origin: seeded
 code: wy
 coverage: Partial
-opinions: No texts
+opinions: Index only
 ---
 
 # Wyoming
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-wy](../../example-skills/ethics-check-wy/SKILL.md) · [Build notes](../../example-skills/ethics-check-wy/BUILD-NOTES.md)
 
-Conduct, admission, disciplinary procedure and State Bar rules with the January 2026 Rule 10 amendment. No opinion text. [Library entry](../../example-skills/README.md)
+Check Rule 10 against the January 2026 amendment. The skill links to two opinions on part-time judges and government counsel. Neither text is included. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,12 @@ Part 2 retains the earlier edition. Compare the redline in Part 4 and check for 
 ## December 16, 2026 source check
 
 [Wyoming Rule 10 amendment effective January 26, 2026](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) — The older compilation omits nonprofit corporations from Rule 10(a). Check the order’s new subsection (c) for board composition, ownership, compensation and professional independence before applying Rule 5.4. The order supplies court text only and leaves advisory opinion coverage unresolved.
+
+## Advisory opinion review
+
+[Wyoming Judicial Ethics Advisory Committee 2016-03](https://www.wyocourts.gov/app/uploads/2025/02/201603.pdf) — Identify the municipal judge’s own court and the scope of the criminal defense practice. Compare the December 2025 version of Rule 6(d) before asserting good-faith reliance. The separate county-client question is addressed in AGO 1983-008. Both remain external.
+
+The checks below describe earlier searches. See the [latest review](../advisories/index.md) for updated coverage.
 
 ## Authority and scope review
 
@@ -55,7 +61,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-wy/references/rpc.md) | 1.6 · 1.7 · 1.15 (two versions) |
 | [Admission and related materials](../../example-skills/ethics-check-wy/references/admission-discipline.md) | See Part 4 for the January 2026 amendment |
 | [Discipline](../../example-skills/ethics-check-wy/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-wy/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-wy/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-wy/references/opinions-index.md) · [Text status](../../example-skills/ethics-check-wy/references/opinions-full.md) | Two leads on county representation and municipal judges. No texts. |
 
 ## Compare
 

@@ -16,16 +16,22 @@ LIBRARY = TOOLS.parent / 'example-skills'
 # remaining references are regenerated separately by build_court_updates.
 MANUAL = {
     'nc': {'admission-discipline.md', 'disciplinary-procedure.md'},
+    'or': set(),
     'pa': set(), 'va': {'admission-discipline.md'},
 }
 # Other builders take separate inputs for publications recovered later.
 SUPPLEMENTS = {
+    'al': {'ogc-letters.md'},
+    'fl': {'court-advisories.md', 'court-admission.md'},
+    'dc': {'upl-scans.md', 'rule-xi-2008.md', 'conduct-orders.md'},
+    'nj': {'court-review.md'},
+    **{code: {'ethics-ruling.md'} for code in ('mp', 'pr', 'vi', 'vt')},
     'ga': {'admission-rules.md', 'opinions-full.md'},
     'in': {'series-review.md'},
     'mi': {'series-review.md', 'temporary-admission.md'},
     'ri': {'series-review.md', 'numbered-2025-26.md', 'competence-order.md'},
     'ia': {'commission-regulations.md'},
-    'ky': {'future-order-2027.md'},
+    'ky': {'future-order-2027.md', 'court-review.md'},
     'ar': {'advisory-leads.md'},
 }
 BROWSER = {'ms', 'ma', 'dc', 'nh'}

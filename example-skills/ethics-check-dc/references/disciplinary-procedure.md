@@ -1,8 +1,8 @@
-# District of Columbia Disciplinary Procedure (D.C. Bar Rule XI): NOT ON FILE
+# District of Columbia Disciplinary Procedure (D.C. Bar Rule XI): current compilation external
 
-<!-- MATERIALS STATUS (2026-12-10): NOT ON FILE. No text of Rule XI of the Rules Governing the District of Columbia Bar, and no rules of the Board on Professional Responsibility, are bundled. This file holds only pointers and the court's list of its own orders. -->
+<!-- MATERIALS STATUS (2026-12-10): Current compilation external. For historical amendments see rule-xi-2008.md. This file holds only pointers and the court's list of its own orders. -->
 
-**D.C. Bar Rule XI ("Disciplinary Proceedings") is not in this skill.** Do not quote or characterize it from memory. Unauthorized-practice enforcement under D.C. App. R. 49(d) and (e) is on file in `admission-discipline.md`; that is a different procedure.
+**Consult the current D.C. Bar Rule XI ("Disciplinary Proceedings") at the official source.** Do not quote or characterize it from memory. Unauthorized-practice enforcement under D.C. App. R. 49(d) and (e) is on file in `admission-discipline.md`; that is a different procedure.
 
 ## What the court's site says
 
@@ -37,4 +37,4 @@ That page links, for the rules, to the D.C. Bar's site. The D.C. Bar's Terms & C
 | Aug 07, 2007 | No. M-228-07 Amending D.C. Bar Rule XI, Sec. 11 (a) | https://www.dccourts.gov/sites/default/files/2017-06/M-228-07%2B.Pdf |
 | Mar 21, 2002 | M-210-01 D.C. Bar Rule XI, Section 18 Is Amended | https://www.dccourts.gov/sites/default/files/2017-06/M-210-01.pdf |
 
-The court's site carries one compiled copy of Rule XI: "M-230-07 D.C. Rule XI as amended" (list date Apr 03, 2008; 35 pages). It was opened in this build and **not bundled**, because the later orders in the table amend Rule XI after that date and the copy is therefore not the current rule.
+See [M-230-07, historical amendments](rule-xi-2008.md). The 2008 PDF omits unchanged provisions. Later orders in the table amend Rule XI.

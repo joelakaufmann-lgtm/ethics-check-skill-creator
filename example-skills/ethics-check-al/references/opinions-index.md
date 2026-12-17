@@ -1,10 +1,12 @@
 # Alabama State Bar Formal Opinions: Index (identifiers and links only)
 
-<!-- MATERIALS STATUS (2026-12-09): INDEX ONLY. 141 formal opinions listed by number and title with links. NO opinion text is bundled. -->
+<!-- MATERIALS STATUS (2026-12-09): INDEX ONLY. 141 formal opinions listed by number and title with links. Formal texts are excluded. See ogc-letters.md for informal advice reproduced in court decisions. -->
 
 **Source:** Alabama State Bar, Office of General Counsel, "Opinions", https://www.alabar.org/office-of-general-counsel/formal-opinions/ (list pages 1 to 8), retrieved 2026-12-09. The page states "There are currently 141 Formal Opinions." Numbers, titles and addresses are copied from the list as shown, in the list's own order. The list gives no dates, issuing-body names or status notes (withdrawn, superseded, modified) apart from what a title itself says, so none are given here.
 
-The opinion text is **not bundled**: the State Bar's site is marked "© 2026 Alabama State Bar, All Rights Reserved." and no terms permitting reuse were found. Read an opinion at its address before relying on it. Do not state a holding or a date from memory.
+The formal opinion text is **not bundled**: the State Bar's site is marked "© 2026 Alabama State Bar, All Rights Reserved." and no terms permitting reuse were found. Read an opinion at its address before relying on it. Do not state a holding or a date from memory.
+
+For informal advice on arbitrator selection (1999) and discharge of counsel (2017), read [the two Supreme Court decisions](ogc-letters.md). These are separate from this formal index. Check the adverse treatment of the 2017 supermajority clause.
 
 | Number | Title as listed | Opinion page | PDF |
 |---|---|---|---|

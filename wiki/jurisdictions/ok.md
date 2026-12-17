@@ -3,21 +3,21 @@ type: Checklist
 title: Oklahoma
 description: Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 tags: [ethics, us, partial, ok]
-generated: { by: Codex, at: 2026-12-17T06:05:15Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-ok-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/BUILD-NOTES.md
     title: Oklahoma build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 45c13b4f6b5e0b846ff30bf515005f648b9d5e2c97005afe44df6fe5a3a29d04
+    sha256: c7a586893b5d6df94a876a0f90e6d6bd424ad09a0dc1125a7276be57e0feacce
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-ok-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/SKILL.md
     title: Oklahoma skill
     pinpoint: Local authority and research workflow
-    sha256: bc010851b51bcf5735f7682c83dd2a27c19e01838c8790cb228f1a0894d326f1
+    sha256: 7d7d49bc2622a857a808e9604f6c0e13dde7804eaa0c27e4d931533b6d4d70b2
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Oklahoma
@@ -46,6 +46,10 @@ For funds entrusted for a specific purpose, record who imposed the restriction a
 ## December 16, 2026 source check
 
 [Oklahoma Supreme Court amendment to Rule 6.2A](https://law.justia.com/cases/oklahoma/supreme-court/2023/2023-ok-37.html) — The order at 2023 OK 37 addresses interim suspension under Rule 6.2A. Check the verified complaint, required concurrence and alleged immediate harm against the latest signed order. This third-party copy is a research lead only, so verify later changes through authorized court access.
+
+## Opinion reuse review
+
+[Oklahoma Legal Ethics Advisory Panel rules](https://www.okbar.org/advisory-rules/) — Identify the panel, the question about prospective conduct and the date before relying on an opinion. Distinguish informal Ethics Counsel advice. The 332 URL locators remain unverified and the panel’s process does not establish a reprint licence.
 
 ## Where to search
 

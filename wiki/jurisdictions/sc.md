@@ -3,21 +3,21 @@ type: Checklist
 title: South Carolina
 description: Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping.
 tags: [ethics, us, partial, sc]
-generated: { by: Codex, at: 2026-12-17T06:05:15Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-sc-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/BUILD-NOTES.md
     title: South Carolina build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 4ce6bf369dc2933fbe9f73410ac8330f9e215c7d21d52cd25dd44af17ee84894
+    sha256: 0903b3ceee1f9cab459fd42125be01dc5a94e08f84b6371d7ae99ed18facaff0
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-sc-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/SKILL.md
     title: South Carolina skill
     pinpoint: Local authority and research workflow
-    sha256: 1499985e6c5d21dbaa78fe027ad4cb1dd57ce051cb2528853df5bd800c267a59
+    sha256: 32262fdb52ab4d0926640895a2490a65b82db5bcd44562ec33ccf1d8043b7014
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: South Carolina
@@ -46,6 +46,10 @@ Map the competing interests, disputed amount, notice and any filed action. Read 
 ## December 16, 2026 source check
 
 [South Carolina Ethics Advisory Opinion 22-01](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/ethics-advsory-opinion-22-01/) — For an unsolicited email from an adverse party, reconstruct any invitation to consult and the sender’s expectations under Rule 1.18, comment 2. The advisory opinion turns on the particular interaction. Check the Bar’s current text and publication terms.
+
+## Opinion reuse review
+
+[South Carolina Bar ethics advisory opinions](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/) — Consult Opinion 26-03 on lawyer supervision of recordation in real estate closings. Check the complete facts and later South Carolina authority at the Bar’s archive. Obtain the Bar’s permission before distributing full copies because no applicable reprint grant was confirmed.
 
 ## Where to search
 

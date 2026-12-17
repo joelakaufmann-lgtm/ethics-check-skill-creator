@@ -35,6 +35,14 @@ To finish this jurisdiction: save the official rules page (RPC section and Part 
 - `python3 -I tools/verify.py`: no failures for this folder. Packaged with the skill-creator packager.
 - Not done: comparison with the official page; effective-date check against the Court's rule orders; a table-of-contents match.
 
+## Judicial review supplement · December 16, 2026
+
+Two [Supreme Court decisions](references/court-review.md) address Opinion 635 and Docket 22-95. Read the two court modifications together and check the distinction between endorsement and fee deduction. These are judicial opinions, separate from the committees’ own publications. The skill remains Partial. Only court text is reproduced. Verify against the final reporter and check subsequent treatment before quoting. Descrybe copies are unconfirmed. The case IDs and PDF hashes are in the supplement. Rebuild with `tools/build_advisories.py nj SOURCE STAGE` using Poppler and the Descrybe research copies named by case ID with the .pdf extension.
+
 ## December 16, 2026 source check
 
 [New Jersey Supreme Court review of ACPE Opinion 745](https://www.njcourts.gov/system/files/court-opinions/2025/a_44_23.pdf) — On February 18, 2025 the Court vacated Opinion 745 on referral payments to out-of-state lawyers. Verify certification, the receiving lawyer’s role and applicable conditions under Rule 1:39-6(d) and RPC 1.5(e). Consult the Court’s opinion itself before relying on a committee digest.
+
+## Opinion reuse review
+
+[New Jersey Supreme Court review of Opinion 745](https://www.njcourts.gov/system/files/court-opinions/2025/a_44_23.pdf) — Check the Supreme Court’s review of Opinion 745 for fee sharing. The included judicial texts from Descrybe address Opinion 635 and Docket 22-95 and require comparison to final copies. No general permission to redistribute the Advisory Committee’s separate publications was confirmed.

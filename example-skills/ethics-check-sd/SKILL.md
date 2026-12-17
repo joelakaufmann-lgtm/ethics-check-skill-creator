@@ -21,6 +21,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Supreme Court Rule 25-06, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check South Dakota Ethics Committee 2023-05 and 2023-03 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces South Dakota-specific legal-ethics analysis. Every answer must be grounded in **South Dakota** authority: the South Dakota Rules of Professional Conduct (Appendix to SDCL Chapter 16-18) and SDCL chapters 16-16 through 16-19. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate South Dakota authority where South Dakota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, as the South Dakota Legislature publishes them: the Rules of Professional Conduct (58 rule headings, Preamble and Scope; no comments are printed), SDCL chapter 16-19 with its appendix, and SDCL chapters 16-16, 16-17 and 16-18. **Not on file:** every State Bar ethics opinion, any comments to the rules, and case law.

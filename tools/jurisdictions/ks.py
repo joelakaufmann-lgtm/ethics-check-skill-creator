@@ -5,21 +5,21 @@ DATA = dict(
     xx='ks',
     desc='Kansas legal-ethics analyst. Applies, in order: the Kansas Rules of Professional Conduct (Kansas Supreme Court Rule 240, cited as KRPC 1.7), the Rules Relating to Discipline of Attorneys (Rules 200 to 239), and the attorney admission rules (Rules 700 to 726), continuing legal education rules (Rules 800 to 812) and Rule 241, all as printed in the Kansas Supreme Court 2026 rule book (amendments through January 1, 2026). Kansas ethics opinions are not bundled. Does not treat ABA Model Rules as primary Kansas authority. TRIGGERS: Kansas ethics, KRPC, Kansas Rules of Professional Conduct, Supreme Court Rule 240, KRPC 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, 1.18, 3.3, 4.2, 5.5, 7.1, 7.3, 8.3, 8.4, Disciplinary Administrator, Kansas Board for Discipline of Attorneys, Review Committee, hearing panel, Rule 206 attorney registration, Rule 210 duty to report, diversion, probation, reinstatement, confidentiality, conflict of interest, trust account, IOLTA, advertising, reporting misconduct.',
     grounding='the Kansas Rules of Professional Conduct (Kansas Supreme Court Rule 240) and the Kansas Supreme Court Rules Relating to Discipline of Attorneys',
-    status="**Materials status.** On file in full, as printed in the Kansas Supreme Court's 2026 rule book (amendments through January 1, 2026): Rule 240 (the Kansas Rules of Professional Conduct with comments), Rules 200 to 239 with the Internal Operating Rules of the Kansas Board for Discipline of Attorneys, Rules 700 to 726, Rules 800 to 812, and Rule 241. **Not on file:** every ethics opinion, amendments after January 1, 2026, the rest of the rule book, Kansas statutes, and case law.",
+    status="**Materials status.** On file in full, as printed in the Kansas Supreme Court's 2026 rule book (amendments through January 1, 2026): Rule 240 (the Kansas Rules of Professional Conduct with comments), Rules 200 to 239 with the Internal Operating Rules of the Kansas Board for Discipline of Attorneys, Rules 700 to 726, Rules 800 to 812, and Rule 241. **Index only:** KBA opinions 92-5 and 15-01. **Not on file:** opinion texts, amendments after January 1, 2026, the rest of the rule book, Kansas statutes, and case law.",
     hierarchy="""1. **Kansas Supreme Court** decisions in disciplinary cases and other decisions interpreting the rules. None are bundled; verify before citing.
 2. **Kansas Rules of Professional Conduct (KRPC)**, Supreme Court Rule 240. Full text with comments: `references/rpc.md`.
 3. **Rules Relating to Discipline of Attorneys**, Supreme Court Rules 200 to 239, with the Board's Internal Operating Rules: `references/disciplinary-procedure.md`.
 4. **Rules Relating to Admission of Attorneys (700 to 726), Rules Relating to Continuing Legal Education (800 to 812) and Rule 241 (Lawyers' Fund for Client Protection):** `references/admission-discipline.md`.
-5. **Ethics opinions.** **None are bundled**, and the issuing body was not confirmed in this build; see `references/opinions-index.md`.
+5. **Bar ethics opinions.** See `references/opinions-index.md` for KBA opinions 92-5 and 15-01. Treat this guidance as advisory.
 6. **ABA Model Rules and comments** — interpretive only, and only where Kansas is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
     files="""| `rpc.md` | Rule 240, the Kansas Rules of Professional Conduct, full text with comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | Rules 700 to 726 (admission), 800 to 812 (CLE) and Rule 241 (client protection fund). | Admission, permits, restricted licenses, CLE, client protection fund. |
 | `disciplinary-procedure.md` | Rules 200 to 239 and the Board's Internal Operating Rules. | Registration, complaints, investigation, diversion, hearings, discipline, probation, reinstatement. |
-| `opinions-index.md` | What was checked for ethics opinions. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | KBA opinions 92-5 and 15-01. | Copying, retention and destruction of client files. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |""",
-    opinions_step="""No ethics opinions are bundled. Open `opinions-index.md` for what was checked. Say plainly that an opinion may address the question and must be obtained and read at the source. Never state the number, date or holding of a Kansas ethics opinion from memory.""",
-    committee_short='the Kansas Bar Association (issuing body not confirmed in this build)',
+    opinions_step="""Open the handbook pages linked from `opinions-index.md`. Read KBA 92-5 for copying costs or 15-01 for retention and destruction. Verify current KRPC text and later KBA guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.""",
+    committee_short='the Kansas Bar Association',
     report_rule='KRPC 8.3 and Rule 210',
     citations="""- **Rules of Professional Conduct:** `KRPC 1.7(a)` (the Prefatory Rule to Rule 240 gives this form).
 - **Discipline and admission rules:** `Kan. Sup. Ct. R. 210`, `Kan. Sup. Ct. R. 719`.

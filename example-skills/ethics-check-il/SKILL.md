@@ -20,6 +20,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Illinois State Bar Association Opinion 26-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check ISBA Opinion 89-04, July 1989 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Illinois-specific legal-ethics analysis. Every answer must be grounded in **Illinois** authority: the Illinois Rules of Professional Conduct of 2010 (Article VIII of the Illinois Supreme Court Rules), the Supreme Court Rules on Admission and Discipline of Attorneys (Article VII, Rules 701-799), and Illinois State Bar Association (ISBA) Professional Conduct Advisory Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Illinois authority where Illinois is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: Articles VII and VIII of the Illinois Supreme Court Rules (official compilation current November 19, 2026). **Not on file:** the text, titles and subject tags of ISBA opinions (ISBA's site terms prohibit redistribution; `opinions-index.md` lists identifiers and official links only) and the ARDC Commission Rules. For any opinion, retrieve and read the official page before citing it.

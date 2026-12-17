@@ -51,6 +51,20 @@ Older collections may contain only search pages for a later build. Full replay r
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
 
+### December 16 opinion and reuse review
+
+The [opinion review](../wiki/reuse/index.md) draws each finding from the matching jurisdiction note. Keep its “Opinion reuse review” paragraph identical to the packaged build notes. Regenerate the jurisdiction instructions after editing a note and check the imported NY and AZ skills separately. Consult the [permissions audit](../example-skills/TERMS-AUDIT.md) before reusing any text.
+
+Run these offline builders from the repository root with `python3 -I tools/` followed by the indicated command. Use the source captures and PDF editions in the corresponding build notes. Use a new directory for each staged result. Compare every emitted file with the corresponding reference before packaging. The legacy replay comparison excludes the separately generated files.
+
+| Command | Staged references and checks |
+|---|---|
+| `build_advisories.py CODE SOURCE STAGE` | FL court admission and three approved UPL opinions, NC adopted opinions and two rule sets, KY and NJ court reviews, or DC scanned UPL materials and selected orders. Use lowercase codes. Verify the original scans before quoting the OCR. |
+| `build_central_advisories.py SOURCE STAGE` | Alabama opinions from the two named judicial research PDFs. Keep informal letters within the decisions. |
+| `build_west_advisories.py SOURCE STAGE` | Oregon directory and formal texts from the dated copyright page and 194 PDFs. Recheck the publisher notice against `oregon-notice.md`, used by `build_or.py` for rule files. Preserve the entire notice and check restrictions for every release. |
+| `build_ny_history.py SOURCE STAGE` | The scan and matching OCR as `nybook.pdf` and `nybook.txt`, 15 Senate pages as `nysenateSECTION.html` and Board compilation as `nybole.pdf`. The July rules extract and joint-order notes have separate sources. |
+| `build_ethics_rulings.py SOURCE STAGE [mp pr vi vt]` | Stages subdirectories by skill for four judicial decisions. The decisions remain separate from advisory coverage. Compare dates, dissenting views and subsequent law. |
+
 ### December 16 review of 47 U.S. skills
 
 The [coverage review](../wiki/coverage/index.md) links all 47 notes to the primary sources or research leads. Each corresponding build record has a dated source check. The instruction builder reads its publication label from the repository’s build notes, even when generating to a temporary folder. Update the record and the wiki together. Review the three imported instruction files (AZ, CA and NY) separately.

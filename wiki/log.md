@@ -10,7 +10,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 
 - [Maintaining the ethics wiki](AGENTS.md) — Ingest new source records, answer questions and review gaps without changing the underlying skills.
 - [Alaska](jurisdictions/ak.md) — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
-- [Alabama](jurisdictions/al.md) — Check duplicate identifiers across the 141 formal opinion listings.
+- [Alabama](jurisdictions/al.md) — Distinguish two informal letters from the 141 formal listings.
 - [Arkansas](jurisdictions/ar.md) — Check three historical advisory opinion leads against later rule changes.
 - [Abu Dhabi Global Market (United Arab Emirates)](jurisdictions/are-adgm.md) — Separate litigation duties in the courts from licensing of the service provider.
 - [Dubai International Financial Centre (United Arab Emirates)](jurisdictions/are-difc.md) — Check practitioner registration and the court’s Order 2 of 2025.
@@ -24,7 +24,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Tasmania (Australia)](jurisdictions/aus-tas.md) — Identify the profession and reconcile the separate 2020 and 2026 rule references.
 - [Victoria (Australia)](jurisdictions/aus-vic.md) — Look up the Victorian application Act before using a uniform rule or policy.
 - [Western Australia (Australia)](jurisdictions/aus-wa.md) — Follow the Legal Practice Board’s local application and amendment sources.
-- [Arizona](jurisdictions/az.md) — Separate the Ethical Rule index from the small selection of texts and the UPL series.
+- [Arizona](jurisdictions/az.md) — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
 - [Belgium](jurisdictions/bel.md) — Establish OBFG or OVB membership even within Brussels and use the matching code.
 - [Brazil](jurisdictions/bra.md) — Check the OAB seccional and distinguish ementários from the full decisions.
 - [California](jurisdictions/ca.md) — Compare the 2026 conduct rules, the State Bar Act and the November procedure rules.
@@ -46,10 +46,10 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Colorado](jurisdictions/co.md) — Read the 2023 volume together with the later rule change orders.
 - [Connecticut](jurisdictions/ct.md) — Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
 - [Cayman Islands](jurisdictions/cym.md) — Check commencement separately for each provision and for entity obligations.
-- [District of Columbia](jurisdictions/dc.md) — Find admissions and unauthorized practice materials here, with conduct rules still missing.
+- [District of Columbia](jurisdictions/dc.md) — Locate the scanned Rule 49 opinions and confirm the current rules independently.
 - [Delaware](jurisdictions/de.md) — Distinguish the date of an order from the effective date of the amended rule.
 - [Germany](jurisdictions/deu.md) — Identify the chamber and professional status before applying local or cross-border materials.
-- [Florida](jurisdictions/fl.md) — Follow the Chapter 4 reference into Chapter 5 for trust accounting.
+- [Florida](jurisdictions/fl.md) — Compare three court-approved unlicensed practice opinions with the separate Bar series.
 - [France](jurisdictions/fra.md) — Reconcile the national decree, RIN and local barreau and CARPA sources.
 - [Georgia](jurisdictions/ga.md) — Check five Supreme Court advisory appendices and their approval history.
 - [England and Wales (United Kingdom)](jurisdictions/gbr-ew.md) — Identify the individual, firm or counsel and trace later orders in the tribunal record.
@@ -76,7 +76,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Northern Mariana Islands](jurisdictions/mp.md) — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
 - [Montana](jurisdictions/mt.md) — Resolve the conflicting date signals in the discipline reprint.
-- [North Carolina](jurisdictions/nc.md) — Trace conduct pages to history notes and find separate discipline sources.
+- [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) — Match 359 topic references to 226 distinct opinion links.
 - [Nebraska](jurisdictions/ne.md) — Check both versions of Opinion 81-1 against their different index descriptions.
 - [New Hampshire](jurisdictions/nh.md) — Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
@@ -84,10 +84,10 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Netherlands](jurisdictions/nld.md) — Compare the local deken, Dutch conduct materials and the appeal record.
 - [New Mexico](jurisdictions/nm.md) — Verify the withdrawal history behind empty rule headings.
 - [Nevada](jurisdictions/nv.md) — Compare historical NRPC and SCR editions and resolve conflicting IOLTA references.
-- [New York](jurisdictions/ny.md) — Trace the missing withdrawal and discipline amendments through the joint orders.
+- [New York](jurisdictions/ny.md) — Read historical NYCLA answers separately from modern rules and association guidance.
 - [Ohio](jurisdictions/oh.md) — Separate the status list cutoff from the date of an advisory opinion.
 - [Oklahoma](jurisdictions/ok.md) — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
-- [Oregon](jurisdictions/or.md) — Recover the comparison tables for older disciplinary rule numbers.
+- [Oregon](jurisdictions/or.md) — Check the status and reuse terms of 194 formal opinion texts.
 - [Pennsylvania](jurisdictions/pa.md) — Resolve the duplicate Rule 403 headings in Chapter 83.
 - [Puerto Rico](jurisdictions/pr.md) — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) — Compare 29 numbered Panel opinions with the separate general series.
@@ -133,7 +133,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [British Virgin Islands](jurisdictions/vgb.md) — Find the applicable part of Schedule 4 and verify the consolidated edition.
 - [Washington](jurisdictions/wa.md) — Inspect the 1,492 advisory opinion sections for missing text and status flags.
 - [Western Australia (Australia)](jurisdictions/aus-wa.md) — Follow the Legal Practice Board’s local application and amendment sources.
-- [District of Columbia](jurisdictions/dc.md) — Find admissions and unauthorized practice materials here, with conduct rules still missing.
+- [District of Columbia](jurisdictions/dc.md) — Locate the scanned Rule 49 opinions and confirm the current rules independently.
 - [Maryland](jurisdictions/md.md) — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 - [Oklahoma](jurisdictions/ok.md) — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 - [South Carolina](jurisdictions/sc.md) — Follow disputed proceeds through RPC 1.15, Comment 4 and Rule 417 recordkeeping.
@@ -144,13 +144,13 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Finding an ethics opinion you can verify](topics/opinions.md) — Check the issuer, identifier, source text and status before using an opinion.
 - [Where to look for client funds and trust accounting](topics/client-funds.md) — Follow client money and trust account references across conduct and accounting files.
 - [Alaska](jurisdictions/ak.md) — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
-- [Alabama](jurisdictions/al.md) — Check duplicate identifiers across the 141 formal opinion listings.
+- [Alabama](jurisdictions/al.md) — Distinguish two informal letters from the 141 formal listings.
 - [Arkansas](jurisdictions/ar.md) — Check three historical advisory opinion leads against later rule changes.
 - [American Samoa](jurisdictions/as.md) — Follow High Court Rule 104 to the separate model text and establish its edition.
-- [Arizona](jurisdictions/az.md) — Separate the Ethical Rule index from the small selection of texts and the UPL series.
+- [Arizona](jurisdictions/az.md) — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
 - [Colorado](jurisdictions/co.md) — Read the 2023 volume together with the later rule change orders.
 - [Connecticut](jurisdictions/ct.md) — Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
-- [Florida](jurisdictions/fl.md) — Follow the Chapter 4 reference into Chapter 5 for trust accounting.
+- [Florida](jurisdictions/fl.md) — Compare three court-approved unlicensed practice opinions with the separate Bar series.
 - [Georgia](jurisdictions/ga.md) — Check five Supreme Court advisory appendices and their approval history.
 - [Guam](jurisdictions/gu.md) — Check the 2011 CLE order against its scan and later amendments.
 - [Iowa](jurisdictions/ia.md) — Check the commission rules and verify the Chapter 44 forms in the official PDF.
@@ -164,11 +164,11 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Northern Mariana Islands](jurisdictions/mp.md) — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
 - [Montana](jurisdictions/mt.md) — Resolve the conflicting date signals in the discipline reprint.
-- [North Carolina](jurisdictions/nc.md) — Trace conduct pages to history notes and find separate discipline sources.
+- [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) — Match 359 topic references to 226 distinct opinion links.
 - [New Jersey](jurisdictions/nj.md) — Confirm the connector text and locate separate recordkeeping rules.
 - [New Mexico](jurisdictions/nm.md) — Verify the withdrawal history behind empty rule headings.
-- [Oregon](jurisdictions/or.md) — Recover the comparison tables for older disciplinary rule numbers.
+- [Oregon](jurisdictions/or.md) — Check the status and reuse terms of 194 formal opinion texts.
 - [Pennsylvania](jurisdictions/pa.md) — Resolve the duplicate Rule 403 headings in Chapter 83.
 - [Puerto Rico](jurisdictions/pr.md) — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) — Compare 29 numbered Panel opinions with the separate general series.
@@ -179,4 +179,4 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Wisconsin](jurisdictions/wi.md) — Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 - [Wyoming](jurisdictions/wy.md) — Compare Rule 10 in the older compilation with the January 2026 amendment.
 - [New Hampshire](jurisdictions/nh.md) — Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
-- [New York](jurisdictions/ny.md) — Trace the missing withdrawal and discipline amendments through the joint orders.
+- [New York](jurisdictions/ny.md) — Read historical NYCLA answers separately from modern rules and association guidance.

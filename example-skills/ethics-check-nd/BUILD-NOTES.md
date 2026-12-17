@@ -38,3 +38,7 @@ Method: each set's index page was fetched, then every rule page it links, one at
 ## December 16, 2026 source check
 
 [State Bar opinion directory](https://www.sband.org/for-lawyers/legal-resources/ethics-and-opinions) — Cross-check 359 topic listings against 226 distinct PDF links. For Rule 1.18 try both prospective and potential client. Read the dated opinion at the publisher and confirm permission before republication.
+
+## Opinion reuse review
+
+[North Dakota 2002-01 under Rule 1.15](https://www.sband.org/for-lawyers/legal-resources/client-lawyer-relationship) — For an appeal bond returned after a client’s death, start with 2002-01. Check the owner, search for heirs, current unclaimed-property provisions and the reliance conditions in disciplinary Rule 1.2. No public distribution grant for the SBAND opinion was located.

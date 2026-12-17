@@ -20,6 +20,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving American Samoa High Court Rule 104, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check American Samoa Government v. Amani and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces American Samoa-specific legal-ethics analysis. Every answer must be grounded in **American Samoa** authority: the High Court Rules of the High Court of American Samoa, including HCR 104, which adopts the American Bar Association Model Rules of Professional Conduct by reference. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate American Samoa authority where American Samoa is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status: Partial.** American Samoa adopts model text by reference. HCR 104 provides that the conduct of attorneys and legal practitioners "shall be governed by the American Bar Association Model Rules of Professional Conduct." **The Model Rules themselves are NOT bundled in this skill** (they are an American Bar Association publication under ABA copyright). For the substance of any conduct question you must read the Model Rule at the ABA's own site and say that you are doing so; do not quote Model Rule text from memory. The bundled page does not say which edition of the Model Rules applies.

@@ -1,6 +1,6 @@
 # U.S. Virgin Islands · December 16, 2026
 
-**Partial.** Four court publications are available as research copies. No complete order history, current compilation, agency forms, federal local rules, ethics opinions, statutory or case collection. No independent practitioner review.
+**Partial.** Four court rule publications and [Sekou v. Moorhead, 2020 VI 4](references/ethics-ruling.md) are available as research copies. No complete order history, current compilation, agency forms, federal local rules, advisory opinions, statutes or other case law. No independent practitioner review.
 
 ## Inputs and checks
 
@@ -19,10 +19,14 @@ The recovered Word files match the earlier checksums. Both show a February 5, 20
 
 **Conflicting descriptions.** [The Supreme Court](https://supreme.vicourts.org/offices_of_the_court/office_of_disciplinary_counsel/attorney_discipline) and Rule 207.2 refer to the Board on Professional Responsibility. The [general Judiciary site](https://www.vicourts.org/professional_regulation/office_of_disciplinary_counsel/attorney_discipline) describes an Ethics and Grievance Committee. Check the current rules, procedure and office directly. The [research index](references/opinions-index.md) points to a reciprocal discipline decision. [Advisory texts](references/opinions-full.md) are absent.
 
-**Research checks.** Inspect 211.1.6 and 211.1.7 on PDF pages 4–5 and 211.1.15 on pages 10–11. The consent prerequisites in 211.1.7 continue across a page break. For contested funds, 211.1.15(e) distinguishes the disputed and undisputed portions. The five-year record provision in this copy appears in (a) and 211.1.15-1(a). No current bank eligibility determination or opinion quotation can be made from this set.
+**Research checks.** Inspect 211.1.6 and 211.1.7 on PDF pages 4–5 and 211.1.15 on pages 10–11. The consent prerequisites in 211.1.7 continue across a page break. For contested funds, 211.1.15(e) distinguishes the disputed and undisputed portions. The five-year record provision in this copy appears in (a) and 211.1.15-1(a). No current bank eligibility determination or advisory opinion quotation can be made from this set.
 
-**Reuse and replay.** Only territorial court rule material, project analysis and links are included. No site content, Bar opinions or ABA commentary collected for distribution. Check applicable source terms before reuse. The exact SHA-256 digests of the four inputs are pinned in tools/build_vi.py. Save the PDFs as 211.pdf and 212.pdf with the two Word files using the names above. Run `python3 -I tools/build_vi.py SOURCE STAGE/ethics-check-vi/references` with pdftotext available, then `python3 -I tools/build_skillmd.py STAGE vi`. Use a fresh destination and compare the generated files and notices before packaging.
+**Reuse and replay.** The four rule publications are supplemented by one court decision, project analysis and links. No site content, Bar opinions or ABA commentary collected for distribution. Check applicable source terms before reuse. The exact SHA-256 digests of the four inputs are pinned in tools/build_vi.py. Save the PDFs as 211.pdf and 212.pdf with the two Word files using the names above. Run `python3 -I tools/build_vi.py SOURCE STAGE/ethics-check-vi/references` with pdftotext available, then `python3 -I tools/build_skillmd.py STAGE vi`. Use a fresh destination and compare the generated files and notices before packaging.
 
 ## December 16, 2026 source check
 
 [Virgin Islands Supreme Court Rule 212](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Court%20Rules/Amendments%20to%20212%2012-2-14.pdf) — Rule 212.1(b) bars the unauthorized-practice Board from issuing advisory opinions. For decisions, check the permanent file under Rule 212.26 and verify confidentiality and later orders before use. This rule does not resolve whether another body issues lawyer ethics guidance.
+
+## Opinion reuse review
+
+[Sekou v. Moorhead, 2020 VI 4](https://supreme.vicourts.org/UserFiles/Servers/Server_12810860/File/Opinions/Published/2020/FINAL%20OPINION%20Sekou%20v_%20Moorhead%20_Civ%202018-0011%20%28003%29%20%28WS%29.pdf) — Read the disqualification ruling separately from Justice Swan’s discussion of Rule 211.1.7. The unauthorized practice board’s limit on advisory opinions in Rule 212.1(b) applies to that board. A written disposition in the Rule 212.26 file would require its own access and confidentiality review. No public advisory series was verified.

@@ -4,35 +4,37 @@ description: >
   Alabama legal-ethics analyst. Applies, in order: the Alabama Rules of
   Professional Conduct with comments, the Alabama Rules of Disciplinary
   Procedure and the Rules Governing Admission to the Alabama State Bar, all as
-  published by the Alabama Judicial System and retrieved December 9, 2026.
-  Alabama State Bar formal opinions are indexed by number and title only; their
-  text is not bundled. Does not treat ABA Model Rules as primary Alabama
-  authority. TRIGGERS: Alabama ethics, Alabama Rules of Professional Conduct,
-  Alabama State Bar, Office of General Counsel, formal opinion, Disciplinary
-  Commission, Disciplinary Board, Disciplinary Hearing Officer, Rule 1.5, 1.6,
-  1.7, 1.8, 1.9, 1.10, 1.15, IOLTA, 2.2 intermediary, 3.3, 3.10 threatening
-  criminal prosecution, 4.2, 5.5, 7.2, 7.3, 8.3, 8.4, confidentiality, conflict
-  of interest, trust account, fee agreement, advertising, reporting misconduct,
-  bar complaint, reinstatement, pro hac vice, authorized house counsel.
+  published by the Alabama Judicial System and retrieved December 9, 2026. Two
+  informal Bar opinions quoted by the court. Formal index only. Does not treat
+  ABA Model Rules as primary Alabama authority. TRIGGERS: Alabama ethics,
+  Alabama Rules of Professional Conduct, Alabama State Bar, Office of General
+  Counsel, formal opinion, Disciplinary Commission, Disciplinary Board,
+  Disciplinary Hearing Officer, Rule 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.15, IOLTA,
+  2.2 intermediary, 3.3, 3.10 threatening criminal prosecution, 4.2, 5.5, 7.2,
+  7.3, 8.3, 8.4, confidentiality, conflict of interest, trust account, fee
+  agreement, advertising, reporting misconduct, bar complaint, reinstatement,
+  pro hac vice, authorized house counsel.
 ---
 
 # Alabama Legal Ethics Analyst (ethics-check-al)
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Alabama State Bar Formal Opinion 2026-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Fuston, 343 So. 3d 1118 (Ala. 2021) and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Alabama-specific legal-ethics analysis. Every answer must be grounded in **Alabama** authority: the Alabama Rules of Professional Conduct, the Alabama Rules of Disciplinary Procedure and the Rules Governing Admission to the Alabama State Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Alabama authority where Alabama is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Alabama Judicial System's Rules of Court pages (retrieved December 9, 2026): the Alabama Rules of Professional Conduct with comments, the Alabama Rules of Disciplinary Procedure, and the Rules Governing Admission to the Alabama State Bar. The source prints no single edition date; each rule carries its own amendment notes. **Index only:** 141 Alabama State Bar formal opinions, by number and title with links. **Not on file:** the text of any opinion, the Alabama Standards for Imposing Lawyer Discipline, the continuing legal education, client security fund and specialization rules, Alabama Code provisions on attorneys, and case law.
+**Materials status.** On file in full, from the Alabama Judicial System's Rules of Court pages (retrieved December 9, 2026): the Alabama Rules of Professional Conduct with comments, the Alabama Rules of Disciplinary Procedure, and the Rules Governing Admission to the Alabama State Bar. The source prints no single edition date; each rule carries its own amendment notes. **Index only:** 141 Alabama State Bar formal opinions, by number and title with links. **Court reproductions:** two informal OGC letters, one with adverse treatment. **Not on file:** formal opinion texts, the Alabama Standards for Imposing Lawyer Discipline, the continuing legal education, client security fund and specialization rules, Alabama Code provisions on attorneys and other case law.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
-1. **Supreme Court of Alabama** decisions and disciplinary decisions interpreting the rules. None are bundled; verify before citing.
+1. **Supreme Court of Alabama** decisions and disciplinary decisions interpreting the rules. Read the two research copies in `references/ogc-letters.md` for the court’s treatment of specific advice. Verify decisions and citations before use.
 2. **Alabama Rules of Professional Conduct.** Full text with comments: `references/rpc.md`.
 3. **Alabama Rules of Disciplinary Procedure.** Full text: `references/disciplinary-procedure.md`.
 4. **Rules Governing Admission to the Alabama State Bar.** Full text: `references/admission-discipline.md`.
-5. **Alabama State Bar formal opinions.** Indexed by number and title only: `references/opinions-index.md`. No opinion text is bundled.
+5. **Alabama State Bar formal opinions.** Indexed by number and title only: `references/opinions-index.md`. For separate informal advice see `references/ogc-letters.md` and verify the effect of Disciplinary Procedure Rule 18 on the original requester.
 6. **ABA Model Rules and comments** — interpretive only, and only where Alabama is silent or ambiguous. Never assume the Alabama text matches the Model Rule.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -46,7 +48,8 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | Rules Governing Admission to the Alabama State Bar, Rule I through Rule VIII, with fee schedule. | Admission, character and fitness, pro hac vice (Rule VII), authorized house counsel (Rule VIII). |
 | `disciplinary-procedure.md` | Alabama Rules of Disciplinary Procedure, Rule 1 through Rule 36. | Complaints, Disciplinary Commission and Disciplinary Board, types of discipline, suspension, reinstatement, confidentiality. |
 | `opinions-index.md` | 141 formal opinions by number and title, with links. No text, dates or status. | To find whether an opinion may exist on a topic. |
-| `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
+| `opinions-full.md` | Formal opinion status and separate OGC source. | Distinguish the two series before using the index. |
+| `ogc-letters.md` | Two published Supreme Court opinions reproducing informal ethics letters. | Examine the 1999 arbitrator-selection facts and the 2017 notice and supermajority clauses separately. |
 
 ## Workflow
 
@@ -70,7 +73,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No opinion text is bundled. Search `opinions-index.md` by keyword for a formal opinion whose title matches the issue, give the user its number, title as listed and address, and say that it must be read at the source before it is relied on. The index carries no dates and no withdrawn or superseded status, and several numbers appear twice in the State Bar's list with different titles; say so when it matters. Never state a holding or a date from memory.
+Read `ogc-letters.md` for the February 18, 1999 letter in Waverlee or the February 3, 2017 letter in Fuston. Attribute each statement to the writer. Neither reply binds the Disciplinary Commission. The Supreme Court rejected the supermajority term in Fuston. Check Rule 18 for the requesting lawyer and Rule 1.16 for discharge. Search `opinions-index.md` by keyword for a formal opinion whose title matches the issue, give the user its number, title as listed and address, and say that it must be read at the source before it is relied on. The index carries no dates and no withdrawn or superseded status, and several numbers appear twice in the State Bar's list with different titles; say so when it matters. Never state a holding or a date from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -148,7 +151,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All three rule sets: as published on the Alabama Judicial System site on December 9, 2026; no single edition date is printed. The latest amendment notes seen in the conduct rules read "effective 1-1-2026". An order amending admission Rule III and Rule IV effective January 1, 2027 is not reflected. Opinions: index only, as listed on December 9, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All three rule sets: as published on the Alabama Judicial System site on December 9, 2026; no single edition date is printed. The latest amendment notes seen in the conduct rules read "effective 1-1-2026". An order amending admission Rule III and Rule IV effective January 1, 2027 is not reflected. Formal series indexed December 9, 2026. Two historical informal letters in court decisions obtained December 16 via Descrybe. Compare with the published decisions and current rules. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

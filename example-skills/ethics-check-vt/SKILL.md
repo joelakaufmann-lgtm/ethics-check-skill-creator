@@ -15,6 +15,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Vermont Advisory Ethics Opinion 00-03, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Vermont Supreme Court, 2009 VT 115 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 **Partial research collection, December 16, 2026.** The conduct PDF includes 2016 changes. The discipline PDF ends April 1, 2021. The admission rules are an unofficial July 1, 2026 edition. Each reference opens with later orders to check. Do not present these historical files as current compilations.
 
 ## Establish the governing version
@@ -31,6 +33,7 @@ description: >
 - **Money and property.** Under 1.5 and 1.15 identify the agreement, beneficial owner, disputed share, collection status and basis for each transfer. Under 1.15A and 1.15B check account selection, signatory, records and reconciliation. For a staff-initiated transfer read the 2022 pooled-account amendment before relying on the old 1.15A(b). Confirm current requirements with the court.
 - **Admission.** Open `references/admission-discipline.md`. Distinguish examination, score transfer, admission without examination, character and fitness, and intern supervision. For attempt limits compare Rules 9 and 13 with the order effective January 1, 2027. Verify the applicable date and paragraph lettering. Do not extrapolate to federal admission or pro hac vice.
 - **Discipline.** Open `references/disciplinary-procedure.md`. Distinguish screening, assistance, referral, dismissal, formal charges and review. Locate the written decision and check the applicable version of Rule 12.D before computing a deadline. For proceedings from July 2026, verify amended Rules 13.D, 15, 16.B, 17.C, 18 and 27.A on filing, confidentiality, service and notice. Consult counsel immediately if a deadline or disclosure risk is imminent.
+- **Discipline decision.** Read `references/ethics-ruling.md` for 2009 VT 115. Distinguish recording a witness from falsely denying the recording. Compare Rules 4.1 and 8.4(c) in the majority with the separate opinions at ¶¶ 26 and 30. Verify later amendments.
 - **Advisory opinions.** `references/opinions-index.md` covers only the Vermont Bar Association conflicts topic. `references/opinions-full.md` explains the missing texts and points to disciplinary decisions. Follow each relevant link, compare duplicate versions, verify the original date, rules applied, subsequent changes and status before citing. If a text is missing, report a research lead only. Never infer a holding from a title, topic or identifier.
 
 ## Respond

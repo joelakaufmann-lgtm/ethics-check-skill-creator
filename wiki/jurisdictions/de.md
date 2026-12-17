@@ -3,14 +3,14 @@ type: Checklist
 title: Delaware
 description: Distinguish the date of an order from the effective date of the amended rule.
 tags: [ethics, us, partial, de]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-de-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-de/BUILD-NOTES.md
     title: Delaware build notes
     pinpoint: Sources, edition and coverage
-    sha256: aae8048deac027e86100293371c098dd4c8a9095ad58e471350d4a0c9ed06865
+    sha256: ef6ae905dffe13fd46b187ddb23b20957ebe8594c21dd13288d3d9252419695e
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Delaware
@@ -37,6 +37,10 @@ Compare Rule 1.15 with the November 18, 2025 order. The file title carries the o
 ## December 16, 2026 source check
 
 [Supreme Court amendment, paragraph 2](https://courts.delaware.gov/forms/download.aspx?id=297268) — Compare the redline in Rule 5.5(d)(1) with the clean reference to Rule 55.1 as a whole. Obtain the applicable Bar opinion from its publisher and confirm reuse rights.
+
+## Opinion reuse review
+
+[Delaware State Bar Association Committee on Professional Ethics](https://www.dsba.org/sections-committees/standing-committees/professional-ethics/) — The association distinguishes its committee from the Supreme Court. Keep the 80 opinion numbers as locators pending reuse permission. The restriction on advisory opinions by the court’s unauthorized practice board concerns a different body.
 
 ## Where to search
 

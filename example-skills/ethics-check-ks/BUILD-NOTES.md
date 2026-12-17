@@ -13,7 +13,7 @@ One source: Kansas Supreme Court, "Reports of Rules Adopted by the Supreme Court
 | `references/admission-discipline.md` | Rules Relating to Admission of Attorneys, Rules 700 to 726 | 27 |
 | | Rules Relating to Continuing Legal Education, Rules 800 to 812 | 13 |
 | | Rule 241, Lawyers' Fund for Client Protection | 1 |
-| `references/opinions-index.md`, `opinions-full.md` | Pointer and status note only | |
+| `references/opinions-index.md`, `opinions-full.md` | Two advisory opinion links and a text availability note | |
 
 Method: direct download of the PDF with `curl` (generic client name); embedded text via `pdftotext -layout`; each page's running header and page numbers removed; `##` markers added. End-of-line hyphenation is left as printed.
 
@@ -23,12 +23,12 @@ Method: direct download of the PDF with `curl` (generic client name); embedded t
 
 - The rule book is the Supreme Court's own publication ("Published annually under authority of law by direction of the Supreme Court of Kansas"); it carries no copyright notice.
 - The court site's terms of use could not be read (pages refused scripted access). Its robots file allows all paths for general clients, disallows a list of named AI-training crawlers, and carries a content signal "search=yes,ai-train=no,use=reference". This build fetched one document with a generic client name and uses it as reference text, not for model training.
-- **Ethics opinions.** The Kansas Bar Association's site (https://www.ksbar.org/) was checked: home page, "Legal Resources" and "Member Benefits" pages. None links a public collection of ethics opinions. The site shows "© 2013-2026 Kansas Bar Association" and a privacy policy; no terms of use were found. Nothing was bundled. Whether the Association issues ethics opinions, and who may read them, was not confirmed.
+- **Ethics opinions.** The Kansas Bar Association's site (https://www.ksbar.org/) was checked: home page, "Legal Resources" and "Member Benefits" pages. None links a public collection of ethics opinions. The site shows "© 2013-2026 Kansas Bar Association" and a privacy policy; no terms of use were found. Nothing was bundled. On December 16 the court’s succession planning handbook supplied the text of KBA opinions 92-5 and 15-01. Only their locations and research prompts are included pending reuse clearance.
 
 ## Known gaps and cautions
 
 1. **Currency.** Text is current through January 1, 2026 by the book's own statement. Rule changes ordered during 2026 are not reflected and could not be checked because the court's rules and orders pages refused scripted access.
-2. **No ethics opinions**, and the issuing body is not confirmed.
+2. **No ethics opinion texts.** Two Kansas Bar Association opinions are indexed.
 3. Not on file: the rest of the rule book (appellate, eCourt, district court rules, including the rules on out-of-state attorneys that Rule 202 refers to), judicial conduct rules, Kansas statutes, case law, and the case annotations the book's preface says are published online.
 4. Words hyphenated at the end of a printed line stay split in the text, which can defeat an exact-phrase search.
 5. The STATUS stub said rule numbers were reorganized: confirmed in the text. Rule 200 says the discipline rules are numbered 200 through 240 effective January 1, 2021, and the Rule 240 history note says former Rule 226 was renumbered to Rule 240.
@@ -42,3 +42,7 @@ Method: direct download of the PDF with `curl` (generic client name); embedded t
 ## December 16, 2026 source check
 
 [Kansas Bar Legal Ethics Opinion 92-5](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=95) — The court’s succession handbook reproduces this 1992 opinion on copying a client file. Check whether counsel was paid in full, discharged and facing any pending action before comparing the file request with current KRPC 1.16(d). Court hosting alone does not establish reuse rights for the bar opinion.
+
+## Opinion reuse review
+
+[KBA Legal Ethics Opinion 15-01, September 28, 2015](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=99) — The Kansas court’s succession handbook reproduces the KBA’s file-retention opinion. Compare confidentiality, original property and any continuing need for records under Rules 1.6 and 1.15 before choosing a destruction date. Obtain the KBA’s redistribution terms separately because inclusion in a handbook does not establish reuse rights.

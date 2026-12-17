@@ -47,3 +47,7 @@ After many rules the PDFs print, in small two-column type, a "History:" note and
 ## December 16, 2026 source check
 
 [Wyoming Rule 10 amendment effective January 26, 2026](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) — The older compilation omits nonprofit corporations from Rule 10(a). Check the order’s new subsection (c) for board composition, ownership, compensation and professional independence before applying Rule 5.4. The order supplies court text only and leaves advisory opinion coverage unresolved.
+
+## Opinion reuse review
+
+[Wyoming State Bar client-file retention guidance](https://www.wyomingbar.org/for-lawyers/lawyer-resources/client-file-retention/) — Check Rule 1.15A against the file type, client instructions and preservation duties. The Bar describes its Ethics Hotline as informational and nonbinding. No public series of formal lawyer opinions cleared for redistribution was verified.

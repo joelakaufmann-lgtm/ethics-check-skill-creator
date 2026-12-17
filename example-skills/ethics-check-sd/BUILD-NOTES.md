@@ -34,3 +34,7 @@ Method: the Legislature's site is a script-driven page; the text was taken from 
 ## December 16, 2026 source check
 
 [Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.
+
+## Opinion reuse review
+
+[South Dakota Ethics Committee 2023-05 and 2023-03](https://www.statebarofsouthdakota.com/ethics-opinions/) — For an out-of-state deposition, compare 2023-05 with the admission requirements of the forum. For sales-tax reserves from structured fees, check ownership under 2023-03 and Rule 1.15. The Bar restricts distribution of its materials.

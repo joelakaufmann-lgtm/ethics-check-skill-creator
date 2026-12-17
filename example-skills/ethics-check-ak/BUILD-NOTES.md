@@ -40,3 +40,7 @@ The PDFs print no edition date. The Court Rules page calls them the "Complete un
 ## December 16, 2026 source check
 
 [Alaska Bar Ethics Opinion 2026-1](https://alaskabar.org/wp-content/uploads/2026-1.pdf) — A motion to withdraw can put a client’s confidences at risk. Check Rule 1.16 and the tribunal’s requirements, then test each proposed disclosure under Rule 1.6 before explaining good cause. The Bar’s PDF remains external pending reuse clearance.
+
+## Opinion reuse review
+
+[Alaska Bar Opinion 2003-2 and earlier 91-2](https://alaskabar.org/wp-content/uploads/2003-2.pdf) — The Bar marks 91-2 modified by 2003-2. For estate representation, read both versions and distinguish the personal representative from the heirs before using an older citation. The Bar reserves rights and no redistribution grant for either text was located.

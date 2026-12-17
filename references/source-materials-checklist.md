@@ -41,9 +41,11 @@ The procedural rules governing bar complaints, grievance panels, disciplinary bo
 - **Florida**: Rule Regulating the Florida Bar Chapter 3 (Rules of Discipline).
 - Output file: `references/disciplinary-procedure.md`
 
-### 4. State bar Formal Ethics Opinions
+### 4. Formal ethics opinions and other lawyer advisories
 
-Advisory opinions issued by the state bar's ethics committee. Usually numbered, usually with year.
+Record the issuer, status, publication date, subject, applicable rules and permission to redistribute. Look for the opinion itself, including a letter reproduced in a court decision or an advisory appendix approved by the court. A case discussing an opinion, a citation or an index alone does not fill this category. Keep disciplinary rulings separate.
+
+Specify limits even for a Complete skill. Alabama has informal letters only, Florida has only court-approved unlicensed practice advisories, and New York has only historical NYCLA answers from a 1919 printing. Verify modern guidance separately. For adopted North Carolina State Bar opinions and rules, include a correct citation or identify the State Bar as owner under its [reprint policy](https://www.ncbar.gov/publications-resources/reprint-permission/). Use Oregon State Bar opinion materials only for informational, noncommercial purposes with the [entire notice](https://www.osbar.org/copyright.html) attached to every copy or excerpt. Check rights in third-party material separately.
 
 - **Nevada**: State Bar of Nevada Standing Committee on Ethics and Professional Responsibility, Formal Opinions 1–61 (1986–2025) plus pre-1986 compilation.
 - **California**: State Bar of California Standing Committee on Professional Responsibility and Conduct (COPRAC), Formal Opinion numbers; plus local bar opinions (LACBA, BASF, SDCBA).
@@ -73,21 +75,21 @@ If the user does not have a bundle, point them to:
 
 ### Conduct rule sources and verification links (updated December 16, 2026)
 
-These locations include historical downloads and leads for verification. For Kentucky, Missouri and New Jersey the conduct text came through Descrybe and remains unconfirmed. Georgia’s five judicial research copies require comparison against Georgia Reports. Sources for discipline rules, admission rules and opinions are in each skill's `BUILD-NOTES.md`. Check the address still works and read the site's robots file and terms before using it.
+The ratings cover all four categories. The directory counts 23 Complete and 33 Partial. Treating Maine as Partial per its build notes gives 22 and 34. These locations include historical downloads and leads for verification. For Kentucky, Missouri and New Jersey the conduct text came through Descrybe and remains unconfirmed. Compare Georgia’s five judicial research copies against Georgia Reports and verify the Alabama, Kentucky and New Jersey decisions in the final court publications. Sources for discipline rules, admission rules and opinions are in each skill's `BUILD-NOTES.md`. Check the address still works and read the site's robots file and terms before using it.
 
 | Jurisdiction | Status | Conduct-rules source |
 |---|---|---|
-| Alabama | Partial | https://judicial.alabama.gov/library/RulesBarConduct |
+| Alabama | Complete | https://judicial.alabama.gov/library/RulesBarConduct |
 | Alaska | Partial | https://courts.alaska.gov/rules/index.htm |
 | American Samoa | Partial | https://asbar.org/court-rule/high-court-rules/ |
-| Arizona | Partial | Incomplete State Bar extract. See Arizona build notes and terms audit before reuse. |
+| Arizona | Partial | Selected rules and 297 historical opinion identifiers. Check court sources and publisher terms. |
 | Arkansas | Partial | https://opinions.arcourts.gov/ark/cr/en/nav_date.do |
-| California | Complete | [State Bar rules and PDF downloads](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct) • bundled edition 2023 |
+| California | Complete | [State Bar rules and PDF downloads](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct) • bundled edition 2026 |
 | Colorado | Partial | https://content.leg.colorado.gov/sites/default/files/images/olls/crs2023-court-rules.pdf |
 | Connecticut | Partial | https://www.jud.ct.gov/Publications/PracticeBook/PB.pdf |
 | Delaware | Partial | https://courts.delaware.gov/forms/download.aspx?id=160568 |
-| District of Columbia | Partial | Conduct rules absent. Check [D.C. Bar terms](https://www.dcbar.org/terms-conditions) before reuse. |
-| Florida | Partial | https://www-media.floridabar.org/uploads/2026/11/2027_04-OCT-Chapter-4-RRTFB.pdf |
+| District of Columbia | Partial | Selected amendment orders only. Obtain the complete conduct rules and check [D.C. Bar terms](https://www.dcbar.org/terms-conditions) before reuse. |
+| Florida | Complete | https://www-media.floridabar.org/uploads/2026/11/2027_04-OCT-Chapter-4-RRTFB.pdf |
 | Georgia | Complete | https://www.gabar.org/handbook/ |
 | Guam | Partial | https://guamcourts.gov/sites/default/files/Guam_Rules_of_Professional_Conduct.pdf |
 | Hawaii | Complete | [Judiciary, Exhibit A](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.pdf). Use a browser save under the [state’s access terms](https://portal.ehawaii.gov/page/terms-of-use/). |
@@ -111,13 +113,13 @@ These locations include historical downloads and leads for verification. For Ken
 | New Hampshire | Partial | https://www.courts.nh.gov/new-hampshire-rules-professional-conduct |
 | New Jersey | Partial | https://www.njcourts.gov/attorneys/rules-of-court |
 | New Mexico | Partial | https://nmonesource.com/nmos/nmra/en/item/5699/index.do |
-| New York | Partial | [Court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) • check Rule 1.16 and the dates in the NYSBA compilation |
-| North Carolina | Partial | https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/ |
+| New York | Complete | [Court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) • check Rules 1.16, 8.4(g) and § 1240.18(f) against the court orders |
+| North Carolina | Complete | https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/ |
 | North Dakota | Partial | https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct |
 | Northern Mariana Islands | Partial | [Discipline Rule 3(1)](https://cnmilaw.gov/docs/lrc-uploads/2015/court_rule-r07-u72.pdf#page=6) invokes the latest ABA Model Rules. Verify applicable edition separately. |
 | Ohio | Complete | https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/ProfConduct/profConductRules.pdf |
 | Oklahoma | Partial | Rule 1.15 working copy, May 2025 admission rules, 59 conduct and 98 discipline links and 332 Bar opinion URLs. Other conduct text and disciplinary procedure need verification. [Sources](../example-skills/ethics-check-ok/BUILD-NOTES.md) |
-| Oregon | Partial | https://www.osbar.org/_docs/rulesregs/orpc.pdf |
+| Oregon | Complete | https://www.osbar.org/_docs/rulesregs/orpc.pdf |
 | Pennsylvania | Partial | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/204/chapter81/chap81toc.html&d=reduce |
 | Puerto Rico | Partial | https://poderjudicial.pr/Documentos/Supremo/Reglas/Reglas-Conducta-Profesional-Puerto-Rico.pdf |
 | Rhode Island | Complete | https://www.courts.ri.gov/Courts/SupremeCourt/Documents/Supreme-Rules-Article5.pdf |

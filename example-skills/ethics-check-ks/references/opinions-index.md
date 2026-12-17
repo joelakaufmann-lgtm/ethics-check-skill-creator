@@ -1,11 +1,10 @@
-# Kansas Ethics Opinions: Where to Find Them
+# Kansas legal ethics opinions
 
-<!-- MATERIALS STATUS (2026-12-09): NO opinions indexed or bundled. -->
+**Index only.** Two Kansas Bar Association (KBA) opinions located December 16, 2026 in the court’s succession planning handbook. Open the linked pages to read the opinions. Court hosting does not establish permission to redistribute the Bar’s texts.
 
-No ethics opinion is listed or reproduced here.
+| KBA opinion | Issue | What to check |
+| --- | --- | --- |
+| [92-5, 1992](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=95) | Copying a client file | Establish who wants the copies, payment in full, discharge and any pending action. Compare the historical rule with current KRPC 1.16(d). |
+| [15-01, September 28, 2015](https://kscourts.gov/KSCourts/media/KsCourts/Attorney%20Discipline/Succession-Planning-Handbook-Rev-04-2025.pdf#page=99) | Retaining and destroying files | Identify original property, continuing needs and duties of confidentiality. Read KRPC 1.15 and 1.6 before choosing a retention period for the particular file. |
 
-**What was checked on 2026-12-09.** The Kansas Bar Association's site, https://www.ksbar.org/ : its home page, its "Legal Resources" page and its "Member Benefits" page do not link a public collection of ethics opinions. The site carries the notice "© 2013-2026 Kansas Bar Association" and a privacy policy; no terms of use were found. The Kansas Bar Association is a bar association, not a court body or state agency. With no public list and no reuse terms, nothing was bundled. Whether the Association issues ethics opinions, under what name, and who may read them was **not confirmed in this build**.
-
-The Kansas judicial branch site, https://kscourts.gov/ , refused scripted access to its web pages on 2026-12-09, so it was not checked for advisory material about lawyer conduct. The Disciplinary Administrator's office is described in Rule 205 (`disciplinary-procedure.md`).
-
-Do not state the number, date or holding of any Kansas ethics opinion from memory. Tell the user an opinion may exist and must be obtained from the Kansas Bar Association.
+Treat the opinions as advisory. Check for later amendments or withdrawals with the [Kansas Bar Association](https://www.ksbar.org/). Distinguish the separate ABA opinion in the handbook from Kansas advice.

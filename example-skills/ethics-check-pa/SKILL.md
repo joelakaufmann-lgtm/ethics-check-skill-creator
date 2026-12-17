@@ -20,9 +20,11 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Pennsylvania and Philadelphia Joint Formal Opinion 2024-200, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Pennsylvania Disciplinary Board attorney resources and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Pennsylvania-specific legal-ethics analysis. Every answer must be grounded in **Pennsylvania** authority: the Pennsylvania Rules of Professional Conduct, the Pennsylvania Rules of Disciplinary Enforcement, the Pennsylvania Bar Admission Rules and the Pennsylvania Rules for Continuing Legal Education. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Pennsylvania authority where Pennsylvania is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: 204 Pa. Code Chapter 81 (Rules of Professional Conduct with comments, and the IOLTA rules), Chapter 83 (Rules of Disciplinary Enforcement), Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). **Not on file:** every ethics opinion, the Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, and case law.
+**Materials status.** On file in full: 204 Pa. Code Chapter 81 (Rules of Professional Conduct with comments, and the IOLTA rules), Chapter 83 (Rules of Disciplinary Enforcement), Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). **Index only:** PBA 2020-300 and Joint Formal Opinion 2024-200. **Not on file:** opinion texts, the Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -32,7 +34,7 @@ Cite in this order. Do not skip up the ladder.
 2. **Pennsylvania Rules of Professional Conduct (Pa.R.P.C.).** Full text with comments: `references/rpc.md`.
 3. **Pennsylvania Rules of Disciplinary Enforcement (Pa.R.D.E.).** Full text: `references/disciplinary-procedure.md`. The Disciplinary Board's own rules are not on file.
 4. **Pennsylvania Bar Admission Rules (Pa.B.A.R.) and Rules for Continuing Legal Education (Pa.R.C.L.E.).** Full text: `references/admission-discipline.md`.
-5. **Bar association ethics opinions.** Advisory. **None are bundled**, and the issuing bodies were not confirmed in this build; see `references/opinions-index.md` for where to find them.
+5. **Bar ethics opinions.** See `references/opinions-index.md` for PBA 2020-300 and Joint Formal Opinion 2024-200. Treat this guidance as advisory.
 6. **ABA Model Rules and comments** — interpretive only, and only where Pennsylvania is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -45,7 +47,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | 204 Pa. Code Chapter 81: Rules of Professional Conduct with comments; IOLTA rules and related regulations. | Always when a rule is implicated. |
 | `admission-discipline.md` | Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). | Admission, reciprocity, pro hac vice (Pa.B.A.R. 301), in-house counsel license, CLE. |
 | `disciplinary-procedure.md` | Chapter 83, Rules of Disciplinary Enforcement. | Complaints, discipline types, procedure, convictions, reciprocal discipline, formerly admitted attorneys, reinstatement, annual registration, client security fund. |
-| `opinions-index.md` | Where Pennsylvania ethics opinions are published. No opinion list. | When an opinion might exist. |
+| `opinions-index.md` | PBA 2020-300 and Joint Formal Opinion 2024-200. | Remote work and generative AI. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
 ## Workflow
@@ -70,7 +72,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled. Open `opinions-index.md` for the publishers. Say plainly that a bar association opinion may address the question, that such opinions are advisory, and that they must be obtained from the publisher. Never state the holding, number or date of an opinion from memory.
+Use `opinions-index.md` to locate PBA 2020-300 on remote work and the Pennsylvania and Philadelphia bar committees’ Joint Formal Opinion 2024-200 on generative AI. Verify current rules and later guidance before relying on either advisory opinion. If the text cannot be obtained, identify the gap and avoid attributing a holding to the committee.
 
 ### Step 4 — Analyze in CREAC
 
@@ -86,7 +88,7 @@ No ethics opinions are bundled. Open `opinions-index.md` for the publishers. Say
 Close every substantive answer with:
 - **Risk posture** (low, moderate or high, with basis).
 - **Remedial or prophylactic steps** (concrete actions).
-- **Escalation triggers** (when to seek an opinion from the bar association ethics committees, consult outside ethics counsel, or report under Pa.R.P.C. 8.3).
+- **Escalation triggers** (when to seek an opinion from the Pennsylvania and Philadelphia bar association ethics committees, consult outside ethics counsel, or report under Pa.R.P.C. 8.3).
 
 ## Citation Format
 

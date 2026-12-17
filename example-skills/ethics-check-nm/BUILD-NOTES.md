@@ -40,3 +40,7 @@ Method: embedded PDF text via `pdftotext -layout`; `## Rule` markers added; noth
 ## December 16, 2026 source check
 
 [New Mexico Ethics Advisory Opinion 2000-1](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) — The committee’s index identifies Opinion 2000-1 on credit-card funding of trust retainers. Check who absorbs processor charges, which account faces chargebacks and how the present agreement fits Rule 16-115 NMRA. Verify later guidance and use the publisher’s copy while redistribution terms remain unclear.
+
+## Opinion reuse review
+
+[New Mexico Advisory Opinion 1988-8](https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-8.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3D%3D) — The committee examined knowledge in misconduct reporting. Compare the facts supporting knowledge, seriousness and any confidentiality limits with current Rule 16-803 and the operative definitions. The Bar’s Terms page displayed no reuse grant in Chrome.

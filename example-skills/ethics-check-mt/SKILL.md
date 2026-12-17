@@ -21,6 +21,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Montana advisory opinion 001029, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check State v. Landis, 2002 MT 45, paragraph 45 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Montana-specific legal-ethics analysis. Every answer must be grounded in **Montana** authority: the Montana Rules of Professional Conduct, the Rules for Lawyer Disciplinary Enforcement and the Montana admission rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Montana authority where Montana is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: the Montana Rules of Professional Conduct (59 rule headings; the copy prints no comments), the Rules for Lawyer Disciplinary Enforcement (35 rules), the Commission on Practice Operating Rules, and four admission and practice rule sets. **Not on file:** every State Bar ethics opinion and the State Bar's annotations, the Rules for Continuing Legal Education, the Rules on Arbitration of Fee Disputes, Montana Code Annotated provisions, and case law.

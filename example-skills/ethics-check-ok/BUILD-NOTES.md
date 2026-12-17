@@ -49,3 +49,7 @@ Both PDFs had embedded text. Checked all eight safekeeping pages for folios and 
 ## December 16, 2026 source check
 
 [Oklahoma Supreme Court amendment to Rule 6.2A](https://law.justia.com/cases/oklahoma/supreme-court/2023/2023-ok-37.html) — The order at 2023 OK 37 addresses interim suspension under Rule 6.2A. Check the verified complaint, required concurrence and alleged immediate harm against the latest signed order. This third-party copy is a research lead only, so verify later changes through authorized court access.
+
+## Opinion reuse review
+
+[Oklahoma Legal Ethics Advisory Panel rules](https://www.okbar.org/advisory-rules/) — Identify the panel, the question about prospective conduct and the date before relying on an opinion. Distinguish informal Ethics Counsel advice. The 332 URL locators remain unverified and the panel’s process does not establish a reprint licence.

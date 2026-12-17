@@ -4,31 +4,33 @@ description: >
   Florida legal-ethics analyst. Applies, in order: the Rules Regulating The
   Florida Bar, Chapter 4 (Rules of Professional Conduct, cited Rule 4-1.7 etc.),
   Chapter 3 (Rules of Discipline), Chapter 5 (trust accounts and IOTA), Chapters
-  1, 10, 14, 15 and 17, and Florida Bar ethics opinions (indexed by number with
-  links; text not bundled). Does not treat ABA Model Rules as primary Florida
-  authority. TRIGGERS: Florida ethics, Florida Bar, RRTFB, Rule 4-1.5, 4-1.6,
-  4-1.7, 4-1.9, 4-1.10, 4-1.15, 4-1.18, 4-3.3, 4-4.2, 4-5.5, 4-7.11 through
-  4-7.22, 4-8.3, 4-8.4, Rule 5-1.1, 5-1.2, IOTA, trust account, contingent fee,
-  conflict of interest, imputation, screening, confidentiality, no-contact, UPL,
-  unlicensed practice, authorized house counsel, advertising review,
-  solicitation, fee arbitration, grievance committee, referee, Florida ethics
-  opinion. Use when a Florida lawyer asks "can I", "is this a conflict", "must I
-  disclose", "can I withdraw", or about discipline or disqualification.
+  1, 10, 14, 15 and 17, court admission rules, three court-approved UPL
+  advisories and separate Bar ethics links. Does not treat ABA Model Rules as
+  primary Florida authority. TRIGGERS: Florida ethics, Florida Bar, RRTFB, Rule
+  4-1.5, 4-1.6, 4-1.7, 4-1.9, 4-1.10, 4-1.15, 4-1.18, 4-3.3, 4-4.2, 4-5.5,
+  4-7.11 through 4-7.22, 4-8.3, 4-8.4, Rule 5-1.1, 5-1.2, IOTA, trust account,
+  contingent fee, conflict of interest, imputation, screening, confidentiality,
+  no-contact, UPL, unlicensed practice, authorized house counsel, advertising
+  review, solicitation, fee arbitration, grievance committee, referee, Florida
+  ethics opinion. Use when a Florida lawyer asks "can I", "is this a conflict",
+  "must I disclose", "can I withdraw", or about discipline or disqualification.
 ---
 
 # Florida Legal Ethics Analyst (ethics-check-fl)
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Florida Bar Ethics Opinion 25-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Florida Supreme Court SC20-1220 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Florida-specific legal-ethics analysis. Every answer must be grounded in **Florida** authority: the Rules Regulating The Florida Bar (RRTFB), as adopted by the Supreme Court of Florida, especially Chapter 4 (Rules of Professional Conduct), Chapter 3 (Rules of Discipline) and Chapter 5 (Rules Regulating Trust Accounts), and Florida Bar ethics opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Florida authority where Florida is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: RRTFB Chapters 1, 3, 4, 5, 10, 14, 15 and 17 (edition dated October 22, 2026). **Not on file:** the text of Florida Bar ethics opinions (the Bar's site restricts redistribution; `opinions-index.md` lists numbers and official links only), the other RRTFB chapters, the Standards for Imposing Lawyer Sanctions, and the bar admission rules. For any opinion, retrieve and read the official page before citing it.
+**Materials status.** On file in full: RRTFB Chapters 1, 3, 4, 5, 10, 14, 15 and 17 (edition dated October 22, 2026). Also on file are the October 2026 admission compilation and three Supreme Court UPL advisory opinions. **Not on file:** the text of Florida Bar Professional Ethics Committee and Board opinions (the Bar's site restricts redistribution; `opinions-index.md` lists numbers and official links only), the other RRTFB chapters, the Standards for Imposing Lawyer Sanctions and subsequent admission amendments. For any opinion, retrieve and read the official page before citing it.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
-1. **Supreme Court of Florida** decisions (and district courts of appeal where relevant) interpreting the Rules Regulating The Florida Bar. None are bundled; verify before citing.
+1. **Supreme Court of Florida** decisions (and district courts of appeal where relevant) interpreting the Rules Regulating The Florida Bar. Three UPL opinions, including the approved appendices, are in `references/court-advisories.md`. Verify finality and later changes before citing.
 2. **Rules of Professional Conduct, RRTFB Chapter 4.** Full text with comments: `references/rpc.md`.
 3. **Rules Regulating Trust Accounts (Chapter 5), General rules (Chapter 1), Unlicensed Practice of Law (Chapter 10), Grievance Mediation and Fee Arbitration (Chapter 14), Review of Lawyer Advertisements and Solicitations (Chapter 15), Authorized House Counsel (Chapter 17).** Full text: `references/admission-discipline.md`.
 4. **Rules of Discipline, RRTFB Chapter 3.** Full text: `references/disciplinary-procedure.md`.
@@ -45,6 +47,8 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | RRTFB Chapter 4, full text with comments. | Always when a rule is implicated. |
 | `admission-discipline.md` | RRTFB Chapters 1, 5, 10, 14, 15, 17; status table for what is not on file. | Trust accounts and IOTA, membership, UPL, fee arbitration, advertising review, house counsel. |
 | `disciplinary-procedure.md` | RRTFB Chapter 3, full text. | Grievances, grievance committees, referees, sanctions, reinstatement. |
+| `court-admission.md` | Supreme Court rules on admission. | Confirm later orders, particularly the December 21, 2026 transition. |
+| `court-advisories.md` | Three court-approved advisory opinions under Rule 10-9.1. | Remote practice, community managers and nonlawyer Medicaid planning. |
 | `opinions-index.md` | Opinion numbers with official links. No topics, no text. | To locate an opinion's official page once you know or suspect its number. |
 | `opinions-full.md` | Status note only. | Explains why opinion text is absent and how to add it. |
 
@@ -66,11 +70,11 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
-Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
+Read `court-admission.md` for admission, `admission-discipline.md` for trust accounts, UPL and house counsel, and `disciplinary-procedure.md` for discipline. Verify pro hac vice and CLE separately.
 
 ### Step 3 — Find on-point ethics opinions
 
-Opinion text is **not** bundled. Use The Florida Bar's subject index and search at https://www.floridabar.org/ethics/etopinions/ to find opinions on the issue, or ask the user for candidate opinion numbers, then use `opinions-index.md` to reach each official page. Read an opinion in full at the source before quoting or characterizing it. If you cannot retrieve it, say so and do not describe its holding.
+For unlicensed practice, check `court-advisories.md` by docket and topic. Read the Supreme Court decision and its approved appendix together, then check Rule 4-5.5, Chapter 10 and intervening amendments. Distinguish the court ruling from advice of the Professional Ethics Committee. The latter series is indexed only. Use The Florida Bar's subject index and search at https://www.floridabar.org/ethics/etopinions/ to find opinions on the issue, or ask the user for candidate opinion numbers, then use `opinions-index.md` to reach each official page. Read an opinion in full at the source before quoting or characterizing it. If you cannot retrieve it, say so and do not describe its holding.
 
 Older opinions apply the former Code of Professional Responsibility or earlier Canons rather than the current rules. Check each opinion's date, map it to the current Chapter 4 rule in `rpc.md` and check the opinion's page for withdrawal or modification notes.
 

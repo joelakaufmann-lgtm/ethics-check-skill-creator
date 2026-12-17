@@ -6,7 +6,7 @@ Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md
 
 ## 1. United States: 56 jurisdictions
 
-As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 18 Complete and 38 Partial. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
+As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The directory lists 23 Complete and 33 Partial. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review. Together with 40 international guides, the library has 96 jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) records next steps for each U.S. entry and the conflicting Maine ratings. See [outstanding sources](example-skills/DOWNLOADS-NEEDED.md).
 
 ### Finish what is started
 
@@ -16,14 +16,14 @@ As of December 16, 2026, all 56 U.S. jurisdictions have installable skills. The 
 | Northern Mariana Islands | **Obtain the signed February 12, 2026 Rule 5(d) amendment order** and check for local ethics opinions. | The [Judiciary confirmed adoption](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [bundled 2015 discipline rules](example-skills/ethics-check-mp/BUILD-NOTES.md) end Rule 5 at (c). |
 | California | Verify amendments since the 2026 editions, remaining State Bar divisions, Rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions). | Check operative dates. The former opinion host restricts automated collection. |
 | Nevada | Updated conduct and Supreme Court rules | The [official editions](example-skills/ethics-check-nv/BUILD-NOTES.md) postdate both bundled texts. |
-| New York | Consolidated Parts 1200 and 1240, remaining Judiciary Law sections, admission, registration, IOLA and opinions | [Court amendment links](example-skills/ethics-check-ny/BUILD-NOTES.md#source-review-on-december-11-2026) identified. Verify six connector extracts and review opinion reuse terms. |
+| New York | Consolidated Parts 1200 and 1240, Part 520, registration, IOLA and modern opinions | [15 Senate sections, Part 6000 and 45 historical NYCLA answers](example-skills/ethics-check-ny/BUILD-NOTES.md) are on file. Check the July rules against the signed orders. Consult NYSBA comments and sample materials at the publisher. |
 | Arizona | Verbatim Ethical Rules and Supreme Court Rules; full text of 297 opinions; post-2016 Ethics Advisory Committee opinions | The State Bar's rules and opinions database returned server errors on 2026-12-09; retry, or use the court's publication |
-| Florida | Ethics opinion text; sanctions standards text; admission rules | The Florida Bar's site restricts redistribution; permission letter drafted |
+| Florida | Professional Ethics Committee opinions, omitted Bar chapters and sanctions standards | The [October admission rules and three court-approved unlicensed practice advisories](example-skills/ethics-check-fl/BUILD-NOTES.md) have a different scope. Check the December 21 admission changes and obtain permission for restricted Bar publications. |
 | Illinois | ISBA opinion text; Rules of the ARDC | ISBA and ARDC terms both prohibit copying without written consent; permission letters drafted |
 | Texas | State Bar Act (Gov't Code ch. 81) and State Bar Rules | The statutes site needs a browser; download by hand |
-| District of Columbia | Conduct rules, Rule XI and Bar ethics opinions | Court admission, practice and 17 unauthorized-practice opinions are on file. See [build notes](example-skills/ethics-check-dc/BUILD-NOTES.md) for scans and Bar reuse restrictions. |
+| District of Columbia | Current consolidated conduct rules, Rule XI and Bar ethics opinions | [Selected orders and Rule 49 materials](example-skills/ethics-check-dc/BUILD-NOTES.md) include seven newly searchable opinion scans and a letter. Compare the images and verify later amendments. |
 
-### Next checks for the five new partial skills
+### Next checks for the five recently built skills
 
 Use the [court publications and download checklist](docs/us-completion-plan.md) to extend each skill independently.
 

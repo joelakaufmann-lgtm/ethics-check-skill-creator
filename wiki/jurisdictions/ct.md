@@ -3,14 +3,14 @@ type: Checklist
 title: Connecticut
 description: Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
 tags: [ethics, us, partial, ct]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-ct-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ct/BUILD-NOTES.md
     title: Connecticut build notes
     pinpoint: Sources, edition and coverage
-    sha256: 8830ef886312dd1bcd3f36bf9bbf91a4b58561cf887aa53ca0cb90e1feeeadd6
+    sha256: 14ceb0fb19921ec8890c5b060d1190b6058da8ec01793d35170ef0e622ed9021
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Connecticut
@@ -37,6 +37,10 @@ Compare the Chapter 2 discipline file with the June 23, 2026 Connecticut Law Jou
 ## December 16, 2026 source check
 
 [Connecticut Bar Informal Opinion 25-4](https://www.ctbar.org/docs/default-source/publications/ethics-opinions-informal-opinions/2025-opinions/ethics-opinion-2025-4.pdf) — In a public agency setting, separate firsthand knowledge of misconduct from allegations and identify information covered by confidentiality. Compare Rule 8.3(a) and its exceptions with the committee’s factual assumptions. Read the original online because reuse permission remains unconfirmed.
+
+## Opinion reuse review
+
+[Connecticut Bar Informal Opinion 24-1](https://www.ctbar.org/docs/default-source/publications/ethics-opinions-informal-opinions/2024-opinions/ethics-opinion-2024-01-on-cba-letterhead.pdf) — The committee addresses Rule 3.7 in a child-protection matter involving a fundraising campaign. Test whether counsel would be a necessary witness and compare the exceptions. Consult the PDF online pending reuse clearance, and distinguish the separate advertising process in Practice Book § 2-28B.
 
 ## Where to search
 

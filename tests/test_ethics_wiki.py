@@ -74,6 +74,27 @@ class EthicsWiki(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'missing direct link to nrpc.md'):
             wiki.validate(notes, {**self.pages, page['path']: page['body']})
 
+    def test_opinion_reuse_review_matches_packaged_checks(self):
+        review = self.pages['reuse/index.md']
+        rows = re.findall(r'^\| \[.+?\]\(\.\./jurisdictions/([a-z]{2})\.md\) \| (.+) \|$', review, re.M)
+        self.assertEqual(len(rows), 38)
+        self.assertEqual(len(dict(rows)), 38)
+        completed = set()
+        for code, finding in rows:
+            with self.subTest(code=code):
+                page = self.notes[f'jurisdictions/{code}.md']
+                skill = wiki.LIB / f'ethics-check-{code}'
+                self.assertIn('## Opinion reuse review\n\n' + finding,
+                              (skill / 'BUILD-NOTES.md').read_text(encoding='utf-8'))
+                self.assertIn('**Opinion coverage.**', (skill / 'SKILL.md').read_text(encoding='utf-8'))
+                self.assertIn(finding, page['body'])
+                if page['coverage'] == 'Complete':
+                    self.assertEqual(page['opinions'], 'Texts')
+                    completed.add(code)
+        self.assertEqual(completed, {'al', 'fl', 'ny', 'nc', 'or'})
+        self.assertIn('[Opinion reuse review](reuse/index.md)', self.pages['index.md'])
+        self.assertEqual(self.notes['jurisdictions/az.md']['opinions'], 'Index only')
+
     def test_downloads_match_installable_skills(self):
         expected = {'topics/using-the-skills.md': ROOT}
         for entry in wiki.LIB.glob('ethics-check-*/SKILL.md'):

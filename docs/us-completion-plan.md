@@ -1,10 +1,10 @@
 # U.S. ethics skills · remaining source checks
 
-**December 16, 2026.** All 56 U.S. jurisdictions have installable skills. The [coverage report](jurisdictions-needed.md) lists the next check for each and explains the directory’s 38 Partial and 18 Complete ratings. This plan follows seven recent builds. [Hawaiʻi](../example-skills/ethics-check-hi/BUILD-NOTES.md) and the [Northern Mariana Islands](../example-skills/ethics-check-mp/BUILD-NOTES.md) were published on December 12. Maryland, Oklahoma, South Carolina, Vermont and the U.S. Virgin Islands now have partial skills.
+**December 16, 2026.** All 56 U.S. jurisdictions have installable skills. The [coverage report](jurisdictions-needed.md) lists the next check for each and explains the directory’s 33 Partial and 23 Complete ratings. Following Maine’s build notes gives 34 Partial and 22 Complete. This plan follows seven recent builds. [Hawaiʻi](../example-skills/ethics-check-hi/BUILD-NOTES.md) and the [Northern Mariana Islands](../example-skills/ethics-check-mp/BUILD-NOTES.md) were published on December 12. Maryland, Oklahoma, South Carolina, Vermont and the U.S. Virgin Islands now have partial skills.
 
 ## Browser download checklist
 
-The three main Hawaiʻi PDFs, the 2015 NMI discipline rules and the August 2025 NMI Rules of Admission are in hand. The most useful follow-up is the **NMI Rule 5(d) order**. Skip opinion downloads, paid database exports and page-by-page saves.
+The three main Hawaiʻi PDFs, the 2015 NMI discipline rules and the August 2025 NMI Rules of Admission are in hand. The most useful follow-up is the **NMI Rule 5(d) order**. The checklist below focuses on missing court publications. For opinion texts, follow the [jurisdiction-specific reuse review](../wiki/reuse/index.md). Avoid paid database exports.
 
 | Priority | Where to look | What to save if permitted |
 |---|---|---|
@@ -24,7 +24,7 @@ The following browser saves were received and used on December 12. For updates u
 
 Save original PDFs, Word files or complete HTML with the source URL and save date. Keep the cover, contents, notes and effective dates. Use a private folder per code, such as `outputs/us-sources/hi/` in this checkout. Check the publisher’s terms separately before reproducing text.
 
-If a site offers only a list of links, **stop there**. The archived Oklahoma index alone has 59 conduct links and 98 discipline links. Seek a consolidated court copy or permission for collection before considering individual saves.
+The archived Oklahoma index alone has 59 conduct links and 98 discipline links. Look for a consolidated court text first. For individual publications, check collection terms and confirm each document’s date and status.
 
 ## Court sources already located
 
@@ -43,7 +43,22 @@ For Vermont and Maryland, label reconstructed text and cite every change. If an 
 
 ## Ethics opinions
 
-Check each issuer’s reuse terms before copying. Maryland has a locator only. Vermont indexes 145 conflicts identifiers, including 27 with two distinct links. South Carolina lists three selected opinions. Oklahoma has 332 links derived from publisher sitemaps, with unresolved variants. Check the publisher sources for [Maryland](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx), [Vermont](https://www.vtbar.org/advisory_ethics/), [South Carolina](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/?page=1) and [Oklahoma after 1979](https://www.okbar.org/ethics-opinions-post-1979/). Check Oklahoma’s earlier series separately. The two conventional Bar landing pages returned unrelated articles in this review. For both territories, confirm whether a public lawyer-ethics opinion series exists. Keep disciplinary decisions, judicial ethics and government ethics separate.
+The [review of 38 U.S. skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reuse/index.md) found five with enough additional material for category coverage. Alabama’s two informal letters and Florida’s three unlicensed practice advisories appear in court opinions. New York’s 45 NYCLA answers are historical research only. For the 48 North Carolina formal opinions, cite the State Bar or identify its ownership. Keep the full Oregon State Bar notice on any copy or excerpt of its 194 opinions and limit use to informational, noncommercial purposes.
+
+### Judicial supplements
+
+These decisions support separate research. The advisory category remains open in all four jurisdictions.
+
+| Jurisdiction | Judicial material | Follow-up |
+|---|---|---|
+| Northern Mariana Islands | [In re Feliciano, 1999 MP 3](../example-skills/ethics-check-mp/references/ethics-ruling.md) | Compare former-client conflicts and imputation under the operative versions of Rules 1.9 and 1.10. |
+| Puerto Rico | [In re Santiago Maldonado, 2024 TSPR 118](../example-skills/ethics-check-pr/references/ethics-ruling.md) | Read the Spanish judgment under the former Canons. Confirm the law governing the conduct date. |
+| U.S. Virgin Islands | [Sekou v. Moorhead, 2020 VI 4](../example-skills/ethics-check-vi/references/ethics-ruling.md) | Read the disqualification ruling separately from Justice Swan’s Rule 211.1.7 analysis. |
+| Vermont | [2009 VT 115](../example-skills/ethics-check-vt/references/ethics-ruling.md) | Distinguish the court’s analysis of false statements from committee advice and confirm later treatment. |
+
+### Opinion sources still needed
+
+Check each issuer’s reuse terms before copying. Maryland has a locator only. Vermont indexes 145 conflicts identifiers, including 27 with two distinct links. South Carolina lists three selected opinions. Oklahoma has 332 links derived from publisher sitemaps, with unresolved variants. Check the publisher sources for [Maryland](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx), [Vermont](https://www.vtbar.org/advisory_ethics/), [South Carolina](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/?page=1) and [Oklahoma after 1979](https://www.okbar.org/ethics-opinions-post-1979/). Check Oklahoma’s earlier series separately. The two conventional Bar landing pages returned unrelated articles in this review. For the Northern Mariana Islands, Puerto Rico and the U.S. Virgin Islands, confirm whether a public lawyer-ethics opinion series exists. Keep disciplinary decisions, judicial ethics and government ethics separate.
 
 ## Checklist for each update
 

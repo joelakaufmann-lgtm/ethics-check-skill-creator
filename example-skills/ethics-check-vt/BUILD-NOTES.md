@@ -7,7 +7,7 @@
 - [V.R.Pr.C.](references/rpc.md) covers the 63 rule identifiers in the 157-page PDF, including repeal entries at 1.15C and 2.2. It reflects changes effective May 9, 2016, with no verified final currency date. Later orders for 2017, 2018, 2019 and 2022 are linked separately. Check 1.6(c) and (d), 1.15A(b) and 8.4(g) in particular before relying on the older language.
 - [Discipline](references/disciplinary-procedure.md) covers A.O. 9 Rules 1–28 through April 1, 2021. Read the 2025 and 2026 changes to screening, independent review, public access, filing, service and notices first.
 - [Admission](references/admission-discipline.md) covers Rules 1–29 from the Board’s July 1, 2026 unofficial edition. The October 27, 2026 order removing exam attempt restrictions takes effect January 1, 2027. Check for further orders and individual transition issues.
-- [Conflict opinion index](references/opinions-index.md) contains 145 linked identifiers from one Vermont Bar Association topic page. There were 246 link occurrences and 172 distinct destinations. We retained multiple links for 27 labels. We have not checked the individual PDFs, issue dates, holdings, revisions or current status. No opinion texts, disciplinary decisions or reported cases are bundled.
+- [Conflict opinion index](references/opinions-index.md) contains 145 linked identifiers from one Vermont Bar Association topic page. There were 246 link occurrences and 172 distinct destinations. We retained multiple links for 27 labels. We have not checked the individual PDFs, issue dates, holdings, revisions or current status. No advisory opinion texts are bundled. The [Supreme Court decision, 2009 VT 115](references/ethics-ruling.md) is a separate disciplinary adjudication.
 
 ## Collection and reuse
 
@@ -53,3 +53,7 @@ The builder checks source digests, PDF page totals, conduct and admission headin
 ## December 16, 2026 source check
 
 [Vermont Advisory Ethics Opinion 00-03](https://www.vtbar.org/wp-content/uploads/2021/03/00-03.pdf) — When a client discharges appointed counsel before a hearing, check the appointment order and whether the court has allowed withdrawal. Compare this historical opinion with current Rule 1.16 and the tribunal’s procedural rules. Read the Bar PDF directly pending reuse review.
+
+## Opinion reuse review
+
+[Vermont Supreme Court, 2009 VT 115](https://www.vtcourts.gov/sites/default/files/documents/2008-214.pdf) — Check the court’s treatment of false statements separately from any ethics committee guidance discussed in the decision. The 145 Bar conflict identifiers remain links only. Resolve the multiple destinations for 98-13 and obtain permission before distributing association texts.

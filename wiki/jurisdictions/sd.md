@@ -3,14 +3,14 @@ type: Checklist
 title: South Dakota
 description: Check the codified appendix against later orders and account for omitted comments.
 tags: [ethics, us, partial, sd]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-sd-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-sd/BUILD-NOTES.md
     title: South Dakota build notes
     pinpoint: Sources, edition and coverage
-    sha256: ab8b1dec455ede500c0aa4c3b6bc3a31e03e81ce4686d906f62a277e63836b9c
+    sha256: 5f8c18cbd08fccd106a0a3af4d356164d88359b82a1dea6d92d93c530f2c1105
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: South Dakota
@@ -37,6 +37,10 @@ Trace changes to the Chapter 16-18 appendix after Supreme Court Rule 25-06 and a
 ## December 16, 2026 source check
 
 [Supreme Court Rule 25-06](https://ujs.sd.gov/media/gbfh2qrv/scrule_rsrc_20250305134719.pdf) — Compare all three restrictions and the fee-shifting language in Rule 1.8(e) with the March 5, 2025 order. Check later orders and obtain the relevant Bar opinion separately.
+
+## Opinion reuse review
+
+[South Dakota Ethics Committee 2023-05 and 2023-03](https://www.statebarofsouthdakota.com/ethics-opinions/) — For an out-of-state deposition, compare 2023-05 with the admission requirements of the forum. For sales-tax reserves from structured fees, check ownership under 2023-03 and Rule 1.15. The Bar restricts distribution of its materials.
 
 ## Where to search
 

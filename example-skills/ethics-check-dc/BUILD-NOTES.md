@@ -1,6 +1,8 @@
 # ethics-check-dc — Build Notes
 
-Built 2026-12-10 with `ethics-check-skill-creator` (`tools/build_dc.py`, `tools/jurisdictions/dc.py`). **Status: Partial.** On file: the Court of Appeals rules on admission and unauthorized practice, and 17 of the 24 opinions of the court's Committee on Unauthorized Practice of Law. **Not on file: the D.C. Rules of Professional Conduct, D.C. Bar Rule XI, and every D.C. Bar Legal Ethics Committee opinion.** The skill says in its own text that it cannot answer conduct-rule questions from bundled material.
+**Status: Partial.** The December 10 court archive includes admission and practice rules, 17 native-text UPL opinions, seven scanned opinions and one scanned letter. The December 16 supplement adds OCR and historical conduct and disciplinary amendments. The current consolidated conduct and disciplinary rules and D.C. Bar opinions remain external.
+
+Run `python3 -I tools/build_dc.py BROWSER STAGE` for the base and `python3 -I tools/build_advisories.py dc BROWSER NEW_STAGE` for the three supplements. Use separate stage directories. The latter reads PDFs already in the same court archive, records SHA-256 digests, and uses Poppler and Tesseract English at 300 dpi. OCR may vary by version. The first pages of the scans were visually checked for identifiers and dates. Verify all passages against the linked images. Conduct excerpts use only designated clean pages from court promulgation orders, excluding proposed and redlined text. The April order was filed April 7 and listed April 8. The July correction is linked alongside the April material.
 
 ## Sources
 
@@ -24,15 +26,15 @@ Method for PDFs: embedded text via `pdftotext -layout`; bare page numbers remove
 
 ## Known gaps and cautions
 
-1. **No Rules of Professional Conduct.** The court's site has no compiled copy. Its orders amend single rules; the orders of Apr 08, 2025, May 14, 2025 and Jul 21, 2025 were opened (their first pages have no text layer) and not bundled, because piecemeal amendments are not the current rules. The compiled text is at https://www.dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct .
-2. **No Rule XI.** The court's "Attorney Discipline" page links to the D.C. Bar's site for it. The only compiled copy on the court's site is the 2008 one ("M-230-07 D.C. Rule XI as amended"), which later listed orders amend; it was not bundled.
+1. **Current conduct rules external.** See `references/conduct-orders.md` for historical excerpts. Verify current text at https://www.dcbar.org/for-lawyers/legal-ethics/rules-of-professional-conduct .
+2. **Current Rule XI external.** M-230-07 in `references/rule-xi-2008.md` omits unchanged provisions and is subject to later amendments.
 3. **No D.C. Bar Legal Ethics Committee opinions,** not even an index.
-4. **Eight Committee on Unauthorized Practice of Law documents are scanned images** with no text layer: Opinions 14-04, 15-05, 16-05, 17-06, 18-06, 19-07, 20-08 and the Advisory Letter Concerning Executive Branch Lobbying. They are listed with addresses and were not retyped from the images.
+4. **Eight Committee on Unauthorized Practice of Law documents are scanned images** with no text layer: Opinions 14-04, 15-05, 16-05, 17-06, 18-06, 19-07, 20-08 and the Advisory Letter Concerning Executive Branch Lobbying. See `references/upl-scans.md` for unverified OCR.
 5. The opinions quote Rule 49 as it read when each was issued (for example a "360 day" period and earlier subsection numbers). The court's page gives no status for any opinion.
 6. The copy of Rule 49 has a Rule 49(c)(14) (Community Justice Worker Programs), while Rule 49(a)(2) reads "Rules 49(c)(1)-(13)". The text is left as the court published it.
 7. The rule PDFs print no edition or effective date. The court's amendment orders were not compared against the rule text.
 8. The orders list reaches back to 2001 and is not a complete amendment history.
-9. Not on file: the other Court of Appeals rules, the Rules Governing the District of Columbia Bar, Board on Professional Responsibility rules, the D.C. Code, case law, the Committee's article "How Lawyers Can Avoid the Unauthorized Practice of Law" linked on its page. The court's admissions site (admissions.dcappeals.gov) and any site of the Board on Professional Responsibility were not visited.
+9. Not on file: the other Court of Appeals rules, the complete Rules Governing the District of Columbia Bar, Board on Professional Responsibility rules, the D.C. Code, case law, the Committee's article "How Lawyers Can Avoid the Unauthorized Practice of Law" linked on its page. The court's admissions site (admissions.dcappeals.gov) and any site of the Board on Professional Responsibility were not visited.
 
 ## Verification
 
@@ -43,3 +45,7 @@ Method for PDFs: embedded text via `pdftotext -layout`; bare page numbers remove
 ## December 16, 2026 source check
 
 [D.C. Bar Ethics Opinion 388](https://www.dcbar.org/for-lawyers/legal-ethics/ethics-opinions-210-present/ethics-opinion-388) — For generative AI use, check retention, access and reuse of client information against D.C. Rules 1.1 and 1.6. Obtain the current rules separately from the D.C. Bar and distinguish this advisory opinion from the court’s Rule 49 opinions. The Bar restricts republication.
+
+## Opinion reuse review
+
+[D.C. Court of Appeals UPL Committee Opinion 20-08](https://www.dccourts.gov/sites/default/files/matters-docs/rule49_opinion20-08.pdf) — Opinion 20-08 addresses notices of bar status under former Rule 49(c)(8). The court’s archived UPL materials and promulgation orders provide historical guidance, with scanned pages requiring visual verification. D.C. Bar publication restrictions leave the full current conduct and disciplinary compilations and the Bar’s separate ethics opinions external.

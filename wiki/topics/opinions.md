@@ -3,7 +3,7 @@ type: Checklist
 title: Finding an ethics opinion you can verify
 description: Check the issuer, identifier, source text and status before using an opinion.
 tags: [ethics, research, opinions]
-generated: { by: Codex, at: 2026-12-17T06:01:23Z }
+generated: { by: Codex, at: 2026-12-17T06:40:25Z }
 sources:
   - id: example-skills-ethics-check-ne-references-opinions-index
     kind: authorised-local
@@ -40,6 +40,41 @@ sources:
     pinpoint: 25-01 and related locators
     sha256: 216c93b297ad1139c73c1742e08a94f2359616a538b612b62a7d05fde4f16a9f
     last_checked: 2026-12-16
+  - id: example-skills-ethics-check-al-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-al/BUILD-NOTES.md
+    title: Alabama build notes
+    pinpoint: Opinion coverage and publication terms
+    sha256: 712e55cb25227e976ea3900eeb10e8575bdad6af4342cee02dc82f34159b071e
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-fl-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-fl/BUILD-NOTES.md
+    title: Florida build notes
+    pinpoint: Opinion coverage and publication terms
+    sha256: ce482a7f33ef2093ee7bd5cbbb02edfe17ba33a12cb939a0ff40b3ca6de81754
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-nc-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-nc/BUILD-NOTES.md
+    title: North Carolina build notes
+    pinpoint: Opinion coverage and publication terms
+    sha256: 35e8192b48eabd60dcf07d29bc89b019a5655fe213d4b6cbe9dce68cf8289c6a
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-ny-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ny/BUILD-NOTES.md
+    title: New York build notes
+    pinpoint: Opinion coverage and publication terms
+    sha256: 19f4d4ba4e064715ffd754547aab3b45ed5728e780bc3e15188fc84ba7cc3faf
+    last_checked: 2026-12-16
+  - id: example-skills-ethics-check-or-build-notes
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-or/BUILD-NOTES.md
+    title: Oregon build notes
+    pinpoint: Opinion coverage and publication terms
+    sha256: 6401fde1301d28448b80cd5bf8968cee40d279aeca465ed242feefeba441be97
+    last_checked: 2026-12-16
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Check the issuer, identifier, source text and status before using an opinion.
@@ -51,6 +86,15 @@ origin: seeded
 [Wiki index](../index.md) · [Rule editions](editions.md) · [Client funds](client-funds.md)
 
 An opinion search can return the wrong issuer, a misleading summary or a status entry with no text. Track the **issuer, number, document, revision and status date** separately. These examples come from the local library.
+
+## Which texts can I share?
+
+The [38-jurisdiction review](../reuse/index.md) separates the material available in each skill from the publisher’s terms. Check the original notice and the date before reusing any part of a document.
+
+- [North Carolina](../jurisdictions/nc.md) permits reprinting adopted opinions with attribution. The skill contains 48 selected opinions.
+- [Oregon](../jurisdictions/or.md) limits use to informational, noncommercial purposes. Keep the entire notice with any excerpt. Third-party material can have separate restrictions.
+- [New York](../jurisdictions/ny.md) supplies 45 historical answers from a 1919 printing. Its age tells you nothing about rights in modern opinions.
+- [Alabama](../jurisdictions/al.md) includes two informal replies in court opinions. [Florida](../jurisdictions/fl.md) supplies three court-approved unlicensed practice opinions. Retrieve the separate formal or professional ethics series from the respective Bar.
 
 ## A number with two different subjects
 
@@ -77,7 +121,7 @@ Keep both source identifiers. Compare the publisher’s index and the two origin
 
 | Question | What the files show | Next check |
 |---|---|---|
-| Which committee? | The [District of Columbia](../jurisdictions/dc.md) [index](../../example-skills/ethics-check-dc/references/opinions-index.md) lists 24 unauthorized practice opinions and an advisory letter. The [collection record](../../example-skills/ethics-check-dc/BUILD-NOTES.md) identifies 17 opinion texts. | For a D.C. Bar Legal Ethics Committee question, follow the separate publication leads. That series has no entries in this index. |
+| Which committee? | The [District of Columbia](../jurisdictions/dc.md) [index](../../example-skills/ethics-check-dc/references/opinions-index.md) lists 24 unauthorized practice opinions and an advisory letter. The [collection record](../../example-skills/ethics-check-dc/BUILD-NOTES.md) identifies 17 native texts and [seven scanned opinions plus a letter](../../example-skills/ethics-check-dc/references/upl-scans.md). | For a D.C. Bar Legal Ethics Committee question, follow the separate publication leads. That series has no entries in this index. |
 | How recent is the status? | The [Ohio](../jurisdictions/oh.md) [index](../../example-skills/ethics-check-oh/references/opinions-index.md) marks 2017-08 as current but lacks the text. It lists 2026-03 without a status determination. | The [build notes](../../example-skills/ethics-check-oh/BUILD-NOTES.md) date the status list to April 30, 2025. Retrieve the full opinion and check for subsequent changes independently. |
 | Did the issuer replace it? | The [Hawaiʻi](../jurisdictions/hi.md) [index](../../example-skills/ethics-check-hi/references/opinions-index.md) directs readers from deleted No. 35 to No. 45. Nos. 18 and 22 share a document. | Read the [corresponding text](../../example-skills/ethics-check-hi/references/opinions-full.md) and verify the latest PDF. Review the [different descriptions of an opinion’s weight](../../example-skills/ethics-check-hi/BUILD-NOTES.md) before assigning it legal effect. |
 

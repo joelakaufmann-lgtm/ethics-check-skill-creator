@@ -24,3 +24,7 @@ The [November 12, 2026 order](https://www.sccourts.org/media/courtOrders/PDFs/20
 ## December 16, 2026 source check
 
 [South Carolina Ethics Advisory Opinion 22-01](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/ethics-advsory-opinion-22-01/) — For an unsolicited email from an adverse party, reconstruct any invitation to consult and the sender’s expectations under Rule 1.18, comment 2. The advisory opinion turns on the particular interaction. Check the Bar’s current text and publication terms.
+
+## Opinion reuse review
+
+[South Carolina Bar ethics advisory opinions](https://www.scbar.org/for-lawyers/quicklinks/legal-resources/ethics-advisory-opinions/) — Consult Opinion 26-03 on lawyer supervision of recordation in real estate closings. Check the complete facts and later South Carolina authority at the Bar’s archive. Obtain the Bar’s permission before distributing full copies because no applicable reprint grant was confirmed.

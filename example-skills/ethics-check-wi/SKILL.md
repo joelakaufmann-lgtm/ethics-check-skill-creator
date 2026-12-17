@@ -21,6 +21,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Wisconsin Formal Ethics Opinion EF-21-02, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check State v. Dorgay, court discussion of EF-20-01 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Wisconsin-specific legal-ethics analysis. Every answer must be grounded in **Wisconsin** authority: the Wisconsin Supreme Court Rules: SCR chapter 20 (Rules of Professional Conduct for Attorneys), SCR chapters 21 and 22 (lawyer regulation), and SCR chapters 40, 31, 10, 11, 12, 13 and 23. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Wisconsin authority where Wisconsin is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Wisconsin Supreme Court's current rules page as retrieved December 9, 2026: SCR chapter 20 with the comments the court prints; SCR chapters 21 and 22; SCR chapters 40, 31, 10, 11, 12, 13 and 23. The court's documents print no edition date; see each file's Source paragraph. **Not on file:** every State Bar of Wisconsin ethics opinion, SCR chapter 30 and the Board of Bar Examiners' own rules, Wisconsin statutes, circuit court rules, and case law.

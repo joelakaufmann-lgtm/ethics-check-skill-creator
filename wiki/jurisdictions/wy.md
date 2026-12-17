@@ -3,14 +3,14 @@ type: Checklist
 title: Wyoming
 description: Compare Rule 10 in the older compilation with the January 2026 amendment.
 tags: [ethics, us, partial, wy]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-wy-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wy/BUILD-NOTES.md
     title: Wyoming build notes
     pinpoint: Sources, edition and coverage
-    sha256: 18d32d9972c49ada9bd0bef47d49eea359c967f339f9fde4f5a5726c0183744c
+    sha256: 42ba64e69387f304e5feb7771f79c0cc149a99ea5019a255ffa30fa2e277023a
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Wyoming
@@ -37,6 +37,10 @@ Part 2 retains the earlier edition. Compare the redline in Part 4 and check for 
 ## December 16, 2026 source check
 
 [Wyoming Rule 10 amendment effective January 26, 2026](https://www.wyocourts.gov/app/uploads/2025/11/Order-Amending-Rule-10-for-the-Authorized-Practice-of-Law-Effective-Jan-2026.pdf) — The older compilation omits nonprofit corporations from Rule 10(a). Check the order’s new subsection (c) for board composition, ownership, compensation and professional independence before applying Rule 5.4. The order supplies court text only and leaves advisory opinion coverage unresolved.
+
+## Opinion reuse review
+
+[Wyoming State Bar client-file retention guidance](https://www.wyomingbar.org/for-lawyers/lawyer-resources/client-file-retention/) — Check Rule 1.15A against the file type, client instructions and preservation duties. The Bar describes its Ethics Hotline as informational and nonbinding. No public series of formal lawyer opinions cleared for redistribution was verified.
 
 ## Where to search
 

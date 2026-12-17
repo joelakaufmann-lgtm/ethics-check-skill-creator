@@ -14,6 +14,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Virgin Islands Supreme Court Rule 212, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Sekou v. Moorhead, 2020 VI 4 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 Start with the Supreme Court of the Virgin Islands, the applicable statutes, orders and controlling decisions. This partial collection contains **historical court texts** without a complete amendment history. Check the [rules library](https://www.vicourts.org/rules) and [promulgation orders](https://supreme.vicourts.org/offices_of_the_court/office_of_the_clerk/promulgation_and_administrative_orders) for the relevant dates. A file date cannot establish which version governs.
 
 ## Establish coverage and authority
@@ -36,6 +38,8 @@ Start with the Supreme Court of the Virgin Islands, the applicable statutes, ord
 **Conflicting institutional descriptions.** The [Supreme Court](https://supreme.vicourts.org/offices_of_the_court/office_of_disciplinary_counsel/attorney_discipline) and Rule 207.2 identify the Board on Professional Responsibility. A [general Judiciary page](https://www.vicourts.org/professional_regulation/office_of_disciplinary_counsel/attorney_discipline) describes a Bar committee. Do not merge the two descriptions. Verify the current rule, official recipient and filing method with the Office of Disciplinary Counsel.
 
 ## Advise within the evidence
+
+Read `references/ethics-ruling.md` for Sekou v. Moorhead, 2020 VI 4. Compare the Rule 211.1.7 analysis in majority footnote 4 with Justice Swan’s separate opinion on PDF pages 40–41. Identify each client and any direct adversity before assessing disqualification.
 
 Read `references/opinions-index.md` and `references/opinions-full.md` for research leads and omissions. No public series of lawyer advisory opinions was confirmed for this build. Distinguish adjudicated discipline from advice. Check later treatment before citing a decision.
 

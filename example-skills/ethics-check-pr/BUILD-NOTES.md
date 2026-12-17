@@ -1,6 +1,6 @@
 # ethics-check-pr — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pr.py`, `tools/jurisdictions/pr.py`). **Status: Partial.** Conduct rules (with comentarios), disciplinary procedure and admission rules are on file in Spanish. No ethics opinions or decisions.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pr.py`, `tools/jurisdictions/pr.py`). **Status: Partial.** Conduct rules (with comentarios), disciplinary procedure and admission rules are on file in Spanish. One [disciplinary decision](references/ethics-ruling.md) under the former code is included. No advisory opinions are bundled.
 
 ## Which rules are in force (established from the Tribunal Supremo's site)
 
@@ -21,13 +21,13 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page run
 
 ## Rights check (2026-12-09)
 
-All bundled text is rules and regulations adopted by the Tribunal Supremo de Puerto Rico and published on the Poder Judicial's own site. The site's robots file disallows only `/wp-admin/`. The rules compilation carries the note that it is an official document of the Tribunal Supremo subject to changes and corrections in the official compilation and publication process. No bar-authored material is bundled. The Colegio de Abogados y Abogadas site was not read.
+The original December 9 build contains rules and regulations adopted by the Tribunal Supremo de Puerto Rico and published on the Poder Judicial's own site. The site's robots file disallows only `/wp-admin/`. The rules compilation carries the note that it is an official document of the Tribunal Supremo subject to changes and corrections in the official compilation and publication process. No bar-authored material is bundled. The Colegio de Abogados y Abogadas site was not read.
 
 ## Known gaps and cautions
 
-1. **No opinions or decisions.** No advisory ethics opinions were found on the court's site. Tribunal Supremo disciplinary decisions are not bundled.
+1. **No advisory opinions.** The one disciplinary decision, 2024 TSPR 118, applies the former Cánones. Verify Canon 35 against the judicial text on PDF pages 2 and 13 because the preliminary summary lists 25.
 2. Amendments after each compilation were not checked: the Reglas (after September 2025), the Reglamento del Tribunal Supremo (after June 2023), the admission regulation (after October 2022). Whether the Tribunal has approved the referral-service criteria for Regla 7.2(b)(2) or adopted separate disciplinary procedure rules is not confirmed.
-3. Not on file: the full Resolución ER-2025-02 (78 scanned pages, including separate opinions), the court's English version of the rules, the Ley Notarial and Reglamento Notarial, the continuing legal education regulation, the rest of the Reglamento del Tribunal Supremo, statutes, case law.
+3. Not on file: the full Resolución ER-2025-02 (78 scanned pages, including separate opinions), the court's English version of the rules, the Ley Notarial and Reglamento Notarial, the continuing legal education regulation, the rest of the Reglamento del Tribunal Supremo, statutes, other case law.
 4. Regla 14 of the Reglamento del Tribunal Supremo was compiled before the new Reglas and may still refer to the former code.
 5. Footnotes of the Reglamento del Tribunal Supremo appear where the page layout put them.
 
@@ -40,3 +40,7 @@ All bundled text is rules and regulations adopted by the Tribunal Supremo de Pue
 ## December 16, 2026 source check
 
 [Puerto Rico ER-2025-02 special education requirement](https://poderjudicial.pr/tribunal-supremo/programa-de-educacion-juridica-continua/requisito-especial/) — The court’s program describes a one-time six-credit requirement on the new conduct rules, with exceptions. Check the lawyer’s status, qualifying courses and proof of compliance by December 31, 2026, even if ordinary credits are complete. Confirm any extension directly with the program.
+
+## Opinion reuse review
+
+[In re Santiago Maldonado, 2024 TSPR 118](https://dts.poderjudicial.pr/ts/2024/2024tspr118.pdf) — This disciplinary decision applies the former Canons. Use the body and judgment in Spanish to check the cited Canons, then identify the rules governing the date at issue. Check separately with the Colegio for any published Comisión de Ética consultations and reuse terms. No redistributable advisory collection was confirmed.

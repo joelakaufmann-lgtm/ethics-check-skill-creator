@@ -70,6 +70,14 @@ The rule list was discovered from search results and cross-references, **not** f
 
 A browser save (or official PDF) of SCR 3.130 with Commentary from https://govt.westlaw.com/kyrules/Index , or at least of SCR 3.130(1.15) and the SCR 3.130 table of contents; then the SCR 3 discipline rules and SCR 2 admission rules.
 
+## Judicial review supplement · December 16, 2026
+
+Two [Supreme Court decisions](references/court-review.md) address E-423 and E-435. Separate the partial vacatur of E-423 on grand jury practice from the ruling on ineffective-assistance waivers in E-435. These are judicial opinions, separate from the committees’ own publications. The skill remains Partial. Only court text is reproduced. Verify against the final reporter and check subsequent treatment before quoting. Descrybe copies are unconfirmed. The case IDs and PDF hashes are in the supplement. Rebuild with `tools/build_advisories.py ky SOURCE STAGE` using Poppler and the Descrybe research copies named by case ID with the .pdf extension.
+
 ## December 16, 2026 source check
 
 [Kentucky Supreme Court Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=51) — The order renumbers SCR 3.130(1.15) as 3.06(1.15) effective July 1, 2027, subject to further order. For earlier conduct, obtain the applicable safekeeping text separately. The future text cannot fill the current trust-account gap.
+
+## Opinion reuse review
+
+[Kentucky Bar Association ethics opinions](https://kybar.org/For-Members/Rules-Ethics-Information/Ethics-Opinions) — The Kentucky Supreme Court vacated parts of E-423 on grand jury practice and upheld E-435 on plea waivers. The included judicial opinions are court texts from Descrybe and require comparison to final copies. The KBA opinions themselves require separate reuse clearance.

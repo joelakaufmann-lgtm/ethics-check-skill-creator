@@ -30,6 +30,8 @@ DATA = dict(
 
 ## Advise within the evidence
 
+Read `references/ethics-ruling.md` for Sekou v. Moorhead, 2020 VI 4. Compare the Rule 211.1.7 analysis in majority footnote 4 with Justice Swan’s separate opinion on PDF pages 40–41. Identify each client and any direct adversity before assessing disqualification.
+
 Read `references/opinions-index.md` and `references/opinions-full.md` for research leads and omissions. No public series of lawyer advisory opinions was confirmed for this build. Distinguish adjudicated discipline from advice. Check later treatment before citing a decision.
 
 Provide the provisional answer, relevant facts and unknowns, exact local pinpoints and edition, competing readings, risks, protective steps and sources still needed. Label what comes only from the historical copy. Never invent quotations, permissions, deadlines or opinion holdings. Keep client identifiers out of the analysis and refer unresolved urgent issues to qualified territorial counsel.""")

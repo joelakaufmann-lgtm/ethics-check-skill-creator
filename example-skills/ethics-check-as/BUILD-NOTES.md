@@ -41,3 +41,7 @@ Read: the robots file of asbar.org (no path disallowed). The site footer reads "
 ## December 16, 2026 source check
 
 [American Samoa High Court Rule 104](https://asbar.org/high-court-rules/) — Rule 104 makes the ABA Model Rules governing standards for attorneys and legal practitioners. This copy does not identify a specific edition. Confirm the applicable edition and local modifications with the High Court and consult the authorized ABA text for any quotation.
+
+## Opinion reuse review
+
+[American Samoa Government v. Amani](https://asbar.org/case-law/2asr3d71/) — Use the High Court decision to research appointed counsel, conflicts and withdrawal. The Bar’s grievance page points researchers to ABA services. Neither source establishes a locally issued advisory collection or permission to copy ABA opinions.

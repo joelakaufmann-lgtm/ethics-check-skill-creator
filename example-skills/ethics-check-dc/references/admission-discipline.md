@@ -1,6 +1,6 @@
 # District of Columbia Court of Appeals Rules on Admission and Unauthorized Practice (D.C. App. R. 46, 46-A, 46-B, 48, 49)
 
-<!-- MATERIALS STATUS (2026-12-10): ON FILE in full: D.C. App. R. 46, 46-A, 46-B, 48 and 49 (Rule 49 with its Commentary). NOT ON FILE: every other rule of the court, the Rules Governing the District of Columbia Bar, and the D.C. Rules of Professional Conduct. -->
+<!-- MATERIALS STATUS (2026-12-10): ON FILE in full: D.C. App. R. 46, 46-A, 46-B, 48 and 49 (Rule 49 with its Commentary). For historical amendments to conduct rules and disciplinary procedure, see conduct-orders.md and rule-xi-2008.md. -->
 
 **Source:** District of Columbia Courts, "Rules of the DC Court of Appeals", https://www.dccourts.gov/court-of-appeals/court-of-appeals-resources/rules-of-the-dc-court-of-appeals (page marked "Last Updated : 02/04/2026"), one PDF per rule, saved through a browser on 2026-12-10. The PDFs print no edition or effective date; the table gives the date inside each file's properties, which is when the file was made and not an effective date. Amendment orders were not compared against this text. Text extracted with `pdftotext -layout`; bare page numbers removed; `## Rule` markers added, and one `## Rule 49 Commentary` marker where the source has the heading "COMMENTARY". Nothing reworded.
 

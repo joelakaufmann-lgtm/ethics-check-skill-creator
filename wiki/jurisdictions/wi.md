@@ -3,14 +3,14 @@ type: Checklist
 title: Wisconsin
 description: Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 tags: [ethics, us, partial, wi]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-wi-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-wi/BUILD-NOTES.md
     title: Wisconsin build notes
     pinpoint: Sources, edition and coverage
-    sha256: 3bf7d67226f0e883c82be60eab214696148f17d2824166b9634a8691c9e13c97
+    sha256: 25a63733bb49801684bdfe14326d9ae27f23215094c101102f6ccdd07b09d8be
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Wisconsin
@@ -37,6 +37,10 @@ Trace amendments to SCR 20:1.15, 20:1.0 and 20:8.4 through court orders. The cou
 ## December 16, 2026 source check
 
 [Wisconsin Formal Ethics Opinion EF-21-02](https://www.wisbar.org/formembers/ethics/Ethics%20Opinions/EF-21-02%20Working%20Remotely.pdf) — For remote practice, map who can see or hear client communications and how staff are supervised. Compare SCR 20:1.6, 20:5.1 and 20:5.3 with the actual controls. Consult the State Bar’s original because its terms restrict copying.
+
+## Opinion reuse review
+
+[State v. Dorgay, court discussion of EF-20-01](https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=806115#page=9) — The Wisconsin Court of Appeals discusses the Bar’s 2020 guidance in footnote 5. Check the specific conflict and representation after a grievance, then verify the decision’s publication and citation status. The opinion itself remains with the State Bar, whose terms restrict copying.
 
 ## Where to search
 

@@ -3,14 +3,14 @@ type: Checklist
 title: Pennsylvania
 description: Resolve the duplicate Rule 403 headings in Chapter 83.
 tags: [ethics, us, partial, pa]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-pa-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-pa/BUILD-NOTES.md
     title: Pennsylvania build notes
     pinpoint: Sources, edition and coverage
-    sha256: ad67181cc41f0cf954be2fab1e67f404a5d95c9a2aa14a370b1a2af680c9381a
+    sha256: 05243c18516637423597d1bdda861f20192ceeff23f9384d330dd2c781db734e
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Pennsylvania
@@ -19,7 +19,7 @@ trigger: Resolve the duplicate Rule 403 headings in Chapter 83.
 origin: seeded
 code: pa
 coverage: Partial
-opinions: No texts
+opinions: Index only
 ---
 
 # Pennsylvania
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-pa](../../example-skills/ethics-check-pa/SKILL.md) · [Build notes](../../example-skills/ethics-check-pa/BUILD-NOTES.md)
 
-Chapters 71, 81, 82 and 83 of 204 Pa. Code cover conduct, IOLTA, discipline, admission and CLE through October 3, 2026. No opinions are bundled. [Library entry](../../example-skills/README.md)
+Chapters 71, 81, 82 and 83 of 204 Pa. Code cover conduct, IOLTA, discipline, admission and CLE through October 3, 2026. Two published opinions have links only. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Verify Chapter 83’s two Rule 403 headings, one reserved and one for emeritus s
 ## December 16, 2026 source check
 
 [Pennsylvania and Philadelphia Joint Formal Opinion 2024-200](https://www.padisciplinaryboard.org/attorney-news-june-2024) — The Disciplinary Board’s June 2024 bulletin links the two associations’ AI opinion and identifies it as advisory. Before filing, verify each citation against the original decision and apply Pennsylvania Rule 3.3. Obtain the full opinion from the publisher and check reuse terms.
+
+## Opinion reuse review
+
+[Pennsylvania Disciplinary Board attorney resources](https://www.padisciplinaryboard.org/for-attorneys/resources) — The Board and Office of Disciplinary Counsel decline case-specific ethics advice and direct lawyers to other resources, including the Pennsylvania Bar Association. Check the named issuer of a joint opinion such as 2024-200 and obtain publication terms from the participating associations. The Board’s case search covers a different collection.
 
 ## Where to search
 
@@ -47,7 +51,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-pa/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-pa/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-pa/references/disciplinary-procedure.md) | Procedure and source notes |
-| [Opinion leads](../../example-skills/ethics-check-pa/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-pa/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion leads](../../example-skills/ethics-check-pa/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-pa/references/opinions-full.md) | 2020-300 and Joint 2024-200, links only |
 
 ## Compare
 

@@ -60,3 +60,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 ## December 16, 2026 source check
 
 [Iowa Court Rules Chapter 38](https://www.legis.iowa.gov/docs/ACO/CR/LINC/11-30-2026.chapter.38.pdf) — For an unauthorized-practice complaint, check Commission jurisdiction under rule 38.1 before using the complaint, investigation and confidentiality provisions in rules 38.5–38.8. Compare chapter 37 and the separate lawyer discipline process. Bar advisory opinions remain external under the association’s terms.
+
+## Opinion reuse review
+
+[Iowa Supreme Court Attorney Disciplinary Board v. Willey, No. 21-0214, pp. 9–10](https://www.iowacourts.gov/courtcases/13956/embed/SupremeCourtOpinion#page=9) — Willey addresses Iowa State Bar Ethics Opinion 15-03 on privilege and distinguishes the former court board’s pre-July 2005 authority from the voluntary association’s guidance. Check current Rule 34.7 before identifying the issuer. The court’s discussion does not supply the full advisory text, and Bar reuse remains restricted.

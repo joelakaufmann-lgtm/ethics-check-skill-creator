@@ -1,6 +1,6 @@
 # ethics-check-pa — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pa.py`, `tools/jurisdictions/pa.py`). **Status: Partial.** Conduct, discipline, admission and CLE rules are on file in full. No ethics opinions.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pa.py`, `tools/jurisdictions/pa.py`). **Status: Partial.** Conduct, discipline, admission and CLE rules are on file in full. Two bar opinions indexed, no opinion texts.
 
 ## Sources
 
@@ -20,7 +20,7 @@ The site's footer states: "No part of the information on this site may be reprod
 
 ## Known gaps and cautions
 
-1. **No ethics opinions.** The publishers were not confirmed and their terms were not read. `opinions-index.md` says so.
+1. **No ethics opinion texts.** The December 16 review identified the PBA committee and its Philadelphia co-issuer on the AI opinion. Both indexed opinions require separate reuse clearance.
 2. Not on file: Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, case law.
 3. Paragraph indentation from the Code is not preserved; rely on the subdivision letters and numbers.
 4. Chapter 83 has two headings numbered Rule 403 in the source (one reserved, one "Emeritus Status"); both are kept.
@@ -29,9 +29,13 @@ The site's footer states: "No part of the information on this site may be reprod
 ## Verification
 
 - Section counts match the section-break markers in each source page (94, 56, 34, 32).
-- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text, except the names of the opinion publishers, which are labelled unconfirmed.
+- Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text, with the opinion issuers checked separately against the linked sources.
 - Not done: comparison against the Code's PDF edition.
 
 ## December 16, 2026 source check
 
 [Pennsylvania and Philadelphia Joint Formal Opinion 2024-200](https://www.padisciplinaryboard.org/attorney-news-june-2024) — The Disciplinary Board’s June 2024 bulletin links the two associations’ AI opinion and identifies it as advisory. Before filing, verify each citation against the original decision and apply Pennsylvania Rule 3.3. Obtain the full opinion from the publisher and check reuse terms.
+
+## Opinion reuse review
+
+[Pennsylvania Disciplinary Board attorney resources](https://www.padisciplinaryboard.org/for-attorneys/resources) — The Board and Office of Disciplinary Counsel decline case-specific ethics advice and direct lawyers to other resources, including the Pennsylvania Bar Association. Check the named issuer of a joint opinion such as 2024-200 and obtain publication terms from the participating associations. The Board’s case search covers a different collection.

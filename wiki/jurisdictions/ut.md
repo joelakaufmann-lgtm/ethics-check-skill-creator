@@ -3,14 +3,14 @@ type: Checklist
 title: Utah
 description: Check Standing Order 15 and the first page of advisory opinion listings.
 tags: [ethics, us, partial, ut]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-ut-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ut/BUILD-NOTES.md
     title: Utah build notes
     pinpoint: Sources, edition and coverage
-    sha256: dcb8085a766a4f6d6a850ab91642351c2055e32524302118e005141e6a829451
+    sha256: fe894cf1295c99241a8357890d1f8b444513ec1956d865f17e00df46150c227c
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Utah
@@ -37,6 +37,10 @@ Check Rule 3-7.6 against Supreme Court orders. It appears without an effective d
 ## December 16, 2026 source check
 
 [Standing Order 15](https://legacy.utcourts.gov/rules/urapdocs/15.pdf) — Read the September 2022 order with Rules 3-1.5 and 4-802 and check for amendments. Review pages 2–18 of the Bar directory and verify permission before collecting opinion text.
+
+## Opinion reuse review
+
+[Utah Opinion 25-02 and later Rule 3-5.8](https://legacy.utcourts.gov/rules/view.php?rule=3-5.8&type=scrp) — The August 2025 referral-fee PDF flags a proposal that preceded Rule 3-5.8, effective November 1, 2026. The court webpage and local rule both break off in paragraph (b), so obtain the signed order before advising. The Bar offers no express redistribution grant for the opinion.
 
 ## Where to search
 

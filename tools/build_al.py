@@ -99,11 +99,13 @@ assert stated and int(stated.group(1)) == len(rows)
 LIST = 'https://www.alabar.org/office-of-general-counsel/formal-opinions/'
 open(f'{out}/opinions-index.md', 'w').write(f"""# Alabama State Bar Formal Opinions: Index (identifiers and links only)
 
-<!-- MATERIALS STATUS ({RET}): INDEX ONLY. {len(rows)} formal opinions listed by number and title with links. NO opinion text is bundled. -->
+<!-- MATERIALS STATUS ({RET}): INDEX ONLY. {len(rows)} formal opinions listed by number and title with links. Formal texts are excluded. See ogc-letters.md for informal advice reproduced in court decisions. -->
 
 **Source:** Alabama State Bar, Office of General Counsel, "Opinions", {LIST} (list pages 1 to {len(pages)}), retrieved {RET}. The page states "There are currently {len(rows)} Formal Opinions." Numbers, titles and addresses are copied from the list as shown, in the list's own order. The list gives no dates, issuing-body names or status notes (withdrawn, superseded, modified) apart from what a title itself says, so none are given here.
 
-The opinion text is **not bundled**: the State Bar's site is marked "© 2026 Alabama State Bar, All Rights Reserved." and no terms permitting reuse were found. Read an opinion at its address before relying on it. Do not state a holding or a date from memory.
+The formal opinion text is **not bundled**: the State Bar's site is marked "© 2026 Alabama State Bar, All Rights Reserved." and no terms permitting reuse were found. Read an opinion at its address before relying on it. Do not state a holding or a date from memory.
+
+For informal advice on arbitrator selection (1999) and discharge of counsel (2017), read [the two Supreme Court decisions](ogc-letters.md). These are separate from this formal index. Check the adverse treatment of the 2017 supermajority clause.
 
 | Number | Title as listed | Opinion page | PDF |
 |---|---|---|---|
@@ -112,5 +114,7 @@ open(f'{out}/opinions-full.md', 'w').write(f"""# Alabama State Bar Formal Opinio
 
 <!-- MATERIALS STATUS ({RET}): NOT BUNDLED. -->
 
-NOT BUNDLED. No opinion text is reproduced in this skill. The Alabama State Bar's site is marked "All Rights Reserved" and no terms permitting reuse were found. `opinions-index.md` lists the {len(rows)} formal opinions by number and title with their addresses at {LIST} . Do not use this file as authority.
+Formal series text is not included. See [the informal letter supplement](ogc-letters.md) for two OGC replies reproduced within Alabama Supreme Court decisions.
+
+The Alabama State Bar's site is marked "All Rights Reserved" and no terms permitting reuse were found. `opinions-index.md` lists the {len(rows)} formal opinions by number and title with their addresses at {LIST} . Read the original before relying on any formal opinion.
 """)

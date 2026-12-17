@@ -3,14 +3,14 @@ type: Checklist
 title: Massachusetts
 description: Check the compilation against the court’s editions and obtain the IOLTA guidelines.
 tags: [ethics, us, partial, ma]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-ma-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ma/BUILD-NOTES.md
     title: Massachusetts build notes
     pinpoint: Sources, edition and coverage
-    sha256: 857da3db8326626b1db4a9af10868c3f8d88ca1dfb61b3c23b353e94a8b7aa42
+    sha256: e7baf23f9fd4180840c926a6226cb5ddc48f7332643dc3d97ef95959cfd63014
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Massachusetts
@@ -37,6 +37,10 @@ Obtain the IOLTA Guidelines separately. Rule 3:07 ends with only a dated referen
 ## December 16, 2026 source check
 
 [Massachusetts Board of Bar Overseers rules](https://bbopublic.massbbo.org/web/f/BBORules.pdf) — The Board publishes separate procedural rules, including §§ 2.11–2.12 on admonition and a respondent’s demand for a hearing. Compare the PDF’s amendment date and later orders with the bundled SJC Rule 4:01 before calculating a deadline. Check republication terms before copying the Board’s compilation.
+
+## Opinion reuse review
+
+[Boston Bar Ethics Committee Opinion 2012-01](https://bostonbar.org/wp-content/uploads/2022/06/opinion-2012-1.pdf) — The committee discusses a prospective client’s consent to a referral-service callback. Identify who initiated the contact, how the referral was made and exactly what the client authorized, then compare the historical citation with the current Rule 7.3. The Boston Bar’s PDF is available to read, with no verified republication licence.
 
 ## Where to search
 

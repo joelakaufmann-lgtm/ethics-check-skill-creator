@@ -27,6 +27,7 @@ HEADINGS = {
     'la': r'Opinion (\S+)', 'me': r'Opinion (#\d+)', 'mi': r'([A-Z]+-\d+)',
     'mn': r'Opinion No\. (\d+)', 'ne': r'Opinion (.+)',
     'nv': r'Document \d+: Opinion_(\d+)_(?!Summary\.pdf)',
+    'ny': r'NYCLA Question (\d+) · ', 'or': r'OSB Formal Opinion (\d{4}-\d+)',
     'oh': r'Opinion (\S+)', 'ri': r'(General Informational Opinion No\. \d+)',
     'tn': r'Formal Ethics Opinion (.+)', 'tx': r'Opinion (\d+(?: Revised)?)',
     'wa': r'WSBA Advisory Op\. (\S+)',
@@ -34,6 +35,17 @@ HEADINGS = {
 
 def check_opinions(d, index, full):
     code = d[-2:]
+    if code == 'az' and '**Index only.**' in full:
+        rows = re.findall(r'^\| (\d{2}-\d{2}) \| \d{4} \|$', index, re.M)
+        if len(rows) != 297 or len(set(rows)) != len(rows) or re.search(r'^## Op\. ', full, re.M):
+            fail(f'{d}: expected 297 distinct historical identifiers and no reproduced opinions')
+        return
+    if code == 'nc':
+        rows = re.findall(r'^\| \[(\d{4} FEO \d+)\]', index, re.M)
+        headers = re.findall(r'^## (\d{4} FEO \d+)$', full, re.M)
+        if not rows or len(set(rows)) != len(rows) or rows != headers:
+            fail(f'{d}: North Carolina adopted opinion identifiers do not match')
+        return
     # LEO numbers can recur after vacatur or revision. Match dated actions.
     if code == 'va':
         rows = re.findall(r'^\| (\d+) \| ([^|]+) \| [^|]+ \| Order text \|', index, re.M)
@@ -88,7 +100,7 @@ def check_opinions(d, index, full):
     missing = set(indexed) - set(sections)
     if extra:
         fail(f'{d}: missing index entries {sorted(extra)[:10]}')
-    # Arizona intentionally reproduces only a selection from its larger index.
+    # Historical Arizona imports included only a selection from the index.
     if missing and code != 'az':
         fail(f'{d}: missing opinion sections {sorted(missing)[:10]}')
 

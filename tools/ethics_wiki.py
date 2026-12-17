@@ -108,26 +108,42 @@ def render_indexes(notes):
             'date of conduct. The labels below describe the library. '
             '[Maine](jurisdictions/me.md) has conflicting coverage labels.', '']
     # Each audited note carries a source link and a specific research check.
-    reviewed = []
-    for n in us:
-        point = re.search(r'^## December 16, 2026 source check\n\n(.+)$', n['body'], re.M)
-        if point:
-            reviewed.append((n, point[1]))
-    changes = [(n, point) for n, point in reviewed if n['coverage'] == 'Complete']
-    home.extend([f"**[U.S. coverage review](coverage/index.md)** · {len(reviewed)} skills reviewed · "
-                 f"{len(changes)} now complete by category", '', links((n for n,_ in changes), ''), ''])
+    def checks(heading):
+        pattern = re.compile(r'^## ' + re.escape(heading) + r'\n\n(.+)$', re.M)
+        return [(n, point[1]) for n in us if (point := pattern.search(n['body']))]
+
+    reviewed = checks('December 16, 2026 source check')
+    opinions = checks('Opinion reuse review')
+    changes = [n for n, _ in opinions if n['coverage'] == 'Complete']
+    home.extend([f"**[Opinion reuse review](reuse/index.md)** · {len(opinions)} skills reviewed · "
+                 f"{len(changes)} now complete by category", '', links(changes, ''), '',
+                 'New York has historical answers only. Florida covers unlicensed practice and Alabama '
+                 'includes informal replies. See the review for publisher terms and series limits.', '',
+                 f'[U.S. coverage review](coverage/index.md) · {len(reviewed)} earlier source checks', ''])
+    reuse = ['# Opinion reuse review', '',
+             '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
+             '[Remaining research](../../docs/jurisdictions-needed.md)', '',
+             f'December 16, 2026 · **{len(opinions)} previously partial skills** reviewed. '
+             f'The U.S. directory now lists **{counts["Complete"]} complete** and **{counts["Partial"]} partial**.', '',
+             'Complete means the download includes some material in each of four categories. '
+             'Check the issuer and time period before using an opinion. Court decisions discussing advice '
+             'and links to an index alone do not fill the opinion category.', '',
+             'Check [publisher restrictions](../../example-skills/TERMS-AUDIT.md) before sharing. '
+             'Retain the entire Oregon notice for informational, noncommercial use. '
+             'Credit the North Carolina State Bar when reprinting its adopted opinions.']
     coverage = ['# U.S. coverage review', '', '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
-                '[Remaining research](../../docs/jurisdictions-needed.md)', '',
+                '[Opinion reuse review](../reuse/index.md) · [Remaining research](../../docs/jurisdictions-needed.md)', '',
                 f'December 16, 2026 · Reviewed **{len(reviewed)} previously partial skills**. '
                 f'The full directory now lists {counts["Complete"]} complete and {counts["Partial"]} partial.', '',
                 'A complete skill has material for conduct, admission, discipline and opinions. '
                 'An index alone leaves a gap. Check the date, issuing body, amendments and any limits on reuse. '
                 'Select the jurisdiction to inspect its references or download the package directly.']
     for status, heading in [('Complete', 'Now complete by category'), ('Partial', 'Still partial')]:
-        group = [(n, point) for n, point in reviewed if n['coverage'] == status]
-        coverage.extend(['', f'## {heading} · {len(group)}', '',
+        for page, rows in [(coverage, reviewed), (reuse, opinions)]:
+            group = [(n, point) for n, point in rows if n['coverage'] == status]
+            page.extend(['', f'## {heading} · {len(group)}', '',
                          '| Jurisdiction | Source and next check |', '|---|---|'])
-        coverage.extend(f"| {entry(n)} | {point} |" for n, point in group)
+            page.extend(f"| {entry(n)} | {point} |" for n, point in group)
     home.extend(['## Start with a question', ''])
     guides = ['# Research topics', '', '[Home](../index.md) · [Jurisdictions](../jurisdictions/index.md)', '']
     for n in topics:
@@ -138,7 +154,7 @@ def render_indexes(notes):
                  f"**{counts['Complete']} complete** by category · **{counts['Partial']} partial** · "
                  f"**{len(us)-len(stubs)} installable**. Check edition limits even when every category has material.", ''])
     directory = ['# Jurisdiction and skill directory', '',
-                 '[Home](../index.md) · [U.S. coverage review](../coverage/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
+                 '[Home](../index.md) · [Opinion reuse review](../reuse/index.md) · [U.S. coverage review](../coverage/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
                  '## United States', '',
                  'Choose a jurisdiction to see its files. “Texts” means at least some opinion material '
                  'is present, possibly for a specialist committee only. Check revisions and gaps. '
@@ -174,11 +190,11 @@ def render_indexes(notes):
     review.extend(['', '## Where a source is missing', ''])
     if stubs:
         review.extend(['**Stubs** — ' + links(stubs), ''])
-    review.extend(['**U.S. coverage** — [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
+    review.extend(['**U.S. coverage** — [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
                    '**Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), '
                    '[Missouri](../jurisdictions/mo.md) and [New Jersey](../jurisdictions/nj.md) '
                    'have conduct text awaiting confirmation. '
-                   '[New York](../jurisdictions/ny.md) flags six Judiciary Law sections and [Georgia](../jurisdictions/ga.md) flags five judicial research copies. '
+                   '[Georgia](../jurisdictions/ga.md) flags five judicial research copies. '
                    'See the [library warnings](../../example-skills/README.md).', '',
                    '**International source gaps** — the [collection record](../../example-skills/INTERNATIONAL-COLLECTION.md) '
                    'reports no local publication obtained for ' +
@@ -208,7 +224,8 @@ def render_indexes(notes):
         sources.append(f'| {entry(n)} | {records} |')
     return {key: '\n'.join(value).strip()+'\n' for key,value in {
         'index.md':home, 'topics/index.md':guides, 'jurisdictions/index.md':directory,
-        'coverage/index.md':coverage, 'review/index.md':review, 'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
+        'coverage/index.md':coverage, 'reuse/index.md':reuse, 'review/index.md':review,
+        'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
 
 
 def resolve(path, target):

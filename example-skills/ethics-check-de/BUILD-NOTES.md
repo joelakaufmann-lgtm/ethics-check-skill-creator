@@ -55,3 +55,7 @@ A browser-saved copy of the DSBA opinion PDFs would not by itself allow bundling
 ## December 16, 2026 source check
 
 [Supreme Court amendment, paragraph 2](https://courts.delaware.gov/forms/download.aspx?id=297268) — Compare the redline in Rule 5.5(d)(1) with the clean reference to Rule 55.1 as a whole. Obtain the applicable Bar opinion from its publisher and confirm reuse rights.
+
+## Opinion reuse review
+
+[Delaware State Bar Association Committee on Professional Ethics](https://www.dsba.org/sections-committees/standing-committees/professional-ethics/) — The association distinguishes its committee from the Supreme Court. Keep the 80 opinion numbers as locators pending reuse permission. The restriction on advisory opinions by the court’s unauthorized practice board concerns a different body.

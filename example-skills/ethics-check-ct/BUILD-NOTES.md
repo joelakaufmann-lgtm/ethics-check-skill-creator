@@ -39,3 +39,7 @@ Method: the Practice Book is printed in two columns. `pdftotext`'s reading-order
 ## December 16, 2026 source check
 
 [Connecticut Bar Informal Opinion 25-4](https://www.ctbar.org/docs/default-source/publications/ethics-opinions-informal-opinions/2025-opinions/ethics-opinion-2025-4.pdf) — In a public agency setting, separate firsthand knowledge of misconduct from allegations and identify information covered by confidentiality. Compare Rule 8.3(a) and its exceptions with the committee’s factual assumptions. Read the original online because reuse permission remains unconfirmed.
+
+## Opinion reuse review
+
+[Connecticut Bar Informal Opinion 24-1](https://www.ctbar.org/docs/default-source/publications/ethics-opinions-informal-opinions/2024-opinions/ethics-opinion-2024-01-on-cba-letterhead.pdf) — The committee addresses Rule 3.7 in a child-protection matter involving a fundraising campaign. Test whether counsel would be a necessary witness and compare the exceptions. Consult the PDF online pending reuse clearance, and distinguish the separate advertising process in Practice Book § 2-28B.

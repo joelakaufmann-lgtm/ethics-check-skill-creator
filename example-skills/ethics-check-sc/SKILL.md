@@ -13,6 +13,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving South Carolina Ethics Advisory Opinion 22-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check South Carolina Bar ethics advisory opinions and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 Use the South Carolina Supreme Court’s rules, orders and controlling decisions for the relevant date. This partial collection reproduces a December 12, 2026 capture of the [Judicial Branch’s Part IV](https://www.sccourts.org/resources/judicial-community/court-rules/). Confirm changes in the [orders directory](https://www.sccourts.org/opinions-orders/court-orders/court-rule-maintenance/). Forms, appendices, full opinions, statutes, case law and later changes require separate research.
 
 ## Identify the relationship

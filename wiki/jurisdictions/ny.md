@@ -1,44 +1,48 @@
 ---
 type: Checklist
 title: New York
-description: Trace the missing withdrawal and discipline amendments through the joint orders.
-tags: [ethics, us, partial, ny]
-generated: { by: Codex, at: 2026-12-17T06:03:29Z }
+description: Read historical NYCLA answers separately from modern rules and association guidance.
+tags: [ethics, us, complete, ny]
+generated: { by: Codex, at: 2026-12-17T06:40:25Z }
 sources:
   - id: example-skills-ethics-check-ny-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ny/BUILD-NOTES.md
     title: New York build notes
     pinpoint: Sources, edition and coverage
-    sha256: 80daccc9056d0cf529cc0345631a5aa1df30d3244c7b58836b988ff26f932afc
+    sha256: 19f4d4ba4e064715ffd754547aab3b45ed5728e780bc3e15188fc84ba7cc3faf
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: New York
 document_kind: research-guide
-trigger: Trace the missing withdrawal and discipline amendments through the joint orders.
+trigger: Read historical NYCLA answers separately from modern rules and association guidance.
 origin: seeded
 code: ny
-coverage: Partial
-opinions: No texts
+coverage: Complete
+opinions: Texts
 ---
 
 # New York
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Partial** · [ethics-check-ny](../../example-skills/ethics-check-ny/SKILL.md) · [Build notes](../../example-skills/ethics-check-ny/BUILD-NOTES.md)
+**Complete** · [ethics-check-ny](../../example-skills/ethics-check-ny/SKILL.md) · [Build notes](../../example-skills/ethics-check-ny/BUILD-NOTES.md)
 
-> **Open question.** The date on the file differs from the heading inside. [Review the missing amendments](../topics/editions.md) before quoting the local copy.
+> **Open question.** The 2018 discipline text omits the 2021 confidentiality amendment. [Review editions](../topics/editions.md) before quoting the local copy.
 
-The rule file includes NYSBA comments. Part 1240 stops at 2018. The six Judiciary Law sections from Descrybe remain unconfirmed. There are no bundled ethics opinions. [Library entry](../../example-skills/README.md)
+The 45 historical NYCLA answers predate current rules. The 1919 reprint is for historical research only. The skill also includes the July 2026 conduct rules, 15 Senate sections and Part 6000. The discipline compilation stops at 2018. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
-Check the joint orders independently of the NYSBA file label. The label says June 1, 2026, its internal heading says November 10, 2025, and the build identifies a separate July 1, 2026 change to Rule 1.16. [Source record](../../example-skills/ethics-check-ny/BUILD-NOTES.md)
+Check the July 1, 2026 rules-only extract against the court’s orders on Rule 1.16, advertising and Rule 8.4(g). Consult NYSBA commentary separately. [Source record](../../example-skills/ethics-check-ny/BUILD-NOTES.md)
 
 ## December 16, 2026 source check
 
 [NYSBA Ethics Opinion 1271 on referral fees](https://nysba.org/ethics-opinion-1271-sharing-of-legal-fees-with-non-lawyer/) — The August 2024 opinion addresses payments to nonlawyers, referrals and nonrefundable retainers. Identify the payee, how compensation is calculated and what work earns the fee, then compare current Rules 1.5, 5.4 and 7.2. Keep this state association opinion separate from city and county guidance and consult it at the source.
+
+## Opinion reuse review
+
+[NYCLA ethics questions, Appendix B, pp. 333–380](https://archive.org/details/lawbusinessorpro00coheiala/page/333/mode/1up) — Historical research only. Check the scan against the OCR of 45 answers reprinted in 1919. The questions predate the current rules. Obtain modern NYCLA, NYSBA or city bar guidance separately. The download omits private NYSBA commentary and the sample letter. Check the July 2026 rule text against the court’s joint orders.
 
 ## Where to search
 
@@ -49,9 +53,11 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Conduct](../../example-skills/ethics-check-ny/references/rpc.md) | 1.6 · 1.7 · 1.15 |
 | [Admission and related materials](../../example-skills/ethics-check-ny/references/admission-discipline.md) | Part 1215 and leads |
 | [Discipline](../../example-skills/ethics-check-ny/references/disciplinary-procedure.md) | Part 1240, historical edition |
-| [Opinion leads](../../example-skills/ethics-check-ny/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ny/references/opinions-full.md) | No opinion texts bundled |
+| [Opinion index](../../example-skills/ethics-check-ny/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-ny/references/opinions-full.md) | 45 NYCLA questions and answers, historical OCR only |
+| [Four signed joint orders](../../example-skills/ethics-check-ny/references/joint-orders.md) | Court links and notes on the 2026 rules and the 2021 confidentiality amendment |
+| [Board of Law Examiners](../../example-skills/ethics-check-ny/references/board-examiners.md) | 22 NYCRR Part 6000, September 1, 2026 |
 
-[Civility standards](../../example-skills/ethics-check-ny/references/civility-standards.md) · [Historical rules, 2017](../../example-skills/ethics-check-ny/references/rpc-official-2017.md) · [Judiciary Law, unconfirmed sections](../../example-skills/ethics-check-ny/references/judiciary-law.md)
+[Civility standards](../../example-skills/ethics-check-ny/references/civility-standards.md) · [Historical rules, 2017](../../example-skills/ethics-check-ny/references/rpc-official-2017.md) · [Judiciary Law, 15 Senate sections](../../example-skills/ethics-check-ny/references/judiciary-law.md)
 
 ## Compare
 

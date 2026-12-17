@@ -3,14 +3,14 @@ type: Checklist
 title: Kentucky
 description: Keep the July 2027 order separate from the missing current safekeeping rule.
 tags: [ethics, us, partial, ky]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-ky-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-ky/BUILD-NOTES.md
     title: Kentucky build notes
     pinpoint: Sources, edition and coverage
-    sha256: d1e303ba3f9c1b7d2caa6b874c215e5a31d38b1c34121a8ce72d7852a45f82ad
+    sha256: f3d27e835e526742478aeb703fc13e062f3245e254d99d939996df44167035e8
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Kentucky
@@ -28,7 +28,7 @@ opinions: No texts
 
 **Partial** · [ethics-check-ky](../../example-skills/ethics-check-ky/SKILL.md) · [Build notes](../../example-skills/ethics-check-ky/BUILD-NOTES.md)
 
-64 unconfirmed conduct rules via Descrybe. Current Rules 1.15 and 2.2 missing. Order 2026-42 is separate and scheduled for July 1, 2027. [Library entry](../../example-skills/README.md)
+64 unconfirmed conduct rules via Descrybe. Current Rules 1.15 and 2.2 missing. Order 2026-42 is separate and scheduled for July 1, 2027. Two Kentucky Supreme Court reviews of formal ethics opinions. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -37,6 +37,10 @@ Obtain the court’s SCR 3.130 contents and confirm the numbering and text of th
 ## December 16, 2026 source check
 
 [Kentucky Supreme Court Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=51) — The order renumbers SCR 3.130(1.15) as 3.06(1.15) effective July 1, 2027, subject to further order. For earlier conduct, obtain the applicable safekeeping text separately. The future text cannot fill the current trust-account gap.
+
+## Opinion reuse review
+
+[Kentucky Bar Association ethics opinions](https://kybar.org/For-Members/Rules-Ethics-Information/Ethics-Opinions) — The Kentucky Supreme Court vacated parts of E-423 on grand jury practice and upheld E-435 on plea waivers. The included judicial opinions are court texts from Descrybe and require comparison to final copies. The KBA opinions themselves require separate reuse clearance.
 
 ## Where to search
 
@@ -48,6 +52,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 | [Admission and related materials](../../example-skills/ethics-check-ky/references/admission-discipline.md) | Gap record |
 | [Discipline](../../example-skills/ethics-check-ky/references/disciplinary-procedure.md) | Gap record |
 | [Opinion leads](../../example-skills/ethics-check-ky/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-ky/references/opinions-full.md) | No opinion texts bundled |
+| [Review of ethics opinions](../../example-skills/ethics-check-ky/references/court-review.md) | Two Supreme Court decisions. Check the underlying committee opinion separately. |
 | [Order 2026-42, scheduled for July 1, 2027 only](../../example-skills/ethics-check-ky/references/future-order-2027.md) | Supplement · verify scope and date |
 
 ## Compare

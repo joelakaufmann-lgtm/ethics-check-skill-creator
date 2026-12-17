@@ -50,3 +50,7 @@ The rules are rules of the Supreme Court of Missouri (court-adopted). The commen
 ## December 16, 2026 source check
 
 [Missouri Advisory Committee formal opinions](https://mo-legal-ethics.org/formal-opinions-search/) — The Committee identifies formal opinions under Rule 5.30(a) as binding and lists Opinion 128 on nonrefundable fees as amended October 24, 2018. Check that version against Rules 4-1.5 and 4-1.15 and distinguish informal guidance. Consult the publisher’s text directly pending reuse clearance.
+
+## Opinion reuse review
+
+[Missouri Advisory Committee formal opinions](https://mo-legal-ethics.org/formal-opinions-search/) — Check Formal Opinion 128 on nonrefundable fees and its current status under Rule 5.30(a). Distinguish formal opinions from informal advice. No express right to copy the collection was identified, so obtain publication terms from the Advisory Committee.

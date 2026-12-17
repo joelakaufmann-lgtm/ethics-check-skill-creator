@@ -60,7 +60,7 @@ Selected chapters of the Rules Regulating The Florida Bar, edition dated October
 | Chapter 15 (Review of Lawyer Advertisements and Solicitations) | **On file below.** |
 | Chapter 17 (Authorized House Counsel Rule) | **On file below.** |
 | Chapters 2, 6-9, 11-13, 16, 18-21 (bylaws, certification, clients' security fund, referral services, legal services plans, and others) | **Not on file.** https://www.floridabar.org/rules/rrtfb/ |
-| Rules of the Supreme Court Relating to Admissions to the Bar (Florida Board of Bar Examiners) | **Not on file.** https://www.floridabarexam.org/ |
+| Rules of the Supreme Court Relating to Admissions to the Bar (Florida Board of Bar Examiners) | [October 2026 compilation and December transition](court-admission.md) |
 | Pro hac vice (Fla. R. Gen. Prac. & Jud. Admin. 2.510) | **Not on file.** |
 
 Florida calls its program **IOTA** (Interest on Trust Accounts). Trust-account duties are split between Rule 4-1.15 (in `rpc.md`) and Chapter 5 (below); read both.
@@ -91,7 +91,7 @@ open(f'{OUT}/opinions-index.md','w').write(f"""# Florida Ethics Opinions — Ind
 
 **Issuing body:** The Florida Bar Professional Ethics Committee (and, for some opinions, the Board of Governors). Opinions are advisory only.
 
-**Materials status: opinion text is NOT bundled.** The Florida Bar's website states that its content may not be copied or redistributed without the Bar's permission, except as copyright law allows. This index therefore lists only each opinion's number and the address of its official page, taken from the Bar's "Ethics Opinions by Number" list (https://www.floridabar.org/ethics/etopinions/) on 2026-12-09. It contains {len(rows)} entries.
+**Professional Ethics Committee and Board series: links only.** For the separate court-approved Standing Committee on Unlicensed Practice of Law texts see [court advisories](court-advisories.md). The Florida Bar's website states that its content may not be copied or redistributed without the Bar's permission, except as copyright law allows. This index therefore lists only each opinion's number and the address of its official page, taken from the Bar's "Ethics Opinions by Number" list (https://www.floridabar.org/ethics/etopinions/) on 2026-12-09. It contains {len(rows)} entries.
 
 **How to use this file**
 
@@ -107,7 +107,7 @@ open(f'{OUT}/opinions-full.md','w').write(f"""# Florida Ethics Opinions — Full
 
 <!-- MATERIALS STATUS (skill build, 2026-12-09): NOT BUNDLED. -->
 
-**No opinion text is bundled with this skill.** The Florida Bar's website terms restrict copying and redistribution of its content without permission, so this library does not reproduce the opinions.
+**Professional Ethics Committee and Board of Governors series only.** The three separate [court-approved UPL advisory opinions](court-advisories.md) are in a different series. The Florida Bar's website terms restrict copying and redistribution of its content without permission, so this library does not reproduce the opinions.
 
 Retrieve the full text of any opinion from its official page (addresses are in `opinions-index.md`) before citing it. Do not quote or paraphrase a Florida ethics opinion from memory.
 

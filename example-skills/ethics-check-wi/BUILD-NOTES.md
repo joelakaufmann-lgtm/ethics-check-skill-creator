@@ -37,3 +37,7 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers removed; markers
 ## December 16, 2026 source check
 
 [Wisconsin Formal Ethics Opinion EF-21-02](https://www.wisbar.org/formembers/ethics/Ethics%20Opinions/EF-21-02%20Working%20Remotely.pdf) — For remote practice, map who can see or hear client communications and how staff are supervised. Compare SCR 20:1.6, 20:5.1 and 20:5.3 with the actual controls. Consult the State Bar’s original because its terms restrict copying.
+
+## Opinion reuse review
+
+[State v. Dorgay, court discussion of EF-20-01](https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=806115#page=9) — The Wisconsin Court of Appeals discusses the Bar’s 2020 guidance in footnote 5. Check the specific conflict and representation after a grievance, then verify the decision’s publication and citation status. The opinion itself remains with the State Bar, whose terms restrict copying.

@@ -41,3 +41,7 @@ The Rules of the ARDC are published at https://www.iardc.org/Files/Rules_of_the_
 ## December 16, 2026 source check
 
 [Illinois State Bar Association Opinion 26-01](https://www.isba.org/ethics/opinions/2601) — When co-counsel is removed from the Master Roll for MCLE noncompliance, verify the dates and reinstatement status. Evaluate client notice, continued work and Rule 8.3 reporting separately. ISBA’s terms restrict redistribution of the opinion.
+
+## Opinion reuse review
+
+[ISBA Opinion 89-04, July 1989](https://www.isba.org/ethics/opinions/8904) — The ISBA addresses a prosecutor’s communication with a represented defendant who initiated contact. Verify the opinion’s status and compare the historical provisions with current Rule 4.2. ISBA terms require express permission for redistribution, so use the existing 389-entry index and consult the full opinion at the source.

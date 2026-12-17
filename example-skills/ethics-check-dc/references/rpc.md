@@ -1,12 +1,12 @@
-# District of Columbia Rules of Professional Conduct: NOT ON FILE
+# District of Columbia Rules of Professional Conduct: current compilation external
 
-<!-- MATERIALS STATUS (2026-12-10): NOT ON FILE. No rule text and no comment text of the D.C. Rules of Professional Conduct is bundled. This file holds only pointers and the court's list of its own orders about the rules. -->
+<!-- MATERIALS STATUS (2026-12-10): Current compilation external. See conduct-orders.md for historical excerpts. This file holds only pointers and the court's list of its own orders about the rules. -->
 
-**The D.C. Rules of Professional Conduct are not in this skill.** Do not quote, paraphrase or characterize any D.C. conduct rule or comment from memory, and do not substitute the ABA Model Rules. For any conduct-rule question, tell the user the rule text must be read at the official source below.
+**See [selected 2025 orders](conduct-orders.md) for historical research only.** Do not quote, paraphrase or characterize any D.C. conduct rule or comment from memory, and do not substitute the ABA Model Rules. For any conduct-rule question, tell the user the rule text must be read at the official source below.
 
 ## Why
 
-The D.C. Court of Appeals adopts the rules, but the compiled current text with comments is published on the D.C. Bar's site, whose Terms & Conditions (https://www.dcbar.org/terms-conditions, read 2026-12-09) do not allow copying into another work without the D.C. Bar's written consent. The court's own site (https://www.dccourts.gov, read 2026-12-10) does not carry a compiled copy. It carries the orders listed below, which amend single rules at different dates; they were not bundled because no one of them, nor all together, is the current text of the rules.
+The D.C. Court of Appeals adopts the rules, but the compiled current text with comments is published on the D.C. Bar's site, whose Terms & Conditions (https://www.dcbar.org/terms-conditions, read 2026-12-09) do not allow copying into another work without the D.C. Bar's written consent. The court's own site (https://www.dccourts.gov, read 2026-12-10) does not carry a compiled copy. It carries the orders listed below, which amend single rules at different dates. They do not give a consolidated current text.
 
 ## Where the rules are published
 
@@ -34,7 +34,7 @@ The D.C. Court of Appeals adopts the rules, but the compiled current text with c
 | Mar 01, 2011 | No. M-239-11 Proposed Amendment to Comment [5] of Rule 6.1 of the D.C. Rules of Professional Conduct | https://www.dccourts.gov/sites/default/files/2017-06/m-239-11_0.pdf |
 | Aug 01, 2006 | No. M-223-05 Order adopting Revised Rules of Professional Conduct, effective 2/1/07 | https://www.dccourts.gov/sites/default/files/2017-06/M-223-05.Pdf |
 
-Read in this build, not bundled: the order of Apr 08, 2025 (54 pages; its first page has no text layer; it attaches red-line and clean versions of Rules 1.1, 1.6, 4.4, 5.3 and 3.8), the order of May 14, 2025 (9 pages; first page has no text layer; it states "The amendments will go into effect September 15, 2025") and the order of Jul 21, 2025 (2 pages; first page has no text layer).
+The separate historical supplement includes clean attachments from the first two of these orders and a link to the correction. Reviewed sources include the order of Apr 08, 2025 (54 pages; its first page has no text layer; it attaches red-line and clean versions of Rules 1.1, 1.6, 4.4, 5.3 and 3.8), the order of May 14, 2025 (9 pages; first page has no text layer; it states "The amendments will go into effect September 15, 2025") and the order of Jul 21, 2025 (2 pages; first page has no text layer).
 
 The 2006 order is one page and is reproduced here in full, as extracted with `pdftotext -layout`:
 

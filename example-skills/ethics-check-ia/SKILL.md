@@ -21,6 +21,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Iowa Court Rules Chapter 38, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Iowa Supreme Court Attorney Disciplinary Board v. Willey, No. 21-0214, pp. 9–10 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Iowa-specific legal-ethics analysis. Every answer must be grounded in **Iowa** authority: the Iowa Rules of Professional Conduct (Iowa Court Rules chapter 32) and the Iowa Court Rules chapters on attorney discipline, admission and client trust accounts. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Iowa authority where Iowa is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: Iowa Court Rules chapter 32 (Rules of Professional Conduct with comments, chapter dated December 2020), chapters 34, 35 and 36 (discipline, dated October 2025), chapter 31 (admission, dated February 2026), and chapters 33, 37, 39, 41 and 45. The supplement adds chapters 38, 40, 42, 43 and 49 plus chapter 44 through the reservation of rules 44.16–44.20. Access the grant forms in rule 44.21 at the source. Ethics opinions, the Iowa Code and cases remain external.

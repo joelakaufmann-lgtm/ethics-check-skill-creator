@@ -47,3 +47,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 ## December 16, 2026 source check
 
 [Arkansas Bar Association Advisory Opinion 92-01](https://higherlogicdownload.s3.amazonaws.com/ARKBAR/b431bcc7-935d-4530-8c1b-4e305fa123c6/UploadedImages/Ethics%20Advisory%20Opinions/92-01_Referral_Fees.pdf) — For referral fees, start with the 1992 advisory opinion and compare current Rule 1.5(e) before relying on its analysis. Identify the recipients, work allocation, responsibility and client agreement. The association’s opinion remains external pending reuse clearance.
+
+## Opinion reuse review
+
+[In re Office of Ethics Counsel, 2023 Ark. 118](https://law.justia.com/cases/arkansas/supreme-court/2023/2023-ark-118.html) — The Supreme Court ordered the office closed effective August 1, 2023 and placed archived files with the clerk under the confidentiality provisions of OEC Rule 11.B. Do not treat that advice as a public opinion archive. Seek permission for the separate Arkansas Bar Association series, including 94-01 and 95-01.

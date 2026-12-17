@@ -1,5 +1,44 @@
 # Oregon Rules of Professional Conduct
 
+**Oregon State Bar materials. Informational, noncommercial use only.**
+Keep the entire [copyright notice](https://www.osbar.org/copyright.html) below with every copy or excerpt. The project’s software licence grants no additional rights in these materials. Obtain separate authorization for other uses, including commercial use. No rights to third-party material are granted.
+
+### Oregon State Bar
+
+Copyright ©1997-2026
+
+16037 SW Upper Boones Ferry Road (Directions)
+
+Tigard, Oregon 97281
+
+Phone: (503) 620-0222 | (800) 452-8260
+
+Facsimile: (503) 684-1366
+
+E-mail: info@osbar.org
+
+All rights reserved.
+
+The copyright in this World Wide Web Page Set, and in the underlying source HTML files which implement the hypertext features of this World Wide Web Page Set (hereinafter "document set") is owned by the OSB. Any person is hereby authorized to view, reproduce, print, and distribute this document set and/or any portion thereof, pursuant to the following conditions:
+
+The document set or any portion thereof, including the underlying hypertext markup, may be used only for informational purposes;
+
+The document set or any portion thereof, including the underlying hypertext markup, may be used only for non-commercial purposes;
+
+Any copy of this document set or any portion thereof, including the underlying hypertext markup, must include this copyright notice; and
+
+The document set or any portion thereof, including any graphics or data, is not the property of an entity or individual other than the OSB.
+
+Products, processes or technologies described in this document set may be the subject of other Intellectual Property rights reserved by the OSB and are not licensed hereunder.
+
+Trademark Notice
+
+The names of actual companies and products mentioned herein may be the trademarks of their respective owners. Oregon State Bar™ and BarBooks™ are trademarks of the OSB. Any rights not expressly granted herein are reserved.
+
+Example companies, organizations, products, people and events depicted herein are fictitious. No association with any real company, organization, product, person, or event is intended or should be inferred.
+
+---
+
 <!-- MATERIALS STATUS (2026-12-09): ON FILE in full (62 rule headings, several of them printed as "[RESERVED]"). The source's closing correlation tables are left out. -->
 
 **Source:** Oregon State Bar, "OREGON RULES OF PROFESSIONAL CONDUCT (as effective September 3, 2026)", https://www.osbar.org/_docs/rulesregs/orpc.pdf, linked from https://www.osbar.org/rulesregs, retrieved 2026-12-09. The source is printed in two columns. The text was rebuilt from the PDF's word positions (`pdftotext -tsv`), left column then right column, one output line per printed line, with line-end hyphens kept as printed; indented lines are shown with three leading spaces. The running footer "Oregon Rules of Professional Conduct (September 3, 2026) Page n" was removed and `## Rule` markers were added. Nothing reworded. On the contents page the entries follow the same left-column-then-right-column order.

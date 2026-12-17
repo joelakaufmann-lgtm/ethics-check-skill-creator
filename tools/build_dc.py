@@ -1,5 +1,5 @@
 """Build District of Columbia reference files (partial: admission and unauthorized-practice rules, and the
-court committee's Rule 49 opinions; the Rules of Professional Conduct and D.C. Bar Rule XI are NOT on file).
+court committee's Rule 49 opinions; the Rules of Professional Conduct and D.C. Bar Rule XI are incomplete).
 Usage: python3 -I tools/build_dc.py <src dir> <out references dir>
 <src dir> holds, as saved through a browser from www.dccourts.gov on 2026-12-10 (see BUILD-NOTES):
   pdf/      the court's PDFs of D.C. App. R. 46, 46-A, 46-B, 48 and 49
@@ -68,7 +68,7 @@ print('rules', [(m[0], m[2], m[3], m[4]) for m in meta])
 src_rows = '\n'.join(f'| Rule {n} | {SITE}/sites/default/files/rules-court-of-appeals/{fn.replace(" ", "%20")} | {pg} | {d} | {c:,} |' for n, fn, pg, d, c in meta)
 open(f'{out}/admission-discipline.md', 'w').write(f"""# District of Columbia Court of Appeals Rules on Admission and Unauthorized Practice (D.C. App. R. 46, 46-A, 46-B, 48, 49)
 
-<!-- MATERIALS STATUS ({RET}): ON FILE in full: D.C. App. R. 46, 46-A, 46-B, 48 and 49 (Rule 49 with its Commentary). NOT ON FILE: every other rule of the court, the Rules Governing the District of Columbia Bar, and the D.C. Rules of Professional Conduct. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE in full: D.C. App. R. 46, 46-A, 46-B, 48 and 49 (Rule 49 with its Commentary). For historical amendments to conduct rules and disciplinary procedure, see conduct-orders.md and rule-xi-2008.md. -->
 
 **Source:** District of Columbia Courts, "Rules of the DC Court of Appeals", {RULES_PAGE} (page marked "Last Updated : 02/04/2026"), one PDF per rule, saved through a browser on {RET}. The PDFs print no edition or effective date; the table gives the date inside each file's properties, which is when the file was made and not an effective date. Amendment orders were not compared against this text. Text extracted with `pdftotext -layout`; bare page numbers removed; `## Rule` markers added, and one `## Rule 49 Commentary` marker where the source has the heading "COMMENTARY". Nothing reworded.
 
@@ -95,7 +95,7 @@ for label, url in ops:
     t = clean_pdftext(pdftext(p))
     pages = pdfmeta(p, 'Pages')
     if len(t.strip()) < 500:      # scanned image, no text layer
-        idx.append(f'| {num} | {title} | not read | NO: the PDF is a scanned image without a text layer ({pages} pages) | {url} |')
+        idx.append(f'| {num} | {title} | See upl-scans.md | NO: separate OCR in upl-scans.md ({pages} pages) | {url} |')
         continue
     if m:
         a, b = num.split('-')
@@ -107,9 +107,11 @@ for label, url in ops:
 print('cupl opinions listed', len(ops), 'bundled with text', n_text, 'scanned', len(ops) - n_text)
 open(f'{out}/opinions-index.md', 'w').write(f"""# District of Columbia Opinions Index
 
-<!-- MATERIALS STATUS ({RET}): INDEXED: the 24 opinions and one advisory letter of the D.C. Court of Appeals Committee on Unauthorized Practice of Law ({n_text} bundled in full, {len(ops) - n_text} listed only). NOT INDEXED AND NOT BUNDLED: every D.C. Bar Legal Ethics Committee opinion. -->
+<!-- MATERIALS STATUS ({RET}): INDEXED: the 24 opinions and one advisory letter of the D.C. Court of Appeals Committee on Unauthorized Practice of Law ({n_text} bundled in full, {len(ops) - n_text} scanned with separate OCR). NOT INDEXED AND NOT BUNDLED: every D.C. Bar Legal Ethics Committee opinion. -->
 
 ## 1. Committee on Unauthorized Practice of Law (Rule 49 opinions)
+
+A “NO” in the table means the PDF lacked embedded text. For those rows see [unverified OCR and issue dates](upl-scans.md). Check original scans before relying on any passage.
 
 **Source:** District of Columbia Courts, "Committee on Unauthorized Practice of Law", {CUPL_PAGE} (page marked "Last Updated : 02/09/2026"), read on {RET}. Numbers, titles and addresses are the page's own link labels. The "Issued" column is the date printed in the opinion's heading where the text has one. The page gives no status (withdrawn, superseded) for any opinion.
 
@@ -132,7 +134,7 @@ Do not state the number, date or holding of any Legal Ethics Committee opinion f
 """)
 open(f'{out}/opinions-full.md', 'w').write(f"""# District of Columbia Court of Appeals Committee on Unauthorized Practice of Law: Opinions, Full Text
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: {n_text} of the 24 Rule 49 opinions listed by the court (those whose PDF has a text layer). NOT ON FILE: Opinions 14-04 through 20-08 and the Advisory Letter Concerning Executive Branch Lobbying (scanned images), and every D.C. Bar Legal Ethics Committee opinion. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE: {n_text} of the 24 Rule 49 opinions listed by the court (those whose PDF has a text layer). See upl-scans.md for unverified OCR of Opinions 14-04 through 20-08 and the advisory letter. D.C. Bar Legal Ethics Committee opinions remain external. -->
 
 **Source:** District of Columbia Courts, {CUPL_PAGE}, PDFs saved through a browser on {RET}. The Committee is appointed by the court under D.C. App. R. 49(d). Text extracted with `pdftotext -layout`; bare page numbers removed; one `## Opinion` marker, the page's link label and the address added before each opinion. Nothing reworded; line spacing is as extracted.
 
@@ -156,15 +158,15 @@ bar_rows = [x for x in orders if not is_rpc(x[0])]
 print('orders listed: conduct rules', len(rpc_rows), 'bar rules / Rule XI', len(bar_rows))
 m223 = clean_pdftext(pdftext(f'{src}/orders/M-223-05.Pdf'))
 assert 'effective date of the Rules as amended is February 1,' in m223
-open(f'{out}/rpc.md', 'w').write(f"""# District of Columbia Rules of Professional Conduct: NOT ON FILE
+open(f'{out}/rpc.md', 'w').write(f"""# District of Columbia Rules of Professional Conduct: current compilation external
 
-<!-- MATERIALS STATUS ({RET}): NOT ON FILE. No rule text and no comment text of the D.C. Rules of Professional Conduct is bundled. This file holds only pointers and the court's list of its own orders about the rules. -->
+<!-- MATERIALS STATUS ({RET}): Current compilation external. See conduct-orders.md for historical excerpts. This file holds only pointers and the court's list of its own orders about the rules. -->
 
-**The D.C. Rules of Professional Conduct are not in this skill.** Do not quote, paraphrase or characterize any D.C. conduct rule or comment from memory, and do not substitute the ABA Model Rules. For any conduct-rule question, tell the user the rule text must be read at the official source below.
+**See [selected 2025 orders](conduct-orders.md) for historical research only.** Do not quote, paraphrase or characterize any D.C. conduct rule or comment from memory, and do not substitute the ABA Model Rules. For any conduct-rule question, tell the user the rule text must be read at the official source below.
 
 ## Why
 
-The D.C. Court of Appeals adopts the rules, but the compiled current text with comments is published on the D.C. Bar's site, whose Terms & Conditions (https://www.dcbar.org/terms-conditions, read 2026-12-09) do not allow copying into another work without the D.C. Bar's written consent. The court's own site ({SITE}, read {RET}) does not carry a compiled copy. It carries the orders listed below, which amend single rules at different dates; they were not bundled because no one of them, nor all together, is the current text of the rules.
+The D.C. Court of Appeals adopts the rules, but the compiled current text with comments is published on the D.C. Bar's site, whose Terms & Conditions (https://www.dcbar.org/terms-conditions, read 2026-12-09) do not allow copying into another work without the D.C. Bar's written consent. The court's own site ({SITE}, read {RET}) does not carry a compiled copy. It carries the orders listed below, which amend single rules at different dates. They do not give a consolidated current text.
 
 ## Where the rules are published
 
@@ -181,7 +183,7 @@ The D.C. Court of Appeals adopts the rules, but the compiled current text with c
 |---|---|---|
 {otable(rpc_rows)}
 
-Read in this build, not bundled: the order of Apr 08, 2025 (54 pages; its first page has no text layer; it attaches red-line and clean versions of Rules 1.1, 1.6, 4.4, 5.3 and 3.8), the order of May 14, 2025 (9 pages; first page has no text layer; it states "The amendments will go into effect September 15, 2025") and the order of Jul 21, 2025 (2 pages; first page has no text layer).
+The separate historical supplement includes clean attachments from the first two of these orders and a link to the correction. Reviewed sources include the order of Apr 08, 2025 (54 pages; its first page has no text layer; it attaches red-line and clean versions of Rules 1.1, 1.6, 4.4, 5.3 and 3.8), the order of May 14, 2025 (9 pages; first page has no text layer; it states "The amendments will go into effect September 15, 2025") and the order of Jul 21, 2025 (2 pages; first page has no text layer).
 
 The 2006 order is one page and is reproduced here in full, as extracted with `pdftotext -layout`:
 
@@ -189,11 +191,11 @@ The 2006 order is one page and is reproduced here in full, as extracted with `pd
 {m223.rstrip()}
 ```
 """)
-open(f'{out}/disciplinary-procedure.md', 'w').write(f"""# District of Columbia Disciplinary Procedure (D.C. Bar Rule XI): NOT ON FILE
+open(f'{out}/disciplinary-procedure.md', 'w').write(f"""# District of Columbia Disciplinary Procedure (D.C. Bar Rule XI): current compilation external
 
-<!-- MATERIALS STATUS ({RET}): NOT ON FILE. No text of Rule XI of the Rules Governing the District of Columbia Bar, and no rules of the Board on Professional Responsibility, are bundled. This file holds only pointers and the court's list of its own orders. -->
+<!-- MATERIALS STATUS ({RET}): Current compilation external. For historical amendments see rule-xi-2008.md. This file holds only pointers and the court's list of its own orders. -->
 
-**D.C. Bar Rule XI ("Disciplinary Proceedings") is not in this skill.** Do not quote or characterize it from memory. Unauthorized-practice enforcement under D.C. App. R. 49(d) and (e) is on file in `admission-discipline.md`; that is a different procedure.
+**Consult the current D.C. Bar Rule XI ("Disciplinary Proceedings") at the official source.** Do not quote or characterize it from memory. Unauthorized-practice enforcement under D.C. App. R. 49(d) and (e) is on file in `admission-discipline.md`; that is a different procedure.
 
 ## What the court's site says
 
@@ -216,5 +218,5 @@ That page links, for the rules, to the D.C. Bar's site. The D.C. Bar's Terms & C
 |---|---|---|
 {otable(bar_rows)}
 
-The court's site carries one compiled copy of Rule XI: "M-230-07 D.C. Rule XI as amended" (list date Apr 03, 2008; 35 pages). It was opened in this build and **not bundled**, because the later orders in the table amend Rule XI after that date and the copy is therefore not the current rule.
+See [M-230-07, historical amendments](rule-xi-2008.md). The 2008 PDF omits unchanged provisions. Later orders in the table amend Rule XI.
 """)

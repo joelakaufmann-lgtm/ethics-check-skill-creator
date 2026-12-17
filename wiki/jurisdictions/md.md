@@ -3,21 +3,21 @@ type: Checklist
 title: Maryland
 description: Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 tags: [ethics, us, partial, md]
-generated: { by: Codex, at: 2026-12-17T06:05:15Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-md-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/BUILD-NOTES.md
     title: Maryland build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 3a044368d0688437f02a72e2daedcc09a00f89c30fbaee229c2f1f32d73c2c54
+    sha256: 93cd44e478c2c014ca43b44f07c109a4a285fe95207805ed561e329c506d5b5a
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-md-skill
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/SKILL.md
     title: Maryland skill
     pinpoint: Local authority and research workflow
-    sha256: cb240942f78df25ddb97f221d1fa1b4c010007fc56a85b07db8a53c00287f3ea
+    sha256: a4c2b6ef2b7212ab0fa7c567a1a4bca3022d19a539f426a48ad3d2bc2c8a7ef5
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Maryland
@@ -46,6 +46,10 @@ For an advance payment, separate the date of receipt from when the fee was earne
 ## December 16, 2026 source check
 
 [MSBA Ethics Docket 2020-01 on subscription fees](https://www.msba.org/site/content/Resources-and-Tools-Content/Ethics-Opinions/2020/2020-01.aspx) — The committee addresses recurring fees and the difference between availability and advance payment for services. Compare the agreement, receipt date and withdrawal date against Rule 19-301.15 as amended in July 2025. Read the opinion at the source pending a reuse review.
+
+## Opinion reuse review
+
+[Maryland State Bar Association opinion index](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx) — The MSBA index identifies opinions 2025-01 and 2025-02. Check the committee’s full answers and later Title 19 changes before applying either. Request reprint terms from MSBA because no permission covering redistribution in a downloadable archive was confirmed.
 
 ## Where to search
 

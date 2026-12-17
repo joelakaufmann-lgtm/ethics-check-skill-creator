@@ -3,14 +3,14 @@ type: Checklist
 title: New Mexico
 description: Verify the withdrawal history behind empty rule headings.
 tags: [ethics, us, partial, nm]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-nm-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-nm/BUILD-NOTES.md
     title: New Mexico build notes
     pinpoint: Sources, edition and coverage
-    sha256: 0e8ac7223d33a581f470604eb5962683fe5bdac595eeeb760a7f71560f756db6
+    sha256: 728fbe988db3710f9d9e178f5b0ccda24ede52af539e59c41fd09f8ee5f6de93
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: New Mexico
@@ -37,6 +37,10 @@ Look up the original withdrawal notices for Rules 16-202, 16-300 and 16-704 thro
 ## December 16, 2026 source check
 
 [New Mexico Ethics Advisory Opinion 2000-1](https://www.sbnm.org/Leadership/Committees/Ethics-Advisory-Committee/Ethics-Advisory-Opinions) — The committee’s index identifies Opinion 2000-1 on credit-card funding of trust retainers. Check who absorbs processor charges, which account faces chargebacks and how the present agreement fits Rule 16-115 NMRA. Verify later guidance and use the publisher’s copy while redistribution terms remain unclear.
+
+## Opinion reuse review
+
+[New Mexico Advisory Opinion 1988-8](https://www.sbnm.org/Portals/NMBAR/AboutUs/committees/Ethics/1988/1988-8.pdf?ver=YacW-lHGVJub8ULH8BUYOw%3D%3D) — The committee examined knowledge in misconduct reporting. Compare the facts supporting knowledge, seriousness and any confidentiality limits with current Rule 16-803 and the operative definitions. The Bar’s Terms page displayed no reuse grant in Chrome.
 
 ## Where to search
 

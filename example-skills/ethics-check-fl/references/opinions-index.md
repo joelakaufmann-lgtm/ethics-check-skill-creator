@@ -2,7 +2,7 @@
 
 **Issuing body:** The Florida Bar Professional Ethics Committee (and, for some opinions, the Board of Governors). Opinions are advisory only.
 
-**Materials status: opinion text is NOT bundled.** The Florida Bar's website states that its content may not be copied or redistributed without the Bar's permission, except as copyright law allows. This index therefore lists only each opinion's number and the address of its official page, taken from the Bar's "Ethics Opinions by Number" list (https://www.floridabar.org/ethics/etopinions/) on 2026-12-09. It contains 558 entries.
+**Professional Ethics Committee and Board series: links only.** For the separate court-approved Standing Committee on Unlicensed Practice of Law texts see [court advisories](court-advisories.md). The Florida Bar's website states that its content may not be copied or redistributed without the Bar's permission, except as copyright law allows. This index therefore lists only each opinion's number and the address of its official page, taken from the Bar's "Ethics Opinions by Number" list (https://www.floridabar.org/ethics/etopinions/) on 2026-12-09. It contains 558 entries.
 
 **How to use this file**
 

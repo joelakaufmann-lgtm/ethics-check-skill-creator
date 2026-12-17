@@ -3,14 +3,14 @@ type: Checklist
 title: Northern Mariana Islands
 description: Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 tags: [ethics, us, partial, mp]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-mp-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
     title: Northern Mariana Islands build notes
     pinpoint: Sources, edition and coverage
-    sha256: 18d0d1d047130e4126d5dd1005dea788f2961aec5ac33f4d9552990784dc2847
+    sha256: 9dc3eee20864c4d32a629e000387e364b74bfa7c5cecac7c554e8ac08cb2f62e
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Northern Mariana Islands
@@ -30,7 +30,7 @@ opinions: No texts
 
 > **Open question.** The signed Rule 5(d) order is missing. The examination order and the admission volume use different numbers for local essays. [Compare the two citations](../topics/editions.md).
 
-The collection includes 2015 discipline rules, the August 2025 Title IX admission compilation and the April 2026 examination order. The incorporated ABA text and local ethics opinions are absent. [Library entry](../../example-skills/README.md)
+The collection includes 2015 discipline rules, the August 2025 Title IX admission compilation and the April 2026 examination order. The incorporated ABA text and local ethics opinions are absent. A historical Commonwealth Supreme Court ruling on disqualification and imputation. [Library entry](../../example-skills/README.md)
 
 ## What to verify
 
@@ -40,6 +40,10 @@ Obtain the signed February 12, 2026 Rule 5(d) order for the text and effective d
 
 [Northern Mariana Islands Rule 5(d) adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary confirms a February 12, 2026 adoption order for confidentiality in voluntary lawyer assistance. Obtain the signed order and check exceptions and reporting duties before advising on disclosure. The announcement cannot establish the rule’s precise scope.
 
+## Opinion reuse review
+
+[In re Feliciano, 1999 MP 3](https://cnmilaw.gov/docs/supreme/1999-MP-03.pdf) — Compare the former-client and imputed-conflict analysis with the version of Rules 1.9 and 1.10 applicable to the matter. This is judicial analysis. A local advisory series, the operative Rule 5(d) order and permission for incorporated model text still need verification.
+
 ## Where to search
 
 | Subject | Local starting point |
@@ -48,6 +52,7 @@ Obtain the signed February 12, 2026 Rule 5(d) order for the text and effective d
 | [Admission and related materials](../../example-skills/ethics-check-mp/references/admission-discipline.md) | Local rules and coverage notes |
 | [Discipline](../../example-skills/ethics-check-mp/references/disciplinary-procedure.md) | Procedure and source notes |
 | [Opinion leads](../../example-skills/ethics-check-mp/references/opinions-index.md) · [Gap record](../../example-skills/ethics-check-mp/references/opinions-full.md) | No opinion texts bundled |
+| [Court decision](../../example-skills/ethics-check-mp/references/ethics-ruling.md) | In re Feliciano, 1999 MP 3 |
 
 ## Compare
 

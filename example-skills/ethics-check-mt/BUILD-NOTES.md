@@ -36,3 +36,7 @@ Method: PDFs downloaded directly with a generic client; embedded text via `pdfto
 ## December 16, 2026 source check
 
 [Montana advisory opinion 001029](https://www.montanabar.org/Portals/MONTANA/001029%20elected%20disposition%20of%20practice.pdf) — The State Bar Ethics Committee addresses a lawyer’s election to public office and disposition of the practice. Verify the office’s restrictions, pending matters and any ongoing interest in the firm against current rules. The Bar’s terms reserve rights, so consult the opinion at the source.
+
+## Opinion reuse review
+
+[State v. Landis, 2002 MT 45, paragraph 45](https://law.justia.com/cases/montana/supreme-court/2002/54370af8-89bc-467b-a3ad-07aac4bd8dd1.html) — The court discusses the advisory weight of Opinions 950721 and 881130. Check the lawyer’s role and distinguish recusal authority from a Bar committee opinion. The decision does not reproduce both opinions and Bar terms reserve rights.

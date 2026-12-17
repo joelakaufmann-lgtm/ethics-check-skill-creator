@@ -8,7 +8,7 @@ Build, review and package lawyer ethics skills grounded in the applicable legal 
 
 **[Browse the interactive ethics wiki](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/)** · [Download by jurisdiction](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Coverage and remaining research](docs/jurisdictions-needed.md) · [Open questions](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/review/index.md)
 
-Choose **Download .skill** in the directory or on a jurisdiction page. Each package includes its build notes, licence and disclaimer. Check the [reuse review](example-skills/TERMS-AUDIT.md), especially for Arizona and New York. The [creator .skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/ethics-check-skill-creator.skill) is available separately. [SHA-256 checksums](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/SHA256SUMS.txt) cover all downloads in the current deployment.
+Choose **Download .skill** in the directory or on a jurisdiction page. Each package includes its build notes, licence and disclaimer. Check the [reuse review](example-skills/TERMS-AUDIT.md), including attribution in North Carolina and restrictions on Oregon materials. The [opinion reuse review](wiki/reuse/index.md) explains Oregon’s noncommercial restrictions, North Carolina’s attribution requirement and the limits of each supplement. The [creator .skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/ethics-check-skill-creator.skill) is available separately. [SHA-256 checksums](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/skills/SHA256SUMS.txt) cover all downloads in the current deployment.
 
 Open the [lawyer ethics wiki](wiki/index.md) to [find a jurisdiction](wiki/jurisdictions/index.md), [compare research questions](wiki/topics/index.md) or [review gaps and conflicting records](wiki/review/index.md). Each entry links to the original project files. Open the repository root as an Obsidian vault to keep those links within the vault.
 
@@ -42,14 +42,24 @@ The U.S. library covers 50 states, D.C. and five territories.
 
 | Status | Count | Jurisdictions |
 |---|---|---|
-| Complete | 18 | Nevada, Washington, Texas, Ohio, Minnesota, Nebraska, Idaho, Maine, Hawaii, California, Georgia, Indiana, Louisiana, Michigan, Rhode Island, Tennessee, Virginia, West Virginia |
-| Partial | 38 | See the [U.S. directory](example-skills/README.md) |
+| Complete | 23 | Alabama, California, Florida, Georgia, Hawaii, Idaho, Indiana, Louisiana, Maine, Michigan, Minnesota, Nebraska, Nevada, New York, North Carolina, Ohio, Oregon, Rhode Island, Tennessee, Texas, Virginia, Washington, West Virginia |
+| Partial | 33 | See the [U.S. directory](example-skills/README.md) |
 
-**[Review all 47 updated U.S. skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md)** · Nine moved to Complete by category.
+**[Explore the opinion review and download the 38 updated skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reuse/index.md)**
 
-[California](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ca.md) · [Georgia](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ga.md) · [Indiana](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/in.md) · [Louisiana](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/la.md) · [Michigan](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/mi.md) · [Rhode Island](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ri.md) · [Tennessee](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/tn.md) · [Virginia](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/va.md) · [West Virginia](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/wv.md)
+Five more skills have material in all four categories. **Complete** describes coverage of conduct, admission or related rules, discipline and opinion texts. Check the kind of opinion and the edition before use.
 
-The complete and partial skills can be installed as they are, but they are snapshots. Treat them as worked examples and as a head start, not as a substitute for building from current sources. Details and per-jurisdiction notes are in [`example-skills/README.md`](example-skills/README.md).
+| Skill | Scope of the additional material |
+|---|---|
+| [Alabama](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/al.md) | Two informal Bar letters in Supreme Court decisions. The formal series remains an index. |
+| [Florida](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/fl.md) | Three court-approved advisories on unlicensed practice only, plus admission rules. |
+| [New York](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ny.md) | 45 historical NYCLA questions and answers from a 1919 printing, 15 statutory sections and Board of Law Examiners rules. No modern opinion series. |
+| [North Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/nc.md) | 48 adopted formal opinions, 54 disciplinary rules and 29 admission and related rules. Retain attribution. |
+| [Oregon](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/or.md) | 194 formal opinions. Use only for informational, noncommercial purposes and preserve the entire State Bar notice with each copy or excerpt. |
+
+The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete. The [directory](example-skills/README.md) counts Maine as Complete. Following its more cautious build notes gives 22 Complete and 34 Partial.
+
+All U.S. downloads are dated snapshots. Check the [directory](example-skills/README.md) and each skill’s build notes before relying on the local text.
 
 The [roadmap](ROADMAP.md) tracks U.S. gaps, international source verification and additional regimes.
 
@@ -206,4 +216,4 @@ If you are not sure whether a particular set of source materials, a particular t
 
 ## Version
 
-**December 12, 2026** — Adds international source guides, profession-specific references, access records, generation, validation and packaging. The U.S. snapshot counts are unchanged.
+**December 16, 2026** — Reviewed opinion sources and reuse terms for all 38 remaining Partial U.S. skills. Five gained coverage in all four categories. The 40 international guides remain available separately.

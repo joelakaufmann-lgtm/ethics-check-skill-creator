@@ -52,3 +52,7 @@ The browser tool returns at most about 1,000 characters per call, so the text wa
 ## December 16, 2026 source check
 
 [NHBA advisory opinion 2012-13/04 on cloud computing](https://www.nhbar.org/ethics/opinion-2012-13-04/) — This advisory opinion addresses safeguarding client information when a lawyer uses cloud services. Check the provider’s access, retention and deletion terms against current Rules 1.6 and 5.3. Consult the Bar’s text directly and check later guidance before relying on this older opinion.
+
+## Opinion reuse review
+
+[NHBA Ethics Committee notice on opinions and articles](https://www.nhbar.org/a-note-about-ethics-materials/) — Distinguish the Bar’s responses to specific inquiries from practical ethics articles and from the court’s disciplinary committee. Before using an older opinion, verify the rule version and later amendments. No general right to redistribute committee material was confirmed, and key court rules are also missing.

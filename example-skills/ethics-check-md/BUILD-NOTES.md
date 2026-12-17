@@ -30,3 +30,7 @@ Test the two routes below after each refresh.
 ## December 16, 2026 source check
 
 [MSBA Ethics Docket 2020-01 on subscription fees](https://www.msba.org/site/content/Resources-and-Tools-Content/Ethics-Opinions/2020/2020-01.aspx) — The committee addresses recurring fees and the difference between availability and advance payment for services. Compare the agreement, receipt date and withdrawal date against Rule 19-301.15 as amended in July 2025. Read the opinion at the source pending a reuse review.
+
+## Opinion reuse review
+
+[Maryland State Bar Association opinion index](https://www.msba.org/site/site/content/Resources-and-Tools-Content/Ethics-Opinions-and-Hotline.aspx) — The MSBA index identifies opinions 2025-01 and 2025-02. Check the committee’s full answers and later Title 19 changes before applying either. Request reprint terms from MSBA because no permission covering redistribution in a downloadable archive was confirmed.

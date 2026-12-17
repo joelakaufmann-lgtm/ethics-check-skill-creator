@@ -1,6 +1,6 @@
 # District of Columbia Court of Appeals Committee on Unauthorized Practice of Law: Opinions, Full Text
 
-<!-- MATERIALS STATUS (2026-12-10): ON FILE: 17 of the 24 Rule 49 opinions listed by the court (those whose PDF has a text layer). NOT ON FILE: Opinions 14-04 through 20-08 and the Advisory Letter Concerning Executive Branch Lobbying (scanned images), and every D.C. Bar Legal Ethics Committee opinion. -->
+<!-- MATERIALS STATUS (2026-12-10): ON FILE: 17 of the 24 Rule 49 opinions listed by the court (those whose PDF has a text layer). See upl-scans.md for unverified OCR of Opinions 14-04 through 20-08 and the advisory letter. D.C. Bar Legal Ethics Committee opinions remain external. -->
 
 **Source:** District of Columbia Courts, https://www.dccourts.gov/court-of-appeals/dc-bar-admissions/committee-on-unauthorized-practice-of-law, PDFs saved through a browser on 2026-12-10. The Committee is appointed by the court under D.C. App. R. 49(d). Text extracted with `pdftotext -layout`; bare page numbers removed; one `## Opinion` marker, the page's link label and the address added before each opinion. Nothing reworded; line spacing is as extracted.
 

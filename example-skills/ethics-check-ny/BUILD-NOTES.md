@@ -1,26 +1,34 @@
 # ethics-check-ny — Build Notes
 
-**Status: Partial.** Built July 1, 2026 from a partial source bundle; Part 1240 added December 9, 2026. Each reference file carries a `MATERIALS STATUS` header.
+**Status: Complete by category, with historical NYCLA opinions only.** Built July 1, 2026 from a partial source bundle; Part 1240 added December 9, 2026. Refer to each file for its dates and coverage.
 
 | Reference file | State |
 |---|---|
-| `references/rpc.md` | Historical Rules of Professional Conduct, 22 NYCRR Part 1200, with the NYSBA Preamble, Scope, and Comments. |
+| `references/rpc.md` | 22 NYCRR Part 1200, adopted text through July 1, 2026, including three reserved headings. |
 | `references/rpc-official-2017.md` | On file. Court-published unofficial rules-only compilation (January 1, 2017) for cross-checking. |
 | `references/civility-standards.md` | On file. Standards of Civility (22 NYCRR Part 1200, App. A). |
-| `references/admission-discipline.md` | Part 1215 on file. Admission, registration and IOLA regulations absent. See `judiciary-law.md` for six unconfirmed extracts. |
+| `references/admission-discipline.md` | Part 1215 and separate practice-rule leads. |
+| `references/board-examiners.md` | Board rules, Part 6000, §§ 6000.1–.15. |
+| `references/judiciary-law.md` | 15 sections, with Senate links and revision dates. |
 | `references/disciplinary-procedure.md` | On file: 22 NYCRR Part 1240 as posted by the First Department (as amended May 22, 2018), retrieved 2026-12-09 through a browser because nycourts.gov refuses automated retrieval. A Joint Order dated April 7, 2021 (effective April 8, 2021) amending Part 1240 is not reflected. Departmental rules not on file. |
-| `references/opinions-index.md`, `references/opinions-full.md` | **Empty.** No NYSBA, N.Y.C. Bar, or NYCLA opinions are bundled. |
+| `references/opinions-index.md`, `references/opinions-full.md` | 45 historical NYCLA entries. No modern series. |
 
-## Third-party text
+## Part 1200 and Part 1215 review · December 16, 2026
 
-The Comments in `rpc.md` and the Part 1215 explanatory note and sample letter are New York State Bar Association publications. They are not covered by this skill's license. See the Third-Party Materials section of `README.md`.
+The [NYSBA Professional Standards page](https://nysba.org/attorney-resources/professional-standards/) links the Preamble, Scope and Comments. These are separate association guidance. The court-adopted rule controls. The [NYSBA explanatory note and sample letter](https://nysba.org/wp-content/uploads/2020/01/SampleLetterofEngagement.pdf) are also available separately. The sample cites the former Code. Check the [court’s Part 1215](https://www.nycourts.gov/legal-professional/letters-engagement) and applicable fee rules before using a form.
 
-## What is needed to complete it
+The [2026 PDF](https://nysba.org/wp-content/uploads/2026/09/NYSBA-NY-Rules-of-Professional-Conduct-as-amended-through-July-1-2026-1.pdf) is titled NYSBA NY Rules of Professional Conduct. SHA-256 `4b6111200182529e69c14652b6a33e6f5b74b9d42f8e16f8389ee516852a3b0b`. Its title page and printed page 1 both indicate amendments through July 1, 2026 and the original April 1, 2009 effective date. The association landing page instead lists April 1, 2026. Confirm dates against the [joint orders](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division).
+
+Used Poppler 26.04.0 raw extraction. Remove each page’s running header and printed number from PDF page 10 onward. Take the numbered rule blocks through 8.5, ending each before its Comment or the next rule. Exclude front matter and the subject index. Normalize headings, line breaks and hyphenation. The 60 identifiers match the prior contents list. The three reserved entries are 2.2, 6.2 and 7.4. The new edition fills seven empty rules (2.1, 3.2, 3.9, 4.1, 4.3, 5.5 and 6.4) and restores opening language in 3.4, 6.1, 6.3 and 8.4. Verified each extracted body against the corresponding PDF text after whitespace and hyphen normalization. This check does not establish that the publication reflects every court order.
+
+For Part 1215 the complete adopted order from the 2002 copy was retained through the fourth exception. The association’s prefatory note and sample were removed.
+
+## Remaining gaps
 
 1. The April 7, 2021 joint order amending Part 1240, and the departmental rules.
-2. Obtain missing Judiciary Law sections and verify the six connector copies below.
-3. Admission, registration (Part 118), IOLA, and fee-dispute (Part 137) rules.
-4. Ethics opinions from NYSBA, the New York City Bar, and NYCLA, kept separately identified, subject to each publisher's terms of use.
+2. Obtain other relevant Judiciary Law sections and check legislative changes.
+3. Court admission rules (Part 520), registration (Part 118), IOLA, and fee-dispute (Part 137) rules.
+4. Modern ethics opinions from NYSBA, the New York City Bar, and NYCLA, kept separately identified, subject to each publisher's terms of use.
 
 Imported into this library on 2026-12-09. The edition and scope notes were revised on 2026-12-11.
 
@@ -36,11 +44,11 @@ Read from https://www.nycourts.gov/rules/amendments-joint-rules-departments-appe
 
 ### Source review on December 11, 2026
 
-**Edition warning.** The NYSBA file is labeled June 1, 2026 but its internal heading says November 10, 2025. Check the [court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) before use. The bundled Rule 1.16 predates the [joint order effective July 1, 2026](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Signed%20Letter%20to%20DOS-Joint%20Order%206.1.26.pdf). For conduct on or after that date, read the amended rule and check for later orders.
+**Edition warning.** The [July 1, 2026 edition](https://nysba.org/wp-content/uploads/2026/09/NYSBA-NY-Rules-of-Professional-Conduct-as-amended-through-July-1-2026-1.pdf) replaces the June 1, 2026 copy whose internal heading said November 10, 2025. The old copy omitted the June 1 changes to Rule 8.4(g)(2) on pregnancy outcomes and reproductive healthcare and autonomy and predated the [July 1 amendment to Rule 1.16](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Signed%20Letter%20to%20DOS-Joint%20Order%206.1.26.pdf). Both changes are included here. Rule 7.4 is reserved. Verify the conduct date and [court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) before relying on this edition.
 
-The [April 2021 joint order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf) added § 1240.18(f) effective April 8, 2021. The 2018 text on file omits that provision. Both orders were checked on the courts’ website. The linked orders are separate from the historical texts. The balance of the amendments was not reconciled.
+The [April 2021 joint order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf) added § 1240.18(f) effective April 8, 2021. The 2018 text on file omits that provision. Both orders were checked on the courts’ website. The linked orders are separate from the historical texts. This earlier review did not reconcile the remaining amendments.
 
-The recovered `22NYCRR-Part-1200.pdf` is the NYSBA publication with comments through January 1, 2025. The recovered `NY-Rules-Prof-Conduct-1200.pdf` is the 2017 rules-only compilation. Neither supplies a current rules-only edition. The previous browser downloads are recorded below.
+The recovered `22NYCRR-Part-1200.pdf` is the NYSBA publication with comments through January 1, 2025. The recovered `NY-Rules-Prof-Conduct-1200.pdf` is the 2017 rules-only compilation. Neither file supplies the new July extraction. The previous browser downloads are recorded below.
 
 ### PDFs that loaded in the browser but could not be saved (2026-12-09)
 
@@ -49,10 +57,20 @@ The recovered `22NYCRR-Part-1200.pdf` is the NYSBA publication with comments thr
 - Joint Order amending Part 1240: https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf
 - Part 1200 as amended January 1, 2017 (already in this skill as `rpc-official-2017.md`): https://www.nycourts.gov/LegacyPDFS/rules/jointappellate/NY-Rules-Prof-Conduct-1200.pdf
 
-## Judiciary Law (added 2026-12-09)
+## Recovery and reuse · December 16, 2026
 
-`references/judiciary-law.md` holds §§ 476, 485-a, 486, 487, 488 and 492 as returned by the Descrybe research connector, each with the official nysenate.gov address the connector gave. The text was typed into the file from the connector's output and has not been compared against the official page. §§ 478 and 484 were also returned but left out because of their length; §§ 90, 468-a and 497 were not retrieved.
+[Four signed joint orders](references/joint-orders.md) are linked with research notes for Rules 1.0, 1.16, 7.1, 7.3, 7.4 and 8.4(g), the Statement of Client’s Rights and the confidentiality provision missing from the 2018 compilation. The online court documents were reviewed. The PDF downloads returned access challenges, so use the linked signed orders for the redlines.
+
+The 15 [Senate texts](references/judiciary-law.md) replace the six unconfirmed December 9 connector copies. The [Board of Law Examiners](https://www.nybarexam.org/Rules/Rules.htm) supplies the September 1, 2026 examination compilation. Only the statutory and regulatory texts are included from these publications. See the [government edicts decision](https://www.supremecourt.gov/opinions/19pdf/18-1150_new_d18e.pdf). Compare operative dates, fees, later legislation and pending transitions before use.
+
+The [1919 New York printing](https://archive.org/details/lawbusinessorpro00coheiala) of Julius Henry Cohen’s *The Law, Business or Profession?* reproduces a selection of NYCLA Committee on Professional Ethics questions and answers in Appendix B, printed pp. 333–380. The title leaf reads 1919 and the copyright leaf 1916. This U.S. publication predates the [Copyright Office’s public-domain cutoff](https://www.copyright.gov/what-is-copyright/). The finding is limited to this historical printing. It supplies no permission for modern bar content. The linked NYSBA commentary and sample remain outside the package.
+
+The repository’s `tools/build_ny_history.py SOURCE NEW_DIRECTORY` reads the archive’s PDF as `nybook.pdf`, its DjVu plain text as `nybook.txt`, the Board PDF as `nybole.pdf` and the Senate source pages as `nysenateSECTION.html` using uppercase section suffixes. The builder checks file digests for the book, transcript and Board rules, matches the 45 questions and checks each answer marker. Five misread identifiers were reconciled to the images (1, 69, 91, 94, 96). Running titles and spacing were normalized. The OCR body is uncorrected. Review original pages before quoting and do not infer the present status of any answer. The publication predates the former disciplinary code. No independent legal review.
 
 ## December 16, 2026 source check
 
 [NYSBA Ethics Opinion 1271 on referral fees](https://nysba.org/ethics-opinion-1271-sharing-of-legal-fees-with-non-lawyer/) — The August 2024 opinion addresses payments to nonlawyers, referrals and nonrefundable retainers. Identify the payee, how compensation is calculated and what work earns the fee, then compare current Rules 1.5, 5.4 and 7.2. Keep this state association opinion separate from city and county guidance and consult it at the source.
+
+## Opinion reuse review
+
+[NYCLA ethics questions, Appendix B, pp. 333–380](https://archive.org/details/lawbusinessorpro00coheiala/page/333/mode/1up) — Historical research only. Check the scan against the OCR of 45 answers reprinted in 1919. The questions predate the current rules. Obtain modern NYCLA, NYSBA or city bar guidance separately. The download omits private NYSBA commentary and the sample letter. Check the July 2026 rule text against the court’s joint orders.

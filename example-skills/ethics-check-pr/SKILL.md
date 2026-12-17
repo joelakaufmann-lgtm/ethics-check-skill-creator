@@ -8,22 +8,24 @@ description: >
   (admission and disciplinary procedure); and the Reglamento para la Admisión de
   Aspirantes al Ejercicio de la Abogacía y la Notaría. Also holds the former
   Código de Ética Profesional (1970) for conduct before 2026. Rules are quoted
-  in Spanish, not translated. No ethics opinions are bundled. ABA Model Rules
-  are not primary authority. TRIGGERS: Puerto Rico ethics, ética profesional,
-  Reglas de Conducta Profesional, Cánones de Ética Profesional, Tribunal Supremo
-  de Puerto Rico, abogacía, notaría, queja, querella, procedimiento
-  disciplinario, Procurador General, admisión por cortesía, Regla 1.6, 1.7,
-  1.15, 1.19 competencia tecnológica, 5.5, 7.2, 8.3, 8.4, conflicto de
-  intereses, honorarios, confidencialidad.
+  in Spanish, not translated. No advisory texts. ABA Model Rules are not primary
+  authority. TRIGGERS: Puerto Rico ethics, ética profesional, Reglas de Conducta
+  Profesional, Cánones de Ética Profesional, Tribunal Supremo de Puerto Rico,
+  abogacía, notaría, queja, querella, procedimiento disciplinario, Procurador
+  General, admisión por cortesía, Regla 1.6, 1.7, 1.15, 1.19 competencia
+  tecnológica, 5.5, 7.2, 8.3, 8.4, conflicto de intereses, honorarios,
+  confidencialidad.
 ---
 
 # Puerto Rico Legal Ethics Analyst (ethics-check-pr)
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Puerto Rico ER-2025-02 special education requirement, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check In re Santiago Maldonado, 2024 TSPR 118 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Puerto Rico-specific legal-ethics analysis. Every answer must be grounded in **Puerto Rico** authority: the Reglas de Conducta Profesional de Puerto Rico adopted by the Tribunal Supremo de Puerto Rico, and the Tribunal's rules on admission and discipline. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Puerto Rico authority where Puerto Rico is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status: Partial.** On file in full, in Spanish: the Reglas de Conducta Profesional de Puerto Rico with comentarios (56 reglas); Reglas 12 to 15 of the Reglamento del Tribunal Supremo; the Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría (revised to October 2022); and the former Código de Ética Profesional (1970). **Not on file:** ethics opinions, decisions of the Tribunal Supremo, the Ley Notarial and Reglamento Notarial, the Reglamento del Programa de Educación Jurídica Continua, and statutes.
+**Materials status: Partial.** On file in full, in Spanish: the Reglas de Conducta Profesional de Puerto Rico with comentarios (56 reglas); Reglas 12 to 15 of the Reglamento del Tribunal Supremo; the Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría (revised to October 2022); and the former Código de Ética Profesional (1970). Also on file is 2024 TSPR 118. **Not on file:** advisory opinions, other decisions of the Tribunal Supremo, the Ley Notarial and Reglamento Notarial, the Reglamento del Programa de Educación Jurídica Continua, and statutes.
 
 **Language.** The bundled sources are in Spanish and are the only authoritative text here. Answer in the user's language, but quote rules in Spanish exactly as bundled and keep rule titles in Spanish. If you offer an English rendering, label it as your own unofficial translation. Do not quote the court's English version from memory; it is not bundled.
 
@@ -33,7 +35,7 @@ This skill produces Puerto Rico-specific legal-ethics analysis. Every answer mus
 
 Cite in this order. Do not skip up the ladder.
 
-1. **Tribunal Supremo de Puerto Rico** decisions, including disciplinary decisions. None are bundled; verify before citing. Decisions that apply the Cánones were decided under the former code.
+1. **Tribunal Supremo de Puerto Rico** decisions, including disciplinary decisions. Only 2024 TSPR 118 is included. Verify later history before citing. Decisions that apply the Cánones were decided under the former code.
 2. **Reglas de Conducta Profesional de Puerto Rico** (conduct on or after January 1, 2026). Full Spanish text with comentarios: `references/rpc.md`. The Alcance section says the comentarios are interpretive guides and the text of each regla is the authority.
 3. **Código de Ética Profesional (1970)** (conduct before January 1, 2026 only): `references/codigo-etica-1970.md`.
 4. **Reglamento del Tribunal Supremo, Reglas 14 and 15** (quejas, disciplinary procedure, incapacidad mental): `references/disciplinary-procedure.md`.
@@ -52,6 +54,7 @@ Cite in this order. Do not skip up the ladder.
 | `codigo-etica-1970.md` | Former Código de Ética Profesional (1970), 38 cánones, Spanish. | Only for conduct before January 1, 2026. |
 | `admission-discipline.md` | Reglas 12 and 13 of the Reglamento del Tribunal Supremo; Reglamento para la Admisión de Aspirantes al Ejercicio de la Abogacía y la Notaría. | Admission, admisión por cortesía, notarial admission, bar examination. |
 | `disciplinary-procedure.md` | Reglas 14 and 15 of the Reglamento del Tribunal Supremo. | Quejas, querellas, Comisionado or Comisionada Especial, incapacity proceedings. |
+| `ethics-ruling.md` | In re José E. Santiago Maldonado, 2024 TSPR 118. | Former Cánones 18, 19, 20, 23 and 35. Check the discrepancy on the PDF cover sheet. |
 | `opinions-index.md` | Status note: no opinion list. | When an opinion or decision might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
@@ -77,7 +80,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions or decisions are bundled. Open `opinions-index.md` for where Tribunal Supremo decisions are published. Say plainly that a decision may address the question and must be read at the source, and that decisions under the Cánones of 1970 predate the current Reglas. Never state a citation, date or holding from memory.
+Read `references/ethics-ruling.md` for the 2024 judgment under the former code. No advisory opinion text is bundled. Open `opinions-index.md` for where Tribunal Supremo decisions are published. Say plainly that a decision may address the question and must be read at the source, and that decisions under the Cánones of 1970 predate the current Reglas. Never state a citation, date or holding from memory.
 
 ### Step 4 — Analyze in CREAC
 
@@ -155,7 +158,7 @@ Each point below is a pointer to text in the reference files. Read the Spanish t
 
 ## Currency
 
-Reglas de Conducta Profesional: approved June 17, 2025 (Resolución ER-2025-02), in force since January 1, 2026; compilation with fe de errata retrieved December 9, 2026. Reglamento del Tribunal Supremo: compilation including amendments through Resolución ER-2023-0001 (June 14, 2023). Admission regulation: revised to October 2022. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Reglas de Conducta Profesional: approved June 17, 2025 (Resolución ER-2025-02), in force since January 1, 2026; compilation with fe de errata retrieved December 9, 2026. Reglamento del Tribunal Supremo: compilation including amendments through Resolución ER-2023-0001 (June 14, 2023). Admission regulation: revised to October 2022. Advisory opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

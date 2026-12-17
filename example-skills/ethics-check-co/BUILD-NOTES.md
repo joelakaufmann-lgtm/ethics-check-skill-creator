@@ -47,3 +47,7 @@ Method: the 2023 volume prints comments and annotations in two columns, so it wa
 ## December 16, 2026 source check
 
 [Colorado Bar Formal Opinions 148 and 115](https://www.cobar.org/ethicsopinions) — For a reply-all involving a represented party, locate Opinion 148 and check Rule 4.2 against the actual recipients and any consent. Review status before relying on the directory, which marks Opinion 115 withdrawn on December 13, 2025. The listed reproduction permissions are limited.
+
+## Opinion reuse review
+
+[Colorado Formal Opinions 65 and 66](https://www.cobar.org/ethicsopinions) — The directory marks witness-contact Opinion 65 withdrawn October 10, 2020 and finance-charge Opinion 66 revised October 5, 2016. Check the cited version before relying. Copying permissions for specified library, practitioner and classroom uses do not expressly include general online redistribution.

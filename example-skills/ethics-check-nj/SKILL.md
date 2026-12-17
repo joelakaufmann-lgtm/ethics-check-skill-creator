@@ -19,15 +19,17 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving New Jersey Supreme Court review of ACPE Opinion 745, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check New Jersey Supreme Court review of Opinion 745 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces New Jersey-specific legal-ethics analysis. Every answer must be grounded in **New Jersey** authority: the New Jersey Rules of Professional Conduct (RPC), in a copy obtained through the Descrybe legal research connector and not yet confirmed against the official page. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Jersey authority where New Jersey is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through the Descrybe legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Not on file:** the discipline rules (R. 1:20), admission and practice rules, recordkeeping rule R. 1:21-6, every ethics opinion, and case law.
+**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through the Descrybe legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Not on file:** the discipline rules (R. 1:20), admission and practice rules, recordkeeping rule R. 1:21-6, every ethics opinion, and other case law.
 
 ## Authority Hierarchy
 
 Cite in this order. Do not skip up the ladder.
 
-1. **Supreme Court of New Jersey** decisions interpreting the rules. None are bundled; verify before citing.
+1. **Supreme Court of New Jersey** decisions interpreting the rules. See `references/court-review.md` for two unconfirmed judicial copies. Verify the originals before citing.
 2. **New Jersey Rules of Professional Conduct (RPC)** with history notes and Official Comments: `references/rpc.md`. Unconfirmed connector copy; see the header of that file.
 3. **Court rules on discipline, admission, practice and recordkeeping.** Not on file; see `references/disciplinary-procedure.md` and `references/admission-discipline.md`.
 4. **New Jersey ethics opinions.** **None are bundled**, and the issuing bodies were not confirmed in this build; see `references/opinions-index.md`.
@@ -43,6 +45,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | New Jersey Rules of Professional Conduct, 57 rule documents with history notes and Official Comments. Connector copy, not confirmed against the official page. | Always when a rule is implicated. |
 | `admission-discipline.md` | Status note: what is not on file and where it is published. | Admission, practice, recordkeeping and trust-account questions. |
 | `disciplinary-procedure.md` | Status note: discipline rules are not on file. | Grievance and discipline questions. |
+| `court-review.md` | Supreme Court review of Opinion 635 and Docket 22-95. | Read the two court modifications together and check the distinction between endorsement and fee deduction. |
 | `opinions-index.md` | Where to start looking for opinions. No opinion list. | When an opinion might exist. |
 | `opinions-full.md` | Status note only: no opinion text is bundled. | Do not use as authority. |
 
@@ -68,7 +71,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-No ethics opinions are bundled, and this build did not confirm which bodies issue them. Open `opinions-index.md`. Say plainly that an opinion may address the question and must be found and read at the official source. Never state the number, date or holding of an opinion from memory. The rule text itself names a "Committee on Attorney Advertising" (RPC 7.1(b), RPC 7.3) and cites "In re ACPE Opinion 705" (comment under RPC 1.11); treat those as pointers only.
+For Opinion 635 and Docket 22-95 use `court-review.md` to check what the Supreme Court modified, vacated or sustained. Verify the reporter independently. Read the two court modifications together and check the distinction between endorsement and fee deduction. Original committee texts remain separate. No ethics opinions are bundled, and this build did not confirm which bodies issue them. Open `opinions-index.md`. Say plainly that an opinion may address the question and must be found and read at the official source. Never state the number, date or holding of an opinion from memory. The rule text itself names a "Committee on Attorney Advertising" (RPC 7.1(b), RPC 7.3) and cites "In re ACPE Opinion 705" (comment under RPC 1.11); treat those as pointers only.
 
 ### Step 4 — Analyze in CREAC
 

@@ -42,3 +42,7 @@ Method: the court site refuses scripted requests (HTTP 403 with a browser-challe
 ## December 16, 2026 source check
 
 [Mississippi court discussion of Ethics Opinion 80](https://courts.ms.gov/images/OPINIONS/CO9664.PDF#page=20) — Paragraph 32 identifies the March 25, 1983 opinion on representing both spouses in a divorce. The conduct reference also cites a supplement to Opinion 80. Obtain both from the Bar through a permitted channel and compare them with current Rule 1.7 before relying on either.
+
+## Opinion reuse review
+
+[Mississippi Bar Opinion 267 in The Mississippi Lawyer](https://msbar.org/wp-content/uploads/2025/11/The-Mississippi-Lawyer_97006_Winter-2025.pdf#page=26) — The official magazine published Opinion 267, rendered November 14, 2024, addressing the stated hypothetical. Check the Bar’s current opinion list for later treatment and obtain permission to republish the opinion separately from the magazine.

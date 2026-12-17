@@ -2,11 +2,25 @@
 
 December 16, 2026 · [U.S. inventory](../example-skills/README.md) · [International inventory](../example-skills/INTERNATIONAL.md) · [Wiki](../wiki/index.md)
 
-**All 56 U.S. jurisdictions have installable skills.** The directory rates 38 Partial and 18 Complete. There are no remaining U.S. stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
+**All 56 U.S. jurisdictions have installable skills.** The directory rates 33 Partial and 23 Complete. There are no remaining U.S. stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
 
 [Download a skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Review the source checklist](us-completion-plan.md) · [Check collection priorities](../example-skills/DOWNLOADS-NEEDED.md) · [Check publisher terms](../example-skills/TERMS-AUDIT.md)
 
-## Nine moved to Complete by category
+## Five more skills now cover all four categories
+
+[Review all 38 opinion searches and downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reuse/index.md) · [Read the reuse findings](../wiki/reuse/index.md)
+
+The second review covers the 38 skills that remained Partial after the first round. Complete indicates material in each of conduct, admission or related rules, discipline and ethics opinions. It can include historical or subject-specific advisory material. Review the exact scope before using the skill.
+
+| Jurisdiction | Coverage after review | Remaining check |
+| --- | --- | --- |
+| [Alabama](../wiki/jurisdictions/al.md) | Two informal Bar letters reproduced in Supreme Court decisions on discharge of counsel and arbitrator selection. | Verify the Descrybe copies in the court reports. Resolve duplicate numbers and reuse terms for the 141 formal listings. |
+| [Florida](../wiki/jurisdictions/fl.md) | October 2026 admission rules and three court-approved unlicensed practice advisories with the decisions. | Check the December 21 admission changes, omitted chapters and sanctions standards. The separate 558 Bar listings remain links only. |
+| [New York](../wiki/jurisdictions/ny.md) | 45 historical NYCLA answers from a 1919 printing, 15 Senate sections and Board of Law Examiners Part 6000. | Do not rely on historical answers for current guidance. Obtain modern opinions, Part 520 and department rules. Check the [four joint orders](../example-skills/ethics-check-ny/references/joint-orders.md). NYSBA commentary and sample materials are excluded. |
+| [North Carolina](../wiki/jurisdictions/nc.md) | 48 adopted formal opinions, 54 discipline rules and 29 admission and related rules. | Retain a correct citation or identify the State Bar as owner. Check earlier series, later treatment and separate examiner rules. |
+| [Oregon](../wiki/jurisdictions/or.md) | 194 formal opinions on 743 PDF pages and 15 withdrawn or superseded listings. | Restrict use of OSB opinion materials to informational, noncommercial purposes. Include the full notice with each copy or excerpt. Check current status and recover the two conduct comparison tables. |
+
+## Nine moved to Complete in the first review
 
 [Search all 47 updates and download the skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md). Each updated package includes a dated source check. The initial review covered 47 Partial skills. Six gained substantial source text in missing or thin categories. Indiana and Michigan already had opinion texts. Their series were checked against publisher lists. Rhode Island’s general series was supplemented with 29 numbered opinions. A Complete rating requires material in each of conduct, admission or related rules, discipline and opinions. A locator by itself does not qualify.
 
@@ -22,53 +36,49 @@ December 16, 2026 · [U.S. inventory](../example-skills/README.md) · [Internati
 | [Virginia](../wiki/jurisdictions/va.md) | Conduct rules, Paragraph 13, Part One A and 23 Supreme Court LEO orders indexed. Text for 21 orders includes selected opinions and amendments. | For LEO 1890, follow the April 2020 vacatur to the January 2021 modified approval. Verify the two scanned orders, remaining Bar opinions and general examination rules separately. |
 | [West Virginia](../wiki/jurisdictions/wv.md) | Conduct, admission, discipline and searchable OCR for 112 Board records across 488 pages, including notices. Verify scans and vacaturs. | Read the scan before quoting any OCR. Check the eight vacated items and reconcile the dates on the 2012 order. Confirm the requesting lawyer and forum before assigning weight under Rule 2.16. |
 
-## 38 U.S. skills rated Partial
+## 33 U.S. skills rated Partial
 
 Each row below identifies a next step. Open its linked review for a source and a concrete check. Some restrictions require permission from the publisher. Others require a missing order or a comparison of editions. No opinion file should be treated as exhaustive.
 
-### Five newly installable skills
+### Five recently built skills
 
 | Jurisdiction | Available now | Next check |
 | --- | --- | --- |
 | [Maryland](../wiki/jurisdictions/md.md) | Selected Title 19 provisions and dated orders. | Reconcile Rule 19-728 under the 227th and 228th orders and erratum before calculating a response deadline. Resolve the Rule 19-414 index omission. |
 | [Oklahoma](../wiki/jurisdictions/ok.md) | Rule 1.15 working copy, admission compilation and links to court rules and Bar opinions. | Check 1.6, 1.7 and 1.15 against the court’s text. Obtain the disciplinary rules and compare the May 2025 admission edition with the later Rule Five order. |
 | [South Carolina](../wiki/jurisdictions/sc.md) | 151 entries from an unofficial Part IV capture and three advisory opinion locators. | Reconcile Part IV with court orders and omitted appendices. Check the November 2026 change to Rule 1.15 Comment 4 when evaluating a charging lien. |
-| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | 65 Rule 211 headings, 11 entries for Rules 201–206 including 202.1–202.5, and 29 Rule 207 sections and the separate Rule 212 text. | Compare promulgation orders, resolve the Board and committee naming discrepancy under Rule 207 and locate any local advisory opinions. |
-| [Vermont](../wiki/jurisdictions/vt.md) | Historical conduct and discipline texts, July 2026 admission rules, selected amendments and 145 conflicts opinion identifiers. | Reconcile intervening orders. Check the 2022 confidentiality and pooled-account changes, 2026 discipline changes and January 2027 admission transition. Verify duplicate opinion links. |
+| [U.S. Virgin Islands](../wiki/jurisdictions/vi.md) | 65 Rule 211 headings, 11 entries for Rules 201–206 including 202.1–202.5, and 29 Rule 207 sections and the separate Rule 212 text, plus the disqualification ruling in 2020 VI 4. | Compare promulgation orders, resolve the Board and committee naming discrepancy under Rule 207 and locate any local advisory opinions. |
+| [Vermont](../wiki/jurisdictions/vt.md) | Historical conduct and discipline texts, July 2026 admission rules, selected amendments, 2009 VT 115 and 145 conflicts opinion identifiers. | Reconcile intervening orders. Check the 2022 confidentiality and pooled-account changes, 2026 discipline changes and January 2027 admission transition. Verify duplicate opinion links. |
 
 ### Verify or locate the governing conduct rules · 7
 
 | Jurisdiction | First check |
 | --- | --- |
 | [American Samoa](../wiki/jurisdictions/as.md) | Establish which edition of the ABA text High Court Rule 104 incorporates and how to consult it. |
-| [Arizona](../wiki/jurisdictions/az.md) | Check the Ethical Rule index against full rules and comments. Separate older opinions from the later series. |
-| [District of Columbia](../wiki/jurisdictions/dc.md) | Locate the conduct rules, Rule XI and Bar ethics opinions. The existing unauthorized-practice materials cover a separate issue. |
-| [Kentucky](../wiki/jurisdictions/ky.md) | Keep Order 2026-42 separate until its scheduled July 1, 2027 effective date. Obtain the current SCR 3.130(1.15) and verify the missing 2.2 entry. |
+| [Arizona](../wiki/jurisdictions/az.md) | Check selected Ethical Rules against court rules and comments. The 297 identifiers are index-only. Obtain permission for the historical series and verify later court guidance separately. |
+| [District of Columbia](../wiki/jurisdictions/dc.md) | Check seven Rule 49 opinion scans and one letter against the originals. Trace selected amendments into the complete conduct rules and Rule XI. Obtain the separate Bar ethics series. |
+| [Kentucky](../wiki/jurisdictions/ky.md) | Verify court reviews of E-423 and E-435. Obtain the current SCR 3.130(1.15), check 2.2 and keep Order 2026-42 separate until its scheduled July 1, 2027 effective date. |
 | [Missouri](../wiki/jurisdictions/mo.md) | Compare the Descrybe Rule 4 sequence with the court’s contents and forms. Account for gaps in numbering. |
-| [New Jersey](../wiki/jurisdictions/nj.md) | Confirm the Descrybe text and effective dates. Check RPC 1.15 alongside the separate Rule 1:21-6 recordkeeping requirements. |
-| [Northern Mariana Islands](../wiki/jurisdictions/mp.md) | Verify the incorporated text under Rule 3(1), obtain the signed February 12, 2026 Rule 5(d) order and resolve the conflicting exam citations. |
+| [New Jersey](../wiki/jurisdictions/nj.md) | Check the two court reviews and conduct text from Descrybe against official versions. Obtain the committee opinions and read RPC 1.15 with Rule 1:21-6. |
+| [Northern Mariana Islands](../wiki/jurisdictions/mp.md) | Compare 1999 MP 3 with the current conflict rules. Verify the incorporated text under Rule 3(1), obtain the signed February 12, 2026 Rule 5(d) order and resolve the conflicting exam citations. |
 
-### Fill gaps in court rules, procedure or related authorities · 7
+### Fill gaps in court rules, procedure or related authorities · 4
 
 | Jurisdiction | First check |
 | --- | --- |
-| [Florida](../wiki/jurisdictions/fl.md) | Inventory the omitted Bar rule chapters and obtain the sanctions standards. Trace trust accounting from Chapter 4 into Chapter 5. |
 | [Illinois](../wiki/jurisdictions/il.md) | Supplement Articles VII and VIII with ARDC Commission Rules and ISBA opinion sources. |
 | [Massachusetts](../wiki/jurisdictions/ma.md) | Verify the compilation against court editions. Locate Board of Bar Overseers rules and the separate IOLTA guidelines. |
 | [New Hampshire](../wiki/jurisdictions/nh.md) | Locate discipline Rules 37 and 37A, the Rule 42 series and Bar comments. |
-| [New York](../wiki/jurisdictions/ny.md) | Reconcile withdrawal amendments and update the 2018 Part 1240 copy using joint orders, including April 7, 2021, and departmental rules. |
-| [North Carolina](../wiki/jurisdictions/nc.md) | Supplement the 67 conduct pages with discipline and admission rules and an opinion inventory. |
-| [Pennsylvania](../wiki/jurisdictions/pa.md) | Resolve the duplicate Rule 403 headings in Chapter 83. Identify opinion publishers and reuse terms. |
+| [Pennsylvania](../wiki/jurisdictions/pa.md) | Resolve the duplicate Rule 403 headings in Chapter 83. Confirm permission for PBA 2020-300 and joint 2024-200 with the issuing associations. |
 
-### Reconcile opinion indexes, texts and status · 3
+### Reconcile opinion indexes, texts and status · 2
 
 | Jurisdiction | First check |
 | --- | --- |
-| [Alabama](../wiki/jurisdictions/al.md) | Resolve duplicate identifiers among 141 formal listings and verify dates and status against originals. |
 | [Alaska](../wiki/jurisdictions/ak.md) | Follow the numbered links to originals and record titles, topics and status. |
 | [Delaware](../wiki/jurisdictions/de.md) | Check the 80 listed numbers against originals. Confirm Rule 55.1 cross-references against the clean text. |
 
-### Verify editions and locate missing opinions · 16
+### Verify editions and locate missing opinions · 15
 
 These skills lack bundled opinion texts. Confirm whether an opinion series exists and how readers can consult it. The following checks address the accompanying rules.
 
@@ -79,21 +89,20 @@ These skills lack bundled opinion texts. Confirm whether an opinion series exist
 | [Connecticut](../wiki/jurisdictions/ct.md) | Check the 2026 Practice Book against the effective dates of later Chapter 2 changes. |
 | [Guam](../wiki/jurisdictions/gu.md) | Check the 2011 CLE order against later orders and identify any local opinion issuer. |
 | [Iowa](../wiki/jurisdictions/ia.md) | Verify Chapter 44.21 forms, rule amendments and authority to include Iowa Bar opinions. |
-| [Kansas](../wiki/jurisdictions/ks.md) | Trace former Rule 226 references through renumbering and check changes since January 1, 2026. |
+| [Kansas](../wiki/jurisdictions/ks.md) | Check KBA 92-5 and 15-01 against current file duties and obtain reprint terms. Trace former Rule 226 through renumbering and verify post-January 2026 changes. |
 | [Mississippi](../wiki/jurisdictions/ms.md) | Reconcile the 56-item contents list with 57 conduct headings. |
 | [Montana](../wiki/jurisdictions/mt.md) | Resolve conflicting edition dates in the discipline reprint. |
 | [New Mexico](../wiki/jurisdictions/nm.md) | Verify the withdrawal history behind empty rule headings. |
 | [North Dakota](../wiki/jurisdictions/nd.md) | Use the 226 distinct PDF destinations for the relevant opinion. Confirm permission for text. Check both terms for prospective client. |
-| [Oregon](../wiki/jurisdictions/or.md) | Recover the comparison tables mapping former disciplinary rule numbers to current provisions. |
-| [Puerto Rico](../wiki/jurisdictions/pr.md) | Compare the Spanish 2026 conduct materials with the former code and subsequent orders. |
+| [Puerto Rico](../wiki/jurisdictions/pr.md) | Read 2024 TSPR 118 under the former Canons. Verify the governing date, Spanish 2026 conduct text and any later orders. Check for separate published consultations. |
 | [South Dakota](../wiki/jurisdictions/sd.md) | Check for subsequent orders after Rule 25-06, omitted comments and permission to include Bar opinions. |
-| [Utah](../wiki/jurisdictions/ut.md) | Check the edition of Standing Order 15, the remaining Bar index pages and reuse rights. |
+| [Utah](../wiki/jurisdictions/ut.md) | Read referral-fee Opinion 25-02 in light of the November 2026 changes. Obtain the signed Rule 3-5.8 order because paragraph (b) breaks off in the online text. |
 | [Wisconsin](../wiki/jurisdictions/wi.md) | Verify Chapter 20 and its appendices separately from discipline Chapters 21–22. |
 | [Wyoming](../wiki/jurisdictions/wy.md) | Read the January 2026 Rule 10 amendment alongside the older compilation. Reconcile the two Rule 1.15 versions and look for opinions. |
 
 ## Nine previously Complete skills still need checks
 
-**Maine has conflicting ratings.** The directory counts it as Complete. Its [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) say Partial. Using the latter would change the split to 17 Complete and 39 Partial, with the same 56 installable U.S. skills.
+**Maine has conflicting ratings.** The directory counts it as Complete. Its [build notes](../example-skills/ethics-check-me/BUILD-NOTES.md) say Partial. Using the latter would change the split to 22 Complete and 34 Partial, with the same 56 installable U.S. skills.
 
 | Jurisdiction | Remaining check |
 | --- | --- |

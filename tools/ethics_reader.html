@@ -74,6 +74,7 @@ td:first-child a{font-weight:620}
 .download.compact:hover{color:#fff;background:var(--link)}
 .download.compact svg{width:14px;height:14px}
 .download.compact span{display:none}
+.reuse-limit{display:block;margin-top:6px;color:var(--quiet);font:12px/1.45 system-ui;max-width:180px}
 .downloads .report{font-size:14px;font-weight:600}
 #page>p:first-of-type{font-size:14px;color:var(--quiet)}
 #page.home>p:first-of-type{font:21px/1.5 var(--serif);max-width:39em;color:var(--ink)}
@@ -115,7 +116,8 @@ footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:v
   .coverage-filter~.table table,.coverage-filter~.table tbody,.coverage-filter~.table tr,.coverage-filter~.table td{display:block}
   .coverage-filter~.table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   .coverage-filter~.table td{padding:6px 0 16px}
-  .coverage-filter~.table td:first-child{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0 6px;border:0;font-size:17px}
+  .coverage-filter~.table td:first-child{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:16px 0 6px;border:0;font-size:17px}
+  .coverage-filter~.table .reuse-limit{flex-basis:100%;max-width:none;margin:0}
   .coverage-filter~.table td .download.compact{margin:0;font-size:13px;padding-block:9px}
 }
 </style>
@@ -204,7 +206,23 @@ function downloadButton(path,compact=false){
  return a;
 }
 function downloadControls(){
- const directory=['jurisdictions/index.md','coverage/index.md'].includes(current),home=current==='index.md';
+ const review=['coverage/index.md','reuse/index.md'].includes(current);
+ const directory=review||current==='jurisdictions/index.md',home=current==='index.md';
+ const limits={
+   al:'Informal letters only. Formal opinions indexed.',
+   fl:'Court-approved unlicensed practice opinions only.',
+   nc:'Selected adopted opinions. Credit the State Bar.',
+   ny:'Historical opinions only, reprinted in 1919.',
+   or:'Informational, noncommercial use only. Keep the entire OSB notice.'
+ };
+ function addLimit(target,code){
+   target.append(limits[code]+' ');
+   if(code==='or'){
+     const terms=document.createElement('a');
+     terms.href='https://www.osbar.org/copyright.html';terms.textContent='OSB terms';
+     target.append(terms,'. ');
+   }
+ }
  const creator=current===creatorPage;
  if(!downloads[current]&&!home&&!directory&&current!=='review/index.md')return;
  const bar=document.createElement('div');bar.className='downloads';
@@ -221,12 +239,18 @@ function downloadControls(){
    if(directory){
      for(const link of page.querySelectorAll('tbody td:first-child a[href^="#/jurisdictions/"]')){
        const path=link.hash.slice(2);
-       if(downloads[path])link.after(downloadButton(path,true));
+       if(!downloads[path])continue;
+       const button=downloadButton(path,true),code=pages[path].code;
+       link.after(button);
+       if(limits[code]){
+         const warning=document.createElement('small');warning.className='reuse-limit';
+         addLimit(warning,code);button.after(warning);
+       }
      }
      const builder=document.createElement('a');builder.href='#/'+creatorPage;
      builder.className='report';builder.textContent='Get the skill creator';
-     if(current!=='coverage/index.md')bar.append(builder,report);
-     if(current==='coverage/index.md'){
+     if(!review)bar.append(builder,report);
+     if(review){
        const filter=document.createElement('input');
        filter.type='search';filter.placeholder='Find a state, subject or opinion';
        filter.setAttribute('aria-label','Filter reviewed jurisdictions');
@@ -251,12 +275,13 @@ function downloadControls(){
        const panel=document.createElement('div');panel.className='coverage-filter';
        panel.append(filter,total);page.querySelector('h2').before(panel);update();
      }
-     note.append('Check publisher restrictions, especially for Arizona and New York. ');
+     note.append('Check publisher restrictions before sharing a copy or an excerpt. ');
    }else{
      bar.append(downloadButton(current));
+     if(limits[pages[current].code])addLimit(note,pages[current].code);
      if(creator)note.append('Build and maintain jurisdiction skills. ');
      else if(pages[current].category==='Source guide')note.append('Research guide only. Check the original publications live. ');
-     else if(['az','ny'].includes(pages[current].code))note.append('The project flags unresolved reuse rights for bar materials in this package. ');
+     else if(pages[current].code==='az')note.append('Historical index only. Consult the issuing body for opinion text. ');
      else note.append('Check the edition and omissions in the build notes. ');
    }
    const license=document.createElement('a');license.href=sourceRoot+(creator?'':'example-skills/')+'LICENSE.md';

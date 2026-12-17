@@ -21,6 +21,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Alaska Bar Ethics Opinion 2026-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Alaska Bar Opinion 2003-2 and earlier 91-2 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Alaska-specific legal-ethics analysis. Every answer must be grounded in **Alaska** authority: the Alaska Rules of Professional Conduct and the Alaska Bar Rules. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Alaska authority where Alaska is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Alaska Court System's Court Rules page (retrieved 2026-12-09): the Alaska Rules of Professional Conduct with comments (PDF file dated Oct 7, 2026) and the Alaska Bar Rules (PDF file dated Oct 23, 2026; history notes run through SCO 2054). The PDFs print no edition date. **Index only:** 144 Alaska Bar Association ethics opinions by number, with the Bar's status notes and links; no opinion text or titles. **Not on file:** the Bylaws of the Alaska Bar Association, Alaska Statutes, the Code of Judicial Conduct, and case law.

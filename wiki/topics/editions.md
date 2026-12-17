@@ -3,14 +3,14 @@ type: Checklist
 title: Which rule edition is in the skill?
 description: Match an event to the rule compilation and later orders using a worked example.
 tags: [ethics, research, editions]
-generated: { by: Codex, at: 2026-12-17T06:01:23Z }
+generated: { by: Codex, at: 2026-12-17T06:40:25Z }
 sources:
   - id: example-skills-downloads-needed
     kind: authorised-local
     resource: ../example-skills/DOWNLOADS-NEEDED.md
     title: Outstanding U.S. sources
     pinpoint: Orders and newer compilations
-    sha256: 7a279c024c575ea397c4ec93383b107dc65f63d5d4fb6de64b9e4fdf6e712552
+    sha256: dfeebd5e5a4b078866741562b8593013f3896e65012176a6d4c7bc8f53c39f63
     last_checked: 2026-12-16
   - id: example-skills-ethics-check-md-disciplinary-procedure
     kind: authorised-local
@@ -45,7 +45,7 @@ Which files would you open to research an event on September 15, 2026?
 | Jurisdiction | Evidence in the snapshot | How to use that date |
 |---|---|---|
 | [Colorado](../jurisdictions/co.md) | The [conduct reference](../../example-skills/ethics-check-co/references/rpc.md) lists Rule Change 2026(14) for Rule 6.5 with adoption on September 10 and an effective date of October 1. | September 15 falls between those dates. Start with Part 2’s 2023 text, trace the relevant orders in Part 1 and confirm the version then in force. The [build notes](../../example-skills/ethics-check-co/BUILD-NOTES.md) explain why coverage between the volume and the first listed order remains uncertain. |
-| [New York](../jurisdictions/ny.md) | The [conduct file](../../example-skills/ethics-check-ny/references/rpc.md) carries a June 1, 2026 label and a November 10, 2025 internal heading. The [order review](../../example-skills/ethics-check-ny/BUILD-NOTES.md) flags a Rule 1.16 amendment effective July 1, 2026. | September 15 falls after both file dates and the recorded amendment. Retrieve the signed order and check all intervening amendments. A separate [Part 1240 warning](../../example-skills/ethics-check-ny/references/disciplinary-procedure.md) identifies a missing 2021 change to § 1240.18(f). |
+| [New York](../jurisdictions/ny.md) | The [July 1, 2026 rules](../../example-skills/ethics-check-ny/references/rpc.md) replace the older copy with conflicting dates. Check Rule 1.16, the advertising rules and Rule 8.4(g) against the [joint orders](../../example-skills/ethics-check-ny/references/joint-orders.md). | For September 15, check intervening amendments and the relevant department. The [2018 discipline compilation](../../example-skills/ethics-check-ny/references/disciplinary-procedure.md) omits § 1240.18(f), effective April 8, 2021. |
 | [Nevada](../jurisdictions/nv.md) | The [May 2026 build](../../example-skills/ethics-check-nv/BUILD-NOTES.md) contains [conduct rules](../../example-skills/ethics-check-nv/references/nrpc.md) through January 12, 2024 and [Supreme Court rules](../../example-skills/ethics-check-nv/references/scr.md) through August 5, 2024. | Both editions predate the event. The December source review located newer compilations. Check each publication and later orders separately, including the [trust account citations](client-funds.md). |
 
 ## Publication and effective dates

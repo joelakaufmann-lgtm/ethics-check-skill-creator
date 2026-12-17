@@ -10,9 +10,13 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 
 > **Coverage is a snapshot.** Verify the governing authority, forum and edition for the date of conduct. The labels below describe the library. [Maine](jurisdictions/me.md) has conflicting coverage labels.
 
-**[U.S. coverage review](coverage/index.md)** · 47 skills reviewed · 9 now complete by category
+**[Opinion reuse review](reuse/index.md)** · 38 skills reviewed · 5 now complete by category
 
-[California](jurisdictions/ca.md) · [Georgia](jurisdictions/ga.md) · [Indiana](jurisdictions/in.md) · [Louisiana](jurisdictions/la.md) · [Michigan](jurisdictions/mi.md) · [Rhode Island](jurisdictions/ri.md) · [Tennessee](jurisdictions/tn.md) · [Virginia](jurisdictions/va.md) · [West Virginia](jurisdictions/wv.md)
+[Alabama](jurisdictions/al.md) · [Florida](jurisdictions/fl.md) · [New York](jurisdictions/ny.md) · [North Carolina](jurisdictions/nc.md) · [Oregon](jurisdictions/or.md)
+
+New York has historical answers only. Florida covers unlicensed practice and Alabama includes informal replies. See the review for publisher terms and series limits.
+
+[U.S. coverage review](coverage/index.md) · 47 earlier source checks
 
 ## Start with a question
 
@@ -27,19 +31,19 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 
 ## United States
 
-**18 complete** by category · **38 partial** · **56 installable**. Check edition limits even when every category has material.
+**23 complete** by category · **33 partial** · **56 installable**. Check edition limits even when every category has material.
 
-- [Alabama](jurisdictions/al.md) · Partial — Check duplicate identifiers across the 141 formal opinion listings.
+- [Alabama](jurisdictions/al.md) · Complete — Distinguish two informal letters from the 141 formal listings.
 - [Alaska](jurisdictions/ak.md) · Partial — Compare Bar Rule histories with orders and use opinion numbers to find the originals.
 - [American Samoa](jurisdictions/as.md) · Partial — Follow High Court Rule 104 to the separate model text and establish its edition.
-- [Arizona](jurisdictions/az.md) · Partial — Separate the Ethical Rule index from the small selection of texts and the UPL series.
+- [Arizona](jurisdictions/az.md) · Partial — Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
 - [Arkansas](jurisdictions/ar.md) · Partial — Check three historical advisory opinion leads against later rule changes.
 - [California](jurisdictions/ca.md) · Complete — Compare the 2026 conduct rules, the State Bar Act and the November procedure rules.
 - [Colorado](jurisdictions/co.md) · Partial — Read the 2023 volume together with the later rule change orders.
 - [Connecticut](jurisdictions/ct.md) · Partial — Check the 2026 Practice Book and the effective dates of later Chapter 2 changes.
 - [Delaware](jurisdictions/de.md) · Partial — Distinguish the date of an order from the effective date of the amended rule.
-- [District of Columbia](jurisdictions/dc.md) · Partial — Find admissions and unauthorized practice materials here, with conduct rules still missing.
-- [Florida](jurisdictions/fl.md) · Partial — Follow the Chapter 4 reference into Chapter 5 for trust accounting.
+- [District of Columbia](jurisdictions/dc.md) · Partial — Locate the scanned Rule 49 opinions and confirm the current rules independently.
+- [Florida](jurisdictions/fl.md) · Complete — Compare three court-approved unlicensed practice opinions with the separate Bar series.
 - [Georgia](jurisdictions/ga.md) · Complete — Check five Supreme Court advisory appendices and their approval history.
 - [Guam](jurisdictions/gu.md) · Partial — Check the 2011 CLE order against its scan and later amendments.
 - [Hawaiʻi](jurisdictions/hi.md) · Complete — Check competing Board dates, opinion status and the missing accounting rules.
@@ -63,13 +67,13 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 - [New Hampshire](jurisdictions/nh.md) · Partial — Check the cross-references in Rule 1.2 and obtain the discipline rules separately.
 - [New Jersey](jurisdictions/nj.md) · Partial — Confirm the connector text and locate separate recordkeeping rules.
 - [New Mexico](jurisdictions/nm.md) · Partial — Verify the withdrawal history behind empty rule headings.
-- [New York](jurisdictions/ny.md) · Partial — Trace the missing withdrawal and discipline amendments through the joint orders.
-- [North Carolina](jurisdictions/nc.md) · Partial — Trace conduct pages to history notes and find separate discipline sources.
+- [New York](jurisdictions/ny.md) · Complete — Read historical NYCLA answers separately from modern rules and association guidance.
+- [North Carolina](jurisdictions/nc.md) · Complete — Search 48 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) · Partial — Match 359 topic references to 226 distinct opinion links.
 - [Northern Mariana Islands](jurisdictions/mp.md) · Partial — Check the Rule 5(d) order, incorporated text and conflicting exam citations.
 - [Ohio](jurisdictions/oh.md) · Complete — Separate the status list cutoff from the date of an advisory opinion.
 - [Oklahoma](jurisdictions/ok.md) · Partial — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
-- [Oregon](jurisdictions/or.md) · Partial — Recover the comparison tables for older disciplinary rule numbers.
+- [Oregon](jurisdictions/or.md) · Complete — Check the status and reuse terms of 194 formal opinion texts.
 - [Pennsylvania](jurisdictions/pa.md) · Partial — Resolve the duplicate Rule 403 headings in Chapter 83.
 - [Puerto Rico](jurisdictions/pr.md) · Partial — Compare the Spanish 2026 conduct materials with the former code and later orders.
 - [Rhode Island](jurisdictions/ri.md) · Complete — Compare 29 numbered Panel opinions with the separate general series.

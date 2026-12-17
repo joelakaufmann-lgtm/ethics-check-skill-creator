@@ -21,6 +21,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Connecticut Bar Informal Opinion 25-4, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check Connecticut Bar Informal Opinion 24-1 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces Connecticut-specific legal-ethics analysis. Every answer must be grounded in **Connecticut** authority: the Connecticut Rules of Professional Conduct and Chapter 2 (Attorneys) of the Superior Court rules, both as printed in the Official 2026 Connecticut Practice Book. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Connecticut authority where Connecticut is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Official 2026 Connecticut Practice Book: the Rules of Professional Conduct with Preamble, Scope and Commentaries; Practice Book Chapter 2, Sections 2-1 through 2-83. Amendments to Sections 2-36, 2-38 and 2-47 adopted June 11, 2026, to take effect January 1, 2027, are not shown. **Not on file:** every ethics opinion, the Bar Examining Committee's regulations, the rest of the Practice Book, the General Statutes, and case law.

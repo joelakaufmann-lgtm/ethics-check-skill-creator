@@ -20,6 +20,8 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving New Mexico Ethics Advisory Opinion 2000-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
+**Opinion coverage.** Check New Mexico Advisory Opinion 1988-8 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
 This skill produces New Mexico-specific legal-ethics analysis. Every answer must be grounded in **New Mexico** authority: the New Mexico Rules of Professional Conduct (Rule Set 16 NMRA) and the other Supreme Court rule sets on file. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Mexico authority where New Mexico is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file, from the New Mexico Compilation Commission's NMOneSource.com on December 9, 2026: Rule Set 16 (Rules of Professional Conduct, with preamble, scope and committee commentary), Rule Set 17 (Rules Governing Discipline), Rule Set 15 (Rules Governing Admission to the Bar), Rule Set 17A (Client Protection Fund) and Rule Set 17B (Unauthorized Practice of Law). The publisher's "ANNOTATIONS" blocks (compiler's notes and case notes) were left out of every file. **Not on file:** every ethics advisory opinion, the annotations, Rule Sets 18, 19, 20 and 24, statutes, and case law.

@@ -13,7 +13,7 @@ Selected chapters of the Rules Regulating The Florida Bar, edition dated October
 | Chapter 15 (Review of Lawyer Advertisements and Solicitations) | **On file below.** |
 | Chapter 17 (Authorized House Counsel Rule) | **On file below.** |
 | Chapters 2, 6-9, 11-13, 16, 18-21 (bylaws, certification, clients' security fund, referral services, legal services plans, and others) | **Not on file.** https://www.floridabar.org/rules/rrtfb/ |
-| Rules of the Supreme Court Relating to Admissions to the Bar (Florida Board of Bar Examiners) | **Not on file.** https://www.floridabarexam.org/ |
+| Rules of the Supreme Court Relating to Admissions to the Bar (Florida Board of Bar Examiners) | [October 2026 compilation and December transition](court-admission.md) |
 | Pro hac vice (Fla. R. Gen. Prac. & Jud. Admin. 2.510) | **Not on file.** |
 
 Florida calls its program **IOTA** (Interest on Trust Accounts). Trust-account duties are split between Rule 4-1.15 (in `rpc.md`) and Chapter 5 (below); read both.

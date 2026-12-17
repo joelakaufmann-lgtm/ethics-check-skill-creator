@@ -42,3 +42,7 @@ Read: the robots file of guamcourts.gov (disallows administrative and system pat
 ## December 16, 2026 source check
 
 [Guam Promulgation Order 11-004-01 on continuing education](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — Section 3(a) of this historical scan sets an annual ten-hour requirement for active members including two hours of ethics or professionalism. Check partial-year calculations against the image and verify amendments and exemptions before counting credits. The education order supplies no advisory opinions.
+
+## Opinion reuse review
+
+[Guam Bar Association’s 2019 regulatory report](https://guambar.org/sites/default/files/3242_20190607-FINAL-REPORT-GUAM-TO-COURT-1.pdf) — The report suggests forming a Bar committee to issue nonbinding advice. Verify whether the committee was formed and published any opinions. Distinguish the restriction on Regulation Counsel in disciplinary Rule 5(c). No public series with reprint terms was located.

@@ -46,3 +46,7 @@ Dates shown on the court's web pages on 2026-12-10: Rule 3:07 page, "Effective d
 ## December 16, 2026 source check
 
 [Massachusetts Board of Bar Overseers rules](https://bbopublic.massbbo.org/web/f/BBORules.pdf) — The Board publishes separate procedural rules, including §§ 2.11–2.12 on admonition and a respondent’s demand for a hearing. Compare the PDF’s amendment date and later orders with the bundled SJC Rule 4:01 before calculating a deadline. Check republication terms before copying the Board’s compilation.
+
+## Opinion reuse review
+
+[Boston Bar Ethics Committee Opinion 2012-01](https://bostonbar.org/wp-content/uploads/2022/06/opinion-2012-1.pdf) — The committee discusses a prospective client’s consent to a referral-service callback. Identify who initiated the contact, how the referral was made and exactly what the client authorized, then compare the historical citation with the current Rule 7.3. The Boston Bar’s PDF is available to read, with no verified republication licence.

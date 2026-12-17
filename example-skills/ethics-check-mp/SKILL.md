@@ -17,7 +17,9 @@ description: >
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Northern Mariana Islands Rule 5(d) adoption notice, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
-**Partial coverage as of December 12, 2026.** On file are the 2015 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, local ethics opinions and case law are missing.
+**Opinion coverage.** Check In re Feliciano, 1999 MP 3 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
+
+**Partial coverage.** On file are the 2015 NMI Rules of Attorney Discipline and Procedure, Title IX Rules of Admission effective August 4, 2025 and the April 2, 2026 examination order. The incorporated ABA Model Rules, application forms, separate trust-account requirements, advisory opinions and all cases except 1999 MP 3 are missing.
 
 **Known amendment.** The [Judiciary reports that Rule 5(d) took effect](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The Court issued an adoption order on February 12, 2026 concerning the Lawyer Assistance Program. The bundled Rule 5 ends at (c). Obtain the order or an updated compilation to determine the exact coverage, exceptions and effective date. Never infer a confidentiality or immunity guarantee from the announcement.
 
@@ -37,7 +39,8 @@ description: >
 | Discipline elsewhere | Compare Rule 3(7) with Rule 16(a). Distinguish notice of a pending matter from providing a final adjudication. Verify awareness, issuance and service dates, later orders and time computation before giving any deadline. Check Rule 2 exceptions and distinguish criminal convictions under Rule 15. |
 | Suspension or return to practice | Check Rules 17–20, identify the type of action and obtain the actual order. |
 | Admission and practice | Read `references/admission-discipline.md` and follow the Title IX checks below. Cite the NMI Supreme Court rule and subsection separately from the discipline rules. |
-| Opinions | `references/opinions-index.md` and `references/opinions-full.md` are source leads only. Verify issuer, status, weight and full text before citing any opinion. An empty index says nothing about whether guidance exists. |
+| Disqualification | Read `references/ethics-ruling.md` for Feliciano, 1999 MP 3, PDF pages 12–17. Check prior clients, screening and waivers. Verify current law separately from the court’s 1999 analysis. |
+| Advisory opinions | `references/opinions-index.md` and `references/opinions-full.md` are source leads only. Verify issuer, status, weight and full text before citing any opinion. An empty index says nothing about whether guidance exists. |
 
 ## Check the admission route
 

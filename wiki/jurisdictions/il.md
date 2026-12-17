@@ -3,14 +3,14 @@ type: Checklist
 title: Illinois
 description: Start with Articles VII and VIII and obtain ARDC rules and opinion texts separately.
 tags: [ethics, us, partial, il]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-il-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-il/BUILD-NOTES.md
     title: Illinois build notes
     pinpoint: Sources, edition and coverage
-    sha256: 7e78d721c61299535aed1c3a4453f108a748a1a427da0c3e4384d6579f9ce5b2
+    sha256: 4f9edce3e49d44c4d1ce5d76ba3d590f810a06f563b358db1079535f073191e6
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Illinois
@@ -37,6 +37,10 @@ For registration or discipline, start with Article VII, Part B and follow the se
 ## December 16, 2026 source check
 
 [Illinois State Bar Association Opinion 26-01](https://www.isba.org/ethics/opinions/2601) — When co-counsel is removed from the Master Roll for MCLE noncompliance, verify the dates and reinstatement status. Evaluate client notice, continued work and Rule 8.3 reporting separately. ISBA’s terms restrict redistribution of the opinion.
+
+## Opinion reuse review
+
+[ISBA Opinion 89-04, July 1989](https://www.isba.org/ethics/opinions/8904) — The ISBA addresses a prosecutor’s communication with a represented defendant who initiated contact. Verify the opinion’s status and compare the historical provisions with current Rule 4.2. ISBA terms require express permission for redistribution, so use the existing 389-entry index and consult the full opinion at the source.
 
 ## Where to search
 

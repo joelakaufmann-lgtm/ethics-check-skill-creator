@@ -2,7 +2,7 @@
 
 <!-- MATERIALS STATUS (skill build, 2026-12-09): NOT BUNDLED. -->
 
-**No opinion text is bundled with this skill.** The Florida Bar's website terms restrict copying and redistribution of its content without permission, so this library does not reproduce the opinions.
+**Professional Ethics Committee and Board of Governors series only.** The three separate [court-approved UPL advisory opinions](court-advisories.md) are in a different series. The Florida Bar's website terms restrict copying and redistribution of its content without permission, so this library does not reproduce the opinions.
 
 Retrieve the full text of any opinion from its official page (addresses are in `opinions-index.md`) before citing it. Do not quote or paraphrase a Florida ethics opinion from memory.
 

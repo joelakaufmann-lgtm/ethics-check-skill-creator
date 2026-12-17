@@ -3,14 +3,14 @@ type: Checklist
 title: Colorado
 description: Read the 2023 volume together with the later rule change orders.
 tags: [ethics, us, partial, co]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-17T06:34:46Z }
 sources:
   - id: example-skills-ethics-check-co-build-notes
     kind: authorised-local
     resource: ../example-skills/ethics-check-co/BUILD-NOTES.md
     title: Colorado build notes
     pinpoint: Sources, edition and coverage
-    sha256: 7812a72b7cac89a9152effb8c2cd45b5f350491163075078463628314271fcb4
+    sha256: d9f8d51d7e332682b7be44faef685ccc328522349ff7948fc1c57b6bb22b92ec
     last_checked: 2026-12-16
 practice_area: professional-responsibility
 jurisdiction: Colorado
@@ -37,6 +37,10 @@ Trace Rule 6.5 from Part 2 of the conduct file through Rule Change 2026(14) in P
 ## December 16, 2026 source check
 
 [Colorado Bar Formal Opinions 148 and 115](https://www.cobar.org/ethicsopinions) — For a reply-all involving a represented party, locate Opinion 148 and check Rule 4.2 against the actual recipients and any consent. Review status before relying on the directory, which marks Opinion 115 withdrawn on December 13, 2025. The listed reproduction permissions are limited.
+
+## Opinion reuse review
+
+[Colorado Formal Opinions 65 and 66](https://www.cobar.org/ethicsopinions) — The directory marks witness-contact Opinion 65 withdrawn October 10, 2020 and finance-charge Opinion 66 revised October 5, 2016. Check the cited version before relying. Copying permissions for specified library, practitioner and classroom uses do not expressly include general online redistribution.
 
 ## Where to search
 

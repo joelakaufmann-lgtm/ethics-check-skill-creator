@@ -137,13 +137,23 @@ def source_check(xx):
     notes = Path(__file__).resolve().parents[1] / 'example-skills' / f'ethics-check-{xx}' / 'BUILD-NOTES.md'
     if not notes.is_file():
         return ''
-    match = re.search(r'^## December 16, 2026 source check\n\n\[([^\]\n]+)\]\(https://',
-                      notes.read_text(encoding='utf-8'), re.M)
+    text = notes.read_text(encoding='utf-8')
+    match = re.search(r'^## December 16, 2026 source check\n\n\[([^\]\n]+)\]\(https://', text, re.M)
     if not match:
         return ''
     return (f'**Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. '
             f'For questions involving {match[1]}, follow the December 16 source check and verify the '
-            'original text and subsequent changes. State which materials you could not verify.\n\n')
+            'original text and subsequent changes. State which materials you could not verify.\n\n'
+            + opinion_review(text))
+
+
+def opinion_review(text):
+    review = re.search(r'^## Opinion reuse review\n\n\[([^\]\n]+)\]\(https://', text, re.M)
+    if not review:
+        return ''
+    return (f'**Opinion coverage.** Check {review[1]} and the opinion reuse review in '
+            '[the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish '
+            'advisory text from court rulings and index entries. Check reuse terms before reproducing text.\n\n')
 
 
 def load(xx):

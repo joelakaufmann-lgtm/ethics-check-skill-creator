@@ -51,6 +51,15 @@ Older collections may contain only search pages for a later build. Full replay r
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
 
+### December 17 primary sources and archives
+
+[Source recovery](../wiki/recovery/index.md) · [Maine opinion archive](../wiki/maine/index.md)
+
+- **Maine Opinion 221 and punctuation.** Run `python3 -I tools/maine_archive.py CAPTURES MAINE_SRC NEW_MARKS_FILE` with the six HTML inputs listed in `SOURCES` and the December `me/src` directory. Use identity replays for the dated captures and keep originals private. Verify the output against `tools/maine-marks.json`. It records the digest of each affected extracted body and the zero-based positions of punctuation changes. The base `build_me.py` applies only those reviewed substitutions. For new editions, compare the source text first. The 221 guide is separate editorial work. Never treat the blank current body as evidence of withdrawal.
+- **Maine attachment ledger.** The reviewed `tools/maine-attachments.csv` maps the Board row and record ID to the archive timestamp, PDF page count, SHA-256 and original research check. For an offline replay save the reviewed captures privately as `ROW-TIMESTAMP.bin`. Run `python3 -I tools/build_me_attachments.py CAPTURES NEW_FILE` with Poppler and compare with `references/opinion-updates.md` in the Maine package. Verify the 54 labeled rows and the extra unlabeled #226 link. Duplicated checksums have specific explanations in the guide.
+- **Kentucky.** Run `python3 -I tools/build_ky_safekeeping.py E458_PDF RULE_5_8_JSON NEW_STAGE` against the reviewed KBA PDF and connector record. Compare the separate supplement against the current court edition. Keep the dated quotation distinct from Bar commentary.
+- **Northern Mariana Islands.** Recheck the [chronology and order sources](../example-skills/ethics-check-mp/references/amendments.md) separately from the base builder. A press release or legislative record cannot supply missing operative text.
+
 ### December 17 coverage reconciliation
 
 The [sixth review](../wiki/reconciliation/index.md) covers four newly represented advisory categories and a separate Maine audit. Use `python3 -I tools/<builder>.py SOURCE NEW_STAGE` with reviewed private captures, Poppler and a fresh output path per builder. Verify the hashes in each builder and compare the staged references with the package before publication. Keep the LSC source, attribution, changes and CC BY-SA 4.0 notices with each adaptation.

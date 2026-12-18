@@ -9,6 +9,9 @@ See BUILD-NOTES."""
 import re, sys, os, subprocess, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import clean_pdftext, html_to_text
+from maine_archive import restore
+from pathlib import Path
+import json
 src, out = sys.argv[1], sys.argv[2]
 RET = '2026-12-09'
 T = 'https://www.courts.maine.gov/rules/text/'
@@ -116,6 +119,7 @@ for tr in re.findall(r'(?is)<tr>(.*?)</tr>', tbl):
     num = re.match(r'#(\d+)[.:]', cell(m.group(2)))
     rows.append(dict(id=m.group(1), n=int(num.group(1)), title=cell(m.group(2)), date=cell(tds[1]), enduring=cell(tds[2])))
 assert [r['n'] for r in rows] == list(range(1, len(rows) + 1)), 'list numbering is not 1..N'
+marks = json.loads(Path(__file__).with_name('maine-marks.json').read_text(encoding='utf-8'))
 secs, short, mism, qm = [], [], [], 0
 for r in rows:
     s = rd(f"{src}/ops/{r['id']}.html")
@@ -134,10 +138,11 @@ for r in rows:
     text = re.sub(r'(?is)<sup>\s*(.*?)\s*</sup>', r'[\1]', text)          # footnote marks: <sup>1</sup> becomes [1]
     text = re.sub(r'(?i)<hr\s*/?>', '\n\n', text)
     body = html_to_text(text)
+    body = restore(r['n'], body, marks)
     end = cell(re.sub(r'(?is)<h2>.*?</h2>', '', tail))
     if len(body) < 300:      # the page carries a heading and date but no opinion text
         short.append(r['n']); r['empty'] = True
-        body += '\n\n[The Board\'s page for this opinion carries no text below the date. Nothing is on file for it; obtain the opinion from the Board.]'
+        body += '\n\n[The Board\'s page for this opinion carries no text below the date. Read the [archive and research notes](opinion-221.md) for the recovered March 2020 text. Verify later treatment before reliance.]'
     qm += len(re.findall(r'\w\?\w', body))
     secs.append(f"## Opinion #{r['n']} ({r['date']})\n\n{r['h1']}\n\nIssued by the Professional Ethics Commission\n\n{body}\n" + (f"\nEnduring Ethics Opinion note on the opinion page: {end}\n" if end else ''))
 print('opinions', len(rows), 'sections', len(secs), 'title/date mismatches', mism, 'short bodies', short, 'letter?letter marks', qm)
@@ -147,15 +152,17 @@ assert NOTE in re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', lst)))
 nend = sum(1 for r in rows if r['enduring'])
 nvac = sum(1 for r in rows if status(r['title']).startswith('Vacated'))
 assert nvac >= 5
-tblmd = '\n'.join(f"| #{r['n']} | {re.sub(r'^#\d+[.:]\s*', '', r['title'])} | {r['date']} | {status(r['title'])} | {r['enduring']}{'(page has no opinion text; not on file)' if r.get('empty') else ''} | {B}opinion.html?id={r['id']} |" for r in rows)
-CAUTION = f"""**Character damage in the source.** The Board's web pages have lost many special characters: apostrophes, quotation marks and dashes often appear as "?" (for example "Prosecutor?s"), and the section sign is missing before statute numbers (for example "4 M.R.S.  807"). The text below reproduces the pages as served; nothing was repaired or guessed. About {qm} places in the opinion text show a "?" between two letters. Before quoting a passage that contains such a mark, or a statute citation, check the opinion at its address."""
+tblmd = '\n'.join(f"| #{r['n']} | {re.sub(r'^#\d+[.:]\s*', '', r['title'])} | {r['date']} | {status(r['title'])} | {r['enduring']}{'(live page has no opinion text, see opinion-221.md)' if r.get('empty') else ''} | {B}opinion.html?id={r['id']} |" for r in rows)
+CAUTION = f"""**Edition check.** The 2026-12-09 pages have missing or damaged punctuation. On December 17 we restored 1,746 punctuation marks in 186 bodies where the [2020](https://web.archive.org/web/20201112003625/https://www.mebaroverseers.org/attorney_services/opinion.html) and [2022](https://web.archive.org/web/20221011052935/https://mebaroverseers.org/attorney_services/opinion.html) Board collections agreed at the same letter or digit position. Titles and index labels are unchanged. Other damage remains, including lost section signs and ambiguous question marks. Verify quotations and citations in the original.
+
+**Recovered sources.** Read the [Opinion 221 research guide](opinion-221.md) and the [attachment table](opinion-updates.md). Both link to archived texts. The attachments include joint reviews and opinion copies. Their labels alone do not establish later treatment."""
 open(f'{out}/opinions-index.md', 'w').write(f"""# Maine Professional Ethics Commission Opinions: Index
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: {len(rows) - len(short)} of the {len(rows)} opinions on the Board's list (#1 to #{rows[-1]['n']}); full text in opinions-full.md. NOT ON FILE: Opinion #221, whose page carries no text; the separate "Enduring Ethics Opinion" documents linked from {nend} rows. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE: {len(rows) - len(short)} of the {len(rows)} opinions on the Board's list (#1 to #{rows[-1]['n']}); full text in opinions-full.md. Opinion #221 is available via a verified archive. See opinion-updates.md for the {nend} labeled rows and the unlabeled #226 link. -->
 
 **Source:** Board of Overseers of the Bar, "Ethics Opinions", {B}ethics_opinions.html, retrieved {RET} by direct download. Each opinion page is headed "Issued by the Professional Ethics Commission". The Commission is established by Maine Bar Rule 8 (see `disciplinary-procedure.md`), a rule of the Supreme Judicial Court; read Rule 8 for the Commission's function and the weight of its opinions.
 
-**Status information the publisher gives.** (1) The titles of some opinions carry a note such as "Vacated by Opinion #203 (04/13/2011)" or "Vacating Opinion #121"; {nvac} opinions are marked "Vacated by" in this list. The note is left in the title and repeated in the "Status note" column. Do not rely on an opinion marked vacated. (2) The list has a third column, "Enduring Ethics Opinion". The list page says that in 2010 the Professional Ethics Commission began "reviewing previously published opinions and informing members of the bar and their continued relevancy". Where a row has an entry in that column it is copied below; the linked documents themselves are files under an address that Maine.gov's robots file excludes from automated access, so they were not fetched. An entry means the Commission has published a later note on that opinion: read it at the Board's site before relying on the opinion. Other titles describe themselves as revising or updating an earlier opinion (for example #42 and #228); those words are in the title only. Opinions #1 to about #197 were issued under the former Code of Professional Responsibility (Maine Bar Rule 3), which the Maine Rules of Professional Conduct replaced effective August 1, 2009; the opinion texts cite the old rule numbers.
+**Status information the publisher gives.** (1) The titles of some opinions carry a note such as "Vacated by Opinion #203 (04/13/2011)" or "Vacating Opinion #121"; {nvac} opinions are marked "Vacated by" in this list. The note is left in the title and repeated in the "Status note" column. Do not rely on an opinion marked vacated. (2) The list has a third column, "Enduring Ethics Opinion". The list page says that in 2010 the Professional Ethics Commission began "reviewing previously published opinions and informing members of the bar and their continued relevancy". Where a row has an entry in that column it is copied below; compare that label with the linked archive before relying on it. In particular, the June #85 label in row #61 differs from the publication linked in the April #85 row. Other titles describe themselves as revising or updating an earlier opinion (for example #42 and #228); those words are in the title only. Opinions #1 to about #197 were issued under the former Code of Professional Responsibility (Maine Bar Rule 3), which the Maine Rules of Professional Conduct replaced effective August 1, 2009; the opinion texts cite the old rule numbers.
 
 {CAUTION}
 
@@ -167,9 +174,9 @@ The site's footer states: "{NOTE}"
 """)
 open(f'{out}/opinions-full.md', 'w').write(f"""# Maine Professional Ethics Commission Opinions: Full Text
 
-<!-- MATERIALS STATUS ({RET}): ON FILE: {len(secs) - len(short)} opinions (#1 to #{rows[-1]['n']} except #221, whose page carries no text), as served by the Board's web pages. -->
+<!-- MATERIALS STATUS ({RET}): ON FILE: {len(secs) - len(short)} opinions (#1 to #{rows[-1]['n']} except #221, whose page carries no text), with the documented punctuation restorations. -->
 
-**Source:** Board of Overseers of the Bar, {B}opinion.html?id=<id> (one page per opinion; the address of each is in `opinions-index.md`), retrieved {RET} by direct download, one request at a time. Converted from each page to plain text, one paragraph per block; site navigation and footer removed; one `##` marker added per opinion; superscript footnote marks are shown in square brackets, for example [1]. Nothing reworded.
+**Source:** Board of Overseers of the Bar, {B}opinion.html?id=<id> (one page per opinion; the address of each is in `opinions-index.md`), retrieved {RET} by direct download, one request at a time. Converted from each page to plain text, one paragraph per block; site navigation and footer removed; one `##` marker added per opinion; superscript footnote marks are shown in square brackets, for example [1]. See the edition check below for punctuation changes.
 
 {CAUTION}
 

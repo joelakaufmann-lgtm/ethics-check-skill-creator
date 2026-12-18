@@ -1,6 +1,6 @@
 # Jurisdiction and skill directory
 
-[Home](../index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
+[Home](../index.md) · [Source recovery](../recovery/index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)
 
 ## United States
 
@@ -27,9 +27,9 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Indiana](../jurisdictions/in.md) | `in` | Complete | Texts | Match all 13 Commission opinions and distinguish the separate ISBA series. |
 | [Iowa](../jurisdictions/ia.md) | `ia` | Complete | Texts | Compare a 1925 county attorney conflict advisory with current client duties. |
 | [Kansas](../jurisdictions/ks.md) | `ks` | Complete | Texts | Trace older references to Rule 226 through the renumbering record. |
-| [Kentucky](../jurisdictions/ky.md) | `ky` | Complete | Texts | Keep the July 2027 order separate from the missing current safekeeping rule. |
+| [Kentucky](../jurisdictions/ky.md) | `ky` | Complete | Texts | Compare the Rule 1.15 quotation and Rule 5.8 text with the court edition for the date of conduct. |
 | [Louisiana](../jurisdictions/la.md) | `la` | Complete | Texts | Read Rule XIX and its appendices with the relevant court orders. |
-| [Maine](../jurisdictions/me.md) | `me` | Complete | Texts | Check Opinion 221, vacatur flags and follow-up documents before citing the Commission. |
+| [Maine](../jurisdictions/me.md) | `me` | Complete | Texts | Compare recovered Opinion 221 and the 55 attachment links with later rules and vacatur notices. |
 | [Maryland](../jurisdictions/md.md) | `md` | Complete | Texts | Trace advance fees to the July 2025 change and check competing versions of Rule 19-728. |
 | [Massachusetts](../jurisdictions/ma.md) | `ma` | Complete | Texts | Check historical state ethics rulings on public lawyers moving to private practice. |
 | [Michigan](../jurisdictions/mi.md) | `mi` | Complete | Texts | Check the 396 indexed opinions against the wider directory and MCR 8.126. |
@@ -45,7 +45,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [New York](../jurisdictions/ny.md) | `ny` | Complete | Texts | Read historical NYCLA answers separately from modern rules and association guidance. |
 | [North Carolina](../jurisdictions/nc.md) | `nc` | Complete | Texts | Search 48 adopted opinions and check admission and discipline provisions separately. |
 | [North Dakota](../jurisdictions/nd.md) | `nd` | Complete | Texts | Match 359 topic references to 226 distinct opinion links. |
-| [Northern Mariana Islands](../jurisdictions/mp.md) | `mp` | Complete | Texts | Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order. |
+| [Northern Mariana Islands](../jurisdictions/mp.md) | `mp` | Complete | Texts | Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders. |
 | [Ohio](../jurisdictions/oh.md) | `oh` | Complete | Texts | Separate the status list cutoff from the date of an advisory opinion. |
 | [Oklahoma](../jurisdictions/ok.md) | `ok` | Complete | Texts | Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers. |
 | [Oregon](../jurisdictions/or.md) | `or` | Complete | Texts | Check the status and reuse terms of 194 formal opinion texts. |

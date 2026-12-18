@@ -104,9 +104,9 @@ See the [opinion source review](../wiki/provenance/index.md) for historical and 
 | Indiana | Complete | https://rules.incourts.gov/Content/prof-conduct/default.htm |
 | Iowa | Complete | https://www.legis.iowa.gov/law/courtRules/courtRulesListings |
 | Kansas | Complete | https://www.kscourts.gov/KSCourts/media/KsCourts/Rules/2026-RuleBook.pdf |
-| Kentucky | Complete | https://govt.westlaw.com/kyrules/Index |
+| Kentucky | Complete | Compare [Rule 1.15 and 5.8](../example-skills/ethics-check-ky/references/safekeeping.md) against the [court rules](https://govt.westlaw.com/kyrules/Index). The 2009 order deleted 2.2. |
 | Louisiana | Complete | https://www.ladb.org/docs/Publication/ROPC/ROPC.pdf |
-| Maine | Complete | [Conduct rules](https://www.courts.maine.gov/rules/text/mr_prof_conduct_plus_2023-09-28.pdf). The #221 page lacks text and 54 follow-ups remain external. Verify five vacaturs. |
+| Maine | Complete | [Conduct rules](https://www.courts.maine.gov/rules/text/mr_prof_conduct_plus_2023-09-28.pdf). See the [archived Opinion 221 and attachment table](../wiki/maine/index.md). Confirm later treatment and five vacaturs. |
 | Maryland | Complete | Selected Title 19 material. State Ethics Commission 80-3, 80-23 and 81-20 address public lawyers and financial disclosure. Resolve the Rule 19-728 timing discrepancy. No MSBA opinion text. [Sources](../example-skills/ethics-check-md/BUILD-NOTES.md) |
 | Massachusetts | Complete | https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-rule-307-rules-of-professional-conduct |
 | Michigan | Complete | https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/rules-of-professional-conduct/michigan-rules-of-professional-conduct.pdf |
@@ -122,7 +122,7 @@ See the [opinion source review](../wiki/provenance/index.md) for historical and 
 | New York | Complete | [Court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) • check Rules 1.16, 8.4(g) and § 1240.18(f) against the court orders |
 | North Carolina | Complete | https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/rules-of-professional-conduct/ |
 | North Dakota | Complete | https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct |
-| Northern Mariana Islands | Complete | [Discipline Rule 3(1)](https://cnmilaw.gov/docs/lrc-uploads/2015/court_rule-r07-u72.pdf#page=6) invokes the latest ABA Model Rules. Verify the applicable edition separately. The September 2019 compilation predates Rule 5(d). Compare LSC AO-2013-007 on lawyer appointments with the 2025 edition of 45 CFR Part 1607. |
+| Northern Mariana Islands | Complete | [Discipline Rule 3(1)](https://cnmilaw.gov/docs/lrc-uploads/2015/court_rule-r07-u72.pdf#page=6) invokes the latest ABA Model Rules. Verify the applicable edition separately. The [order history](../example-skills/ethics-check-mp/references/amendments.md) distinguishes Rule 3(1) and Guam reciprocity from the outstanding Rule 5(d) text. Compare LSC AO-2013-007 on lawyer appointments with the 2025 edition of 45 CFR Part 1607. |
 | Ohio | Complete | https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/ProfConduct/profConductRules.pdf |
 | Oklahoma | Complete | Historical Rule 8.2 and limited disciplinary extracts supplement selected Title 5 sections, a Rule 1.15 working copy and May 2025 admission rules. Judicial Ethics Advisory Panel 2007-2 and part of 2010-1 only. Bar opinions remain links. [Sources](../example-skills/ethics-check-ok/BUILD-NOTES.md) |
 | Oregon | Complete | https://www.osbar.org/_docs/rulesregs/orpc.pdf |

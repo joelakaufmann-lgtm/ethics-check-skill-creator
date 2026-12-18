@@ -3,7 +3,7 @@ type: Checklist
 title: Which skill code should I use?
 description: Distinguish similar place names and codes when choosing a jurisdiction folder.
 tags: [ethics, research, codes]
-generated: { by: Codex, at: 2026-12-17T15:02:24Z }
+generated: { by: Codex, at: 2026-12-18T05:03:09Z }
 sources:
   - id: references-international
     kind: authorised-local
@@ -17,7 +17,7 @@ sources:
     resource: ../example-skills/README.md
     title: Example skill directory
     pinpoint: U.S. coverage
-    sha256: 84f8ed2c5aa25dac83390f24d2ab6d200ad1ae9bf9d5fd2d40ab2076228e77f8
+    sha256: 215a5b0dd34c67b5fd1a9482bbfa25511d852c24fa0e0ca830c0c52bd0754d83
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide

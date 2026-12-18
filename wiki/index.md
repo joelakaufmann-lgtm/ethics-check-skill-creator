@@ -10,13 +10,13 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 
 > **Coverage is a snapshot.** Verify the governing authority, forum and edition for the date of conduct. The labels below describe the library. A complete skill can include only a single, narrowly scoped advisory.
 
-**[Coverage reconciliation](reconciliation/index.md)** · 4 new advisory packages and a Maine audit
+**[Source recovery](recovery/index.md)** · [Search Maine’s opinion archive](maine/index.md)
 
-[American Samoa](jurisdictions/as.md) · [Maine](jurisdictions/me.md) · [Northern Mariana Islands](jurisdictions/mp.md) · [U.S. Virgin Islands](jurisdictions/vi.md) · [Wyoming](jurisdictions/wy.md)
+Read the recovered text of Opinion 221, trace the adoption of Rule 5(d) in the Northern Mariana Islands or check Kentucky’s rules on client property.
 
-The four additions cover legal aid or federal lawyers. Maine has 228 opinion texts for 229 listings. Check the limits beside each download.
+[Kentucky](jurisdictions/ky.md) · [Maine](jurisdictions/me.md) · [Northern Mariana Islands](jurisdictions/mp.md)
 
-[Opinion source review](provenance/index.md) · 12 earlier checks · [Advisory opinion review](advisories/index.md) · 26 earlier checks · [Authority and scope review](authority/index.md) · 33 earlier checks · [Opinion reuse review](reuse/index.md) · 38 earlier opinion checks · [U.S. coverage review](coverage/index.md) · 47 earlier source checks
+[Coverage reconciliation](reconciliation/index.md) · [Opinion source review](provenance/index.md) · [Advisory opinion review](advisories/index.md) · [Authority and scope review](authority/index.md) · [Opinion reuse review](reuse/index.md) · [U.S. coverage review](coverage/index.md)
 
 ## Start with a question
 
@@ -52,9 +52,9 @@ The four additions cover legal aid or federal lawyers. Maine has 228 opinion tex
 - [Indiana](jurisdictions/in.md) · Complete — Match all 13 Commission opinions and distinguish the separate ISBA series.
 - [Iowa](jurisdictions/ia.md) · Complete — Compare a 1925 county attorney conflict advisory with current client duties.
 - [Kansas](jurisdictions/ks.md) · Complete — Trace older references to Rule 226 through the renumbering record.
-- [Kentucky](jurisdictions/ky.md) · Complete — Keep the July 2027 order separate from the missing current safekeeping rule.
+- [Kentucky](jurisdictions/ky.md) · Complete — Compare the Rule 1.15 quotation and Rule 5.8 text with the court edition for the date of conduct.
 - [Louisiana](jurisdictions/la.md) · Complete — Read Rule XIX and its appendices with the relevant court orders.
-- [Maine](jurisdictions/me.md) · Complete — Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.
+- [Maine](jurisdictions/me.md) · Complete — Compare recovered Opinion 221 and the 55 attachment links with later rules and vacatur notices.
 - [Maryland](jurisdictions/md.md) · Complete — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 - [Massachusetts](jurisdictions/ma.md) · Complete — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Michigan](jurisdictions/mi.md) · Complete — Check the 396 indexed opinions against the wider directory and MCR 8.126.
@@ -70,7 +70,7 @@ The four additions cover legal aid or federal lawyers. Maine has 228 opinion tex
 - [New York](jurisdictions/ny.md) · Complete — Read historical NYCLA answers separately from modern rules and association guidance.
 - [North Carolina](jurisdictions/nc.md) · Complete — Search 48 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) · Complete — Match 359 topic references to 226 distinct opinion links.
-- [Northern Mariana Islands](jurisdictions/mp.md) · Complete — Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
+- [Northern Mariana Islands](jurisdictions/mp.md) · Complete — Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
 - [Ohio](jurisdictions/oh.md) · Complete — Separate the status list cutoff from the date of an advisory opinion.
 - [Oklahoma](jurisdictions/ok.md) · Complete — Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 - [Oregon](jurisdictions/or.md) · Complete — Check the status and reuse terms of 194 formal opinion texts.

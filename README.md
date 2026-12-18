@@ -56,7 +56,13 @@ Each skill covers professional conduct, admission or related rules, discipline a
 | [U.S. Virgin Islands](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/vi.md) | Federal OLC 77-31 on Virgin Islands prosecutors as constitutional convention delegates. The Hatch Act has since changed. |
 | [Wyoming](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/wy.md) | LSC AO-2017-003 on appointed representation in civil commitments. A short extract from judicial opinion 2016-03 addresses a part-time municipal judge. |
 
-**Maine remains Complete by category.** Its [build notes](example-skills/ethics-check-me/BUILD-NOTES.md) now use the directory’s standard. The [opinion index](example-skills/ethics-check-me/references/opinions-index.md) lists 229 entries. The skill includes 228 texts, five marked vacated. The publisher’s page for #221 still had no opinion text on December 17. The 54 follow-up documents remain external.
+### December 17 source recovery
+
+[Download the three updated skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/recovery/index.md) · [Search the Maine archive](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/maine/index.md)
+
+**Maine.** Four captures of the Board’s [Opinion 221](https://web.archive.org/web/20210116212933/https://www.mebaroverseers.org/attorney_services/opinion.html?id=2261243) agree through all four footnotes. The skill contains 228 opinion texts, including five marked vacated, plus an original guide to the recovered opinion. The 54 labeled attachments cover 51 distinct PDFs. An unlabeled link in row #226 supplies a separate opinion copy with four additional footnotes. The public package links to the archived originals.
+
+[The latest checks](docs/jurisdictions-needed.md#source-recovery) also cover Kentucky’s client property rule and the Northern Mariana Islands Rule 5(d) history. The signed Rule 5(d) order remains outstanding.
 
 **[Previous 12 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)** · [Opinion source review](wiki/provenance/index.md)
 

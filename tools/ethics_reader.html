@@ -109,6 +109,9 @@ footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:v
  td{max-width:72vw}
 }
 @media print{aside,header,footer,.downloads,.download.compact{display:none}main,.layout{display:block;padding:0}table{font-size:11px}.table{overflow:visible}h2{break-after:avoid}tr{break-inside:avoid}}
+.archive-info{margin:14px 0;font-size:15px}
+.archive-info summary{cursor:pointer;color:var(--link);font-weight:600}
+.archive-info summary:hover{text-decoration:underline}
 .coverage-filter{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px;font:14px system-ui;color:var(--quiet)}
 .coverage-filter input{flex:1;min-width:min(250px,100%);padding:12px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;font:inherit}
 #page [hidden]{display:none}
@@ -208,19 +211,48 @@ function downloadButton(path,compact=false){
  a.append(creator?'Download creator .skill':'Download .skill',size);
  return a;
 }
+function filterSources(archive){
+ const filter=document.createElement('input');
+ filter.type='search';
+ filter.placeholder=archive?'Find a number, rule or topic':'Find a state, subject or opinion';
+ filter.setAttribute('aria-label',archive?'Filter Maine opinions':'Filter reviewed jurisdictions');
+ const total=document.createElement('span');total.setAttribute('role','status');
+ const rows=Array.from(page.querySelectorAll('tbody tr'));
+ const update=()=>{
+   const q=normal(filter.value.trim());
+   const number=archive&&q.match(/^(?:opinion\s*)?#?([0-9]+)$/);
+   for(const row of rows){
+     const first=row.querySelector('a');
+     const code=first?.hash.split('/').pop().replace('.md','');
+     row.hidden=number?first.textContent!=='#'+number[1]:
+       !(q===code||normal(row.textContent).includes(q));
+   }
+   total.textContent=rows.filter(row=>!row.hidden).length+' of '+rows.length+(archive?' entries':' jurisdictions');
+   for(const table of page.querySelectorAll('table')){
+     const visible=table.querySelectorAll('tbody tr:not([hidden])').length;
+     const box=table.closest('.table')||table;
+     box.hidden=!visible;
+     const heading=box.previousElementSibling;
+     if(heading?.tagName==='H2')heading.hidden=!visible;
+   }
+ };
+ filter.oninput=update;
+ const panel=document.createElement('div');panel.className='coverage-filter';
+ panel.append(filter,total);page.querySelector('h2').before(panel);update();
+}
 function downloadControls(){
- const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md','provenance/index.md','reconciliation/index.md'].includes(current);
+ const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md','provenance/index.md','reconciliation/index.md','recovery/index.md'].includes(current);
  const directory=review||current==='jurisdictions/index.md',home=current==='index.md';
  const lsc=['as','mp','wy'];
  const limits={
    as:'LSC funding and service location only. Check HCR 104 and the incorporated edition.',
-   me:'228 of 229 texts. Opinion 221 and 54 follow-up documents missing. Five opinions vacated.',
-   mp:'LSC board appointments. Rules changed in 2025. Signed Rule 5(d) order unverified.',
+   me:'228 bundled texts and an archive guide to Opinion 221. Five opinions vacated.',
+   mp:'Rule 5(d) adoption confirmed. Signed text still missing. Check the separate Guam admission order.',
    vi:'Federal prosecutors and a 1977 delegate election only. Check current Hatch Act restrictions.',
    wy:'LSC civil commitment contract and a brief judicial ethics excerpt. Check conflicts and funding.',
    ak:'Judicial advice on former public defenders and pro bono work only.',
    gu:'Federal post-employment advice on representing Guam only. No territorial advisory series.',
-   ky:'Judicial candidates under former canons. JE-95 vacated. Current safekeeping text missing.',
+   ky:'Rule 1.15 quoted in March 2024. Verify the operative edition. JE-95 vacated.',
    nh:'1913 advice on judicial and prosecutorial roles. Modern Bar texts remain external.',
    nm:'Judicial opinions on part-time practice only. Verify current canons.',
    pa:'1917 state lawyer conflict advice only. Modern Bar texts remain external.',
@@ -260,6 +292,11 @@ function downloadControls(){
      terms.href='https://creativecommons.org/licenses/by-sa/4.0/';terms.textContent='LSC text · CC BY-SA 4.0';
      target.append(terms,'. ');
    }
+   if(code==='me'){
+     const archive=document.createElement('a');
+     archive.href='#/maine/index.md';archive.textContent='Search opinion archive';
+     target.append(archive,'. ');
+   }
    if(code==='or'){
      const terms=document.createElement('a');
      terms.href='https://www.osbar.org/copyright.html';terms.textContent='OSB terms';
@@ -267,6 +304,24 @@ function downloadControls(){
    }
  }
  const creator=current===creatorPage;
+ if(current==='maine/index.md'){
+   const bar=document.createElement('div');bar.className='downloads';
+   const open=document.createElement('a');
+   open.href=page.querySelector('tbody td:nth-child(2) a').href;
+   open.textContent='Read Opinion 221 ↗';open.className='report';
+   bar.append(downloadButton('jurisdictions/me.md'),open);
+   const [navigation,board,...notes]=page.querySelectorAll(':scope > p');
+   navigation.after(bar);
+   const details=document.createElement('details'),summary=document.createElement('summary');
+   details.className='archive-info';
+   summary.textContent='Shared files, label errors and citation checks';
+   details.append(summary,...notes);
+   const intro=document.createElement('p');
+   intro.textContent='Use the number to open the Board record and the date to read the archived source. Check later changes before relying on it.';
+   board.after(intro,details);
+   filterSources(true);
+   return;
+ }
  if(!downloads[current]&&!home&&!directory&&current!=='review/index.md')return;
  const bar=document.createElement('div');bar.className='downloads';
  const report=document.createElement('a');report.className='report';
@@ -293,31 +348,7 @@ function downloadControls(){
      const builder=document.createElement('a');builder.href='#/'+creatorPage;
      builder.className='report';builder.textContent='Get the skill creator';
      if(!review)bar.append(builder,report);
-     if(review){
-       const filter=document.createElement('input');
-       filter.type='search';filter.placeholder='Find a state, subject or opinion';
-       filter.setAttribute('aria-label','Filter reviewed jurisdictions');
-       const total=document.createElement('span');total.setAttribute('role','status');
-       const rows=Array.from(page.querySelectorAll('tbody tr'));
-       const update=()=>{
-         const q=filter.value.trim().toLowerCase();
-         for(const row of rows){
-           const code=row.querySelector('a')?.hash.split('/').pop().replace('.md','');
-           row.hidden=!(q===code||row.textContent.toLowerCase().includes(q));
-         }
-         total.textContent=rows.filter(row=>!row.hidden).length+' of '+rows.length+' jurisdictions';
-         for(const table of page.querySelectorAll('table')){
-           const visible=table.querySelectorAll('tbody tr:not([hidden])').length;
-           const box=table.closest('.table')||table;
-           box.hidden=!visible;
-           const heading=box.previousElementSibling;
-           if(heading?.tagName==='H2')heading.hidden=!visible;
-         }
-       };
-       filter.oninput=update;
-       const panel=document.createElement('div');panel.className='coverage-filter';
-       panel.append(filter,total);page.querySelector('h2').before(panel);update();
-     }
+     if(review)filterSources(false);
      note.append('Check publisher restrictions before sharing a copy or an excerpt. ');
    }else{
      bar.append(downloadButton(current));

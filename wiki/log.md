@@ -4,6 +4,19 @@
 
 Changes to published notes, grouped by UTC date. The dates describe edits to the wiki. Use the underlying records for edition and effective dates.
 
+## 2026-12-18
+
+### Updated (8)
+
+- [Maine](jurisdictions/me.md) — Compare recovered Opinion 221 and the 55 attachment links with later rules and vacatur notices.
+- [Northern Mariana Islands](jurisdictions/mp.md) — Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
+- [Kentucky](jurisdictions/ky.md) — Compare the Rule 1.15 quotation and Rule 5.8 text with the court edition for the date of conduct.
+- [Where to look for client funds and trust accounting](topics/client-funds.md) — Follow client money and trust account references across conduct and accounting files.
+- [Which rule edition is in the skill?](topics/editions.md) — Match an event to the rule compilation and later orders using a worked example.
+- [Finding an ethics opinion you can verify](topics/opinions.md) — Check the issuer, identifier, source text and status before using an opinion.
+- [Choose, use or refresh a skill](topics/using-the-skills.md) — Choose an analyst skill, international guide or creator workflow and test a gap.
+- [Which skill code should I use?](topics/skill-codes.md) — Distinguish similar place names and codes when choosing a jurisdiction folder.
+
 ## 2026-12-17
 
 ### Added (105)
@@ -64,16 +77,16 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Indiana](jurisdictions/in.md) — Match all 13 Commission opinions and distinguish the separate ISBA series.
 - [Japan](jurisdictions/jpn.md) — Use the Japanese original and check local deposit rules and registration class.
 - [Kansas](jurisdictions/ks.md) — Trace older references to Rule 226 through the renumbering record.
-- [Kentucky](jurisdictions/ky.md) — Keep the July 2027 order separate from the missing current safekeeping rule.
+- [Kentucky](jurisdictions/ky.md) — Compare the Rule 1.15 quotation and Rule 5.8 text with the court edition for the date of conduct.
 - [Louisiana](jurisdictions/la.md) — Read Rule XIX and its appendices with the relevant court orders.
 - [Luxembourg](jurisdictions/lux.md) — Identify the professional list and distinguish Luxembourg and Diekirch sources.
 - [Massachusetts](jurisdictions/ma.md) — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Maryland](jurisdictions/md.md) — Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
-- [Maine](jurisdictions/me.md) — Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.
+- [Maine](jurisdictions/me.md) — Compare recovered Opinion 221 and the 55 attachment links with later rules and vacatur notices.
 - [Michigan](jurisdictions/mi.md) — Check the 396 indexed opinions against the wider directory and MCR 8.126.
 - [Minnesota](jurisdictions/mn.md) — Distinguish the 11 opinion texts from the 15 repeal entries.
 - [Missouri](jurisdictions/mo.md) — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
-- [Northern Mariana Islands](jurisdictions/mp.md) — Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
+- [Northern Mariana Islands](jurisdictions/mp.md) — Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
 - [Montana](jurisdictions/mt.md) — Check the vintage of three county attorney advisories and the discipline rules.
 - [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
@@ -127,7 +140,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [California](jurisdictions/ca.md) — Compare the 2026 conduct rules, the State Bar Act and the November procedure rules.
 - [Delaware](jurisdictions/de.md) — Distinguish the date of an order from the effective date of the amended rule.
 - [Germany](jurisdictions/deu.md) — Identify the chamber and professional status before applying local or cross-border materials.
-- [Kentucky](jurisdictions/ky.md) — Keep the July 2027 order separate from the missing current safekeeping rule.
+- [Kentucky](jurisdictions/ky.md) — Compare the Rule 1.15 quotation and Rule 5.8 text with the court edition for the date of conduct.
 - [Cayman Islands](jurisdictions/cym.md) — Check commencement separately for each provision and for entity obligations.
 - [U.S. Virgin Islands](jurisdictions/vi.md) — Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
 - [British Virgin Islands](jurisdictions/vgb.md) — Find the applicable part of Schedule 4 and verify the consolidated edition.
@@ -161,7 +174,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Massachusetts](jurisdictions/ma.md) — Check historical state ethics rulings on public lawyers moving to private practice.
 - [Michigan](jurisdictions/mi.md) — Check the 396 indexed opinions against the wider directory and MCR 8.126.
 - [Missouri](jurisdictions/mo.md) — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
-- [Northern Mariana Islands](jurisdictions/mp.md) — Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
+- [Northern Mariana Islands](jurisdictions/mp.md) — Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
 - [Mississippi](jurisdictions/ms.md) — Reconcile the 56-item list with 57 conduct headings.
 - [Montana](jurisdictions/mt.md) — Check the vintage of three county attorney advisories and the discipline rules.
 - [North Carolina](jurisdictions/nc.md) — Search 48 adopted opinions and check admission and discipline provisions separately.
@@ -180,4 +193,4 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Wyoming](jurisdictions/wy.md) — Check the funding source, judicial role and two dated versions of the trust-account rule.
 - [New Hampshire](jurisdictions/nh.md) — Verify unconfirmed discipline and admission copies against the court’s rules.
 - [New York](jurisdictions/ny.md) — Read historical NYCLA answers separately from modern rules and association guidance.
-- [Maine](jurisdictions/me.md) — Check Opinion 221, vacatur flags and follow-up documents before citing the Commission.
+- [Maine](jurisdictions/me.md) — Compare recovered Opinion 221 and the 55 attachment links with later rules and vacatur notices.

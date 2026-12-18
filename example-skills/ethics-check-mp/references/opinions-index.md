@@ -20,4 +20,4 @@ The [LSC text and its adaptation](opinions-full.md) are separately available und
 
 ## Commonwealth sources still external
 
-The [CNMI Bar Association](https://www.cnmibar.net/) and [NMI Judiciary](https://www.nmijudiciary.gov/) are leads for local professional advice. No public Bar opinion series was verified. The [Public Auditor’s 2015-03](postemployment.md) concerns former government personnel. A lawyer’s submission on someone else’s behalf does not establish an opinion about the lawyer’s own conduct. Keep that opinion separate from the LSC guidance and from decisions in disciplinary or disqualification proceedings.
+The [CNMI Bar Association](https://www.cnmibar.com/) and [NMI Judiciary](https://www.nmijudiciary.gov/) are leads for local professional advice. No public Bar opinion series was verified. The [Public Auditor’s 2015-03](postemployment.md) concerns former government personnel. A lawyer’s submission on someone else’s behalf does not establish an opinion about the lawyer’s own conduct. Keep that opinion separate from the LSC guidance and from decisions in disciplinary or disqualification proceedings.

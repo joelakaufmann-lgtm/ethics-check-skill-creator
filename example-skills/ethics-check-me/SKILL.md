@@ -6,15 +6,15 @@ description: >
   effective September 28, 2023); the Maine Bar Rules (amendments effective July
   10, 2025); the Maine Bar Admission Rules (amendments effective March 15,
   2025); and the opinions of the Professional Ethics Commission of the Board of
-  Overseers of the Bar (228 texts from 229 listings, #221 missing, vacated
-  opinions marked). Does not treat ABA Model Rules as primary Maine authority.
-  TRIGGERS: Maine ethics, Maine Rules of Professional Conduct, M.R. Prof.
-  Conduct, Maine Bar Rules, M. Bar R., Board of Overseers of the Bar,
-  Professional Ethics Commission, Grievance Commission, Bar Counsel, Central
-  Intake, Rule 1.6, 1.7, 1.9, 1.10, 1.15, 1.17A, 4.2 limited representation,
-  5.5, 7.2-A, 7.3, 8.3, 8.4, confidentiality, conflict of interest, trust
-  account, IOLTA, fee arbitration, advertising, bar complaint, reinstatement,
-  admission by motion.
+  Overseers of the Bar (228 texts, archived #221 guide, 54 attachment entries
+  and #226 supplement, vacaturs marked). Does not treat ABA Model Rules as
+  primary Maine authority. TRIGGERS: Maine ethics, Maine Rules of Professional
+  Conduct, M.R. Prof. Conduct, Maine Bar Rules, M. Bar R., Board of Overseers of
+  the Bar, Professional Ethics Commission, Grievance Commission, Bar Counsel,
+  Central Intake, Rule 1.6, 1.7, 1.9, 1.10, 1.15, 1.17A, 4.2 limited
+  representation, 5.5, 7.2-A, 7.3, 8.3, 8.4, confidentiality, conflict of
+  interest, trust account, IOLTA, fee arbitration, advertising, bar complaint,
+  reinstatement, admission by motion.
 ---
 
 # Maine Legal Ethics Analyst (ethics-check-me)
@@ -23,7 +23,7 @@ description: >
 
 This skill produces Maine-specific legal-ethics analysis. Every answer must be grounded in **Maine** authority: the Maine Rules of Professional Conduct, the Maine Bar Rules, the Maine Bar Admission Rules and the opinions of the Professional Ethics Commission. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Maine authority where Maine is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** Complete by category. The opinion collection has a gap. The December 17 review added court rules for lawyer assistance and client protection. On file: the Maine Rules of Professional Conduct with comments, reporter's notes and advisory notes (edition including amendments effective September 28, 2023); the Maine Bar Rules with reporter's notes (amendments effective July 10, 2025); the Maine Bar Admission Rules (amendments effective March 15, 2025); 228 of the 229 Professional Ethics Commission opinions on the Board's list. **Not on file:** Opinion #221 (the Board's page carries no text), the separate "Enduring Ethics Opinion" documents, Maine statutes (Title 4 M.R.S.) and case law. **Caution:** the Board's opinion pages have lost many apostrophes, quotation marks and section signs (often shown as "?"); the text is reproduced as served.
+**Materials status.** Complete by category. For Opinion 221 and the attachments, start with the archive guides. Confirm subsequent treatment. The December 17 review added court rules for lawyer assistance and client protection. On file: the Maine Rules of Professional Conduct with comments, reporter's notes and advisory notes (edition including amendments effective September 28, 2023); the Maine Bar Rules with reporter's notes (amendments effective July 10, 2025); the Maine Bar Admission Rules (amendments effective March 15, 2025); 228 of the 229 Professional Ethics Commission opinions on the Board's list. See the research notes on the recovered #221 and the dated attachment links. The full archive documents, statutes and case law remain external. The Board pages have character damage. Verify quotations even after the documented punctuation repairs.
 
 ## Authority Hierarchy
 
@@ -43,13 +43,15 @@ Cite in this order. Do not skip up the ladder.
 
 | File | Contents | When to Load |
 |---|---|---|
+| [Opinion 221](references/opinion-221.md) | Original analysis linked to four matching Board captures. | Check the prosecutor assignment, the return to the firm and the citation differences in footnote 1 and Rule 1.11(d). |
+| [Opinion attachments](references/opinion-updates.md) | Research checks and links for all 54 labeled rows plus #226. | Match the PDF contents to the row. Watch for shared articles and mislabeled entries. |
 | [Assistance program](references/assistance.md) | Rules 1–10, April 2025. | Check Rules 6–9 before discussing referrals, progress reports, confidentiality or reporting. |
 | [Client protection](references/client-protection.md) | Fund Rules 1–18, April 2019. | Assess claimant eligibility, timing, confidentiality and compensation separately from discipline. |
 | `rpc.md` | Maine Rules of Professional Conduct, full text with comments, reporter's notes and advisory notes. | Always when a rule is implicated. |
 | `admission-discipline.md` | Maine Bar Admission Rules, full text. | Admission by examination, by motion (Rule 11A), by transferred UBE score (Rule 11B), temporary permission to practice (Rule 11C), character and fitness. |
 | `disciplinary-procedure.md` | Maine Bar Rules 1 to 33, full text with reporter's notes. | Registration, CLE, trust accounts, fee arbitration, the Professional Ethics Commission, grievance complaints, sanctions, reciprocal discipline, reinstatement, receivers. |
 | `opinions-index.md` | Table of the 229 Professional Ethics Commission opinions: number, title, date, status note, "Enduring Ethics Opinion" column, address. | First, to find opinions by topic and check status. |
-| `opinions-full.md` | 229 sections. Only 228 have text. Opinion #221 is a dated placeholder. | After the index identifies an opinion. |
+| `opinions-full.md` | 229 sections. 228 texts and an archive pointer for #221. | After the index identifies an opinion. |
 
 ## Workflow
 
@@ -73,14 +75,14 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-Search `opinions-index.md` by keyword in the titles, then read the opinion in `opinions-full.md` (search for `## Opinion #N `). For #221, the title and date cannot establish an answer. Obtain the actual opinion from the Board. Before relying on an opinion:
+Search `opinions-index.md` by keyword in the titles, then read the opinion in `opinions-full.md` (search for `## Opinion #N `). For #221, consult `opinion-221.md` and open the archived Board opinion. Explain that the live page is blank and that the Commission left the statutory appointment and compensation issues open. Before relying on an opinion:
 
-- Check the index's "Status note" column. Five opinions are marked "Vacated by" a later opinion; do not rely on those.
-- Check the "Enduring Ethics Opinion" column. An entry means the Commission has published a later note on that opinion; that note is not on file, so tell the user to read it at the Board's site.
-- Opinions issued before August 1, 2009 apply the former Code of Professional Responsibility (Maine Bar Rule 3) and cite its rule numbers. Say so, and compare the current rule in `rpc.md`.
-- The opinion text has character damage from the source ("?" in place of apostrophes and dashes; missing section signs). Do not repair it silently; quote as on file and flag it, or send the user to the opinion's address.
+- Exclude the five opinions marked vacated from current guidance. Check for later action by the Commission or a court.
+- Match the number in `opinion-updates.md` to the actual attachment, including #61 under the June #85 label and the additional footnotes for #226. Distinguish a later discussion from a formal opinion.
+- Opinions issued before August 1, 2009 apply the former Code of Professional Responsibility. Compare the governing version in `rpc.md`.
+- Check the original before quoting. The 2020 and 2022 captures supported 1,746 punctuation restorations. Other damage remains.
 
-Never state the number, date or holding of an opinion that you have not read in the file.
+Name the source you actually read. If the original is unavailable, identify the research lead and explain what needs verification. Do not infer a holding from a title or archive summary.
 
 ### Step 4 — Analyze in CREAC
 

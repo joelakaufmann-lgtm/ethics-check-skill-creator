@@ -3,7 +3,7 @@ type: Checklist
 title: Finding an ethics opinion you can verify
 description: Check the issuer, identifier, source text and status before using an opinion.
 tags: [ethics, research, opinions]
-generated: { by: Codex, at: 2026-12-17T15:02:24Z }
+generated: { by: Codex, at: 2026-12-18T05:02:51Z }
 sources:
   - id: example-skills-ethics-check-ne-references-opinions-index
     kind: authorised-local
@@ -236,12 +236,12 @@ sources:
     pinpoint: Opinion sources and limits
     sha256: 310410cbb6c81f0704921dd20a8397dedc5de98871bc3c4988d504156107703f
     last_checked: 2026-12-17
-  - id: example-skills-ethics-check-ky-build-notes
+  - id: example-skills-ethics-check-ky-build-notes-a7c5ad6ace
     kind: authorised-local
     resource: ../example-skills/ethics-check-ky/BUILD-NOTES.md
     title: Kentucky build notes
     pinpoint: Opinion sources and limits
-    sha256: e920816deca008429310a0fcf2f31ba48c2f8d4215ce37006efd8e33810e2fb5
+    sha256: a7c5ad6acefb98c7eb048d9acbdaef85be8fc686e315def2be57575d269c9f4a
     last_checked: 2026-12-17
   - id: example-skills-ethics-check-nh-build-notes
     kind: authorised-local
@@ -285,19 +285,19 @@ sources:
     pinpoint: December 17 coverage reconciliation
     sha256: ffb089b5bbe61b77c0698005e660e8ef69d646819f385a554912187600a01c7d
     last_checked: 2026-12-17
-  - id: example-skills-ethics-check-me-build-notes
+  - id: example-skills-ethics-check-me-build-notes-c3b0ab9fef
     kind: authorised-local
     resource: ../example-skills/ethics-check-me/BUILD-NOTES.md
     title: Maine build notes
     pinpoint: December 17 coverage reconciliation
-    sha256: 36b32ecc626ede92692582d9a267703a3bc73bbe6791d1843d02b9ba6ea83129
+    sha256: c3b0ab9fefc51e094d5a38deacf2af4a666cad6b5b89f6b3c0244f563222d62d
     last_checked: 2026-12-17
-  - id: example-skills-ethics-check-mp-build-notes
+  - id: example-skills-ethics-check-mp-build-notes-2607a61c90
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
     title: Northern Mariana Islands build notes
     pinpoint: December 17 coverage reconciliation
-    sha256: 2318ba3780bc05d3e0675275ec795eb55688caa92e013416d5f1fb29eeec78d2
+    sha256: 2607a61c908655cbae2fa11a21f6fd48f09341e5bc08763f32a6ebf600c7b5fd
     last_checked: 2026-12-17
   - id: example-skills-ethics-check-vi-build-notes
     kind: authorised-local
@@ -312,6 +312,20 @@ sources:
     title: Wyoming build notes
     pinpoint: December 17 coverage reconciliation
     sha256: 39d67fddbbb03beb7bc4a6695c04ea5c17657e50ab4a6cf024a27aeb6e03d6c9
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-me-opinion-221
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-me/references/opinion-221.md
+    title: Maine opinion 221
+    pinpoint: Question, two transitions and footnotes 1–4
+    sha256: 5feb5bf207da38733b3c3709b5bbf808fa4dcde8ed36e1b7b1477b9e91e9b22f
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-me-opinion-updates
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-me/references/opinion-updates.md
+    title: Maine opinion updates
+    pinpoint: Board rows and attachment metadata
+    sha256: 1efbf099b4db752c96f16cd861a049093e5f4dc51429f17593d15c9fc6e61bf0
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
@@ -333,7 +347,7 @@ The [coverage reconciliation](../reconciliation/index.md) identifies the new adv
 - For the [Northern Mariana Islands](../jurisdictions/mp.md), distinguish the bar’s choice of director from the board’s own choice. Check the changed federal regulation before using the 2013 analysis.
 - For [Wyoming](../jurisdictions/wy.md), trace the contractual and public funding for civil commitment cases. Recheck the relevant subsection of the regulation.
 - The three LSC publications carry [separate terms](https://www.lsc.gov/terms-use). Keep the attribution and license with the material. See each file for changes.
-- The [U.S. Virgin Islands](../jurisdictions/vi.md) opinion concerns the political activity of federal prosecutors. In [Maine](../jurisdictions/me.md), check for a missing text or later vacatur even when every research category is present.
+- The [U.S. Virgin Islands](../jurisdictions/vi.md) opinion concerns the political activity of federal prosecutors. In [Maine](../jurisdictions/me.md), compare the [recovered archive](../maine/index.md) with later vacaturs, amendments and the Commission’s current listings.
 
 ## Does the opinion answer this question?
 

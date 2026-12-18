@@ -38,7 +38,7 @@ class MaineCoverageTests(unittest.TestCase):
             self.assertTrue(contents, number)
             if contents.startswith("[The Board's page for this opinion carries no text"):
                 missing.append(number)
-                self.assertTrue(contents.endswith('obtain the opinion from the Board.]'))
+                self.assertIn('[archive and research notes](opinion-221.md)', contents)
         self.assertEqual(['#221'], missing)
         self.assertEqual(missing, [r[0] for r in rows if 'no opinion text' in r[4]])
         self.assertEqual(54, sum(bool(r[4]) and r[0] not in missing for r in rows))

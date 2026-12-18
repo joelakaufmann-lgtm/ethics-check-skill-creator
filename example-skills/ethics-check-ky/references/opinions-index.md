@@ -2,7 +2,7 @@
 
 [Issuer directory](https://kybar.org/For-Members/Rules-Ethics-Information/Ethics-Opinions) checked December 16, 2026. The 385 distinct linked E-series identifiers are leads. Unlinked numbers do not establish withdrawal. Check the actual PDF, amendments and later court action. Publication terms remain unresolved. No Bar opinion text is included.
 
-See [judicial review](court-review.md) for E-423 and E-435. For E-458 compare any competing claim to entrusted funds with the current SCR 3.130(1.15). That provision is missing from the conduct copy. Keep future amendments separate.
+See [judicial review](court-review.md) for E-423 and E-435. For E-458 compare any competing claim to entrusted funds with the current SCR 3.130(1.15). See [the separate rule extract](safekeeping.md) and check the applicable edition. Keep future amendments separate.
 
 | Number | Source |
 |---|---|

@@ -1,21 +1,28 @@
 ---
 type: Checklist
 title: Northern Mariana Islands
-description: Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
+description: Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
 tags: [ethics, us, complete, mp]
-generated: { by: Codex, at: 2026-12-17T15:02:24Z }
+generated: { by: Codex, at: 2026-12-18T05:02:51Z }
 sources:
-  - id: example-skills-ethics-check-mp-build-notes
+  - id: example-skills-ethics-check-mp-build-notes-2607a61c90
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
     title: Northern Mariana Islands build notes
     pinpoint: Sources, edition and coverage
-    sha256: 2318ba3780bc05d3e0675275ec795eb55688caa92e013416d5f1fb29eeec78d2
+    sha256: 2607a61c908655cbae2fa11a21f6fd48f09341e5bc08763f32a6ebf600c7b5fd
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-mp-amendments
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-mp/references/amendments.md
+    title: Northern Mariana Islands amendments
+    pinpoint: Rule 5(d) chronology, Rule 3(1) and reciprocity
+    sha256: 149b485b990b5dfc86236a0abf40d3721a8b0e3525b4e25939a87678b1fafe0c
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 jurisdiction: Northern Mariana Islands
 document_kind: research-guide
-trigger: Compare legal aid board appointments with the 2025 regulation and verify the Rule 5(d) order.
+trigger: Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
 origin: seeded
 code: mp
 coverage: Complete
@@ -30,11 +37,17 @@ opinions: Texts
 
 > **Open question.** The signed Rule 5(d) order is missing. The examination order and the admission volume use different numbers for local essays. [Compare the two citations](../topics/editions.md).
 
-The skill covers local disciplinary rules, admission, selected cases and an LSC opinion on lawyer appointments to a legal aid board. The board rules changed in 2025. Confirm local requirements separately. [Library entry](../../example-skills/README.md)
+The [orders guide](../../example-skills/ethics-check-mp/references/amendments.md) traces the legislative history of Rule 5(d) and a separate Guam admission route. The skill covers local disciplinary rules, admission, selected cases and an LSC opinion on lawyer appointments to a legal aid board. The board rules changed in 2025. Confirm local requirements separately. [Library entry](../../example-skills/README.md)
+
+## Source recovery
+
+[Northern Mariana Islands Judiciary, Rule 5(d) announcement](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary confirms adoption. The Senate journal and House vote document the proposal. The signed February 12, 2026 order, operative language and exact effective date remain unverified. Read the separate Rule 3(1) and Guam reciprocity orders for their own purposes.
+
+[Compare the three updated skills](../recovery/index.md).
 
 ## What to verify
 
-Obtain the signed February 12, 2026 Rule 5(d) order for the text and effective date. Separately, check whether the court corrected the exam order’s citation to 71-1(d)(2), since the August 2025 volume places the local essay provision at 72-1(d)(2). [Source record](../../example-skills/ethics-check-mp/BUILD-NOTES.md)
+Use House Communication 24-8, Senate Communication 24-07 and House Report 24-43 to trace Rule 5(d). Obtain the signed February 12, 2026 order for the text, any exceptions and the precise effective date. Separately, check whether the court corrected the exam order’s citation to 71-1(d)(2), since the August 2025 volume places the local essay provision at 72-1(d)(2). [Source record](../../example-skills/ethics-check-mp/BUILD-NOTES.md)
 
 ## Coverage reconciliation
 
@@ -75,6 +88,7 @@ The following checks record earlier searches. [Review all five updated skills](.
 | [Post-employment restrictions](../../example-skills/ethics-check-mp/references/postemployment.md) | Sections 8543 and 8561(j) and a locator for the July 2015 advisory. |
 | [2019 discipline rules](../../example-skills/ethics-check-mp/references/discipline-2019.md) | Does not include 2026 Rule 5(d) |
 | [Court decision](../../example-skills/ethics-check-mp/references/ethics-ruling.md) | In re Feliciano, 1999 MP 3 |
+| [Orders and legislative history](../../example-skills/ethics-check-mp/references/amendments.md) | Rule 3(1), Rule 5(d), the 2026 Rule 7(a)(2) decision and Guam reciprocity. |
 
 ## Compare
 

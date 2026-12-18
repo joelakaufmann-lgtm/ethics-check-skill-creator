@@ -4,7 +4,7 @@
 
 ## Browser download checklist
 
-The three main Hawaiʻi PDFs, the 2015 NMI discipline rules and the August 2025 NMI Rules of Admission are in hand. The most useful follow-up is the **NMI Rule 5(d) order**. The checklist below focuses on missing court publications. For opinion texts, follow the [opinion source review](../wiki/provenance/index.md) and the [earlier reuse review](../wiki/reuse/index.md). Avoid paid database exports.
+The three main Hawaiʻi PDFs, the 2015 NMI discipline rules and the August 2025 NMI Rules of Admission are in hand. The most useful follow-up is the **NMI Rule 5(d) order**. See the [legislative history and separate 2019 and 2026 orders](../example-skills/ethics-check-mp/references/amendments.md). The checklist below focuses on missing court publications. For opinion texts, follow the [opinion source review](../wiki/provenance/index.md) and the [earlier reuse review](../wiki/reuse/index.md). Avoid paid database exports.
 
 | Priority | Where to look | What to save if permitted |
 |---|---|---|
@@ -50,14 +50,14 @@ For Vermont and Maryland, label reconstructed text and cite every change. If an 
 - **Northern Mariana Islands.** Read LSC AO-2013-007 alongside the 2025 edition of 45 CFR Part 1607. Check the appointing body, waiver sought and law in effect on the date of appointment. Seek OPA 2015-03 separately.
 - **U.S. Virgin Islands.** OLC 77-31 concerns federal prosecutors and the 1977 convention. Verify the election’s partisan status, official duties, conflicts and leave under current law. The 1980 jurisdiction opinion gives no lawyer ethics advice.
 - **Wyoming.** For civil commitment cases, compare the public contract and right to counsel in LSC AO-2017-003 with the facts at hand. Locate the program test in the [2025 edition of 45 CFR § 1610.6](../example-skills/ethics-check-wy/references/public-defense.md) and check the version governing the representation. Read the full 2016-03 judicial opinion and check Rule 6(d) before relying on the short extract. Confirm the status and reuse terms of AGO 1983-008. Check later amendments to Rule 1.15 against the September 21, 2026 text.
-- **Maine.** Check [source limits](../example-skills/ethics-check-me/BUILD-NOTES.md) before relying on the 228 texts. Exclude five vacated opinions from current guidance and leave #221 unresolved. Obtain the 54 follow-ups through permitted channels.
+- **Maine.** Review the [recovered archive](../wiki/maine/index.md), confirm any later treatment of #221 and retain all five vacatur flags. Obtain express permission before adding copies of the historical articles.
 - **Kentucky.** Check JE-98 against the current judicial candidate rules. JE-95 was vacated. Review JE-101 and the commissioner opinions JE-54 and JE-61 separately.
 - In Guam verify the precise representation and federal post-employment issue before using the 1996 opinion. Continue seeking local advice. In Puerto Rico distinguish the historical local prosecutor letter from the federal discussion of lawyers representing judges.
 - Confirm contemporary restrictions for the 1913 New Hampshire and 1917 Pennsylvania letters. For Alaska and New Mexico check judicial service and ordinary lawyer rules independently. For South Dakota compare §§ 7-16-9 and 7-16-19 and read the opinion through its conclusion.
 
 [Search the earlier 26 updates](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md). Prioritize public authorities that address the lawyer’s own role. Use the [rights record](../example-skills/TERMS-AUDIT.md) to separate identified official rulings from web commentary or private Bar materials.
 
-- Compare the new Missouri Rule 5 and 8 copies with the court’s publications. Check Supreme Court review under Rule 5.30 before relying on a formal opinion. Confirm the separate Kentucky admission and discipline selections while seeking SCR 3.130(1.15).
+- Compare the new Missouri Rule 5 and 8 copies with the court’s publications. Check Supreme Court review under Rule 5.30 before relying on a formal opinion. Confirm the separate Kentucky admission and discipline selections and compare the [dated extracts](../example-skills/ethics-check-ky/references/safekeeping.md) against the current compilation.
 - For lawyers entering judicial office or combining judicial and private duties, check the relevant judicial code and the effect of reliance in Colorado, Delaware, Oklahoma, Utah and Vermont. In Oklahoma verify the historical candidate rule, current disciplinary procedure and whether the panel’s answer was superseded.
 - For Arizona, Arkansas, Illinois, Kansas, Maryland, Mississippi, North Dakota and Wisconsin, identify the client, date of public service, contract and financial interest before comparing the current rules. Confirm the status of every historical publication. In Illinois, compare the Cook County activity with the original opinion and verify Rule 4.11 before relying. ISBA research remains separate.
 

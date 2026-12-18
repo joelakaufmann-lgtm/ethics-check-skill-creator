@@ -8,7 +8,7 @@ Start here before quoting from a snapshot. Each entry links to the files needed 
 
 - **[Georgia](../jurisdictions/ga.md)** — Resolve the two dates on the research copy of 24-1 against the final Georgia Reports version.
 - **[Hawaiʻi](../jurisdictions/hi.md)** — The Board’s effective dates differ across records. The opinion index also flags competing descriptions of the weight of formal opinions. [See the comparison](../topics/opinions.md).
-- **[Maine](../jurisdictions/me.md)** — Where is the signed text of Opinion 221? Its March 13, 2020 listing has no opinion body. The 54 follow-up records remain external.
+- **[Maine](../jurisdictions/me.md)** — The Board’s current page for Opinion 221 lacks the body. Four archive copies match. Confirm later treatment with the Commission before relying on it.
 - **[Maryland](../jurisdictions/md.md)** — The 227th and 228th orders print different language in Rule 19-728(c) about motions. Check the operative text, errata and case orders before computing response time.
 - **[Nebraska](../jurisdictions/ne.md)** — Two index rows for 81-1 name different subjects, but the saved texts match. [Compare both records](../topics/opinions.md) before citing either.
 - **[Nevada](../jurisdictions/nv.md)** — The skill’s IOLTA and audit citations conflict with its saved Supreme Court rules. [Compare the referenced provisions](../topics/client-funds.md) before relying on those numbers.
@@ -24,7 +24,7 @@ Start here before quoting from a snapshot. Each entry links to the files needed 
 
 ## Where a source is missing
 
-**U.S. coverage** — [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)
+**U.S. coverage** — [Source recovery](../recovery/index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)
 
 **Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), [Missouri](../jurisdictions/mo.md) and [New Jersey](../jurisdictions/nj.md) have conduct text awaiting confirmation. Also verify the Kentucky and Missouri admission and discipline excerpts, New Jersey’s Part I rules and [New Hampshire’s](../jurisdictions/nh.md) discipline and admission rules against the courts. [Georgia](../jurisdictions/ga.md) flags five judicial research copies. See the [library warnings](../../example-skills/README.md).
 

@@ -15,10 +15,10 @@ The [opinion source review](wiki/provenance/index.md) ([12 downloads](https://jo
 The [latest four additions](docs/jurisdictions-needed.md#coverage-reconciliation) address specific legal aid programs or federal lawyers. Keep researching local authority.
 
 - **American Samoa.** Confirm which ABA edition High Court Rule 104 incorporates. Check current funding conditions and 45 CFR Part 1626 when using LSC AO-2014-008.
-- **Northern Mariana Islands.** Locate OPA 2015-03 and the signed Rule 5(d) order. Check the final version of Torres, 2025 MP 6. Compare LSC AO-2013-007 with the 2025 text of Part 1607 on governing bodies.
+- **Northern Mariana Islands.** Locate OPA 2015-03 and the signed Rule 5(d) order. Use the [legislative identifiers](example-skills/ethics-check-mp/references/amendments.md) to distinguish submission and adoption. Check the final version of Torres, 2025 MP 6. Compare LSC AO-2013-007 with the 2025 text of Part 1607 on governing bodies.
 - **U.S. Virgin Islands.** Check current federal political activity and conflicts rules before using OLC 77-31. Continue seeking territorial advice. Keep the 1980 opinion on investigative jurisdiction separate.
 - **Wyoming.** Verify AGO 1983-008 and the full text and effect of judicial opinion 2016-03. Check later orders against the September 21, 2026 Rule 1.15 text. Test the separate funding arrangement in LSC AO-2017-003 against current rules.
-- **Maine.** Seek the text of #221 and authorized copies of the 54 follow-ups. Check the five vacaturs, damaged characters and later changes to the court rules.
+- **Maine.** Confirm later treatment and reuse permissions for the [archived Opinion 221 and attachment records](wiki/maine/index.md). Check remaining character damage against originals.
 
 Continue seeking modern local advice even where a historical or federal opinion covers the fourth category. In particular, check local public employment law in Guam, current conflicts in New Hampshire, Pennsylvania and Puerto Rico, and the limits of reliance in Alaska, New Mexico and South Dakota.
 
@@ -26,7 +26,7 @@ Continue seeking modern local advice even where a historical or federal opinion 
 
 | Jurisdiction | What is missing | What is in the way |
 |---|---|---|
-| Kentucky | Obtain the current trust rule, confirm 2.2 and verify KBA reuse terms. | Judicial advice is limited to court-reproduced opinions. Check JE-98 against the current canons, keep vacated JE-95 historical and read the review of JE-101 separately. |
+| Kentucky | Check the [dated Rule 1.15 and Rule 5.8 extracts](example-skills/ethics-check-ky/references/safekeeping.md) against the current compilation. Rule 2.2 was deleted. Verify KBA reuse terms. | Judicial advice is limited to court-reproduced opinions. Check JE-98 against the current canons, keep vacated JE-95 historical and read the review of JE-101 separately. |
 | Hawaii | Separate trust accounting rules, examiner procedures and amendment checks | The three court compilations and linked Board opinions are [on file](example-skills/ethics-check-hi/BUILD-NOTES.md). Judiciary updates require browser saves. |
 | Northern Mariana Islands | **Obtain the signed February 12, 2026 Rule 5(d) amendment order** and check for local ethics opinions. | The [Judiciary confirmed adoption](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program). The [2015 order and September 2019 compilation](example-skills/ethics-check-mp/BUILD-NOTES.md) end Rule 5 at (c). |
 | California | Verify amendments since the 2026 editions, remaining State Bar divisions, Rule 9.24 and [ten missing opinions](example-skills/ethics-check-ca/BUILD-NOTES.md#missing-california-opinions). | Check operative dates. The former opinion host restricts automated collection. |

@@ -118,17 +118,29 @@ def render_indexes(notes):
     advisories = checks('Advisory opinion review')
     provenance = checks('Opinion source review')
     reconciled = checks('Coverage reconciliation')
+    recovery = checks('Source recovery')
+    home.extend(['**[Source recovery](recovery/index.md)** · [Search Maine’s opinion archive](maine/index.md)', '',
+                 'Read the recovered text of Opinion 221, trace the adoption of Rule 5(d) in the '
+                 'Northern Mariana Islands or check Kentucky’s rules on client property.', '',
+                 links((n for n, _ in recovery), ''), '',
+                 '[Coverage reconciliation](reconciliation/index.md) · [Opinion source review](provenance/index.md) · '
+                 '[Advisory opinion review](advisories/index.md) · [Authority and scope review](authority/index.md) · '
+                 '[Opinion reuse review](reuse/index.md) · [U.S. coverage review](coverage/index.md)', ''])
+    recovered = ['# Source recovery', '',
+                 '[Home](../index.md) · [Maine opinion archive](../maine/index.md) · '
+                 '[Remaining research](../../docs/jurisdictions-needed.md)', '',
+                 'December 17, 2026 · Download the updated skills here. Check the edition and the '
+                 'issuer’s treatment of older material before relying on a text.', '',
+                 '## Three updated jurisdictions', '',
+                 '| Jurisdiction | Source and next check |', '|---|---|']
+    recovered.extend(f"| {entry(n)} | {point} |" for n, point in recovery)
+    guide = (LIB / 'ethics-check-me/references/opinion-updates.md').read_text(encoding='utf-8')
+    title, _, body = guide.partition('\n\n')
+    archive = [title, '', '[Maine](../jurisdictions/me.md) · [Source recovery](../recovery/index.md) · '
+               '[Opinion 221 research notes](../../example-skills/ethics-check-me/references/opinion-221.md)', '',
+               body.strip()]
     additions = [(n, p) for n, p in reconciled if n['code'] != 'me']
     maine = [(n, p) for n, p in reconciled if n['code'] == 'me']
-    home.extend([f"**[Coverage reconciliation](reconciliation/index.md)** · {len(additions)} new advisory "
-                 "packages and a Maine audit", '', links((n for n, _ in reconciled), ''), '',
-                 'The four additions cover legal aid or federal lawyers. '
-                 'Maine has 228 opinion texts for 229 listings. Check the limits beside each download.', '',
-                 f'[Opinion source review](provenance/index.md) · {len(provenance)} earlier checks · '
-                 f'[Advisory opinion review](advisories/index.md) · {len(advisories)} earlier checks · '
-                 f'[Authority and scope review](authority/index.md) · {len(authority)} earlier checks · '
-                 f'[Opinion reuse review](reuse/index.md) · {len(opinions)} earlier opinion checks · '
-                 f'[U.S. coverage review](coverage/index.md) · {len(reviewed)} earlier source checks', ''])
     reconciliation = ['# Coverage reconciliation', '',
                       '[Home](../index.md) · [All jurisdictions](../jurisdictions/index.md) · '
                       '[Remaining research](../../docs/jurisdictions-needed.md)', '',
@@ -141,6 +153,8 @@ def render_indexes(notes):
                       '[How to read an opinion](../topics/opinions.md) · '
                       '[Reuse conditions](../../example-skills/TERMS-AUDIT.md) · '
                       '[Previous review](../provenance/index.md)']
+    reconciliation.extend(['', '[Newer source checks and downloads](../recovery/index.md) · '
+                           '[Maine opinion archive](../maine/index.md)'])
     for title, rows in [('New advisory coverage', additions), ('Maine coverage audit', maine)]:
         reconciliation.extend(['', f'## {title} · {len(rows)}', '',
                                '| Jurisdiction | Source and next check |', '|---|---|'])
@@ -214,7 +228,7 @@ def render_indexes(notes):
                  f"**{counts['Complete']} complete** by category · **{counts['Partial']} partial** · "
                  f"**{len(us)-len(stubs)} installable**. Check edition limits even when every category has material.", ''])
     directory = ['# Jurisdiction and skill directory', '',
-                 '[Home](../index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
+                 '[Home](../index.md) · [Source recovery](../recovery/index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Open questions](../review/index.md) · [Source records](../sources/index.md)', '',
                  '## United States', '',
                  'Choose a jurisdiction to see its files. “Texts” means at least some opinion material '
                  'is present, possibly for a specialist committee only. Check revisions and gaps. '
@@ -250,7 +264,7 @@ def render_indexes(notes):
     review.extend(['', '## Where a source is missing', ''])
     if stubs:
         review.extend(['**Stubs** — ' + links(stubs), ''])
-    review.extend(['**U.S. coverage** — [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
+    review.extend(['**U.S. coverage** — [Source recovery](../recovery/index.md) · [Coverage reconciliation](../reconciliation/index.md) · [Opinion source review](../provenance/index.md) · [Advisory opinion review](../advisories/index.md) · [Authority and scope review](../authority/index.md) · [Opinion reuse review](../reuse/index.md) · [Review 47 updated skills](../coverage/index.md) · [Remaining work by jurisdiction](../../docs/jurisdictions-needed.md) · [Source collection plan](../../docs/us-completion-plan.md)', '',
                    '**Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), '
                    '[Missouri](../jurisdictions/mo.md) and [New Jersey](../jurisdictions/nj.md) '
                    'have conduct text awaiting confirmation. Also verify the Kentucky and Missouri admission and discipline excerpts, New Jersey’s Part I rules '
@@ -289,7 +303,7 @@ def render_indexes(notes):
         'coverage/index.md':coverage, 'reuse/index.md':reuse, 'authority/index.md':scope,
         'advisories/index.md':latest,
         'provenance/index.md':source_review, 'reconciliation/index.md':reconciliation,
-        'review/index.md':review,
+        'recovery/index.md':recovered, 'maine/index.md':archive, 'review/index.md':review,
         'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
 
 

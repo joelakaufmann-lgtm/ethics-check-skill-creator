@@ -8,6 +8,8 @@ Each package has material on conduct, admission, discipline and opinions. Three 
 
 [How to read an opinion](../topics/opinions.md) · [Reuse conditions](../../example-skills/TERMS-AUDIT.md) · [Previous review](../provenance/index.md)
 
+[Newer source checks and downloads](../recovery/index.md) · [Maine opinion archive](../maine/index.md)
+
 ## New advisory coverage · 4
 
 | Jurisdiction | Source and next check |
@@ -21,4 +23,4 @@ Each package has material on conduct, admission, discipline and opinions. Three 
 
 | Jurisdiction | Source and next check |
 |---|---|
-| [Maine](../jurisdictions/me.md) | [Maine Board of Overseers of the Bar, Commission index](https://www.mebaroverseers.org/attorney_services/ethics_opinions.html) — All four categories are present. Opinion 221 still has no text. Check the five vacatur flags, 54 follow-up references and damaged punctuation before relying on individual opinions. The assistance program and client protection fund have separate rules. |
+| [Maine](../jurisdictions/me.md) | [Maine Board of Overseers of the Bar, Commission index](https://www.mebaroverseers.org/attorney_services/ethics_opinions.html) — All four categories are present. The live page for Opinion 221 is blank. Use the recovered archive and check the 54 labeled entries, the additional #226 PDF and five vacaturs before relying on individual opinions. The assistance program and client protection fund have separate rules. |

@@ -3,7 +3,7 @@ type: Checklist
 title: Where to look for client funds and trust accounting
 description: Follow client money and trust account references across conduct and accounting files.
 tags: [ethics, research, client-funds]
-generated: { by: Codex, at: 2026-12-17T06:01:23Z }
+generated: { by: Codex, at: 2026-12-18T05:02:51Z }
 sources:
   - id: example-skills-ethics-check-nv-skill
     kind: authorised-local
@@ -61,6 +61,13 @@ sources:
     pinpoint: Rule 417 on financial recordkeeping
     sha256: 7d6bd37ca5bf91b9bca969b8ad83cab88edca8537cf489ec3d18587e28b13490
     last_checked: 2026-12-16
+  - id: example-skills-ethics-check-ky-safekeeping
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ky/references/safekeeping.md
+    title: Kentucky safekeeping
+    pinpoint: Dated SCR 3.130 extracts and deletion history
+    sha256: 66e77f3c7e0ae7025aa1c69dcad72f9204de88546081b85621465f2f93238bc7
+    last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Follow client money and trust account references across conduct and accounting files.
@@ -99,5 +106,5 @@ The [Nevada](../jurisdictions/nv.md) [skill’s authority list](../../example-sk
 
 ## When the main rule is missing
 
-- [Kentucky](../jurisdictions/ky.md) has [unconfirmed connector text](../../example-skills/ethics-check-ky/references/rpc.md). Other provisions mention trust accounts, but the search for SCR 3.130(1.15) failed. Check the official table of contents, numbering and text through the [source record](../../example-skills/ethics-check-ky/BUILD-NOTES.md). The [separate Kentucky order](../../example-skills/ethics-check-ky/references/future-order-2027.md) is scheduled for July 1, 2027. Obtain the operative rule for earlier conduct.
+- [Kentucky](../jurisdictions/ky.md) has [64 unconfirmed conduct texts](../../example-skills/ethics-check-ky/references/rpc.md). Read [SCR 3.130(1.15)(a)–(e)](../../example-skills/ethics-check-ky/references/safekeeping.md) for disputed funds, service charges and advance payments. Check the applicable edition and the [future order](../../example-skills/ethics-check-ky/references/future-order-2027.md) scheduled for July 1, 2027.
 - The [Northern Mariana Islands](../jurisdictions/mp.md) [conduct file](../../example-skills/ethics-check-mp/references/rpc.md) contains a local reference to the ABA Model Rules. The [gaps list](../../example-skills/ethics-check-mp/BUILD-NOTES.md) identifies missing model text and trust materials. Establish the relevant edition, local modifications and separate accounting sources before proceeding.

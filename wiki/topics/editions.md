@@ -3,14 +3,14 @@ type: Checklist
 title: Which rule edition is in the skill?
 description: Match an event to the rule compilation and later orders using a worked example.
 tags: [ethics, research, editions]
-generated: { by: Codex, at: 2026-12-17T15:02:24Z }
+generated: { by: Codex, at: 2026-12-18T05:02:51Z }
 sources:
   - id: example-skills-downloads-needed
     kind: authorised-local
     resource: ../example-skills/DOWNLOADS-NEEDED.md
     title: Outstanding U.S. sources
     pinpoint: Orders and newer compilations
-    sha256: 951c75d2fa276aa10da0117b943e87b239f623256f1159cee7caee93ace66fa8
+    sha256: cf6a966889e6f63b8e63f64feb2e99f4efcf788c1734c914f6a15f2e3142f863
     last_checked: 2026-12-17
   - id: example-skills-ethics-check-md-disciplinary-procedure
     kind: authorised-local
@@ -25,6 +25,13 @@ sources:
     title: Vermont admission discipline
     pinpoint: July 2026 edition and January 2027 change
     sha256: 6140a4b87c28f05e0233f45c1237c9d2c9fd00feb94cede4d563079c6eccba49
+    last_checked: 2026-12-17
+  - id: example-skills-ethics-check-mp-amendments
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-mp/references/amendments.md
+    title: Northern Mariana Islands amendments
+    pinpoint: Rule 5(d) chronology, Rule 3(1) and reciprocity
+    sha256: 149b485b990b5dfc86236a0abf40d3721a8b0e3525b4e25939a87678b1fafe0c
     last_checked: 2026-12-17
 practice_area: professional-responsibility
 document_kind: research-guide
@@ -63,7 +70,7 @@ Which files would you open to research an event on September 15, 2026?
 
 The [Northern Mariana Islands](../jurisdictions/mp.md) illustrate two reasons to preserve the discrepancy.
 
-- **Missing text.** The [2015 discipline reference](../../example-skills/ethics-check-mp/references/disciplinary-procedure.md) ends Rule 5 at paragraph (c). Its editorial note reports a 2026 announcement about paragraph (d). Obtain the signed adoption order or updated compilation before describing its terms or precise effective date.
+- **Missing text.** The [2015 discipline reference](../../example-skills/ethics-check-mp/references/disciplinary-procedure.md) ends Rule 5 at paragraph (c). The [order history](../../example-skills/ethics-check-mp/references/amendments.md) traces adoption of paragraph (d). The signed Rule 3(1) and Guam reciprocity orders address other provisions. Obtain the signed adoption order or updated compilation before describing its terms or precise effective date.
 - **Conflicting citations.** Paragraph 3 of the April 2026 scoring order in the [admission reference](../../example-skills/ethics-check-mp/references/admission-discipline.md) cites 71-1(d)(2) for local essays. The 2025 compilation puts that provision at 72-1(d)(2). Retain both locators and [check for a correction](../../example-skills/ethics-check-mp/BUILD-NOTES.md).
 
 For a reusable research note, record the event date, the affected paragraph, the source edition, the orders reviewed and what remains unverified. Preserve the historical copy so the comparison can be repeated.

@@ -139,6 +139,19 @@ class EthicsWiki(unittest.TestCase):
                 self.assertEqual(page['opinions'], 'Texts')
                 self.assertIn(f"{code}:'", (ROOT / 'tools/ethics_reader.html').read_text())
 
+    def test_recovery_matches_packaged_findings(self):
+        self.assertIn('[Source recovery](recovery/index.md)', self.pages['index.md'])
+        rows = re.findall(r'^\| \[.+?\]\(\.\./jurisdictions/([a-z]{2})\.md\) \| (.+) \|$',
+                          self.pages['recovery/index.md'], re.M)
+        self.assertEqual([code for code, _ in rows], ['ky', 'me', 'mp'])
+        for code, finding in rows:
+            record = '## Source recovery\n\n' + finding
+            self.assertIn(record, self.notes[f'jurisdictions/{code}.md']['body'])
+            self.assertIn(record, (wiki.LIB / f'ethics-check-{code}/BUILD-NOTES.md').read_text())
+        self.assertIn('Signed text still missing', (ROOT / 'tools/ethics_reader.html').read_text())
+        self.assertIn('[#221]', self.pages['maine/index.md'])
+        self.assertEqual(56, self.pages['maine/index.md'].count('https://web.archive.org/web/'))
+
     def test_coverage_reconciliation_matches_packages(self):
         review = self.pages['reconciliation/index.md']
         rows = re.findall(r'^\| \[.+?\]\(\.\./jurisdictions/([a-z]{2})\.md\) \| (.+) \|$', review, re.M)

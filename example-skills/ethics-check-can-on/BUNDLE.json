@@ -1,0 +1,162 @@
+{
+ "profile": "can-on",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - licensing, conduct and discipline: Law Society Act and Law Society Tribunal Rules",
+   "publisher": "King's Printer for Ontario (Government of Ontario, e-Laws) | Law Society Tribunal (Ontario)",
+   "url": "https://www.ontario.ca/laws/docs/90l08_e.doc | https://www.ontario.ca/laws/docs/90l08_f.doc | https://lawsocietytribunal.ca/rules-of-practice-and-procedure/ | https://lawsocietytribunal.ca/regles-de-pratique-et-de-procedure/?lang=fr | https://lawsocietytribunal.ca/wp-content/uploads/2026/06/Forms-EN-June-2026.docx | https://lawsocietytribunal.ca/wp-content/uploads/2026/06/Formulaires-FR-juin-2026.docx",
+   "edition": "Consolidation Period: From December 4, 2024 to the e-Laws currency date. Last amendment: 2024, c. 28, Sched. 14. | Période de codification : du 4 décembre 2024 à la date à laquelle Lois-en-ligne est à jour. Dernière modification : 2024, chap. 28, annexe 14. | Effective January 1, 2020, amended effective April 1, 2026 | En vigueur le 1er janvier 2020, amendements en vigueur le 1 avril 2026 | not stated in document (file name reads Forms-EN-June-2026) | not stated in document (file name reads Formulaires-FR-juin-2026)",
+   "language": "English | French",
+   "sha256_original": "0c98ec3d3f65c8e44764740c82bba7ca4dbdecbbc36feecd0d8ad97bd871aa9f | 4ccdc00567b12eee58eae3fab3c2153ba500b51f0ac10d92449fd48aa4d66ea9 | 2005419c2a35f702cbad8fb96d128be0a6876141035c29609f8442bab529e067 | 5ba055e6bfb65dc6227343303b96084207553b286fdb89a2cc89c5897f6ba1d9 | 259691feaf41ff9fd18509740005d2f6e6d3a5bd2d71d0baba5d861c5b42b52e | 0a7bbb7b9e3bc34127c9920517b032a63a7955f625a815fe9cd465b12438cdb1",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. | Rights: no permission obtained; not cleared for redistribution. The Law Society Tribunal terms page (https://lawsocietytribunal.ca/terms/, saved 2026-12-18) prints: \"Copyright © Law Society Tribunal (unless otherwise indicated). All rights reserved.\" and \"The contents of this Site may not be transmitted, transcribed, reproduced, stored or translated into any other form without the prior written permission of the Tribunal, unless specifically provided for as follows.\"",
+   "status": "bundled",
+   "bytes": 808283
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - artificial intelligence: tribunal and court directions",
+   "publisher": "Law Society Tribunal (Ontario) | Ontario Superior Court of Justice | King's Printer for Ontario (Government of Ontario, e-Laws)",
+   "url": "https://lawsocietytribunal.ca/wp-content/uploads/2026/10/Practice-Direction-on-AI-EN.pdf | https://www.ontariocourts.ca/scj/areas-of-law/civil-court/civil-pd/ | https://www.ontariocourts.ca/scj/areas-of-law/criminal/criminal-pd/ | https://www.ontariocourts.ca/scj/areas-of-law/family/family-pd/ | https://www.ontario.ca/laws/docs/900194_e.doc",
+   "edition": "October 26, 2026 (date printed at end of document) | Page header: \"Amended February 1, 2024, effective June 1, 2023.\" The sign-off following section 12 reads \"Date: October 19, 2026\". | Page header: \"Amended January 6, 2025, effective June 15, 2023\" | Page header: \"Amended February 6, 2025, effective June 1, 2023.\" The sign-off following section 12 reads \"Date March 17, 2026\". | Consolidation Period: From November 13, 2026 to the e-Laws currency date. Last amendment: 352/26.",
+   "language": "English",
+   "sha256_original": "89ded9354ea71e4fa5ba315213ae3b741fc65f4add09e0a57e43f7925f9316cd | e786653d0e74c9aff43640334127639a0227d091184b44783a10696c44c74f53 | d601eb3a911da4460e6fe92a90e1a4993204b46c24e9172d80c1fc4b68395e54 | c6443118a878b75c675e5567a708336bee10f51cff1968cc1360cde7ac5c3c66 | 3d971c78950851181a45a00d0da3f63e72cba19f3e9ed7c3ac989490cd861b26",
+   "rights": "Rights: no permission obtained; not cleared for redistribution. The Law Society Tribunal terms page (https://lawsocietytribunal.ca/terms/, saved 2026-12-18) prints: \"Copyright © Law Society Tribunal (unless otherwise indicated). All rights reserved.\" and \"The contents of this Site may not be transmitted, transcribed, reproduced, stored or translated into any other form without the prior written permission of the Tribunal, unless specifically provided for as follows.\" | Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 32411
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - trust accounting and client money",
+   "publisher": "Federation of Law Societies of Canada",
+   "url": "https://flsc.ca/flsc-s3-storage-pub/u/flsc-s3-storage-pub/Trust-Fund-Final.pdf",
+   "edition": "Approved October 19, 2018",
+   "language": "English",
+   "sha256_original": "0b34aa6791d681e05ecdf0dec49e06b462b8efcf8dd17f33e9b6f11b7fefd2fc",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 2232
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - Rules of Professional Conduct (status note)",
+   "publisher": "",
+   "url": "",
+   "edition": "",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 1505
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - Law Society Tribunal orders and notices (index)",
+   "publisher": "Law Society Tribunal (Ontario)",
+   "url": "https://lawsocietytribunal.ca/case-documents/",
+   "edition": "not stated",
+   "language": "English",
+   "sha256_original": "per document; see private downloads.jsonl",
+   "rights": "Rights: no permission obtained; not cleared for redistribution. The Law Society Tribunal terms page (https://lawsocietytribunal.ca/terms/, saved 2026-12-18) prints: \"Copyright © Law Society Tribunal (unless otherwise indicated). All rights reserved.\" and \"The contents of this Site may not be transmitted, transcribed, reproduced, stored or translated into any other form without the prior written permission of the Tribunal, unless specifically provided for as follows.\"",
+   "status": "index-only",
+   "bytes": 53478
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - Law Society Tribunal practice directions and guides",
+   "publisher": "Law Society Tribunal (Ontario)",
+   "url": "https://lawsocietytribunal.ca/wp-content/uploads/2020/12/Introduction-to-Practice-Directions-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2020/12/Adjournment-Requests-Practice-Direction-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2021/11/Practice-Direction-on-Accommodation-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2021/11/Practice-Direction-on-Filing-Documents-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2021/11/Practice-Direction-on-Public-Access-to-Hearings-and-Tribunal-Files-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2021/11/Practice-Direction-on-Serving-Documents-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2021/11/Practice-Direction-on-Witnesses-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2022/03/Practice-Direction-on-Transcripts-and-Recordings-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2022/06/FINAL-Practice-Direction-on-Rule-21-FTC-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2022/12/Practice-Direction-on-Manner-of-Appearance-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2023/08/Practice-Direction-on-Electronic-Documents-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2024/03/Practice-Direction-Re-Panel-Assignment-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2025/07/Practice-Direction-Tribunal-Book-of-Authorities-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2026/02/Pre-Hearing-Conferences-Practice-Direction-EN.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2026/03/Motions-Practice-Direction-EN.pdf | https://lawsocietytribunal.ca/guide-to-attending-a-hearing/ | https://lawsocietytribunal.ca/guide-for-witnesses/ | https://lawsocietytribunal.ca/guide-for-self-represented-litigants-2/ | https://lawsocietytribunal.ca/glossary-of-terms/ | https://lawsocietytribunal.ca/duty-counsel-program/ | https://lawsocietytribunal.ca/zoom-hearing-guidelines/ | https://lawsocietytribunal.ca/a-guide-to-licensing-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-conduct-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-competence-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-capacity-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-reinstatement-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-restoration-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-non-compliance-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-terms-dispute-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-retired-judge-appearing-as-counsel-proceedings-and-working-with-or-employing-unauthorized-persons-proceedings/ | https://lawsocietytribunal.ca/a-guide-to-appeals-proceedings/",
+   "edition": "not stated in document (upload path dated 2020/12) | not stated in document (upload path dated 2021/11) | not stated in document (upload path dated 2022/03) | not stated in document (upload path dated 2022/06) | Effective January 1, 2023 | not stated in document (upload path dated 2023/08) | not stated in document (upload path dated 2024/03) | Effective date: 2015-05-28 | not stated in document (upload path dated 2026/02) | not stated in document (upload path dated 2026/03) | January 1, 2018 (date printed on page) | not stated",
+   "language": "English",
+   "sha256_original": "12c5b3c08ce2e6839b7f613fe791b7d64450670f2ab67529c3b120b39f99f9ba | ecbc8f2ba9dcbb2623c269c03ab196172a7e7dc766ae5e1a735afb29b5506cfc | 57edae86c9f855b1b23928f6ffaa030204eb9b68a5e19585caabd8fb4ca4beac | 85b77d2da2cc8d3a41d1d04476a2f330c2f8c1c1796025366aedeac658d74148 | 33d4c8fce6287003a2b768a43f2d2d271f1f57411ed2cbb454e0b279ab53a1e9 | 807584a22e0a6c892b77fd067fa5694071ac08935cdb4eddabff985d842a5819 | 12726521742aa31ce7b93b5b8ae56d13878ab81063d75cf63d5535b072b7643b | d50c9bbd198fe26eb96d1c23b057be46d2c0338bd935c7b3106b53953980e0d6 | 92fca94e1c0a1465d88069d2f6dc2464f0178482b8caa1adc87b1bf82442ca3d | 6af0375845702a40ffd3f3ace8d01d302570cfacfb61c32a0fc9ff9256a2c8e2 | 2820b449f419872b41b8b7ba9a77b748d29f3312c46226583666600fa1d39490 | aef7aa950f15f21071c3bf6c9f1bc5f29fde3f8a8080f79e863f0f403ec86557 | a709a5aaa23867c14b878ca5140e2c28dba1e94ca863f3a41e6fe1773e829f84 | 061efd4cc7909f4ad786819f9aebc5bc4e6d351d7d25ffee31742d659955a46c | ab7691ded38aa51137241b0786e7cb70ae581ff8477ee1ced3b279124f1402d4 | 6ca441cbef0e8e7f4ef2d5c143495ebf8f6247bb011a4712718ae49d66eb014f | b14445fbefdbd071bf8c5430ffa8d67cba308a2acb934f660ccfd40724e27a74 | 130b1b7d02b537b665bb6e0214b0aa7d8e47fb5dd2feca31cbc6d6c4e3ed2bf7 | 50f34de5cecf645bfdd386756032dba3d01044c00a58dca0a3cec555d6ddaac9 | 4ad0cb622d5ae751e2c1a9cb514b2d498bf518d918ece03daaf109000e3012c5 | da81894590e814635b29919413e99aa46936f2773416536b357ada300ce93297 | 438aa73b85059bb5acb6ec56988ef4af684f2878ff69bee38a1cbeedc1e7ce33 | eeebccca9ccf7bb4d5088314506e69f58b49417c181cbdd0c42754bd374217d3 | f4f85309c9400a917d49069958187d7701a46e6b8465407a8c20033b6fd9c212 | d14e59ab152d11f389da0b8b3263072fa6e21c49534c3fd8b65b74aedcce2fc8 | 48a3d3c945f52ae475b80f9a2917976b9f829aa4808636409d64bd6115063071 | 5e4f5108c87458cee02e815382c88ce8a83bf4516ae07aa5956ed80fe409b55d | 5e646dca053526ff09faf207c986f5342412334ea1f96ffc06ad2b51953bf12a | dff2d086e6a259ede7815194c7b13da27bb52ee15b244c26387aa0cef06ac609 | 2741c6ade34935b9d9b1b440a048e95daeb15d065b33f4847c033b25d0b5a049 | 1ea7fdd7c3ced824df2d6746b91cb558a4d8d709fc3514f7ea8e7086d2b29d4b",
+   "rights": "Rights: no permission obtained; not cleared for redistribution. The Law Society Tribunal terms page (https://lawsocietytribunal.ca/terms/, saved 2026-12-18) prints: \"Copyright © Law Society Tribunal (unless otherwise indicated). All rights reserved.\" and \"The contents of this Site may not be transmitted, transcribed, reproduced, stored or translated into any other form without the prior written permission of the Tribunal, unless specifically provided for as follows.\"",
+   "status": "bundled",
+   "bytes": 342921
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - ethics opinions (status note)",
+   "publisher": "",
+   "url": "",
+   "edition": "",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 514
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Ontario lawyers - privilege, confidentiality and anti-money-laundering",
+   "publisher": "Federation of Law Societies of Canada | Law Society Tribunal (Ontario)",
+   "url": "https://flsc.ca/wp-content/uploads/2023/05/Model-CIV-Rule-amended-March-12-2023.pdf | https://flsc.ca/flsc-s3-storage-pub/u/flsc-s3-storage-pub/Cash-Transactions-Rule.pdf | https://flsc.ca/wp-content/uploads/2023/05/FAQs-re-AML-CIV-Model-RuleMarch2023.pdf | https://flsc.ca/wp-content/uploads/2024/03/AML-Guidance-to-Legal-Profession-February-2024.pdf | https://flsc.ca/wp-content/uploads/2023/06/AML-Guidance-to-Legal-Profession-March-2023.pdf | https://flsc.ca/wp-content/uploads/2023/12/Compliance-Guidance-Dec-2023.pdf | https://lawsocietytribunal.ca/wp-content/uploads/2024/11/PRACTICE-DIRECTION-ON-PRIVILEGE-AND-CONFIDENTIALITY-EN.pdf",
+   "edition": "Adopted by the Council of the Federation of Law Societies of Canada March 20, 2008; amended December 12, 2008; amended October 19, 2018, amended March 14, 2023. | Adopted September 11, 2004; amended October 19, 2018 | March 2023 | February 2024 | December 2023 | not stated in document (upload path dated 2024/11)",
+   "language": "English",
+   "sha256_original": "bd68fb1ce0c7446e71c2bb0781acf8e3450bf1cce3fa6278c986fb6d66fff951 | 5b29de483fa49980b821adbc6e5b95a30472f44e487806839da47347510ae2d3 | 8dcd901262bb61d76599891b98faa3cd00e6a54b4d9c0a2e50b6e3e68a1e6068 | 64dc2fd31cc63e995e54f34f8bd265a3df42768f260d3d2d79d823dae4585a3f | 0168394b6a0f9ad4511080a864f0efb3c342326f9010da735c3e9ce83c14bf0c | 34b1eefd9866e042d76b5ffb37098c1096556f2dd9aadd54468dc40451245618 | 89c53170a0f4d3f5751d8e784291967655e6a1d299b10c746a9ec8539c243a58",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. | Rights: no permission obtained; not cleared for redistribution. The Law Society Tribunal terms page (https://lawsocietytribunal.ca/terms/, saved 2026-12-18) prints: \"Copyright © Law Society Tribunal (unless otherwise indicated). All rights reserved.\" and \"The contents of this Site may not be transmitted, transcribed, reproduced, stored or translated into any other form without the prior written permission of the Tribunal, unless specifically provided for as follows.\"",
+   "status": "bundled",
+   "bytes": 286482
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "lawyers",
+   "what": "Law Society of Ontario Rules of Professional Conduct (full text). lso.ca returned HTTP 403 (Cloudflare challenge); LAC web archive returned a session-verification challenge.",
+   "where": "https://lso.ca/about-lso/legislation-rules/rules-of-professional-conduct/complete-rules-of-professional-conduct"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Law Society of Ontario By-Laws (including By-Law 4, Licensing). lso.ca returned HTTP 403 (Cloudflare challenge).",
+   "where": "https://lso.ca/about-lso/legislation-rules/by-laws"
+  },
+  {
+   "category": "client-money",
+   "profession": "lawyers",
+   "what": "Law Society of Ontario By-Law 9, Financial Transactions and Records (trust accounting, cash, client identification and verification). lso.ca HTTP 403; LAC archive challenge.",
+   "where": "https://lso.ca/about-lso/legislation-rules/by-laws/by-law-9"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "Law Society of Ontario generative-AI guidance, including the Futures Committee White Paper (April 2024) referred to in Superior Court practice directions. lso.ca HTTP 403.",
+   "where": "https://lso.ca/"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Law Society of Ontario practice-management guidance and professional-regulation guidance (lso.ca HTTP 403).",
+   "where": "https://lso.ca/"
+  },
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "Any Law Society of Ontario ethics opinions, interpretation notes or practice advisories. lso.ca HTTP 403.",
+   "where": "https://lso.ca/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Law Society Tribunal written reasons (105 rows in the newest-300 selection) published on CanLII; CanLII returned HTTP 403 bot challenge.",
+   "where": "https://lawsocietytribunal.ca/case-documents/"
+  }
+ ]
+}

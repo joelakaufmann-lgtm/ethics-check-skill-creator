@@ -1,0 +1,290 @@
+{
+ "profile": "aus-nsw",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "solicitors; barristers",
+   "title": "Legal Profession Uniform Law (Vic authorised copy, as at 1 July 2022)",
+   "publisher": "Victorian Office of the Chief Parliamentary Counsel (legislation.vic.gov.au)",
+   "url": "https://content.legislation.vic.gov.au/sites/default/files/2022-07/14-17aa017%20authorised.pdf",
+   "edition": "Authorised Version No. 017, incorporating amendments as at 1 July 2022",
+   "language": "en",
+   "sha256_original": "5ce37e0d8c5151ef74a90e472a54857f7c8e2df4a17dbea80178432de7f1ddb1",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 937102
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "solicitors; barristers",
+   "title": "Generative AI rules and guidance (NSW)",
+   "publisher": "Supreme Court of New South Wales; Local Court of New South Wales; Land and Environment Court of New South Wales; NSW Civil and Administrative Tribunal (NCAT); New South Wales Bar Association; The Law Society of New South Wales",
+   "url": "https://supremecourt.nsw.gov.au/documents/Practice-and-Procedure/Practice-Notes/general/current/PN_SC_Gen_23.pdf; https://supremecourt.nsw.gov.au/documents/Practice-and-Procedure/Practice-Notes/general/current/PN_SC_Gen_23_announcement.pdf; https://supremecourt.nsw.gov.au/documents/media/Statement-AI-20251117.pdf; https://supremecourt.nsw.gov.au/practice-procedure/generative-artificial-intelligence.html; https://localcourt.nsw.gov.au/documents/practice-notes/other/Practice_Note_Generative_Artificial_Intelligence_Commences_12.01.26.pdf; https://lec.nsw.gov.au/documents/practice-notes/Practice_Note_-_Use_of_Generative_Artificial_Intelligence_Gen_AI.pdf; https://ncat.nsw.gov.au/documents/procedural-directions/ncat-pd7-use-of-generative-ai.pdf; https://nswbar.asn.au/uploads/pdf-documents/Updated_NSWBA_Gen-AI_Guidelines.pdf; https://www.lawsociety.com.au/sites/default/files/2024-12/LS4590_PSP_Statement_AI_LawSocietyVersion.pdf; https://www.lawsociety.com.au/sites/default/files/2026-01/20260109%20LS4816_PSU_GuidetoAI_2026-01-08a%20FINALv2.pdf; https://www.lawsociety.com.au/AI-hub/court-protocols-ai",
+   "edition": "Issued 28 January 2025; commences 3 February 2025 (as printed); 28 January 2025; 17 November 2025; Last updated: 23 March 2026; Issued: 12 December 2025; Commences: 12 January 2026; Commences on 3 February 2025; Issued 7 March 2025; commences 7 April 2025; Approved by Bar Council on 27 November 2025; current as at 19 December 2025 (as printed); not stated; Updated January 2026 (as printed); current as at 23 November 2026 (as printed)",
+   "language": "en",
+   "sha256_original": "8e87e71ecfcd9d3ada6cd1cf3ec8b3abd36e9dd2f51e68cc5c649db6eb01bbab; d4aa602652f1943bce1e62081b2a7284d4539e990884014ebdbdaba576297772; edb09d285c55b6ac6cceb93ca2e0f6fb7c60165668cd78e7ce316a36c0dc90dd; 2489c4d4d8fabf94a903649831acb8dd130bdf115d31d609f6b05d007cf6df75; 88cb86d71bfe7f53dc757383692f4245257b502ffe0d3da02280dfc757ec77d2; b2cef4d84a9bc2227ee629758d6644e7acf2a93c610fe76eb61eb330cc668190; 16166188601235ed6a416d6e1354e0960301995a6b484ceab52f365d59178e97; 7824aca40fae79d74ea93e3b2e8b0f7476d76b5d994733f84b53150245242f97; 95d048579243ad4627a3c3a28fbeb0041492550d90ebc7b021eb926a8acdda08; 5bbabed503fb64a2b15b6cc335b17b28d4a65f3dddd23147576d56b73928f0da; c63212fc56d18fa2d46f6f3bd0cdef86a37d0c32bf9e82a8f4229c36cd97758b",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 108791
+  },
+  {
+   "file": "references/barristers-code-historical.md",
+   "category": "code",
+   "profession": "barristers",
+   "title": "Legal Profession Uniform Conduct (Barristers) Rules 2015 (2019 print, historical)",
+   "publisher": "NSW Parliamentary Counsel's Office (print from www.legislation.nsw.gov.au), copy hosted by the Victorian Bar (vicbar.com.au)",
+   "url": "https://www.vicbar.com.au/Common/Uploaded%20files/Policies/Barrister%20Conduct%20Rules.pdf",
+   "edition": "Current version for 18 January 2019 to date (accessed 4 February 2019 at 12:01); file last modified 18 January 2019",
+   "language": "en",
+   "sha256_original": "0f51e2af0266027132f8a33997ea54c081f625ad653403c6bedbbedad94dce03",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 76095
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "solicitors; barristers",
+   "title": "Legal Profession Uniform Law Part 4.2 - Trust money and trust accounts",
+   "publisher": "Victorian Office of the Chief Parliamentary Counsel (legislation.vic.gov.au)",
+   "url": "https://content.legislation.vic.gov.au/sites/default/files/2022-07/14-17aa017%20authorised.pdf",
+   "edition": "Authorised Version No. 017, incorporating amendments as at 1 July 2022",
+   "language": "en",
+   "sha256_original": "5ce37e0d8c5151ef74a90e472a54857f7c8e2df4a17dbea80178432de7f1ddb1",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 42400
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "solicitors; barristers",
+   "title": "Index of NSW lawyer disciplinary decisions (2020 onward, partial)",
+   "publisher": "NSW Caselaw (NSW Civil and Administrative Tribunal; Supreme Court of NSW Court of Appeal)",
+   "url": "https://www.caselaw.nsw.gov.au/",
+   "edition": "decisions dated 2020 to 2026 as published",
+   "language": "en",
+   "sha256_original": "e127c40de6fb6060a7006965e90d78fb525d390dde11b2d9a30464f3159e7d88; 70ca5660225ee223f734f3edf1aec210b716a81395e8043f37bd805b522ca664; 33821dd254cb38f8600aa8c803f3626ed12bc3e91fc379c21f4a566ee1f67a34; 669a93103f6f546c7e2d994ca20bdc14fa116d37d4a4c03ed66128f86129bcea; a0ab62f45d552608780301df2cb49e02ccd500c02b71473ba649c4471b05d2d2; 27e78aee08a6b2b1864080efc97259d8569db942c328dd72f1dedabacda9aba2; 6f9aa8e99923947939cfe06f06a03d5a96a853f407c23b65607101303b2bccb1; 6244e3e76bfae479e032795493042ed594fa2266b4f6d13cf82b30de69cb028d; 7abd6dbc966682ba78de64491fc1eab8c2372859c1d246a0f8a238937b129adf; acd7b9eb86bcdebc1b03ae238f39914a660ba52e8b94dc57e437e53c79e94679; 0abda1cefde421e772e88bc332c4ca0da19044fe5f094ca2a7043387eb5e9413; 2d6e2ec58a7e8ef409dca34abaa7779946b64399f6c9ae4b3a9f324a7d4095ca; 1cce57a4f8a0d61881ae729f56a3ef3f84570e8d301d77a5549dd221e89bdac4; 078c83823e12654f51b01a9f3758afd458dc9a9265337b91f03736a1c44b182b; c51e3ed058ce27658b179af5ca7bcbb7f69912078ec93afe61ad1987c94bea95; 4de4b49c7e8be6d9b2b8962317ab1d25b7c0f68935eaa54a39e824a6da2feca1; 19e7917dd3c62f71978e440f80cdf8028b8db38df04863028820b59b4475271f; ffe822ddfd8071ea4819a2b1764b50408cfec88ddba3edf84745c04c9196e005; 6e65f5cb0c31e7755d2d111b6b9bed3c3e560ce98a890020a8f3ce774b76a154; ed4553cad024be3468b724197ac4c0e0c99b7326e039b9a327a6cc736f1bd4a2; b8c56b30acb23dad56cfb0378f3d48d41aeeeaedbf54e0f5dbf41dc21e621e6c; 67f53e59970f648bbfb19c4cb8fb153080ab723520da1e0e26aba20d220cfd62; 8b09bf4ffb438cd804dc65a9febb9e1a95f833d1a2cad3eb89fa242e86a102c2; e34f6b11879d480ab5421fee50dedfdb021b68c968bafba9fa065d2f6bc19518; f4bfeabb184297885163f9a3f39a7ed7cb3ca6d8503fc9293c988732dde90f8a; 53e601a681725732fa88cc366c4b15f9d541c3e4de64b0b27d81d3b996facc66; 8e02f9dd776a47ebd74c685151e526e61118fbad86c9193d0c747a9234abf0d5; cc17e0230b99318af2387e07caf35bc05dead5ffc1087aab4d4ae07718390a1c; 748c8436fa42db139eb7b56473c3965bd9939f238db6ebcac5ed5798eaba6995; 47b61b0192c10de1575736b9ccd3a30ae201547120fedbd3fc59a878f1a679e2; d6a129b7a1ae8ce983876179f0751fe5ca177ac0ce93116a2c5fa67fe83004ca; 72d59f34361d70690eee63f34bb89a0360bc0865848c19ce60dea6ee8b82ff06; 645552dd7bef86ec066d0c7e195631d5299c18f34bf5bfadf976c25e1c6a725b; 233743d2dd9254ec16a8e194287803e4a461475e2d5a9c1a0a491e229355c3a4; 7b3ed6e04fbac47c9973ed3a1974b563a23c9cea4f03c5e8305abfa852d6abfa; 679f8d8fadb5f39b4157ba77868f312d25121dfef5dc1da442cd71ee0ea805ea; 82b2a1864a36e3aa4ff43510c7013a7aa472bc6c4e9668bfc09182fca70de18c; 8f06fb0101c54404ac4c341e8bf9cb51612d8aef6c1d8dab744173e038844848; b1999cddaf6832b99d1699d4b98ee83a77f5077890ad9ce10a2108c4dcb1310d; 032aba2e50bd1742efd024727948cd8b4d1031cd7c7b3738268b2ef611ef25d4; 3ce4d56a43958154340f819bca2564acabd51f19a110faa10d27abe2a0a1c28a; 432ad7419fe614d97b283b25c722a026d152fd5188866ce0384e026d5cc9f44f; 27629fd0b78870ca51be09727ced0a2a345b465a89875b5ecf1e2c864e7c94aa; 7a2c53e96055ca3ea2fb8b79894ec19e7bbf029675460d0435871e624225f270; cf118b7b93e4d62007be00cbbf9bae5cc0c7091fd220399abc99806baeedab4c; 18e43e854f7253393ef42c7be22ed850c4c0d1c453d88fc55ebea100777a61a0; 9230892010f2506fa43c9e8e3f5d790f3a7155d160f2da338196092a02f85c86; 3f051e4c88a30ebdf18b181a82e8bb924341535edbca0ae158999f5e8abfe097; d0aec5f7baf4c88bdbdc669b06c0621c1c5737ac750c17fd810840c2eef341ff; 7116c27155d6dffb12329354c6561d9d9fe15315973e5df19e43227ffe618b64; 39bb1c5738edcea49c5dc8f18f687dc0d2752ddac77663daa405674bf48ed3c9; e845203c788d4538d28071742919131a09ee96263b8cb2dcf5e3e45326dc4b77; ef66d23d59e7e424ff14423da8e18671028c379ac53b79a990dd091ec0202908; b9a6f1613a732d622e2bab59126bc4a56a79b3d955cafd4fedb777cd2d205f06; 1a73a465ffa6b8fca7b2ee5326e6567d6c49450f0a05ed964a5540a0e770691e",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "bytes": 55411
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "solicitors; barristers",
+   "title": "Regulator guidance (LSC and OLSC)",
+   "publisher": "Legal Services Council; Office of the NSW Legal Services Commissioner",
+   "url": "https://legalservicescouncil.org.au/uniform-framework/guidelines-directions.html; https://legalservicescouncil.org.au/documents/LSC_Guideline_Exemptions_16_May_2025.pdf; https://legalservicescouncil.org.au/documents/LSC_Guideline_Conditional_Admission_16_May_2024.pdf; https://legalservicescouncil.org.au/documents/Guidelines%20and%20Directions/Direction_LSC_Public_Register_of_External_Examiners_February_2023.pdf; https://legalservicescouncil.org.au/documents/Guidelines%20and%20Directions/commissioner-guideline-internal-review.pdf; https://legalservicescouncil.org.au/documents/Revocation_of_Guideline.pdf; https://legalservicescouncil.org.au/documents/Guidelines%20and%20Directions/Guidelinedirectionsflowchart.pdf; https://legalservicescouncil.org.au/documents/news/LSC%20MedRel%20-%20Clients%20kept%20in%20the%20know%20by%20new%20Uniform%20Law%20Rule%2072A-22Apr2016.pdf; https://legalservicescouncil.org.au/uniform-framework/uniform-law.html; https://legalservicescouncil.org.au/uniform-framework/uniform-rules/admission-rules.html; https://olsc.nsw.gov.au/for-the-profession/professional-resources/relevant-rules-and-legislation.html; https://olsc.nsw.gov.au/complaints/information-about-complaints-for-the-profession/complaints-process.html; https://olsc.nsw.gov.au/complaints/information-about-complaints-for-the-profession/disciplinary-action.html; https://olsc.nsw.gov.au/discipline/register-of-disciplinary-action.html; https://olsc.nsw.gov.au/discipline/liability-disclaimer.html; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_1_What_happens_when_you_complain_to_the_OLSC_-_August_2025.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_2_Costs_dislosure_July_2015.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_3_Types_of_Costs_December_2023.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_6__Reg_costs_MAC_Oct_2017.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_7_Costs_Disputes_July_2026.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_8_Costs_Dispute_Resolution_Nov_2022.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_9_Negligence_August_2020.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_10_Liens_December_2023.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_11_Conflict_of_Interests_July_2015.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_12_Deceased_Estates_February_2023.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_13_Settlement_July_2015.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_14_File_ownership_and_handling_July_2015.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_15_Hiring_a_Lawyer_July_2015.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_16_Opposing_July_2015.pdf; https://olsc.nsw.gov.au/documents/OLSC_Factsheet_17_Indep_Childrens_Lawyer_July_2015_2.pdf",
+   "edition": "Last updated: 06 August 2026; 15 May 2025; May 2024; February 2023; October 2016; March 2016; April 2018; 22 April 2016; Last updated: 14 October 2022; Last updated: 07 October 2022; Last updated: 22 November 2023; Last updated: 04 December 2023; Last updated: 04 December 2023; Last updated: 13 December 2023; Last updated: 26 October 2023; August 2025; July 2015; December 2023; October 2017; July 2026; November 2022; August 2020; December 2023; July 2015; February 2023; July 2015; July 2015; July 2015; July 2015; July 2015",
+   "language": "en",
+   "sha256_original": "3cfe1f4bb43134e71a7c95e147469d16cab9471cc6217b6f89b9b76bd989ebb1; 7d145fbc9ae94946701f2977a90ee9bdc784d14f177a0c63f9b638560b624372; f13ceafa806c01106efdf7705a18fb294c091159f1548863bd31adf8605e8245; 13f9ac97d36a4bb2181249316db3f056bb91464e1be13426ac51b7763ba93309; ba4d97c4686bb0a9ad2a752d1622a723d9d8759efdb57b66f31492abcff035ae; be3bc2b7e8f0bee8bcded388cd3adfde8a2144ef02ff4a2b2a8ff3487b0d63f7; cc8f6ca9556a5d617ce910ad5cf866e55d8817d6a092c196dd6cc92febfe3d24; fe84cc40640c9e62ab29b45459b895499ed87648b8d0be1bb74aa95f48bb9b56; 48e6fd517cb6ebab87d8c1a345e2a6f9ccf00cd2cdd63d4bca1bb919ecf3811b; 19579850f7dad824a660ffaa00c33d491c2528a9052f1a300bfc3781d1a91163; c4ee0bad33e861e5f4b4b1186fc342f2d6ec4061af449eac3c8bc265f18a139d; 86b5fb6c9c6dcb614f92f43719f5b5c02fdd8a1b1ab6477de78c1d7c747b8b4a; 609121087ccd41a7d4f4466c9c030907f0a7d4ee514fe4216a5407d47d8f1d16; 677b3487e87bec937461c1106f7968fe63de6e11ff46f635e009deeb1599e778; be3eae74f2f84ed08fa0f713bb25800b10b29d568227709c25aad838f49fe013; 2b20cb1c73c200eafc11c8b2be0ed0a85862df759b63307c4c693a0e0cf9354b; 4eccbf72249263d3728c8d906eb378a761ec52e4020d3b5983bd26d3294e6f0d; a2d173f5c2c98f92d4cc91a076690f9ce853dd56f947a25971f1c34583375b3d; 29c938ab34e5badd19070b2a4a77b888132c0d702821ca2122dc9a7dafb572cc; a64aab23df0f2def0b9b865d2de3a191ffcacf681a6c3821677863a7bf02c392; 9d119ce9ca0c33a4e62c127892627f22e915c80261016d039c16ad94b66a7cdc; c036cd5f06d3709e0e9c2572e7fdd69f1f3be77dbec4503dfd0bc01ce30031c8; 6d18946989d9ef1133fd3251147f6ef5522227924668fe9ded8163d40da76ac0; 2140b945fe209743ce32a359b7b0ff25b8a4c7706168316e798b89c9ec401c3e; 8b1897e7e034c113c4685b67531f3e51f937ce185052003e41682e211dc94ba3; 3315896661d05cf075f313aa627fa4795bd79d1da091d361bb59b4f115dc0661; b927ad7c4f7cba2bf9d3b07c6f79aa79df8b228d89d3e0bfe09262675dd9117a; 4a57e7793701540f87a217aebc2d4cac4ad4b7b95aa851b67aa0ec59e6aa6fdc; 07fce830d079b8566e39d4ee91017c573d7fe722bfb0f812b152864ae937fd38; c9b4bfcca4889d9d46c4ec0bf8444862d71d124675efa1fa993424503b46fbcb",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 155397
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "title": "Client legal privilege and AML/CTF",
+   "publisher": "Legal Services Council; Office of Parliamentary Counsel (Cth), Federal Register of Legislation (legislation.gov.au); AUSTRAC rules as published on the Federal Register of Legislation (legislation.gov.au)",
+   "url": "https://legalservicescouncil.org.au/highlights/aml-ctf-related-amendments-to-uniform-rules-.html; https://www.legislation.gov.au/C2004A04858/2025-06-10/2025-06-10/text/1/pdf; https://www.legislation.gov.au/F2025L01026/2026-03-31/2026-03-31/text/original/pdf",
+   "edition": "Last updated: 19 June 2026; Compilation date 10 June 2025; Rectified Authorised Version registered 20/11/2025, C2025C00340; Compilation date 31 March 2026; Authorised Version F2026C00274 registered 31/03/2026",
+   "language": "en",
+   "sha256_original": "25961b799668602f112c40d20f989d94fee780a8d11c57d0964fe3ee1c3b2177; 324e86df425778596c3874d775b3f8469a6544f0e7641e6f202ce1d9fa8ee7cc; d024fe231a39cf3601bd91de84a99645957e6901a03983eb56b0ed8b95381ff7",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 821325
+  },
+  {
+   "file": "references/solicitors-code-historical.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Uniform Conduct, Practice and CPD Rules for Solicitors 2015 (historical)",
+   "publisher": "The Law Society of New South Wales",
+   "url": "https://www.lawsociety.com.au/sites/default/files/2018-04/UNIFORM%20CONDUCT%2C%20PRACTICE%20AND%20CPD%20RULES%202015.pdf",
+   "edition": "not stated (foreword dated 1 September 2015)",
+   "language": "en",
+   "sha256_original": "4a621adce8e6a8a45ab91095108e58ec088852137b10cef2328ff973a7a725e4",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 106135
+  },
+  {
+   "file": "references/solicitors-code.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Australian Solicitors' Conduct Rules 2015 (as at 1 July 2026)",
+   "publisher": "Parliamentary Counsel's Office, Western Australia (www.legislation.wa.gov.au); Law Council of Australia",
+   "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49658.pdf/$FILE/Legal%20Profession%20Uniform%20Law%20Australian%20Solicitors%20Conduct%20Rules%202015%20-%20%5B00-b0-00%5D.pdf?OpenElement; https://lawcouncil.au/publicassets/f51b0e84-9179-f111-94c8-005056acd090/ASCR%20Rules%202026.pdf",
+   "edition": "As at 01 Jul 2026, Official Version [PCO 00-b0-00]; 1 July 2026; explanatory note states the compilation incorporates amendments to Rules 8 and 13 applicable in New South Wales, Victoria and Western Australia from 1 July 2026",
+   "language": "en",
+   "sha256_original": "36eb51726517c8643d57106b6b28a37484e15d66082fb1ed7dd4375a3a8a44c5; bff73d7f2529af482cd75d9d4169ec0d5dc4070c2b5e777cbab4b4de332a4ae5",
+   "rights": "Rights: the document prints the notice \"© State of Western Australia 2026. This work is licensed under a Creative Commons Attribution 4.0 International Licence (CC BY 4.0). To view relevant information and for a link to a copy of the licence, visit www.legislation.wa.gov.au. Attribute work as: © State of Western Australia 2026.\"; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 180831
+  },
+  {
+   "file": "references/solicitors-guidance.md",
+   "category": "guidance",
+   "profession": "solicitors",
+   "title": "Australian Solicitors' Conduct Rules 2022 (with Commentary)",
+   "publisher": "Law Council of Australia",
+   "url": "https://lawcouncil.au/publicassets/e219b6df-9ff7-ee11-9494-005056be13b5/ASCR%20Commentary.pdf",
+   "edition": "titled 2022 on the cover",
+   "language": "en",
+   "sha256_original": "d31c38d4b2d4f6d7992d7832c0ed4cb5384a718704510b6659f6e7e44d14ef96",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 372750
+  },
+  {
+   "file": "references/solicitors-opinions-full.md",
+   "category": "opinions",
+   "profession": "solicitors",
+   "title": "Law Society of NSW ethics guidance and FAQs (full text)",
+   "publisher": "The Law Society of New South Wales; The Law Society of New South Wales (policy agreed with the Commissioner of Police, as stated in the document); Australian Federal Police and Law Council of Australia (copy hosted by the Law Society of NSW)",
+   "url": "https://www.lawsociety.com.au/practising-law-in-nsw/ethics-and-compliance/ethics/FAQs; https://www.lawsociety.com.au/sites/default/files/2026-11/20261102_PSU_EstablishingInformationBarriers_1.pdf; https://www.lawsociety.com.au/sites/default/files/2026-11/20261102_PSU_ScenarioEffectiveInformationBarriers_0.pdf; https://www.lawsociety.com.au/sites/default/files/2025-12/What%20is%20the%20Harman%20undertaking.pdf; https://www.lawsociety.com.au/sites/default/files/2025-12/Guidance%20for%20Solicitors%20when%20a%20Solicitor%20Leaves%20a%20Legal%20Practice_0.pdf; https://www.lawsociety.com.au/sites/default/files/2025-11/LS4799_PSU_ClientLegalPrivilege_2025-11-05.pdf; https://www.lawsociety.com.au/sites/default/files/2023-08/LS3994_PSD_ATORegister_2023-08-23.pdf; https://www.lawsociety.com.au/sites/default/files/2022-02/The%20Appointed%20Lawyer%20Scheme%20-%20December%2021.pdf; https://www.lawsociety.com.au/sites/default/files/2020-09/Guidance%20paper%20-%20Elder%20abuse%20of%20clients%20-%20what%20support%20can%20solicitors%20offer.pdf; https://www.lawsociety.com.au/sites/default/files/2020-05/Checklist%20Covid.pdf; https://www.lawsociety.com.au/sites/default/files/2018-06/NSW%20police%20search%20warrant%20protocol.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Representing%20Children.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Clients%20mental%20capacity.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/avoiding%20breach%20of%20pro%20conduct.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/turning%20a%20blind%20eye.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Ethical%20issues%20for%20Gov%20lawyers.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Domestic%20Violence%20and%20Crim%20LAw.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/conflict%20of%20interest%20-%20practical%20aspects.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/conflict%20of%20interest.pdf; same; same; same; same; https://www.lawsociety.com.au/sites/default/files/2018-03/Search%20Warrants%20Law%20Council.pdf",
+   "edition": "not stated; not stated; not stated; not stated; November 2025; November 2025; not stated (refers to 1 July 2023); December 2021; not stated; not stated; 3 May 1995; Updated August 2014; not stated (copyright line 2016); 20 July 2000 (as extracted); February 2001 (as extracted); Third Edition 2015; 20 May 2004 (as extracted); not stated; not stated; Proclaimed by the Law Society's Council, October 2020; Adopted by the Council of the Law Society of New South Wales on 18 June 2015 (as printed); not stated (file folder 2019-12); not stated (file name dated 2023-04-27); 3 March 1997",
+   "language": "en",
+   "sha256_original": "eac6b4eaf612c4be3a4f32a46f6205238fbfb13a9c4220d153f12cc7cfbd4386; 268722cc261aadcc8d5e00edb9883c80bf7343f359920e8f57cd46a1b2af0ab1; 9255607576ef93a8d387d5e487554a0e3a23ba8050765e2464c57d8cd2587214; c8ede3b99c0c10d2b8e2681ad33ab2feed50c4bed3aaaa33077b30726486b427; 4d87c6ef57f6fe3a3f691d5e1357b8f06d0ffba30faaa165466aef9c1fd7c214; 6014db8a0aa96f64c60db3f9621f22fdf8c6c80790bc160e756c05898f7da1a0; fb41d2d6bd73291af3b5bd77c01a5c6b146f6b87c5183513176ecfd4f68aa938; 636d59a3909522f8d36c8cbe54265fd9a5bbf53fdd3993f8acc6db9875784aa5; 0841416f42d30f4d963ee923db471f2db30e52798dcde939b07c111f51fc36ab; 9c17bad85d5be1ac0f3976200426289387a4500d837da3b1725a11de4850510d; 193c244844facfb730e640f74aace7e51f62876d44ef566dec21e4aeaa723f51; ec15a927fcec51c78918706fddae6fd93b63b176a00511ba1cd08e716917493f; c4311c26bc0749aa47c2596a604bd5b5970302c246f230a5c3b9781ccd5d5be5; 627ef29f52957d4bf057068c08f40cd1d77d5305280d8c217b794c823752726c; 5fb8d9a838fe24b642c90befa6d27ef2e04800d7508c0ce551a78f016c2c68fb; 3ce88d5c777978030c9ea3e9217f76b6dfe39b3006665328a8eda6dbf13df8e6; 715dc19e0a6e7361468aca26f3a0d550c6ea32b2c3fc85c6faf707b933dd7d05; 3712714123afad336f735417e5617b88fb6fdfcd927af012c3605c1392d6c063; 1ab3efc7e8e73d720b0b5568e56d1c822cbe01ce99784251e43f09b16172a410; 6a6e811267c2870d495d428eed7d1d1ae061fd825b5352e6216bd94ee30da19f; 6650e9ae8e535080836e78fdda70e96440062a840e66fd9307dc7f89d7ca317c; e9f26215314cdf03545ec2022c6cc780d19de447d2dac8fcb467536b276542cc; f2a79a8666c73feaa83dc0940e61b3e29c1fce8d1112e5df308fad0c506c070c; 622710d48e057d1ba019426f63d6e48529175cd304c0e173c49b4644d80ebab5",
+   "rights": "Rights: no permission obtained. The Law Society of NSW Terms of Use (https://www.lawsociety.com.au/terms/index.htm, saved 2026-12-18) state that users may not copy, distribute or republish its content except as authorised by the website, permitted under the Copyright Act, or authorised in writing by the Law Society.; Rights: no permission obtained; publisher terms not reviewed for redistribution. Hosted on the Law Society of NSW website, whose Terms of Use restrict republication (https://www.lawsociety.com.au/terms/index.htm).",
+   "status": "bundled",
+   "bytes": 997151
+  },
+  {
+   "file": "references/solicitors-opinions-index.md",
+   "category": "opinions",
+   "profession": "solicitors",
+   "title": "Index of Law Society of NSW ethics guidance",
+   "publisher": "The Law Society of New South Wales; The Law Society of New South Wales (policy agreed with the Commissioner of Police, as stated in the document); Australian Federal Police and Law Council of Australia (copy hosted by the Law Society of NSW)",
+   "url": "https://www.lawsociety.com.au/practising-law-in-nsw/ethics-and-compliance/ethics/FAQs; https://www.lawsociety.com.au/sites/default/files/2026-11/20261102_PSU_EstablishingInformationBarriers_1.pdf; https://www.lawsociety.com.au/sites/default/files/2026-11/20261102_PSU_ScenarioEffectiveInformationBarriers_0.pdf; https://www.lawsociety.com.au/sites/default/files/2025-12/What%20is%20the%20Harman%20undertaking.pdf; https://www.lawsociety.com.au/sites/default/files/2025-12/Guidance%20for%20Solicitors%20when%20a%20Solicitor%20Leaves%20a%20Legal%20Practice_0.pdf; https://www.lawsociety.com.au/sites/default/files/2025-11/LS4799_PSU_ClientLegalPrivilege_2025-11-05.pdf; https://www.lawsociety.com.au/sites/default/files/2023-08/LS3994_PSD_ATORegister_2023-08-23.pdf; https://www.lawsociety.com.au/sites/default/files/2022-02/The%20Appointed%20Lawyer%20Scheme%20-%20December%2021.pdf; https://www.lawsociety.com.au/sites/default/files/2020-09/Guidance%20paper%20-%20Elder%20abuse%20of%20clients%20-%20what%20support%20can%20solicitors%20offer.pdf; https://www.lawsociety.com.au/sites/default/files/2020-05/Checklist%20Covid.pdf; https://www.lawsociety.com.au/sites/default/files/2018-06/NSW%20police%20search%20warrant%20protocol.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Representing%20Children.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Clients%20mental%20capacity.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/avoiding%20breach%20of%20pro%20conduct.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/turning%20a%20blind%20eye.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Ethical%20issues%20for%20Gov%20lawyers.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Domestic%20Violence%20and%20Crim%20LAw.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/conflict%20of%20interest%20-%20practical%20aspects.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/conflict%20of%20interest.pdf; same; same; same; same; https://www.lawsociety.com.au/sites/default/files/2018-03/Handing%20over%20files.pdf; https://www.lawsociety.com.au/sites/default/files/2018-03/Search%20Warrants%20Law%20Council.pdf",
+   "edition": "not stated; not stated; not stated; not stated; November 2025; November 2025; not stated (refers to 1 July 2023); December 2021; not stated; not stated; 3 May 1995; Updated August 2014; not stated (copyright line 2016); 20 July 2000 (as extracted); February 2001 (as extracted); Third Edition 2015; 20 May 2004 (as extracted); not stated; not stated; Proclaimed by the Law Society's Council, October 2020; Adopted by the Council of the Law Society of New South Wales on 18 June 2015 (as printed); not stated (file folder 2019-12); not stated (file name dated 2023-04-27); not stated; 3 March 1997",
+   "language": "en",
+   "sha256_original": "eac6b4eaf612c4be3a4f32a46f6205238fbfb13a9c4220d153f12cc7cfbd4386; 268722cc261aadcc8d5e00edb9883c80bf7343f359920e8f57cd46a1b2af0ab1; 9255607576ef93a8d387d5e487554a0e3a23ba8050765e2464c57d8cd2587214; c8ede3b99c0c10d2b8e2681ad33ab2feed50c4bed3aaaa33077b30726486b427; 4d87c6ef57f6fe3a3f691d5e1357b8f06d0ffba30faaa165466aef9c1fd7c214; 6014db8a0aa96f64c60db3f9621f22fdf8c6c80790bc160e756c05898f7da1a0; fb41d2d6bd73291af3b5bd77c01a5c6b146f6b87c5183513176ecfd4f68aa938; 636d59a3909522f8d36c8cbe54265fd9a5bbf53fdd3993f8acc6db9875784aa5; 0841416f42d30f4d963ee923db471f2db30e52798dcde939b07c111f51fc36ab; 9c17bad85d5be1ac0f3976200426289387a4500d837da3b1725a11de4850510d; 193c244844facfb730e640f74aace7e51f62876d44ef566dec21e4aeaa723f51; ec15a927fcec51c78918706fddae6fd93b63b176a00511ba1cd08e716917493f; c4311c26bc0749aa47c2596a604bd5b5970302c246f230a5c3b9781ccd5d5be5; 627ef29f52957d4bf057068c08f40cd1d77d5305280d8c217b794c823752726c; 5fb8d9a838fe24b642c90befa6d27ef2e04800d7508c0ce551a78f016c2c68fb; 3ce88d5c777978030c9ea3e9217f76b6dfe39b3006665328a8eda6dbf13df8e6; 715dc19e0a6e7361468aca26f3a0d550c6ea32b2c3fc85c6faf707b933dd7d05; 3712714123afad336f735417e5617b88fb6fdfcd927af012c3605c1392d6c063; 1ab3efc7e8e73d720b0b5568e56d1c822cbe01ce99784251e43f09b16172a410; 6a6e811267c2870d495d428eed7d1d1ae061fd825b5352e6216bd94ee30da19f; 6650e9ae8e535080836e78fdda70e96440062a840e66fd9307dc7f89d7ca317c; e9f26215314cdf03545ec2022c6cc780d19de447d2dac8fcb467536b276542cc; f2a79a8666c73feaa83dc0940e61b3e29c1fce8d1112e5df308fad0c506c070c; 3982e8cd4b37f41760d2a1347cce87989027f6c5b7a4a48c6ddc95d6c51c8379; 622710d48e057d1ba019426f63d6e48529175cd304c0e173c49b4644d80ebab5",
+   "rights": "Rights: no permission obtained. The Law Society of NSW Terms of Use (https://www.lawsociety.com.au/terms/index.htm, saved 2026-12-18) state that users may not copy, distribute or republish its content except as authorised by the website, permitted under the Copyright Act, or authorised in writing by the Law Society.; Rights: no permission obtained; publisher terms not reviewed for redistribution. Hosted on the Law Society of NSW website, whose Terms of Use restrict republication (https://www.lawsociety.com.au/terms/index.htm).",
+   "status": "index-only",
+   "bytes": 15121
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "NSW legislation register copy of the Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015 (HTTP 403 bot challenge; WA register copy and Law Council compilation bundled instead)",
+   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0244"
+  },
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Current text of the Legal Profession Uniform Legal Practice (Solicitors) Rules 2015 and Uniform Continuing Professional Development (Solicitors) Rules 2015 (only the 2015 booklet is on disk)",
+   "where": "https://www.legislation.nsw.gov.au/"
+  },
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "Current in-force text of the Legal Profession Uniform Conduct (Barristers) Rules 2015 (NSW register and NSW Bar Association both returned HTTP 403 bot challenges; only a 2019 print is bundled)",
+   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243"
+  },
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "NSW Bar Association Barristers' Rules page and related Bar materials (HTTP 403 Cloudflare challenge)",
+   "where": "https://nswbar.asn.au/bar-standards/barristers-rules"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors; barristers",
+   "what": "Legal Profession Uniform Law Application Act 2014 (NSW) No 16 (HTTP 403 bot challenge)",
+   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/act-2014-016"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors; barristers",
+   "what": "Legal Profession Uniform Admission Rules 2015, Uniform Regulations and other Uniform Rules on the NSW register (sl-2015-0240 to sl-2015-0246 all returned HTTP 403 bot challenges)",
+   "where": "https://legalservicescouncil.org.au/uniform-framework/uniform-rules/admission-rules.html"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors; barristers",
+   "what": "Current (post-1 July 2022) consolidation of the Legal Profession Uniform Law; the bundled Victorian authorised version is as at 1 July 2022",
+   "where": "https://www.legislation.vic.gov.au/in-force/acts/legal-profession-uniform-law-application-act-2014"
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors; barristers",
+   "what": "Legal Profession Uniform General Rules 2015, Part 4.2 trust money rules (NSW register HTTP 403 bot challenge on HTML and PDF routes)",
+   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0246"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "what": "Evidence Act 1995 (NSW), Part 3.10 Division 1 client legal privilege (not obtained; Commonwealth Act bundled as stand-in)",
+   "where": "https://www.legislation.nsw.gov.au/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors",
+   "what": "Legal Profession Uniform Legal Practice (Solicitors) Amendment Rules 2026 and Australian Solicitors' Conduct Amendment Rules 2026, as made (HTTP 403 bot challenge)",
+   "where": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2026-276"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "what": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 operative text (only the register Details page with the table of contents was saved)",
+   "where": "https://www.legislation.gov.au/Details/C2026C00447"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "what": "AUSTRAC guidance for legal practitioners (site unreachable: HTTP/2 errors and timeouts)",
+   "where": "https://www.austrac.gov.au/"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors; barristers",
+   "what": "District Court of NSW General Practice Note 2 - Generative AI Practice Note and Judicial Guidelines (URL tried redirected to the court's 404 page)",
+   "where": "https://districtcourt.nsw.gov.au/"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors; barristers",
+   "what": "Personal Injury Commission Procedural Direction PIC13 - Use of Generative Artificial Intelligence (listed on the Law Society index page; not fetched)",
+   "where": "https://www.lawsociety.com.au/AI-hub/court-protocols-ai"
+  },
+  {
+   "category": "guidance",
+   "profession": "barristers",
+   "what": "NSW Bar Association guidance and Bar Council rulings (bar-standards pages returned HTTP 403 Cloudflare challenge)",
+   "where": "https://nswbar.asn.au/bar-standards"
+  },
+  {
+   "category": "opinions",
+   "profession": "barristers",
+   "what": "NSW Bar Association ethics rulings / guidelines (bar-standards pages HTTP 403 Cloudflare challenge)",
+   "where": "https://nswbar.asn.au/bar-standards"
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "what": "Law Society of NSW Ethics Committee guidance is given one-to-one and is not published (per the Ethics Committee Guidance page); members-only content not accessed",
+   "where": "https://www.lawsociety.com.au/practising-law-in-NSW/ethics-and-compliance/ethics/committee-guidance"
+  },
+  {
+   "category": "decisions",
+   "profession": "solicitors; barristers",
+   "what": "NCAT Occupational Division and Court of Appeal lawyer disciplinary decisions before 2020, and 2020-onward decisions beyond the first 100 search results per party phrase (396 hits for the Law Society phrase alone)",
+   "where": "https://www.caselaw.nsw.gov.au/"
+  },
+  {
+   "category": "decisions",
+   "profession": "solicitors; barristers",
+   "what": "Full text of decisions not bundled because they name the lawyers concerned or carry publication restrictions (kept in the private collection)",
+   "where": "https://www.caselaw.nsw.gov.au/"
+  }
+ ]
+}

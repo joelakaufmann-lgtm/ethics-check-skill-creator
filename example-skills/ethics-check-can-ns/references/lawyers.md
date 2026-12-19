@@ -1,6 +1,6 @@
 # Nova Scotia (Canada) · Nova Scotia lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Check the Legal Profession Act and [Nova Scotia Barristers’ Society regulations](https://nsbs.org/for-lawyers/practising/nsbs-regulations/), then identify the applicable [Code of Professional Conduct](https://nsbs.org/wp-content/uploads/2019/11/CodeofProfessionalConduct.pdf). Verify amendments independently of the PDF upload path.
 

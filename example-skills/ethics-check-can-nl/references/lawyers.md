@@ -1,6 +1,6 @@
 # Newfoundland and Labrador (Canada) · Newfoundland and Labrador lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Use the [Law Society of Newfoundland and Labrador regulatory materials](https://lsnl.ca/public/regulation/) to check the Law Society Act, 1999 and Benchers’ Rules. Locate the full Code and compare it with [the Society’s amendment notice](https://lsnl.ca/code-of-professional-conduct/).
 

@@ -1,0 +1,414 @@
+{
+ "profile": "can-yt",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline-1.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Legal Profession Act, 2017 (SY 2017, c. 12) - unofficial consolidation, English and French",
+   "publisher": "Yukon Legislative Counsel Office (hosted by Law Society of Yukon)",
+   "url": "https://lawsocietyyukon.com/wp-content/uploads/2025/05/Consolidated-Legal-Profession-Act-2017-Master-Copy.pdf",
+   "edition": "SY 2017, c. 12; amended by SY 2019, c.6, SY 2022, c.4; SY 2022, c.15; SY 2023, c.7; printed \"current to: currency date\" (date not filled in). Unofficial consolidation prepared by the Yukon Legislative Counsel Office",
+   "language": "en; fr",
+   "sha256_original": "c683e9b2f103c4ca8b0e675fb19069150a94df20592cf2f048f1c6aeba6e7e86",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 353672
+  },
+  {
+   "file": "references/admission-discipline-2.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Rules - Law Society of Yukon (English and French), amended July 21, 2026",
+   "publisher": "Law Society of Yukon",
+   "url": "https://lawsocietyyukon.com/wp-content/uploads/2026/07/LSY-Rules-as-of-July-21-2026-EN-Master-1.pdf ; https://lawsocietyyukon.com/wp-content/uploads/2026/07/LSY-Rules-as-of-July-21-2026-FR-Master-Copy.pdf",
+   "edition": "Proclaimed in force February 16, 2020 and amended on: August 19, 2020, June 1, 2021, January 5, 2022, June 15, 2022, November 15, 2023, and July 21, 2026 (as printed on the cover)",
+   "language": "en; fr",
+   "sha256_original": "e415ea9071d0c4e77035c130ddec80789c7ddf22a481fd0c5342a7436a234a62 ; f706e2a972e8c7c3eb4d7dae2b87b5dc3b08b15d8b8a60931d90116dbe90b4aa",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 490347
+  },
+  {
+   "file": "references/admission-discipline-3.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Law Society of Yukon admission, mobility and complaints web pages; Forms 6, 7, 8 and 9",
+   "publisher": "Law Society of Yukon",
+   "url": "https://lawsocietyyukon.com/become-a-member/membership/ (and others listed in the file)",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "f18d501c6b184c706c1ccbc7872591e29469c3e2d715cf620e8be65d89b3b23c ; 6f2cd8276fafccc7c2dc8a550fc420c39ceb71890b21b4025a5804cdd67e0f6d ; 75fa0cd0979dd99ee6f424d2990bb1164459a6daca78dacc294c5c1879cd47b2 ; b36f18c6536255f405d007748d793c2ffd8c3617eac0727775a9e37c132d33d3 ; 2d18c1297be50038acefd29970b126ebf4f2f4baa57a8d7117c26396e3c9e168 ; 58603e6168199d8b9b80447ac935f68c8ec73d23f1da400e6c13f69b6d47dcf6 ; d1ebbd7683f1dbe5a58259f38d0cc93615674a28d874f4098f2b0ecfa90e99e1 ; 11734a4dbb1ae6d5a7e131ee8330e010ee100249d3484c3d4e9b859d56eb6bfc ; 035c0cef37422c43489e630e585a4819db08369ce870c017d5e7eb9cc82593fc",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 86596
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Supreme Court of Yukon Practice Directions GENERAL-29 and GENERAL-35 (EN) and GÉNÉRALE-35 (FR)",
+   "publisher": "Supreme Court of Yukon",
+   "url": "https://www.yukoncourts.ca/sites/default/files/2023-06/GENERAL-29%20Use%20of%20AI.pdf ; https://www.yukoncourts.ca/sites/default/files/2026-06/35.%20General%2035%20-Conditions%20on%20use%20of%20generative%20AI%20in%20written%20and%20oral%20representations_1.pdf",
+   "edition": "GENERAL-29 June 26, 2023; GENERAL-35 June 2, 2026",
+   "language": "en; fr",
+   "sha256_original": "510590fa6bb3f6aee5e8a528e89f0ac1a19b42acc1051057010b222392a1d8de ; 43b4ed187e09d5e0b3f42c7ffff9e2b4a1e21362113d7b6439c53365232bcc48 ; ecccad1efde830f9d8f983ff43eee091a47bd70c930047c36f1843a9debe484c",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 13023
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Rules Division 16 (EN/FR); Books, Records and Accounts page; Forms 18 and 19; Practice Guidance on trust cheque holds",
+   "publisher": "Law Society of Yukon",
+   "url": "https://lawsocietyyukon.com/wp-content/uploads/2026/07/LSY-Rules-as-of-July-21-2026-EN-Master-1.pdf ; https://lawsocietyyukon.com/for-the-lawyer/books-accounts-records/",
+   "edition": "Proclaimed in force February 16, 2020 and amended on: August 19, 2020, June 1, 2021, January 5, 2022, June 15, 2022, November 15, 2023, and July 21, 2026 (as printed on the cover)",
+   "language": "en; fr",
+   "sha256_original": "e415ea9071d0c4e77035c130ddec80789c7ddf22a481fd0c5342a7436a234a62 ; f706e2a972e8c7c3eb4d7dae2b87b5dc3b08b15d8b8a60931d90116dbe90b4aa ; e83eea040073a70a3379aea927c32b72ce839426772253f3b3e08e324f6846c5 ; 2512f57372855357d4a8ea8211bbd29512cad1a473f1451a98ac0ba363fbb651 ; 2d7ac638ac488d76bd6e6cae8e2ac2d078cbd79cd8db2bfea5705b49c2be2fb3 ; 11d4989c855dff2b7b7425a0adb801ca28cc23afdfa8102bffe216512b485096",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 70621
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Code of Conduct, Law Society of Yukon",
+   "publisher": "Law Society of Yukon",
+   "url": "https://lawsocietyyukon.com/wp-content/uploads/2024/05/Code-of-Conduct-Amended-May-15-2024-version.pdf",
+   "edition": "Adopted January 7, 2020; Amended July 24, 2023; Amended May 15, 2024 (as printed on the cover)",
+   "language": "en",
+   "sha256_original": "24b94337965a39279145060e7da5e2530c5b2ef5e3ca9333f3b510d385d12984",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 252583
+  },
+  {
+   "file": "references/decisions-full.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Rule 118 Summaries Nos. 1-3 (anonymised by publisher); Professional Conduct Reports 2021-2024",
+   "publisher": "Law Society of Yukon",
+   "url": "https://lawsocietyyukon.com/wp-content/uploads/2025/05/RULE-118-SUMMARIES.pdf ; https://lawsocietyyukon.com/discipline/professional-conduct-news-and-discipline-proceedings/",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "1c77993ca004dc41ae093327ed50669a661267894fc32926d0f845a42728955f ; 0b3adf9e345e6d50377b35ea6035c392ed96088916e01b50b5042d5f70afeec2 ; 35d44167215a9c9e22866ebb2440635a0ce9b1dd006596e6d7e179fa835d5e5a ; 0325d3f2a1e1f06139da4e5286ca9ca9302a97e0ffc96f61ab5f0b749b1f3f78 ; ec24e951e727aea391f57cbd429bdbb46b4fb35b57d5dfc229b17fd57299920f",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 15257
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Index of Rule 118 conduct-review summaries",
+   "publisher": "Law Society of Yukon",
+   "url": "https://lawsocietyyukon.com/wp-content/uploads/2025/05/RULE-118-SUMMARIES.pdf",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "1c77993ca004dc41ae093327ed50669a661267894fc32926d0f845a42728955f",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "bytes": 2979
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Law Society of Yukon practice guidance and notices to members; court practice directions posted by the Law Society",
+   "publisher": "Law Society of Yukon; Supreme Court of Yukon; Territorial Court of Yukon; Court of Appeal of Yukon; Federation of Law Societies of Canada",
+   "url": "https://lawsocietyyukon.com/for-the-lawyer/notices-to-members/",
+   "edition": "various; see each section",
+   "language": "en; fr",
+   "sha256_original": "a0a796c805ea752d5e9d297dd4445c1dfb82eb33112b1d1743300f95038a90da ; ceeee78db9157803847ae9aa475850ca31ad534b8a8f40e49616171031a910f5 ; 6b51550abff58908af31a61e0082576dc4cab0ad506cabe223b5896d07095288 ; c3cb9c4fff9ae01e7d69dcb26c54ef6239938a8e0e69e313d33c953b76b6bc01 ; f87bb2af2173807945900e2f7d3f318a9c45de9038af4feeb8ab8c0c923e779c ; d473d3192b7bd9c7380ecdcf55780a471316da32475803fa402d32ebf4fc09d5 ; 65ea258ec03b5fc2e7ba659054f30b46fa34133ac4872e7e33b50d541375d705 ; e2ce21b15d8041250b8c65e74514ea7a1f905d6cbfadc15c7d48cf6c0fe9ccc1 ; f1ea632f8f65ec73e0f279b8f8bab172b672c01aba89740ea002fa1c30548b22 ; 21b7cb641502a7b81f5592298112be458585970a7cc94c99586d1e22ca79b9f8 ; d20b36dbd28e922344efc9a97b725515d01264535bef77df053c8150a154d533 ; ee6d2f24f4e9d8b189ee893c7c9fa5d6190d08ddc54215223dbafc0ac458f818 ; 4189280523debb9e68ab578ce8417752c4597bd35b88b6abb72f764fa357bca6 ; b145feddca9066d35db6532fd5f404e1cdd7d23d10fe0bd0bc6f2e06d00395fc ; d66edba410281b35424df3c677d99d9065ce8f3da9c6fb5ef44a42e20468cf67 ; bd1039a72af9bc5298e5bab071f3864bf9c6fad1d9cf2562200c043b2e00fd5d ; becafbab72da44d0e04fa3f49da320e1233270692af3fcc01fb6f0c1261e7a0d ; 5ce98ab1e08a418084e9c05fe79ebd2e1db181cdfabb4ac38d10edba784c3226 ; a3b5809a865d81309bad2fb429254a6958f25406e1a05b943ebeedff69923296 ; 0b82183951942fa0a7f7eca6240a5b6462830c6ec8ddd2fbcad883037e17554a ; 47540ef5a4fe40ea3fb474392a43854bc29210f31b37e9bd723208f7bfb2a433 ; ad23c8149e9e2fcc8cd5e6e68c32d00b962ccef92eb3db986a4205d586535188 ; 5924a6a53f33a784b2bbfc6ec38bd03ef3f6ff0fbe67ea6c24f51079d239f3aa ; d28148e680aa2b9b68d0562b966d483bf7645c720d2bc2a663503d81f053e3b1 ; 698e1662faf07d686ff2300c8d5ced61a373388a932fa79487353186ba6e157a ; d5ae9c392c9348442e5fd547cb051cb107d7973c20093b40f510b26100ad63e6 ; d200058026e47d334517b6c2b54aa7fdd55399ebe30f15758719577955a13c52 ; b11519a50d71650c28a7fef81c548ae1fdadb15ade76ea1f9f083b6baf83b56d ; 2d20bdba009eb6b1f4a78c3631a46067f8e49d0f8c2b2381555a50cc88e0b457 ; ac26d2a80c30c0967b987460396cbff768542c0959752bc379c22fc56472c20f ; cda912ef4b9fca770cb7db44b27d7ec6ff0e0bd10049697f76c2245a0d2e3617 ; bbe717c6c9219e761a0c5a6d81fed18de0890e7a1d8f983ae433d51d0d92b180",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 153437
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Status note: no ethics opinions located",
+   "publisher": "Law Society of Yukon",
+   "url": "https://lawsocietyyukon.com/",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 717
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Rules Division 17 (EN/FR); Client Identification & Verification page, notices, forms and guidance; FLSC AML guidance and risk advisories",
+   "publisher": "Law Society of Yukon; Federation of Law Societies of Canada",
+   "url": "https://lawsocietyyukon.com/wp-content/uploads/2026/07/LSY-Rules-as-of-July-21-2026-EN-Master-1.pdf ; https://lawsocietyyukon.com/for-the-lawyer/client-identification-verification/",
+   "edition": "Proclaimed in force February 16, 2020 and amended on: August 19, 2020, June 1, 2021, January 5, 2022, June 15, 2022, November 15, 2023, and July 21, 2026 (as printed on the cover)",
+   "language": "en; fr",
+   "sha256_original": "e415ea9071d0c4e77035c130ddec80789c7ddf22a481fd0c5342a7436a234a62 ; f706e2a972e8c7c3eb4d7dae2b87b5dc3b08b15d8b8a60931d90116dbe90b4aa ; 491416bebef4f19e144c4ea8387473be861bba5948ed943e2e067a1eb1ab6a4f ; cf985cb1a77b6fa922e38e5d8fb365e977f1160962ac9abc4d18e18644711e47 ; f10e2daa1bf9fd65fa4d32acc62231a33e6073a9a34aee46b96c7661511630d0 ; 2ad5b93d9280ee71cc0b6d4f75bbcc30a1a0ac596439d557f8faef3b616a62a2 ; 56a8495421c9132bb40c38e503c16cfb1f664c03b2319dadf7bc8e216a73d8f7 ; 540bfa7eac8aeda278ae8d175796c02dcdba674ba85912ed9520f4be9f6a2c2f ; d1251ece3616c156f2c9f424cdd23df55072406d781efd9da11a69403de24f71 ; 8c2b58fe07601bd0dc61005be2d4a6e07381594aab750331a26c24749874acce ; 2f77cb6aba77dfa28cc9ab2d103628313082dbaaefd9eb2b4acc93dd1ce2f3fc ; 4d2eb9d0f651b7b4419bccc4404fd5acb5487ef5721b88c0f65146c75cb5fae1 ; 9f68bf9783c70158a3f0b79114a89ab9f6f3afc7fee17c3b3c9d09dd82b8b102 ; 63e4c89398abfa9e40b6987e87da80b049f941bb582d097618f3562c58824c3c ; 9b6751a0830f37d1ae8d4dff11a97009fa414a75133d3d5f7580492875997c44 ; d769add2c5c50aeab5a1b7c84db8af6b11b398d83ba6dd298302bb0093d6e557",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 354614
+  }
+ ],
+ "gaps": [
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "territorial-mobility-agreement.pdf: image scan with no text layer; not OCRed, so not bundled",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2019/05/territorial_mobility_agreement.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "national-mobility-agreement.pdf: image scan with no text layer; not OCRed, so not bundled",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2019/08/National-Mobility-Agreement.pdf"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "FLSC individual client identification guide linked from the Law Society page returned HTTP 404 (broken link)",
+   "where": "https://flsc.ca/wp-content/uploads/2020/01/Individual-Guide-EF.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "Notice to the Profession and Public - Citation of Authorities (October 21, 2026): image scan with no text layer, not OCRed; contents (including any reference to AI-generated citations) unconfirmed",
+   "where": "https://www.yukoncourts.ca/sites/default/files/2026-10/notice_to_the_profession_-_citation_of_authorities_-_october_21_2026_0.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "No Law Society of Yukon rule, notice or practice guidance specifically on lawyers' use of AI was found on the notices page retrieved",
+   "where": "https://lawsocietyyukon.com/for-the-lawyer/notices-to-members/"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-to-the-Profession-signed-English.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/11/Notice-to-the-Profession-signed-English.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-to-the-Profession-signed-French.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/11/Notice-to-the-Profession-signed-French.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "PD-General-13-signed-english.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/11/PD-General-13-signed-english.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "PD-General-13-signed-french.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/11/PD-General-13-signed-french.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "GENERAL-36-Use-of-a-Support-Person-in-Civil-and-Family-Law-Proceedings_signed.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/07/GENERAL-36-Use-of-a-Support-Person-in-Civil-and-Family-Law-Proceedings_signed.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "FAMILY-13-Length-of-Affidavits-in-Family-Law-Proceedings_signed.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/07/FAMILY-13-Length-of-Affidavits-in-Family-Law-Proceedings_signed.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "FAMILY-3-Family-Law-Case-Conference_amended-April-14-2026.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/07/FAMILY-3-Family-Law-Case-Conference_amended-April-14-2026.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "FAMILIALE-3-Conferences-de-gestion-dinstance-en-matiere-familiale_modifiee-14-avril-2026.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2026/07/FAMILIALE-3-Conferences-de-gestion-dinstance-en-matiere-familiale_modifiee-14-avril-2026.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "General-11-Use-of-Electronic-Equipment-During-Court-Proceedings-amended-September-10-2025.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2025/09/General-11-Use-of-Electronic-Equipment-During-Court-Proceedings-amended-September-10-2025.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "GENERALE-11-Utilisation-de-materiel-electronique-dans-les-instances-judiciaires-modifiee-le-10-septembre-2025.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2025/09/GENERALE-11-Utilisation-de-materiel-electronique-dans-les-instances-judiciaires-modifiee-le-10-septembre-2025.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "General-7-Casebooks-and-Frequently-Cited-Authorities-amended-September-4-2025.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2025/09/General-7-Casebooks-and-Frequently-Cited-Authorities-amended-September-4-2025.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "GENERALE-7-Recueils-de-jurisprudence-et-decisions-le-plus-souvent-citees-modifiee-4-septembre-2025.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2025/09/GENERALE-7-Recueils-de-jurisprudence-et-decisions-le-plus-souvent-citees-modifiee-4-septembre-2025.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "FAMILY-2-Parenting-After-Separation-or-Divorce-march-2025.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2025/03/FAMILY-2-Parenting-After-Separation-or-Divorce-march-2025.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "GENERAL_30_taking_photos_of_court_documents_and_exhibits.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2024/03/GENERAL_30_taking_photos_of_court_documents_and_exhibits.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "GENERALE-30-prise-de-photos-de-documents-judiciaries-et-de-pieces.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2024/03/GENERALE-30-prise-de-photos-de-documents-judiciaries-et-de-pieces.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Criminal_11_Filing-and-review-of-vis-and-cis.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2024/03/Criminal_11_Filing-and-review-of-vis-and-cis.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "CRIMINELLE-11-depot-et-examen-des-declarations-de-la-victime-et-des-declarations-au-nom-dune-collectivite.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2024/03/CRIMINELLE-11-depot-et-examen-des-declarations-de-la-victime-et-des-declarations-au-nom-dune-collectivite.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-to-the-Profession-and-public-A-CRIS-July-19-2023.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2023/07/Notice-to-the-Profession-and-public-A-CRIS-July-19-2023.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "GENERAL_26_email_filing_chambers_record_amended_feb_2023.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2023/03/GENERAL_26_email_filing_chambers_record_amended_feb_2023.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-to-the-Profession-and-public-Endorsements-February-2023.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2023/03/Notice-to-the-Profession-and-public-Endorsements-February-2023.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-to-the-Professiona-and-the-Public-Updated-Rules-of-Court-and-Forms-October-13-2022.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2022/10/Notice-to-the-Professiona-and-the-Public-Updated-Rules-of-Court-and-Forms-October-13-2022.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-to-the-Profession-and-Public.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2022/03/Notice-to-the-Profession-and-Public.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-to-the-Profession-and-Public-January-4-2022.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2022/01/Notice-to-the-Profession-and-Public-January-4-2022.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "4206_001.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/11/4206_001.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "4084_001.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/11/4084_001.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "COVID-Notice-FINAL-October-30-2020.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/11/COVID-Notice-FINAL-October-30-2020.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-from-the-Supreme-Court-of-Yukon-June-19-2020.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/06/Notice-from-the-Supreme-Court-of-Yukon-June-19-2020.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Notice-From-the-Territorial-Court-June-19-2020.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/06/Notice-From-the-Territorial-Court-June-19-2020.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "3381_001.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/05/3381_001.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "3347_001.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/05/3347_001.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "3240_001.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/04/3240_001.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Updated-SC-Notice-April-7-Covid-19.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/04/Updated-SC-Notice-April-7-Covid-19.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "3715_001.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/03/3715_001.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Territorial-Court-of-Yukon-Notice-Covid-19.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/03/Territorial-Court-of-Yukon-Notice-Covid-19.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "SC-Notice-Covid-19.pdf: little or no extractable text; possible scan, not OCRed",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2020/03/SC-Notice-Covid-19.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Mortgage-Discharge-Escalation-Contact-List-20210526_FR.pdf: HTTP 404; not a document (text/html; charset=UTF-8)",
+   "where": "https://lawsocietyyukon.com/wp-content/uploads/2021/02/Mortgage-Discharge-Escalation-Contact-List-20210526_FR.pdf"
+  },
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No Law Society of Yukon ethics-opinion series located in the pages retrieved",
+   "where": "https://lawsocietyyukon.com/"
+  }
+ ]
+}

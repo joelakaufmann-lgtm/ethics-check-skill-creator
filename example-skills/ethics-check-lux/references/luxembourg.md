@@ -1,6 +1,6 @@
 # Luxembourg · avocats du Barreau de Luxembourg
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Use [Legilux, loi du 10 août 1991 sur la profession d’avocat](https://legilux.public.lu/eli/etat/leg/loi/1991/08/10/n3/jo) to trace amendments. In the Barreau de Luxembourg’s Législation et déontologie register, select the Règlement intérieur de l’Ordre and amendments. Exclude versions marked abrogé or remplacé.
 

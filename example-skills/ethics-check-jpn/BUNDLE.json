@@ -1,0 +1,286 @@
+{
+ "profile": "jpn",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline-1.md",
+   "category": "admission-discipline",
+   "profession": "both",
+   "title": "Japan — admission, registration, discipline and the governing statutes (part 1 of 3) (14 documents)",
+   "publisher": "e-Gov 法令検索 (Government of Japan, Digital Agency) — statute text, 法務省 日本法令外国語訳データベース (Ministry of Justice, Japanese Law Translation), 日本弁護士連合会 (Japan Federation of Bar Associations)",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC1000000205?response_format=xml&asof=2026-12-18",
+   "edition": "stated for each document in the file",
+   "language": "ja, ja, en, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1429225
+  },
+  {
+   "file": "references/admission-discipline-2.md",
+   "category": "admission-discipline",
+   "profession": "both",
+   "title": "Japan — admission, registration, discipline and the governing statutes (part 2 of 3) (118 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations), 最高裁判所 / 裁判所 (Supreme Court of Japan, courts.go.jp)",
+   "url": "https://www.nichibenren.or.jp/library/pdf/jfba_info/rules/kaiki/kaiki_no_059.pdf",
+   "edition": "stated for each document in the file",
+   "language": "ja, ja, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1446919
+  },
+  {
+   "file": "references/admission-discipline-3.md",
+   "category": "admission-discipline",
+   "profession": "both",
+   "title": "Japan — admission, registration, discipline and the governing statutes (part 3 of 3) (57 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations)",
+   "url": "https://www.nichibenren.or.jp/library/pdf/jfba_info/rules/kisoku/kisoku_no_082.pdf",
+   "edition": "stated for each document in the file",
+   "language": "ja",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 846638
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "both",
+   "title": "Japan — artificial intelligence and legal practice (21 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.moj.go.jp/content/001400675.pdf",
+   "edition": "stated for each document in the file",
+   "language": "ja, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 957680
+  },
+  {
+   "file": "references/bengoshi-code.md",
+   "category": "code",
+   "profession": "bengoshi",
+   "title": "Japan · 弁護士 (bengoshi) — conduct rules (弁護士職務基本規程 and related JFBA rules) (30 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations)",
+   "url": "https://www.nichibenren.or.jp/library/pdf/jfba_info/rules/kaiki/kaiki_no_070.pdf",
+   "edition": "stated for each document in the file",
+   "language": "ja, ja, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 485982
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "bengoshi",
+   "title": "Japan — client money and deposits (預り金等の取扱い) (10 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations), 東京弁護士会 (Tokyo Bar Association)",
+   "url": "https://www.nichibenren.or.jp/library/pdf/jfba_info/rules/kaiki/kaiki_no_097.pdf",
+   "edition": "stated for each document in the file",
+   "language": "ja",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 116045
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "both",
+   "title": "Japan — index of lawyer-discipline decisions on disk (137 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-15049.pdf",
+   "edition": "stated for each document in the file",
+   "language": "ja",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 718609
+  },
+  {
+   "file": "references/gaiben-code.md",
+   "category": "code",
+   "profession": "gaiben",
+   "title": "Japan · 外国法事務弁護士 (registered foreign lawyers, gaikokuho-jimu-bengoshi) — conduct rules (28 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations)",
+   "url": "https://www.nichibenren.or.jp/library/pdf/jfba_info/rules/kaiki/kaiki_no_100.pdf",
+   "edition": "stated for each document in the file",
+   "language": "ja, ja, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 612709
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "both",
+   "title": "Japan — regulator and bar-association guidance (30 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations), 東京弁護士会 (Tokyo Bar Association)",
+   "url": "https://www.nichibenren.or.jp/activity/improvement/ethic.html",
+   "edition": "stated for each document in the file",
+   "language": "ja, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 702184
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "both",
+   "title": "Japan — JFBA opinions and president statements on professional regulation (full text) (33 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations)",
+   "url": "https://www.nichibenren.or.jp/document/opinion/year/2021/211206.html",
+   "edition": "stated for each document in the file",
+   "language": "ja",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 116249
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "both",
+   "title": "Japan — index of JFBA opinions and statements on professional regulation (2 documents)",
+   "publisher": "日本弁護士連合会 (Japan Federation of Bar Associations)",
+   "url": "https://www.nichibenren.or.jp/document/opinion.html",
+   "edition": "not stated",
+   "language": "ja",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 13219
+  },
+  {
+   "file": "references/privilege-aml-1.md",
+   "category": "privilege-aml",
+   "profession": "both",
+   "title": "Japan — professional secrecy, privilege-related provisions and anti-money-laundering duties (part 1 of 2) (32 documents)",
+   "publisher": "e-Gov 法令検索 (Government of Japan, Digital Agency) — statute text, 日本弁護士連合会 (Japan Federation of Bar Associations), 警察庁 犯罪収益移転防止対策室 JAFIC (National Police Agency)",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045?response_format=xml&asof=2026-12-18",
+   "edition": "stated for each document in the file",
+   "language": "ja, en (with Japanese headings)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1381796
+  },
+  {
+   "file": "references/privilege-aml-2.md",
+   "category": "privilege-aml",
+   "profession": "both",
+   "title": "犯罪収益移転危険度調査書（令和８年11月）",
+   "publisher": "警察庁 犯罪収益移転防止対策室 JAFIC (National Police Agency)",
+   "url": "https://www.npa.go.jp/sosikihanzai/jafic/nenzihokoku/risk/risk081119.pdf",
+   "edition": "not stated",
+   "language": "ja",
+   "sha256_original": "4c9f25ce9a7d861ed811886326786efd6cfde68b61bfc212e454f36dbb6c42df",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 871601
+  }
+ ],
+ "gaps": [
+  {
+   "category": "ai",
+   "profession": "both",
+   "what": "東京弁護士会「弁護士業務における生成ＡＩサービスの適正利用ガイドライン」 (in force 2025-03-27 per LIBRA 2026年6月号) — member-only, not obtained",
+   "where": "https://www.toben.or.jp/"
+  },
+  {
+   "category": "ai",
+   "profession": "both",
+   "what": "日本弁護士連合会 AI戦略WG 生成AI利活用に関する注意事項 — member-only, not obtained; only newspaper reports on disk",
+   "where": "https://www.nichibenren.or.jp/document/newspaper.html"
+  },
+  {
+   "category": "ai",
+   "profession": "both",
+   "what": "No binding court practice direction or JFBA rule on generative-AI use by lawyers was found in public sources",
+   "where": "https://www.courts.go.jp/"
+  },
+  {
+   "category": "opinions",
+   "profession": "both",
+   "what": "解説「弁護士職務基本規程」第4版 (JFBA commentary, 2026-09) — paid book, not collected",
+   "where": "https://www.nichibenren.or.jp/jfba_info/publication/book/bengoshi_kitei.html"
+  },
+  {
+   "category": "opinions",
+   "profession": "both",
+   "what": "Full-text PDFs linked from most JFBA opinion pages were not downloaded; only the web summaries (and the 160219_2 PDF) are bundled",
+   "where": "https://www.nichibenren.or.jp/document/opinion.html"
+  },
+  {
+   "category": "decisions",
+   "profession": "both",
+   "what": "Full texts of court judgments and bar notices are not bundled (they name counsel or the lawyer concerned); JFBA disciplinary dispositions are printed in 自由と正義 (print) and the 官報 notice pages are image-only, so outcomes of the 官報 notices were not extracted",
+   "where": "https://www.kanpo.go.jp/"
+  },
+  {
+   "category": "guidance",
+   "profession": "gaiben",
+   "what": "外国法事務弁護士制度の解説 (gaiben_kaisetu.pdf) is image-only; no text layer and no Japanese OCR available, so no text was bundled",
+   "where": "https://www.nichibenren.or.jp/library/pdf/jfba_info/membership/foreign/gaiben_kaisetu.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "both",
+   "what": "Member-only JFBA guidance (member.nichibenren.or.jp: AML 逐条解説, Q&A, checklists, forms, JFBA ML risk assessment) not accessed",
+   "where": "https://member.nichibenren.or.jp/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "bengoshi",
+   "what": "司法修習生に関する規則（昭和23年最高裁判所規則第15号） — no consolidated text found; only draft amendment materials are on disk",
+   "where": "https://www.courts.go.jp/toukei_siryou/kisokusyu/sonota_kisoku/index.html"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "both",
+   "what": "日本弁護士連合会関係法規集（令和八年九月一日現在） (houki_r.pdf, 1,273 pages) is retained in the private collection and not bundled; it compiles the instruments bundled individually here plus government orders not separately bundled (e.g. 弁護士法第五条第一号の機関を定める政令, 弁護士会登記令)",
+   "where": "https://www.nichibenren.or.jp/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "gaiben",
+   "what": "MOJ foreign-lawyer approval pages (housei07_00029.html) returned HTTP 403 and were not retried",
+   "where": "https://www.moj.go.jp/housei/gaiben/housei07_00029.html"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "both",
+   "what": "The e-Gov API v1 texts of 司法試験法, 裁判所法 and 法科大学院の教育と司法試験等との連携等に関する法律 carry no revision identifier; the in-force revision was not verified",
+   "where": "https://laws.e-gov.go.jp/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "both",
+   "what": "Text of the 2026-06-10 amending Act to 犯罪による収益の移転防止に関する法律 as promulgated was not obtained from e-Gov (NPA explanatory set bundled instead); attached forms of the 施行規則 not downloaded",
+   "where": "https://laws.e-gov.go.jp/law/419AC0000000022"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "both",
+   "what": "Japan has no general attorney-client privilege statute; overseas bar letters on the JFBA privilege page were not collected",
+   "where": "https://www.nichibenren.or.jp/activity/improvement/attorney-client_privilege.html"
+  },
+  {
+   "category": "client-money",
+   "profession": "bengoshi",
+   "what": "Local bar client-money rules other than the 2017 Tokyo Bar text were not collected; the Tokyo Bar text may have been amended after 2017",
+   "where": "https://www.toben.or.jp/"
+  },
+  {
+   "category": "code",
+   "profession": "both",
+   "what": "JFBA revision register checked only to the copy saved on 2026-12-18; amendments after that date are not reflected",
+   "where": "https://www.nichibenren.or.jp/jfba_info/rules/revision.html"
+  }
+ ]
+}

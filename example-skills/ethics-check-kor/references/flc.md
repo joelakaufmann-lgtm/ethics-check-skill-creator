@@ -1,0 +1,9 @@
+# South Korea (Republic of Korea) · Foreign legal consultants (외국법자문사), foreign legal consultant offices and joint venture law firms
+
+Source review on 2026-12-18 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+
+Start with the [외국법자문사법 on law.go.kr](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%99%B8%EA%B5%AD%EB%B2%95%EC%9E%90%EB%AC%B8%EC%82%AC%EB%B2%95) and confirm the edition in force. The [English translation on law.go.kr](https://www.law.go.kr/LSW/eng/engLsInfoR.do?lsiSeq=199499&efYd=20171212) reflects the 2017 edition only. Confirm the scope of permitted advice, the approval by the Minister of Justice and KBA registration before any work begins. Apply the confidentiality duty in 외국법자문사법 제30조.
+
+Read the 외국법자문사윤리장전, 외국법자문사등록규정, 외국법자문사징계규정, 외국법자문사업무광고규정 and the joint-handling rules in the [KBA 2026 법규집](https://www.koreanbar.or.kr/img/img_www/data/2026%20%EB%B2%95%EA%B7%9C%EC%A7%91.pdf). The KBA also publishes an English [Code of Ethics for Foreign Legal Consultant](https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=8471) and [A Brief Guide to Foreign Legal Consultant](https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=12643), which is dated as of 2018. 1. Neither displaces the Korean text. For joint venture law firms, read the 합작법무법인 설립 등에 관한 규칙 together with the Act.
+
+The ethics code requires respect for the professional ethics of the relevant foreign jurisdiction in cross-border matters. Check the rules of the home jurisdiction as well. No disciplinary decision against a foreign legal consultant was found in the KBA's public disclosure pages.

@@ -1,0 +1,220 @@
+{
+ "profile": "chn",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Mainland China: admission, licensing and discipline of lawyers (律师法, 司法部规章, 律协处分规则) (20 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://sfj.beijing.gov.cn/sfj/zwgk/2024zcwj/744120751/fl91/744123073/",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 420741
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Mainland China: AI and generative-AI rules and guidance relevant to lawyers (10 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans, zh-Hans; en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 184419
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Mainland China: lawyers fees, client funds and firm financial management (律师收费与资金管理) (9 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.gov.cn/gongbao/content/2005/content_63288.htm",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans, zh-Hant",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 139888
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Mainland China: lawyers conduct codes (律师执业行为规范 and related conduct rules) (9 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.lawyers.org.cn/info/12f473199421a9796685f2d41dc79bf3",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 140657
+  },
+  {
+   "file": "references/decisions-full.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Mainland China: publisher-anonymised disciplinary cases and warnings (full text) (7 documents)",
+   "publisher": "最高人民法院新闻局 (Supreme People's Court), court.gov.cn, 上海市律师协会 (Shanghai Bar Association), 东方律师网 lawyers.org.cn",
+   "url": "https://www.court.gov.cn/zixun/xiangqing/496841.html",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 120995
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Index of disciplinary and penalty decisions (names omitted)",
+   "publisher": "compiled from official sources listed in the file",
+   "url": "https://sfj.beijing.gov.cn/sfj/zwgk/cxjl79/index.html",
+   "edition": "not applicable",
+   "language": "zh-Hans; en",
+   "sha256_original": "multiple (see source files)",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 39643
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Mainland China: regulator and bar guidance for lawyers (解读, 声明, 业务操作指引) (9 documents)",
+   "publisher": "金昌市司法局 (Jinchang Municipal Bureau of Justice) 政策解读, reprinting 法治日报-法治网, 中华全国律师协会 (All China Lawyers Association, ACLA), 中华全国律师协会 (All China Lawyers Association, ACLA) website, source 法治日报",
+   "url": "http://sfj.jcs.gov.cn/zwgk/fdzdgknr/zcjd/art/2026/art_805544530ba64eb291850e8d1b13f628.html",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 632397
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Mainland China: ACLA normative notices, opinions and pledges (full text) (6 documents)",
+   "publisher": "中华全国律师协会 (All China Lawyers Association, ACLA), 中华全国律师协会 (All China Lawyers Association, ACLA) with 中国注册税务师协会 and 中国注册会计师协会, 中华全国律师协会 (All China Lawyers Association, ACLA) 知识产权专业委员会",
+   "url": "https://www.acla.org.cn/article/page/detailById/19201",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 33118
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Index of ACLA normative notices and practice guidelines",
+   "publisher": "compiled from official sources listed in the file",
+   "url": "https://www.acla.org.cn/catalog/f382bd29b5354881a75392192d28b664",
+   "edition": "not applicable",
+   "language": "zh-Hans; en",
+   "sha256_original": "multiple (see source files)",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 4895
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Mainland China: lawyer confidentiality and anti-money-laundering (保密与反洗钱) (5 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.gov.cn/yaowen/liebiao/202411/content_6985765.htm",
+   "edition": "stated for each document in the file",
+   "language": "zh-Hans",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 248233
+  }
+ ],
+ "gaps": [
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "NPC-hosted consolidated 中华人民共和国律师法 (2026); npc.gov.cn index unreachable (TLS handshake failure); Beijing Justice Bureau copy bundled instead",
+   "where": "https://www.npc.gov.cn/npc/c2/c30834/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "ACLA-hosted text of 律师协会会员违规行为处分规则（试行）(2017) and 律师执业行为规范（试行）(2017, 律发通〔2017〕12号); only bar-association republications reachable",
+   "where": "https://www.acla.org.cn/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "上海市律师协会会员处分规则 full text (linked chufen.doc returned HTTP 404)",
+   "where": "https://www.lawyers.org.cn/lawyers2004/tongzhi/chufen.doc"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "MOJ 2018 amending decision for 律师事务所管理办法 and 2026 GBA consultation draft (moj.gov.cn redirect loop / cookie challenge)",
+   "where": "https://www.moj.gov.cn/pub/sfbgw/zwxxgk/fdzdgknr/fdzdgknrtzwj/201812/t20181213_207747.html"
+  },
+  {
+   "category": "client-money",
+   "profession": "lawyers",
+   "what": "律师服务收费管理办法 (发改价格〔2006〕611号) full text; NDRC full-text page returned HTTP 404, only press release on disk",
+   "where": "http://www.ndrc.gov.cn/zcfb/zcfbtz/tz2006/t20060419_66797.htm"
+  },
+  {
+   "category": "client-money",
+   "profession": "lawyers",
+   "what": "MOJ posting of 关于进一步规范律师服务收费的意见 (redirect loop); gov.cn and Fujian copies bundled",
+   "where": "https://www.moj.gov.cn/pub/sfbgw/zwxxgk/fdzdgknr/fdzdgknrtzwj/202203/t20220324_451428.html"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Six Ministry of Justice lawyer-work pages (2026 interpretation and notices) refused automated access (302 cookie challenge)",
+   "where": "https://www.moj.gov.cn/pub/sfbgw/fzgz/fzgzggflfwx/fzgzlsgz/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "SPC gazette text of 刑事诉讼法 (2018) refused (WAF challenge); State Taxation Administration database copy bundled",
+   "where": "http://gongbao.court.gov.cn/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "SPP posting of the 2024 AML Law returned HTTP 403; gov.cn copy bundled",
+   "where": "https://www.spp.gov.cn/spp/fl/202411/t20241109_671653.shtml"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Fujian, Guangxi and Ministry of Justice penalty decisions (404 / redirect loop); 11 Beijing 2023 decision pages 404; ACLA 惩戒典型案例 compilations other than 2023 not located",
+   "where": "https://sft.fujian.gov.cn/zwgk/"
+  },
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No formal ethics-opinion series exists in Mainland China; ACLA notices and practice guidelines bundled as nearest equivalents",
+   "where": "https://www.acla.org.cn/catalog/f382bd29b5354881a75392192d28b664"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "No binding MOJ or ACLA rule on lawyers use of AI found; only non-binding Shanghai/Beijing bar guidance and general CAC rules",
+   "where": "https://www.acla.org.cn/"
+  }
+ ]
+}

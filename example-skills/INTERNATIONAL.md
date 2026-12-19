@@ -1,14 +1,14 @@
 # International ethics research guides
 
-**17 markets · 40 installable guides · 56 separate practice references**
+**22 markets · 45 installable text editions · 64 separate practice references**
 
-[Practice lessons from disciplinary decisions](INTERNATIONAL-PRINCIPLES.md) maps 39 questions and lessons to the professional role, case, disposition and official source. [Hong Kong](ethics-check-hkg/BUILD-NOTES.md) uses live consultation only.
+[Practice lessons from disciplinary decisions](INTERNATIONAL-PRINCIPLES.md) maps 39 questions and lessons to the professional role, case, disposition and official source. [Hong Kong](ethics-check-hkg/BUILD-NOTES.md) texts are bundled without publisher permission.
 
-See the [private collection coverage report](INTERNATIONAL-COLLECTION.md), the [rights, privacy, OCR and currency review](INTERNATIONAL-REVIEW.md) and the [instrument inventory](international-instruments.csv) for publication details and outstanding checks. These records contain no case files.
+See the [coverage table](../docs/international-coverage.md) for what each guide bundles and the [hand-download list](../docs/international-hand-downloads.md) for sources that refused automated access. For the earlier links-only release see the [private collection coverage report](INTERNATIONAL-COLLECTION.md), the [rights, privacy, OCR and currency review](INTERNATIONAL-REVIEW.md) and the [instrument inventory](international-instruments.csv) for publication details and outstanding checks. These records contain no case files.
 
 Choose the legal system and professional role that govern the work. Where several regimes apply, open each guide. Click a review date for the publication links, access results and omissions. Install the whole folder. The [creator workflow](../references/international.md) can rebuild it from the corresponding source profile.
 
-These guides provide research instructions and official publication leads. They contain no adopted text, case reports or opinion collections. **Without access to verified primary text, use them only to plan research.** A review date records source discovery and access. It does not establish the law in force.
+Since December 18, 2026 each guide bundles source texts collected by automated download, where they could be retrieved. Every bundled file states its publisher, address, edition as printed, retrieval date and rights status. **A bundled text is a dated copy. Check the official publication before relying on it.** No publisher permission has been obtained unless a file quotes an open licence. Disciplinary decisions that name individuals are indexed without their text. A review date records source discovery and access. It does not establish the law in force.
 
 | Legal system or forum | Guide | Scope | Source review |
 |---|---|---|---|
@@ -52,9 +52,14 @@ These guides provide research instructions and official publication leads. They 
 | Saskatchewan (Canada) | [ethics-check-can-sk](ethics-check-can-sk/SKILL.md) | Saskatchewan lawyers | [2026-12-12](ethics-check-can-sk/BUILD-NOTES.md) |
 | Yukon (Canada) | [ethics-check-can-yt](ethics-check-can-yt/SKILL.md) | Yukon lawyers | [2026-12-12](ethics-check-can-yt/BUILD-NOTES.md) |
 | Brazil | [ethics-check-bra](ethics-check-bra/SKILL.md) | advocacia and OAB disciplinary matters | [2026-12-12](ethics-check-bra/BUILD-NOTES.md) |
+| New Zealand | [ethics-check-nzl](ethics-check-nzl/SKILL.md) | New Zealand lawyers (barristers and solicitors, and barristers sole) | [2026-12-18](ethics-check-nzl/BUILD-NOTES.md) |
+| Ireland | [ethics-check-irl](ethics-check-irl/SKILL.md) | Irish solicitors, Irish barristers | [2026-12-18](ethics-check-irl/BUILD-NOTES.md) |
+| India | [ethics-check-ind](ethics-check-ind/SKILL.md) | Indian advocates | [2026-12-18](ethics-check-ind/BUILD-NOTES.md) |
+| South Korea (Republic of Korea) | [ethics-check-kor](ethics-check-kor/SKILL.md) | Korean attorneys-at-law (변호사), including law firms (법무법인, 법무법인(유한), 법무조합), Foreign legal consultants (외국법자문사), foreign legal consultant offices and joint venture law firms | [2026-12-18](ethics-check-kor/BUILD-NOTES.md) |
+| South Africa | [ethics-check-zaf](ethics-check-zaf/SKILL.md) | South African attorneys (including conveyancers and notaries) regulated by the Legal Practice Council under the Legal Practice Act 28 of 2014, South African advocates (referral advocates and s 34(2)(b) trust-account advocates) regulated by the Legal Practice Council under the Legal Practice Act 28 of 2014 | [2026-12-18](ethics-check-zaf/BUILD-NOTES.md) |
 
 ## Reading the source records
 
-Across the [162 distinct links](../references/international-sources.csv), the December 12 review opened 120 publications or directories, reached 7 portals without substantive text, found limited access at 23 links and left 12 as unconfirmed locators. A limited result may reflect the research tool or the publisher’s restrictions. Some guides use publication names or home pages to respect linking conditions. Use a permitted official route for any missing text.
+The [access log](../references/international-sources.csv) now holds 254 links. The 92 added on December 18 for the five new guides are recorded as opened by the collector. Across the 162 earlier links, the December 12 review opened 120 publications or directories, reached 7 portals without substantive text, found limited access at 23 links and left 12 as unconfirmed locators. A limited result may reflect the research tool or the publisher’s restrictions. Some guides use publication names or home pages to respect linking conditions. Use a permitted official route for any missing text.
 
 The [library licence](LICENSE.md) applies to the original guides. See each folder’s disclaimer and the [U.S. coverage table](README.md) for the separate U.S. library.

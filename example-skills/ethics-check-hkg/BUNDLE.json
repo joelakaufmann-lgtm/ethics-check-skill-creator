@@ -1,0 +1,378 @@
+{
+ "profile": "hkg",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline-1.md",
+   "category": "admission-discipline",
+   "profession": "solicitors; barristers",
+   "title": "Legal Practitioners Ordinance (Cap. 159)",
+   "publisher": "Department of Justice, Hong Kong SAR Government (Hong Kong e-Legislation)",
+   "url": "https://www.elegislation.gov.hk/hk/cap159!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip)",
+   "edition": "docStatus \"In effect\"; version date (dc:date) 2025-08-24",
+   "language": "English",
+   "sha256_original": "aa4de8478b460501a19e6db105a5b7c88117c5cbecc0189e8d38325fba86e871",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. XML metadata dc:rights: \"the Government of the Hong Kong Special Administrative Region\".",
+   "status": "bundled",
+   "bytes": 274550
+  },
+  {
+   "file": "references/admission-discipline-2.md",
+   "category": "admission-discipline",
+   "profession": "solicitors; barristers",
+   "title": "Hong Kong - subsidiary legislation under the Legal Practitioners Ordinance (Cap. 159)",
+   "publisher": "Department of Justice, Hong Kong SAR Government (Hong Kong e-Legislation)",
+   "url": "https://www.elegislation.gov.hk/hk/cap159B!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159C!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159D!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159E!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159G!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159I!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159J!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159K!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159L!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159M!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159N!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159O!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159P!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159Q!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159R!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159S!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159T!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159U!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159V!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159W!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159X!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159Y!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159Z!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AA!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AB!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AC!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AD!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AE!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AF!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AG!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AH!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AI!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AJ!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AK!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AL!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159AM!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip)",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "9bd4d4729febeda736ebc844349a158ff668076428abeaa0f2822ec37bf57f03; 74f363f19b243818764526b4387c130149ffa4a8c82542115c269603e765659f; bef8c87f4538bf631e10d5e198626b940efb97ba9b0af8770f7a7a806e84d429; e0642d3945f9f7d070b3e91d5af2be4ec4596418de33e6685dc29bc46e5559de; d2ad6a9755af9bc84670be920171490aa45869e8a75761dfddcbc8cd4e60504a; 31a4f3a51f66162553ae1a67d6bf48b1bfcefa7afad8fc458c8f77ad6ae3ad61; 93cda20f19f806910b0286cfb72a23cf0c0a19c41e972e75260638a739d07722; 6c5e3bf60d68c28f9a5d74c3504d680d6b47058c302bb99fc89c161349ddbd60; 08a051e242a4c2a9f8e24fdb13edadfecb37ccbcb23e0b6e69cdae3a5017b21c; c5085db1c81929bc48f324c1309fdcd5abd6c5f7d467543b7051a626c484edad; f23ec973ebc167fbc24aef8662fd659a2d5c7d8b97b4509f7afbda42c82fcb3d; c52c447a1c33a4f33aae770b55ad5703907165313274551d43b95cc70cbd22bc; a91923bf3d56ce2e57b45e9c74c80f218a7bcac66c03dc797fd4282e23f7a9ce; b30898140cbf1a0b6c50de7a4898bb48807d81b2206213b3a756d2acdaa12e15; 302e083e6e8ccb13b37ef689499ba3901d209c9772e86bbe4307822c29c52ba5; 5f919bd1f0cb93155e1a6bfabfa18215f19ce882fa7f5a78f7f31f3e3e44d793; edc652612a8da6c18c461639e464fa9fa4b689153edafb1e68827fb056820d3b; 3022cacd046877acc92a7b621d9443df15a864a151045cf4651b33b066dd2d2b; 1207c6db7db6d8fc52cfdb8a330eab74cc4103798fb6470d87d4bedbaf592e1a; f4b9632b02b99565a24177d1701a660d940539961e5eb2e3cc8adbecd028d953; d0ef893e448f8b9232edcfd0494eb71823ee2559335c7c0c72340cf3ddbd9360; 4d582b658789d66959388cd9fa1f6d703c4bea54af03a55ee11a67a73b1c4e4b; 8e2660802929957b14a609599ff96402f43dbdd573d5747f80f454bd8728f57f; 2743eeb08ebc288b0d3775e9d175d8ea470a8937fcff79208ae6eedf5706031f; 9c2b3cf7769b5bd001f1855949c6ce8895effc36b912befa1e634f1426ed87f7; 904ab80f32e59d0cbc643c11894664841452b89d68ae72e02ca4914996f68799; 2c4028a4d8e0206219d30a70ee033486c212969856f69c36e6792b6488a3d2ef; d588b825f33428392780eecd97ededd7c78f6f241f951ecf66c3e406b11dacfe; 90efc2bc50f3b78756704648b768fbfa9ab51da951bde91613c45f5115dac677; b1be49b6b93a1c5f239bbbe8185c2ad1ae6c3d08ef2d8d81159a047ce7e954ca; fcd0c31d1c1d4edf34115a4c50ac3ca4304099a5d9e90b8ea901f77f3ca4e67a; 891aa3858082a54e2470261b805c4dcfd8b8492c31fd28b8a0fa9929c8feb536; 8a65cdd39394232d475bf20eae7abed7de162544e19de757a166733c8f8fccd9; fb48887633dd58353a9b89aee00e99c8b26738965513b583419a0f30b3c445b3; b5992399ddd03c6e6879fb36f844b658f9cbce6fe50c9ca21aa78df9366d13e3; f5f847f3f42ef80d7c485560143806d6e6b50f092ee88077bffefa6f281b021b",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 512511
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "solicitors; barristers",
+   "title": "Hong Kong - artificial intelligence: Judiciary guidelines, Law Society position paper and status",
+   "publisher": "Hong Kong Judiciary; The Law Society of Hong Kong",
+   "url": "https://www.judiciary.hk/doc/en/court_services_facilities/guidelines_on_the_use_of_generative_ai.pdf; https://www.judiciary.hk/doc/zh/court_services_facilities/guidelines_on_the_use_of_generative_ai.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/News/2024/LSHK-Position-Paper_AI_EN.pdf?rev=77bf900208614367b9cbb15fd10aaa58; https://www.hklawsoc.org.hk/-/media/HKLS/pub_e/news/submissions/20240920.pdf; https://www.judiciary.hk/en/other_information/fc_questions/fc_quest2627a.html",
+   "edition": "per section (see file)",
+   "language": "English; Traditional Chinese (one document)",
+   "sha256_original": "0cf2c62f167c6561cb9e863ac0d5763281169f1c21bdae258ed45642715ab997; 8e9a8c28d18d38be15a7739ff4dc016539e66d848f49a5900e90677511d24b07; 575cd53178d2612673eb4e5ff7e2f8734acafe442cdce66aaad58a193e079888; bf165832065e3f524f851684ae54b7853044c117a4766d4fc6efcea6b55eaf42; 14e7b2c67575660d673eec6fac8a54b73c1dbefc0843797d6e7aff6bdd161fe8",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 94996
+  },
+  {
+   "file": "references/barristers-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "barristers",
+   "title": "Hong Kong barristers - admission, pupillage, complaints and discipline (HKBA material)",
+   "publisher": "Hong Kong Bar Association",
+   "url": "https://hkba.org/uploads/7bf43c59-c3d7-45d3-8eea-883d6b975bbf.pdf; https://hkba.org/content/rules-regulations; https://hkba.org/content/becoming-barristers/general-admission; https://hkba.org/content/ad-hoc-admission; https://hkba.org/uploads/2015%20Revised%20Practice%20Guidelines%20for%20Admission%20of%20Overseas%20Counsel%20dd%207%20July%202015.pdf; https://hkba.org/content/pupillage; https://hkba.org/cap-159; https://hkba.org/uploads/Flow%20Chart%20-%2020170720.pdf; https://hkba.org/uploads/9f816b5d-821f-4ca2-84a8-3ef30918cf22.pdf; https://hkba.org/uploads/ab720051-663d-4c79-a01c-bac1accd6d59.pdf; https://hkba.org/uploads/96b4018c-939b-4772-b06d-a330d293c7d9.pdf; https://hkba.org/content/discipline; https://hkba.org/uploads/f769e33b-132e-4ba4-bef1-089d401b2aca.pdf; https://hkba.org/content/request-complaint-form; https://hkba.org/uploads/Policy%20re%20responses%20to%20enquiries%20in%20Disciplinary%20matters%20%28eng%29.pdf; https://hkba.org/uploads/Policy%20re%20responses%20to%20enquiries%20in%20Disciplinary%20matters%20%28chinese%29.pdf",
+   "edition": "per section (see file)",
+   "language": "English; Traditional Chinese (one document)",
+   "sha256_original": "2ed4a0b6b2e2693bf3d5afd95fa096410ff50e0503286c0834edf3ef77eef3b2; ff81e0e7655c205d951a17a0f3df37f28597388251dc5e28342db749acb3fd2d; a3966836ad725a0877f09df3fd8b8193bed336b464aad20f705c5f9f153fd061; c51d59cc3803a202aadfb332637beece13da47af04a1cc2a997646efc7c28f34; a3faedb286d7280890f3be3146d95edd5777373d126efc8ea25ad0e65a8423fb; d76c46aa8ca340fc7a0ac48acc7606ac174ae4e8b268a55be04dd63304252c46; 8ef7a65a8090b4c9b0a76108fd1a90c4a8a98f13cfa578993d01ec1d20f0ecc5; e4973a8af78e11350a8fe06c3b2d2d6db7c4817cf272b8f95c025689bcff5312; a958a6d9f95999bacca3780260798b26900c668f1262bd5e23d60a9c4c1e5e48; 71ad5f2a21e1ebab82aecdec18e5b92a84741fe5ad13dd45b523a32aa4bfb538; 7203778a4d1c0cf152304ad5863b6ec478450d316e6d81da79d4be34200c4e0f; ac1adbdd21f988d6f552314919285de24527d034cc84258894dc1011d390d5f0; 887f4af228e301689fa807277e8626aeb4fa010312717893c264f72073608855; 0794cb949623dd1ba67e81ec3da364c0df4969b1033625bb4294c182346042f5; ecac3124a29dffd29cab9875aaa3c8d410907b3b60ed454c60652844dd310713; 71693240147b9de70c72cf7c7a8fa5a1402eca3658c9ee75976e4f93d4a6cad1",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 146852
+  },
+  {
+   "file": "references/barristers-code.md",
+   "category": "code",
+   "profession": "barristers",
+   "title": "Code of Conduct of the Bar of the Hong Kong Special Administrative Region",
+   "publisher": "Hong Kong Bar Association",
+   "url": "https://hkba.org/uploads/f0072c75-9b48-4766-a696-60a7d17f02ea.pdf",
+   "edition": "as printed: \"Adopted by the Hong Kong Bar Association on 14 November 2018. Effective from 15 November 2018 (Updated as at 1 October 2026)\"",
+   "language": "English",
+   "sha256_original": "ed15eae3467db765020fed13979497f874f8717ab73a8e7cf6e86b02ff6c9f2e",
+   "rights": "Rights: no permission obtained. The document itself prints this notice: \"© Hong Kong Bar Association 2018 All rights of the Hong Kong Bar Association, the Copyright owner, are hereby reserved. This publication and/or part or parts thereof may not be reproduced, stored in any retrieval system of any nature, or transmitted in any form or by any means and whether by and through electronic or mechanical means, photocopying, recording or otherwise without the prior written consent of the Copyright owner.\"",
+   "status": "bundled",
+   "bytes": 359353
+  },
+  {
+   "file": "references/barristers-decisions-index.md",
+   "category": "decisions",
+   "profession": "barristers",
+   "title": "Barristers Disciplinary Tribunal decisions - index (names omitted)",
+   "publisher": "Hong Kong Bar Association",
+   "url": "https://www.hkba.org/content/barristers-disciplinary-tribunal",
+   "edition": "register as retrieved 2026-12-18",
+   "language": "English",
+   "sha256_original": "6ef62cae0739561cafe0ca87f633afc9d3f7e8f5219b97220bf569e596fdcf68",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. The Hong Kong Bar Association Legal Notice (https://hkba.org, footer link \"Legal Notice\") was not retrieved in this run.",
+   "status": "index-only",
+   "bytes": 8041
+  },
+  {
+   "file": "references/barristers-guidance.md",
+   "category": "guidance",
+   "profession": "barristers",
+   "title": "Hong Kong barristers - HKBA guidance pages",
+   "publisher": "Hong Kong Bar Association",
+   "url": "https://hkba.org/content/professional-direct-access; https://hkba.org/content/how-barristers-charge-their-fees; https://hkba.org/content/what-you-need-know",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "9320e7f08b9d671fc5846d121a0a11b4c96b4ae8d1c2224e8055700da99df300; a2ef1f8acba7f86ee93d22a5dbd39a0cf9a1c0822694972b99e7e054d78d3623; e7ef2c9115ca3d2153cf4d3fa12e8606f38d01b6e8d748503d4f934b6be2e743",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 9940
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "solicitors; barristers",
+   "title": "Hong Kong - Judiciary guidance for court users (both professions)",
+   "publisher": "Hong Kong Judiciary",
+   "url": "https://www.judiciary.hk/doc/en/court_services_facilities/ebpdf.pdf; https://www.judiciary.hk/doc/en/court_services_facilities/guidance_note_for_remote_hearings_phase1_20200402.pdf; https://www.judiciary.hk/doc/en/court_services_facilities/guidance_note_for_remote_hearings_phase2_20200608.pdf; https://www.judiciary.hk/doc/en/court_services_facilities/guidance_note_for_remote_hearings_phase3_20201217.pdf",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "69f64ae43654cda11d64a11fdd606e16887a92f1e766e249d4369b39093bd0d2; 9a412080b5b0118e5062de7a675231d6e5283a00f2f9fa2f83e3f8fc8a3bbfd4; 075038a2e227a5fc13b95ba9e38f554b6b774949776f2d901b6b527fac206a56; 0ad58d04b3e7faceae85fd7e6835578b59acf56e82e542b46dfde615449051e3",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 78825
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "solicitors",
+   "title": "Law Society of Hong Kong conduct circulars (SD), full text",
+   "publisher": "The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/22-827.pdf?rev=b4d07d55239f4cfcaa2d024bccca2778&hash=4F1B20FD9DCF6CACBE64E286BF5996E0; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/23-363SD.pdf?rev=a9700c70e05743e9b6500ed1bc76539c&hash=DE907AB5205F0AB393816CC677C23780; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/23-419.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/23-485.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/25-726.pdf?rev=94a0c585740c422491b68a7a8e18bebe&hash=AF1E43A5AEEA93D4B7AD18410C96DFC2; https://www.hklawsoc.org.hk/-/media/HKLS/pub_e/circular/Download/2025/20250626/C-20250626-Long.pdf (weekly circular bundle); https://www.hklawsoc.org.hk/-/media/HKLS/pub_e/circular/Download/2025/20250814/C-20250814-Long.pdf (weekly circular bundle); https://www.hklawsoc.org.hk/-/media/HKLS/pub_e/circular/Download/2026/20260129/C-20260129-Short.pdf (weekly circular bundle); https://www.hklawsoc.org.hk/-/media/HKLS/pub_e/circular/Download/2026/20260507/C-20260507-Long.pdf?rev=d7ec8239681a429d9686856ad8f1d576 (weekly circular bundle); https://www.hklawsoc.org.hk/-/media/HKLS/pub_e/circular/Download/2026/20260514/C-20260514-Long.pdf (weekly circular bundle)",
+   "edition": "per circular (see file)",
+   "language": "English",
+   "sha256_original": "b204286df01e4ce390409b10f73b09c3ab29a2f0a5a1f8baa3160a071d052288; 2494238f0c9077f0201278e6ef20d81a4b1f34579ddbcea8d31f9e84300b9d06; 16d96767b52dd722c367bb2aa7f805be4ad388c31e141b5dd0b4d33eadcb7852; a9f83cf905dfc4919cd84e78a2b861a930628846d54a773165c5afea19e40375; 9b83c16f23bf5c61092996a72f7fc3abbf36b9150c7036be6ecdebce4e71a6f9; 29bef24d7e7ef1332b5f0d4c2426c03bbe2a8e5156ab1092c1adc7b9c5b34484; 9cf4c5a1a743b0c9355c1de2a56703e5362e792c3cc48bd7de921ef3365a2ce4; 7e2ad601638af106701439b2ffde4cad975979dc7a75fb4533175b6d08b789f2; 0cdd05714aed6150802c9ceefd78e773d6943014d25eb1788496b3fc5a9f43ae; 3a8d49f2afc670955c91497beb97a936bc11c51c29026951cc4ceec862fcc7d5",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. (The Law Society of Hong Kong Conditions of Use, https://www.hklawsoc.org.hk/en/Conditions-of-Use, state that unless otherwise stated the Law Society owns the intellectual property rights of the website and the materials thereon.)",
+   "status": "bundled",
+   "bytes": 47320
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "solicitors; barristers",
+   "title": "Index of Law Society of Hong Kong (SD) circulars and Index of Circulars reproduced in the Guide",
+   "publisher": "The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Index-of-Circulars-reproduced-in-the-Guide-English.pdf?rev=0d2777e23da342c286b310205a3c2cd2&hash=FBC7126F3AEEC39915D9ACAC07DCA728",
+   "edition": "not stated",
+   "language": "English",
+   "sha256_original": "434b005df2b805e2b21078fe31357fa542312fea9d294105d82da45821392bec",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. (The Law Society of Hong Kong Conditions of Use, https://www.hklawsoc.org.hk/en/Conditions-of-Use, state that unless otherwise stated the Law Society owns the intellectual property rights of the website and the materials thereon.)",
+   "status": "index-only",
+   "bytes": 9999
+  },
+  {
+   "file": "references/privilege-aml-1.md",
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "title": "Hong Kong - privilege and anti-money laundering statutes (1): Evidence Ordinance (Cap. 8) and Anti-Money Laundering and Counter-Terrorist Financing Ordinance (Cap. 615)",
+   "publisher": "Department of Justice, Hong Kong SAR Government (Hong Kong e-Legislation)",
+   "url": "https://www.elegislation.gov.hk/hk/cap8!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap615!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_en.zip)",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "3a18b587b55428fc7326de4aa79cc38a345ba1c2192882d4ba69240ab79be018; dfd14b85bccb9cdd56ed254d933594ae1769e9fc61228a3dc6d5130d0dceac6c",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 726135
+  },
+  {
+   "file": "references/privilege-aml-2.md",
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "title": "Hong Kong - anti-money laundering statutes (2): Caps. 405, 455 and 575",
+   "publisher": "Department of Justice, Hong Kong SAR Government (Hong Kong e-Legislation)",
+   "url": "https://www.elegislation.gov.hk/hk/cap405!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip); https://www.elegislation.gov.hk/hk/cap455!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip); https://www.elegislation.gov.hk/hk/cap575!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip)",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "affcb7881bc3ba53c082f2ab7897c80d75fb46589633da672d99c7e826190941; ff597944ac15be185067d9b0f04c0fc248ca80e4d31d3144e6cd140974a18cc4; a6dde4ca1210c6f77cea4c939b081c1bfbc695d7564722e10a122d2070ed1917",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 358313
+  },
+  {
+   "file": "references/privilege-aml-3.md",
+   "category": "privilege-aml",
+   "profession": "solicitors",
+   "title": "Hong Kong solicitors - Law Society anti-money laundering guidance: Practice Direction P, circulars and AML pages",
+   "publisher": "The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/AML/AML-Template/V-2-CH-24-PDP-only.pdf?rev=d0da327b9fcf4bf0b77027fa4968d27b&hash=E5203DA591BB50066308DC6BEFDA121F; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/AML/AML-Template/23-310.pdf?rev=2fd7b387885242d6847ade24240bf784&hash=54931F06C3C062C719188098E44A14EE; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/AML/AML-Template/25-73.pdf?rev=fd50da955a0f45e7ac6c867d0d76218d&hash=EEACB557A5E60D8BF217F643A60EF474; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/AML/AML-Template/26-1.pdf?rev=43fd2f738d81417fbfdde4a89ac4f148&hash=0C2600BDB8895ECF4CDF688C8A7B27C9; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/AML/AML-Template/Guidelines-on-Alternative-Processes-to-Verify-a-Clients-Identity.pdf?rev=8203f6b38f294bf29d894b49ae5eb206&hash=F253CE168B52A38ED2598FF9C3C3A859; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/AML/AML-CTF-Form---FAQs.pdf?rev=a10d03ba978441b7aa26876ee4945609&hash=B79AAB9A32848B3DF87AD13C3478A2FE; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/AML/AML-Resources; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/AML/AML-Frequently-Asked-Questions; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/AML/Suspicious-Transaction-Reporting; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/AML/Targeted-Financial-Sanctions; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/AML/AMLCTF-Sectoral-Risk-Assessment; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/AML/AML-Updates?t=2026; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/AML/AML-Updates?t=2025",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "a0cbbb20f3b62071dd0d3d787f71746878417a18501f85071db5f4d8a9c2e876; 88a66c824fe4abde5a72b65e38cdbbc7e01554860a91dcfde7a57bedb60e1dca; 6cf0c1aca3dedc33d99427cf5f20d77b669223b1447b5990cc3eaa623a1a40aa; fcd8da5997d3ece3ce3c06c4943a0c0e806a52b29ea66b5cac2ca32a2bd2ac79; 9d9158cc0da572d32dc0111da73e2443595e135edf660a90bcd7cc3e16c4c030; bc85210cb7f400deeaef97b6181f41a83a9221f4bdd1bc0f924ae64ce0a36af5; 9340ee60b01cabad4f702fbe9eb76bd75b5af154c92616e6da042b335b41ee5e; fb4d8324a1cea4113c418da9804715defaa0145f8b0ddb1cc367807313c0172c; 8bd0dfa9e33cb7723377784d2a3fcde4b4381311c709b72025dc1cdb6f2054ce; 796269ddd35802a40fdd9d344988def2a5e842b9136b45272b2793c412fdb0fd; c88a5a4cd68c849f420a2f1b6fd04095eb8c463848f4d15f3fa01ac376acea0d; b0512fa547a3a20db72ea6fd30bf6971239fbf32b7eff40d065c8344de98a6a8; 9e58cf66ca776906e0c3bbb01ca0a14ef549b1c59acbeb69eda8ec2839676a66",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 212634
+  },
+  {
+   "file": "references/privilege-aml-4.md",
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "title": "Hong Kong Money Laundering and Terrorist Financing Risk Assessment Report (second report; file name \"2nd HK ML TF Risk Assessment Report_e.pdf\"; title page not in the text layer)",
+   "publisher": "Financial Services and the Treasury Bureau, Hong Kong SAR Government",
+   "url": "https://www.fstb.gov.hk/fsb/aml/en/doc/2nd%20HK%20ML%20TF%20Risk%20Assessment%20Report_e.pdf",
+   "edition": "not stated on the extracted title lines",
+   "language": "English",
+   "sha256_original": "178d7f79b49a151ab0f33e46a8f14844717d0aec00067fff93ea9f39b85ce6ae",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 537614
+  },
+  {
+   "file": "references/solicitors-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "title": "Hong Kong solicitors - admission, complaints and discipline (Law Society material)",
+   "publisher": "The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/en/Maintain-Standards/Admission-Standards; https://www.hklawsoc.org.hk/en/Maintain-Standards/OLQE; https://www.hklawsoc.org.hk/en/Maintain-Standards/Complaints-of-Professional-Misconduct; https://www.hklawsoc.org.hk/en/Maintain-Standards/Complaints-of-Professional-Misconduct/Notes-to-Parties-to-a-Complaint; https://www.hklawsoc.org.hk/en/Maintain-Standards/Complaints-of-Professional-Misconduct/Section-53_3-of-Legal-Practitioners-Ordinance; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-2-Eng/V-2-CH-22.pdf?rev=fba70f15321348e4bc9514da2431782d&hash=458B64221CCE4A1E8087FC97F55643E8; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-2-Eng/V-2-CH-23.pdf?rev=20bf5410abd44c049c0d978e788085c3&hash=645F01CAA39F163276C71B725B471B56",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "6af62cb0780ce5bc32c09a8c05434029f5b8533cfa20e5e785a3a145b2626b40; 4c5f7fe6f585075167561b00a49dacc397936bfc82b5837dc3006baccdef4cad; 725b55a651afda67a421fefb5cc01fd98e6de6d36ca83fb80024b61fed76fa2a; 9166acdf3318781b12ba38dda9392c83e71a521e0fdb03d3981fcf0c9bb6f31b; 59fed367e24ef8bc752b023da2d5bfafcb4fd44efb7047e6a7dfe0aaf61f0028; d17a64d75e3402786c864babdfcd3be3f642573a6bb5e1b6e087d56ae4066612; 03f5c41190ff52e7c9622015152e8ccf2f3e33b2687ca8cfcd290695fe8a4332",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 78681
+  },
+  {
+   "file": "references/solicitors-client-money.md",
+   "category": "client-money",
+   "profession": "solicitors",
+   "title": "Hong Kong solicitors - client money: Solicitors' Accounts Rules, Accountant's Report Rules and Law Society accounting guidance",
+   "publisher": "Department of Justice, Hong Kong SAR Government (Hong Kong e-Legislation); The Law Society of Hong Kong",
+   "url": "https://www.elegislation.gov.hk/hk/cap159F!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.elegislation.gov.hk/hk/cap159A!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/Circular-16511-SD.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/AccountingManual_2016.pdf",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "ad2d7d9bfe4e4557ca158540580bbf79411b7c69d785663a381dfeebb52cd59c; 3b9ab305d9a8b2386b1d477c918509620b1f7933ded4cf19fc1aefae1290642c; 05563a3731637be79699bf54fcabb6df1d4b3e13fc81cab445ee8afa8c4baad6; 54d885aef9c0f4a496d50eeffae31d7ddbf1043c5b83d6cfaa21555ebabbdea4",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 173934
+  },
+  {
+   "file": "references/solicitors-code-1.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Hong Kong solicitors - conduct code (English): Solicitors' Guide Volume 1, Solicitors' Practice Rules, Practice Promotion Code",
+   "publisher": "Department of Justice, Hong Kong SAR Government (Hong Kong e-Legislation); The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Foreword-English.pdf?rev=fee7aa1a4d9f4c8ca44de97cef11e321&hash=78C5314E232D5B23B99D6DB5BCB02908; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-1-English.pdf?rev=b8af9e77039f400d95d90e8dbff4ecad&hash=A3FFC56707507ADB7C40ED7BBEAE81E3; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-2-English.pdf?rev=3ec0659ceed94eb2b90fbf787cdc2346&hash=1D1C40CDD1273DAC1D1CD7175D46D50B; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-3-English.pdf?rev=77fd2297f499479d86585c5f14ee17ec&hash=EA5EB3AD2C91E143C061ED1985EB9749; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-4-English.pdf?rev=1581cbb497744c15aa74c0d1e36cdce9&hash=F2C402161670C4776DFA3B4C07E11099; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-5-English.pdf?rev=9377c6b8d08144489df8ef576bca85df&hash=1DDA4C3222E19BF9F59D75E66761A171; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-6-English.pdf?rev=fe191837116741d799b9a8acef2a3028&hash=1689AB19DF014CD33B9A277E4E9582FD; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-7-English.pdf?rev=a920a5d05cf4476bad118571262117d4&hash=663903DCCBF50F11DEABAC6A2486B3B8; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-8-English.pdf?rev=b3e305d99e4d43ff9f1c69a800600cb6&hash=EC327BA92D4F62FD8C215F9727E3A8B7; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-9-English.pdf?rev=89e2bc2dedbb40d29c1db81b18eefed2&hash=E1A7C7CB4FE4C208D6235502E2F5A66C; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-10-English.pdf?rev=9b67bae1cec342b6b7720a5bd3747f79&hash=9DA6CE9641C0FA6BECA8B7A68D26ED28; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-11-English.pdf?rev=3b4d5b96bc664e90b3eae5061bd0ee36&hash=9DEF747C9E668B1E01992C465173DEED; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-12-English.pdf?rev=2997d865dbc642ba8ee49537c90649f2&hash=D32F121D94AF5DD7A6E1127FB1916D77; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-13-English.pdf?rev=2d667173f86a4213be5c5a578731809b&hash=7DF1CEC8F460008ECFFF1761B3F946EA; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-14-English.pdf?rev=744718f5ddb24474bfd68820ac1d6522&hash=C569C5E2775A7329EDE68347258E9E13; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Chapter-15-English.pdf?rev=8e535fd19fb941d99bca04a3dbf4fc66&hash=C5AFE0ABCDC86E3CB9CF1C0FBD6A401A; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-Eng/Appendix-1-English.pdf?rev=ce855baaf95847b583a257487d2e513f&hash=70D18082BEDA95E1C83AA89AA58B56E8; https://www.elegislation.gov.hk/hk/cap159H!en (text taken from the open-data ZIP https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip); https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-2-Eng/V-2-CH-25.pdf?rev=1618e83a53044620a0a74bec47b8755a&hash=E2DB9948D066A60B6BDCFE474C471243",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "ed3f1cba3e605317891ce6c74558a50e5d0182869d67115f6d2a2990e19ed3de; 4e21bf7f611877e52dd1fee7deb2053854b99ca0917f6a9b9f9e054437972f78; 9a66758db4b5caa9bc32f474b907324ef1dda2873dd202a8a336c2c1fb2207e3; b0383216c91a9fcee71f401ac762fdb963d9c9bf8f64d115752d651be0f25746; ae23f589be11b786a77caec47d84d253ae0a54f4aceb0104f1fd8997377c2746; 34cbbd0356c55c765d27179cc65652ff2e15d01ff3bb389ac75a91c9b57e75b9; 86f39aa74f5a5b283006bc65e269adb454f404f24e738c130e0d652839cb42c8; a66affb63f37308f3756a1c4e335a5de714dc41b77477e67f2eaaacbdc1a321d; e1d66707f187aeb4126c76222ae2fb41f2eaeb9172800cd5ab53ba3209fa0ace; 8a31d3824bf0dcd0b3a519fb7a86e676260e5106d335fea6a4011193ed3c9e7d; f0870cc47e1653a27ccd0f0b0ab5c676fbb00ae48f0e0f2eceb6f5a987a98a35; 50fe02486df1335c0131b67357ecdd69f5d8d5d2c11c3a7de4034b83a6c12fb5; 543c832d7403e69e769bbc1d99ce52ade30959ff6040d28a770753dba13e2118; 67cda9a43fa67f20f151528d146608ea0e1a9c0bf31aeb53ea817e2ca4cf40ea; 57bdb8ee051966d2c8ad111da1e9c314c18de99ab9d3fc78a7fc34d2221fe33e; 71308003de8bde78c654b5aa1a3b5eac67551d60ee156090b517454b47a85cd4; dd1d8854b912e3db3ab486077f4dd02302cb518d57bef4e84c8e72ac49d20395; 6dec778df84f7c95ce47dd3a5b705f9eb2ca82490fa71e1c0a4c4541a5ebe4c1; 96921d6221031351fd01c8a62a99b55e781e69702d031700d7dbcc737f1d0b63",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 452304
+  },
+  {
+   "file": "references/solicitors-code-2.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Hong Kong solicitors - conduct code (Traditional Chinese): 香港律師專業操守指引 第一冊",
+   "publisher": "The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/foreword-chi.pdf?rev=6767dc4d639740ef890b4e31232634f7&hash=0D3059598CC8DD122CA4C785D5894BEC; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch1-chi.pdf?rev=05fba04897a74a13bedbf9cfa30370db&hash=E1E035492ED74BAC997D39561589DF2C; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch2-chi.pdf?rev=d84ce1b64c6b4609ad973a5948909c87&hash=0331CD093FEBF9B1E9C64F9D129DAF25; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch3-chi.pdf?rev=f83cb3ef639b46b286e563052629f872&hash=55F69BB9EA3087CCAF1D8FAA0631CA82; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch4-chi.pdf?rev=c98e8a18fb3b4953a8ad69bf5a49e437&hash=D3E4982111281096DB01BF7E1DCB169F; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch5-chi.pdf?rev=0e004340dede483ba20a9c3fdde2e654&hash=71747E6AA526CD642E65BB82F724A3F5; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch6-chi.pdf?rev=fc105bff8df246599dfe1ee7e2b4385e&hash=D5EF5E214EF003368F5006D2F205C07B; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch7-chi.pdf?rev=8f45dc99a0c0408c93bb88108749e2b4&hash=54C966BD597C7B2F1EC6EFAD34CA8B78; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch8-chi.pdf?rev=2d91cecbacbb4eec81efcc168aac5c67&hash=F24FBB32934B178B3DBFE5C07C263F6B; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch9-chi.pdf?rev=4148b477d9804d3fbdd79f8f0d632f9a&hash=BB80B7DA8D85D711EF7713AFC7B9110D; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch10-chi.pdf?rev=be38b2c39b7a418686098ed0c273dad1&hash=9793CC5ED053F4F088C9323FD42510F6; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch11-chi.pdf?rev=5f215483cbee4b65b4f3bd045b668ce5&hash=8EA0AC7A38B709285CB59201BA170075; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch12-chi.pdf?rev=18a3fc3dd471494f9b7cf2be54485328&hash=B47B8E16CF52310E9583C714035C6A4D; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch13-chi.pdf?rev=087a9b47125345c993bf63e3fd76f937&hash=239760D20069E6F13CFAAFD851EA8BFC; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch14-chi.pdf?rev=5a09d83b1ac74ef48689e22e82b7e6e6&hash=0A6E7E6C80B98F6F2D7BF84E62A81B5C; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/ch15-chi.pdf?rev=bc4c547f4968495f928424afabc8b7c4&hash=D32091F3D2CEC6B8B04520868B8A0CC6; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-1-TC/app1-chi.pdf?rev=d46e3187e4b34d17a05178c85c1b9cfb&hash=BA3948819BACB82B024CB252891B56E2",
+   "edition": "per section (see file)",
+   "language": "Traditional Chinese",
+   "sha256_original": "7fe831ec2c189dac06477d11903010f96ac294e28c3dc24ade0974266a088c4e; e7b4c2c3ec61cfd0c81699973c0db926fdf8965e5a08434b3ad6e0ba578fae0e; db376d5af47534ed1dc9061c6d2b6ed89477066da1c6b02795d4fc84af03fa68; 43e7e51a02c8a690b80c39b2a16e67098ed8a9d7fedd52a28b910d98f5880016; eea8f0bac9d69eeac5e425e803247a145d498aaa537f9e3770a142ba782c310e; 07ce65f53a9ba6c7211a634b2ad4bafa9caf81bff1764250109f73f3455d9310; 2866d7197468d869db1c6579d98cc663fcd936c7734657d6ff19910cb8a156f1; 457b885b81efdac2df314726425ce40bd3738343df7a15957244f1aa860a0fd0; f6a719c6fe46210cf9da23d56f05d4ac29d74b7a9a80feb6220038b91314a920; 48bd90c7bf014016d065482e9eaf5a32eb60f5284d6f962b681586e0dab98ee5; ab148d7aa92a5cd0e2b81a047bbd5716a4958bf4f842a41d57975a5e29f78923; 7004d873af2d893cd16ea6aef3880719774b1f86894b8e86861cb8ebe3ec68e1; 38d7b50268f65ecb407389c038061be93dda1d03b216c09971ebea3aed6d36aa; 14320613fabb80d132287f1c5daa91ceb71c029b291c8db3404f73092aae1bc5; 728fdf5415b8c4fafcce3c15d160f466966c7d12b22077f02e9dbda009d09839; 40d0cb59f7b99acf7c188c95aab371db6a2cdcd6565e0122a8eb19e6a82bab1a; a2546805f4e9954479a90caff9fcdb921cb25b58f0bc1c25fe6c04ae5514e7c9",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 354919
+  },
+  {
+   "file": "references/solicitors-decisions-index.md",
+   "category": "decisions",
+   "profession": "solicitors",
+   "title": "Solicitors Disciplinary Tribunal decisions - index (names omitted)",
+   "publisher": "The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/en/Maintain-Standards/Complaints-of-Professional-Misconduct/Solicitors-Disciplinary-Tribunal-Decisions",
+   "edition": "register as retrieved 2026-12-18",
+   "language": "English",
+   "sha256_original": "b0e783d00aab7c10faaf8ce2c2b1a6fd978b921a3d116b524e68b9ab7d89766c",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. (The Law Society of Hong Kong Conditions of Use, https://www.hklawsoc.org.hk/en/Conditions-of-Use, state that unless otherwise stated the Law Society owns the intellectual property rights of the website and the materials thereon.)",
+   "status": "index-only",
+   "bytes": 96602
+  },
+  {
+   "file": "references/solicitors-guidance.md",
+   "category": "guidance",
+   "profession": "solicitors",
+   "title": "Hong Kong solicitors - Law Society Practice Directions, practice-standards circulars and guidance",
+   "publisher": "The Law Society of Hong Kong",
+   "url": "https://www.hklawsoc.org.hk/-/media/HKLS/Home/Support-Member/Professional-Support/Vol-2-Eng/V-2-CH-24.pdf?rev=bdbda1c8cc8e4a04b13886a8d1326361&hash=8C7E8BB35321C959CBF02DFB2E1D55A0; https://www.hklawsoc.org.hk/-/media/HKLS/download/03-29SD.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/download/04-310SD.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/Circular-09733-SD.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Registered-Foreign-Lawyers/10-66.pdf?rev=8b327b0a02af458b9b8251b49b8aa7e0&hash=E6905FE52ED130AC6BA6378E35F7123F; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/11-904.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Letter-of-NoObjectionConsents/17-474.pdf?rev=da772e8b57124c2ea6517fca741596df&hash=5A8CB0115ABD62581788ABF126094EBA; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Letter-of-NoObjectionConsents/2017-04-13-President_s-letter-on-NOL.pdf?rev=729e502ccd1f45a692ff43a99e626f7c&hash=C687A146CF653DD791A72FFBA8CC3DC2; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/Circular-17-954.pdf?rev=160b3d52ed3a44c3bfef578a3e774548&hash=F1C27E3B31F3C98D12B388B6E2053E98; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Registered-Foreign-Lawyers/19-670.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/21-650-COM.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Registered-Foreign-Lawyers/23-264.pdf?rev=00580af895b74c8f9ade59fcbae4b83b&hash=002EF7B25058BEFD7E6CCCAFEE5AA332; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Solicitors/23-329.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Solicitors/23-330.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/24-872.pdf?rev=404d03e90a1d400699669821ade779ee&hash=90A82C9B832629792F3D6A9A7D372588; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Solicitors/25-502.pdf?rev=cfce2f81b5c64d9398792d77c08fc217&hash=C279516BFDD524EE3AF72BCE7513254B; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/25-817.pdf?rev=ab01c3f9ff3043e18ab7daf695c9d4d9&hash=819996D7E8B50B6F78E8B91F396767C2; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/25-818.pdf?rev=faa9b5f7bbc14e4fa57b192c95e15667&hash=85F20AE3AECB43093FD1B8DD4B96D02D; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Solicitors/26-458.pdf?rev=39c5893c11454442b931b99304732f63&hash=AB5A93CD53D2DA4FDFD393B419127B98; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/07-136a1.pdf?rev=cd690bb51edb4c98826144da7f861013&hash=0C815CF9D5F2376789E8FC3AA06925D1; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/07136a22.pdf?rev=2c806a4e9325490a8d83d85164a905d3&hash=BC0257B2B7E24BA1A384B66B3EC6E999; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/CommonPitfalls.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/2023/Information-Leaflet-English-Version.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/2026/Manual-for-setting-up-a-Group-Practice.pdf?rev=679d1a7729f34a7d9ba2e86016869644&hash=55CDBBC02600ADEFB79F6104D31AA653; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Hong-Kong-Law-Firms/HKLF2019.pdf?rev=0c2ed55dbf27461996c4b80b25e3bee9&hash=A8D5E63088146ACDBBE911AF8ADB50C4; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Training-Standards/Mandatory-Practice-Management-Course/Mandatory-Course-Guidelines.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/f-lawfirm2019.pdf; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Foreign-Law-Firms/FLF-InfoPackage2025.pdf?rev=61612404dc4e4e1081998465a5682e8e&hash=79A1963B790BE7CB70569D07D326A4E1; https://www.hklawsoc.org.hk/-/media/HKLS/Home/Maintain-Standards/Practice-Standards/Registered-Foreign-Lawyers/fl-info.pdf?rev=90d4a2d1b6e04f57acbb1091a6729358&hash=2EC0C237E75A30F3F0D9A7EF6C27950F; https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/Mediation/Guidance-Notes",
+   "edition": "per section (see file)",
+   "language": "English",
+   "sha256_original": "b5fb2be6450cce7208b0eac38817a7ca4357feccd9241f8415fce461f643fde1; edf3efe18efa4362706da60504d963eeaf9c9a3a5696e779d432bf60df739e4e; db8a149f9badc6c6cae4ae339f5eaa0e4354e3566053ee9d104af2f8bb76a3c1; dd142522583559318c34dca26eb7d5794283d711030e2f6e16db230e77b09563; 3cadd8c566cd207f2b3715afe0311b25f6f19b378d346de876e233b7c14a6fd2; d54f15c43aca364104e3e98a91575d1fb4ab041d03dce38f2ccafcf84efa2557; 67c864f6310d373681367f1b1fc4cf68b4e36abb77e8d0c76847243bf5ca8772; c2e8c8191bc515fb005432134ae9ef0ab25bd24867746509e079a63d682ce6df; e4aeb35f7e2a90144d7647434f00d91233748bdfa45c4ea0f6c200b9f2af0d33; e9afd1def93bb82ad4c01b9c0a5c36c23b7781a1dfb8c475a621fcc8748e6a16; 5bbf1dc66ffd09d2ebe0d9d8aa2eaeb5b32bf403756f8a2df2cd398bbca77a4e; 75033b76030cccd1f1707e728a82785b7fa14166a185a6e1a27685955be49286; 62cfd983a3bde4dbc01a7fa11f792e42df1b9aff211a12d8e3fa3bcfc0975335; 38f962f9d7f4335f25b165be3a84e61edd3e447c612275055b70a03256def5c9; 4483ea974a4055681bc099df671731c42bcf3c2506950b1378bb84217b0a3355; 4806732f317db2692138937884d8d3d4f636fe01af3fad560ff9df5ed487370b; 193f36791bf6f65e6cf42b006b07335c587b310e9cdbbe371aeee261a4ff773e; b98569c3e551ad79c631a0a68a112966d970f0b39f093ad53b469f93113523f1; 8c483d0dcdcb624ff6460e1948bfe5a744b366164d580b539a82599829a77903; 1571f5344d394c02d88fad82ddfb42ebe02dc8bb1462274112293113b5e5f4af; 3d9110594b907a499a26ebd24a7e94846a56d2ba83c7601dbf625bab987112a9; ee614d2ed439ccf8cd3e0726257ea546f6fa45326431474ec5ea6826ceb5157f; 612706bee44e2fe0e2e289a826f2a07edd87c7000e6916734af5e1b0c6dd33aa; 9a02decc247535195d28fd060e3e0424a9b86cb7438cef9688775ce819d4434f; dccc2c922b96621ab4e1ff63a2b5ebb4dfd263afc94aa2c8f1b1e9c619631d59; efee6b90163d42da68695d345e4681c8ef9cae8d334a244bd90af3dc7c11fcd7; 6426a1db8ecf0ad205563f2654b4be5081d0793be5f7b7d6891cd8018d5294a6; 011e615ea3720dd7470e5bc639e693e48a6667d74e359e7af86e2d17462ea2e2; b498eb66dcdc7d55ba2b8d00c3ce71342285e29b7e6ff5cb335d7497b727e77f; 8c34d730387d9bf35d32e8e6289c7baa76da73ec0c40f9f19e779fd21e60e60b",
+   "rights": "per section; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 535885
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "No Chinese-language text of the HKBA Code of Conduct: the zh-hant page links a PDF byte-identical to the English Code.",
+   "where": "https://hkba.org/zh-hant/content/code-conduct"
+  },
+  {
+   "category": "client-money",
+   "profession": "barristers",
+   "what": "No separate client-money instrument for barristers was retrieved; the HKBA Code of Conduct (barristers-code.md) is the only barristers' conduct instrument on disk.",
+   "where": "https://hkba.org/content/code-conduct"
+  },
+  {
+   "category": "opinions",
+   "profession": "barristers",
+   "what": "Bar Council circulars and conduct rulings are not publicly indexed on the HKBA website; none retrieved.",
+   "where": "https://hkba.org/content/code-conduct"
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "what": "Law Society circular archive is in the Members' Zone (login, not accessed); about 100 circulars named in the Index of Circulars reproduced in the Guide have no public PDF on the pages checked. Weekly circular bundles for 2023 returned HTTP 404/503.",
+   "where": "https://www.hklawsoc.org.hk/en/Support-Members/Professional-Support/Professional-Guide"
+  },
+  {
+   "category": "decisions",
+   "profession": "solicitors",
+   "what": "Decision summaries name the solicitors concerned, so only an index is bundled. No SDT case numbers are printed. The Judiciary Legal Reference System index for SDT appeals returned HTTP 500.",
+   "where": "https://legalref.judiciary.hk/lrs/common/index.jsp?target=SD&lan=en"
+  },
+  {
+   "category": "decisions",
+   "profession": "barristers",
+   "what": "10 of 16 decision PDFs linked from the BDT register are scanned images (not OCRed); one ruling link returned HTTP 404; full texts name the barristers and are not bundled.",
+   "where": "https://www.hkba.org/content/barristers-disciplinary-tribunal"
+  },
+  {
+   "category": "guidance",
+   "profession": "solicitors; barristers",
+   "what": "Judiciary practice directions not retrieved: the practice-direction page is a script shell and legalref.judiciary.hk returned HTTP 500.",
+   "where": "https://www.judiciary.hk/en/judgments_legal_reference/prac_directn.html"
+  },
+  {
+   "category": "guidance",
+   "profession": "solicitors",
+   "what": "14 PDFs linked from the Law Society Practice Standards pages are scanned images with no text layer (not OCRed); application and notification forms not bundled.",
+   "where": "https://www.hklawsoc.org.hk/en/Maintain-Standards/Practice-Standards"
+  },
+  {
+   "category": "guidance",
+   "profession": "barristers",
+   "what": "Bar Council circulars not publicly indexed; HKBA 2020 remote-hearings submission is a scanned image.",
+   "where": "https://hkba.org/events-publication/submission-position-papers"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "what": "No case law on legal professional privilege retrieved (privilege is largely common law in Hong Kong); no Cap. 615 subsidiary legislation was found in the open-data ZIP.",
+   "where": "https://www.elegislation.gov.hk/hk/cap615"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "barristers",
+   "what": "HKBA AML papers of 2009 and 2011 (OSCO) are scanned images with no text layer; no HKBA AML guidance text bundled.",
+   "where": "https://hkba.org/uploads/20110926.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors; barristers",
+   "what": "Judiciary guidelines on generative AI for legal practitioners and court users not yet published; the Judiciary Administrator said on 13 April 2026 that they were being drawn up for consultation.",
+   "where": "https://www.judiciary.hk/en/court_services_facilities/uoiic_index.html"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors; barristers",
+   "what": "Department of Justice guidance note on the use of lawtech in legal practice, mentioned in DSJ closing remarks of 5 November 2026, not found on any saved official page.",
+   "where": "https://www.doj.gov.hk/en/community_engagement/speeches/20261105_sj3.html"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors",
+   "what": "Law Society Members' Zone AI Resources Hub (login, not accessed); Phase 2 of the 2024 position paper not located; President's Letter of 23 April 2026 (reported to contain an AI chapter) was downloaded then deleted by the collector and is not on disk.",
+   "where": "https://www.hklawsoc.org.hk/-/media/HKLS/pub_e/presidentsletter/2026/20260423PLa1.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "barristers",
+   "what": "HKBA 2024 submission on copyright and AI is a scanned image with no text layer; no HKBA AI conduct guidance found.",
+   "where": "https://hkba.org/uploads/664c5312-0d7b-4b4e-bc43-c9640b9d87f1.pdf"
+  }
+ ]
+}

@@ -52,8 +52,10 @@ Use the build or status record to see the publisher, edition, omissions and acce
 | [Hong Kong (SAR of China)](../jurisdictions/hkg.md) | [Hong Kong (SAR of China) build notes](../../example-skills/ethics-check-hkg/BUILD-NOTES.md) · [Hong Kong (SAR of China) profile](../../references/international/hkg.md) |
 | [Idaho](../jurisdictions/id.md) | [Idaho build notes](../../example-skills/ethics-check-id/BUILD-NOTES.md) |
 | [Illinois](../jurisdictions/il.md) | [Illinois build notes](../../example-skills/ethics-check-il/BUILD-NOTES.md) |
+| [India](../jurisdictions/ind.md) | [India build notes](../../example-skills/ethics-check-ind/BUILD-NOTES.md) · [India profile](../../references/international/ind.md) |
 | [Indiana](../jurisdictions/in.md) | [Indiana build notes](../../example-skills/ethics-check-in/BUILD-NOTES.md) |
 | [Iowa](../jurisdictions/ia.md) | [Iowa build notes](../../example-skills/ethics-check-ia/BUILD-NOTES.md) |
+| [Ireland](../jurisdictions/irl.md) | [Ireland build notes](../../example-skills/ethics-check-irl/BUILD-NOTES.md) · [Ireland profile](../../references/international/irl.md) |
 | [Japan](../jurisdictions/jpn.md) | [Japan build notes](../../example-skills/ethics-check-jpn/BUILD-NOTES.md) · [Japan profile](../../references/international/jpn.md) |
 | [Kansas](../jurisdictions/ks.md) | [Kansas build notes](../../example-skills/ethics-check-ks/BUILD-NOTES.md) |
 | [Kentucky](../jurisdictions/ky.md) | [Kentucky build notes](../../example-skills/ethics-check-ky/BUILD-NOTES.md) · [Kentucky safekeeping](../../example-skills/ethics-check-ky/references/safekeeping.md) |
@@ -78,6 +80,7 @@ Use the build or status record to see the publisher, edition, omissions and acce
 | [New Mexico](../jurisdictions/nm.md) | [New Mexico build notes](../../example-skills/ethics-check-nm/BUILD-NOTES.md) |
 | [New South Wales (Australia)](../jurisdictions/aus-nsw.md) | [New South Wales (Australia) build notes](../../example-skills/ethics-check-aus-nsw/BUILD-NOTES.md) · [New South Wales (Australia) profile](../../references/international/aus-nsw.md) |
 | [New York](../jurisdictions/ny.md) | [New York build notes](../../example-skills/ethics-check-ny/BUILD-NOTES.md) |
+| [New Zealand](../jurisdictions/nzl.md) | [New Zealand build notes](../../example-skills/ethics-check-nzl/BUILD-NOTES.md) · [New Zealand profile](../../references/international/nzl.md) |
 | [Newfoundland and Labrador (Canada)](../jurisdictions/can-nl.md) | [Newfoundland and Labrador (Canada) build notes](../../example-skills/ethics-check-can-nl/BUILD-NOTES.md) · [Newfoundland and Labrador (Canada) profile](../../references/international/can-nl.md) |
 | [North Carolina](../jurisdictions/nc.md) | [North Carolina build notes](../../example-skills/ethics-check-nc/BUILD-NOTES.md) |
 | [North Dakota](../jurisdictions/nd.md) | [North Dakota build notes](../../example-skills/ethics-check-nd/BUILD-NOTES.md) |
@@ -100,9 +103,11 @@ Use the build or status record to see the publisher, edition, omissions and acce
 | [Saskatchewan (Canada)](../jurisdictions/can-sk.md) | [Saskatchewan (Canada) build notes](../../example-skills/ethics-check-can-sk/BUILD-NOTES.md) · [Saskatchewan (Canada) profile](../../references/international/can-sk.md) |
 | [Scotland (United Kingdom)](../jurisdictions/gbr-sct.md) | [Scotland (United Kingdom) build notes](../../example-skills/ethics-check-gbr-sct/BUILD-NOTES.md) · [Scotland (United Kingdom) profile](../../references/international/gbr-sct.md) |
 | [Singapore](../jurisdictions/sgp.md) | [Singapore build notes](../../example-skills/ethics-check-sgp/BUILD-NOTES.md) · [Singapore profile](../../references/international/sgp.md) |
+| [South Africa](../jurisdictions/zaf.md) | [South Africa build notes](../../example-skills/ethics-check-zaf/BUILD-NOTES.md) · [South Africa profile](../../references/international/zaf.md) |
 | [South Australia (Australia)](../jurisdictions/aus-sa.md) | [South Australia (Australia) build notes](../../example-skills/ethics-check-aus-sa/BUILD-NOTES.md) · [South Australia (Australia) profile](../../references/international/aus-sa.md) |
 | [South Carolina](../jurisdictions/sc.md) | [South Carolina build notes](../../example-skills/ethics-check-sc/BUILD-NOTES.md) · [South Carolina skill](../../example-skills/ethics-check-sc/SKILL.md) |
 | [South Dakota](../jurisdictions/sd.md) | [South Dakota build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md) |
+| [South Korea (Republic of Korea)](../jurisdictions/kor.md) | [South Korea (Republic of Korea) build notes](../../example-skills/ethics-check-kor/BUILD-NOTES.md) · [South Korea (Republic of Korea) profile](../../references/international/kor.md) |
 | [Switzerland](../jurisdictions/che.md) | [Switzerland build notes](../../example-skills/ethics-check-che/BUILD-NOTES.md) · [Switzerland profile](../../references/international/che.md) |
 | [Tasmania (Australia)](../jurisdictions/aus-tas.md) | [Tasmania (Australia) build notes](../../example-skills/ethics-check-aus-tas/BUILD-NOTES.md) · [Tasmania (Australia) profile](../../references/international/aus-tas.md) |
 | [Tennessee](../jurisdictions/tn.md) | [Tennessee build notes](../../example-skills/ethics-check-tn/BUILD-NOTES.md) |

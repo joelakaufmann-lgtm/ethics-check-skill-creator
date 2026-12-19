@@ -2,7 +2,7 @@
 type: Checklist
 title: Netherlands
 description: Compare the local deken, Dutch conduct materials and the appeal record.
-tags: [ethics, international, source-guide, nld]
+tags: [ethics, international, text-edition, nld]
 generated: { by: Codex, at: 2026-12-17T04:16:39Z }
 sources:
   - id: example-skills-ethics-check-nld-build-notes
@@ -10,22 +10,22 @@ sources:
     resource: ../example-skills/ethics-check-nld/BUILD-NOTES.md
     title: Netherlands build notes
     pinpoint: Sources, edition and coverage
-    sha256: 07db083ec62d33f08cd12b6c1c4ca20ecff064eae5bc3d01354f649898c5c4f7
-    last_checked: 2026-12-16
+    sha256: b1d7d8982f5db898ee217e41e23c85d238534d5def8c0b59a1c0bfc1d1cfd37c
+    last_checked: 2026-12-18
   - id: references-international-nld
     kind: authorised-local
     resource: ../references/international/nld.md
     title: Netherlands profile
     pinpoint: Scope and professional references
     sha256: 49683df273761d0e0df8265206cbe7bef33492d88a5a439562cc5af1d4e679e6
-    last_checked: 2026-12-16
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 jurisdiction: Netherlands
 document_kind: research-guide
 trigger: Compare the local deken, Dutch conduct materials and the appeal record.
 origin: seeded
 code: nld
-coverage: Source guide
+coverage: Text edition
 source_review: 2026-12-12
 roles: "1"
 lessons: "4"
@@ -35,7 +35,7 @@ lessons: "4"
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Source guide** · [ethics-check-nld](../../example-skills/ethics-check-nld/SKILL.md) · [Publication record](../../example-skills/ethics-check-nld/BUILD-NOTES.md)
+**Text edition** · [ethics-check-nld](../../example-skills/ethics-check-nld/SKILL.md) · [Publication record](../../example-skills/ethics-check-nld/BUILD-NOTES.md)
 
 Compare the local deken, Dutch conduct materials and the appeal record. [Scope and exclusions](../../references/international/nld.md)
 
@@ -53,7 +53,23 @@ Compare the local deken, Dutch conduct materials and the appeal record. [Scope a
 
 [Full lesson directory](../../example-skills/INTERNATIONAL-PRINCIPLES.md)
 
-The guide includes research instructions and publication leads. It supplies no rulebook or case files.
+## Bundled texts
+
+Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+
+- [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 1 of 3)](../../example-skills/ethics-check-nld/references/admission-discipline-1.md) · admission-discipline · advocaten
+- [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 2 of 3)](../../example-skills/ethics-check-nld/references/admission-discipline-2.md) · admission-discipline · advocaten
+- [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 3 of 3)](../../example-skills/ethics-check-nld/references/admission-discipline-3.md) · admission-discipline · advocaten
+- [Netherlands - advocaten: AI and generative-AI guidance (verbatim)](../../example-skills/ethics-check-nld/references/ai.md) · ai · advocaten
+- [Netherlands - advocaten: derdengelden (client money) rules and models (verbatim)](../../example-skills/ethics-check-nld/references/client-money.md) · client-money · advocaten
+- [Netherlands - advocaten: Gedragsregels advocatuur 2018 and CCBE Code (verbatim)](../../example-skills/ethics-check-nld/references/code.md) · code · advocaten
+- [Index of disciplinary decisions (raden van discipline and Hof van Discipline)](../../example-skills/ethics-check-nld/references/decisions-index.md) · decisions · advocaten
+- [Netherlands - advocaten: regulator guidance, richtlijnen, besluiten and dekens policy (verbatim)](../../example-skills/ethics-check-nld/references/guidance.md) · guidance · advocaten
+- [Netherlands - advocaten: dekens Wwft recommendations and letters (verbatim)](../../example-skills/ethics-check-nld/references/opinions-full.md) · opinions · advocaten
+- [Index of NOvA algemene raad decisions, related court rulings and dekens Wwft letters](../../example-skills/ethics-check-nld/references/opinions-index.md) · opinions · advocaten
+- [Netherlands - advocaten: beroepsgeheim, verschoningsrecht and Wwft (verbatim)](../../example-skills/ethics-check-nld/references/privilege-aml.md) · privilege-aml · advocaten
+
+**Not bundled.** 7 items are listed in the [build notes](../../example-skills/ethics-check-nld/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

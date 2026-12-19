@@ -1,0 +1,5 @@
+# Australian Capital Territory: admission and discipline legislation (status note)
+
+<!-- MATERIALS STATUS (2026-12-18): not bundled; nothing usable on disk. -->
+
+**Source.** Nothing usable was retrieved on 2026-12-18. The ACT Legislation Register (ACT Parliamentary Counsel's Office) returned a web application firewall page titled "Request Blocked | Security Policy" (HTTP 999) instead of the document; the block was not bypassed, for the Legal Profession Act 2006 (ACT) A2006-25 (https://www.legislation.act.gov.au/a/2006-25/, and the PDF and DOCX routes under https://legislation.act.gov.au/DownloadFile/a/2006-25/current/) and for the Legal Profession Regulation 2007 (ACT) SL2007-27 (https://www.legislation.act.gov.au/sl/2007-27/). Missing: the Act (admission, practising certificates, complaints and discipline chapters) and the Regulation. Related non-binding ACT Law Society pages on disclosure obligations, practising certificates and supervised legal practice are bundled in guidance.md. Rights: no permission obtained; publisher terms not reviewed for redistribution.

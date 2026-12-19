@@ -1,0 +1,219 @@
+{
+ "profile": "zaf",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: Legal Practice Act, Regulations and LPC Rules (admission, enrolment, discipline)",
+   "publisher": "Government Printing Works (Government Gazette), notice issued by the South African Legal Practice Council; South African Government (gov.za), Government Gazette; South African Legal Practice Council",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/3802222-9act28of2014legalpracticeacta.pdf",
+   "edition": "Government Gazette No. 38022, 22 September 2014 (original enactment; no consolidation)",
+   "language": "English",
+   "sha256_original": "554c99613f60689f8d1ed5535b971c831fa69da187447b83188ebe15fa7ed33a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1107237,
+   "documents": 46
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: Artificial intelligence and legal practice",
+   "publisher": "Law Society of South Africa (Professional Affairs Department); South African Legal Practice Council",
+   "url": "https://www.lssa.org.za/wp-content/uploads/2026/08/Professional-Affairs-Newsletter-21-August-2026.pdf",
+   "edition": "Professional Affairs Newsletter, 21 August 2026 (file name); bulletin discusses a judgment of 31 July 2026",
+   "language": "English",
+   "sha256_original": "646a2726aab03f45994ada73f64c0b6bf8c9d1a56db2aac9f785e7dba84a994d",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 59360,
+   "documents": 2
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: Trust money, accounting rules and the Legal Practitioners' Fidelity Fund",
+   "publisher": "Independent Regulatory Board for Auditors (cover and imprint); hosted by the LSSA; Law Society of South Africa (host); Legal Practitioners' Fidelity Fund; South African Government (gov.za), Government Gazette; South African Legal Practice Council",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/201409/3802222-9act28of2014legalpracticeacta.pdf",
+   "edition": "Government Gazette No. 38022, 22 September 2014 (original enactment)",
+   "language": "English",
+   "sha256_original": "554c99613f60689f8d1ed5535b971c831fa69da187447b83188ebe15fa7ed33a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 563240,
+   "documents": 16
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: Code of Conduct for all Legal Practitioners, Candidate Legal Practitioners and Juristic Entities",
+   "publisher": "Government Printing Works (Government Gazette), notice issued by the South African Legal Practice Council; South African Legal Practice Council",
+   "url": "https://lpc.org.za/wp-content/uploads/2020/10/CODE-OF-CONDUCT.pdf",
+   "edition": "Notice 168 of 2019, Government Gazette No. 42337, 29 March 2019, preceded in this file by Correction Notice 198 of 2019, Government Gazette No. 42364, 29 March 2019; the file incorporates no later amendments",
+   "language": "English",
+   "sha256_original": "291fbcd239740736d63dc100cea469bb4a4ef8e02419861367f05f9c1983f6e9",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 166889,
+   "documents": 9
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: index of disciplinary and admission decisions",
+   "publisher": "Supreme Court of Appeal; Constitutional Court; High Court divisions (judiciary.org.za); South African Legal Practice Council",
+   "url": "https://www.supremecourtofappeal.org.za/index.php/judgements/sca-judgments",
+   "edition": "listings as at 2026-12-18",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 21239
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: LPC and LSSA practice guidance",
+   "publisher": "Law Society of South Africa; South African Legal Practice Council",
+   "url": "https://lpc.org.za/wp-content/uploads/2026/03/b-LPC-Guide-for-Professional-Legal-Ethics-ito-Regulation-610b.pdf",
+   "edition": "2026/2027 PVT Structured Coursework Programme",
+   "language": "English",
+   "sha256_original": "63d24363857e2963c60167526e08fd9c527e90c352d86b4a951c60da89dc6e4b",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1217509,
+   "documents": 18
+  },
+  {
+   "file": "references/opinions-full-1.md",
+   "category": "opinions",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: LPC notices and advisories, LSSA advisories and Risk Alert Bulletins (full text) (part 1)",
+   "publisher": "Free State Province Department of Health (letter to the LPC), posted by the South African Legal Practice Council; Law Society of South Africa; Legal Practitioners' Fidelity Fund and Legal Practitioners' Indemnity Insurance Fund NPC (joint publication, as printed); hosted by the Law Society of South Africa; South African Legal Practice Council; South African Legal Practice Council (letterhead \"NATIONAL OFFICE\"); hosted by the Law Society of South Africa; issuer not printed in the text; hosted by the Law Society of South Africa; issuer not printed on the first page; hosted by the Law Society of South Africa",
+   "url": "https://lpc.org.za/wp-content/uploads/2026/10/Notice-Section-33-of-the-LPA-Damons-judgement-October-2026.pdf",
+   "edition": "uploaded 2026-10 (URL path)",
+   "language": "English",
+   "sha256_original": "7cd73f52fe0c53e0c3fe687a5948c6ba1a81656352c89a26a141753c5a8979b7",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1374400,
+   "documents": 51
+  },
+  {
+   "file": "references/opinions-full-2.md",
+   "category": "opinions",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: LPC notices and advisories, LSSA advisories and Risk Alert Bulletins (full text) (part 2)",
+   "publisher": "Attorneys Fidelity Fund and Attorneys Insurance Indemnity Fund NPC (joint publication, as printed); posted by the South African Legal Practice Council; Legal Practitioners' Fidelity Fund and Legal Practitioners' Indemnity Insurance Fund NPC (joint publication, as printed); hosted by the Law Society of South Africa; Legal Practitioners' Fidelity Fund and Legal Practitioners' Indemnity Insurance Fund NPC (joint publication, as printed); posted by the South African Legal Practice Council",
+   "url": "https://www.lssa.org.za/wp-content/uploads/2020/06/RISK-ALERT-BULLETIN-JULY-2020.pdf",
+   "edition": "uploaded 2020-06 (URL path)",
+   "language": "English",
+   "sha256_original": "d90c8a1d94e6d1dd4748700439f5dc88f5a71efefd3eaea0a9864fcf8bd2c462",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 429738,
+   "documents": 5
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: index of LPC notices, LSSA advisories and Risk Alert Bulletins",
+   "publisher": "South African Legal Practice Council; Law Society of South Africa; Legal Practitioners' Fidelity Fund and Legal Practitioners' Indemnity Insurance Fund NPC",
+   "url": "https://lpc.org.za/publications/notice-advisory/",
+   "edition": "listings as at 2026-12-18",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 44298
+  },
+  {
+   "file": "references/privilege-aml-1.md",
+   "category": "privilege-aml",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: Anti-money laundering (FIC Act) and legal professional privilege (part 1)",
+   "publisher": "Financial Intelligence Centre; South African Government (gov.za), Government Gazette",
+   "url": "https://www.fic.gov.za/wp-content/uploads/2023/10/Financial-Intelligence-Centre-Act-2001-Act-38-of-2001.pdf",
+   "edition": "as amended by Act 33 of 2004, Act 11 of 2008, Act 11 of 2013, Act 1 of 2017 and Act 9 of 2017 (as printed); does not incorporate Act 22 of 2022",
+   "language": "English",
+   "sha256_original": "9604b028def178b4ad0ffb908882558a99a85372e743dd8d25ae471359a2b41a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1446583,
+   "documents": 27
+  },
+  {
+   "file": "references/privilege-aml-2.md",
+   "category": "privilege-aml",
+   "profession": "attorneys; advocates",
+   "title": "South Africa: Anti-money laundering (FIC Act) and legal professional privilege (part 2)",
+   "publisher": "Financial Intelligence Centre; Law Society of South Africa; South African Legal Practice Council",
+   "url": "https://www.fic.gov.za/wp-content/uploads/2026/09/Directive-12-On-the-submission-of-risk-management-and-compliance-programmes.pdf",
+   "edition": "Government Gazette (2026 upload)",
+   "language": "English",
+   "sha256_original": "362427996e00996f3bc62ecdbda70c35f604b5281df73581d210cbdfac73d008",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 618702,
+   "documents": 27
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "attorneys; advocates",
+   "what": "No official consolidated Code of Conduct incorporating the 2021 to 2024 amendments; the 2022 (Notice 1230), 2023 (Notice 2235) and 2024 (Notice 2847) amendment notices were scans and are bundled as OCR text only.",
+   "where": "https://lpc.org.za/legal-practitioners/rules-regulation/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "attorneys; advocates",
+   "what": "No consolidated text of the Act, the section 109 Regulations or the LPC Rules; the amendment of the Regulations by GN R. 3779 (Government Gazette 49104, 11 August 2023), cited in the LPC bookkeeping guide, was not retrieved; commencement notices were not fetched.",
+   "where": "https://www.gov.za/documents/legal-practice-act"
+  },
+  {
+   "category": "client-money",
+   "profession": "attorneys; advocates",
+   "what": "LPFF notices listing loads by script and was not captured; the LPFF practitioners page returned 404; no standalone LPFF rules or determinations were found.",
+   "where": "https://www.fidfund.co.za/trust-accounts/"
+  },
+  {
+   "category": "opinions",
+   "profession": "advocates",
+   "what": "No General Council of the Bar or society-of-advocates ethics rulings retrieved: gcb.org.za returned an expired TLS certificate and an error page.",
+   "where": "https://www.gcb.org.za/"
+  },
+  {
+   "category": "decisions",
+   "profession": "attorneys; advocates",
+   "what": "LPC disciplinary committee findings are not published as a series; the LPC struck-off and disciplinary-hearing pages are built by script and returned no list; Constitutional Court files CCT 256/23 and CCT 50/24 are scans without a text layer; full texts of decisions naming practitioners are kept in the private collection only.",
+   "where": "https://lpc.org.za/judgements/all-judgements/"
+  },
+  {
+   "category": "guidance",
+   "profession": "attorneys; advocates",
+   "what": "LPC PVT coursework guides a, c to h, j, k and m (court practice and practice-area guides) were not fetched.",
+   "where": "https://lpc.org.za/legal-practitioners/practical-vocational-training/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "attorneys; advocates",
+   "what": "No official consolidation of the FIC Act 38 of 2001 incorporating Act 22 of 2022; no commencement proclamation for Act 22 of 2022 found; legal professional privilege is common law and no separate official text was retrieved; FIC Directive 3A draft file had no text layer.",
+   "where": "https://www.fic.gov.za/accountable-institut/legal-practitioners/"
+  },
+  {
+   "category": "ai",
+   "profession": "attorneys; advocates",
+   "what": "No binding AI rule, LPC directive or court practice direction found; the LSSA AI guidelines announced in August 2026 were not yet published; the Mavundla (KZP) and Northbound Processing (case 2025-072038) judgments were not found on judiciary.org.za.",
+   "where": "https://lpc.org.za/publications/notice-advisory/"
+  }
+ ]
+}

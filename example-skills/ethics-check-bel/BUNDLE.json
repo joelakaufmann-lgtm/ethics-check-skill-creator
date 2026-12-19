@@ -1,0 +1,1216 @@
+{
+ "profile": "bel",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "title": "Code judiciaire / Gerechtelijk Wetboek, Livre III / Boek III (art. 428-508)",
+   "publisher": "SPF Justice / FOD Justitie (Justel)",
+   "language": "fr; nl",
+   "status": "bundled",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101053/justel",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Code judiciaire (10 octobre 1967), Deuxième partie, Livre III - Du barreau (art. 428 à 508), consolidated text",
+     "url": "https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101053/justel",
+     "sha256_original": "25c58baa54037a700e21303796fe9c5886b8b362ffbd669fec1f289e19295ea6",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "mise à jour au 23-07-2026 (as printed on the Justel page)",
+     "language": "French (official)"
+    },
+    {
+     "title": "Gerechtelijk Wetboek (10 oktober 1967), Deel II, Boek III - Balie (art. 428 tot 508), geconsolideerde tekst",
+     "url": "https://www.ejustice.just.fgov.be/eli/wet/1967/10/10/1967101053/justel",
+     "sha256_original": "e5338326b407ad70ba49905ccbe0d7061cfabbfddcd12022fb934a6c5e8a5385",
+     "publisher": "Federale Overheidsdienst Justitie - Belgisch Staatsblad / Justel (ejustice.just.fgov.be)",
+     "edition": "tekstbijwerking tot 23-07-2026 (as printed on the Justel page)",
+     "language": "Dutch (official)"
+    }
+   ],
+   "file": "references/admission-discipline.md",
+   "bytes": 261842
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "title": "Use of AI by lawyers - guidance",
+   "publisher": "Orde van Vlaamse Balies (OVB); AVOCATS.BE (OBFG)",
+   "language": "nl; fr",
+   "status": "bundled",
+   "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/OVB_OBFG_Richtlijnen-AI-Advocaten.pdf",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Richtlijnen voor advocaten voor het gebruik van Artificiële Intelligentie / Lignes directrices à l'intention des avocat(e)s sur l'utilisation de l'intelligence artificielle",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/OVB_OBFG_Richtlijnen-AI-Advocaten.pdf",
+     "sha256_original": "91f8879ef60faea647905c205be70155991883aa9ef23c1c4d5e15a5fe1c5fda",
+     "publisher": "Orde van Vlaamse Balies (OVB) and AVOCATS.BE (OBFG), joint guidelines; PDF hosted by the OVB",
+     "edition": "printed under the title: \"Zaterdag 1 februari 2025\"; no version number printed",
+     "language": "Dutch original followed by the publisher's French version (labelled in the PDF \"Version en français (traduit avec l'aide de DeepL)\")"
+    },
+    {
+     "title": "Richtlijnen voor advocaten - Gebruik Artificiële Intelligentie (OVB kennisbank web version)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/digitalisering/richtlijnen-voor-advocaten-rond-gebruik-van-artificiele-intelligentie",
+     "sha256_original": "5a9726bfb26b5e186c4b20c4f58741db18bb870f662c858de88862fba8dda861",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Gebruik Artificiële Intelligentie (OVB kennisbank deontologie page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/digitalisering/richtlijnen-voor-advocaten-rond-gebruik-van-artificiele-intelligentie",
+     "sha256_original": "5a9726bfb26b5e186c4b20c4f58741db18bb870f662c858de88862fba8dda861",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Deontologie-advies 780 (AI-module, professional secrecy and use of documents)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/deontologie-adviezen/advies-780",
+     "sha256_original": "ed72b60287d551ba6dbffca4454eaf31cfbfdc99720e6ba5fdaef8c44ceaf807",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Hallucination ? Vous avez dit hallucination ? (La Tribune, 5 minutes déonto)",
+     "url": "https://www.avocats.be/articles/hallucination-vous-avez-dit-hallucination",
+     "sha256_original": "31d3846b6b6a5cb41e3f73dbbb36e9c7d51b187d90e7a4e13e7bf83340788c2b",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "08-01-2026 (publication date printed)",
+     "language": "French"
+    },
+    {
+     "title": "IA : détermination et perplexité (La Tribune, 5 minutes déonto)",
+     "url": "https://www.avocats.be/articles/ia-determination-et-perplexite",
+     "sha256_original": "ee674022d7fec492029c2112c644d3f8cfc44915963e4b7389ff097c079ec8d3",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "17-10-2024 (publication date printed)",
+     "language": "French"
+    },
+    {
+     "title": "La déontologie et l'IA font-elles bon ménage ? (La Tribune, 5 minutes déonto)",
+     "url": "https://www.avocats.be/articles/la-deontologie-et-lia-font-elles-bon-menage",
+     "sha256_original": "94ad8bb05605b376549ac9f2a11dd164b194d33aceb2fde7523766c126bd1abe",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "30-05-2024 (publication date printed)",
+     "language": "French"
+    }
+   ],
+   "file": "references/ai.md",
+   "bytes": 53093
+  },
+  {
+   "category": "client-money",
+   "profession": "all",
+   "title": "Client and third-party funds",
+   "publisher": "SPF Justice (Justel); AVOCATS.BE (OBFG); Orde van Vlaamse Balies (OVB)",
+   "language": "fr; nl",
+   "status": "bundled",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101053/justel",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Code judiciaire, art. 446quater et 446quinquies (fonds de tiers)",
+     "url": "https://www.ejustice.just.fgov.be/eli/loi/1967/10/10/1967101053/justel",
+     "sha256_original": "25c58baa54037a700e21303796fe9c5886b8b362ffbd669fec1f289e19295ea6",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "mise à jour au 23-07-2026 (Justel page)",
+     "language": "French (official)"
+    },
+    {
+     "title": "Gerechtelijk Wetboek, art. 446quater en 446quinquies (derdengelden)",
+     "url": "https://www.ejustice.just.fgov.be/eli/wet/1967/10/10/1967101053/justel",
+     "sha256_original": "e5338326b407ad70ba49905ccbe0d7061cfabbfddcd12022fb934a6c5e8a5385",
+     "publisher": "Federale Overheidsdienst Justitie - Belgisch Staatsblad / Justel (ejustice.just.fgov.be)",
+     "edition": "tekstbijwerking tot 23-07-2026 (Justel page)",
+     "language": "Dutch (official)"
+    },
+    {
+     "title": "Code de déontologie de l'avocat, Titre 4, Chapitre 8 - Fonds de tiers (art. 4.71 à 4.84)",
+     "url": "https://www.avocats.be/sites/default/files/2026-09/30.04.2026-code-deontologie-version-francaise-en-vigueur-au-30.04.2026-4.pdf",
+     "sha256_original": "62ea3c6f8b8d58c1ed7807bf2abd293b856501eb640c52dc96e79b3be269fe06",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "en vigueur au 30.04.2026 (running footer)",
+     "language": "French"
+    },
+    {
+     "title": "Codex Deontologie voor Advocaten, Afdeling III.2.9 Derdengelden",
+     "url": "https://storage.googleapis.com/ovbweb_prod_public/Codex-Deontologie-versie-update-tot-BS-2026-07-08-v2.pdf",
+     "sha256_original": "cc795ce323cbfafe075424bdf9c3b926b7c4bfc11da25dc9c01e7f04ca5c3bab",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "Versie update BS 08 juli 2026 (cover)",
+     "language": "Dutch"
+    },
+    {
+     "title": "Derdenrekening (kennisbank deontologie)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/derdenrekening",
+     "sha256_original": "82929eac8f9b812ba7faedb2d987b063478bd7d9b767e9c8bdd18244f1afbf25",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    }
+   ],
+   "file": "references/client-money.md",
+   "bytes": 58580
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "obfg",
+   "title": "OBFG admission, stage and discipline materials",
+   "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+   "language": "fr; en",
+   "status": "bundled",
+   "url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&type=&sort=&numac_search=&cn_search=2001091736&caller=SUM&&view_numac=2001091736f",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Règlement d'ordre intérieur de l'Ordre des barreaux francophones et germanophone de Belgique (17 septembre 2001), consolidated",
+     "url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=fr&lg_txt=f&type=&sort=&numac_search=&cn_search=2001091736&caller=SUM&&view_numac=2001091736f",
+     "sha256_original": "5db36e03277b53be2509c831f2244d632b38e3df57ace9d640ab99e56e280a20",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "mise à jour au 15-04-2026 (Justel); dossier numéro 2001-09-17/36",
+     "language": "French"
+    },
+    {
+     "title": "Arrêté royal du 17 février 2002 portant ratification du règlement d'ordre intérieur de l'Ordre des barreaux francophones et germanophone",
+     "url": "https://www.ejustice.just.fgov.be/eli/arrete/2002/02/17/2002009139/justel",
+     "sha256_original": "22f9bc833f375ec574db0990765ffaeaea477f26cc0ed9bcedeec7afd1befd77",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "Entree en vigueur : 15 mars 2002",
+     "language": "French"
+    },
+    {
+     "title": "Arrêté royal du 18 mars 2020 portant ratification de modifications du règlement d'ordre intérieur de l'Ordre des barreaux francophones et germanophone",
+     "url": "https://www.ejustice.just.fgov.be/eli/arrete/2020/03/18/2020040712/justel",
+     "sha256_original": "dae669bc5bc5c5a72ee15194fcfc270266b66746fb2f5f91d234b962ae1f4da8",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "Entree en vigueur : 3 avril 2020",
+     "language": "French"
+    },
+    {
+     "title": "Conseils de discipline",
+     "url": "https://www.avocats.be/conseils-de-discipline",
+     "sha256_original": "5349da2298037c391a38974692422828819cf659258d7658142c2ec29b503e7b",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Guide pratique de procédure disciplinaire",
+     "url": "https://www.avocats.be/guide-pratique-de-procedure-disciplinaire",
+     "sha256_original": "956a6f6d9c2c1c9eee451f8c42d3b643e6f8f28c1a529469fea4491d34a88410",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Appel au bâtonnier",
+     "url": "https://www.avocats.be/appel-au-batonnier",
+     "sha256_original": "9130f40962ad2a726e632ac415064bdd415f109bd6e08825a5b742d3e6febf30",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Cellule de coordination en matière disciplinaire",
+     "url": "https://www.avocats.be/cellule-de-coordination-en-matiere-disciplinaire",
+     "sha256_original": "b714c933372aaf1ea300629b46634f65650c5d842ba7aab58e56bd92412d4637",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Disciplinary Coordination Unit (English page published by AVOCATS.BE)",
+     "url": "https://www.avocats.be/en/disciplinary-coordination-unit",
+     "sha256_original": "8fee23ed6453581499b2ba864ad036e28685569aa896b960d66d290746d64d23",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "English (publisher page)"
+    },
+    {
+     "title": "Devenir avocat",
+     "url": "https://www.avocats.be/devenir-avocat",
+     "sha256_original": "763b4481b8383ccb5aad6b218b6c5625cb949cce8eef19ffaf0d84f999f87ae1",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Formation initiale",
+     "url": "https://www.avocats.be/formation-initiale",
+     "sha256_original": "ee28c4d1ee301d79e50dca54f431ed71d6f71584d5788d2b031089e695e7e080",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Avec un diplôme étranger",
+     "url": "https://www.avocats.be/avec-un-diplome-etranger",
+     "sha256_original": "d4d53adfec5c5a3bd6b52414ff7cb4a2a4adbd6705c3c77cdb4a03443fcdccb0",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Déjà avocat(e) dans l'Union européenne",
+     "url": "https://www.avocats.be/deja-avocate-dans-lunion-europeenne",
+     "sha256_original": "156a2fbf8fe3e292f7458f9b7562f02ae4e72905bc6f3f06570fea682b09322f",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Guide du stagiaire, édition 2026",
+     "url": "https://avocats.be/sites/default/files/2026-09/Guide%20du%20stagiaire%20-%20%C3%A9dition%202026.pdf",
+     "sha256_original": "da98215a500bfeb964bc25f8f8f240504148b21345995b7edb9e6a4a31dca5e3",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "ÉDITION 2026 (printed on cover)",
+     "language": "French"
+    },
+    {
+     "title": "Accès des ressortissants d'un État membre de l'Union européenne à la profession d'avocat en Belgique - comment introduire la requête",
+     "url": "https://avocats.be/sites/default/files/2026-10/comment%20introduire%20requ%C3%AAte.pdf",
+     "sha256_original": "0a9719ac2746811699374f7ef1cf57fc256a654c60e9e09015359f842bc14b66",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Modèle de requête",
+     "url": "https://avocats.be/sites/default/files/2026-10/mod%C3%A8le%20de%20requ%C3%AAte.pdf",
+     "sha256_original": "6e846eee5d34bef99e838ce7d15def9ad2b375316fa57b1f09aa99de8c01b7a2",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Rapport annuel de la Cellule de coordination en matière disciplinaire, années judiciaires 2023/2024 et 2024/2025",
+     "url": "https://avocats.be/sites/default/files/2026-09/14.08.26%20Cellule%20de%20coordination%20-%20Rapport%20annuel%20%281%29.pdf",
+     "sha256_original": "68ab48dc338c22cf85929528d873f8b9e5e9363bb893cb83705bf5d332aec493",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "dated 18 juin 2026 (printed on cover)",
+     "language": "French"
+    },
+    {
+     "title": "Rapport annuel de la Cellule de coordination en matière disciplinaire (CCD), années judiciaires 2021-2022 et 2022-2023",
+     "url": "https://avocats.be/sites/default/files/2026-10/Rapport%20annuel%202023%20-%2018.12.2023%20version%20finale.pdf",
+     "sha256_original": "396045a2478f461ba5990a2de6712eafc2d9194836782d2b5d74d0736a0c00b9",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "18 décembre 2023 (printed on cover)",
+     "language": "French"
+    }
+   ],
+   "file": "references/obfg-admission-discipline.md",
+   "bytes": 276438
+  },
+  {
+   "category": "code",
+   "profession": "obfg",
+   "title": "Code de déontologie de l'avocat",
+   "publisher": "AVOCATS.BE (Ordre des barreaux francophones et germanophone)",
+   "url": "https://www.avocats.be/sites/default/files/2026-09/30.04.2026-code-deontologie-version-francaise-en-vigueur-au-30.04.2026-4.pdf",
+   "edition": "en vigueur au 30.04.2026",
+   "language": "fr",
+   "sha256_original": "62ea3c6f8b8d58c1ed7807bf2abd293b856501eb640c52dc96e79b3be269fe06",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/obfg-code.md",
+   "bytes": 396285
+  },
+  {
+   "category": "decisions",
+   "profession": "obfg",
+   "title": "AVOCATS.BE Sentences disciplinaires - index",
+   "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+   "url": "https://www.avocats.be/sentences-disciplinaires",
+   "edition": "not stated",
+   "language": "fr",
+   "sha256_original": "multiple (per-file SHA-256 recorded in the private collection downloads.jsonl)",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "file": "references/obfg-decisions-index.md",
+   "bytes": 70871
+  },
+  {
+   "category": "guidance",
+   "profession": "obfg",
+   "title": "OBFG guidance materials",
+   "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+   "language": "fr",
+   "status": "bundled",
+   "url": "https://www.avocats.be/deontologie",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Déontologie (page)",
+     "url": "https://www.avocats.be/deontologie",
+     "sha256_original": "c070f27abdb427fb8cd867c5894bcdb6ea9e126880d58516ae95688c5ae29003",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Le Service Ombudsman (page)",
+     "url": "https://www.avocats.be/le-service-ombudsman",
+     "sha256_original": "870e3f7650bfef3968ed3ca64d84eb9ed641b948921641dd4453c523e4fc082b",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "page states: en vigueur depuis le 1er avril 2025",
+     "language": "French"
+    },
+    {
+     "title": "Service Ombudsman des avocats - Règlement de procédure (2025)",
+     "url": "https://www.avocats.be/sites/default/files/2026-11/reglement-de-procedure-ombudsman-2025.pdf",
+     "sha256_original": "50033b4022d7af6b4794c9eb6bd7e5989193b7caac00f2967acde497b16bf451",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Service Ombudsman des avocats - Règlement d'ordre intérieur (2025)",
+     "url": "https://www.avocats.be/sites/default/files/2026-11/reglement-ordre-interieur-ombudsman-2025.pdf",
+     "sha256_original": "a205fa2ad25909db25f663466a1e56419646f473d519f6c9c47393bdca4e522d",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Service Ombudsman des avocats de l'Ordre des barreaux francophones et germanophone - rapport annuel 2025",
+     "url": "https://www.avocats.be/sites/default/files/2026-11/rapport-2025-ombudsman-des-avocats.pdf",
+     "sha256_original": "50d172a363ae0d21bb0c8283e67c310ba5c6b52011643ff52e059444cb3184da",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "year in file name: rapport-2025",
+     "language": "French"
+    },
+    {
+     "title": "Service Ombudsman des avocats de l'Ordre des barreaux francophones et germanophone - rapport annuel 2024",
+     "url": "https://www.avocats.be/sites/default/files/2026-11/rapport-2024-ombudsman-des-avocats.pdf",
+     "sha256_original": "8dda8f4d2028a291fc7fee7f2053dd807aaaa911229948dfb41e507de52a310d",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "year in file name: rapport-2024",
+     "language": "French"
+    },
+    {
+     "title": "Service Ombudsman des avocats de l'Ordre des barreaux francophones et germanophone - rapport annuel 2023",
+     "url": "https://www.avocats.be/sites/default/files/2026-11/rapport-2023-ombudsman-des-avocats.pdf",
+     "sha256_original": "c93c0514fa40ac800bffcbc85dc981328d071ee45bc428037b881bdd5ef58bb4",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "year in file name: rapport-2023",
+     "language": "French"
+    },
+    {
+     "title": "Service Ombudsman des avocats de l'Ordre des barreaux francophones et germanophone - rapport annuel 2022",
+     "url": "https://www.avocats.be/sites/default/files/2026-11/rapport-2022-ombudsman-des-avocats.pdf",
+     "sha256_original": "2648f50216432a35c44765fd164811c88b46834f607a17f5c4a3924037e9d1d7",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "year in file name: rapport-2022",
+     "language": "French"
+    },
+    {
+     "title": "Service Ombudsman des avocats de l'Ordre des barreaux francophones et germanophone - rapport annuel 2021",
+     "url": "https://www.avocats.be/sites/default/files/2026-11/rapport-2021-ombudsman-des-avocats.pdf",
+     "sha256_original": "011e1bda05bfdab6a40e7f535dedfb51eb5544ec5f41ce8f40c515ae7df24309",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "year in file name: rapport-2021",
+     "language": "French"
+    },
+    {
+     "title": "Le Fil RGPD (La Tribune)",
+     "url": "https://www.avocats.be/la-tribune/fil-rgpd",
+     "sha256_original": "59265920b3a02d4c230169be8e94f00c4537b2f351b85b7b6357a6a951e48dbd",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Just-on-web et JustJudgment : comment mandater vos collaborateurs",
+     "url": "https://www.avocats.be/articles/just-web-et-justjudgment-comment-mandater-vos-collaborateurs",
+     "sha256_original": "d6493c0c70c4ed7e52f62838f6cd86e254cff8cfc0b39dbaacf6c077df26585d",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Code de déontologie des avocats européens (CCBE), version française",
+     "url": "https://www.ccbe.eu/wp-content/uploads/2026/09/FR_DEON_CoC-4.pdf",
+     "sha256_original": "fece099809ce9c9fdfaa04f151cb72c650fed264a83d70db8a84871fe23896d6",
+     "publisher": "Conseil des barreaux européens / Council of Bars and Law Societies of Europe (CCBE), linked from avocats.be",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 14 septembre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-14-septembre-2026",
+     "sha256_original": "0ae9acb171c3ce24ffb528b40f85fbc2f79345aac7e38027b7368201284569b5",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 19 octobre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-19-octobre-2026",
+     "sha256_original": "8f414b74aeeb573394458e6c018d5d58ad274dc0c10dbfa2cbe0ba3ff7cd11ba",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 2 novembre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-2-novembre-2026",
+     "sha256_original": "7559e122dbb21e733666a26423f186a07707c27bd7022f5d7f31db3a6b92d956",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 23 novembre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-23-novembre-2026",
+     "sha256_original": "ec9f1d30d45419d655daf17f96357c4808cc2287675e08ab51ec3f5b522cc05d",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 28 septembre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-28-septembre-2026",
+     "sha256_original": "d73f155be40ab893049c1be8dd57ed2b1a2845fb3c0a44e87dae236c71f96358",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 30 novembre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-30-novembre-2026",
+     "sha256_original": "252cd22be53813f9397b10f35fe9146c9f4854665db7ab5c2a25cd7f1ab2a2f1",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 5 octobre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-5-octobre-2026",
+     "sha256_original": "4f27572c58536fe551007e1f7a66619e32132916850b822c00566de9894cff50",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 7 septembre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-7-septembre-2026",
+     "sha256_original": "f89b6367f18be6fbea5b045f5f18ea935b6f9d9d426285e6be67dbbecf871b44",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    },
+    {
+     "title": "Procès-verbal du conseil d'administration du 9 novembre 2026 (procès-verbal, extraits publiés)",
+     "url": "https://www.avocats.be/articles/proces-verbal-du-conseil-dadministration-du-9-novembre-2026",
+     "sha256_original": "1bd06bc3dc0290fd2a9a2537004c767e1289b69a8dbef15be6f19eac5784c06d",
+     "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+     "edition": "not stated",
+     "language": "French"
+    }
+   ],
+   "file": "references/obfg-guidance.md",
+   "bytes": 771229
+  },
+  {
+   "category": "opinions",
+   "profession": "obfg",
+   "title": "AVOCATS.BE 5 minutes déonto and Prises de position - full texts",
+   "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+   "url": "https://www.avocats.be/la-tribune/5-minutes-deonto",
+   "edition": "not stated",
+   "language": "fr",
+   "sha256_original": "multiple; per-entry SHA-256 in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/obfg-opinions-full.md",
+   "bytes": 527176
+  },
+  {
+   "category": "opinions",
+   "profession": "obfg",
+   "title": "AVOCATS.BE 5 minutes déonto and Prises de position - index",
+   "publisher": "AVOCATS.BE - Ordre des barreaux francophones et germanophone (OBFG)",
+   "url": "https://www.avocats.be/la-tribune/5-minutes-deonto",
+   "edition": "not stated",
+   "language": "fr",
+   "sha256_original": "multiple; per-entry SHA-256 in obfg-opinions-full.md",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/obfg-opinions-index.md",
+   "bytes": 27004
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "ovb",
+   "title": "OVB discipline, stage and training materials",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "language": "nl",
+   "status": "bundled",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/tucht",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Tuchtprocedure (kennisbank deontologie)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/tucht",
+     "sha256_original": "471767529f05aa30c8e75a6ecf24b95350456f107d456d51a6842685afc5e064",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Vademecum 2025 - Deel 11. Tuchtprocedure voor advocaten",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/20250728_Vademecum-2025.pdf",
+     "sha256_original": "b5ba0e9c4ba21492f70322bbb150108fcb70dbc6310d61d8b4ca55a908af5ed2",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "tekst werd tot mei 2025 bijgewerkt (as printed); file dated 20250728",
+     "language": "Dutch"
+    },
+    {
+     "title": "College van Toezicht",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/college-van-toezicht",
+     "sha256_original": "e5db7ded87a080ff17aae2237484a2509a95f4dff90bc6219bb057e3c81ddd16",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Info over stage, beroepsopleiding, examens en deliberatie",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/stage-beroepsopleiding/info-over-stage-beroepsopleiding-examens-deliberatie",
+     "sha256_original": "25dc9d4d53e2d4b2c7d4a0eb13eb320d096033902d0b9047d275f7ef2f5bc43e",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Checklist voor stagiairs",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/stage-beroepsopleiding/checklist-voor-stagiairs",
+     "sha256_original": "317d2137f21c2aaef0304ca40d37026be72bff8c7a40d5696497cb71ed60774a",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Nieuwe regels voor de stage vanaf 1 september 2026 (news item)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/nieuws-en-events/nieuwe-regels-voor-de-stage-vanaf-1-september-2026",
+     "sha256_original": "571aa36fe245872c25e6cc0aa9833efd9593a7fd3944a8ecaa3bc868f3d97ef4",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Beroepsopleiding advocaten-stagiairs herzien (news item)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/nieuws-en-events/beroepsopleiding-advocaten-stagiairs-herzien",
+     "sha256_original": "97acd7ddb3d0ffd5c136b892ac92a2ec7976bc7a8bb07ecf98f99df17714bbfc",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    }
+   ],
+   "file": "references/ovb-admission-discipline.md",
+   "bytes": 140076
+  },
+  {
+   "category": "code",
+   "profession": "ovb",
+   "title": "Codex Deontologie voor Advocaten",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "url": "https://storage.googleapis.com/ovbweb_prod_public/Codex-Deontologie-versie-update-tot-BS-2026-07-08-v2.pdf",
+   "edition": "Versie update BS 08 juli 2026",
+   "language": "nl",
+   "sha256_original": "cc795ce323cbfafe075424bdf9c3b926b7c4bfc11da25dc9c01e7f04ca5c3bab",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/ovb-code.md",
+   "bytes": 363808
+  },
+  {
+   "category": "decisions",
+   "profession": "ovb",
+   "title": "OVB Tuchtdatabank - decisions index",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/tuchtdatabank",
+   "edition": "not stated",
+   "language": "nl",
+   "sha256_original": "multiple (per-page SHA-256 recorded in the private collection downloads.jsonl)",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "file": "references/ovb-decisions-index.md",
+   "bytes": 222705
+  },
+  {
+   "category": "guidance",
+   "profession": "ovb",
+   "title": "OVB guidance materials (part 1 of 2)",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "language": "nl",
+   "status": "bundled",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/richtlijnen-gebruik-digitale-communicatietools",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Richtlijnen gebruik digitale communicatietools",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/richtlijnen-gebruik-digitale-communicatietools",
+     "sha256_original": "7124ce68d3c5bea6999a970340719847e5993f2ce9926e7d66463695bc3d6e20",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Aanbeveling gebruik van sociale media (summary page; the full recommendation is behind the member login)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/aanbeveling-gebruik-van-sociale-media",
+     "sha256_original": "bfdaf637285a704ad6fa360a03e5d04a9bf76bb9a54f9e05cc215974046be8d5",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Onverenigbaarheden",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/onverenigbaarheden",
+     "sha256_original": "edb4ce0702ddb54a2de302f4793eb869731b32cc40ec28dd293de03d0f7d7289",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Wet Private Opsporing en onderzoekshandelingen",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/wet-private-opsporing-en-onderzoekshandelingen",
+     "sha256_original": "4b4101380c4d22d1ef46fa765656b308657a341d0c38818cb88474b5f0f1896e",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Deontologische gedragslijnen voor onderzoekshandelingen door advocaten (page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/nieuws-en-events/deontologische-gedragslijnen-voor-onderzoekshandelingen-door-advocaten",
+     "sha256_original": "e5fa1aed8f2b0ad66558297629a80f6a8ae74ff0ccd0487649992741e8435ec6",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Deontologische gedragslijnen voor onderzoekshandelingen door advocaten (nota, PDF)",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/20260610_Deontologische-gedragslijnen-onderzoekshandelingen-WPO-DEF.pdf",
+     "sha256_original": "efe0d17eb5c969e6884e004fec8810fb1accf91de0b4caf98fb1cff3b127c924",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "file name dated 20260610",
+     "language": "Dutch"
+    },
+    {
+     "title": "OVB herziet essentiële plichten van de advocaat (news item)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/nieuws-en-events/ovb-herziet-essentiële-plichten-van-de-advocaat",
+     "sha256_original": "48bd6d6a42e9eb3ce8b38c4551ad6fe4701ebef19e62e0e132fee0089acffc20",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunten (index page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/standpunten",
+     "sha256_original": "eef672d0de5c1b6e9031071c0033bb8eb4794f03dcc48cb7feae3a3247b24c60",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt: voorstel wettekst tucht Gerechtelijk Wetboek (page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/standpunten/deontologie-tucht/standpunt-voorstel-wettekst-tucht-gerechtelijk-wetboek",
+     "sha256_original": "f067090faf3e15fae83d6e7aae8cffd8e1877c42e7b03149ba84466fe13919a7",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt OVB 2018-08-09: voorstel wettekst tucht (PDF)",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Standpunten/Deontologie-en-tucht/Standpunt-OVB-2018-08-09-voortel-wettekst-tucht-OVB-2.pdf",
+     "sha256_original": "e120643bd6b0e67a5bc7b24c3b5517e0f4316b79cb99243a8e0c6a2d7bfe0b0c",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "dated 2018-08-09 in file name",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt: aanpassingen wettekst tucht Gerechtelijk Wetboek (page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/standpunten/deontologie-tucht/standpunt-aanpassingen-wettekst-tucht-gerechtelijk-wetboek",
+     "sha256_original": "2dcfbc3297ec8790933e5e398814583894980f67d0546053325655857d07e309",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt 2018-08-09: voorstel vergelijkende wettekst (PDF)",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Standpunten/Deontologie-en-tucht/Standpunt-2018-08-09-Voorstel-vergelijkende-wettekst-1.pdf",
+     "sha256_original": "ce338c32faa0caff32bfcd889cb094b8018eafa3810fa7d8c157f6cf1783f71c",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "dated 2018-08-09 in file name",
+     "language": "Dutch"
+    },
+    {
+     "title": "Advocatencahier nr. 3 - 2014: Vertrouwelijkheid van briefwisseling",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/Advocatencahier/BRIEFWISSELING-VERTROUWELIJKHEID-2014-07-03.pdf",
+     "sha256_original": "99fd0e7832ebc81f26fc9f68a6f7c5610c521435e50a3da35096ea137f5e62f0",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "file name dated 2014-07-03",
+     "language": "Dutch"
+    },
+    {
+     "title": "Advocatencahier nr. 1 - 2013: Tuchtprocedure en tuchtrechtspraak van de Vlaamse tuchtraden voor advocaten 2007-2012",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/Advocatencahier/Advocatencahier-Tucht-nr.1-2013.pdf",
+     "sha256_original": "ca2f2ebe344d333dc811b8a6d0380df7393ed9140704d77501c29d38fe38d574",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Advocatencahier 7: Tuchtprocedure en tuchtrechtspraak van de Vlaamse tuchtraden voor advocaten 2013-2019",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/Advocatencahier/Orde-van-Vlaamse-Balies_Cahier7_V9.pdf",
+     "sha256_original": "087d7391db4b11ccdbcf336edfe23f1726b5c7851fd34a8ad0893d68f177fbb4",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "Cahier 7 – 01/2021 (printed on cover)",
+     "language": "Dutch"
+    }
+   ],
+   "file": "references/ovb-guidance-1.md",
+   "bytes": 833912
+  },
+  {
+   "category": "guidance",
+   "profession": "ovb",
+   "title": "OVB guidance materials (part 2 of 2)",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "language": "nl",
+   "status": "bundled",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/richtlijnen-gebruik-digitale-communicatietools",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Richtlijnen gebruik digitale communicatietools",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/richtlijnen-gebruik-digitale-communicatietools",
+     "sha256_original": "7124ce68d3c5bea6999a970340719847e5993f2ce9926e7d66463695bc3d6e20",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Aanbeveling gebruik van sociale media (summary page; the full recommendation is behind the member login)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/aanbeveling-gebruik-van-sociale-media",
+     "sha256_original": "bfdaf637285a704ad6fa360a03e5d04a9bf76bb9a54f9e05cc215974046be8d5",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Onverenigbaarheden",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/onverenigbaarheden",
+     "sha256_original": "edb4ce0702ddb54a2de302f4793eb869731b32cc40ec28dd293de03d0f7d7289",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Wet Private Opsporing en onderzoekshandelingen",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/wet-private-opsporing-en-onderzoekshandelingen",
+     "sha256_original": "4b4101380c4d22d1ef46fa765656b308657a341d0c38818cb88474b5f0f1896e",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Deontologische gedragslijnen voor onderzoekshandelingen door advocaten (page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/nieuws-en-events/deontologische-gedragslijnen-voor-onderzoekshandelingen-door-advocaten",
+     "sha256_original": "e5fa1aed8f2b0ad66558297629a80f6a8ae74ff0ccd0487649992741e8435ec6",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Deontologische gedragslijnen voor onderzoekshandelingen door advocaten (nota, PDF)",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/20260610_Deontologische-gedragslijnen-onderzoekshandelingen-WPO-DEF.pdf",
+     "sha256_original": "efe0d17eb5c969e6884e004fec8810fb1accf91de0b4caf98fb1cff3b127c924",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "file name dated 20260610",
+     "language": "Dutch"
+    },
+    {
+     "title": "OVB herziet essentiële plichten van de advocaat (news item)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/nieuws-en-events/ovb-herziet-essentiële-plichten-van-de-advocaat",
+     "sha256_original": "48bd6d6a42e9eb3ce8b38c4551ad6fe4701ebef19e62e0e132fee0089acffc20",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunten (index page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/standpunten",
+     "sha256_original": "eef672d0de5c1b6e9031071c0033bb8eb4794f03dcc48cb7feae3a3247b24c60",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt: voorstel wettekst tucht Gerechtelijk Wetboek (page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/standpunten/deontologie-tucht/standpunt-voorstel-wettekst-tucht-gerechtelijk-wetboek",
+     "sha256_original": "f067090faf3e15fae83d6e7aae8cffd8e1877c42e7b03149ba84466fe13919a7",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt OVB 2018-08-09: voorstel wettekst tucht (PDF)",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Standpunten/Deontologie-en-tucht/Standpunt-OVB-2018-08-09-voortel-wettekst-tucht-OVB-2.pdf",
+     "sha256_original": "e120643bd6b0e67a5bc7b24c3b5517e0f4316b79cb99243a8e0c6a2d7bfe0b0c",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "dated 2018-08-09 in file name",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt: aanpassingen wettekst tucht Gerechtelijk Wetboek (page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/standpunten/deontologie-tucht/standpunt-aanpassingen-wettekst-tucht-gerechtelijk-wetboek",
+     "sha256_original": "2dcfbc3297ec8790933e5e398814583894980f67d0546053325655857d07e309",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Standpunt 2018-08-09: voorstel vergelijkende wettekst (PDF)",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Standpunten/Deontologie-en-tucht/Standpunt-2018-08-09-Voorstel-vergelijkende-wettekst-1.pdf",
+     "sha256_original": "ce338c32faa0caff32bfcd889cb094b8018eafa3810fa7d8c157f6cf1783f71c",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "dated 2018-08-09 in file name",
+     "language": "Dutch"
+    },
+    {
+     "title": "Advocatencahier nr. 3 - 2014: Vertrouwelijkheid van briefwisseling",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/Advocatencahier/BRIEFWISSELING-VERTROUWELIJKHEID-2014-07-03.pdf",
+     "sha256_original": "99fd0e7832ebc81f26fc9f68a6f7c5610c521435e50a3da35096ea137f5e62f0",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "file name dated 2014-07-03",
+     "language": "Dutch"
+    },
+    {
+     "title": "Advocatencahier nr. 1 - 2013: Tuchtprocedure en tuchtrechtspraak van de Vlaamse tuchtraden voor advocaten 2007-2012",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/Advocatencahier/Advocatencahier-Tucht-nr.1-2013.pdf",
+     "sha256_original": "ca2f2ebe344d333dc811b8a6d0380df7393ed9140704d77501c29d38fe38d574",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Advocatencahier 7: Tuchtprocedure en tuchtrechtspraak van de Vlaamse tuchtraden voor advocaten 2013-2019",
+     "url": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/Advocatencahier/Orde-van-Vlaamse-Balies_Cahier7_V9.pdf",
+     "sha256_original": "087d7391db4b11ccdbcf336edfe23f1726b5c7851fd34a8ad0893d68f177fbb4",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "Cahier 7 – 01/2021 (printed on cover)",
+     "language": "Dutch"
+    }
+   ],
+   "file": "references/ovb-guidance-2.md",
+   "bytes": 752017
+  },
+  {
+   "category": "opinions",
+   "profession": "ovb",
+   "title": "OVB Deontologie-adviezen - full texts (part 1 of 4)",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/deontologie-adviezen",
+   "edition": "not stated",
+   "language": "nl",
+   "sha256_original": "multiple; per-entry SHA-256 in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/ovb-opinions-full-1.md",
+   "bytes": 1426262
+  },
+  {
+   "category": "opinions",
+   "profession": "ovb",
+   "title": "OVB Deontologie-adviezen - full texts (part 2 of 4)",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/deontologie-adviezen",
+   "edition": "not stated",
+   "language": "nl",
+   "sha256_original": "multiple; per-entry SHA-256 in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/ovb-opinions-full-2.md",
+   "bytes": 1425707
+  },
+  {
+   "category": "opinions",
+   "profession": "ovb",
+   "title": "OVB Deontologie-adviezen - full texts (part 3 of 4)",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/deontologie-adviezen",
+   "edition": "not stated",
+   "language": "nl",
+   "sha256_original": "multiple; per-entry SHA-256 in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/ovb-opinions-full-3.md",
+   "bytes": 1426951
+  },
+  {
+   "category": "opinions",
+   "profession": "ovb",
+   "title": "OVB Deontologie-adviezen - full texts (part 4 of 4)",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/deontologie-adviezen",
+   "edition": "not stated",
+   "language": "nl",
+   "sha256_original": "multiple; per-entry SHA-256 in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/ovb-opinions-full-4.md",
+   "bytes": 543862
+  },
+  {
+   "category": "opinions",
+   "profession": "ovb",
+   "title": "OVB Deontologie-adviezen - index",
+   "publisher": "Orde van Vlaamse Balies (OVB)",
+   "url": "https://www.ordevanvlaamsebalies.be/nl/deontologie-adviezen",
+   "edition": "not stated",
+   "language": "nl",
+   "sha256_original": "multiple; per-entry SHA-256 in ovb-opinions-full*.md",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/ovb-opinions-index.md",
+   "bytes": 276617
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Professional secrecy and AML",
+   "publisher": "SPF Justice / FOD Justitie (Justel, Moniteur belge); Orde van Vlaamse Balies (OVB)",
+   "language": "fr; nl",
+   "status": "bundled",
+   "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/02/29/2024A02052/justel",
+   "sha256_original": "multiple; see sources",
+   "edition": "multiple; see sources",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "sources": [
+    {
+     "title": "Code pénal 2024 (loi du 29 février 2024), Livre II, chapitre 9, section 3 - La protection du secret professionnel (art. 352-353)",
+     "url": "https://www.ejustice.just.fgov.be/eli/loi/2024/02/29/2024A02052/justel",
+     "sha256_original": "e8f5610fb0aa3b1e5980e0339113e9da74dffe402fcc3290d09b878d07c464d8",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "Entrée en vigueur : 1 septembre 2026; mise à jour au 01-12-2026 (Justel page)",
+     "language": "French (official)"
+    },
+    {
+     "title": "Strafwetboek 2024 (wet van 29 februari 2024), Boek II, hoofdstuk 9, afdeling 3 - Bescherming van het beroepsgeheim (art. 352-353)",
+     "url": "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024A02052/justel",
+     "sha256_original": "6eddc5eff94a994c940c0159f73b969060158970d891b018db44955f191a5aef",
+     "publisher": "Federale Overheidsdienst Justitie - Belgisch Staatsblad / Justel (ejustice.just.fgov.be)",
+     "edition": "Inwerkingtreding : 1 september 2026; tekstbijwerking tot 01-12-2026 (Justel page)",
+     "language": "Dutch (official)"
+    },
+    {
+     "title": "Code pénal (8 juin 1867), art. 458 à 458quater (secret professionnel) - historical text",
+     "url": "https://www.ejustice.just.fgov.be/eli/loi/1867/06/08/1867060850/justel",
+     "sha256_original": "db5f2eebee9e17b735382f38069048dc9b61f12e5c21a36f909985af1cc21259",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "header: \"Abrogé par 2026-03-03/04, art. 129,4°; En vigueur : 01-09-2026\"",
+     "language": "French (official)"
+    },
+    {
+     "title": "Strafwetboek (8 juni 1867), art. 458 tot 458quater (beroepsgeheim) - historical text",
+     "url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=nl&lg_txt=n&type=&sort=&numac_search=&cn_search=1867060801&caller=eli&&view_numac=1867060801fr",
+     "sha256_original": "2361d5452b506581b993dfa6216cb66ce37317a60268206e43dc249e611886d2",
+     "publisher": "Federale Overheidsdienst Justitie - Belgisch Staatsblad / Justel (ejustice.just.fgov.be)",
+     "edition": "header: \"Opgeheven door 2026-03-03/04, art. 129,4°; Inwerkingtreding : 01-09-2026\"",
+     "language": "Dutch (official)"
+    },
+    {
+     "title": "Loi du 18 septembre 2017 relative à la prévention du blanchiment de capitaux et du financement du terrorisme et à la limitation de l'utilisation des espèces (consolidated)",
+     "url": "https://www.ejustice.just.fgov.be/eli/loi/2017/09/18/2017013368/justel",
+     "sha256_original": "12638dc75f03653c1bc6dd586d6fa01599fbd809d94a61891889513ab879df20",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "mise à jour au 30-10-2026 (Justel page)",
+     "language": "French (official)"
+    },
+    {
+     "title": "Wet van 18 september 2017 tot voorkoming van het witwassen van geld en de financiering van terrorisme en tot beperking van het gebruik van contanten (geconsolideerd)",
+     "url": "https://www.ejustice.just.fgov.be/cgi_loi/article.pl?language=nl&lg_txt=n&type=&sort=&numac_search=&cn_search=2017091806&caller=eli&&view_numac=2017091806fr",
+     "sha256_original": "a555b892aac1ceb8b8b47142536758e24f4c9e84910e002ab0b57f8f46e64da5",
+     "publisher": "Federale Overheidsdienst Justitie - Belgisch Staatsblad / Justel (ejustice.just.fgov.be)",
+     "edition": "tekstbijwerking tot 30-10-2026 (Justel page)",
+     "language": "Dutch (official)"
+    },
+    {
+     "title": "Arrêté royal du 30 juin 2020 portant approbation des règlements des barreaux de l'Orde van Vlaamse Balies relatifs aux sanctions administratives (loi du 18 septembre 2017)",
+     "url": "https://www.ejustice.just.fgov.be/eli/arrete/2020/06/30/2020015118/justel",
+     "sha256_original": "0caa1138f7c0e97de72dc257ea208361c13b0212f241df8c56a7c9cdd8840ad2",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "Entrée en vigueur : 27 juillet 2020",
+     "language": "French (official)"
+    },
+    {
+     "title": "Arrêté royal du 30 juin 2020 portant approbation du règlement de l'Ordre des avocats à la Cour de cassation relatif aux sanctions administratives (Moniteur belge page, with the regulation)",
+     "url": "https://www.ejustice.just.fgov.be/eli/arrete/2020/06/30/2020015116/moniteur",
+     "sha256_original": "11a43af6e0a0b648c93e9e960f58fcd95f6defba6419e6460f124e50b04d856f",
+     "publisher": "Service public fédéral Justice - Moniteur belge / Justel (ejustice.just.fgov.be)",
+     "edition": "Moniteur belge 17 juillet 2020; Entrée en vigueur : 27 juillet 2020",
+     "language": "French (official)"
+    },
+    {
+     "title": "Witwaspreventie in de advocatuur",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/witwaspreventie",
+     "sha256_original": "5031aca1cd0a94e9d238f8108bf27aaafb75e60dd2e8c5eaeafdc7e473e16b06",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Witwaspreventie - Procedurehandboek (public page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/witwaspreventie/procedurehandboek",
+     "sha256_original": "086606eb1facb078ccee9ab0e90023f3e72cdabe18ea3bb6c7d93af43c242a5e",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Witwaspreventie - Modellen en formulieren (public page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/witwaspreventie/modellen-en-formulieren",
+     "sha256_original": "2ff20af6679b2445aa33cbb5de663909375a2adae49daf0912ed0ad00368a494",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Witwaspreventie - UBO-register",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/witwaspreventie/ubo-register",
+     "sha256_original": "718ea6b95258af2a220fe643adf9f42d5ab403c0cc8ddc207ead28082a2ab837",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "DAC6 en het beroepsgeheim van de advocaat",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/dac6-en-het-beroepsgeheim-van-de-advocaat",
+     "sha256_original": "aad2363b8970d11cf0ab894775e3d29418d2c02109038bb623d57df79140363f",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Voortaan jaarlijks twee verplichte vormingspunten: één in deontologie, één in witwaspreventie (news item)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/nieuws-en-events/jaarlijks-minstens-één-vormingspunt-deontologie-én-witwas",
+     "sha256_original": "7f0b489c7d2edb80bec452ab7f365ac549449da7c576b5a4c7a8cb959de13427",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    },
+    {
+     "title": "Codex Deontologie voor Advocaten - Bijlagen witwaspreventieverplichtingen (web page)",
+     "url": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/codex-deontologie-voor-advocaten/deel-iii-uitoefening-van-het-beroep-van-advocaat/hoofdstuk-1-relaties-ten-aanzien-van-clienten/bijlagen-witwaspreventieverplichtingen",
+     "sha256_original": "4c763df4968bf97c194ae6bd6a7bbb6f9204628275fc0b9364b7da61b14e9875",
+     "publisher": "Orde van Vlaamse Balies (OVB)",
+     "edition": "not stated",
+     "language": "Dutch"
+    }
+   ],
+   "file": "references/privilege-aml.md",
+   "bytes": 982324
+  }
+ ],
+ "gaps": [
+  {
+   "category": "decisions",
+   "profession": "ovb",
+   "what": "About 1,177 of the 2,184 decisions reported by the OVB Tuchtdatabank index were not collected (per-task caps of 300, plus detail pages and PDFs that returned HTTP 500 or 404 on 2026-12-18; lists in outputs/international-2026-12-18/bel/decisions/_lead-notes-r4/). Full decision texts are kept private (names or addresses of complainants or third parties appear in some texts; about 30 PDFs are image scans without a text layer).",
+   "where": "https://www.ordevanvlaamsebalies.be/nl/tuchtdatabank"
+  },
+  {
+   "category": "decisions",
+   "profession": "ovb",
+   "what": "Rechtspraak advocatuur listing not collected (member login).",
+   "where": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/rechtspraak-advocatuur"
+  },
+  {
+   "category": "decisions",
+   "profession": "obfg",
+   "what": "Full texts of the 136 published sentences are kept private (the publisher uses fictitious first names but at least one text prints a complainant street address); index only.",
+   "where": "https://www.avocats.be/sentences-disciplinaires"
+  },
+  {
+   "category": "opinions",
+   "profession": "ovb",
+   "what": "18 advies detail pages returned HTTP 404 (advies-1, 2, 4, 6, 17, 18, 19, 21, 23, 37, 73, 74, 83, 93, 106, 122, 241, 428).",
+   "where": "https://www.ordevanvlaamsebalies.be/nl/deontologie-adviezen"
+  },
+  {
+   "category": "opinions",
+   "profession": "obfg",
+   "what": "No public AVOCATS.BE database of formal deontology opinions was found; the \"5 minutes déonto\" notes and the Prises de position are bundled instead.",
+   "where": "https://www.avocats.be/la-tribune/5-minutes-deonto"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "ovb",
+   "what": "Draaiboek tucht voor stafhouders (2018) not obtained: the PDF link redirects to a login page.",
+   "where": "https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/Deontologie/20180606_draaiboek-tucht-voor-stafhouders.pdf"
+  },
+  {
+   "category": "code",
+   "profession": "obfg",
+   "what": "No German or English version of the Code de déontologie was found; the German and English AVOCATS.BE pages link only the French PDF.",
+   "where": "https://www.avocats.be/de/berufsethik"
+  },
+  {
+   "category": "guidance",
+   "profession": "ovb",
+   "what": "Advocatencahier nr. 6 (2017, De informatieplichten van de advocaat) not obtained (login redirect); full text of the Aanbeveling gebruik van sociale media is behind the member login.",
+   "where": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/advocatencahiers-deontologie"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "ovb",
+   "what": "OVB DAC6 position and annex PDFs (2020) return HTTP 404; the member page \"witwaspreventie voor de advocaat\" requires a login.",
+   "where": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/dac6-en-het-beroepsgeheim-van-de-advocaat"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Justel text of the law of 29 February 2024 introducing Book I of the Criminal Code not obtained (connection reset); the official German translation of the 2017 AML law is only in a 590-page Moniteur belge issue (13 March 2019), kept private.",
+   "where": "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel"
+  },
+  {
+   "category": "client-money",
+   "profession": "ovb",
+   "what": "OVB \"applicatie derdengelden\" and member areas not collected (login).",
+   "where": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/deontologie/derdenrekening"
+  },
+  {
+   "category": "client-money",
+   "profession": "obfg",
+   "what": "No separate public AVOCATS.BE page on fonds de tiers / comptes de qualité was found; the rules are in chapter 8 of the Code de déontologie (bundled).",
+   "where": "https://www.avocats.be/deontologie"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "No binding Belgian bar rule or court practice direction specific to AI was found in the collected material; only non-binding guidance and opinions are bundled.",
+   "where": "https://www.ordevanvlaamsebalies.be/nl/kennisbank/digitalisering/richtlijnen-voor-advocaten-rond-gebruik-van-artificiele-intelligentie"
+  }
+ ]
+}

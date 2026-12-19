@@ -1,6 +1,6 @@
 # New South Wales (Australia) · New South Wales barristers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Use the [Legal Services Council’s legislation register](https://legalservicescouncil.org.au/for-consumers/legislation-and-rules.html) to locate the Uniform Law as applied in New South Wales, the General Rules and the Legal Profession Uniform Conduct (Barristers) Rules 2015. Check current and historical amendments separately.
 

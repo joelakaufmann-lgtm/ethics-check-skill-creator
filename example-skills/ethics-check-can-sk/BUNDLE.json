@@ -1,0 +1,222 @@
+{
+ "profile": "can-sk",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Saskatchewan - Admission, membership and discipline: The Legal Profession Act, 1990, Regulations and Law Society Rules (7 documents)",
+   "publisher": "Government of Saskatchewan, King's Printer (Publications Saskatchewan), Law Society of Saskatchewan",
+   "url": "https://publications.saskatchewan.ca/api/v1/products/593/formats/826/download",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "Copyright notice printed: \"Printed by the authority of THE King's PRINTER Copyright©2025\"; no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 547774
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Saskatchewan - Artificial intelligence: Law Society guidelines and court practice directives (4 documents)",
+   "publisher": "Law Society of Saskatchewan, Court of King's Bench for Saskatchewan (sasklawcourts.ca), Provincial Court of Saskatchewan (sasklawcourts.ca)",
+   "url": "https://www.lawsociety.sk.ca/wp-content/uploads/Law-Society-of-Saskatchewan-Generative-Artificial-Intelligence-Guidelines.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English, French",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 33049
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Saskatchewan - Trust accounting and client money (6 documents)",
+   "publisher": "Law Society of Saskatchewan, Law Society of Saskatchewan (host); written by the Director of Insurance, Law Society of Manitoba, as printed",
+   "url": "https://www.lawsociety.sk.ca/wp-content/uploads/LawSocietyofSaskatchewanRules.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 118793
+  },
+  {
+   "file": "references/code-amendments.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Saskatchewan - Code of Professional Conduct: amendment summaries and 2016 concordance (Law Society of Saskatchewan) (14 documents)",
+   "publisher": "Law Society of Saskatchewan",
+   "url": "https://www.lawsociety.sk.ca/wp-content/uploads/Amendments-to-Code-Summary-Page-2026-04-30.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 50858
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Code of Professional Conduct for Lawyers",
+   "publisher": "Law Society of Saskatchewan",
+   "url": "https://www.lawsociety.sk.ca/wp-content/uploads/CodeOfProfessionalConduct.pdf",
+   "edition": "Adopted by the Benchers of the Law Society of Saskatchewan on February 10, 2012 to be effective on July 1, 2012; Code of Professional Conduct renumbered September 16, 2016; latest amendment notes in the text dated April 30, 2026 (the Law Society code page lists it as \"Consolidation April 2026\")",
+   "language": "English",
+   "sha256_original": "d1700988e384e1345db6ff22a2aae10a4b1de69b490de2766a2b81ee8e1711fa",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 270609
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Discipline Decisions and Admissions and Education Decisions - index of 204 decision documents",
+   "publisher": "Law Society of Saskatchewan",
+   "url": "https://www.lawsociety.sk.ca/regulation/hearings-decisions-and-rulings/discipline-decisions/",
+   "edition": "not stated (live web pages; retrieved 2026-12-18)",
+   "language": "English",
+   "sha256_original": "2422d35677e9fd78836c741f812cc84b4ec0a93fec1881a44707a857a854e26a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 79638
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Saskatchewan - Law Society practice guidance and practice directives (17 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.lawsociety.sk.ca/wp-content/uploads/FAQ-Division-of-Fees-and-Referral-Fees.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 200411
+  },
+  {
+   "file": "references/limited-licensees-code.md",
+   "category": "code",
+   "profession": "limited licensees (separate instrument)",
+   "title": "Code of Professional Conduct for Limited Licensees",
+   "publisher": "Law Society of Saskatchewan",
+   "url": "https://www.lawsociety.sk.ca/wp-content/uploads/code-of-professional-conduct-for-limited-licensees.pdf",
+   "edition": "Adopted by the Board (Benchers) of the Law Society of Saskatchewan on June 21, 2024 and to be effective on October 1, 2025",
+   "language": "English",
+   "sha256_original": "d02b0db195776e12c58b23766eecd614d5dbe2c4a92ab7d43d91b65f50508ae3",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 266526
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Saskatchewan - Ethics Committee rulings: full text (status note)",
+   "publisher": "Law Society of Saskatchewan",
+   "url": "https://1536.sydneyplus.com/final/Portal/ethics.aspx?lang=en-US",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "status note written for this library; no publisher text reproduced",
+   "status": "status-note",
+   "bytes": 802
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics Ruling Database - results list (64 records)",
+   "publisher": "Law Society of Saskatchewan Ethics Committee",
+   "url": "https://1536.sydneyplus.com/final/Portal/ethics.aspx?lang=en-US",
+   "edition": "not stated (live database; retrieved 2026-12-18)",
+   "language": "English",
+   "sha256_original": "ad5860e4448ae74b8196d176c62e274e937c141b86225f8316c45de78cbb1366",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 15655
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Saskatchewan - Client identification and verification, anti-money laundering and confidentiality materials (18 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.lawsociety.sk.ca/wp-content/uploads/LawSocietyofSaskatchewanRules.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 364311
+  }
+ ],
+ "gaps": [
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "Full text of the 64 Ethics Committee rulings (SKLSPC) listed in opinions-index.md; the database results grid exposes no per-ruling link",
+   "where": "https://1536.sydneyplus.com/final/Portal/ethics.aspx?lang=en-US"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Full text of discipline and admissions decisions not bundled because they name the lawyers concerned (kept in the private collection); 23 discipline notices/orders and 3 admissions decisions are image-only PDFs not OCRed",
+   "where": "https://www.lawsociety.sk.ca/regulation/hearings-decisions-and-rulings/discipline-decisions/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Two admissions decision PDFs returned HTTP 404 (one of them 2016 SKLSS 11); their file names contain individual names and are kept only in the private collection",
+   "where": "https://www.lawsociety.sk.ca/regulation/hearings-decisions-and-rulings/admissions-and-education-decisions/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Historical Discipline Database (1995-2007) is a search application with no static list; not retrieved",
+   "where": "https://1536.sydneyplus.com/final/Portal/HistoricalDiscipline.aspx?lang=en-US"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Conduct Review Database is a search form with no static list; not retrieved",
+   "where": "https://www.lawsociety.sk.ca/regulation/hearings-decisions-and-rulings/conduct-review-database/"
+  },
+  {
+   "category": "code",
+   "profession": "lawyers",
+   "what": "Annotated Code viewer is a script-only page with no rule text; pre-2015 Code versions and amendment PDFs (Code2005.pdf, codefeb2012summary.pdf, codech3c13apr08.pdf) not fetched; the 2015 blackline and June 2016 consolidation were collected but are superseded and not bundled",
+   "where": "https://www.lawsociety.sk.ca/regulation/act-code-and-rules/code-of-professional-conduct-and-amendments/"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "No Court of Appeal for Saskatchewan AI practice direction and no Provincial Court civil AI direction found on the index pages retrieved; ReSource Mail (member newsletter) is behind a login and was not collected",
+   "where": "https://sasklawcourts.ca/court-of-appeal/rules-practice-directives/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "No stand-alone Law Society instrument on solicitor-client privilege collected; confidentiality is covered by Code section 3.3 in code.md",
+   "where": "https://www.lawsociety.sk.ca/regulation/act-code-and-rules/code-of-professional-conduct-and-amendments/"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Law Society HTML practice-resource subpages (Fraud Alerts, Law Office Management, Practice Advisor, Internet and Technology, Forms and Guidelines, Resources From the Courts, Limited Scope Legal Services) were not fetched",
+   "where": "https://www.lawsociety.sk.ca/members/practice-resources/"
+  },
+  {
+   "category": "code",
+   "profession": "limited licensees (separate instrument)",
+   "what": "Rights and terms: Law Society terms-of-use page not fetched; reuse terms not recorded",
+   "where": "https://www.lawsociety.sk.ca/terms-of-use/"
+  }
+ ]
+}

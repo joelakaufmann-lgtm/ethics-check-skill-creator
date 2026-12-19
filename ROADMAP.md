@@ -1,12 +1,12 @@
 # Roadmap
 
-The project covers 56 U.S. jurisdictions and has [40 international research guides](example-skills/INTERNATIONAL.md) across 17 markets. The goal is a source-verified skill for each relevant professional regime.
+The project covers 56 U.S. jurisdictions and has [45 international text editions](example-skills/INTERNATIONAL.md) across 22 markets. The goal is a source-verified skill for each relevant professional regime.
 
 Everything here is open to contributors. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## 1. United States: 56 jurisdictions
 
-All 56 U.S. jurisdictions have installable skills rated Complete by category as of December 17, 2026. None is Partial. [Coverage reconciliation](wiki/reconciliation/index.md) · [Review the four additions and Maine](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reconciliation/index.md). The [coverage report](docs/jurisdictions-needed.md) and [outstanding sources](example-skills/DOWNLOADS-NEEDED.md) identify remaining work. With 40 international guides, the library has 96 jurisdiction entries.
+All 56 U.S. jurisdictions have installable skills rated Complete by category as of December 17, 2026. None is Partial. [Coverage reconciliation](wiki/reconciliation/index.md) · [Review the four additions and Maine](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reconciliation/index.md). The [coverage report](docs/jurisdictions-needed.md) and [outstanding sources](example-skills/DOWNLOADS-NEEDED.md) identify remaining work. With 45 international guides, the library has 101 jurisdiction entries.
 
 The [opinion source review](wiki/provenance/index.md) ([12 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/provenance/index.md)) brought eight more skills to Complete by category. The [advisory opinion review](wiki/advisories/index.md) ([26 downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/advisories/index.md)) added 14 entries to Complete by category. Several contain advice limited to specific public or judicial roles. The [review of 33 skills](wiki/authority/index.md) ([interactive downloads](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/authority/index.md)) added seven to Complete, including narrowly focused and historical materials. The [opinion review](wiki/reuse/index.md) covers the 38 skills that were Partial after the first review.
 
@@ -85,14 +85,19 @@ The [international workflow](references/international.md) supports three-letter 
 | Canada | Ten provinces and three territories | 13 |
 | South America | Brazil | 1 |
 
-The [December collection record](example-skills/INTERNATIONAL-COLLECTION.md) tracks the rulebooks, legislation and disciplinary decisions recovered for private review. Use its coverage table and [instrument inventory](example-skills/international-instruments.csv) to identify missing authorities and editions before a new collection run. Working copies and bulk case records stay outside Git. [Selected decisions](example-skills/INTERNATIONAL-PRINCIPLES.md) now support original practice lessons in ten guides. Consult Hong Kong material live only under the [jurisdiction notes](example-skills/ethics-check-hkg/BUILD-NOTES.md).
+The [December collection record](example-skills/INTERNATIONAL-COLLECTION.md) tracks the rulebooks, legislation and disciplinary decisions recovered for private review. Use its coverage table and [instrument inventory](example-skills/international-instruments.csv) to identify missing authorities and editions before a new collection run. Working copies and bulk case records stay outside Git. [Selected decisions](example-skills/INTERNATIONAL-PRINCIPLES.md) now support original practice lessons in ten guides. That record predates the text editions.
+
+### Delivered December 18, 2026
+
+All 45 guides are text editions. New Zealand, Ireland, India, South Korea and South Africa were added. The [coverage table](docs/international-coverage.md) shows eight categories for each guide, including rules and guidance on lawyers’ use of AI. Texts were collected by automated download and converted mechanically. No publisher permission has been obtained. [Draft permission requests](docs/permission-requests/README.md) are on file.
 
 ### Remaining work
 
+0. Work through the [hand-download list](docs/international-hand-downloads.md). The binding conduct code is still missing for several guides, including Ontario, Scottish solicitors, New Zealand and onshore United Arab Emirates. Send the permission requests. Have a lawyer in each jurisdiction check the bundled text against the official publication. OCR the scanned instruments.
 1. Use the [12 December review](example-skills/INTERNATIONAL-REVIEW.md) to select candidate provisions. Resolve remaining rights, version and transcription issues before adding text. Check each publication’s amendments and commencement separately. Access dates are distinct from verification dates.
 2. Add permitted original-language texts, provision-level checks for confidentiality, conflicts and client assets, and decision indexes. Keep the source-guide designation until coverage is verified. Prioritise England and Wales, Singapore, Hong Kong, Ontario, British Columbia, Alberta and Québec.
 3. Add local overlays where needed, including emirates, Swiss cantons, regional bars and cross-border European practice. Test local admission and choice-of-law issues with practitioners.
-4. Extend the library to New Zealand, Ireland, India, South Korea and South Africa. Continue to check the CCBE rules through each jurisdiction’s implementation.
+4. Continue to check the CCBE rules through each jurisdiction’s implementation.
 
 ## 4. Keeping it current
 

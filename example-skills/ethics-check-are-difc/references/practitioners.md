@@ -1,6 +1,6 @@
 # Dubai International Financial Centre (United Arab Emirates) · DIFC Courts legal practitioners
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Check enabling legislation, Rules of the DIFC Courts, practice directions and [practitioner registration requirements](https://www.difccourts.ae/services/registration-services/registration-of-practitioners-part-ii). Distinguish registration of law firms from the rights of individuals conducting advocacy.
 

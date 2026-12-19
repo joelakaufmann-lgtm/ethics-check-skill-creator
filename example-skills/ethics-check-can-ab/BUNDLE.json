@@ -1,0 +1,156 @@
+{
+ "profile": "can-ab",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Legal Profession Act (RSA 2000, c L-8); Rules of the Law Society of Alberta; Rules Amendment History; Policy Statement: Implementation of Amendments; Law Society adjudication, complaints and competencies pages",
+   "publisher": "Alberta King’s Printer; Law Society of Alberta",
+   "url": "https://kings-printer.alberta.ca/documents/Acts/L08.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/04144612/Rules.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/04144815/Rules_Amendment_History.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/29213235/Policy-Statement-Implementation-of-Amendments-June-2016-APPROVED.pdf; https://www.lawsociety.ab.ca/regulation/adjudication/; https://www.lawsociety.ab.ca/regulation/adjudication/tribunal-office/; https://www.lawsociety.ab.ca/regulation/adjudication/complaint-dismissal-appeals/; https://www.lawsociety.ab.ca/regulation/adjudication/book-of-authorities/; https://www.lawsociety.ab.ca/lawyers-and-students/competencies-for-entry-to-legal-practice/; https://www.lawsociety.ab.ca/public/complaints/",
+   "edition": "Act current as of September 1, 2026; Rules 2026_V6, November 27, 2026",
+   "language": "en",
+   "sha256_original": "9edd6a47cc9e78baca90cc8cc89c34d31656a030747edd07db8c17d0cddc2136; 9fd6e1d69515b3fe885db3e76f4bb6396978d7c643d74b838e19424867fad472; 098866f057f8f97d090846e5615db6433784bcef065b089f60fe673584b7b866; 07fc97acccee2ccfba928b2b73c8fe4e245e52e056bb3b9fe6aa1b2aec15aacb; c40da54d9f4fe13f7b7f4d290ddda79f6106f144eba559042e13c480afbc2106; 1edb32fa89ffda4186a0d217fd50dfcddcc34bb51d8a6a2caef62df5ec5bd902; 650a78858a8d1a067fb2bc9bf668e0a2c6a30043b180408c0dfe5251781489ad; 1e65d19e67deadb71b0661e328b8d0c3edc4b5378d26bae31b4da31f8abd959c; 043502ab3d6971ae0e9ffb61e2e3f6c9140c08947db22eee0f5c5de83eb1411e; a3b0a103c889cafb8d9ab1d9895548f519c8cde320a8567c28f8922ba861d20e",
+   "rights": "Legal Profession Act: King's Printer reproduction permission printed in the document (acknowledgement required); Law Society material: no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1206245
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Tri-Court Notice on Large Language Models (Oct. 6, 2023); Law Society of Alberta generative AI guidance pages",
+   "publisher": "Alberta courts (Court of Appeal, Court of King's Bench, Court of Justice); Law Society of Alberta",
+   "url": "https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/the-generative-ai-playbook/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/gen-ai-rules-of-engagement-for-canadian-lawyers/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/terms-and-conditions-of-gen-ai-platforms/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/why-a-generative-ai-use-policy/; https://www.albertacourts.ca/docs/default-source/qb/npp/tri-court-notice-to-profession-and-public---large-language-models.pdf?sfvrsn=713d5a82_9; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/generative-ai-and-technological-competence-quick-tips-for-alberta-lawyers/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/managing-ai-in-meetings/",
+   "edition": "various; see each section",
+   "language": "en",
+   "sha256_original": "59063727f45540360233b35ee4cd663370fd7a53693418ba161b8ed52092dee2; 63541d1bb4d60a81feb88445ac05520cc0240af56ad1fb98b36491d1bc422d4b; 8ca4b98ccd97ae0d1c550babd91f5879a58008a6bd8b2722e69fd4bfd7cb502d; bd3b733d6e8a50b1590512527b72213dbcdd726b25317f0027b6daa41564504a; 4ac99bca43cb940826720a33579cad5cca83bb48d5ec5ed9af951b65e8c4479f; 05c9db1d98f90274ab34a6c5a306924a30047ae1164237b8f764ed327b14b2dd; 69a9fe47b68957817db127adc1c51038b003b252507f2ae0118d7da2287a7b3d",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 85610
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Law Society of Alberta Trust Safety pages, forms, guides and protocols",
+   "publisher": "Law Society of Alberta",
+   "url": "https://www.lawsociety.ab.ca/lawyers-and-students/trust-accounting-and-safety/; https://www.lawsociety.ab.ca/lawyers-and-students/trust-accounting-and-safety/approval-for-firms-and-lawyers/; https://www.lawsociety.ab.ca/lawyers-and-students/trust-accounting-and-safety/annual-reporting/; https://documents.lawsociety.ab.ca/wp-content/uploads/2022/11/03091015/ResponsibleLawyer_Final.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2021/12/21220814/TS-Rules-Modernization-Cross-Reference-Tables.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2021/04/28150743/ULaw-Accounting-Upload-User-Guide.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2021/01/07160937/Trust-Safety_PwC-Connect_User-Guide.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2020/09/18152708/Trust-Safety-Accounting-User-Guide-Acumin.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2020/07/30160539/Ghostpractice-User-Guide.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2020/07/02202639/Soluno-User-Guide.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2018/11/Using-PCLaw-Nov-2018.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2018/01/Self-Report-User-Guide.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2018/01/Self-Report-FAQs.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/11/Self-Report-Guideline.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/07/04185946/Form_5-TS_Start_Up_Report.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/07/04155726/Form_5-TS_Application_Designate_RL_or_Operate_TA.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/07/04155428/Form_5-TS_Application_Exemption.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/07/04154506/EsiLaw-360-User-Guide2017.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/07/04154418/EsiLaw-User-Guide2017.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/03/10154347/trust-safety-applications-protocol-june-11-2016-2.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/Form_5-TS_Law_Firm_Self_Report_Checklist_Jan2018.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/Form_5-TS_Alternate_Arrangement_Jul2017.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/CosmoLex-and-SFTP-Software-User-Guide-March-18.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/Application-of-Rule-119.8_Responsible-Lawyer-Acting-on-behalf-of-another-Responsible-Lawyer.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/26224330/Clio-and-SFTP-Software-User-Guide.pdf",
+   "edition": "various; see each section",
+   "language": "en",
+   "sha256_original": "dfcae646f382dcca3c95e5ef4b7975f8eecf251b88927397e6937cb03a201436; 7274e349994f39259a016ba56d1d5eec959ab2137d86aaa77216bacf25f4f2cb; 141de6698099ffdfce2730d46bcae3fa5055916436ea17f1a619fc17ac2ad7c8; e6708d127cb5f4255ab117cce406c35b642981496887be323f4ce80d49edeaea; 992c253b4899a713037928f6bbdea23009c05b4d5ea64b95cd9bb94218ed9333; fdf8ec5f3ff32180dd89ecece9f435f0c9519145a55e5e4e58c8d26294616f02; a7f0ab624d76d9101696a6d3d6a47771b0002f3d8afdc8c2a7ec98a721effa6e; 58ac7b8c9ad57ff582400be4e63b41b93efae21e8bbb98f57898f4889ecaaf24; 5f0127734829f337db65329cef30ad3a2efdf69e48c5ae8ba3825edc2388cf19; 77f0ad398c7096bb5981fae3ecf53c8e82efe2457ae06eebd167c13f940b9855; d44eea688353dfe81d6d967db0e08d439e8ede5e6454a5e112910fbf7737c7c1; 06bd11c7a986e648fb8205864912b9af4bcdb828d15049a98299e609c3db9942; bf1a29f6d53bb0fb4e0217bfe022186109a574ef24c9f1dd457c60c1304b2b05; 5b1a2f464475807d7e43262936763f4b4acec3c362f59a92e7db6eeadfa35413; 871426d3942de54ecc760c60fb7fb35a9256043aa25354571ebb781d065c6b27; 83d9c742778639d039a5c16251ef338dd9ddbaa50a7be117bc9fbca913844713; 5057c886ae8cd8ae426c92bbba9d4b711f04f4641be59626376b09d278c17442; b9810682c928e8029e5b86859e5e0dffc17b70577c4837c2b8ca0c4e099d78dd; bfc58942f1ab63f2aa40a059e7a9b711ad946da0ffd64748d47ecb71ddd12214; cee0b0db5055e0532ddb203be7c07f600921f86bee575d1e1d0216cd1c66b4f7; 23b5676fa6ba7645c4f10df37a9c9dfce7a53edd058840f6cc6cdf7d12918f23; 4437a43e61c7a692aa8999929c3a3c8f1b79f875d79448592bc6762173bfd62f; 3a9456bea647b2fb78500267571a5ccb39b6a6af46f9420f57a264a1fd018673; bf6e9865895f1b4968bc710e674ba18bedf19331834a6ab61e60e734386d06a7; 167ed00e9c4081db1b525e7837ad3651da6771aa8a08b63cc8b347c1e4e0020f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 253153
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Law Society of Alberta Code of Conduct; Code of Conduct Amendment History",
+   "publisher": "Law Society of Alberta",
+   "url": "https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/14211909/Code.pdf; https://documents.lawsociety.ab.ca/wp-content/uploads/2017/01/14212637/Code_Amendment_History.pdf",
+   "edition": "Version #: 2026_V1; September 1, 2026",
+   "language": "en",
+   "sha256_original": "60e2a195c5704de1e3a02abe24cd406a1cfce2756e68e01f0a744baf58f2e8f6; 6c798b319f8d5bbd5ebf29685f0c063abd19ad7afacc276859658d906a3c0a85",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 366455
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Law Society of Alberta hearing and appeal reports: index of 300 reports (names omitted)",
+   "publisher": "Law Society of Alberta",
+   "url": "https://www.lawsociety.ab.ca/regulation/adjudication/decisions-outcomes/",
+   "edition": "index page as retrieved 2026-12-18",
+   "language": "en",
+   "sha256_original": "ba32dc79deb7ef27fb8e73d43efe80e112e06b38a5ab925a4a230ea18034b074",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 67101
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Law Society of Alberta Resource Centre guidance pages",
+   "publisher": "Law Society of Alberta",
+   "url": "https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/code-of-conduct-guidance/; https://www.lawsociety.ab.ca/resource-centre/new-lawyer-resources/practice-fundamentals-program/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/considerations-for-choosing-accounting-and-practice-management-software/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/retirement-guide/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/retirement-guide/making-the-decision-to-retire/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/retirement-guide/your-status-with-the-law-society/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/retirement-guide/the-process-of-winding-up/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/retirement-guide/working-through-the-tasks/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/business-continuity-and-succession-plan-guide-and-checklist/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/business-continuity-and-succession-plan-guide-and-checklist/planning-considerations/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/business-continuity-and-succession-plan-guide-and-checklist/your-plan-checklist/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/business-continuity-and-succession-plan-guide-and-checklist/office-procedure-manual/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/practice-management-consultations/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/an-ethical-trap-dealing-with-unmerited-fee-complaints/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/employee-theft-on-the-rise-are-you-at-risk/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/linkedin-maintaining-authenticity-in-your-online-profile/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/navigating-not-for-profits/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/privacy-breached-now-what/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/recording-virtual-court-proceedings/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/signing-court-orders/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/top-10-ways-to-avoid-law-society-complaints/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/the-code-of-conduct-and-your-staff/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/what-can-a-student-at-law-do/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/working-remotely-applying-the-national-mobility-rules/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/contingency-fee-issues/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/password-managers-locking-the-barndoor-with-better-passwords/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/protecting-client-confidentiality-and-data-security-while-working-remotely/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/law-firm-start-up-kit/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/top-5-ways-to-avoid-falling-into-the-mortgage-fraud-trap/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/two-email-tips-to-save-you-from-heartache/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/disbursing-the-undisbursable-what-to-do-with-unclaimed-trust-funds/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/trust-bank-reconciliations/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/prescribed-financial-records/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/top-ten-tips-financial-records-management/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/trust-misappropriation-your-ounce-of-prevention/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/trust-shortage-and-reporting/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/communicating-with-the-court/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/ethical-considerations-regarding-requests-for-wills/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/non-lawyer-representation-of-corporations-in-the-courts/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/opca-litigants-the-phenomenon-of-freemen-on-the-land/; https://www.lawsociety.ab.ca/resource-centre/key-resources/lawyer-client-relationships/untying-the-knot/; https://www.lawsociety.ab.ca/resource-centre/key-resources/well-being/mental-health-in-the-legal-profession-your-obligations-how-to-help/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/2022-trust-safety-rule-changes/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/conflicts-essentials/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/giving-independent-legal-advice/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/legal-research-guidance-for-inactive-lawyers/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/employment-standards-obligations-for-articling-students/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/guidance-for-video-conference-witnessing-and-commissioning-of-documents-submitted-to-land-titles-for-registration/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/remote-legal-services-faq/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/disaster-planning-and-recovery/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/requesting-consent-for-cloud-usage-and-email-communication-in-your-retainer-agreement/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/civility-best-practices/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/applying-protocol/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/conveyancing-protocol/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/conveyancing-protocol-faqs/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/putting-a-plan-in-place-for-border-crossings/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/professionalism-in-the-courts/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/demystifying-alia-what-to-report/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/demystifying-alia-when-to-report/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/demystifying-alia-what-happens-after-a-report-to-alia/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/civility-in-action-qa-series-part-1-the-obligation-to-be-prompt-and-punctual/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/civility-in-action-part-2-communicating-with-the-court/; https://www.lawsociety.ab.ca/resource-centre/key-resources/continuous-improvement/the-power-of-client-feedback/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/key-considerations-for-establishing-effective-file-and-practice-management-systems/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/mastering-client-files/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/resources-for-staying-current-on-substantive-law/; https://www.lawsociety.ab.ca/resource-centre/key-resources/legal-practice/guidance-for-lawyers-serving-as-notaries-public-and-commissioners-for-oaths/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/15-myths-of-small-firm-practice/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/the-basics-of-cloud-computing/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/cpd-tips-practice-management/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/law-firms-and-security-strategies/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/what-to-look-for-in-limitations-software/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/selling-your-practice-checklist/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/top-10-things-to-include-in-your-law-office-manual/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/detecting-identity-fraud/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/practice-management-101-life-cycle-of-a-file/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/staying-safe-how-to-manage-threats-and-physical-violence-risks-in-the-legal-profession/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/using-temporary-signing-authority-for-short-term-absences/; https://www.lawsociety.ab.ca/resource-centre/key-resources/practice-management/set-yourself-up-for-success-in-a-new-sole-practice/",
+   "edition": "various; see each section",
+   "language": "en",
+   "sha256_original": "fac88e61a2ac3a320632034b7f0334aafbd340c48f14032455e73e699aeeec7c; 5b1a911633e1df9259a9539d0b724b54e24ebf180fd91a5a8886b55f3ab9a5c0; c1343209dc69d19b959c70e36f58bed13f89d532d2b94b59a50383fd94b959ea; 84a3988b9866960d31bd030e16458298346abd2304f20531f917204842cd4535; 3cabf25ef8757737585edbb88ff0cf54c4c94cfb8d66ed9402c15fa010f87790; 683cecd92de9ba326dd686f49db30ccfbf080da886309b9bb4c582849441817c; 120205ef7cab19107c491317a832e55ad9e0f1ae9afa1983dffeb0d7918b64e9; 20fd79bd57868c6d9ef98a41e055e3a66af50b072d24e3fc885c0467cb91111a; 4aa8844d6be42b7c52e9af6336ec458932305d00ee5e4084ae1bb8d87d9af862; a32e1183e1881dcded767a92e0dccf1f1e2a1f371b2dfd022250bd5d7aad8326; d0ac0612b3934b1ea83b187184a4e07c6bd86608f0d9a8385c555f50f67cb94a; b5b2774ba072a5c79e6a3ba52bada431c7f51e5d55bfd228f8ff483bc3529263; ce0ca63350e94d802ba177346fd9b4ba527364291ac3ef13ea68115bfd01650a; 9c429c1bd4ae023a5e6e404b5c05642e0aeefbeadaf5d0ac7af0d9c5ca053820; 6a9ff49980e892c67544cb3e4f829c634b96ba8bd693b2129a2c4a2ce86def8d; f6a2a06d4074a79b19b4693682aba89ce8d7b3c516f03c92463a1153f6e82c75; a817da3eed44f56c8a9d29ea13d0cbfb6b378ddf6789137835a6df40051bc5ef; ac2e48a3a1a664b298e653f85752f35da1fe50a39fd3aae4228dadd3a5e943f0; 478fbff5ee32a4a70d8b61fb9278bf9cfcba68e729210593b91db7effe485af5; 18e3153a48031a9f069004c0ccee3549439133aea428bfede046138747f44a7e; 9b6726c47489d8d5c469dd720c92982056c04678a73f6c6f7c5de9559070c173; 163afc4eb89a1f34b0b09a62ac6daff2d49288ff236205386ceac0b429c8898f; df1537e60564c1ce9af8aecce8fac97cc8317e7d79c1600c82ddc43f03d36a87; c2f3a6ba3ad56033f58690a19cb6888a730fa0422900044eba8eee52d3e8ea4f; 58c307f8851e3314c64ffd968de2c25d50f0ded4bc542ce3fa8a36e3df240235; ad45fda12fc925c6b61e5dceb0bff960b236b3099cdc09dd3a8b75da6feac3de; 79f5d6cb7543645de31777be3dd3bd108bd28016467afbb9426b47c160a14e51; 68e11708732dc2bab01b39d86ff407bf8730f344d191cc4995316a68877f7b8f; 576a5545c84723580b58f49f775b8524b553701e1a932751513d6bfd1100062e; 24dd05b2aae5baab7c62e10076c90a5cf6d61c032c61f43ac4c1bdcc960e4e7d; 98ff8d2465f48d031e649e6dfa796982d471dcb57d602a33cadbc17bc9bbf296; 381851368736d5eb6dcb28e3fc77a067986ea9dadded2da7da1b568c9e4c35e5; a3da600bc085767512f995685b160dc75e156669a3849bd98dd1a0ffee5db142; 21634b1f7833930a4cd2e755aea2f0f453e2a1037de16d824494a12309ba0090; a4be4fcca8dad316e94006a05aba085eb82a00f37411a90022d442d54c4a7dd3; 1dba45ef5cdea623b3fa54036140c10992e1eca0e0156ca514ff7f77074409f4; 8b2474daa108fd63243c033db1e193c3973a5efffb47bc64580a8f01f20843c2; 5bd11cb6f06ca47b792cf3326a33037d1c6558db3097553753681c4e5c12c2dd; aa66fb37037421758bc176b8c24ee2be0f9c22ca46119b47e141e0bbce4e147c; 84ab148142ce33bc929bb67104af1ec3b2c17631b4a6387c14ae6bc5e18734b8; 2ca8ec91431b3dc0cd64c431d886456b2aa34cd29912e21151f3553186867c2e; 700f8db317cad9248b89026650b9be899fb842f8625d90fe8bd3089cabbcdfda; 6e85ec5a9f1863abaf836f05ba20bb2dc73c536dc8b476660ef04bcd4660e4b6; 01c2d5fed2b6f351cb9f4fdebeebe1acfb3a7b3019987d86719d1f9e1afbe206; f7b9914454c1b3def0f531c517c96038dad551fe69c7b5b4efb621daf5bf2286; bd7103521a66e313e0a901200abf7a4a8a9133a7df963907c5fc21bd20152701; 869ad105dd9628e0a6159530c73089525d2403f93e94e27525cdcdd21e04d0ae; 6e3a58432bf2f8cdf79fdd50146f8ff44c10fc69a3752b117a837e2117138344; e943ec36a6790f9c87aa94438559d2f862b1894763d864bfdc7da7492ecc0838; 8c2929a55f8851e9c5d8a4f0e27aeb601866161c9040276454849fdd2193925f; e007a28dfa2687c83aea7e382c55dd9cbf4d7e8e796d632a84e8a504702c164f; 98f7cc15dbd22f285fadd61cdbba08009542c69c6ef1fc8bc17bec9e9a07ddb3; 403bc4ea53bb0933006c34efb40be521b9288b1231e49ed234ee621cb3e09274; 5f54216944ad0cd3fa2baaf7b901f9936e39b253db0c09b37f5049facbd9a42f; 3dc47cb3e68d9d02e9c3c0502ac9aab4c6987fb7d592534d0a8c765dcddf2391; 2826c74e7e17b54e5512469ae853e30a0055e80cc0276f63451dde0833e13752; 334f4df678dc7efb716005aac77a0709a9da058caa41a3e5b58fb8a324d34981; 58fed5696609bb5377fac95e402aaacce7020f7917d728d0074b74fc4fb5b468; 3237b6bdaf5b36ef1a9b1c0431b027452269a76820732b60528d9742fc3248f3; 0e4a39b1993ef89cc8b0e7b3cfaf89d21add42cabe397f8e15c847ddb01e951e; d4f14c497053e4541a9122b84963c39660cef30a3b9a5e197af68e987187dc98; bba205653734b678d3800cfa3639b11e81b3acffac49286b346a7ce3f73f636b; 3bb6c2d03346c3e0d607fbed8a4a8fd43dbe87270fb057fe096a06cca7c69125; bb53d944d75284e3c4acf37f485d97565a38a4c45a95219f04f91fba3bff3b96; 6c54fe60f21b7ea31467f1adb1e1075a7b6c064e7a37c5664aee3fb6bd73bcb2; 44243675418dae49f004519057ab452119dd210b069cf9bdd459b4ba483c73af; ad3c6aad14ff0cfb7ff091dc73de6e49e8643eb9d110b6729d634db082f4ea76; 8458a688f7500996183cef8fda55b3e021dccd8beb26420a296b6300b8fc0f2e; 21950ab9b787f2fc9277ea0c3270407d5c4793853d63d192995e9849907156bd; 4cb6918c47c7b40d0860c75ef8736327a5c200538a43d46d3461eb384ba30e2b; 8c74783cf793959d3755e6f2dae18eb38b7dd4d879f1d9959b032ef61e33cc87; e74aadcf9e12d64e030f6e511fd3d761fbe456d4bfc285911c58ecf5670823b3; f8971bc3b8f6a611b3bb25421c273b25a74311ea9ef03ae0608b8bafbd2c18a1; 30b3fbb0a0c5ea3ab77b40c2eeff771e390cf66400205439e7573169eff1efaf; 756c77ae4766339518d657abb3272eb870905fa3bb6ed082e08abb0a6dfdc95f; 741cded4682ec32345a36266207f9465c8e022d3c189563f9c3604d95d9d7373; cb7dfe9d91cc6c024217d451fe82ee636c143219a46bf77f7cc54c6eb27efdab; 174472185f665c3a1eb9f0d80648635570dae4d5f33a742d7a7a470c0e531184; 82c4849a0e5d6b192ebc88f70ab5c1a408936154f17aaeaf17551e1da101483a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 560578
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics opinions: none published as a series (status note)",
+   "publisher": "Law Society of Alberta",
+   "url": "https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 1095
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Law Society of Alberta privilege and anti-money-laundering guidance",
+   "publisher": "Law Society of Alberta",
+   "url": "https://www.lawsociety.ab.ca/resource-centre/anti-money-laundering/cash-transactions/; https://www.lawsociety.ab.ca/resource-centre/anti-money-laundering/client-identification-and-verification/; https://www.lawsociety.ab.ca/resource-centre/anti-money-laundering/; https://www.lawsociety.ab.ca/resource-centre/anti-money-laundering/anti-money-laundering-resources/; https://www.lawsociety.ab.ca/wp-content/uploads/2025/01/CIV-Flowchart.pdf; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/original-wills-privilege-and-lien-issues/; https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/solicitor-client-privilege-and-demands-for-disclosure/; https://www.lawsociety.ab.ca/resource-centre/anti-money-laundering/trust-accounting-rule-rule-119-19/",
+   "edition": "various; see each section",
+   "language": "en",
+   "sha256_original": "e377d89976cd9f54f7b43bacffd0aeea11e2474c5572b00ab6272d08bb4ceb8d; 7726f8b12ff833f573d06f4f14d2cf0d7d290c407fd2ea1ed41c1bc34835eff1; 66917a312625897e1570cd96659d826cb2eb1454a1ab491d3a4640eed5709d9a; c10972d015aea217cc05b40cbd483da4d8a875ecb19ea0dd1de2442692ae90f1; 6b88f36c9bd0b18891bb6370af61b15058a1bf3972dbd8c9055fcdd324f1d9bd; aac15c2354f6d12190b466556d50045211b1dbd072b1c8026b3e5b6508a1d6f7; 07863af2b9a1157cb357fe398859ef0233a718ae5e830a13bfa70fd964e1f68e; 72cfac713af161ac3cde27ce14a171917d2f41f66615cfa95b94a967e62f8516",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 76610
+  }
+ ],
+ "gaps": [
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No formal ethics-opinion series located; Law Society guidance pages used instead (guidance.md)",
+   "where": "https://www.lawsociety.ab.ca/resource-centre/key-resources/professional-conduct/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Full texts of Law Society of Alberta hearing reports name the lawyers concerned and are kept in the private collection only; 359 older linked reports and 13 rows without a document were not downloaded",
+   "where": "https://www.lawsociety.ab.ca/regulation/adjudication/decisions-outcomes/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Old Queen's Printer address for the Legal Profession Act returned only a landing page; the Act was obtained instead from the King's Printer PDF (bundled). Regulations under the Act were not collected",
+   "where": "http://www.qp.alberta.ca/1266.cfm?page=l08.cfm&leg_type=Acts&isbncln=9780779737604"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "Federal anti-money-laundering legislation and Supreme Court of Canada privilege case law not collected; only Law Society guidance and the Rules are bundled",
+   "where": "https://www.lawsociety.ab.ca/resource-centre/anti-money-laundering/anti-money-laundering-resources/"
+  },
+  {
+   "category": "client-money",
+   "profession": "lawyers",
+   "what": "TS_Accountants_Report-.pdf and the Trust Safety sub-pages (additional reporting, applications and forms, compliance audits, account closure, trust and general account operation) were not downloaded; three software-vendor documents were excluded",
+   "where": "https://www.lawsociety.ab.ca/lawyers-and-students/trust-accounting-and-safety/"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "Court of King's Bench NPP archive page and documents linked inside the Law Society AI pages were not fetched",
+   "where": "https://www.albertacourts.ca/kb/resources/notices-to-the-profession-public"
+  }
+ ]
+}

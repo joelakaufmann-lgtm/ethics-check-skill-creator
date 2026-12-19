@@ -70,7 +70,7 @@ Changes to published notes, grouped by UTC date. The dates describe edits to the
 - [Scotland (United Kingdom)](jurisdictions/gbr-sct.md) — Distinguish solicitor advocates from Faculty members and classify the complaint.
 - [Guam](jurisdictions/gu.md) — Check the 2011 CLE order against its scan and later amendments.
 - [Hawaiʻi](jurisdictions/hi.md) — Check competing Board dates, opinion status and the missing accounting rules.
-- [Hong Kong (SAR of China)](jurisdictions/hkg.md) — Consult solicitor and barrister sources live and retain only permitted research notes.
+- [Hong Kong (SAR of China)](jurisdictions/hkg.md) — Separate solicitor and barrister sources. Bundled texts have no publisher permission.
 - [Iowa](jurisdictions/ia.md) — Compare a 1925 county attorney conflict advisory with current client duties.
 - [Idaho](jurisdictions/id.md) — Check opinion scans against page images, particularly the missing page in Opinion 81.
 - [Illinois](jurisdictions/il.md) — Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.

@@ -1,6 +1,6 @@
 # Netherlands · Nederlandse advocaten
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Obtain the current Advocatenwet from [the legislation database](https://wetten.overheid.nl/) and locate the applicable [Verordening op de advocatuur](https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/verordening-op-de-advocatuur) and implementing [Regeling](https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/regeling-op-de-advocatuur) via the Nederlandse orde van advocaten. Check the version and publication history. Search geheimhouding and derdengelden, including any stichting derdengelden.
 

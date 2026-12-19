@@ -1,0 +1,314 @@
+{
+ "profile": "lux",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "luxembourg; diekirch",
+   "title": "Loi du 10 août 1991 sur la profession d'avocat (consolidated 01/02/2024) and Barreau de Luxembourg admission / discipline pages",
+   "publisher": "Ordre des avocats du Barreau de Luxembourg (barreau.lu); Service central de législation / Legilux (Journal officiel du Grand-Duché de Luxembourg)",
+   "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1991/08/10/n3/consolide/20240201/fr/pdf/eli-etat-leg-loi-1991-08-10-n3-consolide-20240201-fr-pdf.pdf; https://www.barreau.lu/le-metier-davocat/devenir-avocat/stage-judiciaire/; https://www.barreau.lu/le-metier-davocat/devenir-avocat/profession-reglementee/; https://www.barreau.lu/le-metier-davocat/devenir-avocat/presentation/; https://www.barreau.lu/juridictions-disciplinaires/le-conseil-disciplinaire-et-administratif/; https://www.barreau.lu/juridictions-disciplinaires/le-conseil-disciplinaire-et-administratif-dappel/; https://www.barreau.lu/wp-content/uploads/2022/09/20130109_RIO_Competences-communicatives.pdf",
+   "edition": "see per-section source paragraphs",
+   "language": "French",
+   "sha256_original": "1acf4b27cd1080727183978d0a217dca86db130d2ac8aedb5f6266646e749650; 78374bbcec4f3e31c5a190ca44ffc404777eddbdefa5be33022f334036b8182b; 1c585ca5e83b481a3151ccbb403eb2118b1da5b5806bed755ca8e4a97d94bc93; 69871639017164af65963ee887bc0f1117c970f6f4f50bfc21b5060e0f797e68; a10d9ef7dcc684a96e69745967edea56a24df5e679b6f38e91a94a56b2ab541e; eb51d987ff821babbe0d82dc78b6399f7e8b58c74b5b37637dd570119de53af6; 233085c3f1146ef3cb4b53c73548873ed52f1e57019c42d49eee51fa1a77fe78",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 168142
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "luxembourg; diekirch",
+   "title": "CCBE guides on generative AI (EN, FR) and technical guide on AI tools (EN) - non-binding",
+   "publisher": "Council of Bars and Law Societies of Europe (CCBE)",
+   "url": "https://www.ccbe.eu/wp-content/uploads/2026/09/EN_ITL_20251002_CCBE-guide-on-the-use-of-the-use-of-generative-AI-for-lawyers.pdf; https://www.ccbe.eu/wp-content/uploads/2026/09/FR_ITL_20251002_CCBE-guide-on-the-use-of-the-use-of-generative-AI-for-lawyers.pdf; https://www.ccbe.eu/fileadmin/speciality_distribution/public/documents/IT_LAW/ITL_Guides_recommendations/EN_ITL_20260327_CCBE-technical-guide-on-the-use-of-AI-tools-and-models-by-lawyers.pdf",
+   "edition": "2 October 2025; 2 octobre 2025; 27 March 2026",
+   "language": "English, French (CCBE version)",
+   "sha256_original": "52d2ea773d35ae137b88d7f61eb30555bdf44f0852fae36e891405b3708e9242; 83d8080a201f908d86656a44c6a182f0cfe335458e6cf9afb9e314a0b219feb5; d973c5956a804c3f44e0a88751236e0c987ea8e96db2626ea7b62f791d652fb1",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 225981
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "luxembourg; diekirch",
+   "title": "Index of disciplinary decisions (CO, CDA, CDAA) published on barreau.lu",
+   "publisher": "Ordre des avocats du Barreau de Luxembourg (barreau.lu)",
+   "url": "https://www.barreau.lu/juridictions-disciplinaires/decisions-disciplinaires/",
+   "edition": "index as retrieved 2026-12-18",
+   "language": "French",
+   "sha256_original": "per row (123 originals)",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 52797
+  },
+  {
+   "file": "references/diekirch-client-money.md",
+   "category": "client-money",
+   "profession": "diekirch",
+   "title": "Barreau de Diekirch client money - status note",
+   "publisher": "Ordre des avocats du Barreau de Diekirch (avocats-diekirch.lu)",
+   "url": "https://avocats-diekirch.lu/",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "not applicable (status note written by the builder)",
+   "status": "status-note",
+   "bytes": 580
+  },
+  {
+   "file": "references/diekirch-code.md",
+   "category": "code",
+   "profession": "diekirch",
+   "title": "Barreau de Diekirch conduct code - status note",
+   "publisher": "Ordre des avocats du Barreau de Diekirch (avocats-diekirch.lu)",
+   "url": "https://avocats-diekirch.lu/",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "not applicable (status note written by the builder)",
+   "status": "status-note",
+   "bytes": 1165
+  },
+  {
+   "file": "references/diekirch-guidance.md",
+   "category": "guidance",
+   "profession": "diekirch",
+   "title": "Barreau de Diekirch FAQ and whistleblowing pages",
+   "publisher": "Ordre des avocats du Barreau de Diekirch (avocats-diekirch.lu)",
+   "url": "https://avocats-diekirch.lu/fr/faq; https://avocats-diekirch.lu/fr/lanceur-dalertes-/-whistleblowing",
+   "edition": "web page; no date stated; web page; no date stated",
+   "language": "French",
+   "sha256_original": "b3a25b49453c0daa1de3755b0f403bd2e78c16c5fa2b003ef26dd88e5615b731; c210dcf77482426bcfbcc8ba2d90fa838ce0f532a43ad6bb8866d462602718eb",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 13854
+  },
+  {
+   "file": "references/luxembourg-client-money.md",
+   "category": "client-money",
+   "profession": "luxembourg",
+   "title": "RIO Titre 12 (règlements pécuniaires), Règlement du 14 septembre 2016 (comptes de tiers, OCR), séquestre page",
+   "publisher": "Ordre des avocats du Barreau de Luxembourg (barreau.lu)",
+   "url": "https://www.barreau.lu/wp-content/uploads/2023/04/RIO_Version-consolidee-au-23.08.2022-002.pdf; https://www.barreau.lu/wp-content/uploads/2022/09/20160914_RIO_Reglement-du-14-septembre-2016-sur-les-comptes-de-tiers.pdf; https://www.barreau.lu/consulter-un-avocat/un-metier-a-plusieurs-facettes/lavocat-depositaire-ou-sequestre-conventionnel/",
+   "edition": "as for the consolidated RIO (last amendment listed: règlement du 20 juillet 2022); 14 septembre 2016; web page; no date stated",
+   "language": "French",
+   "sha256_original": "a5403625fd5686d16098e63af92b6ff72ea352bcad1ec298318a0cd8bdbd5507; 0ffd1b7ad23091c54921a573bae5938096fe551ac686e29836eb2468957453ac; 097d45f8698a13a14ec4c0fc29594080c3855161bfb5e4907bd24ecbd62c930f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 20374
+  },
+  {
+   "file": "references/luxembourg-code.md",
+   "category": "code",
+   "profession": "luxembourg",
+   "title": "RIO (consolidated), Règlement maîtrise des langues, Règlement formation permanente, CCBE Code (FR)",
+   "publisher": "Council of Bars and Law Societies of Europe (CCBE), copy republished on barreau.lu; Ordre des avocats du Barreau de Luxembourg (barreau.lu)",
+   "url": "https://www.barreau.lu/wp-content/uploads/2023/04/RIO_Version-consolidee-au-23.08.2022-002.pdf; https://www.barreau.lu/wp-content/uploads/2022/09/20160608_RIO_Reglement-portant-sur-la-maitrise-des-langues.pdf; https://www.barreau.lu/wp-content/uploads/2022/09/20130116_RIO_Reglement_en_matiere_de_formation_permanente.pdf; https://www.barreau.lu/wp-content/uploads/2022/12/20070914_RIO_2006_code-de-deontologie_fr.pdf",
+   "edition": "Règlement adopté par le Conseil de l'Ordre le 9 janvier 2013 (Mém. A 2013. n°39), tel que modifié; last amendment listed in the document: règlement du 20 juillet 2022 (Mém A 2022 n°476). The date 23.08.2022 appears only in the file name; Règlement adopté par le Conseil de l'Ordre lors de sa réunion du 11 mai 2016 tel que modifié lors de sa réunion du 8 juin 2016 (as printed at the end of the document; file name date 2016-06-08); Règlement adopté par le Conseil de l'Ordre lors de sa séance du 16 janvier 2013; adopted at the CCBE plenary session of 28 October 1988, as amended (see the document's own amendment note; file name date 2007-09-14)",
+   "language": "French",
+   "sha256_original": "a5403625fd5686d16098e63af92b6ff72ea352bcad1ec298318a0cd8bdbd5507; ba8b592aca45a7e06502951f76e9a7e2ed1307cdd99b624f2c2a2b8063d9158e; 96a13cb79e7f1b350f05ae309202048cd5f27f85a6ca43a8996bb279d4c77662; 664cf265d7cec9c3a3890f372ca06ccf8a0d5223a0cc2c7e2df63f80e0a33fea",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 165163
+  },
+  {
+   "file": "references/luxembourg-guidance.md",
+   "category": "guidance",
+   "profession": "luxembourg",
+   "title": "Barreau de Luxembourg public guidance pages (fees, disputes, mediation, liability, domiciliation, sanctions, CPD) and communiqués",
+   "publisher": "Ordre des avocats du Barreau de Luxembourg (barreau.lu)",
+   "url": "https://www.barreau.lu/consulter-un-avocat/differend-avec-un-avocat/; https://www.barreau.lu/consulter-un-avocat/differend-avec-un-avocat/taxation-des-honoraires/; https://www.barreau.lu/consulter-un-avocat/differend-avec-un-avocat/mediation/; https://www.barreau.lu/le-metier-davocat/responsabilite-professionnelle/; https://www.barreau.lu/consulter-un-avocat/un-metier-a-plusieurs-facettes/lavocat-domiciliataire-de-societes/; https://www.barreau.lu/le-barreau/sanctions-financieres-internationales-mesures-restrictives-international/; https://www.barreau.lu/le-metier-davocat/devenir-avocat/obliger-de-se-former-continuellement/; https://www.barreau.lu/wp-content/uploads/2024/10/Arret-de-la-Cour-de-Justice-de-lUnion-europeenne-dans-laffaire-prejudicielle-C-432-23-concernant-lopposabilite-du-secret-professionnel-de-lavocat-en-matiere-fiscale.pdf; https://www.barreau.lu/wp-content/uploads/2025/05/Communique-Communication-conjointe-des-batonniers-de-Luxembourg-Paris-et-Bruxelles.pdf; https://www.barreau.lu/wp-content/uploads/2026/07/COMMUNIQUE-DE-PRESSE-DU-22072026.pdf",
+   "edition": "see per-section source paragraphs",
+   "language": "French",
+   "sha256_original": "ae3c7176eb62b82331c321f45124bb807d61c7f346691086f7f2ce109752f6cc; 94b1f9041857eaa81a050f4b90fdd667a7a56b6450e60ea240d584ed597eeb42; 63808f64927272e31d211c34294a7ae44f96037b420c62d8f1a3599fc51856fc; 70e765383935d425f9e8a8352d8671902150b69310ed4fe2c1b5a52c0a177753; d1d69497577a5daba7ad1f300cf1a7df414590e5913c318ccf62fad068f74288; 4176c4172fce459c4726f78c48afc2d2f3fe49f1c913b3866b20d1636c6498b7; 28a25191d7d18eb6bd3d6a15df782d498a2b58890fadcedbddd6ac737acaf4fe; 977ec1fdd04940516a14426eff72a7d47692dd713e35e149a23c16af3ad7101c; 373bb066f84803e4d7b3010a53ea261150dd81e78e0508abede3b994c1994332; dd21dbab1be3bc57fddafbf63370d4f401002e17f3d3722e2e44461474dabd5f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 35530
+  },
+  {
+   "file": "references/luxembourg-privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "luxembourg",
+   "title": "Barreau de Luxembourg AML/CFT règlement 2018, circulars 3/5/8 (FR/EN) and 9, PSSF guidelines, LBC/FT pages, annual AML/CFT reports 2022-2025",
+   "publisher": "Ministère de la Justice, Luxembourg (mj.gouvernement.lu) - Comité de prévention du blanchiment et du financement du terrorisme; Ministère de la Justice, Luxembourg (mj.gouvernement.lu) - National Prevention Committee; Ordre des avocats du Barreau de Luxembourg (barreau.lu); Ordre des avocats du Barreau de Luxembourg (barreau.lu); published in Journal officiel, Mémorial A",
+   "url": "https://www.barreau.lu/wp-content/uploads/2022/11/20180912_AML_Reglement-du-12-septembre-2018.pdf; https://www.barreau.lu/wp-content/uploads/2022/11/20200401_AML_Circulaire-n°3-2019-2020-AML.pdf; https://www.barreau.lu/wp-content/uploads/2022/11/20200401_AML_Circulaire-n°3-2019-2020-EN.pdf; https://www.barreau.lu/wp-content/uploads/2022/11/20200515_AML_Circulaire-n°5-2019-2020.pdf; https://www.barreau.lu/wp-content/uploads/2022/11/20200515_AML_Circulaire-n°5-2019-2020-Cartographie-des-risques-relatifs-au-secteur-des-avocats-EN.pdf; https://www.barreau.lu/wp-content/uploads/2022/11/20200703_AML_Circulaire-8_Whistleblowing-1.pdf; https://www.barreau.lu/wp-content/uploads/2022/11/20200703_AML_Circulaire-n°8-2019-2020_Whistleblowing-EN.pdf; https://www.barreau.lu/wp-content/uploads/2022/11/Circulaire-n-009-2021-2022-DAC-6.pdf; https://mj.gouvernement.lu/dam-assets/dossiers/blanchiment/lignes-directrices-pssf-octobre-2021-v3.pdf; https://mj.gouvernement.lu/dam-assets/dossiers/blanchiment/non-financial-sector-tcsp-guidelines-october-2021-v2.pdf; https://www.barreau.lu/lbc-ft/sources-nationales/; https://www.barreau.lu/lbc-ft/generalites/; https://www.barreau.lu/lbc-ft/lignes-directrices-guidelines/; https://www.barreau.lu/lbc-ft/evaluations-nationale-et-verticales-des-risques/; https://www.barreau.lu/wp-content/uploads/2023/10/Rapport-AML-2022-2023.pdf; https://www.barreau.lu/wp-content/uploads/2024/10/Rapport-AML-2023-2024.pdf; https://www.barreau.lu/wp-content/uploads/2026/02/Barreau-de-Luxembourg-Rapport-AML-2024-2025.pdf",
+   "edition": "see per-section source paragraphs",
+   "language": "English, English (Barreau translation), English (Barreau version), French",
+   "sha256_original": "a7de221d2972af18509ccdd65f89c6217a7c363edffc7513d149edd8973902be; 575dc19af48a428261c20c37583cb946ebbdfb3bdcb8c084348de96288d2f3ee; 09e61437fd722556c21502db2447609e787cf4a665a42b2785547b3e4a473408; 82a45978e3b3ca7e9812544ea7fec8b651d35896a86267c9f6a54eaede50d87b; 2fc5b88b118ec7a2fb7cb351f6b773ad032fd66678350f5e75a27f5d8b20b625; 2ba796a239cfeb5dd1e0490237e6441e508bda59ed06db292305ab673c1e4ca1; 7fae119f90677cd829839471cf1a9c3ab1be4a14fc782c96a74adb75174a1177; 5cc8168e37a88cf66fe718e5d08b1e7fb8101ffc6ebfd4534ee48d26de247122; c4693db8502f2377c841b22b35ea5ed4ecb29bf51c5d9e05bcb833119d271d04; 7a3f477129d57facea4a80696590b8b5e3c5e8b60d1c8d1e7976555f9f76ecdb; 534746e566f96faa537092964f448cd3f78e70ca17d43705b3580baa759f5b90; e7c475a2f5524d92cc3c86a49e8b37c26eea41883c6bf5690a5746f32a8e2432; 5e2296c9eb929660d090f798056d3eebef5c32418283357b5427116f64d24d01; dcbb46c3fe724206b0c02dedcacaeddf01c9efd7df8fdd448f994e611493f28c; 5b777b760716209cb66e52fd20fb3dd256dab51fd1a11d82d9e029e08c284602; 1c78853708cc1c7c26dd5e1859811a6de321708400ee4c645c0db35917c3282c; 914c0ff8880d4f7fcbece87dc98eb2e48dfc4af8ab2830ca78bc866a2a729af4",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 410004
+  },
+  {
+   "file": "references/opinions-full-1.md",
+   "category": "opinions",
+   "profession": "luxembourg; diekirch",
+   "title": "Avis du Conseil de l'Ordre des avocats du Barreau de Luxembourg (legislative opinions), plus Barreau de Diekirch and Conférence du Jeune Barreau avis",
+   "publisher": "Chambre des Députés du Grand-Duché de Luxembourg (wdocs-pub.chd.lu) - avis of the Ordre des avocats du Barreau de Luxembourg; Ordre des avocats du Barreau de Luxembourg (barreau.lu)",
+   "url": "see per-section source paragraphs",
+   "edition": "see per-section source paragraphs",
+   "language": "French",
+   "sha256_original": "see per-section source paragraphs (46 documents)",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1322900
+  },
+  {
+   "file": "references/opinions-full-2.md",
+   "category": "opinions",
+   "profession": "luxembourg; diekirch",
+   "title": "Avis du Conseil de l'Ordre des avocats du Barreau de Luxembourg (legislative opinions), plus Barreau de Diekirch and Conférence du Jeune Barreau avis",
+   "publisher": "Chambre des Députés du Grand-Duché de Luxembourg (wdocs-pub.chd.lu) - avis of the Barreau de Diekirch; Chambre des Députés du Grand-Duché de Luxembourg (wdocs-pub.chd.lu) - avis of the Conférence du Jeune Barreau de Luxembourg; Chambre des Députés du Grand-Duché de Luxembourg (wdocs-pub.chd.lu) - avis of the Ordre des avocats du Barreau de Luxembourg",
+   "url": "see per-section source paragraphs",
+   "edition": "see per-section source paragraphs",
+   "language": "French",
+   "sha256_original": "see per-section source paragraphs (10 documents)",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 357285
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "luxembourg; diekirch",
+   "title": "Index of avis of the Conseil de l'Ordre (Barreau de Luxembourg), Barreau de Diekirch and Conférence du Jeune Barreau",
+   "publisher": "Ordre des avocats du Barreau de Luxembourg (barreau.lu); Chambre des Députés du Grand-Duché de Luxembourg (wdocs-pub.chd.lu)",
+   "url": "https://www.barreau.lu/le-barreau/organisation/le-conseil-de-lordre/avis-du-conseil-de-lordre/",
+   "edition": "index as retrieved 2026-12-18",
+   "language": "French",
+   "sha256_original": "a72044f4593fbae809509449dfc1b0c6ec469f06889a927602e178080c9e72be",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 41953
+  },
+  {
+   "file": "references/privilege-aml-1.md",
+   "category": "privilege-aml",
+   "profession": "luxembourg; diekirch",
+   "title": "Secret professionnel (LPA art. 35, Code pénal art. 458) and AML/CFT statutes (FR)",
+   "publisher": "Commission de Surveillance du Secteur Financier (CSSF), consolidated text; Service central de législation / Legilux (Journal officiel du Grand-Duché de Luxembourg)",
+   "url": "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/1991/08/10/n3/consolide/20240201/fr/pdf/eli-etat-leg-loi-1991-08-10-n3-consolide-20240201-fr-pdf.pdf; https://data.legilux.public.lu/filestore/eli/etat/leg/code/penal/20220812/fr/pdf/eli-etat-leg-code-penal-20220812-fr-pdf.pdf; https://www.cssf.lu/wp-content/uploads/L_121104_blanchiment.pdf; https://www.cssf.lu/wp-content/uploads/RGD_010210_LBC_FT.pdf; https://www.cssf.lu/wp-content/uploads/L_130119_Registre_ben_effect.pdf; https://www.cssf.lu/wp-content/uploads/L_100720_registre_fiducies_trusts.pdf",
+   "edition": "Version consolidée applicable au 01/02/2024; Version consolidée au 12 août 2022; CSSF consolidated text; the document states it was drawn up for information and that only texts published in the Journal officiel are authoritative; consolidation date not stated on the first page; (Mém. A 2010, n° 15), tel que modifié (CSSF coordinated text; for information only per the document); CSSF consolidated text, for information only per the document; CSSF coordinated text, for information only per the document",
+   "language": "French",
+   "sha256_original": "1acf4b27cd1080727183978d0a217dca86db130d2ac8aedb5f6266646e749650; a7317908f06a93ca2cbf7086015bf236a51bd357dafbd02b58b5e4422128e11c; 744fedcf5674df5559f9799790c76394a680534f2654ca9ae24d91fd73a4ec58; 6a4d486de01d2624311e366a0d6b7c0f65aa2c724d6479054fa06c5e40083df6; 58c316d6d9f06c149b154251136743baf02b3b53bd7ff1a4a68c6c95cbe2f162; 506065bc57441db2b1c4eaff6eaba6f03155ba9b8cb4514eaa079d5c22d33ccf",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 400008
+  },
+  {
+   "file": "references/privilege-aml-2.md",
+   "category": "privilege-aml",
+   "profession": "luxembourg; diekirch",
+   "title": "AML/CFT statutes, English translations (CSSF)",
+   "publisher": "Commission de Surveillance du Secteur Financier (CSSF), consolidated text",
+   "url": "https://www.cssf.lu/wp-content/uploads/L_121104_AML.pdf; https://www.cssf.lu/wp-content/uploads/GDR_010210_AML_CFT.pdf; https://www.cssf.lu/wp-content/uploads/L_100720_fiducies_trusts_eng.pdf",
+   "edition": "CSSF consolidated text drawn up for information purposes only; the document states the Journal officiel texts are the sole authoritative versions; (Mém. A 2010, No 15), as amended; for information purposes only per the document; for information purposes only per the document",
+   "language": "English (CSSF translation)",
+   "sha256_original": "d325a5808794c51400ba2468b79fece6c0aec55d13fc176f3df8fcc97ce2a7f4; 9764327a9ab0b7624ed50f06f04223297692185b52e81715de1e944aac052d46; 978c231f3ef28bab4e34ca8ac55e41afe3cf7fe8d4ba0500e80917f686a76957",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 308674
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "diekirch",
+   "what": "Règlement intérieur / conduct rules of the Ordre des avocats du Barreau de Diekirch: not found publicly",
+   "where": "https://avocats-diekirch.lu/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "luxembourg; diekirch",
+   "what": "Règlement grand-ducal du 10 juin 2009 portant organisation du stage judiciaire (and amendments): not retrieved; Legilux pages are script-only",
+   "where": "https://legilux.public.lu/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "luxembourg; diekirch",
+   "what": "Consolidation of the Law of 10 August 1991 later than 01/02/2024, if any, and the Mémorial A 1991 n°58 original: not retrieved (Legilux script-only, data.legilux 404)",
+   "where": "https://legilux.public.lu/eli/etat/leg/loi/1991/08/10/n3/jo"
+  },
+  {
+   "category": "client-money",
+   "profession": "diekirch",
+   "what": "Diekirch rules on client money / comptes de tiers: not found publicly",
+   "where": "https://avocats-diekirch.lu/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "luxembourg; diekirch",
+   "what": "English CSSF translation of the Law of 13 January 2019 (RBE): HTTP 404",
+   "where": "https://www.cssf.lu/en/Document/law-of-13-january-2019/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "luxembourg",
+   "what": "Circulaire n°2 2022-2023 (accès RBE): barreau.lu returned an error page; LBR RBE circulars: lbr.lu online-service gateway (not passed)",
+   "where": "https://www.barreau.lu/lbc-ft/sources-nationales/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "luxembourg",
+   "what": "Circulaire n°5 2022-2023 (Convention de 1997 sur la lutte contre la corruption): HTTP 200 recorded but no text file saved",
+   "where": "https://www.barreau.lu/lbc-ft/sources-nationales/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "luxembourg; diekirch",
+   "what": "CRF (Cellule de renseignement financier) guidance and suspicious-transaction declaration circulars: justice.public.lu returned 404",
+   "where": "https://justice.public.lu/fr/publications.html"
+  },
+  {
+   "category": "ai",
+   "profession": "luxembourg",
+   "what": "Barreau de Luxembourg circulaire 002/2025-2026 (12 November 2025) and annexed practical guide on the use of AI: members-only, not public",
+   "where": "https://www.barreau.lu/le-barreau/communications-de-lordre/"
+  },
+  {
+   "category": "ai",
+   "profession": "diekirch",
+   "what": "Any Barreau de Diekirch AI guidance: none found",
+   "where": "https://avocats-diekirch.lu/"
+  },
+  {
+   "category": "ai",
+   "profession": "luxembourg; diekirch",
+   "what": "Court practice directions or notices on AI: justice.public.lu news and notices pages are script-only",
+   "where": "https://justice.public.lu/fr/actualites.html"
+  },
+  {
+   "category": "opinions",
+   "profession": "luxembourg",
+   "what": "73 avis linked from the barreau.lu avis page not retrieved (security block page or no text) and with no Chambre des Députés copy collected; listed in opinions-index.md",
+   "where": "https://www.barreau.lu/le-barreau/organisation/le-conseil-de-lordre/avis-du-conseil-de-lordre/"
+  },
+  {
+   "category": "opinions",
+   "profession": "luxembourg; diekirch",
+   "what": "No ethics-opinion series on individual conduct questions found for either Ordre",
+   "where": "https://www.barreau.lu/ ; https://avocats-diekirch.lu/"
+  },
+  {
+   "category": "decisions",
+   "profession": "luxembourg; diekirch",
+   "what": "Full texts of disciplinary decisions not bundled: all published files name individuals (kept in the private collection)",
+   "where": "https://www.barreau.lu/juridictions-disciplinaires/decisions-disciplinaires/"
+  },
+  {
+   "category": "decisions",
+   "profession": "luxembourg; diekirch",
+   "what": "Court judgments (Cour de cassation, Cour d'appel) on lawyer discipline: justice.public.lu search is script-driven; not collected",
+   "where": "https://justice.public.lu/fr/jurisprudence/juridictions-judiciaires.html"
+  },
+  {
+   "category": "decisions",
+   "profession": "luxembourg",
+   "what": "CDA AML decision D003_25-26 of 28 April 2026: listed on barreau.lu with an empty link",
+   "where": "https://www.barreau.lu/juridictions-disciplinaires/decisions-disciplinaires/"
+  }
+ ]
+}

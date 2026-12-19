@@ -10,15 +10,15 @@ sources:
     resource: ../references/international.md
     title: International build directory
     pinpoint: Select the profile
-    sha256: c2ad7e489b94c0828fd1ece1902df867ab6cb848de075d7f8e5dde0a1af1b581
-    last_checked: 2026-12-17
+    sha256: f585d87ff11289dc73ddb64fe4cee8d6788fae1ba99aee295d8a27b622482d6b
+    last_checked: 2026-12-18
   - id: example-skills-readme
     kind: authorised-local
     resource: ../example-skills/README.md
     title: Example skill directory
     pinpoint: U.S. coverage
-    sha256: 215a5b0dd34c67b5fd1a9482bbfa25511d852c24fa0e0ca830c0c52bd0754d83
-    last_checked: 2026-12-17
+    sha256: fbe2ba5857788bc70ec80eaa6ef55d040d60a963db5487bdb0d12e42ea0c282a
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Distinguish similar place names and codes when choosing a jurisdiction folder.

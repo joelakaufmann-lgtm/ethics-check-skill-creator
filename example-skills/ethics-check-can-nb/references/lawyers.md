@@ -1,6 +1,6 @@
 # New Brunswick (Canada) · New Brunswick lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Consult the [Law Society of New Brunswick Act and Rules directory](https://lawsociety-barreau.nb.ca/en/regulation/acts-and-rules) for the Law Society Act, 1996, General Rules and Code of Professional Conduct. Verify the relevant French and English publications.
 

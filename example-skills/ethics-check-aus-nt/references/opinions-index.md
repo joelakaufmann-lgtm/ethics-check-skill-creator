@@ -1,0 +1,8 @@
+# Northern Territory (Australia) - Ethics opinions: status note
+<!-- MATERIALS STATUS (2026-12-18): status note. No published ethics-opinion series was found for the Law Society Northern Territory; nothing to bundle, so there is no opinions-full.md -->
+
+**Source.** Publisher: Law Society Northern Territory. Title: Ethical and Regulatory Enquiries (web page). URL: https://lawsocietynt.asn.au/index.php/ethical-and-regulatory-enquiries/. Edition / in-force date as printed: "Last Modified: December 16, 2026". Retrieved: 2026-12-18. Method: automated download; HTML strip. SHA-256 of original: `d7a8e96e4b657d494dc9691b21715ee113f9f6e79730cb55d073c3bf1c62653c`. Rights: no permission obtained; publisher terms not reviewed for redistribution.
+
+What is missing: a published series of ethics opinions or rulings. The pages reached on 2026-12-18 (For the Profession, Publications, Legal resources, Ethical and Regulatory Enquiries, the conduct-rules page and the disciplinary register) list no such series. The Ethical and Regulatory Enquiries page describes a confidential enquiry service and says (verbatim): "The Society's Regulatory Team can provide confidential ethical and regulatory guidance to members of the legal profession." and "Guidance is non-binding and does not constitute legal advice." Answers to individual enquiries are not published.
+
+Where the Society publishes its general guidance: https://lawsocietynt.asn.au/index.php/legal-resources/ and https://lawsocietynt.asn.au/index.php/for-the-profession/. The guidance notes collected in this run are in guidance.md; the AI checklist is in ai.md.

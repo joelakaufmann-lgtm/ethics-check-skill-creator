@@ -2,7 +2,7 @@
 type: Checklist
 title: South Australia (Australia)
 description: Use the version register to avoid applying a historical Act outside its period.
-tags: [ethics, international, source-guide, aus-sa]
+tags: [ethics, international, text-edition, aus-sa]
 generated: { by: Codex, at: 2026-12-17T04:16:39Z }
 sources:
   - id: example-skills-ethics-check-aus-sa-build-notes
@@ -10,22 +10,22 @@ sources:
     resource: ../example-skills/ethics-check-aus-sa/BUILD-NOTES.md
     title: South Australia (Australia) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 38704fb69d261eec21f5bdfcbb851a07126f8e5979942bdad9b5b0341bbdfd48
-    last_checked: 2026-12-16
+    sha256: e1441ecce7d4e8f9f32f1a1bc3c4c2994977d553ab3e7ae6d28ed80de11f00d9
+    last_checked: 2026-12-18
   - id: references-international-aus-sa
     kind: authorised-local
     resource: ../references/international/aus-sa.md
     title: South Australia (Australia) profile
     pinpoint: Scope and professional references
     sha256: 52195b83069e1abe6a4831ce4626afe226b05a8ff6648f62b4f108d8bc459745
-    last_checked: 2026-12-16
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 jurisdiction: South Australia (Australia)
 document_kind: research-guide
 trigger: Use the version register to avoid applying a historical Act outside its period.
 origin: seeded
 code: aus-sa
-coverage: Source guide
+coverage: Text edition
 source_review: 2026-12-12
 roles: "2"
 lessons: "0"
@@ -35,7 +35,7 @@ lessons: "0"
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Source guide** · [ethics-check-aus-sa](../../example-skills/ethics-check-aus-sa/SKILL.md) · [Publication record](../../example-skills/ethics-check-aus-sa/BUILD-NOTES.md)
+**Text edition** · [ethics-check-aus-sa](../../example-skills/ethics-check-aus-sa/SKILL.md) · [Publication record](../../example-skills/ethics-check-aus-sa/BUILD-NOTES.md)
 
 Use the version register to avoid applying a historical Act outside its period. [Scope and exclusions](../../references/international/aus-sa.md)
 
@@ -51,7 +51,20 @@ Use the version register to avoid applying a historical Act outside its period. 
 
 **Remaining work.** Obtain the current conduct rules and later legislation. The association’s resource page was a download form. [Collection record](../../example-skills/INTERNATIONAL-COLLECTION.md)
 
-The guide includes research instructions and publication leads. It supplies no rulebook or case files.
+## Bundled texts
+
+Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+
+- [Legal Practitioners Act 1981 (SA); Legal Practitioners Regulations 2014 (SA); Rules of the Legal Practitioners Education and Admission Council 2018; SACAT Guidelines (Disciplinary Complaints; Reviews of LPCC Decisions)](../../example-skills/ethics-check-aus-sa/references/admission-discipline.md) · admission-discipline · all
+- [Guidelines concerning the use of Generative artificial intelligence in litigation in South Australian Courts; self-represented litigants information sheet; CAA, SAET and Law Society SA notices](../../example-skills/ethics-check-aus-sa/references/ai.md) · ai · all
+- [Legal Practitioners Act 1981 (SA) Schedule 2; Legal Practitioners Regulations 2014 (SA) Part 6](../../example-skills/ethics-check-aus-sa/references/client-money.md) · client-money · all
+- [South Australian Legal Practitioners Conduct Rules (amended 1 June 2026; plus superseded 1 January 2022 edition)](../../example-skills/ethics-check-aus-sa/references/code.md) · code · all
+- [Register of Disciplinary Action (Disciplinary Register) - index without practitioner names](../../example-skills/ethics-check-aus-sa/references/decisions-index.md) · decisions · all
+- [Law Society of South Australia: Ethical Guidance; SALPCR web page. South Australian Bar Association: limited liability disclosure fact sheet; Professional Standards Scheme 2022](../../example-skills/ethics-check-aus-sa/references/guidance.md) · guidance · all
+- [Ethics opinions - none retrieved](../../example-skills/ethics-check-aus-sa/references/opinions-index.md) · opinions · all · status note, no text
+- [Evidence Act 1929 (SA)](../../example-skills/ethics-check-aus-sa/references/privilege-aml.md) · privilege-aml · all
+
+**Not bundled.** 7 items are listed in the [build notes](../../example-skills/ethics-check-aus-sa/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

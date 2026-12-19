@@ -2,7 +2,7 @@
 type: Checklist
 title: France
 description: Reconcile the national decree, RIN and local barreau and CARPA sources.
-tags: [ethics, international, source-guide, fra]
+tags: [ethics, international, text-edition, fra]
 generated: { by: Codex, at: 2026-12-17T04:16:39Z }
 sources:
   - id: example-skills-ethics-check-fra-build-notes
@@ -10,22 +10,22 @@ sources:
     resource: ../example-skills/ethics-check-fra/BUILD-NOTES.md
     title: France build notes
     pinpoint: Sources, edition and coverage
-    sha256: d5a1e2d942f48696706346d7fc486cbec67e247c1b18c6085c8f259723b52314
-    last_checked: 2026-12-16
+    sha256: 733cee62d8f364690004a1b937a7ee636c955d04ecee9d7060f0f088ebd68e99
+    last_checked: 2026-12-18
   - id: references-international-fra
     kind: authorised-local
     resource: ../references/international/fra.md
     title: France profile
     pinpoint: Scope and professional references
     sha256: b394c4f551ba9d8a60c64dbd470212fb43e5bb92b09e6e4367f7a7e673e14158
-    last_checked: 2026-12-16
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 jurisdiction: France
 document_kind: research-guide
 trigger: Reconcile the national decree, RIN and local barreau and CARPA sources.
 origin: seeded
 code: fra
-coverage: Source guide
+coverage: Text edition
 source_review: 2026-12-12
 roles: "1"
 lessons: "0"
@@ -35,7 +35,7 @@ lessons: "0"
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Source guide** · [ethics-check-fra](../../example-skills/ethics-check-fra/SKILL.md) · [Publication record](../../example-skills/ethics-check-fra/BUILD-NOTES.md)
+**Text edition** · [ethics-check-fra](../../example-skills/ethics-check-fra/SKILL.md) · [Publication record](../../example-skills/ethics-check-fra/BUILD-NOTES.md)
 
 Reconcile the national decree, RIN and local barreau and CARPA sources. [Scope and exclusions](../../references/international/fra.md)
 
@@ -49,7 +49,28 @@ Reconcile the national decree, RIN and local barreau and CARPA sources. [Scope a
 
 **Remaining work.** Reconcile the original Journal officiel texts and amending instruments with current consolidations, the applicable local bar and CARPA. The 1971 law had no article text in the archive entry checked. A separate specialist code concerns avocats aux Conseils. [Collection record](../../example-skills/INTERNATIONAL-COLLECTION.md)
 
-The guide includes research instructions and publication leads. It supplies no rulebook or case files.
+## Bundled texts
+
+Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+
+- [France - artificial intelligence: rules, recommendations and guidance for avocats and avocats aux Conseils (11 documents)](../../example-skills/ethics-check-fra/references/ai.md) · ai · all
+- [France - avocats: admission and discipline (loi 71-1130, décret 91-1197, décret 2025-77 and related texts) (13 documents)](../../example-skills/ethics-check-fra/references/avocats-admission-discipline.md) · admission-discipline · avocats
+- [France - avocats: maniement des fonds (règlements pécuniaires, CARPA) (7 documents)](../../example-skills/ethics-check-fra/references/avocats-client-money.md) · client-money · avocats
+- [France - avocats: Règlement intérieur national (RIN), code de déontologie (décret 2023-552) and CNB normative texts (5 documents)](../../example-skills/ethics-check-fra/references/avocats-code-1.md) · code · avocats
+- [REGLEMENT INTERIEUR du Barreau de Paris](../../example-skills/ethics-check-fra/references/avocats-code-2.md) · code · avocats
+- [France - avocats au Conseil d'État et à la Cour de cassation: admission and discipline (11 documents)](../../example-skills/ethics-check-fra/references/avocats-conseils-admission-discipline.md) · admission-discipline · avocats-conseils
+- [France - avocats au Conseil d'État et à la Cour de cassation: code de déontologie et règlement professionnel (2 documents)](../../example-skills/ethics-check-fra/references/avocats-conseils-code.md) · code · avocats-conseils
+- [France - avocats au Conseil d'État et à la Cour de cassation: collège de déontologie and Cour nationale de discipline reports (5 documents)](../../example-skills/ethics-check-fra/references/avocats-conseils-guidance.md) · guidance · avocats-conseils
+- [France - avocats au Conseil d'État et à la Cour de cassation: recommandations du collège de déontologie (full text) (5 documents)](../../example-skills/ethics-check-fra/references/avocats-conseils-opinions-full.md) · opinions · avocats-conseils
+- [Index of recommandations du collège de déontologie](../../example-skills/ethics-check-fra/references/avocats-conseils-opinions-index.md) · opinions · avocats-conseils
+- [France - avocats: CNB practice guides and vade-mecums, Paris bar reports (part 1 of 2) (5 documents)](../../example-skills/ethics-check-fra/references/avocats-guidance-1.md) · guidance · avocats
+- [France - avocats: CNB practice guides and vade-mecums, Paris bar reports (part 2 of 2) (8 documents)](../../example-skills/ethics-check-fra/references/avocats-guidance-2.md) · guidance · avocats
+- [CNB avis déontologiques (not retrieved)](../../example-skills/ethics-check-fra/references/avocats-opinions-index.md) · opinions · avocats · status note, no text
+- [France - avocats: CNB and Paris bar guidance on professional secrecy and anti-money-laundering (7 documents)](../../example-skills/ethics-check-fra/references/avocats-privilege-aml.md) · privilege-aml · avocats
+- [Index of lawyer disciplinary and related decisions on disk](../../example-skills/ethics-check-fra/references/decisions-index.md) · decisions · all
+- [France - professional secrecy and anti-money-laundering legislation (both professions) (5 documents)](../../example-skills/ethics-check-fra/references/privilege-aml.md) · privilege-aml · all
+
+**Not bundled.** 18 items are listed in the [build notes](../../example-skills/ethics-check-fra/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

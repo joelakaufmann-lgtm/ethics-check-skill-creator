@@ -1,6 +1,6 @@
 # Australian Capital Territory (Australia) · Australian Capital Territory barristers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Use the [ACT Legislation Register, Legal Profession Act 2006 and subordinate laws](https://www.legislation.act.gov.au/a/2006-25). Select the [Legal Profession (Barristers) Rules 2026, SL2026-1](https://www.legislation.act.gov.au/DownloadFile/sl/2026-1/current/PDF/2026-1.PDF). Compare the commencement entry with any earlier or replacement instrument.
 

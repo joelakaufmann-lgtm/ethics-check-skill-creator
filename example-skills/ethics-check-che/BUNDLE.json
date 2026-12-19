@@ -1,0 +1,232 @@
+{
+ "profile": "che",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Switzerland - Admission, registration, supervision and discipline of lawyers (BGFA / LLCA and cantonal law) (46 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20250701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20250701-de-pdf-a.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de, fr, it, de/fr/it",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 897506
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Switzerland - Use of artificial intelligence by lawyers (6 documents)",
+   "publisher": "Schweizerischer Anwaltsverband (SAV) / Fédération Suisse des Avocats (FSA), Council of Bars and Law Societies of Europe (CCBE)",
+   "url": "https://digital.sav-fsa.ch/documents/1060627/0/SAV-Wegleitung_f%C3%BCr_den_Umgang_mit_k%C3%BCnstlicher_Intelligenz_16.2.25.pdf/0b498c8a-85aa-e089-32a2-18da59ee658c?t=1740988650613",
+   "edition": "stated for each document in the file",
+   "language": "de, fr, it, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 302718
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Switzerland - Client money and entrusted assets (8 documents)",
+   "publisher": "Swiss Confederation, Fedlex (Federal Chancellery), official compilation of federal law, Schweizerischer Anwaltsverband (SAV) / Fédération Suisse des Avocats (FSA), Council of Bars and Law Societies of Europe (CCBE)",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20250701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20250701-de-pdf-a.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de, fr, it, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 24182
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Switzerland - Professional conduct rules for lawyers (SSR / CSD, CCBE Code, Geneva Us & Coutumes) (8 documents)",
+   "publisher": "Schweizerischer Anwaltsverband (SAV) / Fédération Suisse des Avocats (FSA), Council of Bars and Law Societies of Europe (CCBE), Ordre des avocats de Genève (ODAGE)",
+   "url": "https://www.sav-fsa.ch/documents/672183/1748990/Schweizerische_Standesregeln_1.7.23.pdf/53bb74c0-9c9e-2ad8-d396-638aa19066c7?t=1736154087037",
+   "edition": "stated for each document in the file",
+   "language": "de, fr, it, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 408894
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Index of disciplinary and lawyer-regulation decisions (Geneva Chambre administrative 2026; SAV-republished cantonal decisions; Zurich supervisory resolutions; CJEU; SAV digests)",
+   "publisher": "Cour de justice GE (justice.ge.ch); Schweizerischer Anwaltsverband (sav-fsa.ch); Obergericht des Kantons Zürich (gerichte-zh.ch)",
+   "url": "https://justice.ge.ch/apps/decis/fr/ata/search",
+   "edition": "index built from files retrieved 2026-12-18",
+   "language": "fr/de/it/en",
+   "sha256_original": "multiple; see outputs/international-2026-12-18/che/decisions/che-decisions-sav-cantonal/downloads.jsonl",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 53213
+  },
+  {
+   "file": "references/guidance-1.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Switzerland - Regulator and bar-association guidance for lawyers (part 1 of 2) (46 documents)",
+   "publisher": "Bundesamt für Justiz (BJ), Swiss Federal Office of Justice, Obergericht des Kantons Zürich, Aufsichtskommission über die Anwältinnen und Anwälte, Schweizerischer Anwaltsverband (SAV) / Fédération Suisse des Avocats (FSA)",
+   "url": "https://www.bj.admin.ch/dam/de/sd-web/Y1P2rosjiPtI/mb-eintrag-anwaltsregister.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de, fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 684656
+  },
+  {
+   "file": "references/guidance-2.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Commentaire des dispositions du Code suisse de déontologie (CSD) en vigueur depuis le 1er juillet 2023",
+   "publisher": "Schweizerischer Anwaltsverband (SAV) / Fédération Suisse des Avocats (FSA)",
+   "url": "https://www.sav-fsa.ch/documents/672183/1748990/FR+-+FSA+Commentair+CSD+2025.pdf/1f20e505-9728-0263-a45e-edecf8d9da8e?t=1753708951010",
+   "edition": "\"en vigueur depuis le 1er juillet 2023\"; file name carries 2025",
+   "language": "fr",
+   "sha256_original": "495de9a2ef8ac38b4f90c5d0391ead8aad4b59738e0b7ddaf23373bdc0d6337f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 428901
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Switzerland - Published professional-conduct positions (full text) (2 documents)",
+   "publisher": "Schweizerischer Anwaltsverband (SAV) / Fédération Suisse des Avocats (FSA), Zürcher Anwaltsverband (ZAV)",
+   "url": "https://www.sav-fsa.ch/standesregeln-ssr",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 5313
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Index of published professional-conduct positions (SAV \"Weitere Fragen zum Berufsrecht\"; ZAV Info 2/05)",
+   "publisher": "Schweizerischer Anwaltsverband (SAV); Zürcher Anwaltsverband (ZAV)",
+   "url": "https://www.sav-fsa.ch/standesregeln-ssr",
+   "edition": "not stated",
+   "language": "de",
+   "sha256_original": "see opinions-full.md",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 2093
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Switzerland - Professional secrecy (Anwaltsgeheimnis) and anti-money-laundering rules for lawyers (19 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20250701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20250701-de-pdf-a.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de, fr, it",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 641747
+  }
+ ],
+ "gaps": [
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Canton of Jura lawyers act (RSJU 188.11): no official text obtained (TLS error on rsju.jura.ch; Memento link returned 410)",
+   "where": "https://rsju.jura.ch/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Canton of Neuchatel current consolidated LAv (RSN 165.10) and RLAv (RSN 165.101): rsn.ne.ch connection failed; only an undated 2002 LexFind copy is bundled",
+   "where": "https://rsn.ne.ch/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Canton of Vaud current LPAv (BLV 177.11) including the amendment of 17 January 2023: prestations.vd.ch not retrievable; bundled copy generated 15.10.2019",
+   "where": "https://prestations.vd.ch/pub/blv-publication/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Currency of several cantonal texts not confirmed (NW 267.1 / 267.11, SZ 280.110, ZH 215.1 print no current consolidation date)",
+   "where": "https://www.lexfind.ch/"
+  },
+  {
+   "category": "code",
+   "profession": "lawyers",
+   "what": "German version of the 2025 CCBE Code of Conduct: the German file linked by the CCBE prints the 2008 edition",
+   "where": "https://www.ccbe.eu/document/charter-of-core-principles-of-the-european-legal-profession-code-of-conduct-for-european-lawyers-2025/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Federal Supreme Court (Bundesgericht) decisions on lawyers: bger.ch returned a bot challenge; not retrieved",
+   "where": "https://www.bger.ch/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Zurich court decision search (incl. Aufsichtskommission decisions): script-only application, no results retrievable",
+   "where": "https://www.gerichte-zh.ch/entscheidsuche"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Bern Anwaltsaufsichtsbehoerde anonymised decision collection (since 2014) not retrieved",
+   "where": "https://www.sav-fsa.ch/kantone"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Geneva Chambre administrative decisions before 2026 and 30 of the 430 results for 2026 not saved; four SAV-hosted decision PDFs are scans without text (not OCRed)",
+   "where": "https://justice.ge.ch/apps/decis/fr/ata/search"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Full texts of decisions not bundled because they name individuals (parties, counsel or tribunal members); kept in the private collection",
+   "where": "https://justice.ge.ch/apps/decis/fr/ata/search"
+  },
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No numbered public ethics-opinion series exists among retrieved sources; SAV member-area material is behind a login and was not accessed",
+   "where": "https://www.sav-fsa.ch/standesregeln-ssr"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "No Swiss court practice direction or cantonal supervisory guidance on lawyers use of AI found; no French/Italian version of the SAV-Wegleitung found (FSA FR/IT guidelines bundled instead)",
+   "where": "https://digital.sav-fsa.ch/ki-guidelines"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "Federal Council message of 26 October 2011 on harmonising the scope of lawyers secrecy (BBl 2011): Fedlex page is a script-only shell",
+   "where": "https://www.fedlex.admin.ch/eli/fga/2011/1435/de"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "German and Italian versions of the SAV/FSA cloud guidelines not retrieved (French only bundled)",
+   "where": "https://digital.sav-fsa.ch/"
+  }
+ ]
+}

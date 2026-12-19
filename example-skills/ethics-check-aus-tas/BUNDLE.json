@@ -1,0 +1,194 @@
+{
+ "profile": "aus-tas",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "all",
+   "title": "Legal Profession Act 2007; Legal Profession (Board of Legal Education) Rules 2021; Supreme Court Amendment (Admission) Rules 2008; Legal Profession (Prescribed Authorities) Regulations 2018",
+   "publisher": "Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au)",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2007-024; https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2021-040; https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2008-141; https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-031",
+   "edition": "Legal Profession Act 2007: current in-force consolidation as displayed on 2026-12-18; the page lists \"Authorised Versions 2024-12-16\" (latest authorised PDF); Legal Profession (Board of Legal Education) Rules 2021: current in-force version as displayed on 2026-12-18; the page lists \"Authorised Versions 2025-05-22\"; printed \"Notified in the Gazette on 21 June 2021\"; Supreme Court Amendment (Admission) Rules 2008: made 20 November 2008 (as printed); in-force version as displayed on 2026-12-18; Legal Profession (Prescribed Authorities) Regulations 2018: in-force version as displayed on 2026-12-18; printed \"Notified in the Gazette on 27 June 2018\"",
+   "language": "en",
+   "sha256_original": "b04208a4942ed229ff062d0aba131a3d32bd7c956ebda334344ebd1cc0b3784f; c87f0a263c4c67cb5e6be15de0a8230e518769d8210d453c2c554b80416c4a5b; ffa9d3f23e972a88611779d365a9ea6d241cf0837fdb360fe751d49057402c95; 0f49b7c418e454b302582508523daddca5c0dcc9593a2e1ac67be819a2b9678d",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; site copyright notice https://www.legislation.tas.gov.au/copyrightanddisclaimer not retrieved",
+   "status": "bundled",
+   "bytes": 829688
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "all",
+   "title": "Supreme Court of Tasmania, Circular to Practitioners No. 14 of 2026: Guidelines for the Use of Generative Artificial Intelligence (As at 21 October 2026)",
+   "publisher": "Supreme Court of Tasmania",
+   "url": "https://supremecourt-tas-gov-au.assets.ionatahosting.net/uploads/2026/10/No-14-of-2026-AI-Guidelines-for-Court-Users.pdf",
+   "edition": "21 October 2026",
+   "language": "en",
+   "sha256_original": "8d4b2d5d6d616db124bbd9587ed34615cdc0147f0db31e63d709976efa19f4b7",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 15294
+  },
+  {
+   "file": "references/barristers-code.md",
+   "category": "code",
+   "profession": "barristers",
+   "title": "Legal Profession (Barristers) Rules 2026 (model rules adopted by rule 5 not included)",
+   "publisher": "Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au)",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2026-071",
+   "edition": "in-force version as displayed on 2026-12-18; printed \"These rules take effect on 14 September 2026\" and \"Notified in the Gazette on 11 September 2026\"",
+   "language": "en",
+   "sha256_original": "d910016eb9486693095eb2de07816908940bc4cf4b304deb29c9f4b32f8079ea",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; site copyright notice https://www.legislation.tas.gov.au/copyrightanddisclaimer not retrieved",
+   "status": "bundled",
+   "bytes": 16082
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "all",
+   "title": "Legal Profession Act 2007, Part 3.2 (Trust Money and Trust Accounts); Legal Profession Regulations 2018",
+   "publisher": "Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au)",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2007-024; https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2018-066",
+   "edition": "Act: current in-force consolidation as displayed on 2026-12-18; the page lists \"Authorised Versions 2024-12-16\" (latest authorised PDF); Regulations: in-force version as displayed on 2026-12-18 (no authorised-version date shown on the saved page); printed \"Notified in the Gazette on 28 November 2018\"",
+   "language": "en",
+   "sha256_original": "b04208a4942ed229ff062d0aba131a3d32bd7c956ebda334344ebd1cc0b3784f; 3bc409a8304d79d98abe540a695933ceac5458a9b2e023a2c8dceb0651630e3e",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; site copyright notice https://www.legislation.tas.gov.au/copyrightanddisclaimer not retrieved",
+   "status": "bundled",
+   "bytes": 135558
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "all",
+   "title": "Disciplinary decisions: no decision text on disk; citations listed by the LPBT",
+   "publisher": "Legal Profession Board of Tasmania",
+   "url": "https://www.lpbt.com.au/recent-disciplinary-decisions-2/; https://www.lpbt.com.au/recent-disciplinary-decision/",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "46795db97fbdd3e83738c4c1d48589e178b18e8cbb0800cfca52540f030968a8; 852f0e4c600a26762e39bb2a20a8a562d486f428c932f578abf8e6721e2427fe",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 3498
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "all",
+   "title": "Legal Profession Board of Tasmania guidance notes and fact sheets: Avoiding complaints; Practical guide for dealing with complaints; Responding to a Complaint; Investigation of Complaints; ‘Murray’s Case’ letter; Dealing with less serious complaints – s456; Board Initiated Complaints; Offences under the Legal Profession Act 2007; Guidance note – Itemised bills and beneficiaries for lawyers; Guidance note – Referral fees & claim farming; Guidance Note – Note taking (capacity); Guidance Note – Delay; Model Litigant Policy Guidelines; Sexual Harassment in the Legal Profession",
+   "publisher": "Legal Profession Board of Tasmania",
+   "url": "https://www.lpbt.com.au/wp-content/uploads/2023/11/Avoiding-complaints_v2.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Practical-guide-for-dealing-with-complaints.pdf; https://www.lpbt.com.au/wp-content/uploads/2024/08/Responding-to-a-Complaint.pdf; https://www.lpbt.com.au/wp-content/uploads/2024/08/Investigation-of-Complaints.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Murrays-Case-letter-fact-sheet-1.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Dealing-with-less-serious-complaints-s456-1.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Board-Initiated-Complaints-1.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Offences-under-the-LPA-2007.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Guidance-note-Itemised-bills-and-beneficiaries-for-lawyers.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Referral-fees-claim-farming_v2.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Note-taking-capacity-Guidance-Note-v5-1.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/FINAL-Guidance-note-for-lawyers-Delay.pdf; https://www.lpbt.com.au/wp-content/uploads/2024/08/Model-Litigant-Policy-Guidelines-final-230217.pdf; https://www.lpbt.com.au/wp-content/uploads/2023/11/Final-Fact-Sheet-Sexual-Harassment-29072020.pdf",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "09df55b77406ac7210b100a71a0cc5876e70aeebc51bebfb505c55c0c70ffbc7; 99038b626948e7adc50a23fb08271cee6156c72d0596166b158458b07cae238d; 82534e8975af9ee6fcb4d3eb36cc6bca9cf0c4a834914cf9af8bcd3943dc333f; 23f5f2421ac02e0ad5b4ade1d98315657293a966a9cb0ba8b87cf9b8be146376; 7df28e7327a89fdeacc03cd5e89d6dc462d467ae18eaba6ea478373315194bd3; 32e171b67c72bc158c6932114d6f6cd1c4ef5d8781fec49d287610f930098610; 9eb3d99b6815fe6d7dbda1af9cc676e378679577b3032e3b543e9386ecdfaeff; cdee560fc4667d2f477332f225eb52ce9a90ddbc88c0cd98c3c12078a92dbff6; a5b3c1afbb9aa40139859ef67eb3e3e5579ca2431c94170960408356a8927b09; 6090147c43d298df69a6575f2578c56f5584f0b61fb8ed17801b86f4592f68cb; 3974438649846071c88a6aa33b6f14201b2241173b835b4b41eaefef9632220b; 5705fe51410a107db75aa1beb6335059abed26b6e2dc97fc2e46e38da99aa8f6; 9ddf9ba4fd0e81a07b0e99e713e4c423e01ea30fcc3c9886d62faf513ff28ec0; 4b9c4f10465188cfe1b1425598e5a7afdac88dc844ccdaf4db1aace7a42c9b53",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 149354
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "all",
+   "title": "Ethics opinions: none retrieved (status note)",
+   "publisher": "Law Society of Tasmania",
+   "url": "https://lst.org.au/",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 930
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Evidence Act 2001 (Tas); AML/CTF Act 2006 (Cth) not retrieved",
+   "publisher": "Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au)",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2001-076",
+   "edition": "in-force version as displayed on 2026-12-18; the page lists \"Authorised Versions 2026-11-26\"; the authorised PDF retrieved in the same task is certified \"as at 20 November 2026\" (dated 26 November 2026)",
+   "language": "en",
+   "sha256_original": "1338924f3065ac615504b006b053081661aefdfceef8ca7ec8ea4c32f97747dc",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; site copyright notice https://www.legislation.tas.gov.au/copyrightanddisclaimer not retrieved",
+   "status": "bundled",
+   "bytes": 264054
+  },
+  {
+   "file": "references/solicitors-code.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Legal Profession (Solicitors' Conduct) Rules 2020",
+   "publisher": "Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au)",
+   "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2020-055",
+   "edition": "in-force version as displayed on 2026-12-18; the page lists \"Authorised Versions 2026-05-20\"; the authorised PDF is certified \"as at 20 May 2026\" and lists S.R. 2026, No. 27 (Legal Profession (Solicitors' Conduct) Amendment Rules 2026, commencing 20.5.2026)",
+   "language": "en",
+   "sha256_original": "7482fb2e25a5b974e7e515a218e6e83a5416b119b1d546261ce670c3981c0d2c",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; site copyright notice https://www.legislation.tas.gov.au/copyrightanddisclaimer not retrieved",
+   "status": "bundled",
+   "bytes": 63371
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "Australian Bar Association model rules (Legal Profession Uniform Conduct (Barristers) Rules 2015 text), adopted with modifications by rule 5 of the Legal Profession (Barristers) Rules 2026; not retrieved",
+   "where": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2026-071"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "what": "Supreme Court Rules 2000 (principal admission rules amended by S.R. 2008 No. 141) not retrieved",
+   "where": "https://www.legislation.tas.gov.au/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "what": "Legal Profession (Disciplinary Tribunal) Rules 2021 (named on the LPBT Disciplinary Tribunal page) not retrieved",
+   "where": "https://www.legislation.tas.gov.au/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth), C2026C00447: register page was a script-only shell, API HTTP 503, text page did not load",
+   "where": "https://www.legislation.gov.au/Details/C2026C00447"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "LPBT update \"Mediation and its role in the complaint process and generative AI viewed through a regulatory lens\" (Law Society of Tasmania site) refused with HTTP 403",
+   "where": "https://lst.org.au/lpbt-update-mediation-and-its-role-in-the-complaint-process-and-generative-ai-viewed-through-a-regulatory-lens/"
+  },
+  {
+   "category": "guidance",
+   "profession": "all",
+   "what": "Law Society of Tasmania guidance and ethics pages refused automated access (HTTP 403 on lst.org.au/tag/ethics/ and lst.org.au/news/)",
+   "where": "https://lst.org.au/"
+  },
+  {
+   "category": "guidance",
+   "profession": "all",
+   "what": "LPBT annual reports 2023-2024, 2024-2025, 2025-2026 retrieved but not bundled because disciplinary summaries name individual lawyers; LPBT 2022-2023 annual report page returned 404",
+   "where": "https://www.lpbt.com.au/annual-reports/"
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "what": "Law Society of Tasmania ethics guidance or opinions; site returned HTTP 403",
+   "where": "https://lst.org.au/tag/ethics/"
+  },
+  {
+   "category": "opinions",
+   "profession": "barristers",
+   "what": "Tasmanian Bar ethics rulings or guidance; no source located in this run",
+   "where": "not located in this run (no official Tasmanian Bar URL was retrieved)"
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "what": "Full text of Legal Profession Disciplinary Tribunal of Tasmania and Supreme Court of Tasmania disciplinary decisions; LPBT links them only to AustLII/Jade; no official repository located",
+   "where": "https://www.lpbt.com.au/disciplinary-register/"
+  }
+ ]
+}

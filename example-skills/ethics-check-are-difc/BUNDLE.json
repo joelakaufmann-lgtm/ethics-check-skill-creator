@@ -1,0 +1,212 @@
+{
+ "profile": "are-difc",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "title": "Law No. (2) of 2025 Concerning DIFC Courts; RD 2/2013; registration pages Part I and Part II",
+   "publisher": "Supreme Legislation Committee (Dubai); DIFC Courts",
+   "url": "https://edge.sitecorecloud.io/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/law-no-2-of-2025-concerning-dubai-international-financial-centre-courts.pdf ; https://www.difccourts.ae/rules-and-decisions/registrars-directions/2013/09/10/registrar-s-direction-no-2-of-2013-issuing-and ; https://www.difccourts.ae/services/registration-services/registration-of-law-firms-part-i ; https://www.difccourts.ae/services/registration-services/registration-of-practitioners-part-ii",
+   "edition": "Law issued 3 March 2025; RD 10 September 2013; web pages not dated",
+   "language": "English",
+   "sha256_original": "67ddbf101fb059142266cc4a1fd6df1a1ef0b6ca3b0bc08319ebb9f80efb563f ; 1d5843183fbc19e4097124ba6ad048531d2d9538e757c83af90bb1f7011d0b6b ; 334ac25dbdca0fe224f36dc3c50539059cb020cec1f0d696ed6a4d9a94db09fb ; 110a1d65662e923d84d7b95c25f783cc60d1be91e4905e2d445c6c704cee939c",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 57690
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "practitioners",
+   "title": "Practical Guidance Note No. 2 of 2023 Guidelines on the use of large language models and generative AI in proceedings before the DIFC Courts",
+   "publisher": "DIFC Courts",
+   "url": "https://www.difccourts.ae/rules-and-decisions/practice-directions/2023/12/21/practical-guidance-note-no-2-of-2023-guidelines",
+   "edition": "21 December 2023",
+   "language": "English",
+   "sha256_original": "4779e516bf1ccabc99174c132eb255aeb1bd5c32462e429cd0fe19ad18210079",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 13180
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "practitioners",
+   "title": "Client money: status note",
+   "publisher": "DIFC Courts",
+   "url": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "not applicable (no third-party text)",
+   "status": "status-note",
+   "bytes": 1418
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "practitioners",
+   "title": "DIFC Courts’ Order No. 2 of 2025 — Mandatory Code of Conduct for Legal Practitioners in the DIFC Courts; Supplementary Code of Conduct Practice Direction No. 1",
+   "publisher": "DIFC Courts",
+   "url": "https://www.difccourts.ae/media/vyabmbxv/difc_courts_order_no_2_of_2025.pdf ; https://www.difccourts.ae/rules-and-decisions/practice-directions/2016/03/22/supplementary-code-of-conduct-practice-direction",
+   "edition": "Order No. 2 of 2025 issued 30 July 2025; Supplementary PD 22 March 2016",
+   "language": "English",
+   "sha256_original": "67029c82fab621996d3bfa578d6225d413f974f2695119d20d62bddb98994d8e ; 7eb0ddcbc34051574e19e86be88a32b8156e0a7a1400dd338d1c83c55f1a3e46",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 49471
+  },
+  {
+   "file": "references/decisions-full.md",
+   "category": "decisions",
+   "profession": "practitioners",
+   "title": "DIFC Courts Code of Conduct decisions 1/2016, 2/2016, 1/2017, 2/2017 (anonymised as published)",
+   "publisher": "DIFC Courts; DRA Academy of Law",
+   "url": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct/directory-of-code-of-conduct/decision-no-1-of-2016-issued-on-1-may-2016 ; https://www.difccourts.ae/media/xqhbhryu/decision_no_2_of_2016_-_issued_4_december_2016.pdf ; https://www.difccourts.ae/media/onnfmgxb/decision_no1_of_2017_-_issued_on_9_march_2017.pdf ; https://www.difccourts.ae/media/22wkq5m4/decision_no2_of_2017_-_issued_on_6_june_2017.pdf",
+   "edition": "2016-2017",
+   "language": "English",
+   "sha256_original": "70d4d99fc1015c9ebdff07bfc95010e344064b844e48ff9fac6116bab264baca ; 66b52dd4be1b28fff4c57ff12c10b91670b3dc7a62167e6f24528ac3be1ad0b0 ; 51255ef42f4f5f1d35487b7bac7292bbeab895b05894956e7dcbc49e4c0c2a01 ; 6f2ed00609b9b80d73f992145282aabdd87c75dedd12811ce914e4e99acadb96",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 47832
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "practitioners",
+   "title": "DIFC Courts Code of Conduct decisions index",
+   "publisher": "DIFC Courts",
+   "url": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct",
+   "edition": "decisions 2015 to 2024",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 7246
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "practitioners",
+   "title": "PD 1/2016; RD 3/2013; PGN 1/2023; RDC Parts 37-38",
+   "publisher": "DIFC Courts",
+   "url": "https://www.difccourts.ae/rules-and-decisions/practice-directions/2016/01/20/practice-direction-1-of-2016-practitioners ; https://www.difccourts.ae/rules-and-decisions/registrars-directions/2013/09/10/registrar-s-direction-no-3-of-2013-attendance-of ; https://www.difccourts.ae/rules-and-decisions/practice-directions/2023/06/07/practical-guidance-note-no-1-of-2023-difc-courts ; https://www.difccourts.ae/media/cdufqjxq/rules.pdf",
+   "edition": "2013-2023; RDC 2014 as published 2026",
+   "language": "English",
+   "sha256_original": "6a247b01be26be3cedafdba8e586e7c20117158736033240979b79aee6317059 ; d570482729b7d6bf674a77534d671aaed2c7508c15f51c99cc844042ebd267c1 ; 991eba224776812a6bf9f12149bd79cc83d494529fca2212fc19799cffe25c4a ; 22ed829e476b194736f9c0cbc6251f8afcac410d6290b4881ae8e384dbed233f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 61140
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "practitioners",
+   "title": "Ethics opinions: status note",
+   "publisher": "DIFC Courts",
+   "url": "https://www.difccourts.ae/rules-and-decisions/",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "not applicable (no third-party text)",
+   "status": "status-note",
+   "bytes": 942
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "title": "RDC Part 28 and Rules 30.71-30.74, 30.83-30.89; DFSA AML module; Regulatory Law; DNF module",
+   "publisher": "DIFC Courts; Dubai Financial Services Authority",
+   "url": "https://www.difccourts.ae/media/cdufqjxq/rules.pdf ; https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/DFSA1547_20015_VER300426.pdf ; https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/DFSA1547_7446_VER301025.pdf ; https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/DFSA1547_15745_VER1.pdf",
+   "edition": "RDC 2014; AML/VER30/04-26; Regulatory Law Consolidated Version (October 2025); DNF/VER1/06-11",
+   "language": "English",
+   "sha256_original": "22ed829e476b194736f9c0cbc6251f8afcac410d6290b4881ae8e384dbed233f ; 160a0977a33296d72fc19aaed6c77fe2f0c8be8d280f453735c4d4894e59b7e8 ; d7f966cf87975b387c0dd081ab53affce3cfdbe2823fb3ac3b01a4f2f4161613 ; cbfae141ab1eafd22835ee37693238e8e6118894d66a91282822763b3b7cef0b",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 659412
+  }
+ ],
+ "gaps": [
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Arabic original of Law No. (2) of 2025 (the prevailing text); dlp.dubai.gov.ae connection failed",
+   "where": "https://dlp.dubai.gov.ae/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "DIFC Courts Registration Guidelines and Part I / Part II Service Guides (Service Guide buttons have no file target in the saved HTML; old download_file links return 404)",
+   "where": "https://www.difccourts.ae/services/registration-services"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "DIFC Courts Order No. 1 of 2019 (issuing and conducting proceedings, rights of audience, registration in Part I and Part II); listing page returned 'No results found'",
+   "where": "https://www.difccourts.ae/rules-and-decisions/judgements-orders"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Instrument establishing the DIFC Courts’ Professional & Disciplinary Ethics Committee (30 July 2025), named in Part A(6) of Order No. 2 of 2025",
+   "where": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "DIFC Courts Law No. 10 of 2004 and Dubai Law No. 12 of 2004 consolidated texts (difc.com legal database returned a 429 security checkpoint)",
+   "where": "https://www.difc.com/business/laws-and-regulations/legal-database"
+  },
+  {
+   "category": "client-money",
+   "profession": "practitioners",
+   "what": "No client-money / client-account rules located for DIFC Courts practitioners; the licensing regime of the firm (onshore UAE or home jurisdiction) applies and was not collected",
+   "where": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct"
+  },
+  {
+   "category": "opinions",
+   "profession": "practitioners",
+   "what": "No advisory ethics-opinion series found for DIFC Courts practitioners",
+   "where": "https://www.difccourts.ae/rules-and-decisions/"
+  },
+  {
+   "category": "decisions",
+   "profession": "practitioners",
+   "what": "CFI 090/2023 (Registrar of the DIFC Courts v practitioner and firm) first-instance decision of 15 March 2024 and reasons of 18 April 2024",
+   "where": "https://www.difccourts.ae/rules-and-decisions/judgements-orders"
+  },
+  {
+   "category": "decisions",
+   "profession": "practitioners",
+   "what": "Code of Conduct Decision No. 1 of 2025 (HTTP 404 at the official file address)",
+   "where": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct"
+  },
+  {
+   "category": "decisions",
+   "profession": "practitioners",
+   "what": "Text of Code of Conduct Decisions 1/2015, 2/2015 and 1/2019 (scanned image PDFs, no text layer; not OCRed)",
+   "where": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "what": "DFSA AML/CTF regulatory framework pages, registered DNFBP page and DNFBP regime announcement (HTTP 403 to automated client)",
+   "where": "https://dfsa.ae/what-we-do/aml-ctf-sanctions-compliance/regulatory-framework"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "what": "UAE Ministry of Justice Guideline for Law Firms and Legal Consultancy Offices on Combating Money Laundering (access-control rejection page returned)",
+   "where": "https://www.moj.gov.ae/"
+  },
+  {
+   "category": "ai",
+   "profession": "practitioners",
+   "what": "No DIFC Courts AI instrument dated 2024-2026 found on the practice-directions pages checked (listing is script-rendered)",
+   "where": "https://www.difccourts.ae/rules-and-decisions/practice-directions/"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "profile": "vgb",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Admission, practising certificates and discipline of legal practitioners",
+   "publisher": "BVI Bar Association; Government of the Virgin Islands (Governor's Proclamation; copy hosted by the BVI Bar Association); Government of the Virgin Islands (Law Revision Commissioner; Virgin Islands Laws Online, laws.gov.vg); Government of the Virgin Islands (Official Gazette, eservices.gov.vg); Government of the Virgin Islands (copy hosted by the BVI Financial Services Commission)",
+   "url": "https://laws.gov.vg/sites/default/files/consolidated_laws/2020/Legal%20Profession%20Act.pdf; https://eservices.gov.vg/gazette/sites/eservices.gov.vg.gazette/files/newattachments/Act%20No%201%20-%20Legal%20Profession%20%28Amendment%29%20Act%2C%202016.pdf; https://www.bvifsc.vg/sites/default/files/legal_profession_amendment_no2_act_2016.pdf; https://www.bvibar.org/Portals/0/xBlog/uploads/2018/8/8/ProclamationfortheLegalProfessionAct,2015.pdf; https://www.bvibar.org/About-Us/Disciplinary-and-Complaints-Procedure; https://www.bvibar.org/About-Us/Disciplinary-Complaints",
+   "edition": "multiple; see Source paragraphs",
+   "language": "en",
+   "sha256_original": "65592187829beaf858a6d0e5d797d69297daa87e80ed1110683a7fecaa8fc8c3; c35b70fb927f58834da5a1a58b387a3edb6d31f9193f4556adc8d35e36b41607; ab074f6431299b4ed6cca48ea3b84312f6b014757c825d90e68600dd9265291c; db30c5b725fcd4a386a76849834888e2190071d41055474f1fd8c803197bb43a; 7ed320dc148760f119d1c280c538c11f8350eac69133ada608e4f8398ae7c39d; a7d1eef5d9dc64cf47e76f88bf99261109b74e08f9ded4901ea5db1981d53d38",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 178010
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Artificial intelligence rules and guidance for legal practitioners (status note)",
+   "publisher": "not applicable",
+   "url": "not applicable",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 1532
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Client money and accounts provisions",
+   "publisher": "Government of the Virgin Islands (Law Revision Commissioner; Virgin Islands Laws Online, laws.gov.vg)",
+   "url": "https://laws.gov.vg/sites/default/files/consolidated_laws/2020/Legal%20Profession%20Act.pdf",
+   "edition": "Revised Edition showing the law as at 1 January 2020; Act 13 of 2015 in force 11 November 2015, except sections 2(2), 11(1)(a), (5), (6); amended by Acts 1 of 2016 and 3 of 2016, in force 30 January 2016 (as printed). Identical file (same SHA-256) also published by the Financial Services Commission at https://www.bvifsc.vg/sites/default/files/legal_profession_act.pdf",
+   "language": "en",
+   "sha256_original": "65592187829beaf858a6d0e5d797d69297daa87e80ed1110683a7fecaa8fc8c3",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 6868
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Legal Profession Act, Schedule 4: Code of Ethics",
+   "publisher": "Government of the Virgin Islands (Law Revision Commissioner; Virgin Islands Laws Online, laws.gov.vg)",
+   "url": "https://laws.gov.vg/sites/default/files/consolidated_laws/2020/Legal%20Profession%20Act.pdf",
+   "edition": "Revised Edition showing the law as at 1 January 2020; Act 13 of 2015 in force 11 November 2015, except sections 2(2), 11(1)(a), (5), (6); amended by Acts 1 of 2016 and 3 of 2016, in force 30 January 2016 (as printed). Identical file (same SHA-256) also published by the Financial Services Commission at https://www.bvifsc.vg/sites/default/files/legal_profession_act.pdf",
+   "language": "en",
+   "sha256_original": "65592187829beaf858a6d0e5d797d69297daa87e80ed1110683a7fecaa8fc8c3",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 36284
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Disciplinary decisions index (status note)",
+   "publisher": "not applicable",
+   "url": "not applicable",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 1893
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Regulator guidance for legal practitioners (AML/CFT/CPF supervision)",
+   "publisher": "BVI Financial Investigation Agency; BVI Financial Services Commission",
+   "url": "https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2025/6/27/FIA-SEU-LegalPractitioners-GuidanceNotesonAMLCFTCPFrevised2025.pdf; https://www.fiabvi.vg/Portals/0/Quicksheets%20-%20Requirements%20on%20Legal%20Practitioners%20Notaries%20Public%20and%20Accountants.pdf; https://www.fiabvi.vg/Supervision-Enforcement/DNFBPs/What-is-a-DNFBP; https://www.fiabvi.vg/Supervision-Enforcement/DNFBPs/DNFBP-Obligations; https://www.fiabvi.vg/Supervision-Enforcement/DNFBPs/Registration; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2025/6/27/FIA-SEU-Revised2025FitandProperTestGuidanceNotesforDNFBPsandNPOs.pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2024/7/16/GuidanceNotesonEnforcementandPenalties(revised)(FINAL)(4).pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2024/8/2/GuidanceNoteonSTRs(RevisedVersion-29July2024).pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2024/5/17/NewSTRInstructionswithAppendix(revised17May2024).pdf; https://www.fiabvi.vg/Portals/0/Counter%20proliferation%20Financing%20Guidance%20Notes.pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2024/11/26/GuidanceNotes-EffectiveEnhancedCustomerDueDiligenceMeasures.pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2024/10/28/GuidanceNotes-MitigatingRiskswithIntroducedBusinessRelationships.pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2024/12/20/Guidance-InstitutionalRiskAssessment.pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2024/12/20/GuidelinesonBORequirements-AMLregime_1.pdf; https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2025/1/24/GuidanceNotes-AnEffectiveApproachtoOngoingMonitoring.pdf",
+   "edition": "multiple; see Source paragraphs",
+   "language": "en",
+   "sha256_original": "390c065bfaad1e647a5a66a2a9d52732297f749d39438c1756230227f9d1c014; 0fe4c41de233e5a11751247423b25aa3df15da7ffd7093e0da4217bc9d111add; 30ca72542e006464dda17029c5477564cd9a87328250505fe1d9ad34cec0080c; 23cf6f618e35a7c05cc495e94c28565d3882d67a06d7590b1c8f3856f4258651; 7b75ef73393f07d1a8463e3ce2030a68334c1ce0315e250767d855ee85af494e; c301f10431659759930a0c01d201c9e3189729944531bc2b5a9df1a0b78e88ff; 44d691b1fc12272a79304ce9d87422bb3593695a55f1bf0816f6aed2b080d911; e9488432c7ebe7f5740346b825a161668707dfec994d6a3955378a46aa022161; 94d8c1bcedead7bfd5a148a11efb3029f07c4687bf07f7a41867e545ee9770a4; e88d4b13727b3949b28992c3b4083c8cbd53a637aee666962e2d201b735ca9ad; 48320ff6d7ccb796e10e26a8cb3a79b725fb132719f051b2ef8dbebd356f4c22; 2166b805a34415702a9655288598b182dc9d5994eefcf6742c8ba3f8ec0badc3; b7db9fe9ee3666cc03ca1d2e7a015226f0c73452538eecd2d7c1517d8b7c7b28; a32496c63e2d22cf1ad2fb0429b38bf3a338df9786b709f6a44bedd78d19b7f9; 483eb27a105c43f74748159ebbbb28fcc8ab81a448f050596ac9460913135ec0",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 628233
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Ethics opinions (status note)",
+   "publisher": "not applicable",
+   "url": "not applicable",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 942
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "title": "British Virgin Islands - Legal professional privilege and anti-money-laundering law",
+   "publisher": "Government of the Virgin Islands (Virgin Islands Laws Online, laws.gov.vg); Government of the Virgin Islands (copy hosted by the BVI Financial Services Commission)",
+   "url": "https://laws.gov.vg/sites/default/files/consolidated_laws/2013/Criminial%20%26%20Elections%20Legislation/Evidence%20Act%20.pdf; https://laws.gov.vg/sites/default/files/consolidated_laws/2020/Proceeds%20of%20Criminal%20Conduct%20Act.pdf; https://www.bvifsc.vg/sites/default/files/proceeds_of_criminal_conduct_amendment_act_2021.pdf; https://www.bvifsc.vg/sites/default/files/proceeds_of_criminal_conduct_amendment_act_2023_1.pdf; https://www.bvifsc.vg/sites/default/files/act_no_7_of_2025-proceeds_of_criminal_conduct_amendment_act_2025.pdf; https://www.bvifsc.vg/sites/default/files/anti-money_laundering_regulations.pdf; https://www.bvifsc.vg/sites/default/files/anti-money_laundering_amendment_regulations_2022.pdf; https://www.bvifsc.vg/sites/default/files/anti-money_laundering_amendment_regulations_2023.pdf; https://www.bvifsc.vg/sites/default/files/anti-money_laundering_and_terrorist_financing_code_of_practice.pdf; https://www.bvifsc.vg/sites/default/files/anti-money_laundering_and_terrorist_financing_amendment_code_of_practice_2022.pdf; https://www.bvifsc.vg/sites/default/files/anti-money_laundering_and_terrorist_financing_amendment_code_of_practice_2023.pdf; https://www.bvifsc.vg/sites/default/files/si_no_45_of_2024_-_anti-money_laundering_and_terrorist_financing_amendment_code_of_practice_2024_1.pdf",
+   "edition": "multiple; see Source paragraphs",
+   "language": "en",
+   "sha256_original": "c5858e6f2e40f87fe5f8e4df48a775df53eb0177bed9a03649052e2640679a15; 949bbe53e2408c428c45d297f0a3a135f37fbc49cc65d786b705b9212279baf4; d59943af5edf8f639ba0c7b3a8e318d4131861c29e8e5842c8008dbe35df29e3; cf57d4e1738b413cee8513f2eb96230fe3eefca6f19b58ba87dad50030aed30e; e281b47a74d5d6e73c2eb6a77888504c8e52bea2f5f1dfe6299d32f97061ee04; 00fea7f4289eda1318e1b12d907be1c7ecc9dd75782d0b7bc75a7d6493b47c8b; 06339a88d15140bc2a908ce1b521c947fee6d65c3dd0201a1433a71dc242d6a7; 6123ed61989fc4d726486fe3cee1cb6dc3f807986d65bdf249d5427bdea0833f; 92134c286335f643ff67083c5a32248ebb6c90c2518185b1a8a52beaaeb2ad0a; beed15e380bf5adc7acc7b42364ff7cfcacd65d836ecfbb2e81ef8f773036863; d116ac12a7f34fa240d5cc192e2d4d18d2cf957ccdbb1c243b564c9a56e92dfb; d3aca4f7f013685512aaa33e723d4951ab091949747603d1e8417695a06f6d6a",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 971981
+  }
+ ],
+ "gaps": [
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Subsidiary instruments under the Legal Profession Act 2015 (practising-certificate regulations under s 16(2), Council guidelines under s 17(4), list of recognised jurisdictions/qualifications under s 11(4), any post-2020 amendments). None located: laws.gov.vg in-force listing (45 pages) and BVI Bar legislation page list none; bvifsc.vg/library/legislation refused (Cloudflare 403); Gazette search refused (HTTP 403).",
+   "where": "https://eservices.gov.vg/gazette/"
+  },
+  {
+   "category": "client-money",
+   "profession": "practitioners",
+   "what": "Accounts rules made by the General Legal Council under Legal Profession Act s 24 (if any). Not located; FSC library and Gazette search refused automated access.",
+   "where": "https://eservices.gov.vg/gazette/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "what": "Evidence Act 2020 Revised Edition (or any amendment after 30 June 2013); consolidated current texts of the PCCA, AML Regulations and AML/TF Code incorporating post-2020 amendments; Financial Investigation Agency Act 2003 text.",
+   "where": "https://laws.gov.vg/"
+  },
+  {
+   "category": "guidance",
+   "profession": "practitioners",
+   "what": "Professional-conduct guidance from the General Legal Council (including guidelines under LPA s 17(4) and Schedule 4 Part B para 4(2)); none located. Also not text-extractable: FIA STR FAQ for Legal Practitioners, Notaries and Accountants (2025) and four other 2025 STR documents are image-only PDFs (not OCRed).",
+   "where": "https://www.fiabvi.vg/Portals/0/DNNGalleryPro/uploads/2025/2/19/STRFAQ-LegalPractitioners,NotariesandAccountants.pdf"
+  },
+  {
+   "category": "opinions",
+   "profession": "practitioners",
+   "what": "No published ethics-opinion series located for the General Legal Council or BVI Bar Association.",
+   "where": "https://www.bvibar.org/About-Us/Committees"
+  },
+  {
+   "category": "decisions",
+   "profession": "practitioners",
+   "what": "Disciplinary Tribunal decisions and Court of Appeal judgments on legal-practitioner discipline; ECSC judgment listing is script-rendered and FSC enforcement listing is behind a Cloudflare challenge.",
+   "where": "https://www.eccourts.org/judgment/"
+  },
+  {
+   "category": "ai",
+   "profession": "practitioners",
+   "what": "Any ECSC practice direction or policy on AI in court proceedings (the ECSC site listing is script-rendered), and any General Legal Council or BVI Bar Association AI guidance; none found.",
+   "where": "https://www.eccourts.org/"
+  }
+ ]
+}

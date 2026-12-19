@@ -1,0 +1,5 @@
+# Australian Capital Territory: trust money and client money rules (status note)
+
+<!-- MATERIALS STATUS (2026-12-18): not bundled; nothing usable on disk. -->
+
+**Source.** Nothing usable was retrieved on 2026-12-18. The ACT Legislation Register returned a web application firewall page titled "Request Blocked | Security Policy" (HTTP 999) instead of the document; the block was not bypassed, for the Legal Profession Regulation 2007 (ACT) SL2007-27 (https://www.legislation.act.gov.au/sl/2007-27/ and https://www.legislation.act.gov.au/View/sl/2007-27/current/PDF/2007-27.PDF) and the Legal Profession Act 2006 (ACT) A2006-25 trust money provisions (https://www.legislation.act.gov.au/a/2006-25/). The Law Council national conduct-rules compilation in solicitors-code.md contains no trust-account rules. The ACT Law Society page "External Examination Obligations" (non-binding guidance on trust record examinations) is bundled in guidance.md, section 2. Rights: no permission obtained; publisher terms not reviewed for redistribution.

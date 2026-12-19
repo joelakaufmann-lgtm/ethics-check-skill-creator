@@ -1,6 +1,6 @@
 # Example skills
 
-This library has 56 installable U.S. entries and [40 international source guides in 17 markets](INTERNATIONAL.md). Use the [creator](../SKILL.md) to build or refresh a jurisdiction. The [disciplinary lessons](INTERNATIONAL-PRINCIPLES.md) connect recurring practice questions with selected official decisions.
+This library has 56 installable U.S. entries and [45 international text editions in 22 markets](INTERNATIONAL.md). Use the [creator](../SKILL.md) to build or refresh a jurisdiction. The [disciplinary lessons](INTERNATIONAL-PRINCIPLES.md) connect recurring practice questions with selected official decisions.
 
 These are snapshots. Rules are amended and opinions are issued, withdrawn and superseded all the time. Every folder's `BUILD-NOTES.md` says what was captured and when. Check the source before relying on any of it, and send a correction when you find something stale (see [`CONTRIBUTING.md`](../CONTRIBUTING.md)).
 

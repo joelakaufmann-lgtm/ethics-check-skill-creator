@@ -65,9 +65,9 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Wisconsin](../jurisdictions/wi.md) | `wi` | Complete | Texts | Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline. |
 | [Wyoming](../jurisdictions/wy.md) | `wy` | Complete | Texts | Check the funding source, judicial role and two dated versions of the trust-account rule. |
 
-## International source guides
+## International guides
 
-56 role references and 39 selected practice lessons. A zero means the guide contains no selected lessons. It says nothing about the existence of decisions.
+64 role references and 39 selected practice lessons. A zero means the guide contains no selected lessons. It says nothing about the existence of decisions.
 
 | Forum | Code | Roles | Lessons | Research check |
 |---|---|---|---|---|
@@ -83,7 +83,9 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [England and Wales (United Kingdom)](../jurisdictions/gbr-ew.md) | `gbr-ew` | 2 | 4 | Identify the individual, firm or counsel and trace later orders in the tribunal record. |
 | [France](../jurisdictions/fra.md) | `fra` | 1 | 0 | Reconcile the national decree, RIN and local barreau and CARPA sources. |
 | [Germany](../jurisdictions/deu.md) | `deu` | 1 | 4 | Identify the chamber and professional status before applying local or cross-border materials. |
-| [Hong Kong (SAR of China)](../jurisdictions/hkg.md) | `hkg` | 2 | 7 | Consult solicitor and barrister sources live and retain only permitted research notes. |
+| [Hong Kong (SAR of China)](../jurisdictions/hkg.md) | `hkg` | 2 | 7 | Separate solicitor and barrister sources. Bundled texts have no publisher permission. |
+| [India](../jurisdictions/ind.md) | `ind` | 1 | 0 | Identify the advocate's State Bar Council roll, the forum and any court-conferred status (Supreme Court Advocate-on-Record or Senior Advocate). |
+| [Ireland](../jurisdictions/irl.md) | `irl` | 2 | 0 | Identify the branch (solicitor or barrister), practising status, any Law Library membership, and whether the person practises through a firm, LLP or legal partnership. |
 | [Japan](../jurisdictions/jpn.md) | `jpn` | 1 | 0 | Use the Japanese original and check local deposit rules and registration class. |
 | [Luxembourg](../jurisdictions/lux.md) | `lux` | 2 | 3 | Identify the professional list and distinguish Luxembourg and Diekirch sources. |
 | [Mainland China](../jurisdictions/chn.md) | `chn` | 1 | 2 | Match the Lawyers Law edition to the conduct date before using local decisions. |
@@ -91,6 +93,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Netherlands](../jurisdictions/nld.md) | `nld` | 1 | 4 | Compare the local deken, Dutch conduct materials and the appeal record. |
 | [New Brunswick (Canada)](../jurisdictions/can-nb.md) | `can-nb` | 1 | 0 | Locate both language versions of the provincial rules and disciplinary materials. |
 | [New South Wales (Australia)](../jurisdictions/aus-nsw.md) | `aus-nsw` | 2 | 0 | Trace local application of the Uniform Law and NSW disciplinary orders. |
+| [New Zealand](../jurisdictions/nzl.md) | `nzl` | 1 | 0 | Identify whether the lawyer practises as a barrister and solicitor or as a barrister sole, and whether the matter is before a court, the Lawyers and Conveyancers Disciplinary Tribunal (LCDT) or the Legal Complaints Review Officer (LCRO). |
 | [Newfoundland and Labrador (Canada)](../jurisdictions/can-nl.md) | `can-nl` | 1 | 0 | Match the June 2024 Code with the Society’s amendment notice and Benchers’ Rules. |
 | [Northern Ireland (United Kingdom)](../jurisdictions/gbr-nir.md) | `gbr-nir` | 2 | 0 | Use local regulations for solicitors and check the provenance of the Bar PDF. |
 | [Northern Territory (Australia)](../jurisdictions/aus-nt.md) | `aus-nt` | 2 | 0 | Check the local Act and the profession’s rules against the original page images. |
@@ -104,7 +107,9 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Saskatchewan (Canada)](../jurisdictions/can-sk.md) | `can-sk` | 1 | 0 | Separate the lawyers’ code from the code for limited licensees. |
 | [Scotland (United Kingdom)](../jurisdictions/gbr-sct.md) | `gbr-sct` | 2 | 3 | Distinguish solicitor advocates from Faculty members and classify the complaint. |
 | [Singapore](../jurisdictions/sgp.md) | `sgp` | 1 | 6 | Check registration, type of work and the account holder before selecting sources. |
+| [South Africa](../jurisdictions/zaf.md) | `zaf` | 2 | 0 | Since 1 November 2018 the South African Legal Practice Council (LPC) has regulated attorneys and advocates under the Legal Practice Act 28 of 2014. |
 | [South Australia (Australia)](../jurisdictions/aus-sa.md) | `aus-sa` | 2 | 0 | Use the version register to avoid applying a historical Act outside its period. |
+| [South Korea (Republic of Korea)](../jurisdictions/kor.md) | `kor` | 2 | 0 | Identify whether the person is a Korean attorney-at-law (변호사) or a foreign legal consultant (외국법자문사), and whether the work is done through a 법무법인, 법무법인(유한), 법무조합, a foreign legal consultant office or a joint venture law firm (합작법무법인). |
 | [Switzerland](../jurisdictions/che.md) | `che` | 1 | 0 | Identify the registering canton and verify the language and local implementation. |
 | [Tasmania (Australia)](../jurisdictions/aus-tas.md) | `aus-tas` | 2 | 0 | Identify the profession and reconcile the separate 2020 and 2026 rule references. |
 | [United Arab Emirates (onshore)](../jurisdictions/are-onshore.md) | `are-onshore` | 2 | 0 | Identify the emirate and separate advocate and legal consultant licensing. |

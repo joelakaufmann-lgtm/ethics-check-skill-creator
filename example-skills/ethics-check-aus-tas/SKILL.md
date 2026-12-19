@@ -8,9 +8,9 @@ description: >
 
 # Tasmania (Australia) professional conduct
 
-**Source guide only.** This skill contains official publication leads and research instructions. It includes no rule text or decisions. [Build notes](BUILD-NOTES.md) record the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
 
-If offline without verified primary text, give only the scope, missing sources and research steps. Withhold conclusions until the relevant authority is available.
+Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
 ## Select the applicable rules
 
@@ -20,6 +20,33 @@ Identify place of conduct, admission, practising certificate, role and forum. Co
 - [Tasmania barristers](references/barristers.md)
 
 Establish the conduct date, location, forum, licence, capacity, regulator, client relationships and proposed action. Ask for any fact that would change the applicable regime. If duties overlap, research each separately, including home and host rules. Do not extend a court rule to transactional work or apply one profession’s code to another.
+
+## Bundled texts
+
+- [Legal Profession Act 2007; Legal Profession (Board of Legal Education) Rules 2021; Supreme Court Amendment (Admission) Rules 2008; Legal Profession (Prescribed Authorities) Regulations 2018](references/admission-discipline.md) · admission-discipline · all · Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au) · Legal Profession Act 2007: current in-force consolidation as displayed on 2026-12-18; the page lists "Authorised Versions 2024-12-16" (latest authorised PDF); Legal Profession (Board of Legal Education) Rules 2021: current in-force version as displayed on 2026-12-18; the page lists "Authorised Versions 2025-05-22"; printed "Notified in the Gazette on 21 June 2021"; Supreme Court Amendment (Admission) Rules 2008: made 20 November 2008 (as printed); in-force version as displayed on 2026-12-18; Legal Profession (Prescribed Authorities) Regulations 2018: in-force version as displayed on 2026-12-18; printed "Notified in the Gazette on 27 June 2018"
+- [Supreme Court of Tasmania, Circular to Practitioners No. 14 of 2026: Guidelines for the Use of Generative Artificial Intelligence (As at 21 October 2026)](references/ai.md) · ai · all · Supreme Court of Tasmania · 21 October 2026
+- [Legal Profession (Barristers) Rules 2026 (model rules adopted by rule 5 not included)](references/barristers-code.md) · code · barristers · Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au) · in-force version as displayed on 2026-12-18; printed "These rules take effect on 14 September 2026" and "Notified in the Gazette on 11 September 2026"
+- [Legal Profession Act 2007, Part 3.2 (Trust Money and Trust Accounts); Legal Profession Regulations 2018](references/client-money.md) · client-money · all · Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au) · Act: current in-force consolidation as displayed on 2026-12-18; the page lists "Authorised Versions 2024-12-16" (latest authorised PDF); Regulations: in-force version as displayed on 2026-12-18 (no authorised-version date shown on the saved page); printed "Notified in the Gazette on 28 November 2018"
+- [Disciplinary decisions: no decision text on disk; citations listed by the LPBT](references/decisions-index.md) · decisions · all · Legal Profession Board of Tasmania · not stated
+- [Legal Profession Board of Tasmania guidance notes and fact sheets: Avoiding complaints; Practical guide for dealing with complaints; Responding to a Complaint; Investigation of Complaints; ‘Murray’s Case’ letter; Dealing with less serious complaints – s456; Board Initiated Complaints; Offences under the Legal Profession Act 2007; Guidance note – Itemised bills and beneficiaries for lawyers; Guidance note – Referral fees & claim farming; Guidance Note – Note taking (capacity); Guidance Note – Delay; Model Litigant Policy Guidelines; Sexual Harassment in the Legal Profession](references/guidance.md) · guidance · all · Legal Profession Board of Tasmania · not stated
+- [Ethics opinions: none retrieved (status note)](references/opinions-index.md) · opinions · all · Law Society of Tasmania · status note, no text
+- [Evidence Act 2001 (Tas); AML/CTF Act 2006 (Cth) not retrieved](references/privilege-aml.md) · privilege-aml · all · Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au) · in-force version as displayed on 2026-12-18; the page lists "Authorised Versions 2026-11-26"; the authorised PDF retrieved in the same task is certified "as at 20 November 2026" (dated 26 November 2026)
+- [Legal Profession (Solicitors' Conduct) Rules 2020](references/solicitors-code.md) · code · solicitors · Tasmanian Government, Office of Parliamentary Counsel (Tasmanian Legislation Online, legislation.tas.gov.au) · in-force version as displayed on 2026-12-18; the page lists "Authorised Versions 2026-05-20"; the authorised PDF is certified "as at 20 May 2026" and lists S.R. 2026, No. 27 (Legal Profession (Solicitors' Conduct) Amendment Rules 2026, commencing 20.5.2026)
+
+Not bundled:
+
+- code · barristers: Australian Bar Association model rules (Legal Profession Uniform Conduct (Barristers) Rules 2015 text), adopted with modifications by rule 5 of the Legal Profession (Barristers) Rules 2026; not retrieved Published at: https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2026-071
+- admission-discipline · all: Supreme Court Rules 2000 (principal admission rules amended by S.R. 2008 No. 141) not retrieved Published at: https://www.legislation.tas.gov.au/
+- admission-discipline · all: Legal Profession (Disciplinary Tribunal) Rules 2021 (named on the LPBT Disciplinary Tribunal page) not retrieved Published at: https://www.legislation.tas.gov.au/
+- privilege-aml · all: Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth), C2026C00447: register page was a script-only shell, API HTTP 503, text page did not load Published at: https://www.legislation.gov.au/Details/C2026C00447
+- ai · all: LPBT update "Mediation and its role in the complaint process and generative AI viewed through a regulatory lens" (Law Society of Tasmania site) refused with HTTP 403 Published at: https://lst.org.au/lpbt-update-mediation-and-its-role-in-the-complaint-process-and-generative-ai-viewed-through-a-regulatory-lens/
+- guidance · all: Law Society of Tasmania guidance and ethics pages refused automated access (HTTP 403 on lst.org.au/tag/ethics/ and lst.org.au/news/) Published at: https://lst.org.au/
+- guidance · all: LPBT annual reports 2023-2024, 2024-2025, 2025-2026 retrieved but not bundled because disciplinary summaries name individual lawyers; LPBT 2022-2023 annual report page returned 404 Published at: https://www.lpbt.com.au/annual-reports/
+- opinions · solicitors: Law Society of Tasmania ethics guidance or opinions; site returned HTTP 403 Published at: https://lst.org.au/tag/ethics/
+- opinions · barristers: Tasmanian Bar ethics rulings or guidance; no source located in this run Published at: not located in this run (no official Tasmanian Bar URL was retrieved)
+- decisions · all: Full text of Legal Profession Disciplinary Tribunal of Tasmania and Supreme Court of Tasmania disciplinary decisions; LPBT links them only to AustLII/Jade; no official repository located Published at: https://www.lpbt.com.au/disciplinary-register/
+
+Disciplinary decisions that name individuals are indexed without their text.
 
 ## Research and answer
 

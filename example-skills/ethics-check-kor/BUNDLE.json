@@ -1,0 +1,362 @@
+{
+ "profile": "kor",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "all",
+   "title": "South Korea — Artificial intelligence: court and bar statements (5 documents)",
+   "publisher": "Supreme Court of Korea, National Court Administration (대법원 법원행정처), Seoul Bar Association (서울지방변호사회)",
+   "url": "https://www.scourt.go.kr/portal/news/NewsViewAction.work?pageIndex=16&searchWord=&searchOption=&seqnum=2953&gubun=6 (attachment downloaded by POST to https://file.scourt.go.kr//AttachDownload from that page)",
+   "edition": "stated for each document in the file",
+   "language": "Korean",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 24576
+  },
+  {
+   "file": "references/attorneys-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "attorneys",
+   "title": "South Korea — Attorneys-at-law: admission, registration, firms, training and discipline (24 documents)",
+   "publisher": "Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr), Korean Bar Association (대한변호사협회)",
+   "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B3%80%ED%98%B8%EC%82%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9 (body via POST https://www.law.go.kr/LSW/lsInfoR.do)",
+   "edition": "stated for each document in the file",
+   "language": "Korean (authentic text), Korean (original), English (KBA translation; not authoritative, Korean text controls)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 596239
+  },
+  {
+   "file": "references/attorneys-code.md",
+   "category": "code",
+   "profession": "attorneys",
+   "title": "South Korea — Attorneys-at-law: Code of Ethics, Attorney-at-Law Act and KBA practice regulations (14 documents)",
+   "publisher": "Korean Bar Association (대한변호사협회), Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr), Korea Legislation Research Institute translation published on law.go.kr (법제처 국가법령정보센터 English service)",
+   "url": "https://www.koreanbar.or.kr/img/img_www/data/2026%20%EB%B2%95%EA%B7%9C%EC%A7%91.pdf",
+   "edition": "stated for each document in the file",
+   "language": "Korean (original), English (KBA translation; not authoritative, Korean text controls), Korean (authentic text), English (KLRI translation; the page states it has no legal authority and may not reflect the most recent amendments)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 563710
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "all",
+   "title": "Status note: client money",
+   "publisher": "not applicable",
+   "url": "https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "not applicable",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 1755
+  },
+  {
+   "file": "references/decisions-full-1.md",
+   "category": "decisions",
+   "profession": "attorneys",
+   "title": "징계사례집 제5집",
+   "publisher": "Korean Bar Association (대한변호사협회)",
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5166",
+   "edition": "제5집 2006~2010 (범례)",
+   "language": "Korean",
+   "sha256_original": "5294c859cbb79a6d54faa06c01b2414af67f37361edd6516d14d2c027977a3d1",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 923272
+  },
+  {
+   "file": "references/decisions-full-2.md",
+   "category": "decisions",
+   "profession": "attorneys",
+   "title": "징계사례집 제6집",
+   "publisher": "Korean Bar Association (대한변호사협회)",
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=8800",
+   "edition": "제6집 2011~2014 (cover: 2011년 ~ 2014년); print stamp 2015-12-22",
+   "language": "Korean",
+   "sha256_original": "cec876eb2d08fa4288f416f12c163afaa11acd586edbf98c3e5df6abd7504494",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 784796
+  },
+  {
+   "file": "references/decisions-full-3.md",
+   "category": "decisions",
+   "profession": "attorneys",
+   "title": "징계사례집 제7집",
+   "publisher": "Korean Bar Association (대한변호사협회)",
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=10146",
+   "edition": "제7집 2015~2018 (범례)",
+   "language": "Korean",
+   "sha256_original": "aa9435fabd099f548ca470b0a69f9097cc8a248b33131a419ef5bdb9d08c3a46",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1302874
+  },
+  {
+   "file": "references/decisions-full-4.md",
+   "category": "decisions",
+   "profession": "attorneys",
+   "title": "징계사례집 제7집",
+   "publisher": "Korean Bar Association (대한변호사협회)",
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=10146",
+   "edition": "제7집 2015~2018 (범례)",
+   "language": "Korean",
+   "sha256_original": "aa9435fabd099f548ca470b0a69f9097cc8a248b33131a419ef5bdb9d08c3a46",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1303169
+  },
+  {
+   "file": "references/decisions-full-5.md",
+   "category": "decisions",
+   "profession": "attorneys",
+   "title": "징계사례집 제7집",
+   "publisher": "Korean Bar Association (대한변호사협회)",
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=10146",
+   "edition": "제7집 2015~2018 (범례)",
+   "language": "Korean",
+   "sha256_original": "aa9435fabd099f548ca470b0a69f9097cc8a248b33131a419ef5bdb9d08c3a46",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 374344
+  },
+  {
+   "file": "references/decisions-full-6.md",
+   "category": "decisions",
+   "profession": "attorneys",
+   "title": "징계사례집 제8집",
+   "publisher": "Korean Bar Association (대한변호사협회)",
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=13392",
+   "edition": "제8집 2019~2022 (cover: 2019년 ~ 2022년 징계결정사례 중심)",
+   "language": "Korean",
+   "sha256_original": "78a6ef2fef4fe99118a3b6526ef3bfe28d2d2bcf4d342a252cd765e924604117",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1305401
+  },
+  {
+   "file": "references/decisions-full-7.md",
+   "category": "decisions",
+   "profession": "attorneys",
+   "title": "징계사례집 제8집",
+   "publisher": "Korean Bar Association (대한변호사협회)",
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=13392",
+   "edition": "제8집 2019~2022 (cover: 2019년 ~ 2022년 징계결정사례 중심)",
+   "language": "Korean",
+   "sha256_original": "78a6ef2fef4fe99118a3b6526ef3bfe28d2d2bcf4d342a252cd765e924604117",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1324181
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "all",
+   "title": "Index of KBA disciplinary decisions (casebooks 5-8), law.go.kr court decisions and Constitutional Court decisions",
+   "publisher": "Korean Bar Association (대한변호사협회); Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr)",
+   "url": "https://www.law.go.kr/LSW/precSc.do",
+   "edition": "not applicable",
+   "language": "Korean",
+   "sha256_original": "per source file; see downloads.jsonl in the private collection",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 733704
+  },
+  {
+   "file": "references/flc-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "flc",
+   "title": "South Korea — Foreign legal consultants: registration, joint venture law firms and discipline (10 documents)",
+   "publisher": "Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr), Korean Bar Association (대한변호사협회)",
+   "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%99%B8%EA%B5%AD%EB%B2%95%EC%9E%90%EB%AC%B8%EC%82%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9 (body via POST https://www.law.go.kr/LSW/lsInfoR.do)",
+   "edition": "stated for each document in the file",
+   "language": "Korean (authentic text), English (KBA translation; not authoritative, Korean text controls), Korean (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 175399
+  },
+  {
+   "file": "references/flc-code.md",
+   "category": "code",
+   "profession": "flc",
+   "title": "South Korea — Foreign legal consultants: Foreign Legal Consultant Act, Code of Ethics and KBA practice regulations (9 documents)",
+   "publisher": "Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr), Korea Legislation Research Institute translation published on law.go.kr (법제처 국가법령정보센터 English service), Korean Bar Association (대한변호사협회)",
+   "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%99%B8%EA%B5%AD%EB%B2%95%EC%9E%90%EB%AC%B8%EC%82%AC%EB%B2%95 (body via POST https://www.law.go.kr/LSW/lsInfoR.do)",
+   "edition": "stated for each document in the file",
+   "language": "Korean (authentic text), English (KLRI translation; the page states it has no legal authority and may not reflect the most recent amendments), Korean (original), English (KBA translation; not authoritative, Korean text controls)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 292606
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "attorneys",
+   "title": "South Korea — Regulator and bar guidance (8 documents)",
+   "publisher": "Ministry of Justice of Korea (법무부), 법무과, Korean Bar Association (대한변호사협회)",
+   "url": "https://www.moj.go.kr/bbs/moj/182/481570/download.do (attachment of https://www.moj.go.kr/bbs/moj/182/595589/artclView.do)",
+   "edition": "stated for each document in the file",
+   "language": "Korean, English (KBA publication)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "the publisher's page prints the notice \"공공누리 2유형\" (Korea Open Government License, Type 2) for this item; no permission obtained; licence conditions not further reviewed",
+   "status": "bundled",
+   "bytes": 171651
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "all",
+   "title": "법제처 법령해석례 (29 interpretations retrieved by search)",
+   "publisher": "Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr)",
+   "url": "https://www.law.go.kr/LSW/expcSc.do",
+   "edition": "per interpretation (bracket line as printed)",
+   "language": "Korean",
+   "sha256_original": "per section in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 328747
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "all",
+   "title": "Index of 법제처 법령해석례 retrieved; KBA 질의회신 status",
+   "publisher": "Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr)",
+   "url": "https://www.law.go.kr/LSW/expcSc.do",
+   "edition": "not applicable",
+   "language": "Korean",
+   "sha256_original": "see opinions-full.md",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 14279
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "attorneys",
+   "title": "South Korea — Confidentiality, attorney-client privilege (ACP) and anti-money-laundering (9 documents)",
+   "publisher": "Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr), Korean Bar Association (대한변호사협회)",
+   "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B3%80%ED%98%B8%EC%82%AC%EB%B2%95 (body via POST https://www.law.go.kr/LSW/lsInfoR.do)",
+   "edition": "stated for each document in the file",
+   "language": "Korean",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 217082
+  }
+ ],
+ "gaps": [
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "특정 금융거래정보의 보고 및 이용 등에 관한 법률 시행령 and any KoFIU (금융정보분석원) guidance on whether lawyers are reporting entities were not retrieved",
+   "where": "https://www.law.go.kr/ ; https://www.kofiu.go.kr/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "attorneys",
+   "what": "Adopted KBA ACP guideline (only the 2026-12-09 hearing draft exists on disk)",
+   "where": "https://www.koreanbar.or.kr/pages/board/list.asp?types=9"
+  },
+  {
+   "category": "ai",
+   "profession": "attorneys",
+   "what": "KBA guideline on attorneys' use of (generative) AI: no adopted or draft text found in public KBA boards on 2026-12-18/19",
+   "where": "https://www.koreanbar.or.kr/pages/news/list.asp?types=1"
+  },
+  {
+   "category": "ai",
+   "profession": "attorneys",
+   "what": "Seoul Bar Association AI-use guideline text presented at the 2024-12-04 seminar (no attachment on the notice pages)",
+   "where": "https://www.seoulbar.or.kr/cop/bbs/selectBoardList.do?nttId=32762&bbsId=BBSMSTR_000000000041&menuId=139&menuSide=4"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "법원행정처 AI-use guideline (2025) and the full 「법관을 위한 AI 가이드북」 not located in the court press-release list",
+   "where": "https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=6"
+  },
+  {
+   "category": "guidance",
+   "profession": "attorneys",
+   "what": "「변호사검색서비스 운영 가이드라인」 text (MOJ annex 481571, HWP 5 binary saved but not converted)",
+   "where": "https://www.moj.go.kr/bbs/moj/182/595589/artclView.do"
+  },
+  {
+   "category": "client-money",
+   "profession": "all",
+   "what": "No dedicated client-money / trust-account instrument identified; KBA 법규집 attachment list pages 2-10 not opened",
+   "where": "https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3"
+  },
+  {
+   "category": "decisions",
+   "profession": "attorneys",
+   "what": "KBA 징계사례집 제1집-제4집 (1993-2005), HWP only, not converted",
+   "where": "https://www.koreanbar.or.kr/pages/board/list.asp?types=9"
+  },
+  {
+   "category": "decisions",
+   "profession": "attorneys",
+   "what": "Court decisions beyond the 300-document cap per search (law.go.kr reported 648 hits for 변호사법 and 1,986 for 변호사 징계)",
+   "where": "https://www.law.go.kr/LSW/precSc.do"
+  },
+  {
+   "category": "decisions",
+   "profession": "flc",
+   "what": "No foreign legal consultant disciplinary decisions found (KBA FLC disclosure pages returned no data)",
+   "where": "https://www.koreanbar.or.kr/"
+  },
+  {
+   "category": "opinions",
+   "profession": "attorneys",
+   "what": "KBA 변호사법 질의회신 and 변호사 광고 질의회신 (members-only databases; not accessed)",
+   "where": "https://biz.koreanbar.or.kr/pages/question/list.asp"
+  },
+  {
+   "category": "opinions",
+   "profession": "flc",
+   "what": "No ethics opinions specific to foreign legal consultants located",
+   "where": "https://www.koreanbar.or.kr/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "attorneys",
+   "what": "변호사법 시행규칙 not located on law.go.kr (both URL forms returned the not-found page)",
+   "where": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B3%80%ED%98%B8%EC%82%AC%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "flc",
+   "what": "KBA English \"Disciplinary Regulations for Foreign Legal Consultant\": the attachment posted under that title is byte-identical to the joint-handling detailed regulations",
+   "where": "https://www.koreanbar.or.kr/eng/pages/news/view.asp?teamcode=&category=&page=1&seq=8473&types=202&searchtype=&searchstr="
+  },
+  {
+   "category": "code",
+   "profession": "flc",
+   "what": "No English translation of the current (2026) 외국법자문사법; the law.go.kr English text reflects the 2017 edition",
+   "where": "https://www.law.go.kr/LSW/eng/engLsInfoR.do?lsiSeq=199499&efYd=20171212"
+  },
+  {
+   "category": "code",
+   "profession": "attorneys",
+   "what": "No English translation of the 변호사법 editions after 2021 (including 제26조의2)",
+   "where": "https://www.law.go.kr/LSW/eng/engLsInfoR.do?lsiSeq=228089&efYd=20210105"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "attorneys",
+   "what": "About 150 other KBA 회규 (for example 변호사신분증규칙 and committee rules) are in the 2026 법규집 but not bundled; superseded versions not collected",
+   "where": "https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3"
+  }
+ ]
+}

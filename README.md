@@ -16,17 +16,19 @@ For a searchable offline reader, run `python3 tools/ethics_wiki.py refresh` from
 
 The [Pages workflow](.github/workflows/ethics-wiki.yml) builds the reader on pushes to `main`. It publishes `outputs/pages/index.html` and the validated packages and checksum list in `outputs/pages/skills/`. Source links open the matching revision on GitHub. Keep private downloads and working files outside the public checkout.
 
-Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 96 installable jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) identifies the sources each one still needs.
+Use [the creator](SKILL.md) to build a skill from official materials, or choose an existing example. The repository contains 101 installable jurisdiction entries. The [coverage report](docs/jurisdictions-needed.md) identifies the sources each one still needs.
 
-### International source guides
+### International text editions
 
-The [international library](example-skills/INTERNATIONAL.md) contains **40 guides for 17 markets** covering the United Kingdom, Germany, France, China (mainland), Singapore, Japan, the United Arab Emirates, the Cayman Islands, the British Virgin Islands, Luxembourg, the Netherlands, Belgium, Switzerland, Hong Kong (SAR of China), Australia, Canada and Brazil.
+The [international library](example-skills/INTERNATIONAL.md) contains **45 guides for 22 markets** covering the United Kingdom, Germany, France, China (mainland), Singapore, Japan, the United Arab Emirates, the Cayman Islands, the British Virgin Islands, Luxembourg, the Netherlands, Belgium, Switzerland, Hong Kong (SAR of China), Australia, Canada, Brazil, New Zealand, Ireland, India, South Korea and South Africa.
 
-Select the local regulator, legal system and professional branch before looking up a duty. The guides identify publications, local search terms, selected pinpoints and known access problems. **They require live primary-source verification.** Building the guides works offline. No international rulebooks or decisions are bundled.
+Select the local regulator, legal system and professional branch before looking up a duty. Since December 18, 2026 each guide is a text edition. It bundles source texts collected that day, where they could be retrieved, with the publisher, edition as printed and rights status in every file. The [coverage table](docs/international-coverage.md) shows what each guide holds and the [hand-download list](docs/international-hand-downloads.md) shows what refused automated access. **A bundled text is a dated copy. Check the official publication before relying on it.**
 
-[Practice lessons from disciplinary decisions](example-skills/INTERNATIONAL-PRINCIPLES.md) brings together 39 lessons across ten jurisdiction guides. The [Hong Kong notes](example-skills/ethics-check-hkg/BUILD-NOTES.md) explain why those sources are consulted live only.
+**Rights.** No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The maintainer chose to include the texts in this free public library and to seek permission afterwards. [Draft requests](docs/permission-requests/README.md) are on file and none has been sent. A publisher that wants its text removed can open an issue. Disciplinary decisions that name individuals are indexed without their text.
 
-The [collection record](example-skills/INTERNATIONAL-COLLECTION.md) distinguishes the private full-text holdings from the distributed guides. Read the [redistribution, privacy, OCR and currency review](example-skills/INTERNATIONAL-REVIEW.md) and [instrument inventory](example-skills/international-instruments.csv) before preparing any text for GitHub.
+[Practice lessons from disciplinary decisions](example-skills/INTERNATIONAL-PRINCIPLES.md) brings together 39 lessons across ten jurisdiction guides. The [Hong Kong notes](example-skills/ethics-check-hkg/BUILD-NOTES.md) record the Bar’s notice against storing its website material and the decision to bundle the texts without permission.
+
+The [December 12 collection record](example-skills/INTERNATIONAL-COLLECTION.md), [redistribution, privacy, OCR and currency review](example-skills/INTERNATIONAL-REVIEW.md) and [instrument inventory](example-skills/international-instruments.csv) describe the earlier links-only release. The review’s rights findings still describe each publisher’s terms. The December 18 decision did not change them.
 
 ```bash
 python3 -I scripts/international.py list
@@ -237,7 +239,7 @@ The meta-skill flags OCR uncertainty and missing categories where it can detect 
 
 ## Scope and Limitations
 
-International source discovery was reviewed on December 12, 2026. U.S. snapshots have independent dates and limitations. Check each applicable edition and subsequent amendments. The [roadmap](ROADMAP.md) identifies work still needed, including specialist federal practice regimes.
+International sources were reviewed on December 12, 2026 and texts were collected on December 18, 2026. U.S. snapshots have independent dates and limitations. Check each applicable edition and subsequent amendments. The [roadmap](ROADMAP.md) identifies work still needed, including specialist federal practice regimes.
 
 ---
 
@@ -264,6 +266,8 @@ If you are not sure whether a particular set of source materials, a particular t
 ---
 
 ## Version
+
+**December 18, 2026** — Added New Zealand, Ireland, India, South Korea and South Africa. Converted all 45 international guides to text editions with source texts collected by automated download. No publisher permission has been obtained. See the [coverage table](docs/international-coverage.md).
 
 **December 17, 2026** — Reviewed groups of 26, 12 and four U.S. skills. Fourteen, eight and four respectively moved to Complete by category. Reconciled Maine’s directory entry and build notes. All 56 U.S. skills now cover all four categories.
 

@@ -28,9 +28,9 @@ Start here before quoting from a snapshot. Each entry links to the files needed 
 
 **Unconfirmed connector copies** — [Kentucky](../jurisdictions/ky.md), [Missouri](../jurisdictions/mo.md) and [New Jersey](../jurisdictions/nj.md) have conduct text awaiting confirmation. Also verify the Kentucky and Missouri admission and discipline excerpts, New Jersey’s Part I rules and [New Hampshire’s](../jurisdictions/nh.md) discipline and admission rules against the courts. [Georgia](../jurisdictions/ga.md) flags five judicial research copies. See the [library warnings](../../example-skills/README.md).
 
-**International source gaps** — the [collection record](../../example-skills/INTERNATIONAL-COLLECTION.md) reports no local publication obtained for [Australian Capital Territory (Australia)](../jurisdictions/aus-act.md) · [Dubai International Financial Centre (United Arab Emirates)](../jurisdictions/are-difc.md) · [New Brunswick (Canada)](../jurisdictions/can-nb.md) · [Nunavut (Canada)](../jurisdictions/can-nu.md) · [United Arab Emirates (onshore)](../jurisdictions/are-onshore.md).
+**International gaps** — each text edition lists the categories it does not bundle in its build notes. Sources that refused automated access are in the [hand-download list](../../docs/international-hand-downloads.md).
 
-**Live access only** — the [Hong Kong record](../jurisdictions/hkg.md) explains why the acquisition count differs from retained files.
+**Hong Kong** — the [Hong Kong record](../jurisdictions/hkg.md) bundles texts without publisher permission. The Bar’s notice prohibits permanent storage of its website material.
 
 ## Which U.S. skills contain some opinion text?
 

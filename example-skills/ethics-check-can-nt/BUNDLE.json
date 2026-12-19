@@ -1,0 +1,162 @@
+{
+ "profile": "can-nt",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Legal Profession Act RSNWT 1988 c.L-2 (consolidation); Bill 82 Legal Profession Act (certified, assented 2023-10-06); Rules of the Law Society R-044-2012 (consolidation current 2024-10-07); Policy Manual (2022-03-11); LSNT membership, mobility and complaint-process web pages",
+   "publisher": "Government of the Northwest Territories, Department of Justice; Legislative Assembly of the Northwest Territories; Law Society of the Northwest Territories",
+   "url": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/legal-profession/legal-profession.a.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/07/Bill_82_Certified.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/10/Law-Society-Rules-Consolidation-2024-10-07.pdf; https://lawsociety.nt.ca/wp-content/uploads/2022/03/2022-03-11-Policy-manual.pdf; https://lawsociety.nt.ca/for-lawyers/membership/applications/; https://lawsociety.nt.ca/for-lawyers/lawyer-mobility/; https://lawsociety.nt.ca/for-the-public/the-complaints-process/",
+   "edition": "Legal Profession Act, RSNWT 1988, c.L-2: Office consolidation; amendment list printed through SNWT 2024,c.9; printed '© 2024 Territorial Printer'; the consolidation states it 'is not an official statement of the law'; Bill 82, Legal Profession Act: Date of Assent October 6, 2023 as printed; s.77 provides that the Act comes into force 'on a day or days to be fixed by order of the Commissioner'; no commencement order was retrieved, so in-force status is unverified; Rules of the Law Society of the Northwest Territories, R-044-2012: Office consolidation 'current October 7, 2024'; latest amendment listed R-023-2024 (In force April 30, 2024); the consolidation states it 'is not an official statement of the law'; Policy Manual: November 1980; Last Updated: March 11, 2022; Applications: not stated; Lawyer Mobility: not stated; The Complaint Process: not stated",
+   "language": "English; Act and Bill also in French (official bilingual parallel text)",
+   "sha256_original": "9ad126c582ecd8fb5a24976d62c57081b1902e751d64b4c96500cf4a6f6402a0; c147fded194d189623cb7978cfa817e7e6ec6420386eae4358e91d83955f5a34; cfbbe68382e1f28a5e36cc60900f1b69570918d93d362220c9ca772a240a01bc; 03e8fc3681cd180aacc58e71f732c237998ed23f6e2a4e6bc84166a8f2d7aaa5; b7e829b4e7b7b450fcaf2da819bbd7057241afc5a9c5788f72928523bf5084d7; 4bbdcc4edaaf42d2ccdf7298bfc407d30a905cb35999f9a9333d8b6817c0d887; 2edfd6b47e80c433f12175f72d4ed41489d002aa4146bc67a3da3ad0e831055a",
+   "rights": "GNWT Terms of Use notice quoted for the Act consolidation; other documents: no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1125667
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "LSNT Guidelines for the Use of Generative AI in the Practice of Law (non-binding guidance)",
+   "publisher": "Law Society of the Northwest Territories",
+   "url": "https://lawsociety.nt.ca/wp-content/uploads/2025/02/LSNT-Guidelines-for-the-Use-of-Generative-AI-in-the-Practice-of-Law-FINAL.pdf",
+   "edition": "January 2025 (cover date as printed; URL path 2025/02)",
+   "language": "English",
+   "sha256_original": "2429fa18b1e1aefe9c4aacb13d3f9dd88a5e2d69cde233b4bf7153398bb1a545",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 18509
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "LSNT Rules Part 6 (Financial Matters) extract; trust accounts web pages; trust practice advisories and guides",
+   "publisher": "Law Society of the Northwest Territories",
+   "url": "https://lawsociety.nt.ca/wp-content/uploads/2024/10/Law-Society-Rules-Consolidation-2024-10-07.pdf; https://lawsociety.nt.ca/for-lawyers/regulations/trust-accounts/; https://lawsociety.nt.ca/wp-content/uploads/2021/09/Practice-Advisory-Trust-Accounts-and-the-NWT-Law-Foundation-1-2.pdf; https://lawsociety.nt.ca/wp-content/uploads/2021/09/Practice-Advisory-Trust-Conditions.pdf; https://lawsociety.nt.ca/wp-content/uploads/2020/01/LSNT_PracticeAdvisory_BankingProcedures.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/06/Trust-Accounting-101-final-corrected.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/06/Trust-Accounting-FAQs.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/06/Trust-Account-Reconciliation-Overview.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/08/Trust-Account-Shortages-1.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/08/Section-48-Flowchart.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/05/New-and-Expanded-Trust-Reporting-Rules.pdf; https://lawsociety.nt.ca/for-the-public/unclaimed-trust-money/",
+   "edition": "Rules consolidation current October 7, 2024; advisories dated as printed (August 23, 2017; June 28, 2017) or not stated",
+   "language": "English",
+   "sha256_original": "cfbbe68382e1f28a5e36cc60900f1b69570918d93d362220c9ca772a240a01bc; b127fece18991cfcbe58d0c1c0fff8a443b55e8dc5416c5bb59f568af80996ef; 6c85ba3c8d62d17002e4c58c36c0c97b8c8d6dc68fb0229f46622451ae9f9fda; ecfb452c075c5db3e9997ca7fa70dc9f9581c84b8beb7cc0db19f0f84139eb33; 66d5a61a75e2701a836497665c948ff0dce4a9c112fdb0efb3fa9a474bfa98e1; f4ed487ca472987044ff9466166c0ce2f405ecdb75d7f7dbee8a139249a48f71; 1f4b328f6ded2f88b660ff041e0491c81ba1bacff3a5b5afb2e9fa4c54705d0b; 7e6a2c0ccbbb0b6f820ea10f9382d0645b3bd1b2cd4bfddbf75431b66836ee20; 8032ee8e09ab0b0a2edb90a60ecf2a8b75e16f0e06fc83339e566dc21d31e30b; 376c0514371bec9456c30bd66b0687e72581fae391c8e0edadc5574b9685e571; 5c2a553c1a0a46c17b1b93f7ce455657fc8473bb7d05a7ed5e2418321b12c2ab; 859e6f5b3f4d73a3fef474005e8700491af86ccf0a67a061885ac5fe551aae91",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 171966
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Code of Professional Conduct",
+   "publisher": "Law Society of the Northwest Territories",
+   "url": "https://lawsociety.nt.ca/wp-content/uploads/2025/07/Code-of-Conduct-as-amended-June-2025.pdf",
+   "edition": "As amended June 2025",
+   "language": "English",
+   "sha256_original": "a9ecfb8876bce1e7b2e0804c5b88b2b9b675d9de9dcaab9416d9c2b0e2c53f91",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 267068
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "LSNT Discipline Proceedings and Notices - index (6 entries, names omitted)",
+   "publisher": "Law Society of the Northwest Territories",
+   "url": "https://lawsociety.nt.ca/for-the-public/discipline-proceedings-and-notices/",
+   "edition": "not stated",
+   "language": "English",
+   "sha256_original": "1959412a7827e73573d5cdc168c2f532b73fc7cb172febd36b6fc96212120628",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "bytes": 4521
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "LSNT practice advisories (witnesses, file destruction, photocopying); civility expectations; Notices to the Profession 2021-2026",
+   "publisher": "Law Society of the Northwest Territories",
+   "url": "https://lawsociety.nt.ca/wp-content/uploads/2020/01/LSNT_PracticeAdvisory_CommunicatingwithWitnesse.pdf; https://lawsociety.nt.ca/wp-content/uploads/2020/01/LSNT_PracticeAdvisory_DestructionofFiles.pdf; https://lawsociety.nt.ca/wp-content/uploads/2020/01/LSNT_PracticeAdvisory_PhotocopyingFiles.pdf; https://lawsociety.nt.ca/wp-content/uploads/2020/01/LSNT_Expectations-in-Court-Civility_20140228.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/03/NOTICE-Fee-Changes.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/06/NOTICE-SECTION-48-2026-2.pdf; https://lawsociety.nt.ca/wp-content/uploads/2025/06/NOTICE-SECTION-48-2025.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/05/NOTICE-SECTION-48-2024.pdf; https://lawsociety.nt.ca/wp-content/uploads/2023/01/NOTICE-SECTION-48-2023.pdf; https://lawsociety.nt.ca/wp-content/uploads/2021/06/NOTICE-SECTION-48-2021_1-1.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/11/2026-05-18-2026-27-Liability-Insurance-Notice.pdf; https://lawsociety.nt.ca/wp-content/uploads/2025/05/2025-2026-Liability-Insurance-Notice.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/05/20242025-Liability-Insurance-Notice.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/01/NOTICE-TO-PAY-2026.pdf; https://lawsociety.nt.ca/wp-content/uploads/2025/01/NOTICE-TO-PAY-2025-1.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/01/NOTICE-TO-PAY-2024.pdf; https://lawsociety.nt.ca/wp-content/uploads/2023/01/NOTICE-TO-PAY-2023.pdf; https://lawsociety.nt.ca/wp-content/uploads/2022/02/NOTICE-TO-PAY-2022.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/04/2026-AGM-Notice.pdf; https://lawsociety.nt.ca/wp-content/uploads/2025/10/2025-AGM-Election-Notice.pdf; https://lawsociety.nt.ca/wp-content/uploads/2024/10/Notice-of-Election-and-AGM-2024-6.pdf; https://lawsociety.nt.ca/wp-content/uploads/2022/10/Notice-of-Election-and-AGM-2022-1.pdf; https://lawsociety.nt.ca/wp-content/uploads/2021/10/Notice-of-Election-and-AGM-two-members-2021.pdf",
+   "edition": "not stated (dates as printed in each notice)",
+   "language": "English",
+   "sha256_original": "03c3a05ee035f4906f428eb539307f516d9959c541d52377d05b93741b708db0; 21a00540fa5e994e5840ef1eb410d0793124000ac1bbaef2a65a68ce2f3c164f; 4df0fb60c00b5ee88192cbb58d1e79482f1b7a069f86988f5e5aec9caffd696f; e339ede3115dcf441eb9e72fd42530957f1ea625ec3e7aa4f3a7f206ff127ddc; af3b2309ed1de69ea39bd33ea31275e5c3c6373d3b3dccd7e58c152fd1f70a24; 7398e9c9c77cf4e64e7598c85f9e6e8d9b1697dd0bcecc5ebb8c085137d2fa2c; 68fbd6f37e8fdff9229acd4416ef41ab641402e77df8bdb19b6bbfc259b9d5d5; be205c14d513a461a7a04e21889c3c301d3f9ae4610f3f8e3138bd8db4250b5f; 8e3b118205895ede66e887c934078b5c7f1f49659f18e2aba1137fe736b100dc; 938f50ab29f6a0d001395449713de4e806ed49f2f45074effe09888eff423a13; 70b37e1d42615160d413e80be9e113d0c745ffbcf773eb35378fe284cfc8d5bd; e17fcae8680e765de04db42c7f6bfb4bee9542709ccd468a5a5575bce8fb0e2b; 4e2446f84d5e25b371ffaf80aa626739d07f4e4a02ca1671a30820b101dc1b29; 90e63d1763316c1a351de515b897906f771220070bc182be4c1ef692ba3bf36f; 92766bd934effa0dcb517d90826d1e5b7a6a91a7a81db0e13eb2c61a6c7d7daa; 4aef13e7e0fff508174d7187242b5211f615e3e8dce03e2d5e02550285b6d216; 1e20d78e971f4d93c0c4bf723108fef00c5d15e6d2153854ff6b41735adc9c93; 05962c15869c03d72080765def155f2b0dbcc0222868fcc2ea139947745e76bc; 4e2b0b266caba9363fdd7333f59eeaacd85b8d71b0254ea87769eab658ee1824; 972079f42af33833612e868d3c5d3325546d53a464f1c122838a1590524eda8c; 8292df2b333de93bd98f1af01aa270c3ec53b5752b41b16b038012d92685f75a; be49c76be3d0ca0f42f22b4b51ed6fbb5d361d87b7917a16f22d246fab39e3e7; 65a44b769f20d5acfafdfbc58fd8716b9a3df56d3d36abeb4ea65454d28faec8",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 81816
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics opinions - status note (none retrieved)",
+   "publisher": "Law Society of the Northwest Territories",
+   "url": "https://lawsociety.nt.ca/for-lawyers/regulations/practice-advisories/",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "not applicable",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 939
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "LSNT Rules Part 6 Division 2 (Client Identity and Verification) extract; LSNT AML page, memo and CIV guides; FLSC AML guidance",
+   "publisher": "Law Society of the Northwest Territories; Federation of Law Societies of Canada",
+   "url": "https://lawsociety.nt.ca/wp-content/uploads/2024/10/Law-Society-Rules-Consolidation-2024-10-07.pdf; https://lawsociety.nt.ca/anti-money-laundering/; https://lawsociety.nt.ca/wp-content/uploads/2021/06/CHANGES-TO-TRUST-AND-CLIENT-IDENTIFICATION-RULES-004_0.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/06/CLIENT-IDENTIFICATION-AND-VERIFICATION-OVERVIEW-LSNWT.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/06/CIV-Flow-Chart-NWT.pdf; https://lawsociety.nt.ca/wp-content/uploads/2026/06/SOURCE-OF-FUNDS-LSNWT.pdf; https://lawsociety.nt.ca/wp-content/uploads/2021/06/DUAL-PROCESS-INDIVIDUAL-CLIENT-VERIFICATION.pdf; https://lawsociety.nt.ca/wp-content/uploads/2025/03/Spot-Audit-Review-Policy-amended-2024.pdf; https://flsc.ca/wp-content/uploads/2023/05/FAQs-re-AML-CIV-Model-RuleMarch2023.pdf; https://flsc.ca/wp-content/uploads/2023/12/Compliance-Guidance-Dec-2023.pdf; https://flsc.ca/wp-content/uploads/2023/12/Red-Flags-Quick-Reference-Dec-2023.pdf",
+   "edition": "Rules consolidation current October 7, 2024; memo September 3, 2019; FLSC March 2023 and December 2023; others not stated",
+   "language": "English",
+   "sha256_original": "cfbbe68382e1f28a5e36cc60900f1b69570918d93d362220c9ca772a240a01bc; 0d60d998d8fa297343fb79dfeb85b70db8dd564397f43d0808a26e84d87c903a; 25689fce63919cacd37c6ee1076dd8765c0202743d1b0c1d884f5cb42e3ccdc6; 6bdd467bae7f9eb68d3ed8366a3d40566a511a1708575c13d814d931c075579b; 51646636b8adf0c26929043c65a991e1527976f8015376e4a4ea86e87b900256; d1ee113b1bec941ed4d8aa17ddfe471a188a41a86556edfc37132709b3547366; c1b104f725e04aa4eab98f92d3bb214f1bb0bd82b422a12ac4bd4ea7b903ed01; 181962a708a44150329f30fecf581a5c9bd6022e70e3e121817cfb306e4c5c51; 8dcd901262bb61d76599891b98faa3cd00e6a54b4d9c0a2e50b6e3e68a1e6068; 34b1eefd9866e042d76b5ffb37098c1096556f2dd9aadd54468dc40451245618; bc622667d6f7b9301ba660636211cb3739b339600826609bcb68055a26c06f41",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 295873
+  }
+ ],
+ "gaps": [
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No LSNT ethics-opinion series retrieved; practice advisories bundled in guidance.md / client-money.md instead",
+   "where": "https://lawsociety.nt.ca/for-lawyers/regulations/practice-advisories/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Full texts of discipline decisions not bundled (they name individuals and are not anonymised by the publisher); LSNT says full decisions are on CanLII, which was not used. Decision outcomes for File 2023-0566 and File 2024-0593 not on disk.",
+   "where": "https://lawsociety.nt.ca/for-the-public/discipline-proceedings-and-notices/"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "Supreme Court of the NWT AI practice direction retrieved only as a scanned image without a text layer; text not reproduced (no OCR)",
+   "where": "https://www.nwtcourts.ca/en/files/notices-and-directives/sc/Use%20of%20Artificial%20Intelligence%20in%20Court%20Proceeding.October%2029%2C%202025.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "Territorial Court of the NWT AI practice direction listed on the Notices and Directives index but not downloaded",
+   "where": "https://www.nwtcourts.ca/en/files/notices-and-directives/tc/Use%20of%20Artificial%20Intelligence%20in%20Court%20Proceedings%20in%20Territorial%20Court.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Commencement order for Bill 82 (Legal Profession Act, assented October 6, 2023) not retrieved; whether the 1988 Act or the new Act is in force is unverified. Rules amendments after the October 7, 2024 consolidation not retrieved.",
+   "where": "https://www.justice.gov.nt.ca/en/browse/laws-and-legislation/"
+  },
+  {
+   "category": "client-money",
+   "profession": "lawyers",
+   "what": "Revised Accountant Report 2025 linked from the trust page returned HTTP 404",
+   "where": "https://lawsociety.nt.ca/wp-content/uploads/2025/06/Revised-Accountant-Report-2025.pdf"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "No NWT-specific instrument on solicitor-client privilege retrieved (Code s.3.3 confidentiality is in code.md)",
+   "where": "https://lawsociety.nt.ca/for-lawyers/regulations/act-rules-policies/"
+  }
+ ]
+}

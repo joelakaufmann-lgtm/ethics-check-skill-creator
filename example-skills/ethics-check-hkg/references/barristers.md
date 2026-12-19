@@ -1,8 +1,8 @@
 # Hong Kong (SAR of China) · Hong Kong barristers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
-**Live access only.** The [Hong Kong Bar Association Legal Notice, copyright ¶¶ 2–4](https://www.hkba.org/content/legal-notice) prohibits permanent storage of the Bar’s website material. Keep citations and independent analysis only.
+The [Hong Kong Bar Association Legal Notice, copyright ¶¶ 2–4](https://www.hkba.org/content/legal-notice) sets the Bar’s conditions for its website material. No permission has been obtained for bundled Bar texts.
 
 Begin with the [Legal Practitioners Ordinance, Cap. 159](https://www.elegislation.gov.hk/hk/cap159) and the [Hong Kong Bar Association Code of Conduct](https://hkba.org/content/code-conduct). Confirm the version and amendments for the relevant form of practice.
 

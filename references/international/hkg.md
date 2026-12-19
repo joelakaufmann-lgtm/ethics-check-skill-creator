@@ -4,11 +4,9 @@ Source review: 2026-12-12
 
 Identify the local practising status, branch and forum. Check foreign-lawyer registration separately. Keep mainland Chinese practice and Hong Kong practice distinct. Compare the authentic Chinese and English texts where relevant.
 
-**Storage.** Consult Hong Kong sources live. Keep only citations, pinpoints and original practice observations. Do not save source files, copied passages, screenshots, cache entries or OCR output. The [Hong Kong Bar Association Legal Notice, Notice of Copyright ¶¶ 2–4](https://www.hkba.org/content/legal-notice) prohibits permanent storage of its website material and incorporation into publications. Its limited private or internal copying permission is revocable and requires unaltered material and credit to www.hkba.org. Apply to the Bar for other uses. This is a publisher condition. The project extends live-only handling to all Hong Kong resources, including the Law Society’s separate publications.
+**Rights.** The [Hong Kong Bar Association Legal Notice, Notice of Copyright ¶¶ 2–4](https://www.hkba.org/content/legal-notice) prohibits permanent storage of its website material and incorporation into publications without the Bar’s permission. The Law Society’s publications have separate conditions. On 18 December 2026 the project owner decided to collect and bundle Hong Kong texts and to seek permission afterwards. No permission has been obtained. Keep that status with every Hong Kong text and remove a text if its publisher asks.
 
 ## solicitors | Hong Kong solicitors
-
-**Live access only.** Apply the project’s Hong Kong storage rule to all solicitor materials. Record citations and original lessons only.
 
 Use [Hong Kong e-Legislation](https://www.elegislation.gov.hk/hk/cap159) to check the Legal Practitioners Ordinance (Cap. 159), Solicitors’ Practice Rules and Solicitors’ Accounts Rules. Check the version and subsidiary instrument for the act in question.
 
@@ -25,7 +23,7 @@ The [Law Society’s tribunal register](https://www.hklawsoc.org.hk/en/Maintain-
 
 ## barristers | Hong Kong barristers
 
-**Live access only.** The [Hong Kong Bar Association Legal Notice, copyright ¶¶ 2–4](https://www.hkba.org/content/legal-notice) prohibits permanent storage of the Bar’s website material. Keep citations and independent analysis only.
+The [Hong Kong Bar Association Legal Notice, copyright ¶¶ 2–4](https://www.hkba.org/content/legal-notice) sets the Bar’s conditions for its website material. No permission has been obtained for bundled Bar texts.
 
 Begin with the [Legal Practitioners Ordinance, Cap. 159](https://www.elegislation.gov.hk/hk/cap159) and the [Hong Kong Bar Association Code of Conduct](https://hkba.org/content/code-conduct). Confirm the version and amendments for the relevant form of practice.
 

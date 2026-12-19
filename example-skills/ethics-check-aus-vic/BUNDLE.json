@@ -1,0 +1,214 @@
+{
+ "profile": "aus-vic",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "title": "Legal Profession Uniform Law Application Act 2014 (Vic) incl. Schedule 1 Legal Profession Uniform Law (Victoria)",
+   "publisher": "Victorian Government, Office of the Chief Parliamentary Counsel (legislation.vic.gov.au)",
+   "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-10/14-17aa018-authorised.pdf",
+   "edition": "Authorised Version No. 018, incorporating amendments as at 11 October 2023 (register page lists Version 018 in force from 11 Oct 2023)",
+   "language": "en",
+   "sha256_original": "0d27a66d092b3c264dd6288888e25c6b11d283f0da853b2b3ca1549cb95a2874",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/admission-discipline.md",
+   "bytes": 938985
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "title": "VLSB+C AI guidance (joint AI statement, AI for lawyers pages, AI checklists)",
+   "publisher": "Victorian Legal Services Board + Commissioner; joint statement with Law Society of New South Wales and Legal Practice Board of Western Australia",
+   "url": "https://lsbc.vic.gov.au/resources/statement-use-artificial-intelligence-australian-legal-practice; https://lsb.vic.gov.au/sites/default/files/2024-12/Statement%20on%20the%20use%20of%20AI%20in%20Australian%20legal%20practice_2.pdf; https://lsbc.vic.gov.au/lawyers/practising-law/ai-artificial-intelligence-lawyers; https://lsbc.vic.gov.au/ai-lawyers-ways-use-ai-legal-practice; https://lsbc.vic.gov.au/ai-checklist-lawyers; https://lsbc.vic.gov.au/ai-checklist-law-practice-leaders-and-principals",
+   "edition": "Last updated on 09 November 2026; PDF: not stated; Last updated on 16 December 2026; Last updated on 10 November 2026; Last updated on 10 November 2026; Last updated on 10 November 2026",
+   "language": "en",
+   "sha256_original": "b91d5f56f0354124e9f58488dfec68f946a0053f343b205533427b24922cd25e; 389552cc98a56aac221ff224d276718146b54132f62db1031af8d1f4283bd63e; 123486fc0a4e9476976f3e4c89d494a60c3e80e55e0c87ed2d008d137d32078b; 5510f9e950f8803826989a73f10f256ba18b74ff7803464dd487340b29c8d7c3; 7070ac91ad0b14cf8742e11c6fd27532da2293c1b5ae4327a6438e817ecce91e; 78d5c89a915ec5a39995d0d4c81f9cff89d93c3f13ed2578bf30ce6ab85b8250",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/ai.md",
+   "bytes": 72600
+  },
+  {
+   "category": "code",
+   "profession": "barristers",
+   "title": "Legal Profession Uniform Conduct (Barristers) Rules 2015 - status note",
+   "publisher": "not retrieved",
+   "url": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable (nothing bundled)",
+   "status": "status-note",
+   "file": "references/barristers-code.md",
+   "bytes": 1148
+  },
+  {
+   "category": "guidance",
+   "profession": "barristers",
+   "title": "Victorian Bar: Policy Against Discrimination; Ethics Committee Grievance Protocol",
+   "publisher": "The Victorian Bar",
+   "url": "https://www.vicbar.com.au/Common/Uploaded%20files/Policies/Policy-Against-Discrimination.pdf; https://www.vicbar.com.au/Common/Uploaded%20files/Policies/Grievance-Protocol.pdf",
+   "edition": "Date Last Reviewed 15 October 2026; Grievance Protocol last revised 15 October 2026",
+   "language": "en",
+   "sha256_original": "198a453ccb61a988e308d36a2fc0f2f36b03562bf7f073f856e3f8342ac55867; 13babfb6aefe7e05af8135e2ea07a88fa574c35d0b252d2842570fd567069808",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/barristers-guidance.md",
+   "bytes": 37601
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors",
+   "title": "Uniform Law (Victoria) Part 4.2 Trust money and trust accounts; VLSB+C Policy - Grant of Trust Authorisation",
+   "publisher": "Victorian Government (legislation.vic.gov.au); Victorian Legal Services Board + Commissioner",
+   "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-10/14-17aa018-authorised.pdf; https://lsbc.vic.gov.au/sites/default/files/2025-08/Policy%20-%20VLSB%20-%20Grant%20of%20Trust%20Authorisation%20-%202025.pdf",
+   "edition": "Authorised Version No. 018, incorporating amendments as at 11 October 2023 (register page lists Version 018 in force from 11 Oct 2023); policy updated 7 August 2025",
+   "language": "en",
+   "sha256_original": "0d27a66d092b3c264dd6288888e25c6b11d283f0da853b2b3ca1549cb95a2874; a00e687e5731f43d836af4f60306cc73a4c2dfb0d99a58691ecb237a9cf97687",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/client-money.md",
+   "bytes": 64032
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "title": "VLSB+C Register of Disciplinary Action entries and non-lawyer disqualification orders (index, names omitted)",
+   "publisher": "Victorian Legal Services Board + Commissioner",
+   "url": "https://lsbc.vic.gov.au/register-of-lawyers; https://lsbc.vic.gov.au/consumers/registers-lawyers/non-lawyer-disciplinary-action; https://lsbc.vic.gov.au/consumers/registers-lawyers/information-about-lawyer-disciplinary-action",
+   "edition": "register as displayed 2026-12-18",
+   "language": "en",
+   "sha256_original": "f732e8693738cef84a952ff4933333fcad4fb7a392425a8862e9f6c2d345ebe1",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "file": "references/decisions-index.md",
+   "bytes": 119465
+  },
+  {
+   "category": "guidance",
+   "profession": "all",
+   "title": "VLSB+C guidance pages: Rules and Compliance; Avoiding complaints",
+   "publisher": "Victorian Legal Services Board + Commissioner",
+   "url": "https://lsbc.vic.gov.au/lawyers/practising-law/professional-obligations/rules-and-compliance; https://lsbc.vic.gov.au/lawyers/complaints/avoiding-complaints",
+   "edition": "Last updated on 12 July 2024; Last updated on 10 August 2026",
+   "language": "en",
+   "sha256_original": "749ab0a85687601ac2be6ffb5c3a89f8c3811bde4d76d9f82afa81e69c44f5e2; 6b5e457a1ca6eb70207e173ec2e31f118d45b4f7e649e763992d199cc895ce59",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/guidance.md",
+   "bytes": 8699
+  },
+  {
+   "category": "opinions",
+   "profession": "all",
+   "title": "Ethics opinions and rulings - status note",
+   "publisher": "Law Institute of Victoria; The Victorian Bar (not retrieved)",
+   "url": "https://www.liv.asn.au/Web/Content/Resource_Knowledge_Centre/Ethics_Support_Resources/LIV-Ethics/Ethics_Committee_Rulings/Ethics-Committee-Rulings-Search.aspx; https://www.vicbar.com.au/web/EthicsHub",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable (nothing bundled)",
+   "status": "status-note",
+   "file": "references/opinions-index.md",
+   "bytes": 1121
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Evidence Act 2008 (Vic) Authorised Version No. 027; Legal Services Council AML/CTF-related amendments to uniform rules",
+   "publisher": "Victorian Government (legislation.vic.gov.au); Legal Services Council",
+   "url": "https://content.legislation.vic.gov.au/sites/default/files/2024-03/08-47aa027-authorised.pdf; https://legalservicescouncil.org.au/highlights/aml-ctf-related-amendments-to-uniform-rules-.html",
+   "edition": "Authorised Version No. 027, incorporating amendments as at 25 March 2024; LSC page last updated 19 June 2026",
+   "language": "en",
+   "sha256_original": "f36562f7251ed9b6a8a6b11f1fa82a20e0642e159a0233333ed1facaeaeecfbe; 785228e7755b27454b0a60ab1db4f677bd1b8bd4ea51a330eeb1d30a6313204b",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "file": "references/privilege-aml.md",
+   "bytes": 384723
+  },
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015 (as at 1 July 2026, WA register copy)",
+   "publisher": "Parliamentary Counsel's Office, Western Australia (www.legislation.wa.gov.au)",
+   "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49658.pdf/$FILE/Legal%20Profession%20Uniform%20Law%20Australian%20Solicitors%20Conduct%20Rules%202015%20-%20%5B00-b0-00%5D.pdf?OpenElement",
+   "edition": "As at 01 Jul 2026, Official Version [PCO 00-b0-00]",
+   "language": "en",
+   "sha256_original": "36eb51726517c8643d57106b6b28a37484e15d66082fb1ed7dd4375a3a8a44c5",
+   "rights": "Rights: the document prints the notice \"© State of Western Australia 2026. This work is licensed under a Creative Commons Attribution 4.0 International Licence (CC BY 4.0). To view relevant information and for a link to a copy of the licence, visit www.legislation.wa.gov.au. Attribute work as: © State of Western Australia 2026.\"",
+   "status": "bundled",
+   "file": "references/solicitors-code.md",
+   "bytes": 91406
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "Legal Profession Uniform Conduct (Barristers) Rules 2015 text (NSW register refused HTTP 403; Victorian Bar node URLs 404)",
+   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "what": "Legal Profession Uniform Admission Rules 2015 text (NSW register refused HTTP 403)",
+   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0240"
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors",
+   "what": "Legal Profession Uniform General Rules 2015 (trust account rules) text (NSW register refused HTTP 403)",
+   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0246"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth) text (Federal Register served a script-only shell)",
+   "where": "https://www.legislation.gov.au/Details/C2026C00447"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors",
+   "what": "Text of the Legal Profession Uniform Legal Practice (Solicitors) Amendment Rules 2026 and Australian Solicitors' Conduct Amendment Rules 2026 as published on the NSW register (not fetched)",
+   "where": "https://legalservicescouncil.org.au/highlights/aml-ctf-related-amendments-to-uniform-rules-.html"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "Supreme Court of Victoria SC Gen 25 practice note on AI and 2024 AI guidelines (court firewall HTTP 403)",
+   "where": "https://www.supremecourt.vic.gov.au/areas/legal-resources/practice-notes/sc-gen-25-the-use-of-artificial-intelligence-by-court-users"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "County Court of Victoria AI practice note (practice-notes page HTTP 404 in this run)",
+   "where": "https://www.countycourt.vic.gov.au/practice-notes"
+  },
+  {
+   "category": "ai",
+   "profession": "barristers",
+   "what": "Victorian Bar guidance on the ethical use of generative AI (referred to on the VLSB+C AI page; not retrieved)",
+   "where": "https://www.vicbar.com.au/"
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "what": "Law Institute of Victoria Ethics Committee rulings (HTTP 403 challenge)",
+   "where": "https://www.liv.asn.au/Web/Content/Resource_Knowledge_Centre/Ethics_Support_Resources/LIV-Ethics/Ethics_Committee_Rulings/Ethics-Committee-Rulings-Search.aspx"
+  },
+  {
+   "category": "opinions",
+   "profession": "barristers",
+   "what": "Victorian Bar Ethics Committee rulings and ethics bulletins (not located; script-rendered hub)",
+   "where": "https://www.vicbar.com.au/web/EthicsHub"
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "what": "Full reasons of VCAT (Legal Practice List) and Supreme Court of Victoria disciplinary decisions (not reached on an official host in this run)",
+   "where": "https://www.vcat.vic.gov.au/"
+  }
+ ]
+}

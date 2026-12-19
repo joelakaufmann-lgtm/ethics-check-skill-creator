@@ -1,6 +1,6 @@
 # United Arab Emirates (onshore) · advocates (المحامون)
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Check the Arabic original and amendments to [Federal Decree-Law No. 34 of 2022](https://uaelegislation.gov.ae/en/legislations/1566/download), Cabinet Resolution No. 8 of 2025 (implementing regulation) and [قرار مجلس الوزراء رقم (9) لسنة 2025, ميثاق عمل مهنة المحاماة والاستشارات القانونية](https://uaelegislation.gov.ae/ar/legislations/2794). Confirm the roll, court level and authority to appear. Confirm the actual rights of audience before analysing duties to the court.
 

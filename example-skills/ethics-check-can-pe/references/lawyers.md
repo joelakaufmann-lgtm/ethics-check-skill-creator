@@ -1,6 +1,6 @@
 # Prince Edward Island (Canada) · Prince Edward Island lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Use the [Law Society of Prince Edward Island regulation page](https://lawsocietypei.ca/regulation) for the Legal Profession Act, Regulations and PEI Approved Code of Conduct. Check revision history against the [October 2023 edition hosted by the Federation](https://flsc.ca/wp-content/uploads/2024/07/PEIs-Approved-Code-of-Conduct-October-6-2023.pdf).
 

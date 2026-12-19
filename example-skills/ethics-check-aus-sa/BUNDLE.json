@@ -1,0 +1,162 @@
+{
+ "profile": "aus-sa",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "title": "Legal Practitioners Act 1981 (SA); Legal Practitioners Regulations 2014 (SA); Rules of the Legal Practitioners Education and Admission Council 2018; SACAT Guidelines (Disciplinary Complaints; Reviews of LPCC Decisions)",
+   "publisher": "South Australian Legislation; Courts Administration Authority of South Australia (LPEAC Rules); South Australian Civil and Administrative Tribunal",
+   "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/legal-practitioners-act-1981/current/1981.59.auth.pdf ; https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/legal-practitioners-regulations-2014/current/2014.67.auth.pdf ; https://www.courts.sa.gov.au/wp-content/uploads/wp-download-manager-files/court-rules/07-lpeac-rules/LPEAC%20Rules%202018.docx ; https://www.sacat.sa.gov.au/__data/assets/pdf_file/0005/1446188/Disciplinary-Matters-Legal-Practitioners-Complaints.pdf ; https://www.sacat.sa.gov.au/__data/assets/pdf_file/0006/1446189/Review-of-Legal-Profession-Conduct-Commissioner-decisions.pdf",
+   "edition": "Act Version 1.9.2026; Regulations Version 1.7.2020; LPEAC Rules amended to 20 November 2025; SACAT guidelines September 2026",
+   "language": "en",
+   "sha256_original": "25cfbdd7cdaca0d571e4987c35823cedf228606cc17b52c6f08db786653b1396; a2bb7ab7752e38d465abbb8aff601007ae9e9345d43cbe7a79e8f77cb3e732a0; a2bf149ca669318fd49526688ccd6a1ad3c485358b9ffd0fa8420584b99cf067; 10909a19dec859f0db00886d0bc956c82e9d8fa23d0fcb7d5a8a62ae7d7ed9e9; ffd87f3c2c8651620cebddf332e46be7a14b9030a20cc80bbce1fb3dc760bcca",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/admission-discipline.md",
+   "bytes": 1007268
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "title": "Guidelines concerning the use of Generative artificial intelligence in litigation in South Australian Courts; self-represented litigants information sheet; CAA, SAET and Law Society SA notices",
+   "publisher": "Supreme Court of South Australia / Courts Administration Authority of South Australia; South Australian Employment Tribunal; The Law Society of South Australia",
+   "url": "https://www.courts.sa.gov.au/wp-content/uploads/download-manager-files/Generative%20AI%20Guidelines.pdf ; https://www.courts.sa.gov.au/wp-content/uploads/download-manager-files/Gen%20AI%20Information%20Sheet%20for%20Self-Represented%20Litigants.pdf ; https://www.courts.sa.gov.au/2025/12/24/guidelines-concerning-the-use-of-generative-artificial-intelligence-in-litigation-in-south-australian-courts/ ; https://www.courts.sa.gov.au/2026/01/19/supreme-court-issues-guidelines-for-the-use-of-generative-ai/ ; https://www.saet.sa.gov.au/2026/06/25/saet-adopts-supreme-court-gen-ai-guidelines/ ; https://www.lawsocietysa.asn.au/site/news-media-and-advocacy/recent-advocacy-notes/supreme-court-issues-artificial-intelligence-guidelines.aspx",
+   "edition": "Guidelines apply on and from 1 January 2026",
+   "language": "en",
+   "sha256_original": "3bae44872330ebb1ae8d19bb901c00b748188e98bf3a8636e9914e8ae7ab4204; 974fa5eef71ab195d51c387b5db6776f20b7843e6bfb35390940ed2e724bcaf3; 1b0db1485fa224428c1a1b0e1e22a4a5d898644c7d788e55d98bcb94d19dd407; 49dc4fc622938f4f3d388a9367d503f728750c63c013a04638756c5a93327915; 5971577e92081a4b63a46f95f902011f38582cd774824229c0659037975e4e34; e63401b904a5470cc7a7173c0d95fa3235510d450ace3232bbe9f883e136e17b",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/ai.md",
+   "bytes": 69663
+  },
+  {
+   "category": "client-money",
+   "profession": "all",
+   "title": "Legal Practitioners Act 1981 (SA) Schedule 2; Legal Practitioners Regulations 2014 (SA) Part 6",
+   "publisher": "South Australian Legislation",
+   "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/legal-practitioners-act-1981/current/1981.59.auth.pdf ; https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/legal-practitioners-regulations-2014/current/2014.67.auth.pdf",
+   "edition": "Act Version 1.9.2026; Regulations Version 1.7.2020",
+   "language": "en",
+   "sha256_original": "25cfbdd7cdaca0d571e4987c35823cedf228606cc17b52c6f08db786653b1396; a2bb7ab7752e38d465abbb8aff601007ae9e9345d43cbe7a79e8f77cb3e732a0",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/client-money.md",
+   "bytes": 127257
+  },
+  {
+   "category": "code",
+   "profession": "all",
+   "title": "South Australian Legal Practitioners Conduct Rules (amended 1 June 2026; plus superseded 1 January 2022 edition)",
+   "publisher": "The Law Society of South Australia (2026 file hosted by the South Australian Bar Association)",
+   "url": "https://sabar.org.au/wp-content/uploads/2026/06/SA-Legal-Practitioners-Conduct-Rules-1-June-2026.pdf ; https://assets.informz.net/lssa/data/images/Website/Misc/SALPCR%20-%201%20January%202022.pdf",
+   "edition": "amended 1 June 2026 (current); 1 January 2022 (superseded)",
+   "language": "en",
+   "sha256_original": "248750e5e82f8ed6970837181758496ac39cb1c6b2373eaa987839eb9fb991bf; 8f905c9678ba6d3e183f554638457bcb9c10aac0438e5762c1ca355d901a380a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/code.md",
+   "bytes": 319856
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "all",
+   "title": "Register of Disciplinary Action (Disciplinary Register) - index without practitioner names",
+   "publisher": "Legal Profession Conduct Commissioner (South Australia)",
+   "url": "https://lpcc.sa.gov.au/consumers/disciplinary-register",
+   "edition": "register as displayed on 2026-12-18",
+   "language": "en",
+   "sha256_original": "page 1: a91f58b37d6386c0559855f8f55cc239f42d04805a66d79a6afd0589969d2ddb; page 2: e9c69d3055853a6912b03df9a2e05c221090916aad5122a64ecdae22b61b5dbd; page 3: 247c437e9fac4488988876faea52fcbad0ff3beced2229b7ea74b6aedff7a600; page 4: f5e9d66b79be20761aa8c37006c378bf654f340effb412aa2b1338552ab4f025; page 5: eb594c66d2d0471eef765d3d7707b81450fbd4f225445ac1c3d1153dc5a5cc8e; page 6: a2ade54c9d2090e44dbed16122bd4405574ae61f14a87d2cee665367ef682337; page 7: dd6ac6a1255030ce3f7439d095b038b1aa622a0b2c0b749884946b6a63a8857c; page 8: 6bbb5924e765cdb5d6be03fc7f9d63472ea033151cb5acc577383a0a7b8603ce; page 9: 6c729b9b4aee5e5461474b9ab1b0e58e37fd59269451184233f8b7bd71fa2fff; page 10: 7e692657136b72813aa038615e3b37a8f47b9b33cbcda66a2bacac8eae20620f; page 11: 73ba043b4094e013bd0cf795c5bb1fefad61441ba845b593acb2c18b525410fc; page 12: f4c4a87d711f4df69a770b25cb863c2821607d231ae7f057c7a18e6c8ab3aa94; page 13: 3293f46ec2e0eae8ac49e43b91429b098b5fa3ee1aa13f140f47cfdcb263b036; page 14: d5c3d9c4c1d8719949191e6bc8e60ece4b84b3722dea260d3fea1e6318e0ad77; page 15: 0da7968fb6a12187c627c9f1673fb3502ac341098d5505a52b252902e48e5808; page 16: c4d3cbbccf07a34449b9c2f4c367f9252b2a0264482f745e52fb5725f6611d62; page 17: a2c38e4fe5d01dfe27536bff12a37a139c4cbce803de1bef87cde3df044595d3; page 18: 90ceb484ee6ce5690c77b71e77cf5b7756033bc1ad58e43ce33904724304e41e; page 19: 7a3bb8d6f57fe3063dab9960409d1dc4af2297508622bbc4a798d52aeb502317; page 20: 89f523e65261d34080c67adc040c75527d10affd866620b28f3e52ac84c348d6; page 21: 2d69d020c916362543c887ac77cd39936ed4f39ed60077d924aebf7791c36cc9; page 22: bc758380953e3af49eda683fa3f23076e2f0c4a6b291c43c042c43669a9dd304; page 23: 97cd6a21b42496cdff8bd70b26f2410f04b140bf8d69cdd85204177b8183f670; page 24: e4ae3fed042ca4bd8a20d6aadc30cd3040e3144bc65357272c36026b1503e03f; page 25: 911357867025d56bd4994e0df2952b94752539230ef9cf08e05af248526098d6; page 26: e51ff1753f52861bfc399e7f137fa03be63cbe99824f364f9c00862b8572ed4b; page 27: 92cd18a6ce6d5d1217e53cbcbf127ccf446e5430684bf4ec03ac3aee583aaccc; page 28: 0f1fed21a4026570f93b8b68a429b10da6ec1d5f0d9f7d38c20926eb3f0a8174; page 29: 619533e9ecb7110b45a4a1bf926cbfc5db96dd49faa76a183f219661808f5b36; page 30: 8d04c0a5c414804f49de03cd1b30c4163ba78f1ad6525befaa2a33d076b5f094; page 31: 0d9125769ed495d2742e618945d42aedcd36e5cbae600a0efbbd9fbc86eaaabe; page 32: d6c66a3e095a5ae59e4904282c6aa6e9b6738de9b8ad36c7b61f431f095dc98b; page 33: 9ce1878d39320328c152ba867d7430640ee0868528f00c6e8ada740eeaf9fc05; page 34: 6cf313ec8d3c9882fee95304ccc127586f250a80f8a8a6f0ac7b81d7d857cd93; page 35: a25df96c4a94885a0a5a901ff1b4b979e44a4b84980a048d1fdc3770ca5ad394; page 36: 5bef56e9989f9de2997c8e3346908a4240c7ef3dda82b5263da4b143f13846c1; page 37: a33de4405d43048c1bb741e7d1c54d32f07278b468949d133005890ae12e6f74; page 38: 5492c2bcb0fb85fa8fb4c53fd82b36665d7ede9e93b32396c84d074b80b71fbd; page 39: b4f3977e913a07692000ef662f323a445dec773dd82b11bc0319b87581765a11; page 40: b119e14b42267fc72e8cd58bcf0b9729499df17bc6fddc8f895b5486871a1070; page 41: 35857f660cb51203d2d5c3215ada4091f20a5c2e82733415a078b33412b2bec2; page 42: 23a3bb5bf6a40b558fdfb7baa3c48cfa648d2ac88fd02f159f935c9dc1c3b2d9; page 43: 02b8ad11da30f00a81248da216b0862fc5f2864802bdafbc01721c0ba0299ab8",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 65503
+  },
+  {
+   "category": "guidance",
+   "profession": "all",
+   "title": "Law Society of South Australia: Ethical Guidance; SALPCR web page. South Australian Bar Association: limited liability disclosure fact sheet; Professional Standards Scheme 2022",
+   "publisher": "The Law Society of South Australia; South Australian Bar Association",
+   "url": "https://www.lawsocietysa.asn.au/site/for-legal-practitioners/practitioner-services-and-support/ethical-guidance.aspx ; https://www.lawsocietysa.asn.au/site/for-legal-practitioners/working-as-a-legal-practitioner/south-australian-legal-practitioners-conduct-rules.aspx ; https://sabar.org.au/docs/PSC_Disclosure_Fact_Sheet.pdf?_t=1587051668 ; https://sabar.org.au/South%20Australian%20Bar%20Association%20Professional%20Standards%20Scheme%20Instrument%202022.pdf",
+   "edition": "not stated (web pages retrieved 2026-12-18); Professional Standards Scheme commencing 1 July 2022",
+   "language": "en",
+   "sha256_original": "bf767f05408636e363c07fc0365c48b05e5e206e00bb34ed0e9eaae00a064b4f; a6ce0cdaf24aa2fd4741bad2faf3cdabe8fe6f8549a60bba4197bbaa89a867e5; f0bbbd6f63fea8c5042cdecb50e2e2e84f4e610a5fd49ab0ea4fa362cfcab643; 45e9b57c4a87374057e1bdcd46b993839cae1a58a4a859620cf0766ee463acba",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/guidance.md",
+   "bytes": 39876
+  },
+  {
+   "category": "opinions",
+   "profession": "all",
+   "title": "Ethics opinions - none retrieved",
+   "publisher": "The Law Society of South Australia",
+   "url": "https://www.lawsocietysa.asn.au/site/for-legal-practitioners/practitioner-services-and-support/ethical-guidance.aspx",
+   "edition": "",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "file": "references/opinions-index.md",
+   "bytes": 1035
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Evidence Act 1929 (SA)",
+   "publisher": "South Australian Legislation",
+   "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/evidence-act-1929/current/1929.1907.auth.pdf",
+   "edition": "Version: 3.12.2026",
+   "language": "en",
+   "sha256_original": "4e55d84db2cdebfa56bcfd574923c52312dedad30b8723532868c1f4f5cdd3af",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/privilege-aml.md",
+   "bytes": 339905
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "all",
+   "what": "A clean text layer of the 1 June 2026 Conduct Rules: the SABA-hosted PDF drops words containing apostrophes; the Law Society of South Australia \"Download the current Rules\" resource returned a script viewer shell",
+   "where": "https://www.lawsocietysa.asn.au/resource?resource=132"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "what": "Legal Practitioners Disciplinary Tribunal Rules (register page returned a navigation shell with no PDF link)",
+   "where": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fr%2Flegal%20practitioners%20disciplinary%20tribunal%20rules"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "what": "Supreme Court of South Australia admission rules / practice material (not searched in this run)",
+   "where": "https://www.courts.sa.gov.au/rules-forms-fees/rules/"
+  },
+  {
+   "category": "opinions",
+   "profession": "all",
+   "what": "Law Society of South Australia Ethics and Practice member resources and any ethics-opinion series (sign-in required)",
+   "where": "https://www.lawsocietysa.asn.au/site/for-legal-practitioners/practitioner-services-and-support/ethical-guidance.aspx"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth) and AML/CTF Rules (Federal Register of Legislation returned a script-only shell and HTTP 500)",
+   "where": "https://www.legislation.gov.au/C2006A00169/latest/text"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "Rules-of-Court amendment (UCR / USSR / JCR) giving force to the Generative AI Guidelines: not located on the Supreme Court rules index page",
+   "where": "https://www.courts.sa.gov.au/rules-forms-fees/rules/supreme-rules/"
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "what": "Full text of disciplinary decisions not bundled (they name practitioners); 10 saved decision PDFs are image-only scans; 87 register links to older decision files were not downloaded",
+   "where": "https://lpcc.sa.gov.au/consumers/disciplinary-register"
+  }
+ ]
+}

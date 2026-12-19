@@ -1,0 +1,222 @@
+{
+ "profile": "are-adgm",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "litigation",
+   "title": "ADGM Courts Practice Direction 2 - Commercial and Civil Claims",
+   "publisher": "ADGM Courts (Abu Dhabi Global Market Courts)",
+   "url": "https://assets.adgm.com/download/assets/Practice+Direction+2+-+Commercial+and+Civil+Claims+-+17102025.pdf/5c82008e45ca11efa420ae00860b11ec",
+   "edition": "\"Date re-issued: 17 October 2025\"",
+   "language": "English",
+   "sha256_original": "73185daa3696c38d2e8a45282cdc424270662ed4913334d8acbaaed1d2a0dc1b",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 2221
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "providers",
+   "title": "Commercial Licensing Regulations 2015 (Client Money) Rules 2021 | Guidance on Client Money",
+   "publisher": "Abu Dhabi Global Market (Board of Directors), published by ADGM | ADGM Registration Authority",
+   "url": "https://assets.adgm.com/download/assets/ADGM1547_23208_VER17032021.pdf/3367a57e683d11ef90eb6e431e1ed252 | https://assets.adgm.com/download/assets/Guidance+on+Client+Money.pdf/66c2de8c683a11ef8c5e5ae71d2eb26a",
+   "edition": "\"Date of Adoption: 17 March 2021\" | \"April 2021\"; footer prints \"VER1.0-08042021\"",
+   "language": "English",
+   "sha256_original": "02ece591a46767e63922a68266ffbfc05d256af8fa59f55080b244169062d419 | 7d9d6bbb9cac6ca77e14269908386d492c6cd967c3ed413fe19f0a936295ee45",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 31761
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "all",
+   "title": "Index of ADGM Courts judgments and FSRA / RA regulatory actions on disk",
+   "publisher": "ADGM Courts; ADGM FSRA; ADGM Registration Authority",
+   "url": "https://www.adgm.com/adgm-courts/judgments",
+   "edition": "listings as at 2026-12-18",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 22027
+  },
+  {
+   "file": "references/litigation-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "litigation",
+   "title": "ADGM Courts, Civil Evidence, Judgments, Enforcement and Judicial Appointments Regulations 2015 | ADGM Courts, Civil Evidence, Judgments, Enforcement and Judicial Appointments Regulations 2015 - Amendment No. 1 of 2025 | ADGM Court Procedure Rules 2016 | ADGM Court Procedure Rules 2016 - Amendment No 1 of 2025 | ADGM Courts Practice Direction 1 - General",
+   "publisher": "Abu Dhabi Global Market (Board of Directors), published by ADGM | Abu Dhabi Global Market (Board of Directors), published by ADGM | ADGM Courts (Abu Dhabi Global Market Courts) | ADGM Courts (Abu Dhabi Global Market Courts) | ADGM Courts (Abu Dhabi Global Market Courts)",
+   "url": "https://assets.adgm.com/download/assets/AMENDED+Courts+Regulations+2015+-+17102025+%28FINAL%29.pdf/ae7e4a5045b611efbd775aec9993a0bd | https://assets.adgm.com/download/assets/ADGM+Courts+Regulations+Amendment+No+1+of+2025+-+17102025.pdf/0e2b9956a9c211f0acd7fe4ed3b1ad4c | https://assets.adgm.com/download/assets/ADGM+Courts+Procedure+Rules+2016+-+17102025.pdf/1b6518d245b811efb94f2ac4d0cba84b | https://assets.adgm.com/download/assets/ADGM+Court+Procedure+Rules+Amendment+No+1+of+2025+-+17102025.pdf/0db16636a9c211f083aeea7ed917f1d8 | https://assets.adgm.com/download/assets/Practice_Direction_1_-_General_-_30112023.pdf/5c94ecf845ca11ef85d2d62f372d3f2f",
+   "edition": "\"Date of Enactment: 17 December 2015\"; file published as \"AMENDED Courts Regulations 2015 - 17102025 (FINAL)\"; page footers print amendment dates | \"Date of Enactment: 17 October 2025\" | \"Date of Enactment: 30 May 2016\" as printed; file published as \"ADGM Courts Procedure Rules 2016 - 17102025\" | \"Date of Enactment: 17 October 2025\" | \"Date re-issued: 30 November 2023\"",
+   "language": "English",
+   "sha256_original": "0e23c58b8699db7f4eefc1c4a825d95ae67e89700d6424042cef4de91120e203 | a5287c46945d2c12b5ba51d4e3c4a61b44ff51d7fb28bc3e50ae54b8b5383c62 | f6f06d494067e3ecd49a225b47050783b586376e7cf22676135df032975414fe | fd3a226a3d6aa5d0e1de034c1618f158348824080ca8fa974ea240d81f54b26b | 084bfb9c29c41fc3437b17fd859a5ff1d9f1c8a5af4bdd4080c0619621a395cd",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 886039
+  },
+  {
+   "file": "references/litigation-code.md",
+   "category": "code",
+   "profession": "litigation",
+   "title": "ADGM Courts Rules of Conduct 2016 | Litigation Funding Rules 2019 | Litigation Funding Rules 2019 - Amendment No. 1 of 2023",
+   "publisher": "ADGM Courts (Abu Dhabi Global Market Courts)",
+   "url": "https://assets.adgm.com/download/assets/Rules+of+Conduct+2016.pdf/e0915fc245c611ef822ad62f372d3f2f | https://assets.adgm.com/download/assets/ADGM+Courts+Litigation+Funding+Rules.pdf/1696ad2a45b811ef807afe5af52a5a7b | https://assets.adgm.com/download/assets/ADGM+Courts+Litigation+Funding+Rules+2019+Amendment+No+1+of+2023.pdf/1b076bc445b811efbb390611bf0b8f20",
+   "edition": "\"Date issued: 30 May 2016\"; the page footer prints \"Amended 9 March 2020\"; the ADGM Courts legislation page lists no separate amending instrument | \"Date of Enactment: 16 April 2019\"; \"Amended 13 December 2023.\" | \"Date of Enactment: 13 December 2023\"",
+   "language": "English",
+   "sha256_original": "61e46798abb9e864f1ab8c9e3f358292584d2d546d478e3bf681ee3a49ad235b | d28f7bae120cf8c5bd032925e4460c6e5471935259b99ddd6226864a00f558b3 | 3fb41ad2aa7cee358c12572d69c3a3779f24b41782d25c3a829a1f8d95a5b9f6",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 30499
+  },
+  {
+   "file": "references/litigation-guidance.md",
+   "category": "guidance",
+   "profession": "litigation",
+   "title": "ADGM Courts Practice Direction 9 - Costs | ADGM Courts Practice Direction 2 - Commercial and Civil Claims",
+   "publisher": "ADGM Courts (Abu Dhabi Global Market Courts)",
+   "url": "https://assets.adgm.com/download/assets/Practice+Directon+9+-+Costs+-+17102025.pdf/55944ee445ca11efbb0f2ac4d0cba84b | https://assets.adgm.com/download/assets/Practice+Direction+2+-+Commercial+and+Civil+Claims+-+17102025.pdf/5c82008e45ca11efa420ae00860b11ec",
+   "edition": "\"Date re-issued: 17 October 2025\" | \"Date re-issued: 17 October 2025\"",
+   "language": "English",
+   "sha256_original": "176a0e940f4b779999ef4bbb647a56a9e2fb1d9bb077bc0623f74a221c315ae9 | 73185daa3696c38d2e8a45282cdc424270662ed4913334d8acbaaed1d2a0dc1b",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 171949
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "all",
+   "title": "No ethics-opinion series identified",
+   "publisher": "not applicable",
+   "url": "https://www.adgm.com/adgm-courts/legislation-and-procedures",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "status note written by the builder; no publisher text",
+   "status": "status-note",
+   "bytes": 941
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Anti-Money Laundering and Sanctions Rulebook (AML) (VER11.210526) | Common findings identified from DNFBP AML / TFS onsite assessments in 2025 | Thematic Review on Anti-Money Laundering and Counter Financing of Terrorism (AML/CFT) - Common Findings Report | ADGM Quick Guide for DNFBPs - Targeted Financial Sanctions (TFS) | AML/CFT/CPF Obligations | FCCP Notice No. FSRA/FCCP/62/2026 - Guidance on Business Risk Assessment | Notice No. FSRA/FCCP/172/2025 - Update on UAE Federal Anti-Money Laundering (AML), Combating the Financing of Terrorism (CFT) and Financing of Illegal Organizations Legislative Framework | Notice No. FSRA/FCCP/ 91/2025 - Updated on Targeted Financial Sanctions (TFS) Guidance | Money Laundering & Terrorist Financing Risk Assessment of ADGM Legal Persons & Arrangements",
+   "publisher": "ADGM Financial Services Regulatory Authority (FSRA) | ADGM Registration Authority | ADGM Registration Authority | ADGM Registration Authority | ADGM (FSRA AML Rulebook slides) | ADGM Financial Services Regulatory Authority (FSRA) | ADGM Financial Services Regulatory Authority (FSRA) | ADGM Financial Services Regulatory Authority (FSRA) | ADGM Registration Authority",
+   "url": "https://assets.adgm.com/download/assets/Anti-Money+Laundering+and+Sanctions+Rules+and+Guidance+AML+20231221.pdf/6a0053227a6911ef819fe625b52cf370 | https://assets.adgm.com/download/assets/2025+DNFBPs+Common+Findings+Report.pdf/0eea12d2633011f1a0b82e0982e2c224 | https://assets.adgm.com/download/assets/2024+DNFBPs+Thematic+Review+-+Business+Risk+Assessment+and+SARSTRs.pdf/2ded8fb2acbe11ef87d2c66409412044 | https://assets.adgm.com/download/assets/20250326_ADGM_DNFBPS-Targeted-Financial-Sanctions.pdf/f6a2c39e589711efad3efae754f5c2c4 | https://assets.adgm.com/download/assets/Key+AML+CFT+CPF+Obligations.pdf/28cd2c304a9d11f1b7250e13429a42cc | https://assets.adgm.com/download/assets/FCCP-Notice+No.+62+of+2026+-+Guidance+on+BRA.pdf/232da8dc3a3e11f1a0e0e233136507dc | https://assets.adgm.com/download/assets/FCCP+Notice+No.+172+of+2025+%E2%80%93+Update+on+the+UAE+Federal+AMLCFT+Legislative+Framework.pdf/9c2bb5f2d4be11f0b290ee95f3fd0371 | https://assets.adgm.com/download/assets/FCCP-Notice+No+91+of+2025+Updated+on+TFS+guidance.pdf/bd990286660911f08b13d2db37c833f6 | https://assets.adgm.com/download/assets/ADGM+Legal+Persons+%26+Arrangements+Risk+Assessment+Report+-+2026+Update.pdf/4efe62f0477a11f1a8746645bd80e816",
+   "edition": "\"AML VER11.210526\" printed on every page (file name dated 20231221); currency against later versions not verified | \"Date: June 2026\"; \"Reference no.: ADGM/RA/ME/LET/6558\" | not stated (the text says the review was \"Initiated in June 2024\") | \"March 2025\" (printed in the footer) | \"21.04.26\" | \"10 April 2026\" | \"Date: 08 Dec 2025\" | \"21 July 2025\" | \"May 2026\"",
+   "language": "English",
+   "sha256_original": "56014d44c49aa0c0c5360c80ebc742fa875fa9411d67d3ec6bb41eb38983d480 | 3e49c1ed2afe3857bc1addfc7af65f08ecdd0baf648adcfca4882aefd1f6af1b | bfc3f25b2179886293a93922c455b5626c2b64f55b87ecc52144f10ebf31e649 | dfeb86d1aadba97bab2736035a9a34dda680efdd87238dacf8e0cecfe8c96941 | cf0fcbaf9bb99316a5c6c2ad98d957630f01ba96a6ae72c5d3736bc95b874c87 | 9cc557884bb4720f852b299d11e61a3bf5c4364243765b2ce724b99328fedc3e | d22a6836dbc21512edccd92e9654a2489e48839b1fbe4f1f39185b4ff1795d1a | b15282d25da7c62dc6388b6c1f94d5c168a8560e45c9ae1f9432a6ebe11436ba | 21a8a440eb1c5e77c6a3ab87e89cfb67b0e9d2d5574d6aa7cc8eb9a50b050ddd",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution. | no permission obtained; publisher terms not reviewed for redistribution. | no permission obtained; publisher terms not reviewed for redistribution. | no permission obtained; publisher terms not reviewed for redistribution. | the slides print \"Confidential\" and \"©ADGM 2024\" on their pages although published on the public ADGM website; no permission obtained; publisher terms not reviewed for redistribution. | no permission obtained; publisher terms not reviewed for redistribution. | no permission obtained; publisher terms not reviewed for redistribution. | no permission obtained; publisher terms not reviewed for redistribution. | no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 444250
+  },
+  {
+   "file": "references/providers-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "providers",
+   "title": "Enforcement and Disqualification Manual",
+   "publisher": "ADGM Registration Authority",
+   "url": "https://assets.adgm.com/download/assets/Decision+Procedures+Disqualification+and+Enforcement+Manual+October+2025.pdf/2985529a612111efbfe5465da21f1fc6",
+   "edition": "\"October 2025\"",
+   "language": "English",
+   "sha256_original": "b12bed0044716809b984c3cb140feae1014ed2cf1445fda3966f24cae53e5630",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 149961
+  },
+  {
+   "file": "references/providers-code.md",
+   "category": "code",
+   "profession": "providers",
+   "title": "Legal Services | ADGM Registration Authority Publishes Enhanced Controls for Legal, Tax and Company Service Providers",
+   "publisher": "ADGM Registration Authority",
+   "url": "https://www.adgm.com/operating-in-adgm/legal-services | https://www.adgm.com/media/announcements/adgm-registration-authority-publishes-enhanced-controls-for-legal-tax-and-company-service-providers",
+   "edition": "page states \"Prescribed requirements for the provision of legal services were introduced on 28 October 2025.\" | \"ADGM RA: 16 Oct 2025\"",
+   "language": "English",
+   "sha256_original": "dc6c67d0dc5eef699823ed3ea777696ae7fc547bd84a768c96af460a144a86e5 | f63f42116be462e06d88015c4134b982df67e988b8ead8eb69e337496ce23ad0",
+   "rights": "the web page prints \"© 2026 ADGM. All rights reserved.\"; no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 18493
+  },
+  {
+   "file": "references/providers-guidance.md",
+   "category": "guidance",
+   "profession": "providers",
+   "title": "Registration Authority - Regulatory Priorities 2025-2026",
+   "publisher": "ADGM Registration Authority",
+   "url": "https://assets.adgm.com/download/assets/RA+Regulatory+Priorities+Report+2025-26+Single.pdf/7f30082e609011f09f3eca751c8b772c",
+   "edition": "\"2025-2026\"",
+   "language": "English",
+   "sha256_original": "702cb8f9d93cb830f368be67b45df6a2ba7cc601ea8205e6ea80f1b388ca9889",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 24200
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "providers",
+   "what": "Enacted text of the Commercial Licensing Regulations (Conditions of Licence and Branch Registration) Rules 2025(A)/(B), including Schedule 2 conditions for legal service providers (HTTP 403 on the official rulebook host)",
+   "where": "https://en.adgm.thomsonreuters.com/rulebook/commercial-licensing-regulations-conditions-licence-and-branch-registration-rules-2025a"
+  },
+  {
+   "category": "code",
+   "profession": "providers",
+   "what": "Enacted text of the Commercial Licensing Regulations (Controlled Activities) Rules 2025 (definition of legal services) (HTTP 403 on the official rulebook host)",
+   "where": "https://en.adgm.thomsonreuters.com/rulebook/commercial-licensing-regulations-controlled-activities-rules-2025"
+  },
+  {
+   "category": "code",
+   "profession": "providers",
+   "what": "Commercial Licensing Regulations 2025 (parent regulations) not retrieved",
+   "where": "https://www.adgm.com/legal-framework/rules-and-regulations"
+  },
+  {
+   "category": "guidance",
+   "profession": "providers",
+   "what": "Registration Authority circulars and notices (circulars page HTTP 403; notices-and-circulars page HTTP 404)",
+   "where": "https://adgm.com/registration-authority/circulars"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Latest consolidated FSRA AML Rulebook and the FSRA announcement of revisions (announcement page HTTP 403); 'Appendix 1 - Amendments to AML' markup not bundled (status not printed; markup lost in conversion)",
+   "where": "https://adgm.com/media/announcements/adgm-fsra-announces-revisions-to-its-aml-and-sanctions-rules-and-guidance"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "UAE federal AML legislation referred to in FSRA notices (Federal Decree by Law No. (10) of 2025; Cabinet Resolution No. (134) of 2025) not retrieved; EOCN TFS guidance paper not retrieved",
+   "where": "https://assets.adgm.com/download/assets/FCCP+Notice+No.+172+of+2025+%E2%80%93+Update+on+the+UAE+Federal+AMLCFT+Legislative+Framework.pdf/9c2bb5f2d4be11f0b290ee95f3fd0371 (FSRA notice that names these instruments; the instruments themselves were not retrieved)"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "No ADGM Courts practice direction or RA guidance on lawyers' use of generative AI was found; RA Discussion Paper on the Regulatory Governance of Artificial Intelligence not retrieved",
+   "where": "https://www.adgm.com/adgm-courts/legislation-and-procedures"
+  },
+  {
+   "category": "opinions",
+   "profession": "all",
+   "what": "No ethics-opinion series identified for ADGM Courts or the Registration Authority",
+   "where": "https://www.adgm.com/adgm-courts/legislation-and-procedures"
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "what": "Full ADGM Courts judgments list (174 reported) not enumerated; FSRA Decision Notice of 21 January 2025 not retrieved; three image-only RA notices not OCR'd",
+   "where": "https://www.adgm.com/adgm-courts/judgments"
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "what": "Full texts of decisions withheld from the bundle because they name individuals (kept in the private collection)",
+   "where": "https://www.adgm.com/operating-in-adgm/monitoring-and-enforcement/regulatory-actions"
+  }
+ ]
+}

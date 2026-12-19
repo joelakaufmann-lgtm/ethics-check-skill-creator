@@ -1,0 +1,176 @@
+{
+ "profile": "can-bc",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Legal Profession Act; Law Society Rules; licensing and discipline pages",
+   "publisher": "Law Society of British Columbia; King's Printer (BC Laws); Law Society of British Columbia Tribunal",
+   "url": "https://www.lawsociety.bc.ca/for-lawyers/act-rules-and-code/law-society-rules/",
+   "edition": "per document (Legal Profession Act current to December 15, 2026)",
+   "language": "en",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "sha256_original": "multiple documents; per-document SHA-256 given in the file",
+   "bytes": 635696
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Generative AI guidance and court directions (British Columbia)",
+   "publisher": "Law Society of British Columbia; Provincial Court of British Columbia; Court of Appeal for British Columbia; Lawyers Indemnity Fund",
+   "url": "https://www.lawsociety.bc.ca/about-us/priorities/artificial-intelligence-(ai)-and-the-legal-profession/",
+   "edition": "per document",
+   "language": "en",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "sha256_original": "multiple documents; per-document SHA-256 given in the file",
+   "bytes": 79727
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Law Society Rules Part 3; Trust Assurance Program; Trust Accounting Handbook and resources",
+   "publisher": "Law Society of British Columbia",
+   "url": "https://www.lawsociety.bc.ca/for-lawyers/trust-assurance-program/",
+   "edition": "per document (Trust Accounting Handbook V11 – January 2026)",
+   "language": "en",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "sha256_original": "multiple documents; per-document SHA-256 given in the file",
+   "bytes": 555374
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Code of Professional Conduct for British Columbia (the BC Code) – annotated",
+   "publisher": "Law Society of British Columbia",
+   "url": "https://www.lawsociety.bc.ca/for-lawyers/act-rules-and-code/code-of-professional-conduct/",
+   "edition": "Effective January 1, 2013; updated May 2025 (as printed on the index page)",
+   "language": "en",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "sha256_original": "multiple documents; per-document SHA-256 given in the file",
+   "bytes": 333060
+  },
+  {
+   "file": "references/decisions-full.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Administrative penalty orders (Rule 4-60) and Summaries of Administrative Penalties Issued (publisher-anonymised)",
+   "publisher": "Law Society of British Columbia",
+   "url": "https://www.lawsociety.bc.ca/discipline-outcomes/administrative-penalties/",
+   "edition": "Summaries updated September 2026 (as printed in file name); orders not stated",
+   "language": "en",
+   "sha256_original": "multiple documents; per-document SHA-256 given in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 183541
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Discipline decisions index (Law Society of BC discipline outcomes; LSBC Tribunal decisions)",
+   "publisher": "Law Society of British Columbia; Law Society of British Columbia Tribunal; Court of Appeal for British Columbia",
+   "url": "https://www.lsbctribunal.ca/hearing-documents/",
+   "edition": "not applicable (decision series; 172 documents indexed)",
+   "language": "en",
+   "sha256_original": "per row in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 77648
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Discipline Advisories; Practice Advisors FAQs; practice resources",
+   "publisher": "Law Society of British Columbia",
+   "url": "https://www.lawsociety.bc.ca/for-lawyers/discipline-advisories/",
+   "edition": "per document",
+   "language": "en",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "sha256_original": "multiple documents; per-document SHA-256 given in the file",
+   "bytes": 217485
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics opinions (status note)",
+   "publisher": "Law Society of British Columbia",
+   "url": "https://www.lawsociety.bc.ca/for-lawyers/practice-advice/",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 681
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Client ID & verification, AML and search-warrant guidance; FLSC AML guidance",
+   "publisher": "Law Society of British Columbia; Federation of Law Societies of Canada",
+   "url": "https://www.lawsociety.bc.ca/for-lawyers/practice-resources/client-id-verification/",
+   "edition": "per document",
+   "language": "en",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "sha256_original": "multiple documents; per-document SHA-256 given in the file",
+   "bytes": 843119
+  }
+ ],
+ "gaps": [
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Law Society Rules Part 7 not linked from the Rules index page and not retrieved",
+   "where": "https://www.lawsociety.bc.ca/for-lawyers/act-rules-and-code/law-society-rules/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Legal Professions Act 2024 (successor statute): no official text located in this run; in-force status not confirmed",
+   "where": "https://www.bclaws.gov.bc.ca/"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "Supreme Court of British Columbia practice directions and notices index refused automated access (HTTP 403); any AI notice there was not checked",
+   "where": "https://www.bccourts.ca/supreme_court/practice_and_procedure/practice_directions_and_notices/"
+  },
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No numbered ethics-opinion series retrieved; Law Society practice advice pages are bundled in guidance.md",
+   "where": "https://www.lawsociety.bc.ca/for-lawyers/practice-advice/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "237 LSBC Tribunal decision-type hearing documents whose only link is CanLII were not collected (CanLII returned HTTP 403 to automated access); full texts naming lawyers are kept only in the private collection",
+   "where": "https://www.lsbctribunal.ca/hearing-documents/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Six Law Society discipline PDFs (one Rule 4-29 admission, five administrative-penalty documents) have no text layer and were not OCRed",
+   "where": "https://www.lawsociety.bc.ca/discipline-outcomes/administrative-penalties/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Decision outcomes extracted mechanically for only some rows; appeal status not captured",
+   "where": "https://www.lsbctribunal.ca/hearing-documents/"
+  }
+ ]
+}

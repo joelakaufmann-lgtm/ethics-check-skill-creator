@@ -1,6 +1,6 @@
 # Singapore · Singapore legal practitioners and law practices
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Start with [Legal Profession Act 1966](https://sso.agc.gov.sg/Act/LPA1966) and [Legal Profession (Professional Conduct) Rules 2015](https://sso.agc.gov.sg/SL/LPA1966-S706-2015) on Singapore Statutes Online. Select the operative timeline and check scope and amendment history. Indexed provisions were located but direct text access was limited.
 

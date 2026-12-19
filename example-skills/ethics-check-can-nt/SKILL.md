@@ -8,9 +8,9 @@ description: >
 
 # Northwest Territories (Canada) professional conduct
 
-**Source guide only.** This skill contains official publication leads and research instructions. It includes no rule text or decisions. [Build notes](BUILD-NOTES.md) record the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
 
-If offline without verified primary text, give only the scope, missing sources and research steps. Withhold conclusions until the relevant authority is available.
+Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
 ## Select the applicable rules
 
@@ -19,6 +19,29 @@ Confirm authority to practise in Northwest Territories, any interprovincial mobi
 - [Northwest Territories lawyers](references/lawyers.md)
 
 Establish the conduct date, location, forum, licence, capacity, regulator, client relationships and proposed action. Ask for any fact that would change the applicable regime. If duties overlap, research each separately, including home and host rules. Do not extend a court rule to transactional work or apply one profession’s code to another.
+
+## Bundled texts
+
+- [Legal Profession Act RSNWT 1988 c.L-2 (consolidation); Bill 82 Legal Profession Act (certified, assented 2023-10-06); Rules of the Law Society R-044-2012 (consolidation current 2024-10-07); Policy Manual (2022-03-11); LSNT membership, mobility and complaint-process web pages](references/admission-discipline.md) · admission-discipline · lawyers · Government of the Northwest Territories, Department of Justice; Legislative Assembly of the Northwest Territories; Law Society of the Northwest Territories · Legal Profession Act, RSNWT 1988, c.L-2: Office consolidation; amendment list printed through SNWT 2024,c.9; printed '© 2024 Territorial Printer'; the consolidation states it 'is not an official statement of the law'; Bill 82, Legal Profession Act: Date of Assent October 6, 2023 as printed; s.77 provides that the Act comes into force 'on a day or days to be fixed by order of the Commissioner'; no commencement order was retrieved, so in-force status is unverified; Rules of the Law Society of the Northwest Territories, R-044-2012: Office consolidation 'current October 7, 2024'; latest amendment listed R-023-2024 (In force April 30, 2024); the consolidation states it 'is not an official statement of the law'; Policy Manual: November 1980; Last Updated: March 11, 2022; Applications: not stated; Lawyer Mobility: not stated; The Complaint Process: not stated
+- [LSNT Guidelines for the Use of Generative AI in the Practice of Law (non-binding guidance)](references/ai.md) · ai · lawyers · Law Society of the Northwest Territories · January 2025 (cover date as printed; URL path 2025/02)
+- [LSNT Rules Part 6 (Financial Matters) extract; trust accounts web pages; trust practice advisories and guides](references/client-money.md) · client-money · lawyers · Law Society of the Northwest Territories · Rules consolidation current October 7, 2024; advisories dated as printed (August 23, 2017; June 28, 2017) or not stated
+- [Code of Professional Conduct](references/code.md) · code · lawyers · Law Society of the Northwest Territories · As amended June 2025
+- [LSNT Discipline Proceedings and Notices - index (6 entries, names omitted)](references/decisions-index.md) · decisions · lawyers · Law Society of the Northwest Territories · not stated
+- [LSNT practice advisories (witnesses, file destruction, photocopying); civility expectations; Notices to the Profession 2021-2026](references/guidance.md) · guidance · lawyers · Law Society of the Northwest Territories · not stated (dates as printed in each notice)
+- [Ethics opinions - status note (none retrieved)](references/opinions-index.md) · opinions · lawyers · Law Society of the Northwest Territories · status note, no text
+- [LSNT Rules Part 6 Division 2 (Client Identity and Verification) extract; LSNT AML page, memo and CIV guides; FLSC AML guidance](references/privilege-aml.md) · privilege-aml · lawyers · Law Society of the Northwest Territories; Federation of Law Societies of Canada · Rules consolidation current October 7, 2024; memo September 3, 2019; FLSC March 2023 and December 2023; others not stated
+
+Not bundled:
+
+- opinions · lawyers: No LSNT ethics-opinion series retrieved; practice advisories bundled in guidance.md / client-money.md instead Published at: https://lawsociety.nt.ca/for-lawyers/regulations/practice-advisories/
+- decisions · lawyers: Full texts of discipline decisions not bundled (they name individuals and are not anonymised by the publisher); LSNT says full decisions are on CanLII, which was not used. Decision outcomes for File 2023-0566 and File 2024-0593 not on disk. Published at: https://lawsociety.nt.ca/for-the-public/discipline-proceedings-and-notices/
+- ai · lawyers: Supreme Court of the NWT AI practice direction retrieved only as a scanned image without a text layer; text not reproduced (no OCR) Published at: https://www.nwtcourts.ca/en/files/notices-and-directives/sc/Use%20of%20Artificial%20Intelligence%20in%20Court%20Proceeding.October%2029%2C%202025.pdf
+- ai · lawyers: Territorial Court of the NWT AI practice direction listed on the Notices and Directives index but not downloaded Published at: https://www.nwtcourts.ca/en/files/notices-and-directives/tc/Use%20of%20Artificial%20Intelligence%20in%20Court%20Proceedings%20in%20Territorial%20Court.pdf
+- admission-discipline · lawyers: Commencement order for Bill 82 (Legal Profession Act, assented October 6, 2023) not retrieved; whether the 1988 Act or the new Act is in force is unverified. Rules amendments after the October 7, 2024 consolidation not retrieved. Published at: https://www.justice.gov.nt.ca/en/browse/laws-and-legislation/
+- client-money · lawyers: Revised Accountant Report 2025 linked from the trust page returned HTTP 404 Published at: https://lawsociety.nt.ca/wp-content/uploads/2025/06/Revised-Accountant-Report-2025.pdf
+- privilege-aml · lawyers: No NWT-specific instrument on solicitor-client privilege retrieved (Code s.3.3 confidentiality is in code.md) Published at: https://lawsociety.nt.ca/for-lawyers/regulations/act-rules-policies/
+
+Disciplinary decisions that name individuals are indexed without their text.
 
 ## Research and answer
 

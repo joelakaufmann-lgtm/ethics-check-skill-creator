@@ -1,6 +1,6 @@
 # Scotland (United Kingdom) · Scottish solicitors
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Start with the [Solicitors (Scotland) Act 1980, s 34](https://www.legislation.gov.uk/ukpga/1980/46/section/34) and locate the Law Society of Scotland Practice Rules 2011 at [the Society](https://www.lawscot.org.uk/). Automated access to the rules was restricted. Obtain the current or relevant historical text directly.
 

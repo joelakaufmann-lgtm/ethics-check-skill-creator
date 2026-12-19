@@ -1,0 +1,216 @@
+{
+ "profile": "aus-act",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "all",
+   "title": "Australian Capital Territory: admission and discipline legislation (status note)",
+   "publisher": "ACT Parliamentary Counsel's Office (ACT Legislation Register)",
+   "url": "https://www.legislation.act.gov.au/a/2006-25/",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 1080
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "all",
+   "title": "Australian Capital Territory: rules and guidance on lawyers' use of artificial intelligence (status note)",
+   "publisher": "ACT courts; ACT Law Society; Federal Court of Australia",
+   "url": "https://www.courts.act.gov.au/supreme/practice-directions",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 1319
+  },
+  {
+   "file": "references/barristers-code.md",
+   "category": "code",
+   "profession": "barristers",
+   "title": "Legal Profession (Barristers) Rules 2026 (ACT) - not retrieved",
+   "publisher": "ACT Parliamentary Counsel's Office (ACT Legislation Register)",
+   "url": "https://www.legislation.act.gov.au/sl/2026-1/",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 1026
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "solicitors",
+   "title": "Australian Capital Territory: trust money and client money rules (status note)",
+   "publisher": "ACT Parliamentary Counsel's Office (ACT Legislation Register)",
+   "url": "https://www.legislation.act.gov.au/sl/2007-27/",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 1036
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "all",
+   "title": "Australian Capital Territory: disciplinary decisions index (status note)",
+   "publisher": "The Law Society of the Australian Capital Territory",
+   "url": "https://actlawsociety.asn.au/client-lawyer/register-of-disciplinary-action",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 873
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "solicitors",
+   "title": "ACT Law Society guidance pages: Making a Disclosure; External Examination Obligations; Applying for an Unrestricted Practising Certificate; For newly admitted lawyers; Opening a law firm; CPD Frequently Asked Questions",
+   "publisher": "The Law Society of the Australian Capital Territory",
+   "url": "https://www.actlawsociety.asn.au/resources",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "c029d7d29e6343c46d61d03e9e881f202fec1a1d07c115a9e8bd73fbb3ac1377; 611fd43bbbad81a02a4eaa0e15fa35d95a3f48473eba5e6955d50f5711a3a6d6; b0e983d200f5bdde868a9a889624ec6af0f1523ca9206c58f6a8ded959e09d2f; 9e33dbf66cb5961ee44fd850acd488e2e6fcf455430dd30ffb999197a5fc626e; 93ae62e81ea6900d5164c30e39250e7c6d77a2ebf7fad79aabc23c27628e660a; 268655d1123b90ea67b453aecba7eb39e333b03f4da27140c91a5375910095e3",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution (terms: https://actlawsociety.asn.au/terms-and-conditions)",
+   "status": "bundled",
+   "bytes": 45064
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "all",
+   "title": "Australian Capital Territory: ethics opinions index (status note)",
+   "publisher": "The Law Society of the Australian Capital Territory",
+   "url": "https://www.actlawsociety.asn.au/for-the-profession",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "",
+   "status": "status-note",
+   "bytes": 761
+  },
+  {
+   "file": "references/privilege-aml-1.md",
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Evidence Act 1995 (Cth), Compilation No. 35",
+   "publisher": "Office of Parliamentary Counsel (Commonwealth of Australia), Federal Register of Legislation",
+   "url": "https://www.legislation.gov.au/C2004A04858/2025-06-10/2025-06-10/text/1/pdf",
+   "edition": "Compilation date 10 June 2025; C2025C00340 registered 20/11/2025",
+   "language": "en",
+   "sha256_original": "324e86df425778596c3874d775b3f8469a6544f0e7641e6f202ce1d9fa8ee7cc",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 385102
+  },
+  {
+   "file": "references/privilege-aml-2.md",
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth), Compilation No. 64",
+   "publisher": "Office of Parliamentary Counsel (Commonwealth of Australia), Federal Register of Legislation",
+   "url": "https://www.legislation.gov.au/C2006A00169/2026-11-27/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
+   "edition": "Compilation date 27 November 2026; C2026C00520",
+   "language": "en",
+   "sha256_original": "d3de44611cfc5c10da87e160ab87169c4cd42ae43e5f67f54d93aa7e60906bb6",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 568872
+  },
+  {
+   "file": "references/privilege-aml-3.md",
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "Anti-Money Laundering and Counter-Terrorism Financing Rules 2025 (Cth), Compilation No. 1",
+   "publisher": "Office of Parliamentary Counsel (Commonwealth of Australia), Federal Register of Legislation",
+   "url": "https://www.legislation.gov.au/F2025L01026/2026-03-31/2026-03-31/text/original/pdf",
+   "edition": "Compilation date 31 March 2026; F2026C00274",
+   "language": "en",
+   "sha256_original": "d024fe231a39cf3601bd91de84a99645957e6901a03983eb56b0ed8b95381ff7",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 397588
+  },
+  {
+   "file": "references/solicitors-code.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Australian Solicitors Conduct Rules (compilation, 1 July 2026) - national model text, not the ACT instrument",
+   "publisher": "Law Council of Australia",
+   "url": "https://lawcouncil.au/publicassets/f51b0e84-9179-f111-94c8-005056acd090/ASCR%20Rules%202026.pdf",
+   "edition": "1 July 2026 (compilation)",
+   "language": "en",
+   "sha256_original": "bff73d7f2529af482cd75d9d4169ec0d5dc4070c2b5e777cbab4b4de332a4ae5",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 87934
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Legal Profession (Solicitors) Conduct Rules 2026 (ACT) SL2026-6 and predecessor SL2025-28: legislation.act.gov.au returned a WAF block page (HTTP 999); only the Law Council national compilation is bundled",
+   "where": "https://www.legislation.act.gov.au/sl/2026-6/"
+  },
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "Legal Profession (Barristers) Rules 2026 (ACT) SL2026-1: WAF block page (HTTP 999)",
+   "where": "https://www.legislation.act.gov.au/sl/2026-1/"
+  },
+  {
+   "category": "guidance",
+   "profession": "barristers",
+   "what": "No ACT Bar Association guidance was retrieved in this run; no official URL was reached",
+   "where": "not identified in this run"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Evidence Act 2011 (ACT) A2011-12 (client legal privilege in ACT courts) and Legislation Act 2001 (ACT): WAF block page (HTTP 999)",
+   "where": "https://www.legislation.act.gov.au/a/2011-12/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "all",
+   "what": "Legal Profession Act 2006 (ACT) A2006-25 and Legal Profession Regulation 2007 (ACT) SL2007-27: WAF block page (HTTP 999)",
+   "where": "https://www.legislation.act.gov.au/a/2006-25/"
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors",
+   "what": "Legal Profession Regulation 2007 (ACT) SL2007-27 and Legal Profession Act 2006 (ACT) trust money provisions: WAF block page (HTTP 999)",
+   "where": "https://www.legislation.act.gov.au/sl/2007-27/"
+  },
+  {
+   "category": "opinions",
+   "profession": "all",
+   "what": "No published ethics opinions from the ACT Law Society or ACT Bar Association were located or retrieved",
+   "where": "https://www.actlawsociety.asn.au/for-the-profession"
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "what": "No ACAT or ACT Supreme Court disciplinary decisions and no ACT Law Society register of disciplinary action retrieved",
+   "where": "https://actlawsociety.asn.au/client-lawyer/register-of-disciplinary-action"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "No ACT court or ACT Law Society AI guidance; Federal Court GPN-AI, FCFCOA and ART AI practice directions not retrieved (403 challenge / connection failure)",
+   "where": "https://www.courts.act.gov.au/supreme/practice-directions"
+  }
+ ]
+}

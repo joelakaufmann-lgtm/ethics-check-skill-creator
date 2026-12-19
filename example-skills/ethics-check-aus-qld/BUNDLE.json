@@ -1,0 +1,220 @@
+{
+ "profile": "aus-qld",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "solicitors,barristers",
+   "title": "Legal Profession Act 2007 (Qld); Supreme Court (Admission) Rules 2004 (Qld); Step 1: Assessing a complaint; Step 2: Investigation; Step 3: Dismissal or discipline application; Step 4: Disciplinary proceedings",
+   "publisher": "Queensland Government, Office of the Queensland Parliamentary Counsel (legislation.qld.gov.au); Legal Services Commission (Queensland)",
+   "url": "https://www.legislation.qld.gov.au/view/pdf/inforce/current/act-2007-024; https://www.legislation.qld.gov.au/view/whole/pdf/inforce/current/sl-2004-0110; https://www.lsc.qld.gov.au/for-the-profession/the-complaints-process/step-1-assessing-a-complaint; https://www.lsc.qld.gov.au/for-the-profession/the-complaints-process/step-2-investigation; https://www.lsc.qld.gov.au/for-the-profession/the-complaints-process/step-3-dismissal-or-discipline-application; https://www.lsc.qld.gov.au/for-the-profession/the-complaints-process/step-4-disciplinary-proceedings",
+   "edition": "Current as at 1 July 2025; Current as at 1 May 2024; not stated; not stated; not stated; not stated",
+   "language": "en",
+   "sha256_original": "17348c2253bd4b83a226e9b036db05d4471165745203de74acf3539ef1918e6b; d611c51b66d4f1a5e00e93015aa3c2a30e5c9a0d8379067ee41ef0e0cc4be1e8; a375c01d11400009ac60980ef5f4598c5ff4682fad541f59dd954fd810776d2d; 34e9172a318dd86f6b3ee46d20f1509d5aa2cffc5b677ca1dc7792f1fe981bda; 04ca30b40c0fec2056b1578191c6ad8b4c9b499a4f686e0bc2186b19a784a7b9; 799d5de0b992a242ef751c12b024d36c1c289030006df94895271420335f4325",
+   "rights": "Rights: the document prints \"© State of Queensland 2025\" and \"This work is licensed under a Creative Commons Attribution 4.0 International License.\"; Rights: no permission obtained; publisher terms not reviewed for redistribution (LSC copyright page: https://www.lsc.qld.gov.au/about-the-commission/other-information/copyright)",
+   "status": "bundled",
+   "bytes": 1270697
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "solicitors",
+   "title": "Guidance Statement No.37 Artificial Intelligence in Legal Practice (web version); Guidance Statement No. 38 – Artificial Intelligence in Legal Practice (Published 31 May 2024) (PDF); AI Companion Guide; Artificial intelligence (QLS resource centre page)",
+   "publisher": "Queensland Law Society (Ethics and Practice Centre); Queensland Law Society",
+   "url": "https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-37-artificial-intelligence-in-legal-practice; https://www.qls.com.au/getmedia/a2af5484-8d31-4648-bb11-0f51f649547d/doc20240311-Guidance-Statement-38-AI-in-Legal-Practice-FINAL.pdf?ext=.pdf; https://www.qls.com.au/resource-centre/technology-and-innovation/artificial-intelligence/ai-companion-guide; https://www.qls.com.au/resource-centre/technology-and-innovation/artificial-intelligence",
+   "edition": "Published 31 May 2024; Published 31 May 2024 (as printed); not stated; not stated",
+   "language": "en",
+   "sha256_original": "83c63f77b1222d9ed0d3a72089b5916a1c3a77845f028c9062c38dd231a2b508; 4301a3344353dbeddf05deffa313e7fcba501b0a43e998f51d502f7ba7c1e3fc; 9d156f833d74f89cf3b1413eee1cfe8f5f9c3346a4c2f0183fca266f1f8ab1f0; 852a6fbaa9a27635e464abd9d409397e1ee8c6def1dc280585e0a5f93409fc54",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution (QLS website terms: https://www.qls.com.au/website-terms-of-use); Rights: no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 131294
+  },
+  {
+   "file": "references/barristers-code.md",
+   "category": "code",
+   "profession": "barristers",
+   "title": "Legal Profession (Barristers Rules) Notice 2025 (SL 2025 No. 32)",
+   "publisher": "Queensland Government, Office of the Queensland Parliamentary Counsel (legislation.qld.gov.au)",
+   "url": "https://www.legislation.qld.gov.au/view/pdf/inforce/current/sl-2025-0032",
+   "edition": "Current as at 14 May 2025",
+   "language": "en",
+   "sha256_original": "85d43bc8ac241d50bddac663deb0da9b472112d8acb839fbea634d110f2aaffe",
+   "rights": "Rights: the document prints \"© State of Queensland 2025\" and \"This work is licensed under a Creative Commons Attribution 4.0 International License.\"",
+   "status": "status-note",
+   "bytes": 2852
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "solicitors",
+   "title": "Legal Profession Regulation 2017 (Qld) (SL 2017 No. 174); Legal Profession (Society Rules) Notice 2017 (Qld) (SL 2017 No. 61); Legal Profession (Society) Rules 2007, Version 37 (QLS consolidated PDF; file name says Version 35)",
+   "publisher": "Queensland Government, Office of the Queensland Parliamentary Counsel (legislation.qld.gov.au); Queensland Law Society",
+   "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2017-0174; https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2017-0061; https://www.qls.com.au/getmedia/6192e057-c0dd-41c8-b46f-539381c2b28d/QLS_Society_Rules_2007_-_Version_35_clean.pdf?ext=.pdf",
+   "edition": "not stated in the saved page (in-force current view); not stated in the saved page (in-force current view); VERSION 37 (no print date in the PDF)",
+   "language": "en",
+   "sha256_original": "11519723ea983d883f2447e91b6cebf241a60623ed23f0a1016849bb8767eea2; e5c93011f4535c785abafc574e271a1696cfa461b7e8bc15e5322ad6540ed38a; a3a891b0546e66d138a8ece82e6f6d4a9cc7ad969a477ba1ea16c139c703b6bc",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 249451
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "solicitors,barristers",
+   "title": "Queensland Discipline Register (index, names omitted)",
+   "publisher": "Legal Services Commission (Queensland)",
+   "url": "https://www.lsc.qld.gov.au/queensland-discipline-register",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "9f731e4065ac5b084c776cebd40d3395d61520c1c58216bac0d69b19c85dc85f",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 68978
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "solicitors",
+   "title": "The Australian Solicitors' Conduct Rules 2023: A Commentary for Legal Practitioners in Queensland (September 2026); Australian Solicitors' Conduct Rules—Commentary (1 July 2026); Introduction to Applied Legal Ethics; Deliberative Model (Ethical Deliberation Questionnaire); Complaints and investigations; Policies and guidelines (index page); ASCR web commentary: Nature and purpose of the rules; ASCR web commentary: Fundamental duties of solicitors; ASCR web commentary: Relations with clients; ASCR web commentary: Advocacy and litigation; ASCR web commentary: Relations with other solicitors; ASCR web commentary: Law practice management",
+   "publisher": "Queensland Law Society; Law Council of Australia; Legal Services Commission (Queensland)",
+   "url": "https://www.qls.com.au/getmedia/7c144c5d-f752-435a-b61d-eb964d0cc16f/20260706_ASCR-2023-Commentary_FINAL-v2-1.pdf?ext=.pdf; https://lawcouncil.au/files/pdf/ASCR%20Commentary%20July%202026.pdf; https://www.qls.com.au/practising-law-in-qld/ethics/introduction-to-applied-legal-ethics; https://www.qls.com.au/practising-law-in-qld/ethics/deliberative-model; https://www.lsc.qld.gov.au/for-the-profession/complaints-and-investigations; https://www.lsc.qld.gov.au/for-the-profession/policies-and-guidelines; https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/nature-and-purpose-of-the-rules; https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/fundamental-duties-of-solicitors; https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/relations-with-clients; https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/advocacy-and-litigation; https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/relations-with-other-solicitors; https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/law-practice-management",
+   "edition": "2026 edition; Version number: 2.1; Date: 27 September 2026 (as printed); 1 July 2026 (as printed on cover); not stated; not stated; not stated; not stated; not stated (page prints no version or date); not stated (page prints no version or date); not stated (page prints no version or date); not stated (page prints no version or date); not stated (page prints no version or date); not stated (page prints no version or date)",
+   "language": "en",
+   "sha256_original": "d2682b5e654255123d7cf18012f49ee284b126da52ddea885f92577e4fc84d13; b9c8744f944c4390035ab03d9596c7f438377edb88eff0111d2e020a20d95036; 60830a70e0a9951dddbefde75c6e52381c46838e47895aff615df5f4bb3a1705; c367b49dc6a2a868af6b075092274e1e527ee7cdc89de6ad5df7fa3e75356d81; b15c02b38ba1aa4f251e240ed71ce6ce88485245b14c0891eb90527194e265da; 41c27961df62c043088152c9785515a5270571895307150a036cbf32d5d193d4; 96bdb9da0b72e8336f542e996bd5c6ada990b59f662523f7bfe0a45056269e60; 949ac5aa8cb71616d07c4be9dd43f4bc6fe580e0ca803c95d17a31baef335e3e; aac6cfb01861c87285b0f84df23266fae4603d056ffaecc29a3c4b04b05dc981; 43ceaafbe9f88a633c03d3d243315505aac5f71cacf0822bf24d2dddd63f4d4c; f5bfbfe172d3739adc7ce146845d292572afd7205db1d523f61a810da094ffb0; 8906315cb867032306b58d16bb4a96319eb453729c1548a87d8e616da7cd8d8e",
+   "rights": "Rights: no permission obtained. The document prints: \"The contents of this publication are subject to copyright under the Copyright Act 1968 (Cth). Except as permitted under the Copyright Act 1968 (Cth), no part of this publication may be reproduced in any manner or by any process for any purpose without the express permission of Queensland Law Society Incorporated.\"; Rights: no permission obtained; publisher terms not reviewed for redistribution; Rights: no permission obtained; publisher terms not reviewed for redistribution (QLS website terms: https://www.qls.com.au/website-terms-of-use); Rights: no permission obtained; publisher terms not reviewed for redistribution (LSC copyright page: https://www.lsc.qld.gov.au/about-the-commission/other-information/copyright)",
+   "status": "bundled",
+   "bytes": 1322069
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "solicitors",
+   "title": "Guidance Statement No.01 Undertakings; Guidance Statement No.02 Ongoing Costs Disclosure; Guidance Statement No.03 Paying Referral Fees and Rule 12.4.4 Australian Solicitors Conduct Rules; Guidance Statement No.04 Receiving Referral Fees and Rule 12.4.3 Australian Solicitors Conduct Rules; Guidance Statement No.05 Witnessing Enduring Powers of Attorney; Guidance Statement No.06 Form of Delivery for Client Documents; Guidance Statement No.07 Limited scope representation in dispute resolution; Guidance Statement No.08 Termination of a retainer; Guidance Statement No.09 Dealing with Self-represented Litigants; Guidance Statement No.10 Power of attorney (solicitor attorney remuneration); Guidance Statement No.11 Financial reporting, proceeds of crime compliance and Anti-Money Laundering (Withdrawn); Guidance Statement No.12 Conflicts of Interest in Criminal and Crime & Corruption Commission Proceedings; Guidance Statement No.13 Proceeds of crime compliance and Anti-Money Laundering; Guidance Statement No.14 Financial reporting (Withdrawn); Guidance Statement No.15 In-house counsel - practising certificates; Guidance Statement No.16 Supervision; Guidance Statement No.17 Conflicts of Interest in Work Health Safety Investigations; Guidance Statement No.18 Inadvertent disclosure; Guidance Statement No.19 Government Lawyers: Independence and Privilege; Guidance Statement No.20 Employing immediate family members of judicial officers; Guidance Statement No.21 Sexual Harassment in the Workplace; Guidance Statement No.22 Dealing with inappropriate judicial conduct in the courtroom; Guidance Statement No.23 Acting for Family and Friends; Guidance Statement No.24 Ethical considerations on the use of social media and law practice websites; Guidance Statement No.25 Professional Standards when Appearing in Court Remotely; Guidance Statement No.26 Multi-disciplinary practices - CLCs; Guidance Statement No.27 Second opinions; Guidance Statement No.28 Applying the 'no contact rule’ when the other party is an individual; Guidance Statement No.29 Applying the 'no contact rule’ when the other party is an organisation; Guidance Statement No.30 Transfer of files; Guidance Statement No.31 Courtesy in communications; Guidance Statement No.32 Solicitors commenting to the media; Guidance Statement No.33 Acting for insured and insurers; Guidance Statement No.34 Communicating with the court – notifying opponents; Guidance Statement No.35 Work experience and internships; Guidance Statement No.36 Pro Bono legal work; Guidance Statement No.37 Artificial Intelligence in Legal Practice; Guidance Statement No.38 Disclosure of third party relationships; Guidance Statement No.39 Conflicts arising from intimate personal relationships with opposing solicitors; Guidance Statement No.40 File Notes; Guidance Statement No.41 Securing client fees with a mortgage over real property; Non-Binding Ethics Ruling (2016) 1; Non-Binding Ethics Ruling (2018) 2; Non-Binding Ethics Ruling (2018) 3; Non-Binding Ethics Ruling (2019) 4; Non-Binding Ethics Ruling (2020) 5; Non-Binding Ethics Ruling (2021) 6; Non-Binding Ethics Ruling (2024) 7",
+   "publisher": "Queensland Law Society (Ethics and Practice Centre); Queensland Law Society (Ethics Committee / Ethics Advisory Committee)",
+   "url": "https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-01-undertakings; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-02-ongoing-costs-disclosure; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-03-paying-referral-fees-and-rule-12-4-4-australian-solicitors-conduct-rules; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-04-receiving-referral-fees-and-rule-12-4-3-australian-solicitors-conduct-rules; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-05-witnessing-enduring-powers-of-attorney; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-06-form-of-delivery-for-client-documents; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-07-limited-scope-representation-in-dispute-resolution; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-08-termination-of-a-retainer; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-09-dealing-with-self-represented-litigants; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-10-power-of-attorney-(solicitor-attorney-remuneration); https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-11-financial-reporting-proceeds-of-crime-compliance-and-anti-money-laundering-(withdrawn); https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-12-conflicts-of-interest-in-criminal-and-crime-corruption-commission-proceedings; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-13-proceeds-of-crime-compliance-and-anti-money-laundering; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-14-financial-reporting-(withdrawn); https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-15-in-house-counsel-practising-certificates; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-16-supervision; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-17-conflicts-of-interest-in-work-health-safety-investigations; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-18-inadvertent-disclosure; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-19-government-lawyers-independence-and-privilege; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-20-employing-immediate-family-members-of-judicial-officers; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-21-sexual-harassment-in-the-workplace; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-22-dealing-with-inappropriate-judicial-conduct-in-the-courtroom; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-23-acting-for-family-and-friends; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-24-ethical-considerations-on-the-use-of-social-media-and-law-practice-websites; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-25-professional-standards-when-appearing-in-court-remotely; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-26-multi-disciplinary-practices-clcs; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-27-second-opinions; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-28-applying-the-no-contact-rule%E2%80%99-when-the-other-party-is-an-individual; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-29-applying-the-no-contact-rule%E2%80%99-when-the-other-party-is-an-organisation; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-30-transfer-of-files; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-31-courtesy-in-communications; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-32-solicitors-commenting-to-the-media; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-33-acting-for-insured-and-insurers; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-34-communicating-with-the-court-notifying-opponents; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-35-work-experience-and-internships; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-36-pro-bono-legal-work; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-37-artificial-intelligence-in-legal-practice; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-38-disclosure-of-third-party-relationships; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-39-conflicts-arising-from-intimate-personal-relationships-with-opposing-solicitors; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-40-file-notes; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-41-securing-client-fees-with-a-mortgage-over-real-property; https://www.qls.com.au/practising-law-in-qld/ethics/non-binding-ethics-rulings/non-binding-ethics-ruling-(2016)-1; https://www.qls.com.au/practising-law-in-qld/ethics/non-binding-ethics-rulings/non-binding-ethics-ruling-(2018)-2; https://www.qls.com.au/practising-law-in-qld/ethics/non-binding-ethics-rulings/non-binding-ethics-ruling-(2018)-3; https://www.qls.com.au/practising-law-in-qld/ethics/non-binding-ethics-rulings/non-binding-ethics-ruling-(2019)-4; https://www.qls.com.au/practising-law-in-qld/ethics/non-binding-ethics-rulings/non-binding-ethics-ruling-(2020)-5; https://www.qls.com.au/practising-law-in-qld/ethics/non-binding-ethics-rulings/non-binding-ethics-ruling-(2021)-6; https://www.qls.com.au/practising-law-in-qld/ethics/non-binding-ethics-rulings/non-binding-ethics-ruling-(2024)-7",
+   "edition": "Published 27 February 2015; Published 5 May 2015; Published 30 June 2015; Published 30 June 2015; Published 2 November 2015; Published 28 September 2016; Published 8 June 2017; Published 31 August 2017; Published 11 December 2017; Published 31 January 2018; issued 23 February 2018; Published 6 July 2018; Published 10 August 2018; issued 10 August 2018; Published 4 October 2018; Published 18 March 2019; Published 7 August 2019; Published 20 April 2020; Published 19 August 2020; Published 25 February 2021; Published 29 April 2021; Published 4 May 2021; Published 23 August 2021; Published 23 August 2021; Published 23 August 2021; Published 13 October 2021; Published 13 October 2021; Published 13 October 2021; Published 13 October 2021; Published 23 February 2022; Published 18 March 2022; Published 14 October 2022; Published 17 April 2023; Published 17 April 2023; Published 5 May 2023; Published 29 February 2024; Published 31 May 2024; Published 4 September 2024; Published 7 October 2025; Published 19 May 2026; Published 4 September 2026; 14 October 2016; 10 April 2018; 10 July 2018; 2 April 2019; 30 September 2020; 27 April 2021; 8 November 2024",
+   "language": "en",
+   "sha256_original": "99b799bcaff213361b219e851a83c8d4ad2f61e9586f3513efafa517818c9e6f; 44f2479690cdd9999362df43824bea9d676df2e61467d19f81bdf13c87f989c3; bbc5c7e325e799a05fcb598842f4d6c788cea37211fdaef5f0896c56120d69ea; 5042ba40e40195bbabeb69372aecf973b750b673e500cd73aac8603d0fcc661d; 4313469a674fcb495437cf801ab253ac7ffc299e63735533173aeae659b88c77; e3ee17751b1d21300e95142971cac04c208d51a69c542fd7a54c4daf2f0e844e; 8b72af8d73cdd878fb8f2db5a92fd8533e26ea9b691ff1c05355aed05728c506; df2216d0e6c1dc802ac7915d10f1429e4b9cdb7fa7e2427bdf87020e69272936; b140dd2b9f34600f88316bea69f91a9d60ec4e53cc632270597e0ca1113b619b; 5347eba9a2493d675a92b7c5fc35947fa4d52ef466f62263bf6ebc906e927b83; 5256560a15e570440cff052e54dc9a3d309213c02e3361d132dacc3f8e630394; 710672ac6a81a7d3e516890e69bb3a59ee9dfee706541136fdd1d92784d58012; 316e4dfede6dd9b19942de080bb33f74b149d5fe84a6ed0d3fc6bc5083e63943; 301528da942ba2392dd90a1d253aeaadb78d381683ad03fa802a21577836390a; 925742dcd9e09f2ccb780f6ca7c150cdc9814cee9fe35405efffc6ce7d936adb; 16675e729fd57a93a716600c0894d9d2bf87ec43402d4c5c653affbdce09e39f; dc7137ad75da96b57da10e040bfc789c208771f846fc14dc7a3dd92b7ee85c39; 79e183d79d677bce3e4080504fba080e5b028e43cb72f3c0880163b2aa80e747; 70fb40fe2f9e5eaf6c5ca7e00fe6243872fcc7ff0061c0d00c350820ee29fdd4; 58544e3c237b962d14815a2d74041d244592dfb2d8390aed85e12bccb8521aa6; 40363802597e27902c7d3343acf92ca128f53110575c503cf3fda79f2f1fc9b8; 0e29767c9e6b47fbe81e60a37dc880d5d41e9ec577a1f231976318ce625b21f5; 67f98e6c20b1831baf28fc8ee314fd8252deb18e7b694aa553f29f8587a3cb36; 036ee565bda7162047ce75988f8f54f2fe1b9734f14205dac323abf3d5cfc72d; 6f60709fa1672c2bcca5df92944a28773c53871a269dcff91804c3caef772108; e0d72e63ca5f144f93166b505bffce0ad07bdb2adc361291fa33cf6791c7a8ab; 4185a81a5bd4f06556f7a839a30733534c498cbe669e4a04c94a85aaf7504d08; b0c0926ebcf55124440c990a017b70b2dd3e2ca36395d4dc717bfcc22add24e8; 6933920077a4291bcd8e078670244a9df09b092891f420e3567b5a35461e9b35; 9b3aa8de6f5583d978fcc065bdf58cab5a0f98bcf946d776690cad649bf04755; 8b5be5124cf9343557d9ea5d62b1a25c9c7041452230d81ea22c402d4191e004; 8b6c2fd478cfd5d61464be31a4d2c274c3c16d863485ae2401b7b4dc5f29399c; bb3288b83f20fea7cc06a36d96e8c2799953999157d8cd73633edce0d3f686c1; 46b91a6c64bd867f3f42db6fd2152d2ccecc9ef44b9be748b5c226be7c0ca6f5; 5702b70476c8599067f42e31a53f9127b24c32cc96581a6b85b4830c74feb0dc; 2d882e86925762f7dacdee0e91266caac764f47030aca0404e7e04a9dff49a76; 83c63f77b1222d9ed0d3a72089b5916a1c3a77845f028c9062c38dd231a2b508; e2793b4c9f1b69ae4e2bbb16f545eb47e609de6567c8da699eac592ec5b9aef3; d480b6feea2e074eeb28ce9b90514cb726d26c8772f627901304e81ff9c52809; d8c073260abc6bd4d651d4e8fe6f90e910ed44fe61d14725a52efb0a56d63b9b; 60e967784638b08a56164511b38a8df0579f2d573952d500f058448d13e9a61c; ec16a0f782574a65f10cb1ae6ec1540ba124225079cbb5d1739457ba8e398f10; 835bfbd7580c84d12d78a2a1363f1de37c59a60b4cb487047f74eebc00cbb1d3; af6c4167e419dcdb144da04b79dd8251310f9b0ec42934cd273da5d4d519e4e7; 984d58de2a9d5abc702e4e3fc4e7a83d8fab235d6f8fcf64be6575a98146e615; f870abd7a8b6eba825d3dc2e779b78c9df58dfe1fb2192e594b8bc46efcf824c; 07f632ce74caaaba9f642304c3ea3ac2f85cc8ec09772e21e5520be6ac115873; 0e9bea320fa980426107e0b7667832f298906ac634ddaa7cb5aa744608a6611b",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution (QLS website terms: https://www.qls.com.au/website-terms-of-use)",
+   "status": "bundled",
+   "bytes": 916591
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "solicitors",
+   "title": "Index of QLS Guidance Statements and Non-Binding Ethics Rulings",
+   "publisher": "Queensland Law Society",
+   "url": "https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "d3a17bbfe0bab4b262217b1c21eb23feac3444ab4fb5f399a8f296e5cc952d87",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 14588
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "solicitors,barristers",
+   "title": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth), Compilation No. 64; Guidance Statement No.13 Proceeds of crime compliance and Anti-Money Laundering; Guidance Statement No.18 Inadvertent disclosure; Guidance Statement No.19 Government Lawyers: Independence and Privilege",
+   "publisher": "Australian Government, Office of Parliamentary Counsel / Federal Register of Legislation; Queensland Law Society",
+   "url": "https://www.legislation.gov.au/C2006A00169/2026-11-27/2026-11-27/text/original/pdf; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-13-proceeds-of-crime-compliance-and-anti-money-laundering; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-18-inadvertent-disclosure; https://www.qls.com.au/practising-law-in-qld/ethics/guidance-statements/no-19-government-lawyers-independence-and-privilege",
+   "edition": "Compilation No. 64; compilation date 27 November 2026; Authorised Version C2026C00520 registered 07/12/2026; see printed date in text; see printed date in text; see printed date in text",
+   "language": "en",
+   "sha256_original": "2b927a18d2a5c95a7256639d8640752b5fee3e2f6e3aee0b4b5ad477c650c745; 316e4dfede6dd9b19942de080bb33f74b149d5fe84a6ed0d3fc6bc5083e63943; 79e183d79d677bce3e4080504fba080e5b028e43cb72f3c0880163b2aa80e747; 70fb40fe2f9e5eaf6c5ca7e00fe6243872fcc7ff0061c0d00c350820ee29fdd4",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution; Rights: no permission obtained; publisher terms not reviewed for redistribution (QLS website terms: https://www.qls.com.au/website-terms-of-use)",
+   "status": "bundled",
+   "bytes": 862059
+  },
+  {
+   "file": "references/solicitors-code.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Australian Solicitors' Conduct Rules 2023, Version 2; Legal Profession (Australian Solicitors Conduct Rules) Notice 2026",
+   "publisher": "Queensland Law Society; Queensland Government, Office of the Queensland Parliamentary Counsel (legislation.qld.gov.au)",
+   "url": "https://www.qls.com.au/getmedia/8f54df3a-e047-4167-b3bf-9b921f19733e/20260922_QLS_Australian_Solicitors-_Conduct_Rules_FINAL-_tracked-changes-v2.pdf?ext=.pdf; https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2026-0144",
+   "edition": "Version 2; endnote 2 printed: amended by the Council of the Queensland Law Society on 25 June 2026 and notified in the Legal Profession (Australian Solicitors Conduct Rules) Notice 2026 on 22 September 2026; not stated in the saved page",
+   "language": "en",
+   "sha256_original": "a75ff67efe8ed9a54e2544279b26b3b0dc920ca5c29424bcd9a8632c58fd90fa; 15117eb3006bb0a7c6a4f8d809ca4d1b37fd90a9f356e4402a806fc1d29ff9d6",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 89441
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "Text of the Barristers' Conduct Rules, as amended (made as barristers rules by SL 2025 No. 32); publisher page is a script-only shell and the library catalogue is behind a WAF challenge",
+   "where": "https://www.qldbar.asn.au/baq-cms/barristers-rules-2011"
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors",
+   "what": "QLS trust accounting guidance and any administration rules on trust accounts were not retrieved",
+   "where": "https://www.qls.com.au/practising-law-in-qld/working-as-a-solicitor/compliance/legislation-and-rules"
+  },
+  {
+   "category": "client-money",
+   "profession": "barristers",
+   "what": "No barrister-specific client money material retrieved",
+   "where": "https://www.qldbar.asn.au/"
+  },
+  {
+   "category": "opinions",
+   "profession": "barristers",
+   "what": "No Bar Association of Queensland ethics rulings or guidance retrieved (publisher site is a script-only shell)",
+   "where": "https://www.qldbar.asn.au/"
+  },
+  {
+   "category": "decisions",
+   "profession": "solicitors,barristers",
+   "what": "Register entries 301 to 312 (pages 61 to 63) not fetched; underlying QCAT / Court of Appeal reasons not downloaded (register has no links)",
+   "where": "https://www.lsc.qld.gov.au/queensland-discipline-register"
+  },
+  {
+   "category": "guidance",
+   "profession": "solicitors",
+   "what": "LSC policy pages (costs disclosure, billing, discipline application guidelines, suspected offences, use of titles) linked from the policies index were not downloaded",
+   "where": "https://www.lsc.qld.gov.au/for-the-profession/policies-and-guidelines"
+  },
+  {
+   "category": "guidance",
+   "profession": "barristers",
+   "what": "No Bar Association of Queensland guidance retrieved (script-only site)",
+   "where": "https://www.qldbar.asn.au/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors,barristers",
+   "what": "Evidence Act 1977 (Qld) and any statutory privilege text not retrieved; QLS AML resource-centre pages not retrieved",
+   "where": "https://www.legislation.qld.gov.au/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors,barristers",
+   "what": "AML/CTF Rules (AUSTRAC) not retrieved",
+   "where": "https://www.legislation.gov.au/"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors,barristers",
+   "what": "Supreme Court of Queensland Practice Direction Number 5 of 2025: Accuracy of References in Submissions (and the District, Land, Planning and Environment Court and QCAT counterparts listed by QLS) not retrieved: courts.qld.gov.au returned HTTP 403 Cloudflare challenge",
+   "where": "https://www.courts.qld.gov.au/going-to-court/court-resources/practice-directions/practice-directions-of-the-supreme-court"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors,barristers",
+   "what": "Queensland Courts and Tribunals, The Use of Generative AI: Guidelines for non-lawyers not retrieved (HTTP 403 Cloudflare challenge)",
+   "where": "https://www.courts.qld.gov.au/__data/assets/pdf_file/0010/867502/artificial-intelligence-guidelines-for-non-lawyers.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "barristers",
+   "what": "No Bar Association of Queensland AI guidance retrieved",
+   "where": "https://www.qldbar.asn.au/"
+  }
+ ]
+}

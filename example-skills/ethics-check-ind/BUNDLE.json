@@ -1,0 +1,252 @@
+{
+ "profile": "ind",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline-1.md",
+   "category": "admission-discipline",
+   "profession": "advocates",
+   "title": "India (advocates) - Admission and discipline, part 1: Advocates Act 1961, BCI disciplinary rules, enrolment and foreign lawyers (5 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.barcouncilofgujarat.org/images/ActAndRule/Advocates-Act1961.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 359262
+  },
+  {
+   "file": "references/admission-discipline-2.md",
+   "category": "admission-discipline",
+   "profession": "advocates",
+   "title": "India (advocates) - Admission and discipline, part 2: Supreme Court Rules, senior designation and State Bar Council rules (8 documents)",
+   "publisher": "Supreme Court of India, Bar Council of Gujarat, Bar Council of Delhi",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/01/2024011691-1.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 685197
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "advocates",
+   "title": "India (advocates) - Artificial intelligence: court drafts, Bar Council of India circular and court circulars (5 documents)",
+   "publisher": "Supreme Court of India, Bar Council of India (copy hosted by the Bar Council of Kerala), Bar Council of India (copy hosted by the Bar Council of Delhi)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/06/2026060342.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 183025
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "advocates",
+   "title": "BAR COUNCIL OF INDIA RULES (UNDER THE ADVOCATES ACT, 1961), Part VI, Chapter II, Section II \"Duty to the Client\"",
+   "publisher": "Bar Council of India; reproduction hosted by the Bar Council of Gujarat",
+   "url": "https://www.barcouncilofgujarat.org/images/ActAndRule/BCIRULESact1961.PDF",
+   "edition": "\"The Bar Council of India Rules, as revised, have been published in the Gazette of India on 6th September, 1975 in Part III, Section 4 (pages 1671 to 1697) and subsequently amended from time to time (AS AMENDED UP TO 30th SEPTEMBER, 2009)\"",
+   "language": "English",
+   "sha256_original": "a28e9d19abef62a178ead68dceaa3773e0012b3f6ff53d23815988ce78ab14e1",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 10725
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "advocates",
+   "title": "India (advocates) - Bar Council of India Rules: Standards of Professional Conduct and Etiquette (2 documents)",
+   "publisher": "Bar Council of India; reproduction hosted by the Bar Council of Gujarat, Bar Council of Delhi",
+   "url": "https://www.barcouncilofgujarat.org/images/ActAndRule/BCIRULESact1961.PDF",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 405518
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "advocates",
+   "title": "Index of decisions",
+   "publisher": "Supreme Court of India",
+   "url": "https://www.sci.gov.in/",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "bytes": 4608
+  },
+  {
+   "file": "references/guidance-1.md",
+   "category": "guidance",
+   "profession": "advocates",
+   "title": "SUPREME COURT OF INDIA HANDBOOK ON PRACTICE AND PROCEDURE AND OFFICE PROCEDURE",
+   "publisher": "Supreme Court of India",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2025/12/2025121262.pdf",
+   "edition": "cover \"2017\"; \"Updated as on 06.10.2025 in pursuance of directions of Competent Authority implemented vide Addl. Registrar (Supreme Court Rules Amendment Cell) note dated 18.09.2025\"",
+   "language": "English",
+   "sha256_original": "9b285a32d188dd40e390abc36e6c5b52d89b3018eb352b478ecbafc5d02ea847",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 555055
+  },
+  {
+   "file": "references/guidance-2.md",
+   "category": "guidance",
+   "profession": "advocates",
+   "title": "India (advocates) - Court and Bar Council guidance, part 2: Supreme Court and Delhi High Court circulars, senior designation, Bar Council of Delhi letters (36 documents)",
+   "publisher": "Supreme Court of India, High Court of Delhi, Bar Council of Delhi",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121857.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 226061
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "advocates",
+   "title": "India (advocates) - Bar Council circulars and notices (full text) (4 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://barcouncilkerala.org/wp-content/uploads/2026/07/BCID-4657-2026-Circular-reg.-Use-of-Social-Media-by-Advocates-law-students-and-interns-2.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 108976
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "advocates",
+   "title": "Index of Bar Council circulars and notices",
+   "publisher": "Bar Council of India; Bar Council of Delhi",
+   "url": "https://www.barcouncilofindia.org/",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "bytes": 3744
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "advocates",
+   "title": "India (advocates) - Privilege and anti-money laundering (2 documents)",
+   "publisher": "Financial Intelligence Unit - India (FIU-IND), Ministry of Finance, Ministry of Finance (Department of Revenue); PDF hosted by FIU-IND",
+   "url": "https://fiuindia.gov.in/pdfs/AML_legislation/PMLA_Act_2002.pdf",
+   "edition": "stated for each document in the file",
+   "language": "English",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 230180
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "advocates",
+   "what": "Official Bar Council of India text of the Bar Council of India Rules (Part VI, Chapter II) and all amendments after 30 September 2009; barcouncilofindia.org returned HTTP 403 and Gazette of India PDFs (egazette.gov.in) timed out",
+   "where": "https://www.barcouncilofindia.org/"
+  },
+  {
+   "category": "code",
+   "profession": "advocates",
+   "what": "Gazette of India notifications amending the Bar Council of India Rules (six WriteReadData PDFs could not be reached)",
+   "where": "https://egazette.gov.in/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "advocates",
+   "what": "Authoritative India Code text of the Advocates Act, 1961 (script-only shell returned); a State Bar Council reproduction is bundled instead",
+   "where": "https://indiacode.gov.in/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "advocates",
+   "what": "Bar Council of India Certificate and Place of Practice (Verification) Rules, 2015 - downloaded but image-only, no text extracted",
+   "where": "https://www.barcouncilofgujarat.org/images/ActAndRule/BCI-Cert.-and-Place-of-PracticeVerification-Rules-2015.PDF"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "advocates",
+   "what": "Reported 2025 amendment of the Bar Council of India Rules for Registration and Regulation of Foreign Lawyers and Foreign Law Firms in India; no Gazette identifier located",
+   "where": "https://egazette.gov.in/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "advocates",
+   "what": "Supreme Court Advocate-on-Record registers, examination notices and lists (about 240 PDFs) kept in the private collection because they list individuals; not bundled",
+   "where": "https://www.sci.gov.in/advocate-on-record/"
+  },
+  {
+   "category": "decisions",
+   "profession": "advocates",
+   "what": "Disciplinary committee decisions of State Bar Councils and the Bar Council of India, and Supreme Court section 38 appeals; judgment searches are CAPTCHA-gated and no published series was found",
+   "where": "https://www.sci.gov.in/judgements-case-no/"
+  },
+  {
+   "category": "opinions",
+   "profession": "advocates",
+   "what": "Bar Council of India circulars, resolutions and press releases list (HTTP 403); Bar Council of Delhi circular of 08.12.2026 on promotional content on social media (HTTP 403)",
+   "where": "https://www.barcouncilofindia.org/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "advocates",
+   "what": "Bharatiya Sakshya Adhiniyam, 2023 (sections 132 to 134, professional communications); no official text retrieved",
+   "where": "https://indiacode.gov.in/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "advocates",
+   "what": "Any notification under PMLA section 2(1)(sa)(vi) designating legal professionals; none retrieved",
+   "where": "https://fiuindia.gov.in/"
+  },
+  {
+   "category": "ai",
+   "profession": "advocates",
+   "what": "High Court of Kerala Policy Regarding Use of Artificial Intelligence Tools in District Judiciary (July 2025); Kerala High Court hosts timed out",
+   "where": "https://highcourt.kerala.gov.in/"
+  },
+  {
+   "category": "ai",
+   "profession": "advocates",
+   "what": "Final (adopted) Supreme Court Regulations for Use of Artificial Intelligence in Courts, 2026, if any; only the June 2026 draft and extension notice were found",
+   "where": "https://www.sci.gov.in/notices-and-circulars/"
+  },
+  {
+   "category": "ai",
+   "profession": "advocates",
+   "what": "High Court AI circulars for Calcutta and Punjab and Haryana (hosts timed out)",
+   "where": "https://www.calcuttahighcourt.gov.in/"
+  },
+  {
+   "category": "guidance",
+   "profession": "advocates",
+   "what": "Delhi High Court Rules volumes and Original Side Rules (host timed out); Supreme Court notices pages 2-49 and Delhi High Court notification pages beyond 7 only partly read",
+   "where": "https://delhihighcourt.nic.in/web/court-rules"
+  },
+  {
+   "category": "client-money",
+   "profession": "advocates",
+   "what": "No separate client-account or accounts-inspection rules for advocates were retrieved; only BCI Rules Part VI Chapter II Section II (bundled)",
+   "where": "https://www.barcouncilofindia.org/"
+  }
+ ]
+}

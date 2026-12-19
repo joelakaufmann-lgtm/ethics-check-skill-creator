@@ -1,6 +1,6 @@
 # Mainland China · mainland 律师 and 律师事务所
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 For conduct from 1 September 2026, start with the [amending decision](https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202608/t20260829_539051.html) and [revised 中华人民共和国律师法](https://sfj.beijing.gov.cn/sfj/zwgk/2024zcwj/744120751/fl91/744123073/). Check 第二十八条 for firm acceptance of matters and collection of fees, 第四十一条 for secrecy and 第四十二条 for conflicts. Check 第四十三条 for restrictions on personal receipts. Verify separate client-asset rules.
 

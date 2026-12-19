@@ -1,6 +1,6 @@
 # International lawyer ethics builds
 
-Use one skill per governing legal system, province, territory or distinct forum. The 40 profiles below cover 17 markets. Each is an installable research guide once built. No publisher text is included. A profile review date records source discovery and access, never legal currency.
+Use one skill per governing legal system, province, territory or distinct forum. The 45 profiles below cover 22 markets. Each is an installable research guide once built. A profile holds research instructions. Source texts live in the guide’s text edition. A profile review date records source discovery and access, never legal currency.
 
 ## Select the profile
 
@@ -21,10 +21,15 @@ Keep two-letter names for U.S. jurisdictions. Elsewhere use the lowercase ISO 31
 | Netherlands | [nld](international/nld.md) | Check the local order and effect of each conduct rule. |
 | Belgium | [bel](international/bel.md) | Establish membership in the OBFG or OVB system, including in Brussels. |
 | Switzerland | [che](international/che.md) | Check the registering canton, local supervision and authoritative language. |
-| Hong Kong (SAR of China) | [hkg](international/hkg.md) | Separate solicitors and barristers. Consult Hong Kong sources live only. The Bar prohibits permanent storage of its website material. |
+| Hong Kong (SAR of China) | [hkg](international/hkg.md) | Separate solicitors and barristers. Bundled texts have no publisher permission. Keep the rights notice with each text. |
 | Australia | [aus-act](international/aus-act.md), [aus-nsw](international/aus-nsw.md), [aus-nt](international/aus-nt.md), [aus-qld](international/aus-qld.md), [aus-sa](international/aus-sa.md), [aus-tas](international/aus-tas.md), [aus-vic](international/aus-vic.md), [aus-wa](international/aus-wa.md) | Select state or territory and profession. Check local adoption of uniform rules. |
 | Canada | [can-ab](international/can-ab.md), [can-bc](international/can-bc.md), [can-mb](international/can-mb.md), [can-nb](international/can-nb.md), [can-nl](international/can-nl.md), [can-ns](international/can-ns.md), [can-nt](international/can-nt.md), [can-nu](international/can-nu.md), [can-on](international/can-on.md), [can-pe](international/can-pe.md), [can-qc](international/can-qc.md), [can-sk](international/can-sk.md), [can-yt](international/can-yt.md) | Select province or territory. Québec avocats have a separate code. The Federation model is background. |
 | Brazil | [bra](international/bra.md) | Confirm the relevant OAB seccional and Portuguese text. |
+| New Zealand | [nzl](international/nzl.md) | Check the practising certificate and whether the lawyer practises on own account. |
+| Ireland | [irl](international/irl.md) | Separate solicitors and barristers. Check which regulator and code applies. |
+| India | [ind](international/ind.md) | Identify the State Bar Council and the forum. |
+| South Korea | [kor](international/kor.md) | Separate Korean attorneys and foreign legal consultants. Use the Korean original. |
+| South Africa | [zaf](international/zaf.md) | Separate attorneys and advocates. Check the provincial council and trust account status. |
 
 For a national library, build each applicable profile. For a particular matter, determine practising rights, place, capacity, forum, regulator and conduct date. Identify home and host rules independently. A city, office address, spoken language or client location alone may be insufficient. Clarify any remaining uncertainty before treating any source as controlling.
 
@@ -45,7 +50,11 @@ Read the selected profile, its official links and the generated build notes. [So
 
 In a profession file, use `### Lessons from decisions` for original practice questions. Give the deciding body, neutral locator, pinpoint, result and limits. Distinguish admissions, contested findings, dismissals, sanctions and publisher summaries. Cite the decision or an authorised search page and supply search terms. Read the applicable rules separately and check current publication, corrections and appeals. Omit names, distinctive client facts and quotations. A lesson can identify a risk without establishing liability or predicting a penalty.
 
-For [Hong Kong](international/hkg.md) the live-only instruction applies throughout collection, analysis and packaging. Consult the [Hong Kong Bar Association notice](https://www.hkba.org/content/legal-notice) before access. Keep only references and independent general principles. Skip all steps below that would retain copies, snippets, transcripts, indexes of source text, screenshots or caches.
+For [Hong Kong](international/hkg.md) read the [Hong Kong Bar Association notice](https://www.hkba.org/content/legal-notice). Until December 18, 2026 the project consulted Hong Kong sources live only. The maintainer then decided to collect and bundle Hong Kong texts and to seek permission afterwards. No permission has been obtained. Keep the rights notice with every Hong Kong text and remove a text when its publisher asks.
+
+## Text editions
+
+A guide becomes a text edition when its folder holds a `BUNDLE.json` manifest listing reference files with their category, publisher, address, edition as printed, original SHA-256 and rights status. Run `python3 -I scripts/international.py refresh example-skills CODE --license example-skills/LICENSE.md` to regenerate the instructions, build notes and disclaimer from the profile and the manifest. Assemble bundled files mechanically from the saved original. Never retype legal text. Index disciplinary decisions that name individuals without their text. Give a missing category a short status note and list it under `gaps`.
 
 ## Build or refresh a substantive reference
 
@@ -59,6 +68,6 @@ For [Hong Kong](international/hkg.md) the live-only instruction applies througho
 
 ## Add another jurisdiction
 
-Work in a copy of the creator. Follow [Singapore](international/sgp.md) for a single profession or [Hong Kong](international/hkg.md) for multiple professions. Each `references/international/<code>.md` starts with a title, a blank line, `Source review: YYYY-MM-DD`, another blank line and a scope paragraph. Put any jurisdiction-wide storage restriction in a separate scope paragraph beginning with `**Storage.**` so it appears in both the skill and build notes. Start each profession with `## key | Label`, a blank line and local instructions with official HTTPS links. Keys become filenames. Record each new URL once in the CSV with a review date and `opened`, `portal`, `limited` or `lead`. Add the directory entry and rebuild only the affected skills in staging. Compare against the prior build before replacing any library copy.
+Work in a copy of the creator. Follow [Singapore](international/sgp.md) for a single profession or [Hong Kong](international/hkg.md) for multiple professions. Each `references/international/<code>.md` starts with a title, a blank line, `Source review: YYYY-MM-DD`, another blank line and a scope paragraph. Put any jurisdiction-wide storage restriction or rights notice in a separate scope paragraph beginning with `**Storage.**` or `**Rights.**` so it appears in both the skill and build notes. Start each profession with `## key | Label`, a blank line and local instructions with official HTTPS links. Keys become filenames. Record each new URL once in the CSV with a review date and `opened`, `portal`, `limited` or `lead`. Add the directory entry and rebuild only the affected skills in staging. Compare against the prior build before replacing any library copy.
 
 An unlisted jurisdiction can also be built manually using the template and the same checks. If the correct regulator or a usable primary source cannot be identified, document the gap in a status note and keep that entry out of installable packages.

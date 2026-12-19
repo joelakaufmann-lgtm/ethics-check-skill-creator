@@ -1,6 +1,7 @@
 """Offline integration checks for the creator archive and its international guides."""
 import csv
 import datetime
+import json
 import re
 import shutil
 import subprocess
@@ -19,6 +20,9 @@ are-adgm are-difc are-onshore aus-act aus-nsw aus-nt aus-qld aus-sa aus-tas aus-
 bel bra can-ab can-bc can-mb can-nb can-nl can-ns can-nt can-nu can-on can-pe can-qc can-sk
 can-yt che chn cym deu fra gbr-ew gbr-nir gbr-sct hkg jpn lux nld sgp vgb
 """.split())
+# The 12 December collection record predates the five profiles added on 18 December.
+DECEMBER_12 = frozenset(CODES)
+CODES |= {'ind', 'irl', 'kor', 'nzl', 'zaf'}
 
 
 class International(unittest.TestCase):
@@ -44,7 +48,7 @@ class International(unittest.TestCase):
         script = creator / 'scripts/international.py'
         rows = self.tool('-I', script, 'list').splitlines()
         self.assertEqual({row.split()[0] for row in rows}, CODES)
-        self.assertEqual(len({code.split('-')[0] for code in CODES}), 17)
+        self.assertEqual(len({code.split('-')[0] for code in CODES}), 22)
         self.assertEqual(len(self.tool('-I', script, 'list', 'can').splitlines()), 13)
         self.tool('-I', script, 'build', 'build', '--all')
         out = self.tmp / 'build'
@@ -58,9 +62,13 @@ class International(unittest.TestCase):
             text = (folder / 'SKILL.md').read_text()
             self.assertEqual(yaml.safe_load(text.split('---')[1])['name'], folder.name)
             self.assertNotIn('ABA Model', text)
+            library = ROOT / 'example-skills' / folder.name
             for file in folder.rglob('*.md'):
-                original = ROOT / 'example-skills' / folder.name / file.relative_to(folder)
-                self.assertEqual(file.read_bytes(), original.read_bytes(), file)
+                original = library / file.relative_to(folder)
+                # A text edition regenerates these files from its manifest. tools/verify.py compares them.
+                if not (library / 'BUNDLE.json').is_file():
+                    self.assertEqual(file.read_bytes(), original.read_bytes(), file)
+                self.assertTrue(original.is_file(), original)
                 for link in re.findall(r'\]\(([^)\n]+)\)', file.read_text()):
                     if link.startswith('https://'):
                         used.add(link)
@@ -90,7 +98,7 @@ class International(unittest.TestCase):
         counts = Counter()
         for row in instruments:
             self.assertNotIn(None, row)
-            self.assertIn(row['profile'], CODES | {'can'})
+            self.assertIn(row['profile'], DECEMBER_12 | {'can'})
             self.assertIn(row['category'], core | other)
             if row['link_treatment'].startswith('Citation only'):
                 self.assertFalse(row['official_source'] or row['publisher_conditions'])
@@ -134,7 +142,7 @@ class International(unittest.TestCase):
             numbers = list(map(int, values[:4]))
             self.assertEqual((numbers[0], numbers[2]), (counts[code, True], counts[code, False]), code)
             totals = [x + y for x, y in zip(totals, numbers)]
-        self.assertEqual(seen, CODES | {'can'})
+        self.assertEqual(seen, DECEMBER_12 | {'can'})
         self.assertIn('| **Total** | ' + ' | '.join(f'**{n}**' for n in totals) + ' |', report)
 
     def test_international_review_keeps_private_material_out(self):
@@ -151,8 +159,20 @@ class International(unittest.TestCase):
             ['TADRSHE:2026:117', 'TADRSHE:2026:144', 'TAHVD:2026:405', 'TADRAMS:2026:217']
         }
         seen = set()
+        editions = set()
         for code in CODES:
-            files.extend((examples / ('ethics-check-' + code)).rglob('*.md'))
+            folder = examples / ('ethics-check-' + code)
+            manifest = folder / 'BUNDLE.json'
+            if manifest.is_file():
+                # Text editions hold publisher text and its own identifiers and links.
+                # Their generated files must still be free of local paths.
+                bundled = {row['file'] for row in json.loads(manifest.read_text(encoding='utf-8'))['files']}
+                for path in folder.rglob('*.md'):
+                    if path.relative_to(folder).as_posix() not in bundled:
+                        editions.add(path)
+                        self.assertNotRegex(path.read_text(encoding='utf-8'), r'file:///|/Users/|/private/', path)
+            else:
+                files.extend(folder.rglob('*.md'))
         for path in files:
             data = path.read_text(encoding='utf-8')
             for url in re.findall(r'https://tuchtrecht\.overheid\.nl/ECLI:NL:[^"\s)]+', data):
@@ -190,7 +210,7 @@ class International(unittest.TestCase):
         self.assertIn('set aside the decision and dismissed the allegation', ew)
         self.assertIn('appeal pending', ew)
 
-    def test_hong_kong_storage_terms_survive_build_and_are_required_for_packaging(self):
+    def test_hong_kong_rights_notice_survives_build_and_is_required_for_packaging(self):
         self.tool('-I', self.builder, 'build', '.', 'hkg')
         guide = self.tmp / 'ethics-check-hkg'
         bar = (guide / 'references/barristers.md').read_text()
@@ -202,13 +222,15 @@ class International(unittest.TestCase):
             original = path.read_text()
             self.assertIn('https://www.hkba.org/content/legal-notice', original)
             self.assertIn('prohibits permanent storage', original)
-            path.write_text(original.replace('prohibits permanent storage', 'permits storage'))
+            self.assertIn('No permission has been obtained.', original)
+            self.assertNotIn('**Storage.**', original)
+            path.write_text(original.replace('No permission has been obtained.', 'Permission was obtained.', 1))
             self.tool(self.packager, guide, self.tmp, success=False)
             path.write_text(original)
         self.tool(self.packager, guide, self.tmp)
         with zipfile.ZipFile(guide.with_suffix('.skill')) as archive:
             self.assertTrue(all(name.endswith('.md') for name in archive.namelist()))
-            self.assertIn(b'prohibits permanent storage', archive.read(guide.name + '/BUILD-NOTES.md'))
+            self.assertIn('No permission has been obtained.'.encode(), archive.read(guide.name + '/BUILD-NOTES.md'))
 
     def test_revised_law_preserves_prior_article_numbers(self):
         china = (ROOT / 'references/international/chn.md').read_text(encoding='utf-8')

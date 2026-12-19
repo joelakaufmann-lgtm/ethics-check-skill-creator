@@ -1,0 +1,10059 @@
+# England and Wales: legal professional privilege, confidentiality and anti-money laundering (solicitors and barristers) (part 2 of 2)
+
+<!-- MATERIALS STATUS (2026-12-18): bundled verbatim: MLR 2017 and Terrorism Act 2000 Part III (legislation.gov.uk XML), LSAG guidance, SRA and Bar Council material; POCA 2002 Part 7 NOT obtained -->
+
+Source. This file assembles the documents listed below; each section repeats its own source line.
+
+- Publisher: Solicitors Regulation Authority (SRA) | Title: Your AML obligations (guidance and support) | URL: https://www.sra.org.uk/solicitors/resources/money-laundering/guidance-support/ | Edition / in-force date as printed: Page states the LSAG Guidance 2026 was approved by HM Treasury and takes effect from 9 December 2026 | Status: SRA information page | Retrieved: 2026-12-18 | Method: automated download; converted with HTML strip (site navigation removed) | SHA-256 of original: bee018ab5c3ab658e64aaf9aef324c724b0141b106fc3a4fe3ed61935b9345d1 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: Solicitors Regulation Authority (SRA) | Title: Anti-money laundering policies, controls and procedures | URL: https://www.sra.org.uk/solicitors/guidance/aml-policies-controls-procedures/ | Edition / in-force date as printed: Published: 22 October 2026 | Status: SRA guidance / thematic material (non-binding) | Retrieved: 2026-12-18 | Method: automated download; converted with HTML strip (site navigation removed) | SHA-256 of original: c4d16e90ca12e7644b2c529d6e78863cda836e5885e0ab7d03f1fdf1b9460712 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: Legal Sector Affinity Group (LSAG), published via the SRA website | Title: Legal Sector Affinity Group Anti-Money Laundering Guidance for the Legal Sector 2026 (Part 1) | URL: https://www.sra.org.uk/globalassets/documents/solicitors/firm-based-authorisation/lsag-guidance.pdf | Edition / in-force date as printed: Published 9 December 2026 (cover) | Status: HM Treasury-approved sector guidance (the SRA page states it was approved by HM Treasury) | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: cbfc0de9b9f2ef3c7556c15c1ee7004e99d684f55179e5a929577740a1bb44cd | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: Legal Sector Affinity Group (LSAG), published via the SRA website | Title: LSAG Guidance Schedule of amendments (December 2026) | URL: https://www.sra.org.uk/globalassets/documents/solicitors/firm-based-authorisation/lsag-schedule-of-amendments---dec-2026.pdf | Edition / in-force date as printed: not stated | Status: schedule of changes | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: 54006bf51af95b6d0fe089eda917342f1fd18514b178c1d803354759adb00e84 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: Legal Sector Affinity Group (LSAG), published via the SRA website | Title: LSAG Anti-Money Laundering Guidance for the Legal Sector, Part 2a (barristers and advocates) | URL: https://www.sra.org.uk/globalassets/documents/solicitors/lsag-guidance-part-2a-barristers-advocates.pdf?version=49f4bc | Edition / in-force date as printed: 2021 (printed on cover) | Status: sector guidance (the SRA page lists it with the 2026 guidance set) | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: 07c2315385fbc8bebab1608abd69d70b8f53935ce86a2d6aafbe5c423b3d7a12 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: Legal Sector Affinity Group (LSAG), published via the SRA website | Title: LSAG Anti-Money Laundering Guidance for the Legal Sector, Part 2b (trust or company service providers) | URL: https://www.sra.org.uk/globalassets/documents/solicitors/lsag-guidance-part-2b-tcsps.pdf?version=497f70 | Edition / in-force date as printed: 2021 (printed on cover) | Status: sector guidance | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: 9225f2bbf344839744d1da5a34ad91c362dbba5c69aff909ea517a6f1c384989 | Rights: no permission obtained; publisher terms not reviewed for redistribution. | Note: A second download (version=49f50f) is byte-identical and is not repeated.
+- Publisher: Legal Sector Affinity Group (LSAG), published via the SRA website | Title: LSAG Anti-Money Laundering Guidance for the Legal Sector, Part 2c (notaries) | URL: https://www.sra.org.uk/globalassets/documents/solicitors/lsag-guidance-part-2c-notaries.pdf?version=497f70 | Edition / in-force date as printed: 2021 (printed on cover) | Status: sector guidance | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: 62cda36226334922a9d8c56c5cdbc5be17d0d0605610a5200915b4e543232d72 | Rights: no permission obtained; publisher terms not reviewed for redistribution. | Note: A second download (version=49f538) is byte-identical and is not repeated.
+- Publisher: Legal Sector Affinity Group (LSAG), published via the SRA website | Title: Legal Sector Affinity Group (LSAG) Advisory Notes ("new normal") | URL: https://www.sra.org.uk/globalassets/documents/solicitors/lsag-advisory-note---new-normal.pdf?version=49f551 | Edition / in-force date as printed: not stated | Status: supplementary advisory note | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: 67e51c0a410d63232edcaaf6cc94c1950fbb218d7db8eb0ab523d91c1f262cf6 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: legislation.gov.uk (The National Archives; Statute Law Database) | Title: The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (SI 2017/692) | URL: https://www.legislation.gov.uk/uksi/2017/692/data.xml | Edition / in-force date as printed: revised text (Statute Law Database), valid from 2026-06-30; XML modified 2026-07-03; extent E+W+S+N.I. | Status: binding statute / statutory instrument | Retrieved: 2026-12-18 | Method: automated download of legislation.gov.uk revised XML (data.xml); converted by XML tag strip | SHA-256 of original: 0627c65f260716056f5eee66583e0fb9678c76828d422552c94b58a96e0c23fa | Rights: the legislation.gov.uk pages saved in this run print: "All content is available under the Open Government Licence v3.0 except where otherwise stated." No separate permission obtained. | Note: Outstanding amendments not yet applied may exist (UnappliedEffect markers in the XML). Annotations are reproduced at the end of the section.
+- Publisher: legislation.gov.uk (The National Archives; Statute Law Database) | Title: Terrorism Act 2000, Part III (Terrorist Property) | URL: https://www.legislation.gov.uk/ukpga/2000/11/part/III/data.xml | Edition / in-force date as printed: XML snapshot with RestrictStartDate 2026-07-08 (no separate "revised to" date printed in the file) | Status: binding statute / statutory instrument | Retrieved: 2026-12-18 | Method: automated download of legislation.gov.uk revised XML (data.xml); converted by XML tag strip | SHA-256 of original: 8832cab1dbbd0bd17e3460742abe420ad728a698e1e1aed7881abab3fc80cae3 | Rights: the legislation.gov.uk pages saved in this run print: "All content is available under the Open Government Licence v3.0 except where otherwise stated." No separate permission obtained. | Note: Outstanding amendments not yet applied may exist (UnappliedEffect markers in the XML). Annotations are reproduced at the end of the section.
+- Publisher: Solicitors Regulation Authority (SRA) | Title: Legal professional privilege when working in-house - Guidance | URL: https://www.sra.org.uk/solicitors/guidance/professional-privilege-in-house/ | Edition / in-force date as printed: Updated 23 October 2026 (Date first published: 18 November 2024) | Status: non-binding SRA guidance | Retrieved: 2026-12-18 | Method: automated download; converted with HTML strip (site navigation removed) | SHA-256 of original: 8041cf032f866990198f459a741b1bd17f24feab2c7e2d67c7de2ced3a77c784 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: Solicitors Regulation Authority (SRA) | Title: Confidentiality of client information - Guidance | URL: https://www.sra.org.uk/solicitors/guidance/confidentiality-client-information/ | Edition / in-force date as printed: Updated 30 June 2022 (Date first published: 25 November 2019) | Status: non-binding SRA guidance | Retrieved: 2026-12-18 | Method: automated download; converted with HTML strip (site navigation removed) | SHA-256 of original: a50dbf83fbe4f045719fe15a1d174ce884c58b1e985a1188172fbf6abedf6811 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+- Publisher: The General Council of the Bar (Bar Council) | Title: Fee Disputes and Privilege/Confidentiality | URL: https://www.barcouncilethics.co.uk/wp-content/uploads/2017/10/Fee-disputes-and-privilege-confidentiality-September-2023.pdf | Edition / in-force date as printed: Last reviewed: September 2023 | Status: Bar Council ethics document (the Bar Council states its documents are not "guidance" for the purposes of the BSB Handbook I6.4) | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: 95aa4d6fbd6f285bb5c0e53a1eabb48cfa8ca8ce66933d7ac4707fa496835264 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+
+## The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (SI 2017/692)
+
+Source. Publisher: legislation.gov.uk (The National Archives; Statute Law Database) | Title: The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (SI 2017/692) | URL: https://www.legislation.gov.uk/uksi/2017/692/data.xml | Edition / in-force date as printed: revised text (Statute Law Database), valid from 2026-06-30; XML modified 2026-07-03; extent E+W+S+N.I. | Status: binding statute / statutory instrument | Retrieved: 2026-12-18 | Method: automated download of legislation.gov.uk revised XML (data.xml); converted by XML tag strip | SHA-256 of original: 0627c65f260716056f5eee66583e0fb9678c76828d422552c94b58a96e0c23fa | Rights: the legislation.gov.uk pages saved in this run print: "All content is available under the Open Government Licence v3.0 except where otherwise stated." No separate permission obtained. | Note: Outstanding amendments not yet applied may exist (UnappliedEffect markers in the XML). Annotations are reproduced at the end of the section.
+
+2017 No. 692
+
+Financial Services
+
+The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+
+Made
+at 9.20 a.m. on 22nd June 2017
+
+Laid before Parliament
+at 4.30 p.m. on 22nd June 2017
+
+Coming into force
+26th June 2017
+
+The Treasury are designated for the purposes of section 2(2) of the European Communities Act 1972 in relation to the prevention of money laundering and terrorist financing.
+
+The Treasury in exercise of the powers conferred by section 2(2) of that Act and by sections 168(4)(b), 402(1)(b), 417(1) and 428(3) of the Financial Services and Markets Act 2000 , make the following Regulations.
+
+PART 1
+
+Introduction
+
+Citation and commencement
+
+1 1 These Regulations may be cited as the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.
+
+2 These Regulations come into force on 26th June 2017.
+
+Prescribed regulations
+
+2 These Regulations are prescribed for the purposes of sections 168(4)(b) (appointment of persons to carry out investigations in particular cases) and 402(1)(b) (power of the FCA to institute proceedings for certain other offences) of the Financial Services and Markets Act 2000 .
+
+General interpretation
+
+3 1 In these Regulations—
+
+“Annex 1 financial institution” has the meaning given by regulation 55(2);
+
+“appropriate body” means any body which regulates or is representative of any trade, profession, business or employment carried on by a relevant person;
+
+“art market participant” has the meaning given by regulation 14(1)(d);
+
+“auction platform” has the meaning given by regulation 14(1)(c);
+
+“auditor” (except in regulation 31(4)) has the meaning given by regulation 11(a);
+
+“authorised cryptoasset firm” means an authorised person who is authorised to carry on a regulated activity specified by Chapter 2B (cryptoassets) of Part 2 (specified activities) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001;
+
+“authorised person” means a person who is authorised for the purposes of FSMA;
+
+“the FCA” means the Financial Conduct Authority;
+
+“beneficial owner”—
+
+in the case of a body corporate or partnership, has the meaning given by regulation 5;
+
+in the case of a trust or similar arrangement, or the estate of a deceased person in the course of administration, has the meaning given by regulation 6;
+
+in any other case, has the meaning given by regulation 6(9);
+
+“body corporate”—
+
+includes—
+
+a body corporate incorporated under the laws of the United Kingdom or any part of the United Kingdom, and
+
+a body corporate constituted under the law of a country or territory outside the United Kingdom;
+
+but does not include—
+
+a corporation sole, or
+
+a partnership that, whether or not a legal person, is not regarded as a body corporate under the law by which it is governed;
+
+“bill payment service provider” means an undertaking which provides a payment service enabling the payment of utility and other household bills;
+
+“branch”, except where the context otherwise requires, means a place of business that forms a legally dependent part of the entity in question and conducts directly all or some of the operations inherent in its business;
+
+“business relationship” has the meaning given by regulation 4;
+
+...
+
+“the capital requirements regulation” means Regulation (EU) No. 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms;
+
+“cash” means notes, coins or travellers' cheques, in any currency;
+
+“casino” has the meaning given by regulation 14(1)(b);
+
+“the Commissioners” means the Commissioners for Her Majesty's Revenue and Customs;
+
+“contract of long-term insurance” means any contract falling within Part 2 of Schedule 1 to the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 ;
+
+“correspondent relationship” has the meaning given by regulation 34(4);
+
+“credit institution” has the meaning given by regulation 10(1);
+
+“cryptoasset business” has the meaning given by regulation 64B;
+
+“cryptoasset exchange provider” has the meaning given by regulation 14A(1);
+
+“custodian wallet provider” has the meaning given by regulation 14A(2);
+
+“customer due diligence measures” means the measures required by regulation 28, and where relevant, those required by regulations 29 and 33 to 37;
+
+“the data protection legislation” has the same meaning as in the Data Protection Act 2018 (see section 3 of that Act);
+
+“Department for the Economy” means the Department for the Economy in Northern Ireland;
+
+“designated supervisory authority” has the meaning given by regulation 76(8);
+
+“document” means anything in which information of any description is recorded;
+
+“electronic money” has the meaning given by regulation 2(1) of the Electronic Money Regulations 2011 ;
+
+“electronic money institution” has the meaning given by regulation 2(1) of the Electronic Money Regulations 2011;
+
+“electronic money issuer” has the meaning given in regulation 2(1) of the Electronic Money Regulations 2011;
+
+“eligible Scottish partnership” has the meaning given in regulation 3 of the Scottish Partnerships (Register of People with Significant Control) Regulations 2017 (key terms) ;
+
+“the emission allowance auctioning regulation” means Commission Regulation (EU) No 1031/2010 of 12th November 2010 on the timing, administration and other aspects of auctioning of greenhouse gas emission allowances pursuant to Directive 2003/87/EC of the European Parliament and of the Council establishing a scheme for greenhouse gas emission allowances trading within the Community ;
+
+“enactment” includes—
+
+an enactment contained in subordinate legislation;
+
+an enactment contained in, or in an instrument made under, an Act of the Scottish Parliament;
+
+an enactment contained in, or in an instrument made under, a Measure or Act of the National Assembly for Wales; and
+
+an enactment contained in, or in an instrument made under, Northern Ireland legislation;
+
+“enhanced customer due diligence measures” means the customer due diligence measures required under regulations 33 to 35;
+
+“estate agent” has the meaning given by regulation 13(1);
+
+...
+
+“external accountant” (except in regulation 31(4)) has the meaning given by regulation 11(c);
+
+“financial institution” has the meaning given by regulation 10(2);
+
+“firm” means any entity that, whether or not a legal person, is not an individual and includes a body corporate and a partnership or other unincorporated association;
+
+“fourth money laundering directive” means Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purposes of money laundering or terrorist financing , as amended by Directive 2018/843 of the European Parliament and of the Council of 30th May 2018;
+
+“FSMA” means the Financial Services and Markets Act 2000 ;
+
+“funds transfer regulation” means Regulation 2015/847/EU of the European Parliament and of the Council of 20th May 2015 on information accompanying transfers of funds ;
+
+...
+
+“group” has the meaning given by section 421 (group) of FSMA ;
+
+“high value dealer” has the meaning given by regulation 14(1)(a);
+
+“independent legal professional” has the meaning given by regulation 12(1);
+
+“insolvency practitioner” has the meaning given by regulation 11(b);
+
+“law enforcement authority” has the meaning given by regulation 44(10);
+
+“letting agent” has the meaning given by regulation 13(3);
+
+“local weights and measures authority” has the meaning given by section 69 of the Weights and Measures Act 1985 (local weights and measures authorities) ;
+
+“manager”, in relation to a firm, means a person who has control, authority or responsibility for managing the business of that firm, and includes a nominated officer;
+
+“markets in financial instruments directive” means Directive 2014/65/EU of the European Parliament and of the Council of 15th May 2014 on markets in financial instruments ;
+
+“markets in financial instruments regulation” means Regulation (EU) 600/2014 of the European Parliament and of the Council of 15 May 2014 on markets in financial instruments (as that Regulation forms part of domestic law under section 3 of the European Union (Withdrawal) Act 2018);
+
+“money laundering” has the meaning given by section 340(11) of the Proceeds of Crime Act 2002 ;
+
+“money service business” means an undertaking which by way of business operates a currency exchange office, transmits money (or any representation of monetary value) by any means or cashes cheques which are made payable to customers;
+
+“the NCA” means the National Crime Agency;
+
+“nominated officer” means a person who is nominated to receive disclosures under Part 3 (terrorist property) of the Terrorism Act 2000 or Part 7 (money laundering) of the Proceeds of Crime Act 2002;
+
+“notice” means a notice in writing;
+
+“occasional transaction” means a transaction which is not carried out as part of a business relationship;
+
+“officer”, except in Part 8 and Schedule 5—
+
+in relation to a body corporate, means—
+
+a director, secretary, chief executive, member of the committee of management, or a person purporting to act in such a capacity, or
+
+an individual who is a controller of the body, or a person purporting to act as a controller;
+
+in relation to an unincorporated association, means any officer of the association or any member of its governing body, or a person purporting to act in such a capacity; and
+
+in relation to a partnership, means a partner, and any manager, secretary or similar officer of the partnership, or a person purporting to act in such a capacity;
+
+“ongoing monitoring” (except where the context otherwise requires) means at least the measures described in regulation 28(11);
+
+“payment services” has the meaning given by regulation 2(1) of the Payment Services Regulations 2017;
+
+“payment service provider” has the meaning given in regulation 2(1) of the Payment Services Regulations 2017;
+
+“politically exposed person” or “PEP” has the meaning given by regulation 35(12);
+
+“the PRA” means the Prudential Regulation Authority;
+
+“PRA-authorised person” has the meaning given by section 2B(5) of FSMA ;
+
+“proliferation financing” has the meaning given by regulation 16A(9);
+
+“regulated activity” has the meaning given by section 22 of FSMA (regulated activities);
+
+“regulated market”—
+
+within the United Kingdom, means a UK regulated market, as defined by Article 2(1)(13A) of the markets in financial instruments regulation; and
+
+outside the United Kingdom, means—
+
+within the EEA, an EU regulated market, as defined by Article 2(1)(13B) of the markets in financial instruments regulation; or
+
+outside the EEA, a regulated financial market which subjects companies whose securities are admitted to trading to disclosure obligations which are equivalent to the specified disclosure obligations;
+
+“relevant parent undertaking” means a relevant person which is a parent undertaking;
+
+“relevant person” means a person to whom, in accordance with regulation 8, Parts 1 to 6 , 7A and 8 to 11 of these Regulations apply;
+
+“relevant requirement” has the meaning given by regulation 75;
+
+“self-regulatory organisation” means one of the professional bodies listed in Schedule 1 to these Regulations;
+
+“senior management” means an officer or employee of the relevant person with sufficient knowledge of the relevant person's money laundering, terrorist financing and proliferation financing risk exposure, and of sufficient authority, to take decisions affecting its risk exposure;
+
+...
+
+“specified disclosure obligations” means—
+
+disclosure obligations set out in Articles 17 and 19 of Regulation (EU) No 596/2014 of the European Parliament and of the Council of 16th April 2014 on market abuse ;
+
+disclosure obligations imposed as a result of rules made by the FCA by virtue of regulation 14 of the Public Offers and Admissions to Trading Regulations 2024;
+
+disclosure obligations consistent with the requirements in sections 4 and 5.5 of, and rules 6.1.1 to 6.1.15 in, the Disclosure Guidance and Transparency Rules source book made by the FCA under section 89A of FSMA as those rules have effect on IP completion day; and
+
+...
+
+“specified investment cryptoasset” has the meaning given by article 3 of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 (interpretation);
+
+“specified investment cryptoasset firm” means an authorised person who—
+
+has permission under Part 4A of FSMA to carry on a regulated activity other than one specified by Chapter 2B (cryptoassets) of Part 2 (specified activities) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001, and
+
+carries on activity under that permission in relation to specified investment cryptoassets;
+
+“supervisory authority” in relation to—
+
+any relevant person, means the supervisory authority specified for such a person by regulation 7;
+
+any payment service provider, means the transfer of funds supervisory authority;
+
+“supervisory functions” means the functions given to a supervisory authority under these Regulations;
+
+“tax adviser” (except in regulation 31(4)) has the meaning given by regulation 11(d);
+
+“telecommunication, digital and IT payment service provider” has the meaning given by regulation 53;
+
+“terrorist financing” means (except where the context otherwise requires) an act which constitutes an offence under—
+
+section 15 (fund-raising), 16 (use and possession), 17 (funding arrangements), 18 (money laundering) or 63 (terrorist finance: jurisdiction) of the Terrorism Act 2000 ;
+
+paragraph 7(2) or (3) of Schedule 3 (freezing orders: offences) to the Anti-terrorism, Crime and Security Act 2001 ;
+
+regulations 8 to 13, 25 or 26 of the ISIL (Da'esh) and Al-Qaida (United Nations Sanctions) (EU Exit) Regulations 2019 or regulations 11 to 16 of the Counter-Terrorism (International Sanctions) (EU Exit) Regulations 2019;; or
+
+any of regulations 11 to 16 of the Counter-Terrorism (Sanctions) (EU Exit) Regulations 2019;
+
+...
+
+“third country” means a state other than the United Kingdom;
+
+“transfer of funds supervisory authority” means the supervisory authority specified for payment service providers in regulation 62;
+
+“trust or company service provider” has the meaning given in regulation 12(2).
+
+“UK auctioning regulations” means the Greenhouse Gas Emissions Trading Scheme Auctioning Regulations 2021;
+
+“the UK GDPR” has the same meaning as in Parts 5 to 7 of the Data Protection Act 2018 (see section 3(10) and (14) of that Act);
+
+“UK regulated market” means a recognised investment exchange within the meaning of section 285(1)(a) of FSMA, which is not an overseas investment exchange within the meaning of section 313(1) of FSMA.
+
+2 In these Regulations—
+
+a references to an amount in sterling includes reference to an equivalent amount in any currency;
+
+b the equivalent in another currency on a particular day of a sum expressed in sterling is determined by converting the sum in sterling into its equivalent in ... that other currency using the London closing exchange rate for sterling and the relevant currency for the previous working day;
+
+c references to “real property” include, in relation to Scotland, references to heritable property;
+
+d references to business being carried on in the United Kingdom, or a person carrying on business in the United Kingdom, are to be read in accordance with regulation 9;
+
+e references to a person having a “qualifying relationship” with a PRA-authorised person, or with an authorised person are to be read in accordance with section 415B(4) of FSMA ;
+
+f “parent undertaking” and “subsidiary undertaking” have the same meaning as in the Companies Acts (see section 1162 of and Schedule 7 to, the Companies Act 2006 (parent and subsidiary undertaking) ).
+
+Meaning of business relationship
+
+4 1 For the purpose of these Regulations, “business relationship” means a business, professional or commercial relationship between a relevant person and a customer, which—
+
+a arises out of the business of the relevant person, and
+
+b is expected by the relevant person, at the time when contact is established, to have an element of duration.
+
+2 A relationship where the relevant person is asked to provide one or more of the services described in regulation 12(2)(a), (ab), (b) or (d) is to be treated as a business relationship for the purpose of these Regulations, whether or not the relationship is otherwise expected to have an element of duration.
+
+3 For the purposes of these Regulations, an estate agent is to be treated as entering into a business relationship with a purchaser (as well as with a seller), at the point when the purchaser's offer is accepted by the seller.
+
+Meaning of beneficial owner: bodies corporate or partnership
+
+5 1 In these Regulations, “beneficial owner”, in relation to a body corporate which is not a company whose securities are listed on a regulated market, means—
+
+a any individual who exercises ultimate control over the management of the body corporate;
+
+b any individual who ultimately owns or controls (in each case whether directly or indirectly), including through bearer share holdings or by other means, more than 25% of the shares or voting rights in the body corporate; or
+
+c an individual who controls the body corporate.
+
+2 For the purposes of paragraph (1)(c), an individual controls a body corporate if—
+
+a the body corporate is a company or a limited liability partnership and that individual satisfies one or more of the conditions set out in Part 1 of Schedule 1A to the Companies Act 2006 (people with significant control over a company) ; or
+
+b the body corporate would be a subsidiary undertaking of the individual (if the individual was an undertaking) under section 1162 (parent and subsidiary undertakings) of the Companies Act 2006 read with Schedule 7 to that Act.
+
+3 In these Regulations, “beneficial owner”, in relation to a partnership (other than a limited liability partnership), means any individual who—
+
+a ultimately is entitled to or controls (in each case whether directly or indirectly) more than 25% share of the capital or profits of the partnership or more than 25% of the voting rights in the partnership;
+
+b satisfies one or more the conditions set out in Part 1 of Schedule 1 to the Scottish Partnerships (Register of People with Significant Control) Regulations 2017 (references to people with significant control over an eligible Scottish partnership) ; or
+
+c otherwise exercises ultimate control over the management of the partnership.
+
+4 In this regulation “limited liability partnership” has the meaning given by the Limited Liability Partnerships Act 2000 .
+
+Meaning of beneficial owner: trusts, similar arrangements and others
+
+6 1 In these Regulations, “beneficial owner”, in relation to a trust, means each of the following—
+
+a the settlor;
+
+b the trustees;
+
+c the beneficiaries;
+
+d where the individuals (or some of the individuals) benefiting from the trust have not been determined, the class of persons in whose main interest the trust is set up, or operates;
+
+e any individual who has control over the trust.
+
+2 In paragraph (1)(e), “control” means a power (whether exercisable alone, jointly with another person or with the consent of another person) under the trust instrument or by law to—
+
+a dispose of, advance, lend, invest, pay or apply trust property;
+
+b vary or terminate the trust;
+
+c add or remove a person as a beneficiary or to or from a class of beneficiaries;
+
+d appoint or remove trustees or give another individual control over the trust;
+
+e direct, withhold consent to or veto the exercise of a power mentioned in sub-paragraphs (a) to (d).
+
+3 In these Regulations, “beneficial owner”, in relation to a foundation or other legal arrangement similar to a trust, means those individuals who hold equivalent or similar positions to those set out in paragraph (1).
+
+4 For the purposes of paragraph (1)—
+
+a where an individual is the beneficial owner of a body corporate which is entitled to a specified interest in the capital of the trust property or which has control over the trust, the individual is to be regarded as entitled to the interest or having control over the trust; and
+
+b an individual (“P”) does not have control solely as a result of—
+
+i P's consent being required in accordance with section 32(1)(c) (power of advancement) of the Trustee Act 1925 ;
+
+ii any discretion delegated to P under section 34 (power of investment and delegation) of the Pensions Act 1995 ;
+
+iii the power to give a direction conferred on P by section 19(2) (appointment and retirement of trustee at instance of beneficiaries) of the Trusts of Land and Appointment of Trustees Act 1996 ; or
+
+iv the power exercisable collectively at common law to vary or extinguish a trust where the beneficiaries under the trust are of full age and capacity and (taken together) absolutely entitled to the property subject to the trust (or, in Scotland, have a full and unqualified right to the fee).
+
+5 For the purposes of paragraph (4), “specified interest” means a vested interest which is—
+
+a in possession or in remainder or reversion (or in Scotland, in fee); and
+
+b defeasible or indefeasible.
+
+6 In these Regulations, “beneficial owner”, in relation to an estate of a deceased person in the course of administration, means—
+
+a in England and Wales and Northern Ireland, the executor, original or by representation, or administrator for the time being of a deceased person;
+
+b in Scotland, the executor for the purposes of the Executors (Scotland) Act 1900 .
+
+7 In these Regulations, “beneficial owner”, in relation to a legal entity or legal arrangement which does not fall within regulation 5 or paragraphs (1), (3) or (6) of this regulation, means—
+
+a any individual who benefits from the property of the entity or arrangement;
+
+b where the individuals who benefit from the entity or arrangement have yet to be determined, the class of persons in whose main interest the entity or arrangement is set up or operates;
+
+c any individual who exercises control over the property of the entity or arrangement.
+
+8 For the purposes of paragraph (7), where an individual is the beneficial owner of a body corporate which benefits from or exercises control over the property of the entity or arrangement, the individual is to be regarded as benefiting from or exercising control over the property of the entity or arrangement.
+
+9 In these Regulations, “beneficial owner”, in any other case, means the individual who ultimately owns or controls the entity or arrangement or on whose behalf a transaction is being conducted.
+
+Supervisory authorities
+
+7 1 Subject to paragraph (2), the following bodies are supervisory authorities in relation to relevant persons—
+
+a the FCA is the supervisory authority for—
+
+i credit and financial institutions (including money service businesses) which are authorised persons but not excluded money service businesses;
+
+ii trust or company service providers which are authorised persons;
+
+iii Annex 1 financial institutions;
+
+iv electronic money institutions;
+
+v auction platforms;
+
+vi credit unions in Northern Ireland;
+
+vii recognised investment exchanges within the meaning of section 285 of FSMA (exemption for recognised investment exchanges , clearing houses and central securities depositories);
+
+viii cryptoasset exchange providers;
+
+ix custodian wallet providers;
+
+b each of the professional bodies listed in Schedule 1 is the supervisory authority for relevant persons who are members of it, or regulated or supervised by it;
+
+c the Commissioners are the supervisory authority for—
+
+i high value dealers;
+
+ii money service businesses which are not supervised by the FCA;
+
+iii trust or company service providers which are not supervised by the FCA or one of the professional bodies listed in Schedule 1;
+
+iv auditors, external accountants and tax advisers who are not supervised by one of the professional bodies listed in Schedule 1;
+
+v bill payment service providers which are not supervised by the FCA;
+
+vi telecommunication, digital and IT payment service providers which are not supervised by the FCA;
+
+vii estate agents and letting agents which are not supervised by one of the professional bodies listed in Schedule 1;
+
+viii art market participants;
+
+d the Gambling Commission is the supervisory authority for casinos.
+
+2 Where under paragraph (1), there is more than one supervisory authority for a relevant person, the supervisory authorities may agree that one of them will act as the supervisory authority for that person.
+
+3 Where there has been an agreement under paragraph (2), the authority which has agreed to act as the supervisory authority must notify the relevant person or publish the agreement in such manner as it considers appropriate.
+
+4 Where there has not been an agreement under paragraph (2), the supervisory authorities for a relevant person must co-operate in the performance of their functions under these Regulations.
+
+5 For the purposes of paragraph (1)(a)(i), a money service business is an “excluded money service business” if it is an authorised person who has permission under FSMA which relates to or is connected with a contract of the kind mentioned in paragraph 23 or 23B of Schedule 2 to that Act (credit agreements and contracts for hire of goods) but does not have permission to carry on any other kind of regulated activity.
+
+6 Paragraph (5) must be read with—
+
+a section 22 of FSMA (regulated activities) ;
+
+b any relevant order under that section; and
+
+c Schedule 2 to that Act.
+
+7 For the purposes of paragraph (1), a credit union in Northern Ireland is a credit union which is—
+
+a registered under regulation 3 of the Credit Unions (Northern Ireland) Order 1985 (registration) and it is an authorised person; or
+
+b registered under Part 2 of the Industrial and Provident Societies Act (Northern Ireland) 1969 (registered societies) as a credit union and it is an authorised person.
+
+PART 2
+
+Money Laundering and Terrorist Financing
+
+CHAPTER 1
+
+Application
+
+Application
+
+8 1 Parts 1 to 6 , 7A and 8 to 11 apply to the persons (“relevant persons”) acting in the course of business carried on by them in the United Kingdom, who—
+
+a are listed in paragraph (2); and
+
+b do not come within the exclusions set out in regulation 15.
+
+2 The persons listed in this paragraph are—
+
+a credit institutions;
+
+b financial institutions;
+
+c auditors, insolvency practitioners, external accountants and tax advisers;
+
+d independent legal professionals;
+
+e trust or company service providers;
+
+f estate agents and letting agents;
+
+g high value dealers;
+
+h casinos;
+
+i art market participants;
+
+j cryptoasset exchange providers;
+
+k custodian wallet providers.
+
+3 Regulations 3, 7, 9, 15, 17 to 21, 24, 25, 46, 47, 50 to 52, 65 to 82, 84, 86 to 93, 101, 102 and 106 apply to an auction platform acting in the course of business carried on by it in the United Kingdom, and such an auction platform is a relevant person for the purposes of those provisions.
+
+3A Regulation 29 applies to a customer provided with a pooled account (within the meaning of paragraph (10) of that regulation) by a relevant person.
+
+4 The definitions in regulations 10 to 14 apply for the purposes of this regulation.
+
+Carrying on business in the United Kingdom
+
+9 1 For the purposes of these Regulations, a relevant person (“A”) is to be regarded as carrying on business in the United Kingdom in the cases described in this regulation even if A would not otherwise be regarded as doing so.
+
+2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+3 The second case is where—
+
+a A's registered office (or if A does not have a registered office, A's head office) is in the United Kingdom; and
+
+b the day-to-day management of the carrying on of A's business is the responsibility of—
+
+i that office, or
+
+ii another establishment maintained by A in the United Kingdom.
+
+4 The third case is where—
+
+a A is a casino which provides facilities for remote gambling (within the meaning of section 4 of the Gambling Act 2005 (remote gambling) ) and—
+
+b either—
+
+i at least one piece of remote gambling equipment (within the meaning of section 36(4) of the Gambling Act 2005 (territorial application)) is situated in Great Britain, or
+
+ii no such equipment is situated in Great Britain but the facilities provided by A are used there.
+
+5 For the purposes of paragraph (3)—
+
+a . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+b it is irrelevant where the person with whom the business is carried on is situated.
+
+Credit institutions and financial institutions
+
+10 1 In these Regulations, “credit institution” means—
+
+a a credit institution as defined in Article 4.1(1) of the capital requirements regulation; or
+
+b a branch (as defined by Article 4.1(17) of that regulation) located in the United Kingdom of an institution falling within sub-paragraph (a) (or an equivalent institution whose head office is located in a third country) wherever the institution's head office is located,
+
+when it accepts deposits or other repayable funds from the public or grants credits for its own account (within the meaning of the capital requirements regulation), or when it bids directly in auctions in accordance with the emission allowance auctioning regulation or the UK auctioning regulations on behalf of its clients.
+
+2 In these Regulations, “financial institution” means—
+
+a an undertaking, including a money service business, other than an institution referred to in paragraph (3), when the undertaking carries out one or more listed activity;
+
+b an authorised person (within the meaning of section 31 of FSMA), who has permission under Part 4A of FSMA to carry out or effect contracts of insurance, when carrying out or effecting any contract of long-term insurance other than a reinsurance contract (an “insurance undertaking”);
+
+c a person (other than a person falling within one of the exclusions to the definition of “investment firm” in article 3(1) of the Regulated Activities Order), whose regular occupation or business is the provision to other persons of an investment service or the performance of an investment activity on a professional basis, when—
+
+i providing investment services or performing investment activities (within the meaning of that article); or
+
+ii bidding directly in auctions in accordance with the emission allowance auctioning regulation or the UK auctioning regulations on behalf of its clients;
+
+d a person falling within paragraph 1(k) of Part 1 of Schedule 3 to the Regulated Activities Order, when bidding directly in auctions in accordance with the emission allowance auctioning regulation or the UK auctioning regulations on behalf of clients of the person's main business;
+
+e a collective investment undertaking, when marketing or otherwise offering its units or shares;
+
+f an insurance intermediary as defined in article 33B(4) of the Regulated Activities Order, when it acts in respect of contracts of long-term insurance;
+
+g a branch located in the United Kingdom of a person referred to in sub-paragraphs (a) to (f) (or an equivalent person whose head office is located in a third country), wherever the person's head office is located, when carrying out any activity mentioned in sub-paragraphs (a) to (f);
+
+h the National Savings Bank;
+
+i the Director of Savings, when money is raised under the auspices of the Director under the National Loans Act 1968 .
+
+3 For the purposes of paragraph (2)(a), the institutions referred to are—
+
+a a credit institution;
+
+b an undertaking whose only listed activity is as a creditor under an agreement which—
+
+i falls within section 12(a) of the Consumer Credit Act 1974 (debtor-creditor-supplier agreements);
+
+ii provides fixed sum credit (within the meaning given in section 10(1)(b) of the Consumer Credit Act 1974 (running-account credit and fixed-sum credit)) in relation to the provision of services; and
+
+iii provides financial accommodation by way of deferred payment or payment by instalments over a period not exceeding 12 months;
+
+c an undertaking whose only listed activity is trading for its own account in one or more of the products listed in point 7 of ... Schedule 2 where the undertaking does not have a customer (and, for this purpose, “customer” means a person other than the undertaking which is not a member of the same group as the undertaking).
+
+4 For the purposes of this regulation—
+
+a a “listed activity” means an activity listed in points 2 to 12, 14 and 15 of ... Schedule 2;
+
+b “Regulated Activities Order” means the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001.
+
+Auditors and others
+
+11 In these Regulations—
+
+a “auditor” means any firm or individual who is—
+
+i a statutory auditor within the meaning of Part 42 of the Companies Act 2006 (statutory auditors), when carrying out statutory audit work within the meaning of section 1210 of that Act (meaning of statutory auditor), or
+
+ii a local auditor within the meaning of section 4(1) of the Local Audit and Accountability Act 2014 (general requirements for audit) , when carrying out an audit required by that Act.
+
+b “insolvency practitioner” means any firm or individual who acts as an insolvency practitioner within the meaning of section 388 of the Insolvency Act 1986 or article 3 of the Insolvency (Northern Ireland) Order 1989 (meaning of “act as insolvency practitioner”).
+
+c “external accountant” means a firm or sole practitioner who by way of business provides accountancy services to other persons, when providing such services.
+
+d “tax adviser” means a firm or sole practitioner who by way of business provides material aid, or assistance or advice, in connection with the tax affairs of other persons, whether provided directly or through a third party, when providing such services.
+
+Independent legal professionals and trust or company service providers
+
+12 1 In these Regulations, “independent legal professional” means a firm or sole practitioner who by way of business provides legal or notarial services to other persons, when participating in financial or real property transactions concerning—
+
+a the buying and selling of real property or business entities;
+
+b the managing of client money, securities or other assets;
+
+c the opening or management of bank, savings or securities accounts;
+
+d the organisation of contributions necessary for the creation, operation or management of companies; or
+
+e the creation, operation or management of trusts, companies, foundations or similar structures,
+
+and, for this purpose, a person participates in a transaction by assisting in the planning or execution of the transaction or otherwise acting for or on behalf of a client in the transaction.
+
+2 In these Regulations, “trust or company service provider” means a firm or sole practitioner who by way of business provides any of the following services to other persons, when that firm or practitioner is providing such services—
+
+a forming a firm;
+
+ab selling an off-the-shelf firm;
+
+b acting, or arranging for another person to act—
+
+i as a director or secretary of a company;
+
+ii as a partner of a partnership; or
+
+iii in a similar capacity in relation to other legal persons;
+
+c providing a registered office, business address, correspondence or administrative address or other related services for a company, partnership or any other legal person or legal arrangement;
+
+d acting, or arranging for another person to act, as—
+
+i a trustee of an express trust or similar legal arrangement; or
+
+ii a nominee shareholder for a person other than a company whose securities are listed on a regulated market.
+
+3 In this regulation, an “off-the-shelf firm” means a firm that either—
+
+a does not carry on business; or
+
+b carries on business but such business is not the main activity carried on by the trust or company service provider.
+
+Estate agents and letting agents
+
+13 1 In these Regulations, “estate agent” means a firm or a sole practitioner, who, or whose employees, carry out estate agency work, when the work is being carried out.
+
+2 For the purposes of paragraph (1) “estate agency work” is to be read in accordance with section 1 of the Estate Agents Act 1979 (estate agency work), but for those purposes references in that section to disposing of or acquiring an interest in land are (despite anything in section 2 of that Act) to be taken to include references to disposing of or acquiring an estate or interest in land outside the United Kingdom where that estate or interest is capable of being owned or held as a separate interest.
+
+3 In these Regulations, “letting agent” means a firm or sole practitioner who, or whose employees, carry out letting agency work, when carrying out such work.
+
+4 For the purposes of paragraph (3), “letting agency work” means work—
+
+a consisting of things done in response to instructions received from—
+
+i a person (a “prospective landlord”) seeking to find another person to whom to let land, or
+
+ii a person (a “prospective tenant”) seeking to find land to rent, and
+
+b done in a case where an agreement is concluded for the letting of land—
+
+i for a term of a month or more, and
+
+ii at a rent which during at least part of the term is, or is equivalent to, a monthly rent of £10,000 or more.
+
+5 For the purposes of paragraph (3) “letting agency work” does not include the things listed in paragraph (6) when done by, or by employees of, a firm or sole practitioner if neither the firm or sole practitioner, nor any of their employees, does anything else within paragraph (4).
+
+6 Those things are—
+
+a publishing advertisements or disseminating information;
+
+b providing a means by which a prospective landlord or a prospective tenant can, in response to an advertisement or dissemination of information, make direct contact with a prospective tenant or a prospective landlord;
+
+c providing a means by which a prospective landlord and a prospective tenant can communicate directly with each other;
+
+d the provision of legal or notarial services by a barrister, advocate, solicitor or other legal representative communications with whom may be the subject of a claim to professional privilege or, in Scotland, protected from disclosure in legal proceedings on grounds of confidentiality of communication.
+
+7 In paragraph (4) “land” includes part of a building and part of any other structure.
+
+High value dealers, casinos, auction platforms and art market participants
+
+14 1 In these Regulations—
+
+a “high value dealer” means a firm or sole trader who by way of business trades in goods (including an auctioneer dealing in goods), when the trader makes or receives, in respect of any transaction, a payment or payments in cash of at least £10,000 in total, whether the transaction is executed in a single operation or in several operations which appear to be linked;
+
+b “casino” means the holder of a casino operating licence and, for this purpose, a “casino operating licence” has the meaning given by section 65(2)(a) of the Gambling Act 2005 (nature of licence);
+
+c “auction platform” means a platform which auctions two-day spot or five-day futures, within the meanings given by regulation 2(1) of the UK auctioning regulations, when it carries out activities covered by that regulation.
+
+d “art market participant” means , subject to paragraph (3), a firm or sole practitioner who—
+
+i by way of business trades in, or acts as an intermediary in the sale or purchase of, works of art and the value of the transaction, or a series of linked transactions, amounts to £10,000 or more; or
+
+ii is the operator of a freeport when it, or any other firm or sole practitioner, by way of business stores works of art in the freeport and the value of the works of art so stored for a person, or a series of linked persons, amounts to £10,000 or more;
+
+e “freeport” means a warehouse or storage facility within an area designated by the Treasury as a special area for customs purposes pursuant to section 100A(1) of the Customs and Excise Management Act 1979 (designation of free zones) ;
+
+f “work of art” means anything which, in accordance with section 21(6) to (6B) of the Value Added Tax Act 1994 (value of imported goods) , is a work of art for the purposes of section 21(5)(a) of that Act.
+
+2 A payment does not cease to be a “payment in cash” for the purposes of paragraph (1)(a) if cash is paid by or on behalf of the person making the payment—
+
+a to a person other than the other party to the transaction for the benefit of the other party, or
+
+b into a bank account for the benefit of the other party to the transaction.
+
+3 A firm or sole practitioner is not an art market participant for the purposes of paragraph (1)(d)(i) in relation to the sale of a work of art which is created by, or is attributable to, a member of the firm or the sole practitioner.
+
+Cryptoasset exchange providers and custodian wallet providers
+
+14A 1 In these Regulations, “cryptoasset exchange provider” means a firm or sole practitioner who by way of business provides one or more of the following services, including where the firm or sole practitioner does so as creator or issuer of any of the cryptoassets involved, when providing such services—
+
+a exchanging, or arranging or making arrangements with a view to the exchange of, cryptoassets for money or money for cryptoassets,
+
+b exchanging, or arranging or making arrangements with a view to the exchange of, one cryptoasset for another, or
+
+c operating a machine which utilises automated processes to exchange cryptoassets for money or money for cryptoassets.
+
+2 In these Regulations, “custodian wallet provider” means a firm or sole practitioner who by way of business provides services to safeguard, or to safeguard and administer—
+
+a cryptoassets on behalf of its customers, or
+
+b private cryptographic keys on behalf of its customers in order to hold, store and transfer cryptoassets,
+
+when providing such services.
+
+3 For the purposes of this regulation—
+
+a “cryptoasset” means a cryptographically secured digital representation of value or contractual rights that uses a form of distributed ledger technology and can be transferred, stored or traded electronically;
+
+b “money” means—
+
+i money in sterling,
+
+ii money in any other currency, or
+
+iii money in any other medium of exchange,
+
+but does not include a cryptoasset; and
+
+c in sub-paragraphs (a), (b) and (c) of paragraph (1), “cryptoasset” includes a right to, or interest in, the cryptoasset.
+
+Exclusions
+
+15 1 Parts 1 to 4, 6 and 8 to 11 do not apply to the following persons when carrying on any of the following activities—
+
+a a registered society within the meaning of section 1 of the Co-operative and Community Benefit Societies Act 2014 (meaning of “registered society”) , when it—
+
+i issues withdrawable share capital within the limit set by section 24 of that Act (maximum shareholding in society); or
+
+ii accepts deposits from the public within the limit set by section 67(2) of that Act (carrying on of banking by societies);
+
+b a society registered under the Industrial and Provident Societies Act (Northern Ireland) 1969 , when it—
+
+i issues withdrawable share capital within the limit set by section 6 of that Act (maximum shareholding in society); or
+
+ii accepts deposits from the public within the limit set by section 7(3) of that Act (carrying on of banking by societies);
+
+c a person who is (or falls within a class of persons) specified in any of paragraphs 2 to 23, 26 to 38 , 40 to 49 or 58 of the Schedule to the Financial Services and Markets Act 2000 (Exemption) Order 2001 , when carrying out any activity in respect of which that person is exempt;
+
+d a local authority within the meaning given in article 3(1) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 , when carrying on an activity which would be a regulated activity for the purposes of FSMA but for article 72G of that Order ;
+
+e a person who was an exempted person for the purposes of section 45 of the Financial Services Act 1986 (miscellaneous exemptions) immediately before its repeal, when exercising the functions specified in that section;
+
+f a person whose main activity is that of a high value dealer, when engaging in financial activity on an occasional or very limited basis as set out in paragraph (3); or
+
+g a person preparing a home report, which for these purposes means the documents prescribed for the purposes of section 98, 99(1) or 101(2) of the Housing (Scotland) Act 2006 (duties: information and others) .
+
+2 These Regulations do not apply to a person who falls within regulation 8 solely as a result of that person engaging in financial activity on an occasional or very limited basis as set out in paragraph (3).
+
+3 For the purposes of paragraphs (1)(f) and (2), a person is to be considered as engaging in financial activity on an occasional or very limited basis if all the following conditions are met—
+
+a the person's total annual turnover in respect of the financial activity does not exceed £100,000;
+
+b the financial activity is limited in relation to any customer to no more than one transaction exceeding £1,000, whether the transaction is carried out in a single operation, or a series of operations which appear to be linked;
+
+c the financial activity does not exceed 5% of the person's total annual turnover;
+
+d the financial activity is ancillary and directly related to the person's main activity;
+
+e the financial activity is not the transmission or remittance of money (or any representation of monetary value) by any means;
+
+f the person's main activity is not that of a person falling within regulation 8(2)(a) to (f) or (h) to (k);
+
+g the financial activity is provided only to customers of the main activity of the person and is not offered to the public.
+
+4 Chapters 2 and 3 of Part 2, and Parts 3 to 9, do not apply to—
+
+a the Auditor General for Scotland;
+
+b the Auditor General for Wales;
+
+c the Bank of England;
+
+d the Comptroller and Auditor General;
+
+e the Comptroller and Auditor General for Northern Ireland;
+
+f the Official Solicitor to the Supreme Court, when acting as trustee in his or her official capacity;
+
+g the Treasury Solicitor.
+
+CHAPTER 2
+
+Risk assessment and controls
+
+Risk assessment by the Treasury and Home Office
+
+16 1 The Treasury and the Home Office must make arrangements before 26th June 2018 for a risk assessment to be undertaken to identify, assess, understand and mitigate the risks of money laundering and terrorist financing affecting the United Kingdom (“the risk assessment”).
+
+2 The risk assessment must, among other things—
+
+a identify any areas where relevant persons should apply enhanced customer due diligence measures, and where appropriate, specify the measures to be taken;
+
+b identify, where appropriate, the sectors or areas of lower and greater risk of money laundering and terrorist financing;
+
+c consider whether any rules on money laundering and terrorist financing made by a supervisory authority applying in relation to the sector it supervises are appropriate in the light of the risks of money laundering and terrorist financing applying to that sector;
+
+d provide the information and analysis necessary to enable it to be used for the purposes set out in paragraph (3).
+
+3 The Treasury and the Home Office must ensure that the risk assessment is used to—
+
+a consider the appropriate allocation and prioritisation of resources to counter money laundering and terrorist financing;
+
+b consider whether the exclusions provided for in regulation 15 are being abused;
+
+c consider whether providers of gambling services other than casinos should continue to be excluded from the requirements of these Regulations.
+
+4 For the purpose of paragraph (3)(c), a “provider of gambling services” means a person who by way of business provides facilities for gambling within the meaning of section 5 of the Gambling Act 2005 (facilities for gambling) .
+
+5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6 The Treasury and the Home Office must prepare a joint report setting out, as appropriate, the findings of the risk assessment as soon as reasonably practicable after the risk assessment is completed.
+
+6A The report must also set out—
+
+a the institutional structure and broad procedures of the United Kingdom’s anti-money laundering and counter-terrorist financing regime, including the role of the financial intelligence unit, tax agencies and prosecutors;
+
+b the nature of measures taken and resources allocated to counter money laundering and terrorist financing.
+
+7 A copy of that report must be laid before Parliament, and sent to—
+
+a the PRA;
+
+b the supervisory authorities;
+
+c . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+d . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+e . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8 If information from the risk assessment would assist the supervisory authorities in carrying out their own money laundering and terrorist financing risk assessment, the Treasury and the Home Office must, where appropriate, make that information available to those supervisory authorities, unless to do so would not be compatible with restrictions on sharing information imposed by or under —
+
+a the Data Protection Act 2018 or any other enactment, or
+
+b the UK GDPR.
+
+9 The Treasury and the Home Office must take appropriate steps to ensure that the risk assessment is kept up-to-date.
+
+Risk assessment by the Treasury
+
+16A 1 The Treasury must make arrangements for a risk assessment to be undertaken to identify, assess, understand and mitigate the risks of proliferation financing affecting the United Kingdom (“the proliferation financing risk assessment”).
+
+2 The proliferation financing risk assessment must, among other things—
+
+a identify, where appropriate, the sectors or areas of lower and greater risk of proliferation financing;
+
+b provide the information and analysis necessary to enable it to be used for the purposes set out in paragraph (3).
+
+3 The Treasury must ensure that the proliferation financing risk assessment is used to—
+
+a consider the appropriate allocation and prioritisation of resources to counter proliferation financing;
+
+b consider whether the exclusions provided for in regulation 15 (exclusions) are being abused.
+
+4 The Treasury must prepare a report setting out, as appropriate, the findings of the proliferation financing risk assessment as soon as reasonably practicable after the proliferation financing risk assessment is completed.
+
+5 A copy of that report must be laid before Parliament and sent to the supervisory authorities.
+
+6 The Treasury must take appropriate steps to ensure that the proliferation financing risk assessment is kept up-to-date.
+
+7 The proliferation financing risk assessment may be included in the risk assessment made under regulation 16 (risk assessment by the Treasury and Home Office).
+
+8 The report referred to in paragraph (4) may be included within the joint report of the Treasury and Home Office referred to in regulation 16(6).
+
+9 In this regulation, “proliferation financing” means the act of providing funds or financial services for use, in whole or in part, in the manufacture, acquisition, development, export, trans-shipment, brokering, transport, transfer, stockpiling of, or otherwise in connection with the possession or use of, chemical, biological, radiological or nuclear weapons, including the provision of funds or financial services in connection with the means of delivery of such weapons and other CBRN-related goods and technology, in contravention of a relevant financial sanctions obligation.
+
+10 In this regulation—
+
+“biological weapon” means a biological agent or toxin (within the meaning of section 1(1)(a) of the Biological Weapons Act 1974) in a form capable of use for hostile purposes or anything to which section 1(1)(b) of that Act applies;
+
+“chemical weapon” has the meaning given by section 1 of the Chemical Weapons Act 1996;
+
+“CBRN-related goods and technology” means technology (including dual-use technology) and dual-use goods used for non-legitimate purposes in connection with the matters referred to in paragraph (9);
+
+“dual-use goods” means (a) any thing for the time being specified in Annex I of the Dual-Use Regulation, other than any thing which is dual-use technology, and (b) any tangible storage medium on which dual use technology is recorded or from which it can be derived;
+
+“Dual-Use Regulation” means Council Regulation (EC) No 428/2009 of 5 May 2009 setting up a Community regime for the control of exports, transfer, brokering and transit of dual-use items;
+
+“dual-use technology” means any thing for the time being specified in Annex I of the Dual-Use Regulation which is described as software or technology;
+
+“nuclear weapon” includes a nuclear explosive device that is not intended for use as a weapon;
+
+“radiological weapon” means a device designed to cause destruction, damage or injury by means of the radiation produced by the decay of radioactive material;
+
+“relevant financial sanctions obligation” means a prohibition or requirement in regulations made under section 1 of the Sanctions and Anti-Money Laundering Act 2018 and imposed for one or more of the purposes in section 3(1) or (2) of that Act so far as it relates to compliance with a relevant UN obligation;
+
+“relevant UN obligation” means an obligation that the UK has by virtue of a resolution adopted by the Security Council of the United Nations which relates to the prevention, suppression and disruption of the proliferation of weapons of mass destruction and the financing of such;
+
+“technology” has the meaning given by paragraph 37 of Schedule 1 to the Sanctions and Anti-Money Laundering Act 2018.
+
+Risk assessment by supervisory authorities
+
+17 1 Each supervisory authority must identify and assess the international and domestic risks of money laundering and terrorist financing to which those relevant persons for which it is the supervisory authority (“its own sector”) are subject.
+
+2 In carrying out the risk assessment required under paragraph (1), the supervisory authority must take into account—
+
+a . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+b . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+c the report prepared by the Treasury and the Home Office under regulation 16(6); and
+
+d information made available by the Treasury and the Home Office under regulation 16(8).
+
+3 A supervisory authority must keep an up-to-date record in writing of all the steps it has taken under paragraph (1).
+
+4 Each supervisory authority must develop and record in writing risk profiles for each relevant person in its own sector.
+
+5 A supervisory authority may prepare a single risk profile under paragraph (4) in relation to two or more relevant persons in its sector, if—
+
+a the relevant persons share similar characteristics; and
+
+b the risks of money laundering and terrorist financing affecting those relevant persons do not differ significantly.
+
+6 Where a supervisory authority has prepared a single risk profile for two or more relevant persons in its sector (a “cluster”), the supervisory authority must keep under review whether an individual risk profile should be prepared in relation to any relevant person in the cluster because sub-paragraph (a) or (b) (or both sub-paragraphs) of paragraph (5) are no longer satisfied in relation to that person.
+
+7 In developing the risk profiles referred to in paragraph (4), the supervisory authority must take full account of the risks that relevant persons in its own sector will not take appropriate action to identify, understand and mitigate money laundering and terrorist financing risks.
+
+8 Each supervisory authority must review the risk profiles developed under paragraph (4) at regular intervals and following any significant event or developments which might affect the risks to which its own sector is subject, such as—
+
+a significant external events that change the nature of the money laundering or terrorist financing risks;
+
+b emerging money laundering or terrorist financing risks;
+
+c any findings resulting from measures taken by other supervisory authorities;
+
+d any changes in the way in which its own sector is operated;
+
+e significant changes in regulation.
+
+9 If information from the risk assessment carried out under paragraph (1), or from information provided to the supervisory authority under regulation 16(8), would assist relevant persons in carrying out their own money laundering and terrorist financing risk assessment, the supervisory authority must, where appropriate, make that information available to those persons, unless to do so would not be compatible with restrictions on sharing information imposed by or under —
+
+a the Data Protection Act 2018 or any other enactment, or
+
+b the UK GDPR.
+
+Risk assessment by relevant persons
+
+18 1 A relevant person must take appropriate steps to identify and assess the risks of money laundering and terrorist financing to which its business is subject.
+
+2 In carrying out the risk assessment required under paragraph (1), a relevant person must take into account—
+
+a information made available to them by the supervisory authority under regulations 17(9) and 47, and
+
+b risk factors including factors relating to—
+
+i its customers;
+
+ii the countries or geographic areas in which it operates;
+
+iii its products or services;
+
+iv its transactions; and
+
+v its delivery channels.
+
+3 In deciding what steps are appropriate under paragraph (1), the relevant person must take into account the size and nature of its business.
+
+4 A relevant person must keep an up-to-date record in writing of all the steps it has taken under paragraph (1), unless its supervisory authority notifies it in writing that such a record is not required.
+
+5 A supervisory authority may not give the notification referred to in paragraph (4) unless it considers that the risks of money laundering and terrorist financing applicable to the sector in which the relevant person operates are clear and understood.
+
+6 A relevant person must provide the risk assessment it has prepared under paragraph (1), the information on which that risk assessment was based and any record required to be kept under paragraph (4), to its supervisory authority on request.
+
+Risk assessment by relevant persons in relation to proliferation financing
+
+18A 1 A relevant person must take appropriate steps to identify and assess the risks of proliferation financing to which its business is subject.
+
+2 In carrying out the risk assessment required under paragraph (1), a relevant person must take into account—
+
+a information in the report referred to in regulation 16A (risk assessment by the Treasury); and
+
+b risk factors including factors relating to—
+
+i its customers;
+
+ii the countries or geographic areas in which it operates;
+
+iii its products or services;
+
+iv its transactions; and
+
+v its delivery channels.
+
+3 In deciding what steps are appropriate under paragraph (1), the relevant person must take into account the size and nature of its business.
+
+4 A relevant person must keep an up-to-date record in writing of all the steps it has taken under paragraph (1), unless its supervisory authority notifies it in writing that such a record is not required.
+
+5 A relevant person must provide the risk assessment it has prepared under paragraph (1), the information on which that risk assessment was based and any record required to be kept under paragraph (4), to its supervisory authority on request.
+
+Policies, controls and procedures
+
+19 1 A relevant person must—
+
+a establish and maintain policies, controls and procedures to mitigate and manage effectively the risks of money laundering and terrorist financing identified in any risk assessment undertaken by the relevant person under regulation 18(1);
+
+b regularly review and update the policies, controls and procedures established under sub-paragraph (a);
+
+c maintain a record in writing of—
+
+i the policies, controls and procedures established under sub-paragraph (a);
+
+ii any changes to those policies, controls and procedures made as a result of the review and update required by sub-paragraph (b); and
+
+iii the steps taken to communicate those policies, controls and procedures, or any changes to them, within the relevant person's business.
+
+2 The policies, controls and procedures adopted by a relevant person under paragraph (1) must be—
+
+a proportionate with regard to the size and nature of the relevant person's business, and
+
+b approved by its senior management.
+
+3 The policies, controls and procedures referred to in paragraph (1) must include—
+
+a risk management practices;
+
+b internal controls (see regulations 21 to 24);
+
+c customer due diligence (see regulations 27 to 38);
+
+d reliance and record keeping (see regulations 39 to 40);
+
+e the monitoring and management of compliance with, and the internal communication of, such policies, controls and procedures.
+
+4 The policies, controls and procedures referred to in paragraph (1) must include policies, controls and procedures—
+
+a which provide for the identification and scrutiny of—
+
+i any case where—
+
+aa a transaction is unusually complex or unusually large in each case given the nature of the transaction, or there is an unusual pattern of transactions, or
+
+bb the transaction or transactions have no apparent economic or legal purpose, and
+
+ii any other activity or situation which the relevant person regards as particularly likely by its nature to be related to money laundering or terrorist financing;
+
+b which specify the taking of additional measures, where appropriate, to prevent the use for money laundering or terrorist financing of products and transactions which might favour anonymity;
+
+c which ensure that when new products, new business practices (including new delivery mechanisms) or new technology are adopted by the relevant person, appropriate measures are taken in preparation for, and during, the adoption of such products, practices or technology to assess and if necessary mitigate any money laundering or terrorist financing risks this new product, practice or technology may cause;
+
+d under which anyone in the relevant person's organisation who knows or suspects (or has reasonable grounds for knowing or suspecting) that a person is engaged in money laundering or terrorist financing as a result of information received in the course of the business or otherwise through carrying on that business is required to comply with—
+
+i Part 3 of the Terrorism Act 2000 ; or
+
+ii Part 7 of the Proceeds of Crime Act 2002 ;
+
+e which, in the case of a money service business that uses agents for the purpose of its business, ensure that appropriate measures are taken by the business to assess—
+
+i whether an agent used by the business would satisfy the fit and proper test provided for in regulation 58; and
+
+ii the extent of the risk that the agent may be used for money laundering or terrorist financing.
+
+5 In determining what is appropriate or proportionate with regard to the size and nature of its business, a relevant person may take into account any guidance which has been—
+
+a issued by the FCA; or
+
+b issued by any other supervisory authority or appropriate body and approved by the Treasury.
+
+6 A relevant person must, where relevant, communicate the policies, controls and procedures which it establishes and maintains in accordance with this regulation to its branches and subsidiary undertakings which are located outside the United Kingdom.
+
+Policies, controls and procedures in relation to proliferation financing
+
+19A 1 A relevant person must—
+
+a establish and maintain policies, controls and procedures to mitigate and manage effectively the risks of proliferation financing identified in any risk assessment undertaken by the relevant person under regulation 18A(1);
+
+b regularly review and update the policies, controls and procedures established under sub-paragraph (a);
+
+c maintain a record in writing of—
+
+i the policies, controls and procedures established under sub-paragraph (a);
+
+ii any changes to those policies, controls and procedures made as a result of the review and update required by sub-paragraph (b); and
+
+iii the steps taken to communicate those policies, controls and procedures, or any changes to them, within the relevant person’s business.
+
+2 The policies, controls and procedures adopted by a relevant person under paragraph (1) must be—
+
+a proportionate with regard to the size and nature of the relevant person’s business; and
+
+b approved by its senior management.
+
+3 The policies, controls and procedures referred to in paragraph (1) must include—
+
+a risk management practices;
+
+b internal controls (see regulations 21 to 24);
+
+c the monitoring and management of compliance with, and the internal communication of, such policies, controls and procedures.
+
+4 The policies, controls and procedures referred to in paragraph (1) must include policies, controls and procedures—
+
+a which provide for the identification and scrutiny of—
+
+i any case where—
+
+aa a transaction is unusually complex or unusually large in each case given the nature of the transaction, or there is an unusual pattern of transactions; or
+
+bb the transaction or transactions have no apparent economic or legal purpose, and
+
+ii any other activity or situation which the relevant person regards as particularly likely by its nature to be related to proliferation financing;
+
+b which specify the taking of additional measures, where appropriate, to prevent the use for proliferation financing of products and transactions which might favour anonymity;
+
+c which ensure that when new products, new business practices (including new delivery mechanisms) or new technology are adopted by the relevant person, appropriate measures are taken in preparation for, and during, the adoption of such products, practices or technology to assess and if necessary mitigate any proliferation financing risks this new product, practice or technology may cause;
+
+d which, in the case of a money service business that uses agents for the purpose of its business, ensure that appropriate measures are taken by the business to assess—
+
+i whether an agent used by the business would satisfy the fit and proper test provided for in regulation 58; and
+
+ii the extent of the risk that the agent may be used for proliferation financing.
+
+5 A relevant person must, where relevant, communicate the policies, controls and procedures which it establishes and maintains in accordance with this regulation to its branches and subsidiary undertakings which are located outside the United Kingdom.
+
+Policies, controls and procedures: group level
+
+20 1 A relevant parent undertaking must—
+
+a ensure that the policies, controls and procedures referred to in regulations 19(1) and 19A(1) apply—
+
+i to all its subsidiary undertakings, including subsidiary undertakings located outside the United Kingdom; and
+
+ii to any branches it has established outside the United Kingdom;
+
+which is carrying out any activity in respect of which the relevant person is subject to these Regulations;
+
+b establish and maintain throughout its group the policies, controls and procedures for data protection and sharing information for the purposes of preventing money laundering, terrorist financing and proliferation financing with other members of the group , including policies on the sharing of information about customers, customer accounts and transactions;
+
+c regularly review and update the policies, controls and procedures applied and established under sub-paragraphs (a) and (b);
+
+d maintain a record in writing of—
+
+i the policies, controls and procedures established under sub-paragraphs (a) and (b);
+
+ii any changes to those policies, controls and procedures made as a result of the review and update required by sub-paragraph (c); and
+
+iii the steps taken to communicate those policies, controls and procedures, or any changes to them, to its subsidiary undertakings and branches.
+
+2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+3 If any of the subsidiary undertakings or branches of a relevant parent undertaking are established in a third country which does not impose requirements to counter money laundering, terrorist financing and proliferation financing as strict as those of the United Kingdom, the relevant parent undertaking must ensure that those subsidiary undertakings and branches apply measures equivalent to those required by these Regulations, as far as permitted under the law of the third country.
+
+4 Where the law of a third country does not permit the application of such equivalent measures by the subsidiary undertaking or branch established in that country, the relevant parent undertaking must—
+
+a inform its supervisory authority accordingly; and
+
+b take additional measures to handle the risk of money laundering, terrorist financing and proliferation financing.
+
+5 A relevant parent undertaking must ensure that information relevant to the prevention of money laundering, terrorist financing and proliferation financing is shared as appropriate between members of its group, subject to any restrictions on sharing information imposed by or under any enactment or otherwise.
+
+6 The FCA may make technical standards specifying—
+
+a what additional measures are required from credit institutions and financial institutions under paragraph (4); and
+
+b the minimum action to be taken by credit institutions and financial institutions where paragraph (4) applies.
+
+Internal controls
+
+21 1 Where appropriate with regard to the size and nature of its business, a relevant person must—
+
+a appoint one individual who is a member of the board of directors (or if there is no board, of its equivalent management body) or of its senior management as the officer responsible for the relevant person's compliance with these Regulations;
+
+b carry out screening of relevant employees appointed by the relevant person, both before the appointment is made and during the course of the appointment;
+
+c establish an independent audit function with the responsibility—
+
+i to examine and evaluate the adequacy and effectiveness of the policies, controls and procedures adopted by the relevant person to comply with the requirements of these Regulations;
+
+ii to make recommendations in relation to those policies, controls and procedures; and
+
+iii to monitor the relevant person's compliance with those recommendations.
+
+2 For the purposes of paragraph (1)(b)—
+
+a “screening” means an assessment of—
+
+i the skills, knowledge and expertise of the individual to carry out their functions effectively;
+
+ii the conduct and integrity of the individual;
+
+b a relevant employee is an employee whose work is—
+
+i relevant to the relevant person's compliance with any requirement in these Regulations, or
+
+ii otherwise capable of contributing to the—
+
+aa identification or mitigation of the risks of money laundering, terrorist financing and proliferation financing to which the relevant person's business is subject, or
+
+bb prevention or detection of money laundering, terrorist financing and proliferation financing in relation to the relevant person's business.
+
+3 An individual in the relevant person's firm must be appointed as a nominated officer.
+
+4 A relevant person must, within 14 days of the appointment, inform its supervisory authority of—
+
+a the identity of the individual first appointed under paragraph (1)(a);
+
+b the identity of the individual first appointed under paragraph (3); and
+
+c of any subsequent appointment to either of those positions.
+
+5 Where a disclosure is made to the nominated officer, that officer must consider it in the light of any relevant information which is available to the relevant person and determine whether it gives rise to knowledge or suspicion or reasonable grounds for knowledge or suspicion that a person is engaged in money laundering or terrorist financing.
+
+6 Paragraphs (1) and (3) do not apply where the relevant person is an individual who neither employs nor acts in association with any other person.
+
+7 A relevant person who is an electronic money issuer or a payment service provider must appoint an individual to monitor and manage compliance with, and the internal communication of, the policies, controls and procedures adopted by the relevant person under regulation 19(1) or 19A(1), and in particular to—
+
+a identify any situations of higher risk of money laundering, terrorist financing or proliferation financing;
+
+b maintain a record of its policies, controls and procedures, risk assessment and risk management including the application of such policies and procedures;
+
+c apply measures to ensure that its policies, controls and procedures are taken into account in all relevant functions including in the development of new products, dealing with new customers and in changes to business activities; and
+
+d provide information to senior management about the operation and effectiveness of its policies, controls and procedures whenever appropriate and at least annually.
+
+8 A relevant person must establish and maintain systems which enable it to respond fully and rapidly to enquiries from any person specified in paragraph (9) as to—
+
+a whether it maintains, or has maintained during the previous five years, a business relationship with any person; and
+
+b the nature of that relationship.
+
+9 The persons specified in this paragraph are—
+
+a financial investigators accredited under section 3 of the Proceeds of Crime Act 2002 (accreditation and training) ;
+
+b persons acting on behalf of the Scottish Ministers in their capacity as an enforcement authority under that Act; and
+
+c constables or equivalent officers of any law enforcement authority.
+
+10 In determining what is appropriate with regard to the size and nature of its business, a relevant person—
+
+a must take into account its risk assessment under regulation 18(1) and 18A(1); and
+
+b may take into account any guidance which has been—
+
+i issued by the FCA; or
+
+ii issued by any other supervisory authority or appropriate body and approved by the Treasury.
+
+Central contact points: electronic money issuers and payment service providers
+
+22 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Requirement on authorised person to inform the FCA
+
+23 1 An authorised person whose supervisory authority is the FCA must, before acting as a money service business or a trust or company service provider or within 28 days of so doing, inform the FCA that it intends, or has begun, to act as such.
+
+2 Paragraph (1) does not apply to an authorised person which—
+
+a immediately before the day on which these Regulations come into force (“the relevant date”) was acting as a money service business or a trust or company service provider and continues to act as such after that date; and
+
+b informs the FCA that it is acting as such within 30 days of the relevant date.
+
+3 Where an authorised person whose supervisory authority is the FCA ceases to act as a money service business or a trust or company service provider, it must within 28 days inform the FCA.
+
+3A If, at any time after an authorised person whose supervisory authority is the FCA (“A”) has provided the FCA with any information under this regulation—
+
+a there is a material change affecting any matter contained in that information; or
+
+b it becomes apparent to A that the information contains an inaccuracy,
+
+then A must provide the FCA with details of the change or a correction of the inaccuracy within 30 days beginning with the date of the occurrence of the change or the discovery of the inaccuracy.
+
+4 Any requirement imposed by this regulation is to be treated as if it were a requirement imposed by or under FSMA.
+
+5 Any information to be provided to the FCA under this regulation must be in such form or verified in such manner as it may specify.
+
+Training
+
+24 1 A relevant person must—
+
+a take appropriate measures to ensure that its relevant employees , and any agents it uses for the purposes of its business whose work is of a kind mentioned in paragraph (2), are—
+
+i made aware of the law relating to money laundering, terrorist financing and proliferation financing, and to the requirements of data protection, which are relevant to the implementation of these Regulations; and
+
+ii regularly given training in how to recognise and deal with transactions and other activities or situations which may be related to money laundering, terrorist financing or proliferation financing;
+
+b maintain a record in writing of the measures taken under sub-paragraph (a), and in particular, of the training given to its relevant employees and to any agents it uses for the purposes of its business whose work is of a kind mentioned in paragraph (2).
+
+2 For the purposes of paragraph (1), a relevant employee is an employee whose work is—
+
+a relevant to the relevant person's compliance with any requirement in these Regulations, or
+
+b otherwise capable of contributing to the—
+
+i identification or mitigation of the risk of money laundering, terrorist financing and proliferation financing to which the relevant person's business is subject; or
+
+ii prevention or detection of money laundering, terrorist financing and proliferation financing in relation to the relevant person's business.
+
+3 In determining what measures are appropriate under paragraph (1), a relevant person—
+
+a must take account of—
+
+i the nature of its business;
+
+ii its size;
+
+iii the nature and extent of the risks of money laundering, terrorist financing and proliferation financing to which its business is subject; and
+
+b may take into account any guidance which has been—
+
+i issued by the FCA; or
+
+ii issued by any other supervisory authority or appropriate body and approved by the Treasury.
+
+Supervisory action
+
+25 1 The supervisory authority must determine whether the additional measures taken under regulation 20(4) by a relevant parent undertaking which is an authorised person , a qualifying parent undertaking (as defined by section 192B of FSMA) or a non-authorised parent undertaking (as defined by section 143B of FSMA) are sufficient to handle the risk of money laundering and terrorist financing effectively.
+
+2 If the supervisory authority does not consider the measures referred to in paragraph (1) to be sufficient, it must consider whether to direct the relevant parent undertaking—
+
+a not to enter into a business relationship with a specified person;
+
+b not to undertake transactions of a specified description with a specified person;
+
+c to terminate an existing business relationship with a specified person;
+
+d to cease any operations in the third country.
+
+e to ensure that its subsidiary undertaking—
+
+i does not enter into a business relationship with a specified person;
+
+ii terminates an existing business relationship with a specified person; or
+
+iii does not undertake transactions of a specified description with a specified person, or ceases any operations in the third country.
+
+3 A direction issued under paragraph (2) takes effect—
+
+a immediately, if the notice given under paragraph (6) states that that is the case;
+
+b on such date as may be specified in the notice; or
+
+c if no such date is specified in the notice, when the matter to which the notice relates is no longer open to review.
+
+4 For the purposes of paragraph (3), a matter to which a notice relates is still open to review if—
+
+a the period during which any person may refer the matter to the appropriate tribunal is still running;
+
+b the matter has been referred to the appropriate tribunal but has not been dealt with;
+
+c the matter has been referred to the appropriate tribunal and dealt with but the period during which an appeal may be brought against the appropriate tribunal's decision is still running; or
+
+d such an appeal has been brought but has not been determined.
+
+5 Where the FCA proposes to issue a direction under paragraph (2) to a PRA-authorised person or to a person who has a qualifying relationship with a PRA-authorised person, it must consult the PRA.
+
+6 If the supervisory authority issues a direction under paragraph (2) it must give the relevant parent undertaking (“A”) a notice in writing.
+
+7 The notice must—
+
+a give details of the direction;
+
+b state the supervisory authority's reasons for issuing the direction;
+
+c inform A that A may make representations to the supervisory authority within such period as may be specified in the notice (whether or not A has referred the matter to the appropriate tribunal);
+
+d inform A of when the direction takes effect; and
+
+e inform A of A's right to refer the matter to the appropriate tribunal.
+
+8 The supervisory authority may extend the period allowed under the notice for making representations.
+
+9 If, having considered any representations made by A, the supervisory authority decides—
+
+a to issue the direction, or
+
+b if the direction has been issued, not to rescind the direction,
+
+it must give A notice in writing.
+
+10 If, having considered any representations made by A, the supervisory authority decides—
+
+a not to issue the direction,
+
+b to issue a different direction, or
+
+c to rescind a direction which has effect,
+
+it must give A notice in writing.
+
+11 A notice under paragraph (9) must inform A of A's right to refer the matter to the appropriate tribunal.
+
+12 A notice under paragraph (10)(b) must comply with paragraph (7).
+
+13 If a notice informs A of A's right to refer a matter to the appropriate tribunal, it must give an indication of the procedure on such a reference.
+
+13A The supervisory authority may, if it considers it proportionate to do so, publish such information about a direction given under paragraph (2) as the authority considers appropriate.
+
+13B Where the supervisory authority publishes such information and the supervisory authority decides to rescind the direction to which the notice relates, the supervisory authority must, without delay, publish that fact in the same manner as that in which the information was published under paragraph (13A).
+
+13C Where the supervisory authority publishes information under paragraph (13A) and the person to whom the notice is given refers the matter to the Upper Tribunal, the supervisory authority must, without delay, publish information about the status of the appeal and its outcome in the same manner as that in which the information was published under paragraph (13A).
+
+14 For the purpose of this regulation—
+
+a “appropriate tribunal” means—
+
+i the Upper Tribunal, in the case of a direction issued by the FCA;
+
+ii the First-tier or Upper Tribunal, as provided for in regulation 99, in the case of a direction issued by the Commissioners;
+
+b “specified” means specified in the direction.
+
+CHAPTER 3
+
+Ownership and Management Restrictions
+
+Prohibitions and approvals
+
+26 1 No person may be the beneficial owner, officer or manager of a firm within paragraph (2) (“a relevant firm”), or a sole practitioner within paragraph (2) (“a relevant sole practitioner”), unless that person has been approved as a beneficial owner, officer or manager of the firm or as a sole practitioner by the supervisory authority of the firm or sole practitioner.
+
+2 The firms and sole practitioners within this paragraph are—
+
+a auditors, insolvency practitioners, external accountants and tax advisors;
+
+b independent legal professionals;
+
+c estate agents and letting agents;
+
+d high value dealers;
+
+e art market participants.
+
+3 A person does not breach the prohibition in paragraph (1) if that person has before 26th June 2018 applied to the supervisory authority for approval under paragraph (6) and that application has not yet been determined.
+
+3A A person does not breach the prohibition in paragraph (1) if—
+
+a that person became a relevant firm or relevant sole practitioner on 10th January 2020 by virtue of an amendment to these Regulations by the Money Laundering and Terrorist Financing (Amendment) Regulations 2019;
+
+b that person has before 10th January 2021 applied to the supervisory authority for approval under paragraph (6); and
+
+c that application has not yet been determined.
+
+4 A relevant firm must take reasonable care to ensure that no-one is appointed, or continues to act, as an officer or manager of the firm unless—
+
+a that person has been approved by the supervisory authority, and the supervisory authority's approval of that person has not ceased to be valid; or
+
+b that person has applied for approval of the supervisory authority under paragraph (6) and the application has not yet been determined.
+
+5 A relevant sole practitioner must not act, or continue to act, as a sole practitioner unless—
+
+a that person has been approved by the supervisory authority, and the supervisory authority's approval of that person has not ceased to be valid; or
+
+b that person has applied for approval of the supervisory authority under paragraph (6) and the application has not yet been determined.
+
+6 An application for the approval of the supervisory authority under paragraph (1) may be made by or on behalf of the person concerned.
+
+7 The application must—
+
+a be made in such manner as the supervisory authority may direct;
+
+b contain, or be accompanied by—
+
+i sufficient information to enable the supervisory authority, if it is a self-regulatory organisation, to determine whether the person concerned has been convicted of a relevant offence; and
+
+ii such other information as the supervisory authority may reasonably require.
+
+8 The supervisory authority—
+
+a must grant an application for approval under paragraph (6) unless the applicant has been convicted of a relevant offence;
+
+b may grant an application so as to give approval only for a limited period.
+
+9 An approval given by a supervisory authority under paragraph (8)—
+
+a is not valid if the person approved under paragraph (1) (the “approved person”) has been convicted of a relevant offence;
+
+b ceases to be valid if the approved person is subsequently convicted of a relevant offence.
+
+10 If an approved person (“P”) is convicted of a relevant offence—
+
+a P must inform the supervisory authority which approved P of the conviction within 30 days of the day on which P was convicted;
+
+b the relevant firm for which P was approved must inform its supervisory authority of the conviction within 30 days of the date on which the firm became aware of P's conviction.
+
+11 If the beneficial owner of a relevant firm is convicted of a relevant offence, the High Court (or in Scotland the Court of Session) may, on the application of the supervisory authority, order the sale of the beneficial owner's interest in that firm.
+
+12 A person who, in breach of the prohibition in paragraph (1)—
+
+a acts as a manager or officer of a relevant firm or as a relevant sole practitioner; or
+
+b is knowingly a beneficial owner of a relevant firm,
+
+is guilty of a criminal offence.
+
+13 A person who is guilty of a criminal offence under paragraph (12) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to imprisonment for a term not exceeding three months, to a fine or to both;
+
+ii in Scotland or Northern Ireland, to imprisonment for a term not exceeding three months, to a fine not exceeding the statutory maximum or to both;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years, to a fine or to both.
+
+14 The offences listed in Schedule 3 are relevant offences for the purposes of this regulation.
+
+PART 3
+
+Customer Due Diligence
+
+CHAPTER 1
+
+Customer due diligence: general
+
+Customer due diligence
+
+27 1 A relevant person must apply customer due diligence measures if the person—
+
+a establishes a business relationship;
+
+b carries out an occasional transaction that amounts to a transfer of funds within the meaning of Article 3.9 of the funds transfer regulation exceeding £800;
+
+c suspects money laundering or terrorist financing; or
+
+d doubts the veracity or adequacy of documents or information previously obtained for the purposes of identification or verification.
+
+2 A relevant person who is not a letting agent, a high value dealer, an art market participant, a cryptoasset exchange provider of the kind referred to in paragraph (7D) or (7E), a custodian wallet provider of the kind referred to in paragraph (7E) or a casino must also apply customer due diligence measures if the person carries out an occasional transaction that amounts to £12,000 or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.
+
+3 A high value dealer must also apply customer due diligence measures if that dealer carries out an occasional transaction in cash that amounts to £10,000 or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.
+
+4 A transaction does not cease to be a “transaction in cash” for the purposes of paragraph (3) if cash is paid by or on behalf of a party to the transaction—
+
+a to a person other than the other party to the transaction for the benefit of the other party, or
+
+b into a bank account for the benefit of the other party to the transaction.
+
+5 A casino must also apply customer due diligence measures in relation to any transaction within paragraph (6) that amounts to £2,000 or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.
+
+6 A transaction is within this paragraph if it consists of—
+
+a the wagering of a stake, including—
+
+i the purchase from, or exchange with, the casino of tokens for use in gambling at the casino;
+
+ii payment for use of gaming machines (within the meaning of section 235 of the Gambling Act 2005 ); and
+
+iii the deposit of funds required to take part in remote gambling; or
+
+b the collection of winnings, including the withdrawal of funds deposited to take part in remote gambling (within the meaning of section 4 of the Gambling Act 2005) or winnings arising from the staking of such funds.
+
+7 In determining whether a transaction amounts to £2,000 or more for the purposes of paragraph (5), no account is to be taken of winnings from a previous transaction which had not been collected from the casino, gaming machine or remote gambling, but are being re-used in the transaction in question.
+
+7A A letting agent must also apply customer due diligence measures in relation to any occasional transaction which consists of the conclusion of an agreement for the letting of land (within the meaning given in regulation 13(7))—
+
+i for a term of a month or more, and
+
+ii at a rent which during at least part of the term is, or is equivalent to, a monthly rent of £10,000 or more.
+
+7B The letting agent must apply customer due diligence measures under paragraph (7A) in relation to both the person by whom the land is being let, and the person who is renting the land.
+
+7C An art market participant must also apply customer due diligence measures—
+
+a in relation to any trade in a work of art (within the meaning given in regulation 14), when the firm or sole practitioner carries out, or acts in respect of, any such occasional transaction, whether executed in a single operation or in several operations which appear to be linked, whose value amounts to £10,000 or more;
+
+b in relation to the storage of a work of art (within the meaning given in regulation 14), when it is the operator of a freeport and the value of the works of art so stored for a person, or series of linked persons, amounts to £10,000 or more.
+
+7D A cryptoasset exchange provider of the kind who operates a machine which utilises automated processes to exchange cryptoassets for money, or money for cryptoassets, must also apply customer due diligence measures in relation to any such transaction carried out using that machine (and for the purposes of this paragraph “money” and “cryptoasset” have the same meanings as they have in regulation 14A(1)).
+
+7E Without prejudice to paragraph (7D), a cryptoasset exchange provider and a custodian wallet provider must also apply customer due diligence measures in relation to a cryptoasset transfer which is equal to or exceeds the equivalent in cryptoassets of £800 in value (taken together with any other cryptoasset transfer which appears to be linked).
+
+8 A relevant person must also apply customer due diligence measures—
+
+za when the relevant person has any legal duty in the course of the calendar year to contact an existing customer for the purpose of reviewing any information which—
+
+i is relevant to the relevant person’s risk assessment for that customer, and
+
+ii relates to the beneficial ownership of the customer, including information which enables the relevant person to understand the ownership or control structure of a legal person, trust, foundation or similar arrangement who is the beneficial owner of the customer;
+
+zb when the relevant person has to contact an existing customer in order to fulfil any duty under the International Tax Compliance Regulations 2015 ;
+
+a at other appropriate times to existing customers on a risk based approach;
+
+b when the relevant person becomes aware that the circumstances of an existing customer relevant to its risk assessment for that customer have changed.
+
+9 For the purposes of paragraph (8), in determining when it is appropriate to take customer due diligence measures in relation to existing customers, a relevant person must take into account, among other things—
+
+a any indication that the identity of the customer, or of the customer's beneficial owner, has changed;
+
+b any transactions which are not reasonably consistent with the relevant person's knowledge of the customer;
+
+c any change in the purpose or intended nature of the relevant person's relationship with the customer;
+
+d any other matter which might affect the relevant person's assessment of the money laundering or terrorist financing risk in relation to the customer.
+
+10 In this regulation, “cryptoasset” and “cryptoasset transfer” have the meanings given by regulation 64B (cryptoasset transfers: interpretation).
+
+Customer due diligence measures
+
+28 1 This regulation applies when a relevant person is required by regulation 27 to apply customer due diligence measures.
+
+2 The relevant person must—
+
+a identify the customer unless the identity of that customer is known to, and has been verified by, the relevant person;
+
+b verify the customer's identity unless the customer's identity has already been verified by the relevant person; and
+
+c assess, and where appropriate obtain information on, the purpose and intended nature of the business relationship or occasional transaction.
+
+3 Where the customer is a body corporate—
+
+a the relevant person must obtain and verify—
+
+i the name of the body corporate;
+
+ii its company number or other registration number;
+
+iii the address of its registered office, and if different, its principal place of business;
+
+b subject to paragraph (5), the relevant person must take reasonable measures to determine and verify—
+
+i the law to which the body corporate is subject, and its constitution (whether set out in its articles of association or other governing documents);
+
+ii the full names of the board of directors (or if there is no board, the members of the equivalent management body) and the senior persons responsible for the operations of the body corporate.
+
+3A Where the customer is a legal person, trust, company, foundation or similar legal arrangement the relevant person must take reasonable measures to understand the ownership and control structure of that legal person, trust, company, foundation or similar legal arrangement.
+
+4 Subject to paragraph (5), where the customer is beneficially owned by another person, the relevant person must—
+
+a identify the beneficial owner;
+
+b take reasonable measures to verify the identity of the beneficial owner so that the relevant person is satisfied that it knows who the beneficial owner is; and
+
+c if the beneficial owner is a legal person, trust, company, foundation or similar legal arrangement take reasonable measures to understand the ownership and control structure of that legal person, trust, company, foundation or similar legal arrangement.
+
+5 Paragraphs (3)(b), (3A) and (4) do not apply where the customer is a company which is listed on a regulated market.
+
+6 If the customer is a body corporate, and paragraph (7) applies, the relevant person may treat the senior person in that body corporate responsible for managing it as its beneficial owner.
+
+7 This paragraph applies if (and only if) the relevant person has exhausted all possible means of identifying the beneficial owner of the body corporate and—
+
+a has not succeeded in doing so, or
+
+b is not satisfied that the individual identified is in fact the beneficial owner.
+
+8 If paragraph (7) applies, the relevant person must—
+
+a keep records in writing of all the actions it has taken to identify the beneficial owner of the body corporate;
+
+b take reasonable measures to verify the identity of the senior person in the body corporate responsible for managing it, and keep records in writing of—
+
+i all the actions the relevant person has taken in doing so, and
+
+ii any difficulties the relevant person has encountered in doing so.
+
+9 Relevant persons do not satisfy their requirements under paragraph (4) by relying solely on information delivered to the registrar under any enactment that requires information to be delivered to the registrar about registrable persons, registrable relevant legal entities or registrable beneficial owners.
+
+9A In paragraph (9)—
+
+“registrable beneficial owner” has the meaning given in section 4(5) (application for registration) of, and Schedule 2 (registrable beneficial owners) to, the Economic Crime (Transparency and Enforcement) Act 2022;
+
+“registrable person” has the meaning given in section 790C(4) (key terms) of the Companies Act 2006, including as that definition is applied under any enactment;
+
+“registrable relevant legal entity” has the meaning given in section 790C(8) of the Companies Act 2006, including as that definition is applied under any enactment;
+
+“registrar” means—
+
+in relation to information delivered to the registrar under Part 1 (registration of overseas entities) of the Economic Crime (Transparency and Enforcement) Act 2022, the registrar of companies for England and Wales;
+
+in relation to information delivered to the registrar under any other enactment, the registrar referred to in section 1060(3) (the registrar) of the Companies Act 2006.
+
+10 Where a person (“A”) purports to act on behalf of the customer, the relevant person must—
+
+a verify that A is authorised to act on the customer's behalf;
+
+b identify A; and
+
+c verify A's identity on the basis of documents or information in either case obtained from a reliable source which is independent of both A and the customer.
+
+11 The relevant person must conduct ongoing monitoring of a business relationship, including—
+
+a scrutiny of transactions undertaken throughout the course of the relationship (including, where necessary, the source of funds) to ensure that the transactions are consistent with the relevant person's knowledge of the customer, the customer's business and risk profile;
+
+b undertaking reviews of existing records and keeping the documents or information obtained for the purpose of applying customer due diligence measures up-to-date.
+
+12 The ways in which a relevant person complies with the requirement to take customer due diligence measures, and the extent of the measures taken—
+
+a must reflect—
+
+i the risk assessment carried out by the relevant person under regulation 18(1);
+
+ii its assessment of the level of risk arising in any particular case;
+
+b may differ from case to case.
+
+13 In assessing the level of risk in a particular case, the relevant person must take account of factors including, among other things—
+
+a the purpose of an account, transaction or business relationship;
+
+b the level of assets to be deposited by a customer or the size of the transactions undertaken by the customer;
+
+c the regularity and duration of the business relationship.
+
+14 If paragraph (15) applies, a relevant person is not required to continue to apply customer due diligence measures under paragraph (2) or (10) in respect of a customer.
+
+15 This paragraph applies if all the following conditions are met—
+
+a a relevant person has taken customer due diligence measures in relation to a customer;
+
+b the relevant person makes a disclosure required by—
+
+i Part 3 of the Terrorism Act 2000 , or
+
+ii Part 7 of the Proceeds of Crime Act 2002 ; and
+
+c continuing to apply customer due diligence measures in relation to that customer would result in the commission of an offence by the relevant person under—
+
+i section 21D of the Terrorism Act 2000 (tipping off: regulated sector) ; or
+
+ii section 333A of the Proceeds of Crime Act 2002 (tipping off: regulated sector) .
+
+16 The relevant person must be able to demonstrate to its supervisory authority that the extent of the measures it has taken to satisfy its requirements under this regulation are appropriate in view of the risks of money laundering and terrorist financing, including risks—
+
+a identified by the risk assessment carried out by the relevant person under regulation 18(1);
+
+b identified by its supervisory authority and in information made available to the relevant person under regulations 17(9) and 47.
+
+17 Paragraph (16) does not apply to the National Savings Bank or the Director of Savings.
+
+18 For the purposes of this regulation—
+
+a except in paragraph (10), “verify” means verify on the basis of documents or information in either case obtained from a reliable source which is independent of the person whose identity is being verified;
+
+b documents issued or made available by an official body are to be regarded as being independent of a person even if they are provided or made available to the relevant person by or on behalf of that person.
+
+19 For the purposes of this regulation, information may be regarded as obtained from a reliable source which is independent of the person whose identity is being verified where—
+
+a it is obtained by means of an electronic identification process, including by using electronic identification means or by using a trust service (within the meanings of those terms in Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23rd July 2014 on electronic identification and trust services for electronic transactions in the internal market ); and
+
+b that process is secure from fraud and misuse and capable of providing assurance that the person claiming a particular identity is in fact the person with that identity, to a degree that is necessary for effectively managing and mitigating any risks of money laundering and terrorist financing.
+
+Additional customer due diligence measures: credit institutions and financial institutions
+
+29 1 This regulation applies in addition to regulation 28 where a relevant person is a credit institution or a financial institution.
+
+2 Paragraphs (3) to (5) apply if the relevant person is providing a customer with a contract of long-term insurance (“the insurance policy”).
+
+3 As soon as the beneficiaries of the insurance policy are identified or designated, the relevant person must—
+
+a if the beneficiary is a named person or legal arrangement, take the full name of the person or arrangement; or
+
+b if the beneficiaries are designated by specified characteristics, as a class or in any other way, obtain sufficient information about the beneficiaries to satisfy itself that it will be able to establish the identity of the beneficiary before any payment is made under the insurance policy.
+
+4 The relevant person must verify the identity of the beneficiaries (on the basis of documents or information in either case obtained from a reliable source which is independent of the customer and the beneficiaries, and regulation 28(18)(b) applies for the purpose of determining whether a source satisfies this requirement) before any payment is made under the insurance policy.
+
+5 When the relevant person becomes aware that all or part of the rights under the insurance policy are being, or have been, assigned to an individual, body corporate, trust or other legal arrangement which is receiving the value or part of the value of the insurance policy for its own benefit ( “
+the new beneficiary
+”), the relevant person must identify the new beneficiary as soon as possible after becoming aware of the assignment, and in any case before a payment is made under the policy.
+
+6 The relevant person must not set up an anonymous account, an anonymous passbook or an anonymous safe-deposit box for any new or existing customer.
+
+7 The relevant person must apply customer due diligence measures to all anonymous accounts and passbooks in existence on the date on which these Regulations come into force, and in any event before such accounts or passbooks are used in any way.
+
+7A The relevant person must apply customer due diligence measures to all anonymous safe-deposit boxes in existence on 10th January 2019, and in any event before such safe-deposit boxes are used in any way.
+
+8 A relevant person which—
+
+a is an open-ended investment company within the meaning of regulation 2(1) of the Open-Ended Investment Companies Regulations 2001 ; and
+
+b is authorised on or after the date on which these Regulations come into force,
+
+may not issue shares evidenced by a share certificate (or any other documentary evidence) indicating that the holder of the certificate or document is entitled to the shares specified in it.
+
+9 Paragraph (8) does not apply to an open-ended investment company if—
+
+a an application for an authorisation order under regulation 12 of the Open-ended Investment Companies Regulations 2001 was made in relation to that open-ended investment company before the date on which these Regulations come into force; and
+
+b that application was not determined until a date on or after the date on which these Regulations come into force.
+
+10 Paragraphs (11) to (17) apply if the relevant person provides a customer with a new account into which monies are pooled (“pooled account”) on or after the day on which this paragraph comes into force.
+
+11 When providing a customer with a pooled account, the relevant person must—
+
+a take reasonable measures to understand the purpose of the pooled account and how the customer proposes to use it;
+
+b take steps to be satisfied that the purpose and proposed use under sub-paragraph (a) is consistent with the relevant person’s knowledge of the customer, the customer’s business and risk profile, and must conduct updated customer due diligence measures where it is not so satisfied; and
+
+c once satisfied under sub-paragraph (b), assess the level of risk of money laundering and terrorist financing associated with the customer using the pooled account and take reasonable steps to manage and mitigate the risks arising from that use by the customer.
+
+12 In making an assessment under paragraph (11)(c), the relevant person must consider, among other things, the appropriateness of imposing controls on the pooled account to manage and mitigate the risks.
+
+13 The relevant person must be able to demonstrate to its supervisory authority that the extent of the measures it has taken to satisfy the requirements under paragraphs (11) and (12) is appropriate in view of the risks of money laundering and terrorist financing.
+
+14 When a customer has a pooled account with a relevant person, the customer must make available to the relevant person, on request from the relevant person, information on the identity of the persons on whose behalf monies are held in the pooled account and information on the identity of any beneficial owners of those persons.
+
+15 A customer which is provided with a pooled account by a relevant person must maintain accurate and up-to-date records in writing of all the monies that are paid into and out of the pooled account for a period of five years beginning, in the case of each payment into or out of the account, on the date on which the customer knows, or has reasonable grounds to believe, that the payment is complete.
+
+16 A customer of the relevant person must on request by any law enforcement authority provide information about itself and the management and use of any pooled account it has with the relevant person to that law enforcement authority.
+
+17 A customer is not required under paragraph (13), (14) or (16) to provide information which that person would be entitled to refuse to provide on grounds of legal professional privilege in proceedings in the High Court (or, in Scotland, on the ground of confidentiality of communications in the Court of Session).
+
+18 A disclosure made under paragraph (13), (14) or (16) is not to be taken to breach a duty of confidentiality owed by a professional legal adviser to a client of the adviser or any other restriction, however imposed, on the disclosure of information.
+
+Timing of verification
+
+30 1 Subject to paragraph (1A), this regulation applies when a relevant person is required to take any measures under regulation 27, 28 or 29.
+
+1A This regulation does not apply to a credit institution in relation to an insolvent bank customer where regulation 30ZA applies.
+
+2 Subject to paragraph (3) or (4), a relevant person must comply with the requirement to verify the identity of the customer, any person purporting to act on behalf of the customer and any beneficial owner of the customer before the establishment of a business relationship or the carrying out of the transaction.
+
+3 Provided that the verification is completed as soon as practicable after contact is first established, the verification of the customer, any person purporting to act on behalf of the customer and the customer's beneficial owner, may be completed during the establishment of a business relationship if—
+
+a this is necessary not to interrupt the normal conduct of business; and
+
+b there is little risk of money laundering and terrorist financing.
+
+4 The verification by a credit institution or a financial institution of the identity of a customer opening an account, any person purporting to act on behalf of the customer and any beneficial owner of the customer, may take place after the account has been opened provided that there are adequate safeguards in place to ensure that no transactions are carried out by or on behalf of the customer before verification has been completed.
+
+5 For the purposes of paragraph (4) “account” includes an account which permits transactions in transferable securities.
+
+6 Paragraph (7) applies if—
+
+a the relevant person is required to apply customer due diligence measures in the case of a trust, a legal entity (other than a body corporate) or a legal arrangement (other than a trust); and
+
+b the beneficiaries of that trust, entity or arrangement are designated as a class, or by reference to particular characteristics.
+
+7 If this paragraph applies, the relevant person must establish and verify the identity of any beneficiary before—
+
+a any payment is made to the beneficiary; or
+
+b the beneficiary exercises its vested rights in the trust, legal entity or legal arrangement.
+
+8 In this regulation, “insolvent bank customer” has the meaning given in regulation 30ZA(5).
+
+Insolvent bank customers
+
+30ZA 1 Subject to paragraphs (2) and (3), a credit institution may permit an insolvent bank customer to open an account and transact from it before completing customer due diligence measures.
+
+2 Before permitting an insolvent bank customer to open an account and transact from it under paragraph (1), the credit institution must—
+
+a identify the customer in accordance with regulation 28(2)(a); and
+
+b where applicable, identify a person purporting to act on the customer’s behalf and verify that such person is authorised so to act in accordance with regulation 28(10)(a) and (b).
+
+3 After permitting an insolvent bank customer to open an account and transact from it under paragraph (1), the credit institution must—
+
+a apply the other customer due diligence measures required by regulation 28 as soon as practicable; and
+
+b if it becomes apparent that any of the situations or cases set out in regulation 33(1) apply, carry out no further transactions from the insolvent bank customer’s account until it has completed the customer due diligence measures required by regulation 28, with the exception of regulation 28(11).
+
+4 For the purposes of this regulation, a credit institution is to be treated as identifying an insolvent bank customer that is a body corporate if the credit institution—
+
+a obtains the information listed in regulation 28(3)(a); and
+
+b where the insolvent bank customer is not a company which is listed on a regulated market—
+
+i takes reasonable measures to determine the information listed in regulation 28(3)(b); and
+
+ii identifies the beneficial owner where the customer is beneficially owned by another person.
+
+5 In this regulation—
+
+“insolvency date” in respect of an insolvent bank means the date on which a bank insolvency order is made in relation to the bank under section 94 (the order) of the Banking Act 2009.
+
+“insolvent bank” means either—
+
+a bank as defined in section 2 (interpretation: “bank”) of the Banking Act 2009 that has entered into the procedure in Part 2 of that Act; or
+
+a building society as defined in section 119 (interpretation) of the Building Societies Act 1986 that has entered into the procedure in Part 2 of the Banking Act 2009, as applied and modified by section 90C (application of bank insolvency and administration legislation to building societies) of the Building Societies Act 1986;
+
+“insolvent bank customer” means any customer—
+
+which the credit institution is reasonably satisfied was a customer of an insolvent bank at the insolvency date in respect of that insolvent bank; and
+
+with whom the credit institution begins to establish a business relationship within the period of 30 days beginning with the insolvency date in respect of that insolvent bank.
+
+Requirement to report discrepancies in registers
+
+30A 1 Subject to paragraph (8A), before establishing a business relationship with—
+
+a a company which is subject to the requirements of Part 21A of the Companies Act 2006 (information about people with significant control);
+
+b an unregistered company which is subject to the requirements of the Unregistered Companies Regulations 2009;
+
+c a limited liability partnership which is subject to the requirements of the Limited Liability Partnerships (Application of Companies Act 2006) Regulations 2009;
+
+d an eligible Scottish partnership which is subject to the requirements of the Scottish Partnerships (Register of People with Significant Control) Regulations 2017, ...
+
+e a trust which is subject to registration under Part 5 of these Regulations, or
+
+f an overseas entity which is subject to registration under Part 1 of the Economic Crime (Transparency and Enforcement) Act 2022,
+
+a relevant person must collect an excerpt of the register which contains full details of any information specified in paragraph (1A) held on the register at the relevant time before the business relationship is established, or must establish from its inspection of the register that there is no such information held on the register at that time.
+
+1A The information specified in this paragraph is as follows—
+
+a in relation to a firm of a type described in paragraphs (1)(a) to (e), information relating to beneficial owners of the customer; and
+
+b in relation to an overseas entity of a type described in paragraph (1)(f), required information relating to registrable beneficial owners specified under Schedule 1 to the Economic Crime (Transparency and Enforcement) Act 2022.
+
+2 The relevant person must report to the person mentioned in paragraph (3) any material discrepancy the relevant person finds between information relating to the beneficial ownership of the customer—
+
+a which the relevant person collects under paragraph (1), and
+
+b which otherwise becomes available to the relevant person in the course of carrying out its duties under these Regulations when establishing a business relationship with the customer.
+
+2A When taking measures to fulfil the duties to carry out customer due diligence and ongoing monitoring of a business relationship (including enhanced customer due diligence and enhanced ongoing monitoring) under Part 3 of these Regulations after a business relationship with a customer of a type described in paragraph (1)(a) to (f) has been established, a relevant person must also collect an excerpt of the register which contains full details of any information specified in paragraph (1A) which is held on the register at that time, or must establish from its inspection of the register that there is no such information held on the register at that time.
+
+2B The relevant person must report to the person mentioned in paragraph (3) any material discrepancy the relevant person finds between information relating to the beneficial ownership of the customer—
+
+a which the relevant person collects under paragraph (2A), and
+
+b which otherwise becomes available to the relevant person in the course of carrying out its duties under these Regulations.
+
+3 A material discrepancy referred to in paragraphs (2) and (2B) must be reported—
+
+a if it relates to a firm of a type described in paragraph (1)(a) to (d), to the registrar referred to in section 1060(3) of the Companies Act 2006;
+
+b if it relates to a trust of a type described in paragraph (1)(e), to the Commissioners;
+
+c if it relates to an overseas entity of a type described in paragraph (1)(f), to the registrar of companies for England and Wales.
+
+4 The relevant person is not required under paragraph (2) or (2B) to report information which that person would be entitled to refuse to provide on grounds of legal professional privilege in the High Court (or in Scotland, on the ground of confidentiality of communications in the Court of Session).
+
+5 The person to whom a material discrepancy is reported must take such action as that person considers appropriate to investigate and, if necessary, resolve the discrepancy in a timely manner.
+
+6 A discrepancy which is reported to the registrar under paragraph (3) is material excluded from public inspection for the purposes of—
+
+a section 1087 of the Companies Act 2006 (material not available for public inspection), including for the purposes of that section as applied—
+
+i to unregistered companies by paragraph 20 of Schedule 1 to the Unregistered Companies Regulations 2009;
+
+ii to limited liability partnerships by regulation 66 of the Limited Liability Partnerships (Application of Companies Act 2006) Regulations 2009; and
+
+iii to eligible Scottish partnerships by regulation 61 of the Scottish Partnerships (Register of People with Significant Control) Regulations 2017; and
+
+b section 22 of the Economic Crime (Transparency and Enforcement) Act 2022 (material unavailable for inspection).
+
+7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8 In this regulation, a “material discrepancy” is one described in Schedule 3AZA.
+
+8A In relation to an insolvent bank customer of a type described in any of sub-paragraphs (a) to (f) of paragraph (1), a credit institution may comply with the requirement in paragraph (1) after the establishment of a business relationship with that customer.
+
+8B In this regulation, “insolvent bank customer” has the meaning given in regulation 30ZA(5).
+
+9 In this regulation “the register” means—
+
+a in relation to a customer which is of the type described in paragraph (1)(a), the register within the meaning of section 1080(2) of the Companies Act 2006;
+
+b in relation to a customer which is a firm of a type described in paragraph (1)(b) to (d), the records of information mentioned in section 1080(1)(a) of the Companies Act 2006 relating to such firm;
+
+c in relation to a customer which is an overseas entity of a type described in paragraph (1)(f), the register referred to in section 3(1) of the Economic Crime (Transparency and Enforcement) Act 2022.
+
+Requirement to cease transactions etc
+
+31 1 Where, in relation to any customer, a relevant person is unable to apply customer due diligence measures as required by regulation 28, that person—
+
+a must not carry out any transaction through a bank account with the customer or on behalf of the customer;
+
+b must not establish a business relationship or carry out a transaction with the customer otherwise than through a bank account;
+
+c must terminate any existing business relationship with the customer;
+
+d must consider whether the relevant person is required to make a disclosure (or to make further disclosure) by—
+
+i Part 3 of the Terrorism Act 2000 ; or
+
+ii Part 7 of the Proceeds of Crime Act 2002 .
+
+2 Paragraph (1)(a) does not prevent money deposited in an account being repaid to the person who deposited it, provided that, in any case where a disclosure is required by the legislation referred in paragraph (1)(d), the relevant person has—
+
+a consent (within the meaning of section 21ZA of the Terrorism Act 2000 (arrangements with prior consent)) to the transaction, or
+
+b the appropriate consent (within the meaning of section 335 of the Proceeds of Crime Act 2002 (appropriate consent)) to the transaction.
+
+3 Paragraph (1) does not apply where an independent legal professional or other professional adviser is in the course of ascertaining the legal position for a client or performing the task of defending or representing that client in, or concerning, legal proceedings, including giving advice on the institution or avoidance of proceedings.
+
+4 In paragraph (3), “other professional adviser” means an auditor, external accountant or tax adviser who is a member of a professional body which is established for any such persons and which makes provision for—
+
+a testing the competence of those seeking admission to membership of such a body as a condition for such admission; and
+
+b imposing and maintaining professional and ethical standards for its members, as well as imposing sanctions for non-compliance with those standards.
+
+5 Paragraph (1)(a) to (c) does not apply where an insolvency practitioner has been appointed by the court as administrator or liquidator of a company, provided that—
+
+a the insolvency practitioner has taken all reasonable steps to satisfy the requirements set out in regulation 28(2) and (10), and
+
+b the resignation of the insolvency practitioner would be prejudicial to the interests of the creditors of the company.
+
+Exception for trustees of debt issues
+
+32 1 A relevant person—
+
+a who is appointed by the issuer of instruments or securities specified in paragraph (2) as trustee of an issue of such instruments or securities; or
+
+b whose customer is a trustee of an issue of such instruments or securities,
+
+is not required to apply the customer due diligence measure referred to in regulation 28(3) and (4) in respect of the holders of such instruments or securities.
+
+2 The specified instruments and securities are—
+
+a instruments which fall within article 77 or 77A of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 ; and
+
+b securities which fall within article 78 of that Order .
+
+CHAPTER 2
+
+Enhanced customer due diligence
+
+Obligation to apply enhanced customer due diligence
+
+33 1 A relevant person must apply enhanced customer due diligence measures and enhanced ongoing monitoring, in addition to the customer due diligence measures required under regulation 28 and, if applicable, regulation 29, to manage and mitigate the risks arising—
+
+a in any case identified as one where there is a high risk of money laundering or terrorist financing—
+
+i by the relevant person under regulation 18(1), or
+
+ii in information made available to the relevant person under regulations 17(9) and 47;
+
+b in any business relationship ... with a person established in a FATF call for action country or in relation to any relevant transaction where either of the parties to the transaction is established in a FATF call for action country;
+
+c in relation to correspondent relationships with a credit institution or a financial institution (in accordance with regulation 34);
+
+d if a relevant person has determined that a customer or potential customer is a PEP, or a family member or known close associate of a PEP (in accordance with regulation 35);
+
+e in any case where the relevant person discovers that a customer has provided false or stolen identification documentation or information and the relevant person proposes to continue to deal with that customer;
+
+f in any case where—
+
+i a transaction is unusually complex or unusually large in each case given the nature of the transaction,
+
+ii there is an unusual pattern of transactions, or
+
+iii the transaction or transactions have no apparent economic or legal purpose, and
+
+g in any other case which by its nature can present a higher risk of money laundering or terrorist financing.
+
+2 Paragraph (1)(b) does not apply when the customer is a branch or majority owned subsidiary undertaking of an entity which is established in a third country if all the following conditions are satisfied—
+
+a the entity is—
+
+i subject to requirements in national legislation having an equivalent effect to those laid down in the fourth money laundering directive on an obliged entity (within the meaning of that directive); and
+
+ii supervised for compliance with those requirements in a manner equivalent to section 2 of Chapter VI of the fourth money laundering directive;
+
+b the branch or subsidiary complies fully with procedures and policies established for the group under requirements equivalent to those laid down in Article 45 of the fourth money laundering directive; and
+
+c the relevant person, applying a risk-based approach, does not consider that it is necessary to apply enhanced customer due diligence measures.
+
+3 For the purposes of paragraph (1)(b)—
+
+a a “FATF call for action country” means a country named on the list of High-Risk Jurisdictions subject to a Call for Action published by the Financial Action Task Force as such list has effect from time to time;
+
+b a “relevant transaction” means a transaction in relation to which the relevant person is required to apply customer due diligence measures under regulation 27;
+
+c being “established in” a country means—
+
+i in the case of a legal person, being incorporated in or having its principal place of business in that country, or, in the case of a financial institution or a credit institution, having its principal regulatory authority in that country; and
+
+ii in the case of an individual, being resident in that country, but not merely having been born in that country.
+
+3A The enhanced due diligence measures taken by a relevant person for the purpose of paragraph (1)(b) must include—
+
+a obtaining additional information on the customer and on the customer’s beneficial owner;
+
+b obtaining additional information on the intended nature of the business relationship;
+
+c obtaining information on the source of funds and source of wealth of the customer and of the customer’s beneficial owner;
+
+d obtaining information on the reasons for the transactions;
+
+e obtaining the approval of senior management for establishing or continuing the business relationship;
+
+f conducting enhanced monitoring of the business relationship by increasing the number and timing of controls applied, and selecting patterns of transactions that need further examination.
+
+4 The enhanced customer due diligence measures taken by a relevant person for the purpose of paragraph (1)(f) must include—
+
+a as far as reasonably possible, examining the background and purpose of the transaction, and
+
+b increasing the degree and nature of monitoring of the business relationship in which the transaction is made to determine whether that transaction or that relationship appear to be suspicious.
+
+4A Where a relevant person provides a life insurance policy, the relevant person must consider the nature and identity of the beneficiary of the policy when assessing whether there is a high risk of money laundering or terrorist financing, and the extent of the measures which should be taken to manage and mitigate that risk.
+
+4B Where the beneficiary of a life insurance policy provided by a relevant person—
+
+a is a legal person or a legal arrangement, and
+
+b presents a high risk of money laundering or terrorist financing,
+
+the relevant person must take reasonable measures to identify and verify the identity of the beneficial owner of that beneficiary before any payment is made under the policy.
+
+5 Depending on the requirements of the case, the enhanced customer due diligence measures required under paragraph (1) may also include, among other things—
+
+a seeking additional independent, reliable sources to verify information provided or made available to the relevant person;
+
+b taking additional measures to understand better the background, ownership and financial situation of the customer, and other parties to the transaction;
+
+c taking further steps to be satisfied that the transaction is consistent with the purpose and intended nature of the business relationship;
+
+d increasing the monitoring of the business relationship, including greater scrutiny of transactions.
+
+6 When assessing whether there is a high risk of money laundering or terrorist financing in a particular situation, and the extent of the measures which should be taken to manage and mitigate that risk, relevant persons must take account of risk factors including, among other things—
+
+a customer risk factors, including whether—
+
+i the business relationship is conducted in unusual circumstances;
+
+ii the customer is resident in a geographical area of high risk (see sub-paragraph (c));
+
+iii the customer is a legal person or legal arrangement that is a vehicle for holding personal assets;
+
+iv the customer is a company that has nominee shareholders or shares in bearer form;
+
+v the customer is a business that is cash intensive;
+
+vi the corporate structure of the customer is unusual or excessively complex given the nature of the company's business;
+
+vii the customer is the beneficiary of a life insurance policy;
+
+viii the customer is a third country national who is applying for residence rights in or citizenship of a state in exchange for transfers of capital, purchase of a property, government bonds or investment in corporate entities in that state;
+
+b product, service, transaction or delivery channel risk factors, including whether—
+
+i the product involves private banking;
+
+ii the product or transaction is one which might favour anonymity;
+
+iii the situation involves non-face-to-face business relationships or transactions, without certain safeguards, such as an electronic identification process which meets the conditions set out in regulation 28(19);
+
+iv payments will be received from unknown or unassociated third parties;
+
+v new products and new business practices are involved, including new delivery mechanisms, and the use of new or developing technologies for both new and pre-existing products;
+
+vi the service involves the provision of nominee directors, nominee shareholders or shadow directors, or the formation of companies in a third country;
+
+vii there is a transaction related to oil, arms, precious metals, tobacco products, cultural artefacts, ivory or other items related to protected species, or other items of archaeological, historical, cultural or religious significance or of rare scientific value;
+
+c geographical risk factors, including—
+
+i countries identified by credible sources, such as mutual evaluations, detailed assessment reports or published follow-up reports, as not having effective systems to counter money laundering or terrorist financing;
+
+ii countries identified by credible sources as having significant levels of corruption or other criminal activity, such as terrorism (within the meaning of section 1 of the Terrorism Act 2000 ), money laundering, and the production and supply of illicit drugs;
+
+iii countries subject to sanctions, embargos or similar measures issued by, for example, the European Union or the United Nations;
+
+iv countries providing funding or support for terrorism;
+
+v countries that have organisations operating within their territory which have been designated—
+
+aa by the government of the United Kingdom as proscribed organisations under Schedule 2 to the Terrorism Act 2000 , or
+
+bb by other countries, international organisations or the European Union as terrorist organisations;
+
+vi countries identified by credible sources, such as evaluations, detailed assessment reports or published follow-up reports published by the Financial Action Task Force, the International Monetary Fund, the World Bank, the Organisation for Economic Co-operation and Development or other international bodies or non-governmental organisations as not implementing requirements to counter money laundering and terrorist financing that are consistent with the recommendations published by the Financial Action Task Force in February 2012 and updated in June 2019.
+
+7 In making the assessment referred to in paragraph (6), relevant persons must bear in mind that the presence of one or more risk factors may not always indicate that there is a high risk of money laundering or terrorist financing in a particular situation.
+
+8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Enhanced customer due diligence: credit institutions, financial institutions and correspondent relationships
+
+34 1 A credit institution or financial institution (the “correspondent”) which has or proposes to have a correspondent relationship involving the execution of payments with another such institution (the “respondent”) from a third country must, in addition to the measures required by regulation 33—
+
+a gather sufficient information about the respondent to understand fully the nature of its business;
+
+b determine from publicly-available information from credible sources the reputation of the respondent and the quality of the supervision to which the respondent is subject;
+
+c assess the respondent's controls to counter money laundering and terrorist financing;
+
+d obtain approval from senior management before establishing a new correspondent relationship;
+
+e document the responsibilities of the respondent and correspondent in the correspondent relationship; and
+
+f be satisfied that, in respect of those of the respondent's customers who have direct access to accounts with the correspondent, the respondent—
+
+i has verified the identity of, and conducts ongoing customer due diligence measures in relation to, such customers; and
+
+ii is able to provide to the correspondent, upon request, the documents or information obtained when applying such customer due diligence measures.
+
+2 Credit institutions and financial institutions must not enter into, or continue, a correspondent relationship with a shell bank.
+
+3 Credit institutions and financial institutions must take appropriate enhanced measures to ensure that they do not enter into, or continue, a correspondent relationship with a credit institution or financial institution which is known to allow its accounts to be used by a shell bank.
+
+4 For the purposes of this regulation—
+
+a “correspondent relationship” means—
+
+i the provision of banking services by a correspondent to a respondent including providing a current or other liability account and related services, such as cash management, international funds transfers, cheque clearing, providing customers of the respondent with direct access to accounts with the correspondent (and vice versa) and providing foreign exchange services; or
+
+ii the relationship between and among credit institutions and financial institutions including where similar services are provided by a correspondent to a respondent, and including relationships established for securities transactions or funds transfers;
+
+b a “shell bank” means a credit institution or financial institution, or an institution engaged in equivalent activities to those carried out by credit institutions or financial institutions, incorporated in a jurisdiction in which it has no physical presence involving meaningful decision-making and management, and which is not part of a financial conglomerate or third-country financial conglomerate;
+
+c in sub-paragraph (b), “financial conglomerate” and “third-country financial conglomerate” have the meanings given by regulations 1(2) and 7(1) respectively of the Financial Conglomerates and Other Financial Groups Regulations 2004 .
+
+Enhanced customer due diligence: politically exposed persons
+
+35 1 A relevant person must have in place appropriate risk-management systems and procedures to determine whether a customer or the beneficial owner of a customer is—
+
+a a politically exposed person (a “PEP”); or
+
+b a family member or a known close associate of a PEP,
+
+and to manage the enhanced risks arising from the relevant person's business relationship or transactions with such a customer.
+
+2 In determining what risk-management systems and procedures are appropriate under paragraph (1), the relevant person must take account of—
+
+a the risk assessment it carried out under regulation 18(1);
+
+b the level of risk of money laundering and terrorist financing inherent in its business;
+
+c the extent to which that risk would be increased by its business relationship or transactions with a PEP, or a family member or known close associate of a PEP, and
+
+d any relevant information made available to the relevant person under regulations 17(9) and 47.
+
+3 If a relevant person has determined that a customer or a potential customer is a PEP, or a family member or known close associate of a PEP, the relevant person must assess—
+
+a the level of risk associated with that customer, and
+
+b the extent of the enhanced customer due diligence measures to be applied in relation to that customer.
+
+3A For the purpose of the relevant person’s assessment under paragraph (3), where a customer or potential customer is a domestic PEP, or a family member or a known close associate of a domestic PEP—
+
+a the starting point for the assessment is that the customer or potential customer presents a lower level of risk than a non-domestic PEP, and
+
+b if no enhanced risk factors are present, the extent of enhanced customer due diligence measures to be applied in relation to that customer or potential customer is less than the extent to be applied in the case of a non-domestic PEP.
+
+4 In assessing the extent of the enhanced customer due diligence measures to be taken in relation to any particular person (which may differ from case to case), a relevant person—
+
+a must take account of any relevant information made available to the relevant person under regulations 17(9) and 47; and
+
+b may take into account any guidance which has been—
+
+i issued by the FCA; or
+
+ii issued by any other supervisory authority or appropriate body and approved by the Treasury.
+
+5 A relevant person who proposes to have, or to continue, a business relationship with a PEP, or a family member or a known close associate of a PEP, must, in addition to the measures required by regulation 33—
+
+a have approval from senior management for establishing or continuing the business relationship with that person;
+
+b take adequate measures to establish the source of wealth and source of funds which are involved in the proposed business relationship or transactions with that person; and
+
+c where the business relationship is entered into, conduct enhanced ongoing monitoring of the business relationship with that person.
+
+6 A relevant person which is providing a customer with a contract of long-term insurance (an “insurance policy”) must take reasonable measures to determine whether one or more of the beneficiaries of the insurance policy or the beneficial owner of a beneficiary of such an insurance policy are—
+
+a PEPs, or
+
+b family members or known close associates of PEPs.
+
+7 The measures required under paragraph (6) must be taken before—
+
+a any payment is made under the insurance policy, or
+
+b the benefit of the insurance policy is assigned in whole or in part to another person.
+
+8 A relevant person must, in addition to the measures required by regulation 33, ensure that—
+
+a its senior management is informed before it pays out any sums under an insurance policy the beneficiary of which is a PEP or a person who comes within paragraph (6)(b) in relation to a PEP, and
+
+b its entire business relationship with the holder of the insurance policy (“the policy holder”) is scrutinised on an ongoing basis in accordance with enhanced procedures, whether or not the policy holder is a PEP or a family member or known close associate of a PEP.
+
+9 Where a person who was a PEP is no longer entrusted with a prominent public function, a relevant person must continue to apply the requirements in paragraphs (5) and (8) in relation to that person—
+
+a for a period of at least 12 months after the date on which that person ceased to be entrusted with that public function; or
+
+b for such longer period as the relevant person considers appropriate to address risks of money laundering or terrorist financing in relation to that person.
+
+10 Paragraph (9) does not apply in relation to a person who—
+
+a was not a politically exposed person within the meaning of regulation 14(5) of the Money Laundering Regulations 2007 , when those Regulations were in force; and
+
+b ceased to be entrusted with a prominent public function before the date on which these Regulations come into force.
+
+11 When a person who was a PEP is no longer entrusted with a prominent public function, the relevant person is no longer required to apply the requirements in paragraphs (5) and (8) in relation to a family member or known close associate of that PEP (whether or not the period referred to in paragraph (9) has expired).
+
+12 In this regulation—
+
+a “politically exposed person” or “PEP” means an individual who is entrusted with prominent public functions, other than as a middle-ranking or more junior official;
+
+b “family member” of a politically exposed person includes—
+
+i a spouse or civil partner of the PEP;
+
+ii children of the PEP and the spouses or civil partners of the PEP's children;
+
+iii parents of the PEP;
+
+c “known close associate” of a PEP means—
+
+i an individual known to have joint beneficial ownership of a legal entity or a legal arrangement or any other close business relations with a PEP;
+
+ii an individual who has sole beneficial ownership of a legal entity or a legal arrangement which is known to have been set up for the benefit of a PEP;
+
+d “domestic PEP” means a politically exposed person entrusted with prominent public functions by the United Kingdom;
+
+e “non-domestic PEP” means a politically exposed person who is not a domestic PEP;
+
+f “enhanced risk factors”, in relation to a customer or potential customer who is a domestic PEP or a family member or a known close associate of that domestic PEP, mean risk factors other than the customer’s or potential customer’s position as a domestic PEP or as a family member or a known close associate of that domestic PEP.
+
+13 For the purposes of paragraph (5), a reference to a business relationship with an individual includes a reference to a business relationship with a person of which the individual is a beneficial owner.
+
+14 For the purposes of paragraphs (9), (11) and (12), individuals entrusted with prominent public functions include—
+
+a heads of state, heads of government, ministers and deputy or assistant ministers;
+
+b members of parliament or of similar legislative bodies;
+
+c members of the governing bodies of political parties;
+
+d members of supreme courts, of constitutional courts or of any judicial body the decisions of which are not subject to further appeal except in exceptional circumstances;
+
+e members of courts of auditors or of the boards of central banks;
+
+f ambassadors, charges d'affaires and high-ranking officers in the armed forces;
+
+g members of the administrative, management or supervisory bodies of State-owned enterprises;
+
+h directors, deputy directors and members of the board or equivalent function of an international organisation.
+
+15 For the purpose of deciding whether a person is a known close associate of a politically exposed person, a relevant person need only have regard to information which is in its possession, or to credible information which is publicly available.
+
+Politically exposed persons: other duties
+
+36 1 The duty under section 30(1) of the Bank of England and Financial Services Act 2016 (duty to ensure that regulations or orders implementing the fourth money laundering directive comply with paragraphs (a) to (d) of that subsection) does not apply if, and to the extent that, the duty is otherwise satisfied as a result of any provision contained in these Regulations, or any guidance issued by the FCA under these Regulations.
+
+2 The duty under section 333U(1) and (2) of FSMA (duty to issue guidance in connection with politically exposed persons) does not apply if, and to the extent that, the duty is otherwise satisfied as a result of guidance issued by the FCA under these Regulations.
+
+CHAPTER 3
+
+Simplified customer due diligence
+
+Application of simplified customer due diligence
+
+37 1 A relevant person may apply simplified customer due diligence measures in relation to a particular business relationship or transaction if it determines that the business relationship or transaction presents a low degree of risk of money laundering and terrorist financing, having taken into account—
+
+a the risk assessment it carried out under regulation 18(1);
+
+b relevant information made available to it under regulations 17(9) and 47; and
+
+c the risk factors referred to in paragraph (3).
+
+2 Where a relevant person applies simplified customer due diligence measures, it must—
+
+a continue to comply with the requirements in regulations 28 , 29 and 30A, but it may adjust the extent, timing or type of the measures it undertakes under regulations 28 and 29(11) to (13) to reflect its determination under paragraph (1); and
+
+b carry out sufficient monitoring of any business relationships or transactions which are subject to those measures to enable it to detect any unusual or suspicious transactions.
+
+3 When assessing whether there is a low degree of risk of money laundering and terrorist financing in a particular situation, and the extent to which it is appropriate to apply simplified customer due diligence measures in that situation, the relevant person must take account of risk factors including, among other things—
+
+a customer risk factors, including whether the customer—
+
+i is a public administration, or a publicly owned enterprise;
+
+ii is an individual resident in a geographical area of lower risk (see sub-paragraph (c));
+
+iii is a credit institution or a financial institution which is—
+
+aa subject to requirements in national legislation having an equivalent effect to those laid down in the fourth money laundering directive on an obliged entity (within the meaning of that directive); and
+
+bb supervised for compliance with those requirements in a manner equivalent to section 2 of Chapter VI of the fourth money laundering directive;
+
+iv is a company whose securities are listed on a regulated market, and the location of the regulated market;
+
+b product, service, transaction or delivery channel risk factors, including whether the product or service is—
+
+i a life insurance policy for which the premium is low;
+
+ii an insurance policy for a pension scheme which does not provide for an early surrender option, and cannot be used as collateral;
+
+iii a pension, superannuation or similar scheme which satisfies the following conditions—
+
+aa the scheme provides retirement benefits to employees;
+
+bb contributions to the scheme are made by way of deductions from wages; and
+
+cc the scheme rules do not permit the assignment of a member's interest under the scheme;
+
+iv a financial product or service that provides appropriately defined and limited services to certain types of customers to increase access for financial inclusion purposes in the United Kingdom;
+
+v a product where the risks of money laundering and terrorist financing are managed by other factors such as purse limits or transparency of ownership;
+
+vi a child trust fund within the meaning given by section 1(2) of the Child Trust Funds Act 2004 ;
+
+vii a junior ISA within the meaning given by regulation 2B of the Individual Savings Account Regulations 1998 ;
+
+c geographical risk factors, including whether the country where the customer is resident, established or registered or in which it operates is—
+
+i the United Kingdom;
+
+ii a third country which has effective systems to counter money laundering and terrorist financing;
+
+iii a third country identified by credible sources as having a low level of corruption or other criminal activity, such as terrorism (within the meaning of section 1 of the Terrorism Act 2000 ), money laundering, and the production and supply of illicit drugs;
+
+iv a third country which, on the basis of credible sources, such as evaluations, detailed assessment reports or published follow-up reports published by the Financial Action Task Force, the International Monetary Fund, the World Bank, the Organisation for Economic Co-operation and Development or other international bodies or non-governmental organisations—
+
+aa has requirements to counter money laundering and terrorist financing that are consistent with the revised Recommendations published by the Financial Action Task Force in February 2012 and updated in October 2016; and
+
+bb effectively implements those Recommendations.
+
+4 In making the assessment referred to in paragraph (3), relevant persons must bear in mind that the presence of one or more risk factors may not always indicate that there is a low risk of money laundering and terrorist financing in a particular situation.
+
+5 A relevant person may apply simplified customer due diligence measures where the customer is a person to whom paragraph (6) applies and the product is an account into which monies are pooled (the “pooled account”), provided that—
+
+a the business relationship with the holder of the pooled account presents a low degree of risk of money laundering and terrorist financing; and
+
+b information on the identity of the persons on whose behalf monies are held in the pooled account is available, on request to the relevant person where the pooled account is held.
+
+6 This paragraph applies to—
+
+a a relevant person who is subject to these Regulations under regulation 8;
+
+b a person who carries on business in a third country who is—
+
+i subject to requirements in national legislation having an equivalent effect to those laid down in the fourth money laundering directive on an obliged entity (within the meaning of that directive); and
+
+ii supervised for compliance with those requirements in a manner equivalent to section 2 of Chapter VI of the fourth money laundering directive.
+
+7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8 A relevant person must not continue to apply simplified customer due diligence measures under paragraph (1)—
+
+a if it doubts the veracity or accuracy of any documents or information previously obtained for the purposes of identification or verification;
+
+b if its risk assessment changes and it no longer considers that there is a low degree of risk of money laundering and terrorist financing;
+
+c if it suspects money laundering or terrorist financing; or
+
+d if any of the conditions set out in regulation 33(1) apply.
+
+Electronic money
+
+38 1 Subject to paragraph (3), a relevant person is not required to apply customer due diligence measures in relation to electronic money, and regulations 27, 28, 30 and 33 to 37 do not apply provided that—
+
+a the maximum amount which can be stored electronically is £150;
+
+b the payment instrument used in connection with the electronic money (“the relevant payment instrument”) is—
+
+i not reloadable; or
+
+ii is subject to a maximum limit on monthly payment transactions of £150 which can only be used in the United Kingdom;
+
+c the relevant payment instrument is used exclusively to purchase goods or services;
+
+d anonymous electronic money cannot be used to fund the relevant payment instrument.
+
+2 Paragraph (1) does not apply to any transaction which consists of the redemption in cash, or a cash withdrawal, of the monetary value of the electronic money, where—
+
+a the amount redeemed exceeds £50; or
+
+b in the case of remote payment transactions, the amount redeemed exceeds £50 per transaction.
+
+3 The issuer of the relevant payment instrument must carry out sufficient monitoring of its business relationship with the users of electronic money and of transactions made using the relevant payment instrument to enable it to detect any unusual or suspicious transactions.
+
+4 A relevant person is not prevented from applying simplified customer due diligence measures in relation to electronic money because the conditions set out in paragraph (1) are not satisfied, provided that such measures are permitted under regulation 37.
+
+4A Credit institutions and financial institutions, acting as acquirers for payment using an anonymous prepaid card issued in a third country, shall only accept payment where—
+
+a the anonymous prepaid card is subject to requirements in national legislation having an equivalent effect to those laid down in this regulation; and
+
+b the anonymous prepaid card satisfies those requirements.
+
+5 For the purposes of this regulation—
+
+a “acquirer” means a payment service provider contracting with a payee to accept and process card-based payment transactions, which result in a transfer of funds to the payee;
+
+b “payment instrument” has the meaning given by regulation 2(1) of the Electronic Money Regulations 2011;
+
+c “remote payment transaction” has the meaning given by regulation 2 of the Payment Services Regulations 2017.
+
+PART 4
+
+Reliance and Record-keeping
+
+Reliance
+
+39 1 A relevant person may rely on a person who falls within paragraph (3) (“the third party”) to apply any of the customer due diligence measures required by regulation 28(2) to (6) and (10) , or to carry out any of the measures required by regulation 30A, but, notwithstanding the relevant person's reliance on the third party, the relevant person remains liable for any failure to apply such measures.
+
+2 When a relevant person relies on the third party to apply customer due diligence measures or carry out any of the measures required by regulation 30A under paragraph (1) it—
+
+a must immediately obtain from the third party all the information needed to satisfy the requirements of regulation 28(2) to (6) and (10) and regulation 30A in relation to the customer, customer's beneficial owner, or any person acting on behalf of the customer;
+
+b must enter into arrangements with the third party which—
+
+i enable the relevant person to obtain from the third party immediately on request copies of any identification and verification data and any other relevant documentation on the identity of the customer, customer's beneficial owner, or any person acting on behalf of the customer;
+
+ii require the third party to retain copies of the data and documents referred to in paragraph (i) for the period referred to in regulation 40.
+
+3 The persons within this paragraph are—
+
+a another relevant person who is subject to these Regulations under regulation 8;
+
+b . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+c a person who carries on business in a third country who is—
+
+i subject to requirements in relation to customer due diligence and record keeping which are equivalent to those laid down in the fourth money laundering directive; and
+
+ii supervised for compliance with those requirements in a manner equivalent to section 2 of Chapter VI of the fourth money laundering directive;
+
+d organisations whose members consist of persons within sub-paragraph (a)... or (c).
+
+4 A relevant person may not rely on a third party established in a FATF call for action country, and for these purposes “high-risk third country” has the meaning given in regulation 33(3).
+
+5 Paragraph (4) does not apply to a branch or majority owned subsidiary of an entity ... if all the following conditions are met—
+
+a the entity is—
+
+i a person who is subject to the requirements in these Regulations as a relevant person within the meaning of regulation 8 and who is supervised for compliance with them; or
+
+ii subject to requirements in national legislation having an equivalent effect to those laid down in the fourth money laundering directive on an obliged entity (within the meaning of that directive) and supervised for compliance with those requirements in a manner equivalent to section 2 of Chapter VI of the fourth money laundering directive;
+
+b the branch or subsidiary complies fully with procedures and policies established for the group under—
+
+i regulation 20 of these Regulations, or
+
+ii requirements in national legislation having an equivalent effect to those laid down Article 45 of the fourth money laundering directive.
+
+6 A relevant person is to be treated by a supervisory authority as having complied with the requirements of paragraph (2) if—
+
+a the relevant person is relying on information provided by a third party which is a member of the same group as the relevant person;
+
+b that group applies customer due diligence measures, rules on record keeping and programmes against money laundering and terrorist financing in accordance with these Regulations, the fourth money laundering directive or rules having equivalent effect; and
+
+c the effective implementation of the requirements referred to in sub-paragraph (b) is supervised at group level by—
+
+i an authority of an EEA state ... with responsibility for the functions provided for in the fourth money laundering directive; or
+
+ii an equivalent authority of a third country.
+
+7 Nothing in this regulation prevents a relevant person applying customer due diligence measures , or carrying out any of the measures required by regulation 30A, by means of an agent or an outsourcing service provider provided that the arrangements between the relevant person and the agent or outsourcing service provider provide for the relevant person to remain liable for any failure to apply such measures.
+
+8 For the purposes of paragraph (7), an “outsourcing service provider” means a person who—
+
+a performs a process, a service or an activity that would otherwise be undertaken by the relevant person, and
+
+b is not an employee of the relevant person.
+
+Record-keeping
+
+40 1 Subject to paragraph (5), a relevant person must keep the records specified in paragraph (2) for at least the period specified in paragraph (3).
+
+2 The records are—
+
+a a copy of any documents and information obtained by the relevant person to satisfy the customer due diligence requirements in regulations 28, 29 and 33 to 37 and the requirements of regulation 30A , and of regulations 64C and 64G(1);
+
+b sufficient supporting records (consisting of the original documents or copies) in respect of a transaction (whether or not the transaction is an occasional transaction) which is the subject of customer due diligence measures or ongoing monitoring to enable the transaction to be reconstructed.
+
+c in the case of an inter-cryptoasset business transfer, in addition to the records referred to in sub-paragraphs (a) and (b), any documents and information received by an intermediary cryptoasset business and the cryptoasset business of a beneficiary by virtue of the obligations under regulations 64C(1), (2) and (7), or received by them pursuant to a request under regulation 64D(2)(a) or 64E(2)(a); and
+
+d in the case of an unhosted wallet transfer, in addition to the records referred to in sub-paragraphs (a) and (b), any documents and information received by a cryptoasset business pursuant to a request under regulation 64G(1).
+
+3 Subject to paragraph (4), the period is five years beginning on the date on which the relevant person knows, or has reasonable grounds to believe—
+
+a that the transaction is complete, for records relating to an occasional transaction; or
+
+b that the business relationship has come to an end for records relating to—
+
+i any transaction which occurs as part of a business relationship, or
+
+ii customer due diligence measures taken in connection with that relationship.
+
+4 A relevant person is not required to keep the records referred to in paragraph (3)(b)(i) for more than 10 years.
+
+5 Once the period referred to in paragraph (3), or if applicable paragraph (4), has expired, the relevant person must delete any personal data obtained for the purposes of these Regulations unless—
+
+a the relevant person is required to retain records containing personal data—
+
+i by or under any enactment, or
+
+ii for the purposes of any court proceedings;
+
+b the data subject has given consent to the retention of that data; or
+
+c the relevant person has reasonable grounds for believing that records containing the personal data need to be retained for the purpose of legal proceedings.
+
+6 A relevant person who is relied on by another person must keep the records specified in paragraph (2) for the period referred to in paragraph (3) or, if applicable, paragraph (4).
+
+7 A person referred to in regulation 39(3) (“A”) who is relied on by a relevant person (“B”) must, if requested by B within the period referred to in paragraph (3) or, if applicable, paragraph (4), immediately—
+
+a make available to B any information about the customer, any person purporting to act on behalf of the customer and any beneficial owner of the customer, which A obtained when applying customer due diligence measures; and
+
+b forward to B copies of any identification and verification data and other relevant documents on the identity of the customer, any person purporting to act on behalf of the customer and any beneficial owner of the customer, which A obtained when applying those measures.
+
+8 Paragraph (7) does not apply where a relevant person applies customer due diligence measures by means of an agent or an outsourcing service provider (within the meaning of regulation 39(8)).
+
+9 For the purposes of this regulation—
+
+a B relies on A where B does so in accordance with regulation 39(1);
+
+b “copy” means a copy of the original document which would be admissible as evidence of the original document in court proceedings;
+
+c “data subject” has the same meaning as in the Data Protection Act 2018 (see section 3 of that Act);
+
+d “personal data” has the same meaning as in Parts 5 to 7 of that Act (see section 3(2) and (14) of that Act).
+
+e “beneficiary”, “cryptoasset business”, “inter-cryptoasset business transfer”, “intermediary cryptoasset business” and “unhosted wallet transfer” have the meanings given by regulation 64B.
+
+Data Protection
+
+41 1 Any personal data obtained by relevant persons for the purposes of these Regulations may only be processed for the purposes of preventing money laundering, terrorist financing or proliferation financing.
+
+2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+3 No other use may be made of personal data referred to in paragraph (1), unless—
+
+a use of the data is permitted by or under an enactment other than these Regulations or the UK GDPR; or
+
+b the relevant person has obtained the consent of the data subject to the proposed use of the data.
+
+4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6 Before establishing a business relationship or entering into an occasional transaction with a new customer, as well as providing the customer with the information required under Article 13 of the UK GDPR (information to be provided where personal data are collected from the data subject), relevant persons must provide the customer with a statement that any personal data received from the customer will be processed only—
+
+a for the purposes of preventing money laundering, terrorist financing or proliferation financing, or
+
+b as permitted under paragraph (3).
+
+7 In Article 6(1) of the UK GDPR (lawfulness of processing), the reference in point (e) to processing of personal data that is necessary for the performance of a task carried out in the public interest includes processing of personal data in accordance with these Regulations that is necessary for the prevention of money laundering, terrorist financing or proliferation financing.
+
+8 In the case of sensitive processing of personal data for the purposes of the prevention of money laundering, terrorist financing or proliferation financing, section 10 of, and Schedule 1 to, the Data Protection Act 2018 make provision about when the processing meets a requirement in Article 9(2) or 10 of the UK GDPR for authorisation under the law of the United Kingdom (see, for example, paragraphs 10, 11 and 12 of that Schedule).
+
+9 In this regulation—
+
+“data subject” has the same meaning as in the Data Protection Act 2018 (see section 3 of that Act);
+
+“personal data” and “processing” have the same meaning as in Parts 5 to 7 of that Act (see section 3(2), (4) and (14) of that Act);
+
+“sensitive processing” means the processing of personal data described in Article 9(1) or 10 of the UK GDPR (special categories of personal data and personal data relating to criminal convictions and offences etc).
+
+PART 5
+
+Beneficial Ownership Information
+
+Application of this Part
+
+42 1 This Part applies to UK bodies corporate and relevant trusts.
+
+2 For the purposes of this Part—
+
+a a “UK body corporate” is a body corporate which is incorporated under the law of the United Kingdom or any part of the United Kingdom, and includes an eligible Scottish partnership;
+
+b a “relevant trust” is—
+
+i a UK trust which is an express trust; ...
+
+ii a non-UK trust which is an express trust; and
+
+aa receives income from a source in the United Kingdom; or
+
+bb has assets in the United Kingdom,
+
+on which it is liable to pay one or more of the taxes referred to in regulation 45(14); or
+
+iii any other non-UK trust which is an express trust, is not a trust listed in Schedule 3A (excluded trusts) and whose trustees (in their capacity as such)—
+
+aa acquire an interest in land in the United Kingdom; ...
+
+aaa acquired an interest in land in the United Kingdom before 6th October 2020 and continued to hold that interest up to and including the date on which this sub-paragraph comes into force; or
+
+bb enter into a business relationship with a relevant person, where at least one of those trustees is resident in the United Kingdom and the trust is not an EEA registered trust;
+
+c a trust is a “UK trust” if—
+
+i all the trustees are resident in the United Kingdom; or
+
+ii sub-paragraph (d) applies;
+
+d this sub-paragraph applies if—
+
+i at least one trustee is resident in the United Kingdom, and
+
+ii the settlor was resident ... in the United Kingdom at the time when—
+
+aa the trust was set up, or
+
+bb the settlor added funds to the trust;
+
+e a trust is a “non-UK trust” if it is not a UK trust;
+
+f a “collective investment scheme” has the meaning given in regulation 12H of the International Tax Compliance Regulations 2015 .
+
+2A In relation to a trust that was set up before 6 April 2025, paragraph (2)(d)(ii) has effect as if after “resident” there were inserted “and domiciled”.
+
+3 A trustee or settlor is resident in the United Kingdom—
+
+a in the case of a body corporate, if it is a UK body corporate;
+
+b in the case of an individual, if the individual is resident in the United Kingdom for the purposes of one or more of the taxes referred to in regulation 45(14).
+
+4 For the purposes of this Part, an “EEA registered trust” is a trust established in a country or territory other than the United Kingdom where national legislation applies having a broadly equivalent effect to the requirements laid down in the fourth money laundering directive.
+
+5 For the purposes of this Part, the trustees acquire an interest in land in the United Kingdom where at least one of the trustees becomes registered—
+
+a in the register of title kept under the Land Registration Act 2002 as the proprietor of—
+
+i a freehold estate in land; or
+
+ii a leasehold estate in land granted for a term of more than 7 years from the date of the grant;
+
+b in the Land Register of Scotland as the proprietor or as the tenant under a lease (“lease” and “proprietor” having the meanings given by section 113(1) of the Land Registration etc. (Scotland) Act 2012); or
+
+c in the register kept under the Land Registration Act (Northern Ireland) 1970 as the owner of—
+
+i a freehold estate in land; or
+
+ii a leasehold estate in land granted for a term of more than 21 years from the date of the grant.
+
+6 For the purposes of this Part—
+
+a the trustees have a controlling interest in a third country entity if they meet any of the specified conditions in paragraphs 2 to 5 of Schedule 1A to the Companies Act 2006 (people with significant control over a company) where that Schedule is read with the following modifications—
+
+i references to X having or holding a share in or a right in relation to, or exercising significant influence or control over, company Y are to be read as references to the trustees (in their capacity as such) having or holding a share in or a right in relation to, or exercising significant influence or control over, the third country entity;
+
+ii for “25%” wherever it occurs in each of paragraphs 2 (ownership of shares), 3 (voting rights), 13 (calculating shareholdings), and 14 (voting rights), read “50%”; and
+
+b “third country entity” means a body corporate, partnership or other entity that—
+
+i is governed by the law of a country or territory other than the United Kingdom and (in each case) is a legal person under that law, and
+
+ii is not subject to national legislation having a broadly equivalent effect to the requirements laid down in Article 30 of the fourth money laundering directive.
+
+Corporate bodies: obligations
+
+43 1 When a UK body corporate which is not listed on a regulated market enters into a relevant transaction with a relevant person, or forms a business relationship with a relevant person, the body corporate must on request from the relevant person provide the relevant person with—
+
+a information identifying—
+
+i its name, registered number, registered office and principal place of business;
+
+ii its board of directors, or if there is no board, the members of the equivalent management body;
+
+iii the senior persons responsible for its operations;
+
+iv the law to which it is subject;
+
+v its legal owners;
+
+vi its beneficial owners; and
+
+b its articles of association or other governing documents.
+
+2 For the purposes of paragraph (1)(a)(v) and (vi), references to the legal owners and beneficial owners of a UK body corporate include a reference to the legal owners and beneficial owners of any body corporate or trust which is directly or indirectly a legal owner or beneficial owner of that body corporate.
+
+3 Paragraph (1)(a)(vi) does not apply if no person qualifies as a beneficial owner (within the meaning of regulation 5(1)) of—
+
+a the UK body corporate; or
+
+b any body corporate which is directly or indirectly the owner of that UK body corporate.
+
+4 If, during the course of a business relationship, there is any change in the identity of the individuals or information falling within paragraph (1), the UK body corporate referred to in paragraph (1) must notify the relevant person of the change and the date on which it occurred within fourteen days from the date on which the body corporate becomes aware of the change.
+
+5 The UK body corporate must on request provide all or part of the information referred to in paragraph (1) to a law enforcement authority.
+
+6 Information requested under paragraph (5), must be provided before the end of such reasonable period as may be specified by the law enforcement authority.
+
+7 The provision of information in accordance with this regulation is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+8 Where a disclosure is made in good faith in accordance with this regulation no civil liability arises in respect of the disclosure on the part of the UK body corporate.
+
+9 For the purposes of this regulation, a “relevant transaction” means a transaction in relation to which the relevant person is required to apply customer due diligence measures under regulation 27.
+
+Trustee obligations
+
+44 1 The trustees of a relevant trust must maintain accurate and up-to-date records in writing of all the beneficial owners of the trust, and of any potential beneficiaries referred to in paragraph (5)(b), containing the information required by regulation 45(2)(b) to (d) and (5)(f) and (g).
+
+2 When a trustee of a relevant trust, acting as trustee, enters into a relevant transaction with a relevant person, or forms a business relationship with a relevant person, the trustee must—
+
+a inform the relevant person that it is acting as trustee; and
+
+b on request from the relevant person, provide the relevant person with information identifying all the beneficial owners of the trust (which, in the case of a class of beneficiaries, may be done by describing the class of persons who are beneficiaries or potential beneficiaries under the trust).
+
+3 If, during the course of a business relationship, there is any change in the information provided under paragraph (2), the trustees must notify the relevant person of the change and the date on which it occurred within fourteen days from the date on which any one of the trustees became aware of the change.
+
+4 For the purposes of this regulation, a “relevant transaction” means a transaction in relation to which the relevant person is required to apply customer due diligence measures under regulation 27.
+
+5 The trustees of a relevant trust must on request provide information to any law enforcement authority—
+
+a about the beneficial owners of the trust; and
+
+b about any other individual referred to as a potential beneficiary in a document from the settlor relating to the trust such as a letter of wishes.
+
+6 Information requested under paragraph (5) must be provided before the end of such reasonable period as may be specified by the law enforcement authority.
+
+7 The provision of information in accordance with this regulation is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+8 Where a disclosure is made in good faith in accordance with this regulation no civil liability arises in respect of the disclosure on the part of the trustees of a relevant trust.
+
+9 If the trustees of a relevant trust are relevant persons who are being paid to act as trustees of that trust, they must—
+
+a retain the records referred to in paragraph (1) for a period of five years after the date on which the final distribution is made under the trust;
+
+b make arrangements for those records to be deleted at the end of that period, unless—
+
+i the trustees are required to retain them by or under any enactment or for the purpose of court proceedings;
+
+ii any person to whom information in a record relates consents to the retention of that information; or
+
+iii the trustees have reasonable grounds for believing that records containing the personal data need to be retained for the purpose of legal proceedings.
+
+10 For the purposes of this regulation, any of the following authorities is a law enforcement authority—
+
+a the Commissioners;
+
+b the FCA;
+
+c the NCA;
+
+d police forces maintained under section 2 of the Police Act 1996 ;
+
+e the Police of the Metropolis;
+
+f the Police for the City of London;
+
+g the Police Service of Scotland;
+
+h the Police Service of Northern Ireland;
+
+i the Serious Fraud Office.
+
+11 For the purposes of this regulation, in the case of a relevant trust which is a collective investment scheme, a reference to the trustees of a relevant trust includes a reference to the manager or operator of the collective investment scheme.
+
+Register of beneficial ownership
+
+45 1 The Commissioners must maintain a register (“the register”) of—
+
+a beneficial owners of taxable relevant trusts; and
+
+b potential beneficiaries (referred to in regulation 44(5)(b)) of taxable relevant trusts.
+
+2 The trustees of a taxable relevant trust must within the time specified in paragraph (3) provide the Commissioners with—
+
+a the information specified in paragraph (5) in relation to the trust;
+
+b the information specified in paragraph (6) in relation to each of the individuals referred to in regulation 44(2)(b) and (5)(b) (but if sub-paragraph (d) applies, this information does not need to be provided in relation to the beneficiaries of the trust);
+
+c the information specified in paragraph (7) in relation to each of the legal entities referred to in regulation 44(2)(b);
+
+d the information specified in paragraph (8), where the beneficial owners include a class of beneficiaries, not all of whom have been determined.
+
+3 The information required under paragraph (2) must, apart from any information already provided to the Commissioners under regulation 45ZA (at a time when the trust was not a taxable relevant trust), be provided—
+
+a on or before 31st January after the tax year in which the trustees were first liable to pay any of the taxes referred to in paragraph (14) (“UK taxes”), in the case of a trust which is set up before 6th April 2021;
+
+b on or before 1st September 2022, in the case of a trust which is set up after 5th April 2021 where the trustees become liable to pay UK taxes before 4th June 2022;
+
+c within 90 days of the trustees becoming liable to pay UK taxes, in any other case.
+
+4 The information required under paragraphs (2) and (9) must be provided in such form as the Commissioners reasonably require.
+
+5 The information specified in this paragraph is—
+
+a the full name of the trust;
+
+b the date on which the trust was set up;
+
+c a statement of accounts for the trust, describing the trust assets and identifying the value of each category of the trust assets at the date on which the information is first provided to the Commissioners (including the address of any property held by the trust);
+
+d the country where the trust is considered to be resident for tax purposes;
+
+e the place where the trust is administered;
+
+f a contact address for the trustees;
+
+g the full name of any advisers who are being paid to provide legal, financial or tax advice to the trustees in relation to the trust.
+
+6 The information specified in this paragraph is—
+
+a the individual's full name;
+
+b the individual's national insurance number or unique taxpayer reference, if any;
+
+c if the individual does not have a national insurance number or unique taxpayer reference, the individual's usual residential address;
+
+d if the address provided under sub-paragraph (c) is not in the United Kingdom—
+
+i the individual's passport number or identification card number, with the country of issue and the expiry date of the passport or identification card; or
+
+ii if the individual does not have a passport or identification card, the number, country of issue and expiry date of any equivalent form of identification;
+
+e the individual's date of birth;
+
+f the nature of the individual's role in relation to the trust.
+
+7 The information specified in this paragraph is—
+
+a the legal entity's corporate or firm name;
+
+b the legal entity's unique taxpayer reference, if any;
+
+c the registered or principal office of the legal entity;
+
+d the legal form of the legal entity and the law by which it is governed;
+
+e if applicable, the name of the register of companies in which the legal entity is entered (including details of the country in which it is registered), and its registration number in that register;
+
+f the nature of the entity's role in relation to the trust.
+
+8 The information specified in this paragraph is a description of the class of persons who are beneficiaries or potential beneficiaries under the trust.
+
+9 The trustees of a taxable relevant trust must—
+
+a if a trustee becomes aware that any of the information provided to the Commissioners under paragraph (2) (other than information provided in relation to the value of the trust assets under paragraph (5)(c)) has changed, notify the Commissioners of the change and the date on which it occurred on or before 31st January—
+
+i after the tax year in which the change occurred; or
+
+ii if the trustees are not liable to pay any UK taxes in that year, after the tax year in which the trustees are liable to pay any UK taxes; or
+
+b if the trustees are not aware of any change to any of the information provided under paragraph (2), confirm that fact to the Commissioners on or before 31st January after the tax year in which the trustees are liable to pay any UK taxes.
+
+10 The register must contain the information referred to in—
+
+a regulation 44(2)(b) and (5)(b), in relation to taxable relevant trusts;
+
+b regulation 44(2)(b) and (5)(b) and paragraphs (10E) to (10G), in relation to the types of taxable relevant trust mentioned in paragraphs (10A) to (10C);
+
+c regulation 45ZA(3) and (4), in relation to the types of trust mentioned in regulation 45ZA(1).
+
+10A The trustees of a taxable relevant trust which is a UK trust, and is not an EEA registered trust or a trust listed in Schedule 3A, must provide the Commissioners with the information specified in paragraph (10E), apart from any information already provided to the Commissioners under regulation 45ZA (at a time when the trust was not a taxable relevant trust)—
+
+a on or before 1st September 2022, where the trustees become liable to pay UK taxes before 4th June 2022;
+
+b within 90 days of the trustees becoming liable to pay UK taxes, in any other case.
+
+10B This paragraph applies to the trustees of a taxable relevant trust which is a non-UK trust, has at least one trustee resident in the United Kingdom and is not an EEA registered trust or a trust falling within Schedule 3A, where the trustees of that trust, in their capacity as such—
+
+a enter into a business relationship with a relevant person; or
+
+b acquire an interest in land in the United Kingdom.
+
+10C This paragraph applies to the trustees of a taxable relevant trust which is a non-UK trust and is not a trust listed in Schedule 3A, where none of the trustees are resident in the United Kingdom and those trustees, in their capacity as such, acquire an interest in land in the United Kingdom.
+
+10D Where paragraph (10B) or (10C) applies, the trustees must provide the Commissioners with the information specified in paragraph (10E), apart from any information already provided to the Commissioners under regulation 45ZA (at a time when the trust was not a taxable relevant trust)—
+
+a on or before 1st September 2022, where the trustees become liable to pay UK taxes before 4th June 2022;
+
+b otherwise, within 90 days of the trustees acquiring the land or (where paragraph (10B)(a) applies) entering into the business relationship.
+
+10E The trustees must provide the Commissioners with the following information in relation to each of the beneficial owners of the trust who is an individual, and in relation to any other individual referred to as a potential beneficiary in a document from the settlor relating to the trust such as a letter of wishes—
+
+a the individual’s country of residence;
+
+b the individual’s nationality;
+
+c the nature and extent of the individual’s beneficial interest,
+
+but if paragraph (10F) applies, this information does not need to be provided in relation to the beneficiaries of the trust.
+
+10F Where the beneficial owners include a class of beneficiaries, not all of whom have been determined, the information to be provided under paragraph (10E) is a description of the class of persons who are beneficiaries or potential beneficiaries under the trust.
+
+10G The trustees of a trust to which paragraph (10A) , (10B) or (10C) applies must—
+
+a if they have a controlling interest in a third country entity, provide the Commissioners with the following information, apart from any information already provided under regulation 45ZA(4), at the same time as providing the information under paragraph (10E)—
+
+i the third country entity’s corporate or firm name;
+
+ii the country or territory by whose law the third country entity is governed;
+
+iii the registered or principal office of the third country entity;
+
+b if they acquire an interest in a third country entity after providing the information under paragraph (10E), provide the Commissioners with the information specified in this paragraph within 90 days of the date on which they acquired that interest.
+
+10H The trustees of a taxable relevant trust to which paragraph (10A), (10B) or (10C) applies must, if the trustee becomes aware that any of the information provided to the Commissioners under paragraphs (10E) to (10G) has changed, notify the Commissioners of the change and the date on which it occurred within 90 days of the trustee becoming aware of the change.
+
+10I The information required under paragraphs (10E) to (10H) must be provided in such form as the Commissioners reasonably require.
+
+10J The Commissioners must keep the information referred to in paragraph (10) on the register for at least five years, and no more than 10 years, after the trust to which it relates has ceased to exist or has ceased to be a type of trust referred to in paragraph (10).
+
+11 The Commissioners may keep the register in any form they think fit.
+
+12 The Commissioners must ensure that the information on the register may be inspected by any law enforcement authority.
+
+13 The Commissioners may make arrangements to ensure that the NCA are able to use information on the register to respond promptly to a request for information about the persons referred to in regulation 44(2)(b) and (5)(b) , paragraphs (10E) to (10G) and regulation 45ZA(3) and (4) made by—
+
+a an authority responsible for functionsequivalent to those provided for in these Regulations in a third country, or
+
+b a financial intelligence unit of a third country.
+
+14 For the purposes of this regulation, a taxable relevant trust is a relevant trust in any year in which its trustees are liable to pay any of the following taxes in the United Kingdom in relation to assets or income of the trust—
+
+a income tax;
+
+b capital gains tax;
+
+c inheritance tax;
+
+d stamp duty land tax (within the meaning of section 42 of the Finance Act 2003 );
+
+e land and buildings transaction tax (within the meaning of section 1 of the Land and Buildings Transaction Tax (Scotland) Act 2013 );
+
+ea land transaction tax (within the meaning of section 2 of the Land Transaction Tax and Anti-avoidance of Devolved Taxes (Wales) Act 2017);
+
+f . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+15 For the purpose of this regulation, in the case of a taxable relevant trust which is a collective investment scheme, a reference to the trustees of a taxable relevant trust includes a reference to the manager or operator of the collective investment scheme.
+
+Register of beneficial ownership: additional types of trust
+
+45ZA 1 In relation to trusts which are—
+
+a type A trusts, other than taxable relevant trusts;
+
+b type B trusts, other than taxable relevant trusts;
+
+c type C trusts, other than taxable relevant trusts,
+
+the information to be contained in the register maintained under this Part is the information referred to in paragraphs (3) and (4), and in this paragraph, “taxable relevant trust” has the meaning given in regulation 45.
+
+2 For the purposes of this regulation—
+
+a a “type A trust” is a UK trust which is an express trust and is not an EEA registered trust or a trust listed in Schedule 3A;
+
+b a “type B trust” is a non-UK trust which has at least one trustee resident in the United Kingdom, is an express trust and is not an EEA registered trust or a trust listed in Schedule 3A, where the trustees of that trust, in their capacity as such—
+
+i enter into a business relationship with a relevant person; ...
+
+ii acquire an interest in land in the United Kingdom; or
+
+iii acquired an interest in land in the United Kingdom before 6th October 2020 and continued to hold that interest up to and including the date on which this paragraph comes into force;
+
+c a “type C trust” is a non-UK trust which is an express trust and is not a trust listed in Schedule 3A, where none of the trustees are resident in the United Kingdom and those trustees, in their capacity as such—
+
+i acquire an interest in land in the United Kingdom, or
+
+ii acquired an interest in land in the United Kingdom before 6th October 2020 and continued to hold that interest up to and including the date on which this paragraph comes into force.
+
+3 The trustees of a trust to which paragraph (1) applies must, within the time specified in paragraph (5), provide the Commissioners with the following information, apart from any information already provided to the Commissioners under regulation 45 (at a time when the trust was a taxable relevant trust within the meaning of that regulation)—
+
+a the information specified in paragraphs (i) to (v) in relation to each of the beneficial owners of the trust who is an individual, and in relation to any other individual referred to as a potential beneficiary in a document from the settlor relating to the trust such as a letter of wishes—
+
+i the individual’s full name;
+
+ii the individual’s month and year of birth;
+
+iii the individual’s country of residence;
+
+iv the individual’s nationality;
+
+v the nature and extent of the individual’s beneficial interest,
+
+but if sub-paragraph (b) applies, this information does not need to be provided in relation to the beneficiaries of the trust;
+
+b where the beneficial owners include a class of beneficiaries, not all of whom have been determined, a description of the class of persons who are beneficiaries or potential beneficiaries under the trust;
+
+c the information specified in paragraphs (i) to (iii) in relation to each of the beneficial owners of the trust who is a legal entity—
+
+i the legal entity’s corporate or firm name;
+
+ii the registered or principal office of the legal entity;
+
+iii the nature of the entity’s role in relation to the trust.
+
+4 The trustees of a trust to which paragraph (1) ... applies must—
+
+a if they have a controlling interest in a third country entity, provide the Commissioners with the following information, apart from any information already provided under regulation 45(10G), at the same time as providing the information under paragraph (3)—
+
+i the third country entity’s corporate or firm name;
+
+ii the country or territory by whose law the third country entity is governed;
+
+iii the registered or principal office of the third country entity;
+
+b if they acquire an interest in a third country entity after providing the information under paragraph (3), provide the Commissioners with the information specified in this paragraph within 90 days of the date on which they acquired that interest.
+
+5 The information required under paragraph (3) must be provided—
+
+a on or before 1st September 2022, in the case of a trust which first falls within paragraph (1)(a), (b)(i), (b)(ii) or (c)(i) before 4th June 2022;
+
+aa on or before 1st September 2027, in the case of a trust which falls within paragraph (1)(b)(iii) or (c)(ii);
+
+b in any other case, within 90 days of the trust being set up, or, if later, within 90 days of the trust first falling within paragraph (1)(a), (b)(i), (b)(ii) or (c)(i).
+
+6 If a trustee becomes aware that any of the information provided to the Commissioners under paragraph (3) or (4) has changed, the trustee must notify the Commissioners of the change within 90 days of the trustee becoming aware of the change.
+
+7 The information required under paragraphs (3), (4) and (6) must be provided in such form as the Commissioners reasonably require.
+
+Access to information on the register
+
+45ZB 1 The Commissioners must make the accessible information available to a person who demonstrates to the Commissioners a legitimate interest in the beneficial ownership of a trust, where that person so requests.
+
+2 The Commissioners must make available to a trustee, on a request by that trustee, such information as the trustee reasonably requires in order to enable a relevant person to meet the relevant person’s obligations under Part 3, where that relevant person proposes to—
+
+a form a business relationship with the trust; or
+
+b enter into a transaction with the trust in relation to which the relevant person is required to apply customer due diligence measures under regulation 27.
+
+3 The Commissioners must make the accessible information available to a person who makes a written request about a type A trust , a type B trust or a type C trust (within the meaning given in regulation 45ZA(2)), where the trustees of that trust have a controlling interest in a third country entity.
+
+4 The Commissioners may—
+
+a charge a fee to any person making a request for accessible information under paragraph (1) or (3), which must not exceed such amount as the Commissioners consider will enable them to meet any expenses reasonably incurred by them in dealing with such requests, including expenses incurred in maintaining the register;
+
+b require the person to submit the request in such a manner as the Commissioners may reasonably require, including by requiring the person to register in a manner specified by the Commissioners; and
+
+c require the person to provide such information to support the request as the Commissioners may specify.
+
+5 Paragraphs (1) and (3) do not apply to the accessible information in a case where, and to the extent that, the Commissioners consider that the information should be exempt because—
+
+a the Commissioners consider that making the information available would expose the beneficial owner to a disproportionate risk of fraud, kidnapping, blackmail, extortion, harassment, violence or intimidation;
+
+b the beneficial owner is under the age of 18; or
+
+c the beneficial owner—
+
+i lacks capacity within the meaning of section 2 of the Mental Capacity Act 2005;
+
+ii is incapable within the meaning of section 1 of the Adults with Incapacity (Scotland) Act 2000; or
+
+iii is incapable by reason of mental disorder within the meaning of Article 3(1) of the Mental Health (Northern Ireland) Order 1986,
+
+and in this paragraph, references to the beneficial owner include references to any other individual referred to as a potential beneficiary in a document from the settlor relating to the trust such as a letter of wishes.
+
+6 Where the Commissioners decide to exempt any of the accessible information in accordance with paragraph (5), the Commissioners must inform the person requesting the information of the decision, explain that the person is entitled to seek a review, and specify the period in which the person must inform the Commissioners that the person wishes to seek a review (which must not be less than 30 days beginning with the day on which the person is informed of the decision).
+
+7 If the person seeks a review, the Commissioners may decide to—
+
+a uphold the decision to exempt the information;
+
+b make the information available; or
+
+c exempt less of the requested information and make more of the requested information available,
+
+and must inform the person who made the request of their decision.
+
+8 For the purposes of this regulation, the “accessible information” means the details specified in paragraph (9) or (10) which are held on the register in relation to a beneficial owner of a type A trust , a type B trust or a type C trust (within the meaning given in regulation 45ZA(2)), or in relation to an individual referred to as a potential beneficiary in a document from the settlor relating to the trust such as a letter of wishes.
+
+9 The details are, in relation to an individual—
+
+a the individual’s full name;
+
+b the individual’s month and year of birth;
+
+c the individual’s country of residence;
+
+d the individual’s nationality;
+
+e the nature and extent of the individual’s beneficial interest.
+
+10 The details are, in relation to a legal entity—
+
+a the legal entity’s corporate or firm name;
+
+b the registered or principal office of the legal entity;
+
+c the nature of the entity’s role in relation to the trust.
+
+11 For the purposes of this regulation, the Commissioners must take account of the following when determining whether a person has a legitimate interest in the beneficial ownership of a trust—
+
+a whether the person is involved in an investigation into money laundering, terrorist financing or proliferation financing;
+
+b whether the person is making the request for accessible information in order to further an investigation into a specified suspected instance of money laundering, terrorist financing or proliferation financing;
+
+c whether the disclosure of the information to that person would be likely to prejudice—
+
+i any criminal investigation or criminal proceedings;
+
+ii any other investigation mentioned in section 342(1) of the Proceeds of Crime Act 2002 (offences of prejudicing investigation); or
+
+iii any investigation by an appropriate officer (within the meaning given in regulation 87(10)) into a potential contravention of a relevant requirement,
+
+which is or are being, or is or are about to be, conducted;
+
+d whether, having regard to the information produced by the person making the request, it is reasonable for that person to suspect that the trust is being used for money laundering, terrorist financing or proliferation financing.
+
+PART 5A
+
+Requests for information about accounts and safe-deposit boxes
+
+Duty to establish mechanism for requests
+
+45A . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Duty to respond to requests for information
+
+45B . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Requests for information about accounts
+
+45C . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Requests for information about safe-deposit boxes
+
+45D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Requirements for making a request for information
+
+45E . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Access to requests and responses, guidance and review
+
+45F . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Record keeping
+
+45G . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Interpretation
+
+45H . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+PART 6
+
+Money Laundering and Terrorist Financing: Supervision and Registration
+
+CHAPTER 1
+
+Duties of supervisory authorities
+
+Duties of supervisory authorities
+
+46 1 A supervisory authority must effectively monitor the relevant persons for which it is the supervisory authority (“its own sector”) and take necessary measures for the purpose of —
+
+a securing compliance by such persons with the requirements of these Regulations; and
+
+b securing that any application for which the supervisory authority grants approval under regulation 26 meets the requirements of regulation 26(7), whether or not the person making the application, or being approved, is a relevant person.
+
+2 Each supervisory authority must—
+
+a adopt a risk-based approach to the exercise of its supervisory functions, informed by the risk assessments carried out by the authority under regulation 17;
+
+b ensure that its employees and officers have access both at its offices and elsewhere to relevant information on the domestic and international risks of money laundering and terrorist financing which affect its own sector;
+
+c base the frequency and intensity of its on-site and off-site supervision on the risk profiles prepared under regulation 17(4);
+
+d keep a record in writing of the actions it has taken in the course of its supervision, and of its reasons for deciding not to act in a particular case;
+
+e take effective measures to encourage its own sector to report actual or potential breaches of the provisions of these Regulations to it;
+
+f provide one or more secure communication channels for persons to report actual or potential breaches of these Regulations to it;
+
+g take reasonable measures to ensure that the identity of the reporting person is known only to the supervisory authority.
+
+3 In determining its approach to the exercise of its supervisory functions the supervisory authority must—
+
+a . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+b take account of the degree of discretion permitted to relevant persons in taking measures to counter money laundering and terrorist financing.
+
+4 In accordance with its risk-based approach, the supervisory authority must take appropriate measures to review—
+
+a the risk assessments carried out by relevant persons under regulation 18;
+
+b the adequacy of the policies, controls and procedures adopted by relevant persons under regulation 19 to 21 and 24, and the way in which those policies, controls and procedures have been implemented.
+
+5 A supervisory authority which, in the course of carrying out any of its supervisory functions or otherwise, knows or suspects, or has reasonable grounds for knowing or suspecting, that a person is or has engaged in money laundering or terrorist financing must as soon as practicable inform the NCA.
+
+6 A disclosure made under paragraph (5) is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+7 Where a disclosure under paragraph (5) is made in good faith, no civil liability arises in respect of the disclosure on the part of the person by whom, or on whose behalf, it is made.
+
+8 The FCA, when carrying out its supervisory functions in relation to an auction platform—
+
+a must effectively monitor the auction platform's compliance with—
+
+i the customer due diligence requirements of regulation 17 of the UK auctioning regulations;
+
+ii the monitoring and record-keeping requirements of regulation 37 of those Regulations; and
+
+iii the notification requirements of regulation 38(4) and (5) of those Regulations; and
+
+b may monitor the auction platform's compliance with regulations 18 to 21 and 24 of these Regulations.
+
+9 The functions of the FCA under these Regulations shall be treated for the purposes of Parts 1, 2 and 4 of Schedule 1ZA to FSMA (the Financial Conduct Authority) as functions conferred on the FCA under that Act.
+
+Annual reports by self-regulatory organisations
+
+46A A self-regulatory organisation must publish or make arrangements to publish an annual report containing information about—
+
+a measures taken by the self-regulatory organisation to encourage the reporting of actual or potential breaches as referred to in regulation 46(2)(e);
+
+b the number of reports of actual or potential breaches received by that self-regulatory organisation as referred to in regulation 46(2)(e);
+
+c the number and description of measures carried out by the self-regulatory organisation to monitor, and enforce, compliance by relevant persons with their obligations under—
+
+i Part 3 (customer due diligence);
+
+ii Part 3 of the Terrorism Act 2000 (terrorist property) and Part 7 of the Proceeds of Crime Act 2002 (money laundering) ;
+
+iii regulation 40 (record-keeping); and
+
+iv regulations 20 to 24 (policies and controls etc.).
+
+Duties of supervisory authorities: information
+
+47 1 A supervisory authority must, in any way it considers appropriate, make up-to-date information on money laundering and terrorist financing available to those relevant persons which it supervises (“its own sector”).
+
+2 The information referred to in paragraph (1) must include the following—
+
+a information on the money laundering and terrorist financing practices considered by the supervisory authority to apply to its own sector;
+
+b a description of indications which may suggest that a transfer of criminal funds is taking place in its own sector;
+
+c a description of the circumstances in which the supervisory authority considers that there is a high risk of money laundering or terrorist financing.
+
+3 The information referred to in paragraph (1) must also include information from the following sources which the supervisory authority considers is relevant to its own sector—
+
+a . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+b . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+c . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+d . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+e . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+f the report prepared by the Treasury and the Home Office under regulation 16(6);
+
+g any relevant information made available by the Treasury and the Home Office under regulation 16(8);
+
+h any relevant information published by the Director General of the NCA under section 4(9) (operations) or 6 (duty to publish information) of the Crime and Courts Act 2013 .
+
+Duties of the FCA: guidance on politically exposed persons
+
+48 1 The FCA must give guidance under section 139A of FSMA (power of the FCA to give guidance) to relevant persons, who are subject to rules made by the FCA, in relation to the enhanced customer due diligence measures required under regulation 35 in respect of politically exposed persons (“PEPs”), their family members and known close associates (within the meanings given in regulation 35(12)).
+
+2 The guidance referred to in paragraph (1) must include guidance on the following matters—
+
+a taking into account regulation 35(14), what functions are, and are not, to be taken to be “prominent public functions” for the purposes of determining whether an individual is a PEP;
+
+b which persons should be treated as coming within the definitions of—
+
+i a family member of a PEP; or
+
+ii a known close associate of a PEP;
+
+c what constitutes “appropriate risk-management systems and procedures” for the purposes of regulation 35(1);
+
+d what account is to be taken of the jurisdiction in which the prominent public function arises (taking into consideration the controls against money-laundering and terrorist financing in different jurisdictions);
+
+e how the level of risk associated with a particular individual is to be assessed for the purposes of regulation 35(3), and what approach is to be taken in relation to a PEP, or a family member or known close associate of a PEP, if the PEP, family member or close associate is assessed as presenting a low level of risk;
+
+f who should be treated as coming within the meaning of “senior management” for the purposes of regulation 35(5) and (8);
+
+g the situations in which it would be appropriate for the senior management approval mentioned in regulation 35(5) to be given by an individual who is not a member of the board of directors (or, if there is no such board, a member of the equivalent management body) of a business;
+
+h what constitutes “adequate measures” and “reasonable measures” for the purposes of paragraphs (5) and (6) respectively of regulation 35;
+
+i the extent to which information on public registers may be taken into account for the purposes of regulation 35(5) and (6);
+
+j what sort of monitoring and scrutiny is required for the purposes of regulation 35(5) and (8);
+
+k what measures are required in relation to persons who have ceased to be PEPs to comply with regulation 35(9); and
+
+l how to address risks of money laundering or terrorist financing where a PEP, a family member of a PEP or a known close associate of a PEP, is—
+
+i the beneficial owner of a customer;
+
+ii a beneficiary of a contract of long-term insurance;
+
+iii the beneficial owner of a beneficiary of a contract of long-term insurance.
+
+Duties of self-regulatory organisations
+
+49 1 Self-regulatory organisations must make arrangements to ensure that—
+
+a their supervisory functions are exercised independently of any of their other functions which do not relate to disciplinary matters;
+
+b sensitive information relating to the supervisory functions is appropriately handled within the organisation;
+
+c they employ only persons with appropriate qualifications, integrity and professional skills to carry out the supervisory functions;
+
+d contravention of a relevant requirement by a relevant person they are responsible for supervising renders that person liable to effective, proportionate and dissuasive disciplinary measures under their rules;
+
+e potential conflicts of interest within the organisation are appropriately handled.
+
+2 Self-regulatory organisations must—
+
+a provide adequate resources to carry out the supervisory functions;
+
+b appoint a person to monitor and manage the organisation's compliance with its duties under these Regulations.
+
+3 The person appointed under paragraph (2)(b) is to be responsible—
+
+a for liaison with—
+
+i another supervisory authority or a registering authority (within the meaning of regulation 53);
+
+ii any law enforcement authority; and
+
+iii any overseas authority (within the meaning of regulation 50(4))
+
+b for ensuring that the self-regulatory organisation responds fully and rapidly to any request from an authority referred to in paragraph (a)(i) or (ii) for information about any person it supervises, whether that request concerns an application by that person for registration or any other matter.
+
+Duty to co-operate
+
+50 1 A supervisory authority must take such steps as it considers appropriate—
+
+a to co-operate with other supervisory authorities, the Treasury , the registrar and law enforcement authorities in relation to the development and implementation of policies to counter money laundering and terrorist financing;
+
+b to co-ordinate activities to counter money laundering and terrorist financing with other supervisory authorities , the registrar and law enforcement authorities;
+
+c . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+1A A supervisory authority may take such steps as it considers appropriate to co-operate with overseas authorities—
+
+a for the purposes of these Regulations, and
+
+b to ensure the effective supervision of a relevant person to which paragraph (2) applies.
+
+2 This paragraph applies to a relevant person established—
+
+a in the United Kingdom, which has its head office in another country; or
+
+b in another country but which has its head office in the United Kingdom.
+
+3 Co-operation may include the sharing of information which the supervisory authority is not prevented from disclosing , provided that—
+
+a any confidential information disclosed to the authority in question will be subject to an obligation of confidentiality equivalent to that provided for in regulation 52A;
+
+b where the information disclosed has been received from a third country, it is only disclosed—
+
+i with the express consent of the competent authority or other institution which provided the information; and
+
+ii where appropriate, for the purposes for which the information was originally provided.
+
+4 For the purposes of this regulation “overseas authority” means—
+
+a an authority responsible for any of the functions provided for in the fourth money laundering directive in an EEA state ... in which the relevant person is established or has its head office; and
+
+b where the relevant person is established or has its head office in another country which is not an EEA state, an authority in that country which has equivalent functions to any of the functions provided for in the fourth money laundering directive.
+
+4A A reference to the registrar in this regulation is to the registrar of companies within the meaning of section 1060(3) of the Companies Act 2006.
+
+5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Regulatory information
+
+51 1 A supervisory authority within regulation 7 must collect such information as it considers necessary for the purpose of performing its supervisory functions, including the information specified in Schedule 4.
+
+2 A supervisory authority within regulation 7 must on request provide the Treasury with such information collected under paragraph (1) as may be specified by the Treasury, for the purpose of enabling the Treasury to perform its functions under these Regulations.
+
+2A The Treasury may disclose to the FCA information provided by the supervisory authorities under paragraph (2), provided that the disclosure is made for purposes connected with the effective exercise of—
+
+a the functions of the Treasury under these Regulations in relation to self-regulatory organisations or under the Oversight of Professional Body Anti-Money Laundering and Counter Terrorist Financing Supervision Regulations 2017 (“the Professional Body Regulations”); or
+
+b the functions of the FCA under the Professional Body Regulations.
+
+3 The Treasury must publish an annual consolidated review of the information provided by the supervisory authorities under paragraph (2).
+
+4 A disclosure made under paragraph (2) or (2A) is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+5 Where a disclosure under paragraph (2) or (2A) is made in good faith, no civil liability arises in respect of the disclosure on the part of the person by whom, or on whose behalf, it is made.
+
+Disclosure by supervisory authorities and other relevant authorities
+
+52 1 ... A supervisory authority may disclose to a relevant authority information it holds relevant to its supervisory functions, provided the disclosure is made for purposes connected with the effective exercise of—
+
+a the functions of the relevant authority under these Regulations or any other functions related to money laundering, terrorist financing or the integrity of the international financial system;
+
+b the functions of the law enforcement authority; ...
+
+c in the case of an overseas authority, the functions provided for in the fourth money laundering directive, or equivalent functions; or
+
+d the functions of the investigator appointed under section 84 of the Financial Services Act 2012 in relation to the complaints scheme, within the meaning of that section.
+
+1A A relevant authority referred to in paragraph (5)(b), (c), (e), (f) or (g) may disclose to a supervisory authority or another relevant authority referred to in paragraph (5) information it holds, provided the disclosure is made for purposes connected with—
+
+a the effective exercise of the functions of the supervisory authority or other relevant authority under these Regulations; or
+
+b money laundering, terrorist financing or the integrity of the international financial system.
+
+1B Nothing in paragraph (1A) affects the powers of a relevant authority referred to in paragraph (5)(b), (c), (e), (f) or (g) to disclose information to a supervisory authority or other relevant authority apart from this regulation.
+
+2 Information disclosed to a relevant authority under paragraph (1) or (1A) may not be further disclosed by that authority, except—
+
+a in accordance with paragraph (1) or (1A);
+
+b by the FCA to the PRA, where the information concerns a PRA-authorised person or a person who has a qualifying relationship with a PRA-authorised person;
+
+c in the case of an overseas authority, in accordance with any conditions imposed on further disclosure of that information by the supervisory authority which disclosed that information to the overseas authority;
+
+d with a view to the institution of, or otherwise for the purposes of, any criminal or other enforcement proceedings; or
+
+e as otherwise required by law.
+
+3 A disclosure made under paragraph (1) or (1A) is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+4 Where a disclosure under paragraph (1) or (1A) is made in good faith, no civil liability arises in respect of the disclosure on the part of the person by whom, or on whose behalf, it is made.
+
+5 For the purposes of this regulation, “relevant authority” means—
+
+a another supervisory authority;
+
+b the Treasury;
+
+c any law enforcement authority;
+
+d an overseas authority, within the meaning of regulation 50(4);
+
+e the Secretary of State for purposes connected with the effective exercise of his or her functions under enactments relating to companies, audit and insolvency;
+
+f the registrar of companies within the meaning of section 1060(3) of the Companies Act 2006;
+
+g the investigator appointed under section 84 of the Financial Services Act 2012 in relation to the complaints scheme, within the meaning of that section.
+
+Obligation of confidentiality
+
+52A 1 No person working for a relevant supervisory authority, or acting on behalf of a relevant supervisory authority (or who has worked or acted for a relevant supervisory authority) may, except in accordance with this regulation, disclose any confidential information received in the course of their duties under these Regulations.
+
+2 Information referred to in paragraph (1) may be disclosed in summary or aggregate form, provided that no credit institution, financial institution or cryptoasset business is identifiable from the information disclosed.
+
+3 A relevant supervisory authority may disclose confidential information received pursuant to these Regulations—
+
+a in the discharge of its duties under these Regulations or under other legislation relating to—
+
+i money laundering, terrorist financing or proliferation financing;
+
+ii prudential regulation; or
+
+iii the supervision of credit institutions, financial institutions and cryptoasset businesses;
+
+b in an appeal against a decision of a supervisory authority;
+
+c in court proceedings initiated by a relevant supervisory authority in the exercise of the duties referred to in sub-paragraph (a), or otherwise relating to the authority’s discharge of those duties;
+
+d where the Commissioners are the supervisory authority, in accordance with sections 17 and 18 of the Commissioners for Revenue and Customs Act 2005;
+
+da where the FCA is the supervisory authority, unless disclosure is otherwise permitted by this regulation, in accordance with sections 348 (restrictions on disclosure of confidential information by FCA, PRA etc.) and 349 (exceptions from section 348) of FSMA where those sections shall apply for the purposes of this sub-paragraph subject to the modifications in paragraph (3A);
+
+e in accordance with regulation 52.
+
+3A Section 348 of FSMA is to be read as if—
+
+a in subsection (1), for any reference to “a primary recipient” or “the primary recipient” there were substituted “the FCA”;
+
+b in subsection (2)(b)—
+
+i for “the primary recipient” there were substituted “the FCA”;
+
+ii for the words from “, the PRA” to the end of that subsection there were substituted “under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017”;
+
+c subsection (2A) were omitted;
+
+d in subsection (3)(a), for “this Act” there were substituted “the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017”;
+
+e subsections (5) to (8) were omitted;
+
+f any reference to “primary recipient” in regulations made under section 349 of FSMA were a reference to “the FCA”.
+
+4 This regulation does not prevent the exchange of information between—
+
+a any authority in the United Kingdom responsible for the supervision of a credit institution, a financial institution or a cryptoasset business in accordance with these Regulations or other law relating to credit institutions, financial institutions or cryptoasset businesses (a “UK authority”) and another UK authority;
+
+b a UK authority and a competent authority in a third country supervising any credit or financial institution or cryptoasset business in accordance with—
+
+i the fourth money laundering directive or other legislative acts relating to credit institutions, financial institutions or cryptoasset businesses;
+
+ii laws imposing requirements on credit institutions, financial institutions or cryptoasset businesses which have an equivalent effect to those laid down in the fourth money laundering directive.
+
+5 Confidential information may only be exchanged under paragraph (4) if the authority to which the information is provided agrees to hold it subject to an obligation of confidentiality equivalent to that set out in paragraph (1).
+
+6 Nothing in this regulation affects the disclosure of confidential information in accordance with regulations made under section 349 (exceptions from section 348) of FSMA .
+
+7 For the purposes of this regulation, a “relevant supervisory authority” is a supervisory authority which is responsible for the supervision of credit institutions, financial institutions or cryptoasset businesses.
+
+Obligation of confidentiality: offence
+
+52B 1 Any person who discloses information in contravention of regulation 52A is guilty of an offence.
+
+2 A person guilty of an offence under paragraph (1) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to imprisonment for a term not exceeding three months, to a fine or to both,
+
+ii in Scotland or Northern Ireland, to imprisonment for a term not exceeding three months, to a fine not exceeding the statutory maximum or to both;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years or to a fine or to both.
+
+3 In proceedings for an offence under this regulation, it is a defence for the accused to prove—
+
+a that the accused did not know and had no reason to suspect that the information was confidential information; ...
+
+b that the accused took all reasonable precautions and exercised all due diligence to avoid committing the offence.
+
+CHAPTER 2
+
+Registration
+
+Interpretation
+
+53 For the purposes of this Chapter—
+
+“registering authority” means—
+
+the FCA, in relation to—
+
+those relevant persons which it is required to register under regulation 54(1) or (1A); and
+
+those relevant persons it decides to register under regulation 55(1);
+
+the Commissioners, in relation to—
+
+those relevant persons which they are required to register under regulation 54(2); and
+
+those relevant persons they decide to register under regulation 55(3);
+
+“telecommunication, digital and IT payment service provider” means an undertaking which provides payment services consisting of the execution of payment transactions where the consent of the payer to execute a payment transaction is given by means of any telecommunication, digital or IT device and the payment is made to the telecommunication, IT system or network operator acting only as an intermediary between the payment service user and the supplier of the goods and services (and terms used in this definition which are defined in the Payment Services Regulations 2017 have the meanings given in those Regulations).
+
+Duty to maintain registers of certain relevant persons
+
+54 1 The FCA must maintain a register of those relevant persons who—
+
+a are authorised persons, and
+
+b have notified the FCA under regulation 23 that they are acting, or intend to act, as a money service business or a trust or company service provider.
+
+1A The FCA must maintain a register of—
+
+a cryptoasset exchange providers; and
+
+b custodian wallet providers.
+
+1A The FCA must maintain a register of those relevant persons who—
+
+a are—
+
+i cryptoasset exchange providers, or
+
+ii custodian wallet providers, but
+
+b are not—
+
+i authorised cryptoasset firms, or
+
+ii specified investment cryptoasset firms.
+
+2 The Commissioners must maintain a register of those relevant persons who are not included in the register maintained by the FCA under paragraph (1) and are—
+
+a high value dealers;
+
+b money service businesses;
+
+c trust or company service providers;
+
+d bill payment service providers, for which the Commissioners are the supervisory authority;
+
+e telecommunication, digital and IT payment service providers, for which the Commissioners are the supervisory authority.
+
+3 Subject to paragraph (4) the registering authorities may keep the registers required by this regulation in any form they think fit.
+
+4 The register maintained by the Commissioners must include entries in the registers maintained under regulation 25 of the Money Laundering Regulations 2007 which were current immediately before the date that regulation was revoked.
+
+5 A registering authority may publish or make available to public inspection all or part of a register maintained by it under this regulation.
+
+Power to maintain registers
+
+55 1 The FCA may maintain a register of Annex 1 financial institutions.
+
+2 For the purposes of paragraph (1), an “Annex 1 financial institution” is a financial institution which—
+
+a falls within regulation 10(2)(a), and
+
+b is not—
+
+i a money service business;
+
+ii an authorised person;
+
+iii a bill payment service provider; or
+
+iv a telecommunication, digital and IT payment service provider.
+
+3 The Commissioners may maintain registers of relevant persons who are not supervised by any of the professional bodies listed in Schedule 1, and who are—
+
+a estate agents,
+
+b auditors;
+
+c external accountants;
+
+d tax advisers;
+
+e bill payment service providers; ...
+
+f telecommunication, digital and IT payment service providers;
+
+g letting agents; or
+
+h art market participants.
+
+4 Where a registering authority decides to maintain a register under this regulation, it must take reasonable steps to bring its decision to the attention of those relevant persons in respect of which the register is to be established.
+
+5 Subject to paragraph (6) a registering authority may maintain a register under this regulation in any form it thinks fit.
+
+6 The registers maintained by the registering authorities must include entries in any equivalent registers maintained under regulation 32 of the Money Laundering Regulations 2007 which were current immediately before the date that regulation was revoked.
+
+7 A registering authority may publish or make available to public inspection all or part of a register maintained by it under this regulation.
+
+Requirement to be registered
+
+56 1 Unless a person in respect of whom the registering authorities are required to maintain a register under regulation 54 is included in the appropriate register, or paragraph (2) or regulation 56A (transitional provision for existing cryptoasset businesses) applies, that person must not act as a—
+
+a high value dealer;
+
+b money service business;
+
+c trust or company service provider;
+
+d bill payment service provider; ...
+
+e telecommunication, digital and IT payment service provider;
+
+f cryptoasset exchange provider; or
+
+g custodian wallet provider.
+
+2 This paragraph applies if—
+
+a the person concerned is a high value dealer, a bill payment service provider, or a telecommunications, digital and IT payment service provider and has applied for registration in the register but that application has not yet been determined; or
+
+b the person concerned is a money service business or a trust or company service provider and has, before 10th January 2020, applied for registration in the register but that application has not yet been determined.
+
+3 A relevant person which is registered in the register maintained by the Commissioners under regulation 25 or 32 of the Money Laundering Regulations 2007 is to be treated as included in the appropriate registers maintained by the Commissioners under regulation 54 or 55 of these Regulations for the purpose of paragraph (1)—
+
+a during the period of 12 months beginning with the date on which these Regulations come into force, and
+
+b after that period, if the person concerned has provided the additional information required for registration under regulation 57 within the period referred to in sub-paragraph (a).
+
+4 A relevant person which is registered in the register maintained by the FCA under regulation 32 of the Money Laundering Regulations 2007 is to be treated as included in the register maintained by the FCA under regulation 55(1) for the purposes of paragraph (1).
+
+5 Where a registering authority decides to maintain a register under regulation 55(1) or (3) in respect of any description of relevant persons and establishes a register for that purpose, or where a new description of relevant persons is required to be registered in consequence of an amendment to these Regulations, a relevant person of that description must not carry on the business or profession in question for a period of more than 12 months beginning with the date on which the registering authority establishes the register or (as the case may be) the date on which the amendment comes into force unless—
+
+a that person is included in the register, ...
+
+b that person has applied for registration in the register, but that application has not yet been determined, or
+
+c that person is an art market participant or a letting agent.
+
+6 An art market participant or a letting agent—
+
+a must apply for registration in the register before 10th June 2021;
+
+b must not carry on that business or profession on or after 10th June 2021 unless—
+
+i that person is included in the register, or
+
+ii that person has applied for registration in the register, but the application has not yet been determined.
+
+Transitional provision for existing cryptoasset businesses: requirement to register
+
+56A 1 Regulation 56 does not apply to an existing cryptoasset exchange provider or existing custodian wallet provider until—
+
+a the date the person is included in the register maintained under regulation 54(1A) following the determination of its application by the FCA;
+
+b where the FCA gives the person notice under regulation 59(4)(b) of the FCA’s decision not to register that person—
+
+i the date on which the FCA states that the decision takes effect, or
+
+ii if the FCA considers that the interests of the public require its decision to have immediate effect, the date on which the FCA gives a notice to the person which includes a statement to that effect and the reasons for it; or
+
+c 10th January 2021 if before that date neither of the following has occurred—
+
+i the giving of notice to that person by the FCA under regulation 59(3);
+
+ii the expiry of the period specified in regulation 59(3A) for the FCA to give such notice.
+
+2 In this regulation, “existing cryptoasset exchange provider” and “existing custodian wallet provider” mean a cryptoasset exchange provider or custodian wallet provider which was carrying on business as a cryptoasset exchange provider or custodian wallet provider (as the case may be) in the United Kingdom immediately before 10th January 2020.
+
+Requirement that cryptoasset firms acting as cryptoasset exchange providers or custodian wallet providers inform the FCA
+
+56B 1 An authorised cryptoasset firm or specified investment cryptoasset firm must, before acting as a cryptoasset exchange provider or a custodian wallet provider or within 28 days of so doing, inform the FCA that it intends, or has begun, to act as such.
+
+2 Paragraph (1) does not apply to an authorised cryptoasset firm or specified investment cryptoasset firm which—
+
+a immediately before the date specified by regulation 1(2) of the Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026 (citation, commencement and extent) (“the full commencement day”) was acting as a cryptoasset exchange provider or custodian wallet provider and continues to act as such after that date, and
+
+b informs the FCA that it is acting as such within 30 days beginning with the full commencement day.
+
+3 Where an authorised cryptoasset firm or specified investment cryptoasset firm ceases to act as a cryptoasset exchange provider or a custodian wallet provider, it must inform the FCA within 28 days beginning with the day of ceasing to act as such.
+
+4 If, at any time after an authorised cryptoasset firm or specified investment cryptoasset firm (“A”) has provided the FCA with any information under this regulation—
+
+a there is a material change affecting any matter contained in that information, or
+
+b it becomes apparent to A that the information contains an inaccuracy,
+
+then A must provide the FCA with details of the change or a correction of the inaccuracy within 30 days beginning with the date of the change or the discovery of the inaccuracy.
+
+5 Any information provided to the FCA under this regulation must be in such form and verified in such manner as the FCA may specify.
+
+6 Any requirement imposed by this regulation is to be treated as if it were a requirement imposed by or under FSMA.
+
+Applications for registration in a register maintained under regulation 54 or 55
+
+57 1 A person applying for registration in a register maintained under regulation 54 or 55 (“an applicant”) must make an application in such manner and provide such information as the registering authority may specify.
+
+2 The information which the registering authority may specify includes, among other things—
+
+a the applicant's full name and where different the name of the business;
+
+b where the applicant is an individual, the applicant's date of birth and residential address;
+
+c the nature of the business;
+
+d the address of the head office of the business with its company number (in the case of a company), and of any branches the business has in the United Kingdom;
+
+e the full name of the nominated officer (if any);
+
+f a risk assessment which satisfies the requirements in regulation 18;
+
+g information as to the way in which the business meets the requirements set out in—
+
+i these Regulations;
+
+ii Part 3 of the Terrorism Act 2000 (terrorist property) ;
+
+iii Part 7 of the Proceeds of Crime Act 2002 (money laundering) ; and
+
+iv Part 8 of the Proceeds of Crime Act 2002 (investigations);
+
+h in relation to a money service business or a trust or company service provider—
+
+i the full name, date of birth and residential address of any officer, manager or beneficial owner of the business or service provider; and
+
+ii information needed by the registering authority to decide whether it must refuse the application pursuant to regulation 58;
+
+i in relation to a money service business, the full name and address of any agent it uses for the purposes of its business;
+
+j where the registering authority is not the supervisory authority for the applicant—
+
+i the name of the applicant's supervisory authority;
+
+ii confirmation from the applicant's supervisory authority that any person mentioned in regulation 58(1) is a fit and proper person within the meaning of that regulation;
+
+k whether the applicant, or any person named in the application, has been convicted of a criminal offence listed in Schedule 3.
+
+3 At any time after receiving an application and before determining it, the registering authority may require the applicant to provide, within 21 days beginning with the date on which the requirement is issued, such further information as the registering authority reasonably considers necessary to enable it to determine the application.
+
+4 Without prejudice to the application of regulation 60B, if at any time after the applicant has provided the registering authority with any information under paragraph (1) or (3) (whether before or after the applicant is registered)—
+
+a there is a material change affecting any matter contained in that information; or
+
+b it becomes apparent to the applicant that the information contains an inaccuracy,
+
+the applicant must provide the registering authority with details of the change or a correction of the inaccuracy within 30 days beginning with the date of the occurrence of the change (or the discovery of the inaccuracy) or within such later time as may be agreed with the registering authority.
+
+5 The obligation in paragraph (4) applies also to material changes or inaccuracies affecting any matter contained in any supplementary information provided pursuant to that paragraph.
+
+6 Any information to be provided to the registering authority under this regulation must be in such form and verified in such manner as the authority may specify.
+
+Fit and proper test
+
+58 1 The registering authority must refuse to register an applicant for registration in a register maintained under regulation 54 as a money service business or as a trust or company service provider, if it is satisfied that—
+
+a the applicant;
+
+b an officer or manager of the applicant;
+
+c a beneficial owner of the applicant; or
+
+d where the applicant is a money service business—
+
+i any agent used by the applicant for the purposes of its business; or
+
+ii any officer, manager or beneficial owner of the agent,
+
+is not a fit and proper person to carry on that business.
+
+2 Where the FCA has decided to maintain a register of Annex I financial institutions under regulation 55, paragraph (1) applies in relation to those institutions as it applies to a money service business and a trust or company service provider.
+
+3 A person who has been convicted of a criminal offence listed in Schedule 3 is to be treated as not being a fit and proper person to carry on the business for the purposes of paragraph (1).
+
+4 If paragraph (3) does not apply, the registering authority must have regard to the following factors in determining the question in paragraph (1)—
+
+a whether the applicant has consistently failed to comply with the requirements of—
+
+i these Regulations;
+
+ii the Money Laundering Regulations 2001 ,
+
+iii the Money Laundering Regulations 2003 , or
+
+iv the Money Laundering Regulations 2007 ; ...
+
+b the risk that the applicant's business may be used for money laundering or terrorist financing; and
+
+c whether the applicant, and any officer, manager or beneficial owner of the applicant, has adequate skills and experience and has acted and may be expected to act with probity.
+
+5 Where the applicant is a money service business, the registering authority may, in determining the question in paragraph (1), take account of the opinion of the applicant as to whether any person referred to in paragraph (1)(d) is a fit and proper person to carry on the business.
+
+6 Where the registering authority is not the supervisory authority of the applicant, the registering authority must consult the supervisory authority and may rely on its opinion as to whether or not the applicant is a fit and proper person to carry on the business referred to in paragraph (1).
+
+Fit and proper test: cryptoasset businesses
+
+58A 1 The FCA must refuse to register an applicant (“A”) for registration in a register maintained under regulation 54(1A) as a cryptoasset exchange provider or as a custodian wallet provider if A does not meet the requirement in paragraph (2).
+
+2 A, and any officer, manager or beneficial owner of A, must be a fit and proper person to carry on the business of a cryptoasset exchange provider or custodian wallet provider, as the case may be.
+
+3 A person who has been convicted of a criminal offence listed in Schedule 3 is to be treated as not being a fit and proper person for the purposes of this regulation.
+
+4 If paragraph (3) does not apply, the FCA must have regard to the following factors in determining whether the requirement in paragraph (2) is met—
+
+a whether A has consistently failed to comply with the requirements of these Regulations;
+
+b the risk that A’s business may be used for money laundering or terrorist financing; and
+
+c whether A, and any officer, manager or beneficial owner of A, has adequate skills and experience and has acted and may be expected to act with probity.
+
+Determination of applications for registration under regulations 54 and 55
+
+59 1 Subject to regulation 58 and regulation 58A, the registering authority may refuse to register an applicant for registration in a register maintained under regulation 54 or 55 if—
+
+a any requirement of, or imposed under, regulation 57 has not been complied with;
+
+b it appears to the registering authority that any information provided pursuant to regulation 57 is false or misleading in a material particular;
+
+c the applicant has failed to pay—
+
+i a penalty imposed by the authority under Part 9;
+
+ii a charge imposed by the authority under Part 11; or
+
+iii a penalty or charge imposed by the authority under regulation 35(1) or 42(1) of the Money Laundering Regulations 2007;
+
+d where the registering authority is not the applicant's supervisory authority, the supervisory authority opposes the application for registration on reasonable grounds; or
+
+e the registering authority suspects, on reasonable grounds—
+
+i that the applicant will fail to comply with any of its obligations under—
+
+aa these Regulations;
+
+bb Part 3 of the Terrorism Act 2000 ; or
+
+cc Parts 7 and 8 of the Proceeds of Crime Act 2002 ;
+
+(the “relevant obligations”);
+
+ii that any person whom the applicant has identified as one of its officers or managers will fail to comply with any of the relevant obligations.
+
+2 Where the Commissioners are the registering authority, they must within 45 days beginning either with the date on which they receive the application or, where applicable, with the date on which they receive any further information required under regulation 57(3), give the applicant notice of—
+
+a the decision to register the applicant; or
+
+b the following matters—
+
+i their decision not to register the applicant;
+
+ii the reasons for their decision;
+
+iii the right to a review under regulation 94; and
+
+iv the right to appeal under regulation 99.
+
+3 Where the FCA is the registering authority, it must within the period specified in paragraph (3A), give the applicant notice of—
+
+a its decision to register the applicant; or
+
+b the following matters—
+
+i that it is minded not to register the applicant;
+
+ii the reasons for being minded to refuse to register the applicant; and
+
+iii the right to make representations to it within a specified period (which may not be less than 28 days).
+
+3A The period specified in this paragraph is—
+
+i where the applicant is a cryptoasset exchange provider or custodian wallet provider, 3 months, or
+
+ii in any other case, 45 days,
+
+beginning either with the date on which it receives the application or, where applicable, with the date on which it receives any further information required under regulation 57(3).
+
+4 After the expiry of the period referred to in paragraph (3)(b)(iii), the FCA must decide, within a reasonable period, whether to register the applicant and it must give the applicant notice of—
+
+a its decision to register the applicant; or
+
+b the following matters—
+
+i its decision not to register the applicant;
+
+ii the reasons for its decision; and
+
+iii the right to appeal under regulation 93.
+
+5 The registering authority must, as soon as practicable after deciding to register a person, include that person in the relevant register.
+
+6 Where—
+
+a the registering authority decides not to register an applicant, the authority may, if it considers it proportionate to do so, publish such information about that decision as the authority considers appropriate;
+
+b the FCA has received a notice under Part 12 of FSMA as modified by regulation 60B and Schedule 6B (changes in control of registered cryptoasset businesses) from a person who decides to acquire or increase control over a registered cryptoasset business and the FCA decides to object to the acquisition, the FCA may, if it considers it proportionate to do so, publish such information about that decision as the FCA considers appropriate.
+
+7 Where the supervisory authority publishes information under paragraph (6) and the person whose registration is refused, or whose acquisition is the subject of objection, refers the matter to the Upper Tribunal, the supervisory authority must, without delay, publish information about the status of the appeal and its outcome in the same manner as that in which the information was published under paragraph (6).
+
+8 In this regulation, “registered cryptoasset business” means a cryptoasset exchange provider or a custodian wallet provider which is included in a register maintained by the FCA under regulation 54(1A).
+
+Cancellation and suspension of registration in a register under regulation 54 or 55
+
+60 1 If paragraph (2) applies, the registering authority may suspend (for such period as it considers appropriate) or cancel—
+
+a the registration of a money service business or a trust or company service provider in a register maintained under regulation 54; or
+
+b the registration of an Annex 1 financial institution in a register maintained under regulation 55 (including the registration of an Annex 1 financial institution previously included in a register maintained under regulation 32 of the Money Laundering Regulations 2007) .
+
+2 This paragraph applies if, at any time after registration, the registering authority is satisfied that—
+
+a the money service business, trust or company service provider, or Annex 1 financial institution (as the case may be); or
+
+b any other person mentioned in regulation 58(1) in relation to that business, provider, or financial institution,
+
+is not a fit and proper person for the purposes of regulation 58.
+
+2A The FCA may suspend (for such period as it considers appropriate) or cancel the registration of a cryptoasset exchange provider or custodian wallet provider if, at any time after registration, the FCA is satisfied that the cryptoasset exchange provider or custodian wallet provider (as the case may be) does not meet the requirement in regulation 58A(2).
+
+3 The registering authority may suspend (for such period as it considers appropriate) or cancel a person's registration in a register maintained by it under regulation 54 or 55 if, at any time after registration—
+
+a it appears to the authority that any of paragraphs (a) to (e) of regulation 59(1) apply; or
+
+b the person has failed to comply with any requirement of a notice given under regulation 66.
+
+4 The Commissioners may suspend (for such period as they consider appropriate) or cancel the registration of a person who—
+
+a was included in a register maintained by the Commissioners under regulation 25 or 32 of the Money Laundering Regulations 2007, and
+
+b has not provided the additional information required for registration under regulation 57 within the period of 12 months beginning with the date on which these Regulations come into force.
+
+5 The Commissioners may suspend (for such period as they consider appropriate) or cancel the registration of a money service business in a register maintained under regulation 54(2)(b) where the money service business is—
+
+a providing a payment service in the United Kingdom, or is purporting to do so;
+
+b not included in the register of payment service providers maintained by the FCA under regulation 4(1) of the Payment Service Regulations 2017; and
+
+c not a person—
+
+i mentioned in paragraphs (d) to (j) of the definition of a “payment service provider” in regulation 2(1) of the Payment Services Regulations 2017, or
+
+ii to whom regulation 3 or 154(2) of those Regulations applies.
+
+6 Where the supervisory authority of a person on the register maintained under regulation 54 or 55 is not the registering authority, the supervisory authority must inform the registering authority as soon as possible if it becomes aware of any grounds on which the registering authority might decide to suspend or cancel that person's registration.
+
+7 Where the Commissioners decide to suspend or cancel a person's registration they must give that person notice of—
+
+a their decision and, subject to paragraph (10), the date from which the suspension or cancellation takes effect;
+
+b if appropriate, the period of the suspension;
+
+c the reasons for their decision;
+
+d the right to a review under regulation 94; and
+
+e the right to appeal under regulation 99.
+
+8 Where the FCA is minded to suspend or cancel a person's registration it must give that person notice—
+
+a that it is so minded;
+
+b if appropriate, the proposed period of the suspension;
+
+c the reasons for being so minded; and
+
+d the right to make representations to it within the period specified in the notice (which must not be less than 28 days).
+
+9 The FCA must then decide, within a reasonable period, whether to suspend or cancel the person's registration and it must give that person notice of—
+
+a its decision not to suspend or cancel the person's registration; or
+
+b the following matters—
+
+i its decision to suspend or cancel the person's registration and, subject to paragraph (10), the date from which the suspension or cancellation takes effect;
+
+ii the period of the suspension;
+
+iii the reasons for its decision; and
+
+iv the right to appeal under regulation 93.
+
+10 If the registering authority—
+
+a considers that the interests of the public require the suspension or cancellation of a person's registration to have immediate effect; and
+
+b includes a statement to that effect and the reasons for it in the notice given under paragraph (7) or (9),
+
+the suspension or cancellation takes effect when the notice is given to the person.
+
+11 Where the registering authority decides to suspend or cancel a person’s registration, the authority may, if it considers it proportionate to do so, publish such information about that decision as the authority considers appropriate.
+
+12 Where the supervisory authority publishes information under paragraph (11) and the person whose registration is suspended or cancelled refers the matter to the Upper Tribunal, the supervisory authority must, without delay, publish information about the status of the appeal and its outcome in the same manner as that in which the information was published under paragraph (11).
+
+CHAPTER 3
+
+Disclosure obligation
+
+Disclosure by cryptoasset businesses
+
+60A 1 Paragraph (2) applies where—
+
+a a cryptoasset exchange provider or custodian wallet provider (“cryptoasset business”) establishes a business relationship, or enters into a transaction, with a customer that arises out of any of its activities as a cryptoasset business, and
+
+b the activity is not—
+
+i within scope of the jurisdiction of the Financial Ombudsman Service, or
+
+ii subject to protection under the Financial Services Compensation Scheme, or
+
+iii within scope of the jurisdiction of, or subject to protection under, either of the schemes referred to in paragraph (i) or (ii).
+
+2 Before establishing the business relationship or entering into the transaction, the cryptoasset business must inform the customer of the position in paragraph (1)(b)(i), (ii) or (iii), as the case may be.
+
+3 In this regulation—
+
+a the Financial Ombudsman Service means the scheme established under Part 16 of FSMA ;
+
+b the Financial Services Compensation Scheme means the scheme established under Part 15 of FSMA .
+
+Changes in control of registered cryptoasset businesses
+
+60B Schedule 6B applies to an acquisition of or increase in control over a registered cryptoasset business (within the meaning given at regulation 59(8)).
+
+PART 7
+
+Transfer of Funds (Information on the Payer) Regulations
+
+Interpretation
+
+61 In this Part “transfer of funds supervisory authority” in relation to a payment service provider means the supervisory authority specified by regulation 62.
+
+Transfer of funds supervisory authorities
+
+62 1 The FCA is the transfer of funds supervisory authority for payment service providers, who are—
+
+a authorised persons;
+
+b authorised payment institutions under the Payment Services Regulations 2017 which are not included in the register maintained by the Commissioners under regulation 54(2);
+
+c registered small payment institutions under the Payment Services Regulations 2017 which are not included in the register maintained by the Commissioners under regulation 54(2);
+
+d authorised electronic money institutions under the Electronic Money Regulations 2011 ; or
+
+e registered small electronic money institutions under the Electronic Money Regulations 2011.
+
+2 The Commissioners are the transfer of funds supervisory authority for payment service providers who do not come within paragraph (1).
+
+Duties of transfer of funds supervisory authorities
+
+63 1 A transfer of funds supervisory authority must—
+
+a monitor effectively the payment service providers for whom it is the transfer of funds supervisory authority;
+
+b take the measures necessary to secure compliance by payment service providers with the requirements of the funds transfer regulation;
+
+c take effective measures to encourage the payment service provider to report breaches of the provisions of the funds transfer regulation to the authority;
+
+d take such steps as it considers appropriate—
+
+i to co-operate with other supervisory authorities, the Treasury and law enforcement authorities in relation to the development and implementation of policies to counter money laundering and terrorist financing;
+
+ii to co-ordinate activities to counter money laundering and terrorist financing;
+
+iii to co-operate with overseas authorities to ensure the effective supervision of a payment service provider to which paragraph (2) applies.
+
+2 This paragraph applies to a payment service provider established—
+
+a in the United Kingdom, which has its head office in another country; or
+
+b in another country but which has its head office in the United Kingdom.
+
+3 Co-operation may include the sharing of information which the supervisory authority is not prevented from disclosing.
+
+4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+5 A transfer of funds supervisory authority which, in the course of carrying out any of its functions under this Part or otherwise, knows or suspects, or has reasonable grounds for knowing or suspecting, that a payment service provider is or has engaged in money laundering or terrorist financing must as soon as practicable inform the NCA.
+
+6 A disclosure made under paragraph (5) is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+7 Where a disclosure under paragraph (5) is made in good faith, no civil liability arises in respect of the disclosure on the part of the person by whom, or or on whose behalf, it is made.
+
+8 The functions of the FCA under this Part are to be treated for the purposes of section 1A of, and Parts 1, 2 and 4 of Schedule 1ZA to, FSMA (the Financial Conduct Authority) as functions conferred on the FCA under that Act.
+
+9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+10 For the purposes of this regulation, “overseas authority” means—
+
+a an authority responsible for any of the functions provided for in the funds transfer regulation in an EEA state ... in which the payment service provider is established or has its head office; and
+
+b where the payment service provider is established or has its head office in another country which is not an EEA state, an authority in that country which has equivalent functions to any of the functions provided for in the funds transfer regulation.
+
+Obligations of payment service providers
+
+64 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+2 A payment service provider must ensure that it is able ... to respond fully and rapidly to enquiries from a person specified in paragraph (3) concerning any of the information required by or under the funds transfer regulation.
+
+3 The persons specified in this paragraph are—
+
+a financial investigators accredited under section 3 of the Proceeds of Crime Act 2002 (accreditation and training) ;
+
+b persons acting on behalf of the Scottish Ministers in their capacity as an enforcement authority under that Act; and
+
+c constables or equivalent officers of any law enforcement authority.
+
+PART 7A
+
+Cryptoasset Transfers
+
+Chapter 1
+
+Application and interpretation
+
+Application of this Part
+
+64A 1 This Part applies in respect of a cryptoasset transfer which is not excluded by paragraph (2) or (3).
+
+2 This Part does not apply in respect of a transfer of funds within the meaning of Article 3.9 of the funds transfer regulation.
+
+3 This Part does not apply to a cryptoasset transfer where both the originator and the beneficiary is a cryptoasset business acting on its own behalf.
+
+Interpretation
+
+64B In this Part—
+
+“batch file transfer” means a bundle of individual inter-cryptoasset business transfers from a single originator put together by a cryptoasset business of the originator for transmission to a cryptoasset business of a beneficiary or beneficiaries;
+
+“beneficiary” means the intended recipient of a cryptoasset from an originator;
+
+“cryptoasset” has the meaning given in regulation 14A(3)(a) (cryptoasset exchange providers and custodian wallet providers) and includes a right to, or interest in, the cryptoasset;
+
+“cryptoasset business” means a cryptoasset exchange provider or a custodian wallet provider;
+
+“cryptoasset transfer” means an inter-cryptoasset business transfer or an unhosted wallet transfer;
+
+“inter-cryptoasset business transfer” means a transaction carried out by two or more cryptoasset businesses which involves the making available of a cryptoasset of an originator to a beneficiary, provided that at least one of the cryptoasset businesses involved in the transaction is carrying on business in the United Kingdom in respect of the transaction (whether that is a cryptoasset business acting for the originator or a cryptoasset business acting for the beneficiary or an intermediary cryptoasset business);
+
+“intermediary cryptoasset business” means a cryptoasset business which, in the course of an inter-cryptoasset business transfer—
+
+is not acting for the originator or the beneficiary; and
+
+receives and transmits a cryptoasset on behalf of a cryptoasset business;
+
+“originator” means a person who owns a cryptoasset and allows a transfer of that cryptoasset;
+
+“unhosted wallet” means software or hardware that enables a person to store and transfer a cryptoasset on their own behalf, and in relation to which a private cryptographic key is administered by that person;
+
+“unhosted wallet transfer” means the transfer of a cryptoasset either—
+
+by an originator from an unhosted wallet to the cryptoasset business of a beneficiary, or
+
+by the cryptoasset business of the originator to the unhosted wallet of a beneficiary,
+
+with a view to making the cryptoasset available to the beneficiary;
+
+“unique transaction identifier” means the combination of letters, numbers or symbols determined by a cryptoasset business which permits the traceability of the transaction from the originator to the beneficiary;
+
+“working day” means any day other than a Saturday, a Sunday, Christmas Day, Good Friday or a day which is a bank holiday under the Banking and Financial Dealings Act 1971 in any part of the United Kingdom.
+
+Chapter 2
+
+Inter-cryptoasset business transfers
+
+Information accompanying an inter-cryptoasset business transfer
+
+64C 1 In respect of an inter-cryptoasset business transfer, the cryptoasset business of the originator must ensure that the cryptoasset transfer is accompanied by the information specified in paragraph (5).
+
+2 Where paragraph (3) applies, if the cryptoasset business of the beneficiary makes a request for the information specified in paragraph (6), the cryptoasset business of the originator must, within three working days of the request, also provide the information specified in paragraph (6).
+
+3 This paragraph applies where each of the cryptoasset businesses executing the inter-cryptoasset business transfer (including any intermediary cryptoasset business) is carrying on business in the United Kingdom in respect of the transaction.
+
+4 Where paragraph (3) does not apply and the transfer is equal to or exceeds the equivalent in cryptoassets of £800 in value (taken together with any other cryptoasset transfer which appears to be linked), the cryptoasset business of the originator must ensure that the inter-cryptoasset business transfer is also accompanied by the information specified in paragraph (6).
+
+5 The information specified in this paragraph is—
+
+a the name of the originator and the beneficiary;
+
+b if the originator or beneficiary is a firm,the registered name of the originator or beneficiary (as the case may be), or if there is no registered name, the trading name;and
+
+c the account number of the originator and the beneficiary, or if there is no account number, the unique transaction identifier.
+
+6 The information specified in this paragraph is—
+
+a if the originator is a firm—
+
+i the customer identification number; or
+
+ii the address of the originator’s registered office, or, if different, or if there is none, its principal place of business;
+
+b if the originator is an individual, one of the following—
+
+i the customer identification number;
+
+ii the individual’s address;
+
+iii the individual’s birth certificate number, passport number or national identity card number;
+
+iv the individual’s date and place of birth.
+
+7 In the case of a batch file transfer where the cryptoasset business of the beneficiary is carrying on business wholly outside the United Kingdom, paragraphs (1) and (4) do not apply to each of the individual business transfers, provided that—
+
+a the batch is accompanied by the information required by paragraphs (1) and (4); and
+
+b each individual transfer within the batch is accompanied by the account number of the originator, or if there is no account number, the unique transaction identifier.
+
+8 Information relating to the originator required under this regulation must have been verified by the cryptoasset business of the originator on the basis of documents or information in either case obtained from a reliable source which is independent of the person whose identity is being verified.
+
+9 A cryptoasset business of an originator must not make an inter-cryptoasset business transfer before ensuring full compliance with this regulation.
+
+Missing or non-corresponding information: the cryptoasset business of a beneficiary
+
+64D 1 When a cryptoasset business of a beneficiary receives a cryptoasset as part of an inter-cryptoasset business transfer it must, before making the cryptoasset available to the beneficiary, check whether—
+
+a it has received the information required by regulation 64C to be provided; and
+
+b the information relating to the beneficiary corresponds with information verified by it under Part 3 (customer due diligence).
+
+2 Where the cryptoasset business of the beneficiary becomes aware that any information required by regulation 64C to be provided is missing or does not correspond with information verified by it under Part 3, the cryptoasset business of the beneficiary must—
+
+a request the cryptoasset business of the originator to provide the missing information;
+
+b consider whether to make enquiries as to any discrepancy between information received and information verified by it under Part 3; and
+
+c consider whether—
+
+i to delay making the cryptoasset available to the beneficiary until the information is received or any discrepancy resolved; and
+
+ii if the information is not received or discrepancy resolved within a reasonable time, to return the cryptoasset to the cryptoasset business of the originator.
+
+3 In deciding what action to take under paragraph (2)(c) the cryptoasset business must have regard to—
+
+a the risk assessments carried out by the cryptoasset business under regulations 18(1) (risk assessment by relevant persons) and 18A(1) (risk assessment by relevant persons in relation to proliferation financing); and
+
+b its assessment of the level of risk of money laundering, terrorist financing and proliferation financing arising from the inter-cryptoasset business transfer.
+
+4 In assessing the level of risk for the purposes of paragraph (3)(b), the cryptoasset business must take account of factors including—
+
+a the purpose and nature of its business relationship with the beneficiary and of the inter-cryptoasset business transfer;
+
+b the value of the inter-cryptoasset business transfer and any cryptoasset transfer which appears to be linked;
+
+c the frequency of cryptoasset transfers made by or to the beneficiary via the cryptoasset business of the beneficiary; and
+
+d the duration of its business relationship with the beneficiary.
+
+5 The cryptoasset business of a beneficiary must report to the FCA repeated failure by a cryptoasset business to provide any information required by regulation 64C as well as any steps the cryptoasset business of the beneficiary has taken in respect of such failures.
+
+Missing information: intermediaries
+
+64E 1 When an intermediary cryptoasset business receives a cryptoasset as part of an inter-cryptoasset business transfer it must, before further transferring the cryptoasset, check whether it has received the information required by regulation 64C to be provided.
+
+2 Where an intermediary cryptoasset business becomes aware that any information required by regulation 64C to be provided is missing, the intermediary cryptoasset business must—
+
+a request the cryptoasset business from which it received the transfer to provide the missing information; and
+
+b consider whether—
+
+i to delay the onward transfer of the cryptoasset until the information is received; and
+
+ii if the information is not received within a reasonable time, to return the cryptoasset to the cryptoasset business from which it was received.
+
+3 In deciding what action to take under paragraph (2)(b) an intermediary cryptoasset business must have regard to—
+
+a the risk assessments carried out by the intermediary cryptoasset business under regulations 18(1) and 18A(1); and
+
+b its assessment of the level of risk of money laundering, terrorist financing and proliferation financing arising from the inter-cryptoasset business transfer.
+
+4 In assessing the level of risk under paragraph (3)(b) the intermediary cryptoasset business must take account of factors including—
+
+a the purpose and nature of the business relationship with its customer cryptoasset business, and of the inter-cryptoasset business transfer; and
+
+b the value of the inter-cryptoasset business transfer and any cryptoasset transfer which appears to be linked.
+
+5 An intermediary cryptoasset business must report to the FCA repeated failure by a cryptoasset business to provide any information required by regulation 64C as well as any steps the intermediary cryptoasset business has taken in respect of such failures.
+
+Retention of information with an inter-cryptoasset business transfer: intermediaries
+
+64F An intermediary cryptoasset business must—
+
+a ensure that all the information that is provided in relation to an inter-cryptoasset business transfer pursuant to regulation 64C, including any that is requested to be provided before the transfer is made under regulation 64E(2)(a), also accompanies the onward transfer (whether to another intermediary cryptoasset business or to the cryptoasset business of the beneficiary); and
+
+b send on to the relevant cryptoasset business, as soon as practicable, any information requested under regulation 64E(2)(a) which is received after it has transferred the cryptoasset to the relevant cryptoasset business.
+
+Chapter 3
+
+Unhosted wallet transfers
+
+Requesting information: unhosted wallet transfers and cryptoasset businesses
+
+64G 1 A cryptoasset business involved in an unhosted wallet transfer may request from its customer (whether the originator or the beneficiary)—
+
+a such information specified in regulation 64C(5) as it does not already hold; and
+
+b where the unhosted wallet transfer is equal to or exceeds the equivalent in cryptoassets of £800 in value (taken together with any other cryptoasset transfer which appears to be linked), and where its customer is the beneficiary, the information specified in regulation 64C(6) in respect of the originator.
+
+2 In determining under paragraph (1) whether to request information from its customer, the cryptoasset business must have regard to—
+
+a the risk assessments carried out by the cryptoasset business under regulations 18(1) and 18A(1); and
+
+b its assessment of the level of risk of money laundering, terrorist financing and proliferation financing arising from the unhosted wallet transfer.
+
+3 In assessing the level of risk under paragraph (2)(b), a cryptoasset business must take account of factors including—
+
+a the purpose and nature of—
+
+i the business relationship with its customer (whether beneficiary or originator); and
+
+ii the unhosted wallet transfer;
+
+b the value of the unhosted wallet transfer and any cryptoasset transfer which appears to be linked;
+
+c the frequency of cryptoasset transfers made by or to the customer (whether beneficiary or originator) via the cryptoasset business; and
+
+d the duration of the business relationship with its customer.
+
+4 In the event that the cryptoasset business involved in an unhosted wallet transfer does not receive information requested under paragraph (1) it must not make the cryptoasset available to the beneficiary.
+
+Chapter4
+
+Provision of information to law enforcement authorities
+
+Provision of information
+
+64H A cryptoasset business must respond fully and without delay to a request in writing from a law enforcement authority (within the meaning of regulation 44(10)) for any information held in connection with this Part which that authority reasonably requires in connection with the authority’s functions.
+
+PART 8
+
+Information, Investigation and Directions
+
+Interpretation
+
+65 1 In this Part—
+
+“premises” means any building or other structure, including a moveable structure, other than premises used only as a dwelling;
+
+“tribunal” means the First-tier Tribunal or, where determined by or under Tribunal Procedure Rules, the Upper Tribunal;
+
+2 Unless otherwise defined in this Part—
+
+“officer” means—
+
+an officer of the FCA, including a member of the FCA's staff or an agent of the FCA;
+
+an officer of Revenue and Customs; or
+
+an employee or agent of a professional body listed in Schedule 1 who is authorised by the body to act on behalf of the body for the purposes of this Part;
+
+a relevant officer;
+
+“relevant officer” means—
+
+in Great Britain, an officer of a local weights and measures authority;
+
+in Northern Ireland, an officer of the Department for the Economy,
+
+acting pursuant to arrangements made with the FCA or with the Commissioners for the purposes of these Regulations.
+
+3 For the purposes of this Part, a person is connected to a relevant person or a payment service provider (“a connected person”) if that person is a person listed in Schedule 5 in relation to the relevant person or payment service provider.
+
+Power to require information
+
+66 1 A supervisory authority may, by notice in writing to a person (“P”) who is (or was at any time) a relevant person, a payment service provider or a connected person, require P to—
+
+a provide specified information, or information of a specified description;
+
+b produce specified documents, or documents of a specified description; or
+
+c attend before an officer of the supervisory authority (or of a supervisory authority which is acting on behalf of that authority) at a time and place specified in the notice and answer questions.
+
+1A The power in paragraph (1) includes power to require P to provide a copy of any suspicious activity disclosure made to the NCA.
+
+2 The information or documents must be provided or produced—
+
+a before the end of such reasonable period as may be specified; and
+
+b at such place as may be specified.
+
+3 An officer who has authorisation in writing from a supervisory authority to do so may require P without unreasonable delay to—
+
+a provide the officer with specified information or information of a specified description; or
+
+b produce to the officer specified documents or documents of a specified description.
+
+4 The powers in this regulation may only be exercised by a supervisory authority, or by an officer authorised under paragraph (3) to act on behalf of the supervisory authority, in relation to information or documents which are reasonably required by the supervisory authority in connection with the exercise by the authority of any of its supervisory functions.
+
+5 Where a supervisory authority or an officer requires information to be provided or documents to be produced under paragraph (1) or (3), the notice must set out the reasons why the information is required to be provided or the documents produced, unless the supervisory authority or (as the case may be) the officer is not permitted to disclose this information.
+
+6 The supervisory authority may require—
+
+a information contained in a computer or other storage device, or recorded in any other way otherwise than in legible form to be produced to it in legible form or in a form from which the information can readily be produced in visible and legible form; and
+
+b any information provided under this regulation to be provided in such form as it may reasonably require.
+
+7 The production of a document does not affect any lien which a person has on the document.
+
+8 If a supervisory authority has power under this regulation to require a person to produce a document but it appears that the document is in the possession of a third person, that power may be exercised by the supervisory authority in relation to the third person.
+
+9 In this regulation, “suspicious activity disclosure” has the meaning given in regulation 104(4).
+
+Requests in support of other authorities
+
+67 1 On receiving a request to which paragraph (2) applies from a foreign authority, the supervisory authority may exercise the power conferred by regulation 66, and for these purposes, regulation 66 has effect as if it also referred to information and documents reasonably required by the supervisory authority to meet such a request.
+
+2 This paragraph applies if the request is made by the foreign authority in connection with the exercise by that authority of—
+
+a functions provided for in the fourth money laundering directive;
+
+b functions provided for in the funds transfer regulation; or
+
+c functions provided for in the law of a third country equivalent to those provided for in the fourth money laundering directive or the funds transfer regulation.
+
+3 In deciding whether or not to exercise its powers under regulation 66 in response to a request, the supervisory authority may take into account in particular—
+
+a whether, in the territory of the foreign authority concerned, corresponding assistance would be given to the supervisory authority;
+
+b whether the case concerns the breach of a law, or other requirement, which has no close parallel in the United Kingdom or involves the assertion of a jurisdiction not recognised by the United Kingdom;
+
+c the seriousness of the case and its importance to persons in the United Kingdom.
+
+4 The supervisory authority may decide not to exercise its powers under regulation 66 unless the foreign authority undertakes—
+
+a to make such contribution towards the cost of doing so as the supervisory authority considers appropriate; and
+
+b to comply with such conditions in relation to the information and documents as the supervisory authority considers appropriate.
+
+5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6 “Foreign authority” means an authority in a territory which is not part of the United Kingdom which exercises functions referred to in paragraph (2).
+
+Requests to other authorities
+
+68 1 This regulation applies if—
+
+a documents or information which are reasonably required by a supervisory authority in connection with the exercise by the authority of any of the functions given to it under these Regulations are not (as far as the supervisory authority is aware) available in the United Kingdom; and
+
+b the supervisory authority has reason to believe that such documents or information may be held by a person who is within the jurisdiction of a foreign authority.
+
+2 A supervisory authority may request the assistance of the foreign authority in obtaining specified information or documents which satisfy the conditions in paragraph (1).
+
+3 The information or documents provided to the supervisory authority pursuant to a request under paragraph (2) must only be used—
+
+a for the purpose for which it was provided; or
+
+b for the purposes of proceedings arising as a result of contravention of a relevant requirement in these Regulations, or proceedings arising out of such proceedings.
+
+4 Paragraph (3) does not apply if the foreign authority by which the information or documents were provided consents to its use.
+
+5 In this regulation, “foreign authority” has the meaning given in regulation 67(6).
+
+Entry, inspection of premises without a warrant etc
+
+69 1 Paragraph (2) applies where a duly authorised officer of (or acting on behalf of) a supervisory authority in relation to a relevant person or a payment service provider (“P”) has reasonable grounds to believe that—
+
+a any premises are being used by P in connection with P's business or professional activities; and
+
+b P may have contravened the requirements of—
+
+i . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+ii the funds transfer regulation, or
+
+iii these Regulations.
+
+2 The officer may, on producing evidence of the officer's authority, at any reasonable time—
+
+a enter the premises;
+
+b inspect the premises;
+
+c observe the carrying on of business or professional activities by P;
+
+d inspect any documents or other information found on the premises;
+
+e require any person on the premises to provide an explanation of any document or to state where documents or information might be found;
+
+f inspect any cash found on the premises.
+
+3 The officer may take copies of, or make extracts from, any documents found as a result of the exercise of the power in paragraph (2).
+
+4 In this regulation, “duly authorised officer” means—
+
+a an officer of the FCA, authorised in writing to exercise the powers under this regulation on behalf of the FCA or another supervisory authority, by a Head of Department working within the enforcement function of the FCA; or
+
+b an officer of Revenue and Customs authorised in writing to exercise the powers under this regulation on behalf of the Commissioners, or another supervisory authority, by an officer of Revenue and Customs of at least the grade of senior officer.
+
+Entry of premises under warrant
+
+70 1 A justice may issue a warrant under this regulation if satisfied on information given on oath (or in Scotland by evidence on oath) by a duly authorised officer acting on behalf of a supervisory authority that—
+
+a there are reasonable grounds for believing that the first, second, or third set of conditions is satisfied; or
+
+b there are reasonable grounds for suspecting that the fourth set of conditions is satisfied.
+
+2 The application for the warrant must—
+
+a identify the premises to which the application relates and state that the premises is not used only as a dwelling;
+
+b state that the officer has reasonable grounds to suspect a warrant is necessary in connection with the exercise of the supervisory functions of the supervisory authority for which the officer is acting and the warrant is sought for the purpose of those functions;
+
+c state that the officer executing the warrant—
+
+i will give to any person on the premises, when entering the premises, evidence of identification and authority to act on behalf of the supervisory authority, and
+
+ii will give to that person, no later than on entering the premises, a notice identifying and explaining the powers exercisable under this regulation, and
+
+d state that the warrant is sought in relation to material specified in the application, or that there are reasonable grounds for suspecting that there is material falling within regulation 66 on the premises.
+
+3 The first set of conditions is—
+
+a that a person on whom a requirement has been imposed under regulation 66 has failed (wholly or in part) to comply with it, and
+
+b that on the premises specified in the warrant—
+
+i there are documents which have been required, or
+
+ii there is information which has been required.
+
+4 The second set of conditions is—
+
+a that the premises specified in the warrant are premises of—
+
+i the relevant person or the payment service provider (“P”),
+
+ii a member of the same group as P; or
+
+iii a third person referred to in regulation 66(8);
+
+b that there are on the premises documents or information in relation to which a requirement could be imposed under regulation 66, and
+
+c that if such a requirement were to be imposed—
+
+i it would not be complied with, or
+
+ii the documents or information to which it related would be removed, tampered with or destroyed.
+
+5 The third set of conditions is—
+
+a that an officer has been obstructed in the exercise of the power under regulation 69; and
+
+b that there is on the premises specified in the warrant documents, information or cash which could be inspected under regulation 69(2)(d) or (f).
+
+6 The fourth set of conditions is—
+
+a that an offence under these Regulations has been, is being or is about to be committed by P; and
+
+b there is on the premises specified in the warrant information or documents relevant to whether the offence has been, is being or is about to be committed.
+
+7 A warrant under this regulation authorises the executing officer—
+
+a to enter the premises specified in the warrant;
+
+b to search the premises and take possession of any documents or information appearing to be documents or information of a kind in respect of which the warrant was issued (“the relevant kind”) or to take, in relation to any such documents or information, any other steps which may appear to be necessary for preserving them or preventing interference with them;
+
+c to inspect any cash found on the premises;
+
+d to take copies of, or extracts from, any documents or information appearing to be of the relevant kind;
+
+e to require any person on the premises to provide an explanation of any document or information appearing to be of the relevant kind or to state where it may be found; and
+
+f to use such force as may be reasonably necessary.
+
+8 Where information of the relevant kind is contained in a computer or other storage device, or is recorded in any other way otherwise than in legible form, the warrant authorises the executing officer to take possession of that information in a form in which it can be taken away and in which it is legible.
+
+9 A warrant under this regulation—
+
+a may be exercised by any executing officer;
+
+b may authorise persons to accompany any executing officer who is executing it;
+
+c may be issued subject to conditions.
+
+10 The powers in paragraph (7) may be exercised by a person authorised by the warrant to accompany an executing officer; but that person may exercise those powers only in the company of, and under the supervision of, an executing officer.
+
+11 In England and Wales, sections 15(5) to (8) and 16(3) to (12) of the Police and Criminal Evidence Act 1984 (execution of warrants and safeguards) apply to warrants issued under this regulation.
+
+12 In Northern Ireland, Articles 17(5) to (8) and 18(3) to (12) of the Police and Criminal Evidence (Northern Ireland) Order 1989 (execution of warrants and safeguards) apply to warrants issued under this regulation.
+
+13 In this regulation—
+
+“duly authorised officer” means—
+
+where a warrant is issued on the basis of information given on behalf of the FCA or another supervisory authority, an officer of the FCA authorised in writing to exercise the powers under this regulation by a Head of Department working within the enforcement function of the FCA,
+
+where a warrant is issued on the basis of information given on behalf of the Commissioners or another supervisory authority, an officer of Revenue and Customs authorised in writing to exercise the powers under this regulation by an officer of Revenue and Customs of at least the grade of senior officer;
+
+“executing officer” means—
+
+where a warrant is issued on the basis of information given on behalf of the FCA, or of a supervisory authority for which the FCA is acting, a constable,
+
+where a warrant is issued on the basis of information given on behalf of the Commissioners, or of a supervisory authority for which the Commissioners are acting, an officer of Revenue and Customs;
+
+“justice” means—
+
+in England and Wales, a justice of the peace;
+
+in Northern Ireland, a lay magistrate; or
+
+in Scotland, a sheriff or summary sheriff.
+
+Retention of documents taken under regulation 66 or 70
+
+71 1 Any material possession of which is taken in accordance with a requirement under regulation 66 or under a warrant issued under regulation 70 (“seized material”) may be retained for so long as it is necessary to retain it (rather than copies of it) in connection with the exercise of the functions of the supervisory authority under these Regulations for the purposes of which any requirement was imposed or the warrant was issued.
+
+2 If a duly authorised officer (within the meaning of regulation 70(13)) has reasonable grounds for suspecting that—
+
+a the seized material may need to be produced for the purposes of legal proceedings; and
+
+b it might otherwise be unavailable for those purposes,
+
+it may be retained until the proceedings are concluded.
+
+3 A person claiming to be the owner of any seized material may apply to the Crown Court or (in Scotland) the sheriff or the summary sheriff for an order for the delivery of the material to the person appearing to the court, the sheriff or the summary sheriff to be the owner.
+
+4 If on an application under paragraph (3), the court or (in Scotland) the sheriff or the summary sheriff cannot ascertain who is the owner of the seized material the court, the sheriff or the summary sheriff may make such order as the court, the sheriff or the summary sheriff thinks fit.
+
+5 An order under paragraph (3) or (4) does not affect the right of any person to take legal proceedings against any person in possession of seized material for the recovery of the material.
+
+Provision of information and warrants: safeguards
+
+72 1 A person may not be required under regulation 66, 69 , 70, 74A or 74B to produce excluded material, or to provide information, produce documents or answer questions which that person would be entitled to refuse to provide, produce or answer on grounds of legal professional privilege in proceedings in the High Court, except that a lawyer may be required to provide the full name and address of the lawyer's client.
+
+2 The provision of information in accordance with regulation 66, 69 , 70, 74A or 74B, is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+3 Where a disclosure is made in good faith in accordance with regulations 66, 69 , 70, 74A or 74B no civil liability arises in respect of the disclosure on the part of the person making the disclosure.
+
+4 A warrant issued under regulation 70 does not confer the right to seize privileged material or excluded material.
+
+5 Privileged material is any material which the person would be entitled to refuse to produce on grounds of legal professional privilege in proceedings in the High Court.
+
+6 In the application of this regulation to Scotland, the references in paragraphs (1) and (5)—
+
+a to proceedings in the High Court are to be read as references to proceedings in the Court of Session; and
+
+b to an entitlement on grounds of legal professional privilege are to be read as references to an entitlement on the grounds of confidentiality of communication—
+
+i between professional legal advisers and their clients; or
+
+ii made in connection with or in contemplation of legal proceedings and for the purposes of those proceedings.
+
+7 For the purposes of this regulation, “excluded material” means personal records which a person has acquired or created in the course of any trade, business, profession or other occupation or for the purposes of any paid or unpaid office and which is held subject—
+
+a to an express or implied undertaking to hold it in confidence; or
+
+b to a restriction on disclosure or an obligation of secrecy contained in any enactment, including an enactment contained in, or made under, an Act passed after this Regulation.
+
+Admissibility of statements
+
+73 1 A statement made by a person in response to a requirement imposed under regulations 66(1)(c), 69(2)(e) , 70(7)(e) or 74B(6) may not be used in evidence against the person in criminal proceedings.
+
+2 Paragraph (1) does not apply—
+
+a in the case of proceedings under Parts 2 to 4 of the Proceeds of Crime Act 2002 (confiscation proceedings) ;
+
+b on a prosecution for an offence under section 5 of the Perjury Act 1911 (false statements) ;
+
+c on a prosecution for an offence under Article 10 of the Perjury (Northern Ireland) Order 1979 (false statements) ;
+
+d on a prosecution for an offence under section 44(2) of the Criminal Law (Consolidation) (Scotland) Act 1995 (false statements and declarations) ;
+
+e on a prosecution for an offence under regulation 88; or
+
+f for some other offence where, in giving evidence, the person makes a statement inconsistent with the statement mentioned in paragraph (1).
+
+3 A statement may not be used by virtue of paragraph (2)(f) against a person unless—
+
+a evidence relating to it is adduced; or
+
+b a question relating to it is asked;
+
+by them or on their behalf in the proceedings arising out of the prosecution.
+
+Powers of relevant officers
+
+74 1 A relevant officer (“R”) may only exercise powers under this Part pursuant to arrangements made with the FCA or with the Commissioners—
+
+a by or on behalf of the local weights and measures authority of which R is an officer (“R's authority”); or
+
+b by the Department for the Economy.
+
+2 Anything done or omitted to be done by, or in relation to, R in the exercise or purported exercise of a power in this Part is to be treated for all purposes as having been done or omitted to be done by, or in relation to—
+
+a an officer of the FCA, if R is acting pursuant to arrangements made with the FCA, or
+
+b an officer of Revenue and Customs, if R is acting pursuant to arrangements made with the Commissioners.
+
+3 Paragraph (2) does not apply for the purpose of any criminal proceedings brought against R, R's authority, the Department for the Economy, the FCA or the Commissioners, in respect of anything done or omitted to be done by R.
+
+4 R must not disclose to any person other than the FCA (if R is acting pursuant to arrangements made with the FCA), the Commissioners (if R is acting pursuant to arrangements made with the Commissioners), R's authority or, as the case may be, the Department of the Economy, information obtained by R in the exercise of such powers unless—
+
+a R has the approval of the FCA or where appropriate the Commissioners to do so, or
+
+b R is under a duty to make the disclosure.
+
+Reporting requirements: cryptoasset businesses
+
+74A 1 Each cryptoasset exchange provider and custodian wallet provider (“cryptoasset business”) must provide to the FCA such information as the FCA may direct—
+
+a about compliance by the cryptoasset business with requirements imposed in or under Parts 2 to 6 and 7A of these Regulations;
+
+b which is required by the FCA for the purpose of calculating charges under regulation 102 (costs of supervision); or
+
+c which is otherwise reasonably required by the FCA in connection with the exercise by the FCA of any of its supervisory functions.
+
+2 The information referred to in paragraph (1) must be provided at such times and in such form, and verified in such manner, as the FCA may direct.
+
+Report by a skilled person: cryptoasset businesses
+
+74B 1 This regulation applies where the FCA reasonably considers that a report by a skilled person, concerning a matter relating to the exercise of the FCA’s functions under these Regulations, is required in connection with the exercise by the FCA of any of its functions under these Regulations in relation to a relevant person who is a cryptoasset exchange provider or custodian wallet provider.
+
+2 The FCA may either—
+
+a by notice in writing to the relevant person, require the relevant person to appoint a skilled person to provide the FCA with a report on the matter concerned, or
+
+b itself appoint a skilled person to do so, and recover any expenses incurred in doing so as a fee to be payable by the relevant person concerned.
+
+3 When acting under paragraph (2)(a), the FCA may require—
+
+a the report to be in such form as may be specified in the notice; and
+
+b that the contract between the skilled person and the relevant person contain certain terms that the FCA considers appropriate.
+
+4 The FCA must give notice in writing of an appointment under paragraph (2)(b) to the relevant person.
+
+5 References in this regulation to a skilled person are to a person—
+
+a appearing to the FCA to have the skills necessary to make a report on the matter concerned, and
+
+b where the appointment is to be made by the relevant person, nominated or approved by the FCA.
+
+6 It is the duty of the relevant person and any connected person to give the skilled person all such assistance as the skilled person may reasonably require.
+
+Directions: cryptoasset businesses
+
+74C 1 The FCA may exercise its powers of direction under paragraph (5) or (6) in writing in relation to a cryptoasset exchange provider or custodian wallet provider (“cryptoasset business”).
+
+2 A direction may be imposed before, on or after registration, as the FCA considers appropriate.
+
+3 A direction may be imposed for the purpose of—
+
+a remedying a failure to comply with a requirement under these Regulations;
+
+b preventing a failure to comply, or continued non-compliance with a requirement under these Regulations;
+
+c preventing the cryptoasset business from being used for money laundering, terrorist financing or proliferation financing.
+
+4 A direction may require or prohibit the taking of specified action.
+
+5 The FCA may, on its own initiative—
+
+a impose a new direction;
+
+b vary a direction imposed under this regulation; or
+
+c rescind such a direction.
+
+6 The FCA may, on the request of a cryptoasset business—
+
+a impose a new direction;
+
+b vary a direction imposed under this regulation; or
+
+c rescind such a direction.
+
+7 The FCA must consult the PRA before imposing or varying a direction which relates to—
+
+a a person who is a PRA authorised person; or
+
+b a person who is a member of a group which includes a PRA authorised person.
+
+8 A direction may be expressed to expire at the end of such period as the FCA may specify, but the imposition of a direction that expires at the end of a specified period does not affect the FCA’s power to impose a new direction.
+
+9 If the FCA imposes or varies a direction under paragraph (5)(a) or (b) it must give the cryptoasset business a notice in writing.
+
+10 The notice referred to in paragraph (9) must—
+
+a give details of the direction;
+
+b state the FCA’s reasons for imposing or varying the direction;
+
+c inform the cryptoasset business that it may make representations to the FCA within such period as may be specified in the notice (whether or not the cryptoasset business has referred the matter to the Upper Tribunal);
+
+d inform the cryptoasset business of when the direction takes effect; and
+
+e inform the cryptoasset business of its right to refer the matter to the Upper Tribunal.
+
+11 The FCA may extend the period allowed under the notice for making representations.
+
+12 If, having considered any representations made by the cryptoasset business, the FCA decides not to rescind the direction, it must give the cryptoasset business a notice in writing.
+
+13 If, having considered any representations made by the cryptoasset business, the FCA decides—
+
+a to vary the direction,
+
+b to rescind the direction and to impose a different direction, or
+
+c to rescind the direction and not to impose a different direction,
+
+it must give the cryptoasset business a notice in writing.
+
+14 A notice under paragraph (12) must inform the cryptoasset business of its right to refer the matter to the Upper Tribunal.
+
+15 A notice under paragraph (13)(a) or (b) must comply with paragraph (10).
+
+16 If a notice informs the cryptoasset business of its right to refer a matter to the Upper Tribunal, it must give an indication of the procedure on such a reference.
+
+17 If the FCA imposes or varies a direction under paragraph (6)(a) or (b) it must give the cryptoasset business a notice in writing.
+
+18 The notice referred to in paragraph (17) must—
+
+a give details of the direction;
+
+b state the reasons for imposing or varying the direction; and
+
+c inform the cryptoasset business of when the direction takes effect.
+
+19 If the FCA rescinds a direction under paragraph (6)(c) it must give the cryptoasset business a notice in writing.
+
+20 The FCA may, if it considers it proportionate to do so, publish such information about a notice given under paragraphs (9), (13) or (17) as it considers appropriate.
+
+21 Where the FCA publishes such information and the FCA decides to rescind the direction to which the notice relates, the FCA must, without delay, publish that fact in the same manner as that in which the information was published under paragraph (20).
+
+22 Where the FCA publishes information under paragraph (20) and the person to whom the notice is given refers the matter to the Upper Tribunal, the FCA must, without delay, publish information about the status of the appeal and its outcome in the same manner as that in which the information was published under paragraph (20).
+
+PART 9
+
+Enforcement
+
+CHAPTER 1
+
+General
+
+Meaning of “relevant requirement”
+
+75 For the purposes of this Part, “relevant requirement” has the meaning given in Schedule 6.
+
+CHAPTER 2
+
+Civil penalties and notices
+
+Power to impose civil penalties: fines and statements
+
+76 1 Paragraph (2) applies if a designated supervisory authority is satisfied that any person (“P”) has contravened a relevant requirement imposed on that person.
+
+2 A designated supervisory authority may do one or both of the following—
+
+a impose a penalty of such amount as it considers appropriate on P;
+
+b publish a statement censuring P.
+
+3 If a designated supervisory authority considers that another person who was at the material time an officer of P was knowingly concerned in a contravention of a relevant requirement by P, the designated supervisory authority may impose on that person a penalty of such amount as it considers appropriate.
+
+4 A designated supervisory authority must not impose a penalty on P under this regulation for contravention of a relevant requirement if the authority is satisfied that P took all reasonable steps and exercised all due diligence to ensure that the requirement would be complied with.
+
+5 Where the FCA proposes to impose a penalty under this regulation on a PRA-authorised person or on a person who has a qualifying relationship with a PRA-authorised person, it must consult the PRA.
+
+6 In deciding whether P has contravened a relevant requirement, the designated supervisory authority must consider whether at the time P followed—
+
+a . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+b any relevant guidance which was at the time—
+
+i issued by the FCA; or
+
+ii issued by any other supervisory authority or appropriate body and approved by the Treasury.
+
+7 A penalty imposed under this Part is payable to the designated supervisory authority which imposes it.
+
+8 For the purposes of this regulation—
+
+a “appropriate” means (other than in references to an appropriate body) effective, proportionate and dissuasive;
+
+b “designated supervisory authority” means the FCA or the Commissioners.
+
+Power to impose civil penalties: suspension and removal of authorisation
+
+77 1 Paragraph (2) applies if the FCA is satisfied that a relevant person or a payment service provider has—
+
+a repeatedly or systematically failed to include the information it is required to include on the payer or the payee under Articles 4, 5 or 6 of the funds transfer regulation;
+
+b failed to implement effective risk-based procedures in breach of Articles 8 or 12 of the funds transfer regulation;
+
+c failed to comply with Articles 11, 12 or 16 of the funds transfer regulation, where the failure is a serious one;
+
+d repeatedly or systematically failed to retain records in breach of Article 16 of the funds transfer regulation; or
+
+e failed to comply with a relevant requirement.
+
+2 The FCA may take one or more of the measures set out in sub-paragraphs (a) and (b)—
+
+a to cancel or suspend, for such period as it considers appropriate—
+
+i any permission which an authorised person has to carry on a regulated activity;
+
+ii the authorisation of a payment service provider as an authorised payment institution under the Payment Services Regulations 2017;
+
+iii the registration of a payment service provider as a small payment institution under the Payment Services Regulations 2017;
+
+iv the authorisation of a payment service provider as an authorised electronic money institution under the Electronic Money Regulations 2011 ; or
+
+v the registration of a payment service provider as a small electronic money institution under the Electronic Money Regulations 2011;
+
+b to impose, for such period as it considers appropriate, such limitations or other restrictions as it considers appropriate—
+
+i in relation to the carrying on of a regulated activity by an authorised person;
+
+ii on the authorisation of a payment service provider as a payment institution under the Payment Services Regulations 2017;
+
+iii on the registration of a payment service provider as a small payment institution under the Payment Services Regulations 2017;
+
+iv on the authorisation of a payment service provider as an electronic money institution under the Electronic Money Regulations 2011; or
+
+v on the registration of a payment service provider as a small electronic money institution under the Electronic Money Regulations 2011.
+
+3 In paragraph (2)—
+
+a “permission” means any permission that the authorised person has, whether given (or treated as given) under Part 4A of FSMA ;
+
+b “regulated activity” has the meaning given by section 22 of FSMA ).
+
+4 The period for which a suspension, limitation or other restriction is to have effect may not exceed 12 months.
+
+5 A suspension may relate only to the carrying on of an activity in circumstances specified by the FCA when the suspension is imposed.
+
+6 A restriction may, in particular, be imposed so as to require the person concerned to take, or refrain from taking, specified action.
+
+7 The FCA may—
+
+a withdraw a suspension, limitation or other restriction; or
+
+b vary a suspension, limitation or other restriction so as to reduce the period for which it has effect or otherwise to limit its effect.
+
+8 For the purposes of this regulation, “appropriate” means effective, proportionate and dissuasive.
+
+Power to impose civil penalties: prohibitions on management
+
+78 1 Paragraph (2) applies if a designated supervisory authority considers that another person who was at the material time an officer of P was knowingly concerned in a contravention of a relevant requirement by P.
+
+2 The designated supervisory authority may impose one of the following measures on the person concerned—
+
+a a temporary prohibition on the individual concerned holding an office or position involving responsibility for taking decisions about the management of a relevant person or a payment service provider (“having a management role”);
+
+b a permanent prohibition on the individual concerned having a management role.
+
+3 A prohibition may be expressed to expire at the end of such period as the designated supervisory authority may specify, but the imposition of a prohibition under paragraph (2)(a) that expires at the end of a specified period does not affect the designated supervisory authority's power to impose a new prohibition under paragraph (2)(a).
+
+4 A prohibition imposed under paragraph (2) may be expressed to be a prohibition on an individual having a management role in—
+
+a a named relevant person or payment service provider;
+
+b a relevant person or payment service provider of a description specified by the designated supervisory authority when the prohibition is imposed; or
+
+c any relevant person or payment service provider.
+
+5 A relevant person or payment service provider must take reasonable care to ensure that no individual who is subject to a prohibition under paragraph (2) on having a management role with that relevant person or payment service provider is given such a role, or continues to act in such a role.
+
+Imposition of civil penalties
+
+79 Any one or more of the powers in regulations 76, 77 and 78 may be exercised by a designated supervisory authority in relation to the same contravention.
+
+Injunctions
+
+80 1 If, on the application of a designated supervisory authority, the court is satisfied—
+
+a that there is a reasonable likelihood that any person will contravene a relevant requirement; or
+
+b that any person has contravened a relevant requirement and that there is a reasonable likelihood that the contravention will continue or be repeated,
+
+the court may make an order restraining (or in Scotland an interdict prohibiting) the contravention.
+
+2 If on the application of a designated supervisory authority the court is satisfied—
+
+a that any person has contravened a relevant requirement; and
+
+b that there are steps which could be taken for remedying the contravention,
+
+the court may make an order requiring that person, and any other person who appears to have been knowingly concerned in the contravention, to take such steps as the court may direct to remedy it.
+
+3 If, on the application of a designated supervisory authority, the court is satisfied that any person may have—
+
+a contravened a relevant requirement; or
+
+b been knowingly concerned in the contravention of a relevant requirement,
+
+the court may make an order restraining (or in Scotland an interdict prohibiting) that person from disposing or otherwise dealing with any assets belonging to that person which it is satisfied that that person is reasonably likely to dispose of or otherwise deal with.
+
+4 The jurisdiction in this regulation is exercisable by the High Court and the Court of Session.
+
+5 In paragraph (2), references to remedying a contravention include references to mitigating its effect.
+
+The FCA: disciplinary measures (procedure)
+
+81 1 When determining the type of sanction, and level of any penalty, to be imposed on a person (“P”) under regulation 76, 77 or 78, the FCA must take into account all relevant circumstances, including where appropriate—
+
+a the gravity and the duration of the contravention or failure;
+
+b the degree of responsibility of P;
+
+c the financial strength of P;
+
+d the amount of profits gained or losses avoided by P;
+
+e the losses for third parties caused by the contravention or failure;
+
+f the level of co-operation of P with the FCA;
+
+g previous contraventions or failures by P; and
+
+h any potential systemic consequences of the contravention or failure.
+
+1A Before imposing a sanction on P under regulation 76, 77 or 78, the FCA must check whether P has any criminal convictions that may be relevant to the determination referred to in paragraph (1).
+
+2 If the FCA proposes to impose a sanction on P under regulation 76, 77 or 78 it must give P a warning notice.
+
+3 Where the FCA proposes to impose a penalty on a PRA-authorised person or on a person who has a qualifying relationship with a PRA-authorised person, it must consult the PRA.
+
+4 Section 387 of FSMA (warning notices) applies in relation to a notice given under paragraph (2) as it applies in relation to a warning notice given by the FCA under that Act, subject to paragraph (5).
+
+5 In complying with section 387(1)(a), a warning notice must—
+
+a if it is about a proposal to publish a statement, set out the terms of the statement;
+
+b if it is about a proposal to impose a penalty, specify the amount of the penalty;
+
+c if it is about a proposal to impose a suspension, limitation or other restriction—
+
+i state the period for which the suspension, limitation or restriction is to have effect,
+
+ii sets out the terms of the suspension, limitation or other restriction;
+
+d if it is about a proposal to cancel, state the date from which the cancellation is to have effect;
+
+e if it is about a proposal to impose a prohibition on an individual, set out the terms of the proposed prohibition.
+
+6 If the FCA decides to impose a sanction on P under regulation 76, 77 or 78 it must without undue delay give P a decision notice.
+
+7 If the decision is to publish a statement, the decision notice must set out the terms of the statement.
+
+8 If the decision is to impose a penalty, the decision notice must specify the amount of the penalty.
+
+9 If the decision is to impose a suspension, limitation or other restriction, the decision notice must—
+
+a state the period for which the suspension, limitation or restriction is to have effect;
+
+b sets out the terms of the suspension, limitation or other restriction.
+
+10 If the decision is to cancel a permission, registration or authorisation, the decision notice must state the date from which the cancellation is to have effect.
+
+11 If the decision is to impose a prohibition on an individual, the decision notice must set out the terms of the prohibition.
+
+12 Section 388 of FSMA (decision notices) applies in relation to a decision notice given under paragraph (6) as it applies in relation to a decision notice given by the FCA under FSMA, subject to paragraph (13).
+
+13 Section 388 of FSMA has effect for the purposes of paragraph (12) as if—
+
+a in subsection (1)(e)(i) for “this Act” there were substituted “
+regulation 93(1) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”, and
+
+b subsections (1A) and (2) were omitted.
+
+The FCA: procedure (general)
+
+82 1 Sections 389 (notices of discontinuance), 390 (final notices) and 392 (application of sections 393 and 394) to 395 (the FCA's and PRA's procedures) of FSMA apply in relation to a warning notice given under regulation 81(2) and a decision notice given under regulation 81(6) as they apply in relation to a warning notice or decision notice given under FSMA, subject to paragraphs (2) to (3).
+
+2 Section 390 of FSMA has effect as if—
+
+a for subsection (4) there were substituted—
+
+4 A final notice about a cancellation, suspension, limitation or other restriction under regulation 77 or 78 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (“the 2017 Regulations”) must—
+
+a specify the permission, authorisation or registration which is being cancelled, suspended or the terms of the limitation or other restriction being imposed, and
+
+b give details of—
+
+i the date on which the cancellation, suspension, limitation or other restriction has effect, and
+
+ii the period for which the suspension, limitation or other restriction is imposed.
+
+4A A final notice about a prohibition under regulation 78 of the 2017 Regulations must—
+
+a specify the extent of the prohibition; and
+
+b give details of the date on which the prohibition has effect, and if relevant the period for which it has effect.
+
+;
+
+b subsections (6), (7) and (10) were omitted.
+
+3 Section 392 of FSMA has effect as if for paragraphs (a) and (b) there were substituted—
+
+a a warning notice given under regulation 81(2) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (“the 2017 Regulations”);
+
+b a decision notice given under regulation 81(6) of the 2017 Regulations.
+
+.
+
+The Commissioners: disciplinary measures (procedure)
+
+83 1 When determining the type of sanction, and level of any penalty, to be imposed on a person (“P”) under regulation 76 or 78, the Commissioners must take into account all relevant circumstances, including where appropriate—
+
+a the gravity and the duration of the contravention or failure;
+
+b the degree of responsibility of P;
+
+c the financial strength of P;
+
+d the amount of profits gained or losses avoided by P;
+
+e the losses for third parties caused by the contravention or failure;
+
+f the level of co-operation of P with the Commissioners;
+
+g previous contraventions or failures by P; and
+
+h any potential systemic consequences of the contravention or failure.
+
+1A Before imposing a sanction on P under regulation 76, 77 or 78, the Commissioners must check whether P has any criminal convictions that may be relevant to the determination referred to in paragraph (1).
+
+2 Where the Commissioners decide to impose a penalty or publish a statement under regulation 76, or impose a prohibition under regulation 78, the Commissioners must give P a notice in accordance with paragraph (3).
+
+3 A notice must be given of—
+
+a the Commissioners' decision—
+
+i to impose a penalty, and the amount of the penalty;
+
+ii to publish a statement, and the terms of the statement;
+
+iii to impose a prohibition, and the terms of the prohibition;
+
+b the Commissioners' reasons for imposing a penalty, publishing a statement or imposing a prohibition;
+
+c the right to a review under regulation 94; and
+
+d the right to appeal under regulation 99.
+
+4 A notice about a penalty must—
+
+a state the manner in which and the period within which, the penalty is to be paid;
+
+b give details of the way in which the penalty may be recovered if it is not paid by the date stated in the notice.
+
+Publication: the FCA
+
+84 1 Where a warning notice is given by the FCA under regulation 81(2), neither the FCA nor any person to whom it is given or copied may publish the notice or any details concerning it.
+
+2 Where the FCA gives a decision notice under regulation 81(6), the FCA must publish on their official website such information about the matter to which the notice relates as it considers appropriate, subject to paragraphs (3) to (9).
+
+3 Where the FCA publishes information under paragraph (2) or (4) about a matter to which a decision notice relates and the person to whom the notice is given refers the matter to the Upper Tribunal (see regulation 93), the FCA must, without undue delay, publish on its official website information about the status of the appeal and its outcome.
+
+4 Subject to paragraph (5), (6) and (9) where the FCA gives a final notice, it must, without undue delay, publish on its official website information on the type and nature of the breach and the identity of the person on whom the sanction or measure is imposed.
+
+5 Subject to paragraph (8) and (9), information about a matter to which a final notice relates must be published in accordance with paragraph (6) where—
+
+a the FCA considers it to be disproportionate to publish the identity of a legal person on whom the sanction or measure is imposed following an assessment by the FCA of the proportionality of publishing the person's identity;
+
+b the FCA considers it to be disproportionate to publish the personal data of the individual on whom the sanction or measure is imposed following an assessment by the FCA of the proportionality of publishing the personal data; or
+
+c the publication of information under paragraph (4) would jeopardise the stability of the financial markets or an ongoing investigation.
+
+6 Where paragraph (5) applies, the FCA must—
+
+a defer the publication of the information about a matter to which a final notice relates until such time as paragraph (5) ceases to apply; or
+
+b publish the information on an anonymous basis if publication on that basis would ensure the effective protection of any anonymised personal data in the information.
+
+7 Where paragraph (6)(b) applies, the FCA may make such arrangements as to the publication of information (including as to the timing of publication) as are necessary to preserve the anonymity of the person on whom the sanction or measure is imposed.
+
+8 The FCA may make arrangements for the postponed publication of personal data that is anonymised in information it publishes under paragraph (6)(b) if—
+
+a the publication of the data is postponed for a reasonable period of time; and
+
+b the FCA considers that paragraphs (5)(b) and (6)(b) will no longer apply in respect of that data at the time of the postponed publication.
+
+9 Information about a matter to which a final notice relates must not be published if publication in accordance with paragraph under paragraph (6) is considered by the FCA insufficient to ensure—
+
+a that the stability of the financial markets would not be put in jeopardy; or
+
+b that the publication of the information would be proportionate with regard to sanctions or measures which are considered by the FCA to be of a minor nature.
+
+10 Where the FCA publishes information in accordance with paragraphs (2) to (8), the FCA must ensure that the information remains on its official website for at least five years, unless the information is personal data and the data protection legislation requires the information to be retained for a different period.
+
+11 For the purposes of this regulation, “personal data” has the same meaning as in Parts 5 to 7 of the Data Protection Act 2018 (see section 3(2) and (14) of that Act).
+
+Publication: the Commissioners
+
+85 1 Where the Commissioners give a notice under regulation 83, the Commissioners must publish on their official website such information about the matter to which the notice relates as they consider appropriate, subject to paragraphs (2) to (8).
+
+2 Where the Commissioners publish information under paragraph (1) or (3) about a matter to which a notice under regulation 83 relates and the person to whom the notice is given refers the matter to the tribunal (see regulation 99), the Commissioners must, without undue delay, publish on their official website information about the status of the appeal and its outcome.
+
+3 Subject to paragraph (4), (5) and (8) where the Commissioners give a notice under regulation 83, they must, without undue delay, publish on their official website information on the type and nature of the breach and the identity of the person on whom the sanction or measure is imposed.
+
+4 Subject to paragraph (7) and (8), information about a matter to which a notice under regulation 83 relates must be published in accordance with paragraph (5) where—
+
+a the Commissioners consider it to be disproportionate to publish the identity of a legal person on whom the sanction or measure is imposed following an assessment by the Commissioners of the proportionality of publishing the person's identity;
+
+b the Commissioners consider it to be disproportionate to publish the personal data of the individual on whom the sanction or measure is imposed following an assessment by the Commissioners of the proportionality of publishing the personal data; or
+
+c the publication of information under paragraph (3) would jeopardise the stability of the financial markets or an ongoing investigation.
+
+5 Where paragraph (4) applies, the Commissioners must—
+
+a defer the publication of the information about a matter to which a notice under regulation 83 relates until such time as paragraph (4) ceases to apply; or
+
+b publish the information on an anonymous basis if publication on that basis would ensure the effective protection of any anonymised personal data in the information.
+
+6 Where paragraph (5)(b) applies, the Commissioners may make such arrangements as to the publication of information (including as to the timing of publication) as are necessary to preserve the anonymity of the person on whom the sanction or measure is imposed.
+
+7 The Commissioners may make arrangements for the postponed publication of personal data that is anonymised in information they publish under paragraph (5)(b) if—
+
+a the publication of the data is postponed for a reasonable period of time; and
+
+b the Commissioners consider that paragraphs (4)(b) and (5)(b) will no longer apply in respect of that data at the time of the postponed publication.
+
+8 Information about a matter to which a notice relates must not be published if publication in accordance with paragraph under paragraph (5) is considered by the Commissioners insufficient to ensure—
+
+a that the stability of the financial markets would not be put in jeopardy; or
+
+b that the publication of the information would be proportionate with regard to sanctions or measures which are considered by the Commissioners to be of a minor nature.
+
+9 Where the Commissioners publish information in accordance with paragraphs (1) to (7), the Commissioners must ensure that the information remains on their official website for at least five years, unless the information is personal data and the data protection legislation requires the information to be retained for a different period.
+
+10 For the purposes of this regulation, “personal data” has the same meaning as in Parts 5 to 7 of the Data Protection Act 2018 (see section 3(2) and (14) of that Act).
+
+CHAPTER 3
+
+Criminal offences, penalties and proceedings etc.
+
+Criminal offence
+
+86 1 A person who contravenes a relevant requirement imposed on that person is guilty of an offence and liable—
+
+a on summary conviction—
+
+i in England and Wales, to imprisonment for a term not exceeding three months, to a fine or to both;
+
+ii in Scotland or Northern Ireland, to imprisonment for a term not exceeding three months, to a fine not exceeding the statutory maximum or to both;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years, to a fine, or to both.
+
+2 In deciding whether a person has committed an offence under paragraph (1), the court must decide whether that person followed—
+
+a . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+b any relevant guidance which was at the time—
+
+i issued by the FCA; or
+
+ii issued by any other supervisory authority or appropriate body and approved by the Treasury.
+
+3 A person is not guilty of an offence under this regulation if that person took all reasonable steps and exercised all due diligence to avoid committing the offence.
+
+4 Where a person has been convicted of an offence under this regulation, that person is not also to be liable to a sanction under Chapter 2 of this Part.
+
+Offences of prejudicing investigations
+
+87 1 This regulation applies if a person (“P”) knows or suspects that an appropriate officer is acting (or proposing to act) in connection with an investigation into a potential contravention of a relevant requirement which is being or is about to be conducted.
+
+2 P commits an offence if—
+
+a P makes a disclosure which is likely to prejudice the investigation; or
+
+b P falsifies, conceals, destroys or otherwise disposes of, or causes or permits the falsification, concealment, destruction or disposal of, documents which are relevant to the investigation.
+
+3 P does not commit an offence under paragraph (2)(a) if—
+
+a P does not know or suspect that the disclosure is likely to prejudice the investigation;
+
+b the disclosure is made in the exercise of a function under these Regulations, or in compliance with a requirement imposed by or under these Regulations;
+
+c the disclosure is made in the exercise of a function, or in compliance with a requirement imposed, by or under the Terrorism Act 2000 ;
+
+d the disclosure is made in the exercise of a function, or in compliance with a requirement imposed, by or under the Proceeds of Crime Act 2002 ;
+
+e the disclosure is made in the exercise of a function, or in compliance with a requirement imposed, under any Act relating to criminal conduct or benefit from criminal conduct; or
+
+f P is a professional legal adviser and the disclosure falls within paragraph (6).
+
+4 Criminal conduct is conduct which—
+
+a constitutes an offence in any part of the United Kingdom; or
+
+b would constitute an offence in any part of the United Kingdom if it occurred there.
+
+5 A person benefits from conduct if that person obtains property as a result of or in connection with the conduct.
+
+6 Subject to paragraph (7), a disclosure falls within this paragraph if it is a disclosure—
+
+a to (or to a representative of) a client of the professional legal adviser in connection with the giving by the adviser of legal advice to the client; or
+
+b to any person in connection with legal proceedings or contemplated legal proceedings.
+
+7 A disclosure does not fall within paragraph (6) if it is made with the intention of furthering a criminal purpose.
+
+8 P does not commit an offence under paragraph (2)(b) if—
+
+a P does not know or suspect that the documents are relevant in connection with the investigation; or
+
+b P does not intend to conceal any facts disclosed by the documents from any appropriate officer acting in connection with the investigation.
+
+9 A person guilty of an offence under paragraph (2) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to imprisonment for a term not exceeding three months, to a fine or to both,
+
+ii in Scotland or Northern Ireland, to imprisonment for a term not exceeding three months, to a fine not exceeding the statutory maximum or to both;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years or to a fine, or to both.
+
+10 For the purposes of this regulation—
+
+“appropriate officer” means—
+
+an officer of the FCA, including a member of the FCA's staff or an agent of the FCA;
+
+an officer of Revenue and Customs;
+
+an employee or agent of a professional body listed in Schedule 1 who is authorised by the body to act on behalf of the body for the purposes of this Part; or
+
+a relevant officer;
+
+“relevant officer” means—
+
+in Great Britain, an officer of a local weights and measures authority;
+
+in Northern Ireland, an officer of the Department for the Economy;
+
+acting pursuant to arrangements made with the FCA or with the Commissioners for the purposes of these Regulations.
+
+Information offences
+
+88 1 A person (“P”) commits an offence if, in purported compliance with a requirement imposed on P by or under these Regulations, P provides information to any person which is false or misleading in a material particular, and—
+
+a P knows that the information is false or misleading; or
+
+b P is reckless as to whether the information is false or misleading.
+
+2 A person guilty of an offence under paragraph (1) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to imprisonment for a term not exceeding three months, to a fine or to both,
+
+ii in Scotland or Northern Ireland, to imprisonment for a term not exceeding three months, to a fine not exceeding the statutory maximum or to both;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years or to a fine or to both.
+
+3 A person who discloses information in contravention of a relevant requirement is guilty of an offence and liable—
+
+a on summary conviction—
+
+i in England and Wales, to imprisonment for a term not exceeding three months, to a fine or to both,
+
+ii in Scotland or Northern Ireland, to imprisonment for a term not exceeding three months, to a fine not exceeding the statutory maximum or to both;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years or to a fine or to both.
+
+4 It is a defence for a person charged with an offence under paragraph (3) of disclosing information to prove that they reasonably believed—
+
+a that the disclosure was lawful; or
+
+b that the information had already and lawfully been made available to the public.
+
+Proceedings: general
+
+89 1 Proceedings for an offence under these Regulations may be instituted by—
+
+a order of the Commissioners;
+
+b a local weights and measures authority;
+
+c the Department for the Economy;
+
+d the Director of Public Prosecutions; or
+
+e the Director of Public Prosecutions for Northern Ireland.
+
+2 Where proceedings under paragraph (1) are instituted by order of the Commissioners, the proceedings must be brought in the name of an officer of Revenue and Customs.
+
+3 A local weights and measures authority must, whenever the FCA or (where the authority is acting pursuant to arrangements made with the Commissioners) the Commissioners require, report in such form and with such particulars as the FCA or the Commissioners require on the exercise of its functions under these Regulations.
+
+4 Where the Commissioners investigate, or propose to investigate, any matter with a view to determining—
+
+a whether there are grounds for believing that an offence under these Regulations has been committed by any person; or
+
+b whether a person should be prosecuted for such an offence,
+
+that matter is to be treated as an assigned matter within the meaning of section 1(1) of the Customs and Excise Management Act 1979 (interpretation) .
+
+5 Paragraphs (1) and (3) do not extend to Scotland.
+
+6 In its application to the Commissioners acting in Scotland, paragraph (4)(b) is to be read as referring to the Commissioners determining whether to refer the matter to the Crown Office and Procurator Fiscal Service with a view to the Procurator Fiscal determining whether a person should be prosecuted for such an offence.
+
+Proceedings: jurisdiction
+
+90 1 Proceedings against any person for an offence under these Regulations may be taken before the appropriate court in the United Kingdom having jurisdiction in the place where that person is for the time being.
+
+2 Proceedings against any person for an offence under these Regulations which cannot be taken under paragraph (1) may be taken at any appropriate court in the United Kingdom.
+
+3 An offence falling under these Regulations which is committed wholly or partly outside the United Kingdom may for all incidental purposes be treated as having been committed within the jurisdiction of the court where proceedings were taken.
+
+Proceedings: partnership or unincorporated association
+
+91 1 Proceedings for an offence alleged to have been committed by—
+
+a a partnership must be brought in the name of the partnership; or
+
+b an unincorporated association must be brought in the name of the association,
+
+and not in that of its members.
+
+2 A fine imposed on—
+
+a a partnership on its conviction of an offence is to be paid out of the funds of the partnership; and
+
+b an unincorporated association on its conviction of an offence is to be paid out of the funds of the association.
+
+3 Rules of court relating to the service of documents are to have effect as if a partnership or unincorporated association were a body corporate.
+
+4 In proceedings for an offence brought against a partnership or an unincorporated association—
+
+a section 33 of the Criminal Justice Act 1925 (procedure on charge of offence against corporation) and Schedule 3 to the Magistrates' Courts Act 1980 (corporations) apply as they do in relation to a body corporate; and
+
+b section 18 of the Criminal Justice (Northern Ireland) Act 1945 (procedure on charge) and Schedule 4 to the Magistrates' Courts (Northern Ireland) Order 1981 (corporations) apply as they do in relation to a body corporate.
+
+Offence by bodies corporate, partnership or unincorporated association
+
+92 1 If an offence under this Part committed by a body corporate is shown—
+
+a to have been committed with the consent or the connivance of an officer of the body corporate; or
+
+b to be attributable to any neglect on the part of an officer,
+
+the officer (as well as the body corporate) is guilty of the offence and is liable to be proceeded against and punished accordingly.
+
+2 If the affairs of a body corporate are managed by its members, paragraph (1) applies in relation to the acts and defaults of a member in connection with their functions of management as if the member was a director of the body.
+
+3 If an offence under this Part committed by a partnership is shown—
+
+a to have been committed with the consent or the connivance of an officer; or
+
+b to be attributable to any neglect on the part of an officer,
+
+that officer (as well as the partnership) is guilty of the offence and is liable to be proceeded against and punished accordingly.
+
+4 If an offence under this Part committed by an unincorporated association (other than a partnership) is shown—
+
+a to have been committed with the consent or the connivance of an officer of the association; or
+
+b to be attributable to any neglect on the part of an officer,
+
+that officer (as well as the association) is guilty of the offence and is liable to be proceeded against and punished accordingly.
+
+PART 10
+
+Appeals
+
+CHAPTER 1
+
+Decisions of the FCA
+
+Appeals against decisions of the FCA
+
+93 1 A person may appeal to the Upper Tribunal a decision by the FCA under—
+
+a regulation 25(2), to issue a direction;
+
+b regulation 59(1), to refuse to register an applicant;
+
+c regulation 60, to suspend or cancel the registration of a registered person;
+
+ca regulation 74C(1), to impose a direction;
+
+d regulation 76, to impose a penalty or publish a censuring statement;
+
+e regulation 77, to take a measure set out in paragraph (2)(a) or (b) of that regulation;
+
+f regulation 78(2), to impose a prohibition.
+
+2 The provisions of Part 9 of FSMA (hearings and appeals), apply, subject to the modifications set out in paragraph (3), in respect of appeals to the Upper Tribunal made under this regulation as they apply in respect of references made to that Tribunal under that Act.
+
+3 Part 9 of FSMA has effect as if—
+
+a in section 133 (proceedings before Tribunal: general provision), in subsection (7A) , after paragraph (o) there were inserted—
+
+p a decision to take action under any of regulations 76 to 78 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.
+
+; and
+
+b for section 133A there were substituted—
+
+Proceedings before Tribunal: decision notices
+
+133A 1 The action specified in a decision notice given under regulation 81(6) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 must not be taken—
+
+a during the period within which the matter to which the notice relates may be referred to the Tribunal under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017; and
+
+b if the matter is so referred, until the reference, and any appeal against the Tribunal's determination, has been finally disposed of.
+
+2 The Tribunal may, on determining a reference under these Regulations in respect of a decision of the FCA, make recommendations as to its regulating provisions or its procedures.
+
+.
+
+CHAPTER 2
+
+Decisions of the Commissioners
+
+Offer of review
+
+94 1 The Commissioners must offer a person (“P”) a review of a decision that has been notified to P if an appeal lies under this Chapter in respect of the decision.
+
+2 The offer of a review must be made by notice given to P at the same time as the decision is notified to P.
+
+3 This regulation does not apply to the notification of the conclusions of a review.
+
+Review by the Commissioners
+
+95 1 The Commissioners must review a decision if—
+
+a they have offered a review of the decision under this Chapter, and
+
+b the person concerned (“P”) notifies the Commissioners that P accepts the offer within 30 days from the date of the notice of the offer of a review.
+
+2 P may not notify acceptance of the offer where P has already appealed against the decision to the tribunal under regulation 100.
+
+3 The Commissioners must not review a decision if P has appealed to the tribunal under regulation 100 in respect of the decision.
+
+Extensions of time
+
+96 1 If under this Chapter the Commissioners have offered a person (“P”) a review of a decision the Commissioners may within the relevant period notify P that the relevant period is extended.
+
+2 If notice is given, the relevant period is extended to the end of 30 days from—
+
+a the date of the notice; or
+
+b any other date set out in the notice or a further notice.
+
+3 More than one notice may be given under paragraph (1).
+
+4 In this regulation, “relevant period” means—
+
+a the period of 30 days referred to in regulation 95(1)(b); or
+
+b in the case where one or more notices have already been given under paragraph (1) the period as extended (or as most recently extended) in accordance with paragraph (2).
+
+Review out of time
+
+97 1 This regulation applies if—
+
+a the Commissioners have offered a review of a decision under this Chapter to a person (“P”); and
+
+b P does not accept the offer within the time allowed under regulation 95(1)(b) or 96(2).
+
+2 The Commissioners must review the decision if—
+
+a after the time allowed, P notifies the Commissioners in writing requesting a review out of time;
+
+b the Commissioners are satisfied that P had a reasonable excuse for not accepting the offer of a review within the time allowed; and
+
+c the Commissioners are satisfied that P made the request without unreasonable delay after the excuse had ceased to apply.
+
+Nature of review etc
+
+98 1 This regulation applies if the Commissioners are required to undertake a review under regulation 95 or 97.
+
+2 The nature and extent of the review are to be such as appear appropriate to the Commissioners in the circumstances.
+
+3 For the purpose of paragraph (2), the Commissioners must, in particular, have regard to steps taken before the beginning of the review—
+
+a by the Commissioners in reaching the decision; and
+
+b by any person in seeking to resolve disagreement about the decision.
+
+4 The review must take account of any representations made by the person (“P”) at a stage which gives the Commissioners a reasonable opportunity to consider them.
+
+5 The review may conclude that the decision is to be—
+
+a upheld;
+
+b varied; or
+
+c cancelled.
+
+6 The Commissioners must give P notice of the conclusions of the review and their reasoning within—
+
+a a period of 45 days beginning with the relevant date; or
+
+b such other period as the Commissioners and P may agree.
+
+7 In paragraph (6), “relevant date” means—
+
+a in a case falling within regulation 95, the date the Commissioners received notification accepting the offer of a review from P; or
+
+b in a case falling within regulation 97, the date on which the Commissioners decided to undertake the review.
+
+8 Where the Commissioners are required to undertake a review but do not give notice of the conclusions within the time period specified in paragraph (6), the review is to be treated as having concluded that the decision is upheld.
+
+9 If paragraph (8) applies, the Commissioners must notify P of the conclusion which the review is treated as having reached.
+
+Appeals against decisions of the Commissioners
+
+99 1 A person may appeal to the tribunal in accordance with regulation 100 if the person is the subject of a decision by the Commissioners under—
+
+a regulation 25(2), to issue a direction;
+
+b regulation 58, to the effect that a person is not a fit and proper person (unless the decision is required by virtue of paragraph (3) of that regulation);
+
+c regulation 59(1), to refuse to register an applicant;
+
+d regulation 60, to suspend or cancel the registration of a registered person;
+
+e regulation 76, to impose a penalty or publish a censuring statement;
+
+f regulation 78(2), to impose a prohibition.
+
+2 The provisions of Part 5 of the Value Added Tax Act 1994 (appeals), subject to the modifications set out in paragraph (3), apply in respect of appeals to the tribunal made under this regulation as they apply in respect of appeals made to the tribunal under section 83 of that Act (appeals) .
+
+3 Part 5 of the Value Added Tax Act 1994 has effect as if sections 83A to 84 , 85A and 85B (appeals and reviews) were omitted.
+
+4 The tribunal hearing an appeal under paragraph (1) has the power to—
+
+a quash or vary any decision of the Commissioners, including the power to reduce any penalty to such amount (including nil) as the tribunal thinks appropriate; and
+
+b substitute the tribunal's own decision for any decision quashed on appeal.
+
+5 For the purpose of an appeal under this regulation, the meaning of “tribunal” is as defined in section 82 of the Value Added Tax Act 1994 (meaning of tribunal) .
+
+Appeals against decisions of the Commissioners: procedure
+
+100 1 Subject to paragraphs (2) to (4), an appeal under regulation 99 is to be made to the tribunal before—
+
+a the end of the period of 30 days beginning with the date of the notice notifying the decision to which the appeal relates; or
+
+b if later, the end of the relevant period (within the meaning of regulation 96).
+
+2 In a case where the Commissioners are required to undertake a review under regulation 95—
+
+a an appeal may not be made until the conclusion date; and
+
+b any appeal is to be made within the period of 30 days beginning with the conclusion date.
+
+3 In a case where the Commissioners are requested to undertake a review in accordance with regulation 97—
+
+a an appeal may not be made—
+
+i unless the Commissioners have notified the person concerned (“P”) as to whether or not a review will be undertaken; and
+
+ii if the Commissioners have notified P that a review will be undertaken, until the conclusion date;
+
+b any appeal where sub-paragraph (a)(ii) applies is to be made within the period of 30 days beginning with the conclusion date; and
+
+c if the Commissioners have notified P that a review will not be undertaken, an appeal may be made only if the tribunal gives permission to appeal.
+
+4 In a case where regulation 98(8) applies, an appeal may be made at any time from the end of the period specified in regulation 98(6) to the date 30 days after the conclusion date.
+
+5 An appeal may be made after the end of the period specified in paragraph (1), (2)(b), 3(b) or (4) if the tribunal gives permission to appeal.
+
+6 In this regulation, “conclusion date” means the date of the notice notifying the conclusions of the review.
+
+PART 11
+
+Miscellaneous Provisions
+
+Recovery of charges and penalties through the court
+
+101 Any charge or penalty imposed on a relevant person or on a payment service provider by the FCA or the Commissioners under these Regulations is a debt due from that person to the FCA or the Commissioners respectively, and is recoverable accordingly.
+
+Costs of supervision
+
+102 1 The FCA and the Commissioners may impose charges on—
+
+a applicants for approval under Chapter 3 of Part 2;
+
+b applicants for registration under Chapter 2 of Part 6;
+
+c relevant persons supervised by them;
+
+d payment service providers supervised by them;
+
+e professional bodies listed in Schedule 1, for which they undertake enforcement action in relation to relevant persons supervised by those professional bodies.
+
+2 Charges levied under paragraph (1) must not exceed such amount as the FCA or the Commissioners (as the case may be) consider will enable them to meet any expenses reasonably incurred by them in carrying out their functions under these Regulations or for any incidental purpose (including any expenses reasonably incurred by them in undertaking enforcement action on behalf of a self-regulatory organisation).
+
+3 Without prejudice to the generality of paragraph (2), a charge may be levied in respect of each of the premises at which the relevant person, the provider or a person connected with the relevant person or the provider carries on (or proposes to carry on) business or professional activities.
+
+4 The FCA must in respect of each of its financial years pay to the Treasury any amounts received by the FCA during the year by way of penalties imposed under Part 9.
+
+5 The Treasury may give directions to the FCA as to how the FCA is to comply with the duty under paragraph (4).
+
+6 The directions may in particular—
+
+a specify the time when any payment is required to be made to the Treasury; and
+
+b require the FCA to provide the Treasury at specified times with information relating to penalties that the FCA has imposed under Part 9.
+
+7 The Treasury must pay into the Consolidated Fund any sums received by them under this regulation.
+
+8 In paragraph (2), “expenses” includes expenses incurred by a local weights and measures authority or the Department for the Economy pursuant to arrangements made for the purposes of these Regulations with the FCA or with the Commissioners—
+
+a by or on behalf of the authority; or
+
+b by the Department for the Economy.
+
+Obligations on public authorities
+
+103 1 The following bodies and persons must, if they know or suspect or have reasonable grounds for knowing or suspecting that a person is or has engaged in money laundering or terrorist financing, as soon as practicable, inform the NCA—
+
+a the Auditor General for Scotland;
+
+b the Auditor General for Wales;
+
+c the Bank of England;
+
+d the Comptroller and Auditor General;
+
+e the Comptroller and Auditor General for Northern Ireland;
+
+f the FCA;
+
+g the Gambling Commission;
+
+h the Official Solicitor to the Supreme Court;
+
+i the Pensions Regulator;
+
+j the PRA;
+
+k the Public Trustee;
+
+l the Secretary of State, in the exercise of his or her functions under enactments relating to companies and insolvency;
+
+m the Treasury, in the exercise of their functions under FSMA;
+
+n the Treasury Solicitor;
+
+o a designated professional body for the purposes of Part 20 of FSMA (provision of financial services by members of the professions);
+
+p a person or inspector appointed under section 65 (investigations on behalf of FCA) or 66 (inspections and special meetings) of the Friendly Societies Act 1992 ;
+
+q an inspector appointed under section 106 of the Co-operative and Community Benefit Societies 2014 (appointment of inspectors) or section 18 of the Credit Unions Act 1979 (power to appoint inspector);
+
+r an inspector appointed under section 431 (investigation of a company on its own application), 432 (other company investigations), 442 (power to investigate company ownership) or 446D (appointment of replacement inspectors) of the Companies Act 1985 ;
+
+s a person or inspector appointed under section 55 (investigations on behalf of FCA) or 56 (inspections and special meetings) of the Building Societies Act 1986 ;
+
+t a person appointed under section 167 (appointment of persons to carry out investigations), 168(3) or (5) (appointment of persons to carry out investigations in particular cases), 169(1)(b) (investigations to support overseas regulator) or 284 (power to investigate affairs of a scheme) of FSMA , or under regulations made under section 262(2)(k) (open-ended investment companies) of that Act , to conduct an investigation; and
+
+u a person authorised to require the production of documents under section 447 (Secretary of State's power to require production of documents) of the Companies Act 1985 , or section 84 of the Companies Act 1989 (exercise of powers by officer).
+
+2 A disclosure made under paragraph (1) is not to be taken to breach any restriction, however imposed, on the disclosure of information.
+
+3 Where a disclosure under paragraph (1) is made in good faith, no civil liability arises in respect of the disclosure on the part of the person by whom, or on whose behalf, it is made.
+
+Suspicious activity disclosures
+
+104 1 The NCA must make arrangements to provide appropriate feedback on the suspicious activity disclosures it has received at least once a year.
+
+2 The feedback referred to in paragraph (1) may be provided by the NCA jointly with another person, or by another person on behalf of the NCA.
+
+3 The feedback referred to in paragraph (1) may be provided in any form the NCA thinks fit.
+
+4 In this regulation, a “suspicious activity disclosure” is a disclosure made to the NCA under—
+
+a Part 3 of the Terrorism Act 2000 (terrorist property) ;
+
+b Part 7 of the Proceeds of Crime Act 2002 (money laundering) .
+
+The United Kingdom’s financial intelligence unit
+
+104A Schedule 6A makes provision in relation to the NCA in its capacity as the United Kingdom’s financial intelligence unit.
+
+Disclosure by the Commissioners
+
+105 1 The Commissioners may disclose to the FCA information held in connection with their functions under these Regulations if the disclosure is made for the purpose of enabling or assisting the FCA to discharge any of its functions under the Payment Services Regulations 2017 or the Electronic Money Regulations 2011 .
+
+2 Information disclosed to the FCA under paragraph (1) may not be disclosed by the FCA or any person who receives the information directly or indirectly from the FCA except—
+
+a to, or in accordance with authority given by, the Commissioners;
+
+b with a view to the institution of, or otherwise for the purposes of, any criminal proceedings;
+
+c with a view to the institution of any other proceedings by the FCA, for the purposes of any such proceedings, or for the purposes of any reference to the Upper Tribunal under the Payment Services Regulations 2017; or
+
+d in the form of a summary or collection of information so framed as not to enable information relating to any particular person to be ascertained from it.
+
+General restrictions
+
+106 These Regulations do not authorise or require—
+
+a a disclosure in contravention of the data protection legislation; or
+
+b a disclosure which is prohibited by any of Parts 1 to 3 or 5 to 7 of the Investigatory Powers Act 2016 .
+
+Transfers between the United Kingdom and the Channel Islands and the Isle of Man
+
+107 In determining whether a person has failed to comply with any requirement in the funds transfer regulation, any transfer of funds between the United Kingdom and—
+
+a the Channel Islands; or
+
+b the Isle of Man;
+
+is to be treated as a transfer of funds within the United Kingdom.
+
+Review
+
+108 1 The Treasury must from time to time—
+
+a carry out a review of the regulatory provision contained in these Regulations; and
+
+b publish a report setting out the conclusions of the review.
+
+2 The first report must be published before 26th June 2022.
+
+3 Subsequent reports must be published at intervals not exceeding 5 years.
+
+4 Section 30(3) of the Small Business, Enterprise and Employment Act 2015 (provision for review) requires that a review carried out under this regulation must, so far as is reasonable, have regard to how—
+
+a the emission allowance auctioning regulation;
+
+b the fourth money laundering directive; and
+
+c the funds transfer regulation;
+
+are implemented in other member States.
+
+5 Section 30(4) of the Small Business, Enterprise and Employment Act 2015 requires that a report published under this regulation must, in particular—
+
+a set out the objectives intended to be achieved by the regulatory provision referred to in paragraph (1)(a);
+
+b assess the extent to which those objectives are achieved;
+
+c assess whether those objectives remain appropriate; and
+
+d if those objectives remain appropriate, assess the extent to which they could be achieved in another way which involves less onerous regulatory provision.
+
+6 In this regulation, “regulatory provision” has the same meaning as in sections 28 to 32 of the Small Business, Enterprise and Employment Act 2015 (see section 32 of that Act).
+
+Consequential amendments
+
+109 Schedule 7 makes amendments relating to these Regulations.
+
+Revocation and saving provisions
+
+110 1 The old money laundering regulations and the old transfer of funds regulations are revoked.
+
+2 The old money laundering regulations and the old transfer of funds regulations shall continue to have effect where the conduct constituting a contravention of one of those Regulations, or an offence under one of those Regulations began before the date on which these Regulations come into force.
+
+3 Where the old money laundering regulations or the old transfer of funds regulations continue to have effect, a penalty or an offence under the relevant Part of these Regulations is not to have effect in such circumstances.
+
+4 Where the conduct is found to have been committed over a period of two or more days, or at some point during a period of two or more days, it is to be taken for the purposes of paragraph (2) to have been begun on the earliest of those days.
+
+5 The “old money laundering regulations” means—
+
+a the Money Laundering Regulations 2007 ;
+
+b the Money Laundering (Amendment) Regulations 2007 ;
+
+c the Money Laundering (Amendment) Regulations 2011 ;
+
+d the Money Laundering (Amendment) Regulations 2012 ; and
+
+e the Money Laundering (Amendment) Regulations 2015 .
+
+6 The “old transfer of funds regulations” means the Transfer of Funds (Information on the Payer) Regulations 2007 .
+
+David EvennettAndrew Griffiths
+Two of the Lords Commissioners of Her Majesty's Treasury
+
+SCHEDULES
+
+SCHEDULE 1
+
+Professional Bodies
+
+Regulation 7(1)(b)
+
+Association of Accounting Technicians
+
+Association of Chartered Certified Accountants
+
+Association of International Accountants
+
+Association of Taxation Technicians
+
+Chartered Institute of Legal Executives
+
+Chartered Institute of Management Accountants
+
+Chartered Institute of Taxation
+
+Council for Licensed Conveyancers
+
+Faculty of Advocates
+
+Faculty Office of the Archbishop of Canterbury
+
+General Council of the Bar
+
+General Council of the Bar of Northern Ireland
+
+Insolvency Practitioners Association
+
+Institute of Certified Bookkeepers
+
+Institute of Chartered Accountants in England and Wales
+
+Institute of Chartered Accountants in Ireland
+
+Institute of Chartered Accountants of Scotland
+
+Institute of Financial Accountants
+
+Institute of Accountants and Bookkeepers
+
+Law Society
+
+Law Society of Northern Ireland
+
+Law Society of Scotland
+
+SCHEDULE 2
+
+Listed Activities
+
+Regulation 10(4)
+
+The activities ... are—
+
+2 Lending including, inter alia: consumer credit, credit agreements relating to immovable property, factoring, with or without recourse, financing of commercial transactions (including forfeiting).
+
+3 Financial leasing.
+
+4 Payment services as defined in regulation 2(1) of the Payment Services Regulations 2017, other than an account information service (within the meaning of that term in regulation 2(1) of those Regulations).
+
+5 Issuing and administering other means of payment (e.g. travellers' cheques and bankers' drafts) ....
+
+6 Guarantees and commitments.
+
+7 Trading for own account or for account of customers in any of the following:
+
+a money market instruments (cheques, bills, certificates of deposit, etc.);
+
+b foreign exchange;
+
+c financial futures and options;
+
+d exchange and interest-rate instruments;
+
+e transferable securities.
+
+8 Participation in securities issues and the provision of services relating to such issues.
+
+9 Advice to undertakings on capital structure, industrial strategy and related questions and advice as well as services relating to mergers and the purchase of undertakings.
+
+10 Money broking.
+
+11 Portfolio management and advice.
+
+12 Safekeeping and administration of securities.
+
+14 Safe custody services.
+
+15 Issuing electronic money.
+
+SCHEDULE 3
+
+Relevant Offences
+
+Regulation 26(14)
+
+1 An offence under the Perjury Act 1911 .
+
+2 An offence under section 89 of the Criminal Justice Act 1967 (false written statements tendered in evidence) .
+
+3 An offence under section 20BB of the Taxes Management Act 1970 (falsification of documents) .
+
+4 An offence under section 11 of the European Communities Act 1972 (EU offences) .
+
+5 An offence under Article 10 of the Perjury (Northern Ireland) Order 1979 (false statutory declarations and other false unsworn statements) .
+
+6 An offence under the Customs and Excise Management Act 1979 .
+
+7 An offence under the Estate Agency Act 1979, or specified for the purposes of section 3 of that Act in the Estate Agents (Specified Offences) (No 2) Order 1991 .
+
+8 An offence under any of sections 1 to 5 of the Forgery and Counterfeiting Act 1981 (counterfeiting offences).
+
+9 An offence under section 35 of the Administration of Justice Act 1985 (penalty for pretending to be a licensed conveyancer or recognised body) .
+
+10 An offence under section 11(1) (undischarged bankrupts) or 13 (criminal penalties) of the Company Directors Disqualification Act 1986 .
+
+11 An offence under section 1, 2, 3, 3ZA or 3A of the Computer Misuse Act 1990 (computer misuse offences).
+
+12 An offence under section 112 (false representations or obtaining benefit) or 114 (offences relating to contributions) of the Social Security Administration Act 1992 .
+
+13 An offence under section 52 of the Criminal Justice Act 1993 (the offence of insider dealing).
+
+14 An offence under the Value Added Tax Act 1994 .
+
+15 An offence under section 44(2) of the Criminal Law (Consolidation) (Scotland) Act 1995 (false statement and declarations) .
+
+16 An offence under the Data Protection Act 1998 .
+
+17 An offence under the Terrorism Act 2000 .
+
+18 An offence under paragraph 7(2) or (3) of Schedule 3 to the Anti-Terrorism, Crime and Security Act 2001 (offences).
+
+19 An offence under the Money Laundering Regulations 2001 , the Money Laundering Regulations 2003 , the Money Laundering Regulations 2007 or under these Regulations.
+
+20 An offence under section 35 of the Tax Credits Act 2002 (offence of fraud).
+
+21 An offence under Part 7 (money laundering) or Part 8 (investigations) of, or listed in Schedule 2 (lifestyle offences: England and Wales), 4 (lifestyle offences: Scotland) or 5 (lifestyle offences: Northern Ireland) to, the Proceeds of Crime Act 2002 .
+
+22 An offence under the Commissioners for Revenue and Customs Act 2005 .
+
+23 An offence under the Terrorism Act 2006 .
+
+24 An offence under section 1, 2, 6 or 7 of the Bribery Act 2010 (bribery).
+
+25 An offence under section 45 of the Serious Crime Act 2015 (offence of participating in activities of organised crime gang).
+
+26 An offence under Parts 1 (general privacy protections); 2 (lawful interception of communications), 3 (authorisations for obtaining communications data), 5 (equipment interference), 6 (bulk warrants) and 7 (bulk personal dataset warrants) of the Investigatory Powers Act 2016 .
+
+27 An offence under section 45 (failure to prevent facilitation of UK tax evasion offences) or 46 (failure to prevent facilitation of foreign tax evasion offences) of the Criminal Finances Act 2017 .
+
+27A An offence under the Data Protection Act 2018, apart from an offence under section 173 of that Act.
+
+28 An offence of cheating the public revenue.
+
+29 An offence under the law of any part of the United Kingdom consisting of being knowingly concerned in, or in taking steps with a view to, the fraudulent evasion of tax.
+
+30 Any offence which has deception or dishonesty as one of its components.
+
+31 The common law offences of conspiracy to defraud and perverting the course of justice.
+
+32 An offence of attempting, conspiring or inciting the commission of an offence specified in this Schedule.
+
+33 An offence under section 44 of the Serious Crime Act 2007 of doing an act capable of encouraging or assisting the commission of an offence specified in this Schedule.
+
+34 An offence of aiding, abetting, counselling or procuring the commission of an offence specified in this Schedule.
+
+35 An act which—
+
+a constituted an offence under the law of a foreign country, and
+
+b would have constituted an offence under any of paragraphs 1 to 34 under the law of any part of the United Kingdom if it had been done—
+
+i in that part of the United Kingdom;
+
+ii by a person who is linked to part of the United Kingdom (within the meaning of paragraph 5(3) of Schedule 7A to the Proceeds of Crime Act 2002 (connection with relevant part of the United Kingdom) ); or
+
+iii as regards the United Kingdom.
+
+SCHEDULE3AZA
+
+Material Discrepancies
+
+Regulation 30A
+
+A material discrepancy in this Schedule may arise, as the case may be, in relation to information about a beneficial owner within the meaning of regulation 3 of these Regulations (including about a person of significant control within the meaning of Part 21A of the Companies Act 2006) and in relation to information about a registrable beneficial owner within the meaning of Part 3 of Schedule 1 to the Economic Crime (Transparency and Enforcement) Act 2022.
+
+1 A material discrepancy in this Schedule is one which satisfies the condition in paragraph 2, including one which is in a form listed in paragraph 3.
+
+2 The condition in this paragraph is that the discrepancy, by its nature, and having regard to all the circumstances, may reasonably be considered—
+
+a to be linked to money laundering or terrorist financing; or
+
+b to conceal details of the business of the customer.
+
+3 Discrepancies listed in this paragraph are in the form of—
+
+a a difference in name;
+
+b an incorrect entry for nature of control;
+
+c an incorrect entry for date of birth;
+
+d an incorrect entry for nationality;
+
+e an incorrect entry for correspondence address;
+
+f a missing entry for a person of significant control or a registrable beneficial owner;
+
+g an incorrect entry for the date the individual became a registrable person.
+
+SCHEDULE 3ZA
+
+High-Risk Third Countries
+
+Regulation 33(3)
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+SCHEDULE 3A
+
+Excluded Trusts
+
+Regulation 42
+
+Legislative Trusts
+
+1 A trust imposed or required by an enactment.
+
+1A A trust which ceases to be an excluded trust under paragraph 1 of this Schedule where—
+
+a the trust had been an excluded trust by virtue of section 34 of the Trustee Act 1925;
+
+b the sole reason for paragraph 1 ceasing to apply is the death of one of the trustees; and
+
+c less than two years has passed since that person’s death.
+
+Trusts imposed by court order
+
+2 A trust created by, or in order to satisfy the terms of, an order of a court or tribunal.
+
+Pension scheme trusts
+
+3 A trust holding sums or assets of a pension scheme which is a registered pension scheme for the purposes of Part 4 of the Finance Act 2004.
+
+Trusts of insurance policies
+
+4 1 A trust of a life policy paying out only—
+
+a on the death, terminal or critical illness, or permanent or temporary disablement of the person assured; or
+
+b to meet the cost of healthcare services provided to the person assured.
+
+2 A trust of an insurance policy paying out only—
+
+a on the temporary disablement of the person assured, where that policy was applied for at the same time as a policy under sub-paragraph (1); or
+
+b to meet the cost of healthcare services provided to the person assured.
+
+3 A trust of the benefits payable on the death of the person assured under a retirement policy.
+
+Charitable trusts
+
+5 A trust for charitable purposes which—
+
+a in Scotland or Northern Ireland, is registered as a charity; or
+
+b in England and Wales, is registered as a charity or not required to register by virtue of section 30(2)(a) to (d) of the Charities Act 2011.
+
+Pilot trusts
+
+6 A trust which—
+
+a holds property with a value not exceeding £100, and
+
+b was created before the date on which regulation 42(2)(iii) of these Regulations comes into force.
+
+Bank accounts for minors etc
+
+6A 1 A trust which is created as a requirement of opening a relevant account for the sole benefit of—
+
+a a person under the age of 18;
+
+b a person who lacks capacity within the meaning of section 2 of the Mental Capacity Act 2005;
+
+c a person who is incapable within the meaning of section 1 of the Adults with Incapacity (Scotland) Act 2000; or
+
+d a person who is incapable of managing and administering the person’s property and affairs, by reason of mental disorder within the meaning of Article 3(1) of the Mental Health (Northern Ireland) Order 1986.
+
+2 In this paragraph—
+
+“relevant account” means an account, consisting only of a sum of money, held with an authorised Part 4A person carrying on by way of business the activity specified in article 5 (accepting deposits) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001;
+
+“authorised Part 4A person” means an authorised person who has a Part 4A permission, within the meaning given to that term in section 55A(5) of FSMA, to carry on that specified activity.
+
+Trusts having effect on death
+
+7 1 A trust effected by will where—
+
+a the trust is holding only the property comprised in a person’s estate on death, and
+
+b less than two years has passed since that person’s death.
+
+2 In this paragraph, a person’s “estate” means the aggregate of all the property to which that person is beneficially entitled.
+
+8 A trust where—
+
+a the trust is holding only benefits received on the death of the person assured under a policy within paragraph 4, and
+
+b less than two years has passed since that person’s death.
+
+8A 1 A trust created under a deed or instrument which—
+
+a varies any of the dispositions of property comprised in a person’s (“P’s”) estate on death, and
+
+b was made by the persons or any of the persons who benefit or would benefit from the dispositions,
+
+where less than two years has passed since P’s death.
+
+2 In this paragraph, a person’s “estate” means the aggregate of all property to which that person is beneficially entitled.
+
+Co-ownership
+
+9 A trust of jointly held property where the trustees and the beneficiaries are the same persons.
+
+9A A trust which ceases to be an excluded trust under paragraph 9 of this Schedule where—
+
+a the sole reason for paragraph 9 ceasing to apply is the death of one of the trustees, and
+
+b less than two years have passed since that person’s death.
+
+Revocation of survivorship destination trusts
+
+9B A trust created under a deed or instrument which—
+
+a revokes a survivorship destination in respect of common property in Scotland; and
+
+b provides that from the date of execution of the deed or instrument the common property is held in trust for the common owners equally between them and for their respective executors and assignees.
+
+Financial markets infrastructure
+
+10 1 A trust—
+
+a created under, or for the purpose of, the default arrangements of a designated system or of the default rules of a recognised body, or for the purpose of any action or proceedings taken by or for such a system or body under such arrangements or rules;
+
+b relating to the creation of a beneficial interest in securities belonging to a person whose name and address are maintained on a register of securities (within the meaning of regulation 3(1) of the Uncertificated Securities Regulations 2001); or
+
+c created by or for a segregating entity—
+
+i for the purpose of protecting sums or assets belonging to the segregating entity’s clients; or
+
+ii for the purpose of complying with a legal obligation to safeguard and segregate sums or assets belonging to the segregating entity’s clients or to keep separate client records and accounts.
+
+2 In this paragraph—
+
+“clearing member” and “default rules” have the meanings given, respectively, in sections 190(1) and 188 of the Companies Act 1989;
+
+“default arrangements”, “designated system” and “participant” have the meanings given in regulation 2(1) of the Financial Markets and Insolvency (Settlement Finality) Regulations 1999;
+
+“recognised body” and “recognised central counterparty” have the meanings given in section 313 of FSMA;
+
+“segregating entity” means—
+
+an authorised person;
+
+a clearing member of a recognised central counterparty;
+
+a participant in a designated system;
+
+a designated system; or
+
+a recognised body.
+
+Professional services
+
+11 A trust created for the purpose of enabling or facilitating the holding of sums, assets or (in the case of sub-paragraph (c)), documents, belonging to a person other than the trustee, in connection with which sums, assets or documents the trustee is—
+
+a carrying on by way of business the activity specified in article 40 (safeguarding and administering investments) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001;
+
+b acting by way of business as the trustee of an authorised unit trust scheme (and for this purpose “trustee” and “authorised unit trust scheme” have the meanings given in section 237 of FSMA); or
+
+c acting by way of business as an agent holding sums, assets or documents in escrow until the performance of a contractual condition agreed between two or more other persons, including the person for whom the sums, assets or documents are being held.
+
+Client money etc.
+
+12 A trust created by a relevant supervised person for the purpose of holding client money, securities or other assets, where that trust is incidental to the carrying on of business by the relevant supervised person.
+
+Capital markets etc.
+
+13 A trust created for the purpose of enabling or facilitating an activity listed in points 2, 3, 6, 7 or 8 of ... Schedule 2, or for protecting or enforcing rights relating to that activity, where—
+
+a one or more of the participants in that activity is a relevant supervised person, and
+
+b the use of the trust is incidental to the principal purpose of that activity.
+
+Commercial transactions
+
+14 A trust created for the purpose of—
+
+a enabling or facilitating a transaction effected for genuine commercial reasons; or
+
+b protecting or enforcing rights relating to such a transaction,
+
+where the use of the trust is incidental to the principal purpose of the transaction.
+
+Registration of assets
+
+15 A trust created on the transfer or disposal of an asset where the purpose of the trust is to hold the legal title to the asset on trust for the person to whom the transfer or disposal is being made until the time when the procedure required by law to effect the transfer or disposal of legal title is completed.
+
+Trusts meeting legislative requirements
+
+16 A trust holding property to which section 71A or 71D of the Inheritance Tax Act 1984 applies.
+
+17 A trust of property in respect of which a direction under paragraph 1 of Schedule 4 to the Inheritance Tax Act 1984 has effect.
+
+18 A trust of funds derived from a payment—
+
+a made for the benefit of a person in consequence of a personal injury to that person, and
+
+b disregarded from capital under regulation 46(2) of, and paragraph 12 of Schedule 10 to, the Income Support (General) Regulations 1987.
+
+19 A trust holding tenants’ contributions for the purposes of section 42 of the Landlord and Tenant Act 1987.
+
+20 The plan trust of a share incentive plan which meets the requirements of Part 9 of Schedule 2 to the Income Tax (Earnings and Pensions) Act 2003.
+
+21 A trust created under a share option scheme that meets the requirements of Parts 2 to 7 of Schedule 3 to the Income Tax (Earnings and Pensions) Act 2003.
+
+22 A trust holding property for a beneficiary who is a disabled person within the meaning given by Schedule 1A to the Finance Act 2005.
+
+Public authorities
+
+23 A trust created for the purposes of enabling or assisting—
+
+a a public authority, within the meaning of section 3(1) of the Freedom of Information Act 2000, or a body specified in section 80(2) of that Act;
+
+b a Scottish public authority, within the meaning of section 3(1) of the Freedom of Information (Scotland) Act 2002;
+
+c the Security Service, the Secret Intelligence Service, the Government Communications Headquarters or the National Crime Agency; or
+
+d the Welsh Assembly Government,
+
+to carry out its functions, including any functions as a court or tribunal and, in the case of the Bank of England, any of its functions as a monetary authority within the meaning of section 244(2)(c) of the Banking Act 2009.
+
+General exclusion
+
+23A 1 A trust which—
+
+a does not hold any interest in land in the United Kingdom;
+
+b does not hold assets of appreciable worth with a value exceeding £2,000 in total;
+
+c has not held property with a cumulative total value exceeding £10,000 since the date on which it was created; and
+
+d does not have an income exceeding £5,000 per annum.
+
+2 This paragraph does not apply to a trust which is a UK trust which is an express trust where—
+
+a the settlor has, during his or her lifetime, created one or more other UK trusts which are express trusts, and
+
+b one of the trusts mentioned in paragraph (a) is or was an excluded trust under this paragraph.
+
+3 In this paragraph, “assets of appreciable worth” includes works of art, antiques, collectibles, jewellery and other non-financial assets capable of increasing in value over time.
+
+Interpretation
+
+24 In this Schedule, “relevant supervised person” means—
+
+a a relevant person; or
+
+b a person who is subject to requirements in national legislation having an equivalent effect to those laid down in the fourth money laundering directive on an obliged entity (within the meaning of that directive) and supervised for compliance with those requirements in a manner equivalent to section 2 of Chapter VI of the fourth money laundering directive.
+
+SCHEDULE 4
+
+Supervisory Information
+
+Regulation 51(1)
+
+1 The number of persons subject to the supervision of the supervisory authority, or in the case of a self-regulatory organisation, the number of its members (“supervised persons”).
+
+2 The number of supervised persons who are individuals.
+
+3 In the case of a self-regulatory organisation, the number of its supervised persons who act as trust or company service providers.
+
+4 In the case of a self-regulatory organisation, the number of applications for membership which the organisation has—
+
+a received,
+
+b rejected, and
+
+c accepted.
+
+5 The services provided by supervised persons.
+
+6 The number of firms subject to the supervision of the supervisory authority which the authority considers to be—
+
+a high risk;
+
+b medium risk;
+
+c low risk;
+
+and for these purposes, “risk” refers to the risk that the firm will be subject to money laundering or terrorist financing.
+
+7 The number of applications for approval received by the supervisory authority under regulation 26, and the number of those that—
+
+a were refused;
+
+b were accepted;
+
+c are to be determined.
+
+8 The number of approvals under regulation 26 which were not valid, or ceased to be valid under paragraph (9) of that regulation.
+
+9 In the case of a self-regulatory organisation, the number, amount and type of disciplinary measures it has imposed in relation to contraventions of these Regulations on supervised persons.
+
+10 The number of times the supervisory authority has—
+
+a refused to register an applicant for registration under regulation 59; or
+
+b exercised any powers under regulation 60.
+
+11 The number of times the supervisory authority has exercised any powers under Part 8.
+
+12 The number of contraventions of these Regulations committed by supervised persons.
+
+12A The number of contraventions of these Regulations identified upon exercise of the powers under Part 8.
+
+13 The number and amount of penalties or charges which have been imposed under Part 9.
+
+14 The number of times the supervisory authority has exercised the other powers under Part 9.
+
+15 The number of times the supervisory authority or any of its supervised persons has made a suspicious activity disclosure to the NCA, and for these purposes, “suspicious activity disclosure” has the meaning given in regulation 104(4).
+
+15A A copy of any suspicious activity disclosure (within the meaning given in regulation 104(4)) the supervisory authority or any of its supervised persons has made to the NCA.
+
+16 The number of supervised persons who have contravened requirements imposed by or under—
+
+a Part 3 of the Terrorism Act 2000 (terrorist property) , or
+
+b Part 7 (money laundering) or 8 (investigations) of the Proceeds of Crime Act 2002 .
+
+17 Information on the money laundering and terrorist financing practices that the supervisory authority considers apply to its own sector.
+
+18 Indications that the supervisory authority considers to suggest that a transfer of criminal funds takes place in their own sector.
+
+19 The amount of human resource allocated by the supervisory authority to supervising the countering of money laundering and terrorist financing.
+
+SCHEDULE 5
+
+Connected Persons
+
+Regulation 65(3)
+
+Corporate Bodies
+
+1 If the relevant person or payment service provider is a body corporate, any person who is or has been—
+
+a an officer or manager of the body corporate;
+
+b an officer or manager of a parent undertaking of the body corporate;
+
+c an employee of the body corporate;
+
+d an agent of the body corporate; or
+
+e an agent of a parent undertaking of the body corporate.
+
+Partnerships
+
+2 If the relevant person or payment service provider is a partnership, any person who is or has been a member, manager, employee or agent of the partnership.
+
+Unincorporated Associations
+
+3 If the relevant person or payment service provider is an unincorporated association of persons which is not a partnership, any person who is or has been a member, an officer, manager, employee or agent of the association.
+
+Individuals
+
+4 If the relevant person or payment service provider is an individual, any person who is or has been an employee or agent of that individual.
+
+SCHEDULE 6
+
+Meaning of “relevant requirement”
+
+Regulation 75
+
+1 For the purposes of Part 9 of these Regulations, “relevant requirement” means—
+
+a a requirement imposed by the funds transfer regulation specified—
+
+i in relation to a payment service provider of a payer, in paragraph 2;
+
+ii in relation to a payment service provider of a payee, in paragraph 3;
+
+iii in relation to the payment service provider of an intermediary, in paragraph 4.
+
+b a requirement imposed (otherwise than on supervisory authorities, registering authorities or auction platforms) in or under the regulations specified in paragraphs 5 to 13;
+
+c the following requirements imposed on auction platforms—
+
+i the customer due diligence requirements in regulation 17 of the UK auctioning regulations;
+
+ii the monitoring and record keeping requirements of regulation 37 of the UK auctioning regulations; or
+
+iii the requirements imposed in regulations 18 to 21 or 24 of these Regulations;
+
+iv any requirement imposed under regulations 66, 69(2), 70(7), 77(2) and (6) or 78(2) or (5) of these Regulations.
+
+2 The requirements specified in this paragraph are those imposed in—
+
+a Article 4 (information accompanying transfers of funds);
+
+b Article 5 (information within the EEA);
+
+c Article 6 (transfer of funds outside the EEA);
+
+d Article 14 (provision of information);
+
+e Article 15 (data protection);
+
+f Article 16 (record retention).
+
+3 The requirements specified in this paragraph are those imposed in—
+
+a Article 7 (detection of missing information on the payer or the payee);
+
+b Article 8 (transfers of funds with missing or incomplete information on the payer or the payee);
+
+c Article 9 (assessment and reporting);
+
+d Article 14 (provision of information);
+
+e Article 15 (data protection);
+
+f Article 16 (record retention).
+
+4 The requirements specified in this paragraph are those imposed in—
+
+a Article 10 (retention of information on the payer and the payee with the transfer);
+
+b Article 11 (detection of missing information on the payer or the payee);
+
+c Article 12 (transfer of funds with missing information on the payer or the payee);
+
+d Article 13 (assessment and reporting);
+
+e Article 14 (provision of information);
+
+f Article 15 (data protection);
+
+g Article 16 (record retention).
+
+5 The requirements specified in this paragraph are those—
+
+a imposed in—
+
+i regulation 18 (risk assessment by relevant persons);
+
+ia regulation 18A (risk assessment by relevant persons in relation to proliferation financing);
+
+ii regulation 19 (policies, controls and procedures);
+
+iia regulation 19A (policies, controls and procedures in relation to proliferation financing);
+
+iii regulation 20 (policies, controls and procedures: group level);
+
+iv regulation 21 (internal controls);
+
+v . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+vi regulation 23 (requirement on authorised person to inform the FCA);
+
+vii regulation 24 (training);
+
+b imposed by supervisory authorities under regulation 25 (supervisory action).
+
+6 The requirements specified in this paragraph are those imposed in regulation 26(1), (4), (5) and (10) (prohibition and approvals).
+
+7 The requirements specified in this paragraph are those imposed in—
+
+a regulation 27 (customer due diligence);
+
+b regulation 28 (customer due diligence measures);
+
+c regulation 29 (additional customer due diligence measures: credit institutions and financial institutions),
+
+d regulation 30 (timing of verification);
+
+dza regulation 30ZA (insolvent bank customers);
+
+da regulation 30A (requirement to report discrepancies in registers);
+
+e regulation 31(1) (requirement to cease transactions);
+
+f regulation 33(1) and (4) to (6) (obligation to apply enhanced customer due diligence);
+
+g regulation 34 (enhanced customer due diligence: credit institutions, financial institutions and correspondent relationships);
+
+h regulation 35 (enhanced customer due diligence: politically exposed persons);
+
+i regulation 37 (application of simplified due diligence);
+
+j regulation 38(3) (electronic money).
+
+8 The requirements specified in this paragraph are those imposed in—
+
+a regulation 39(2) and (4) (reliance);
+
+b regulation 40(1) and (5) to (7) (record keeping);
+
+c regulation 41 (data protection).
+
+9 The requirements specified in this paragraph are those imposed in—
+
+a regulation 43 (corporate bodies: obligations);
+
+b regulation 44 (trustee obligations);
+
+c regulation 45(2) , (9) and (10A) to (10I) (register of beneficial ownership);
+
+d regulation 45ZA(3) to (7) (register of beneficial ownership: additional types of trust).
+
+9A The requirements specified in this paragraph are those imposed in regulation 45B (duty to respond to requests for information) and 45G(1) and (3) (record keeping).
+
+10 The requirements specified in this paragraph are those imposed in—
+
+a regulation 56(1) and (5) (requirement to be registered);
+
+aa regulation 56B (requirement that cryptoasset firms acting as cryptoasset exchange providers or custodian wallet providers inform the FCA);
+
+b regulation 57(1) and (4) (applications for registration in a register maintained under regulations 54 or 55);
+
+c regulation 60A (disclosure by cryptoasset businesses).
+
+11 The requirements specified in this paragraph are those imposed in regulation 64(2) (obligations of payment service providers);
+
+11A The requirements specified in this paragraph are those imposed in—
+
+a regulation 64C (information accompanying an inter-cryptoasset business transfer);
+
+b regulation 64D (missing or non-corresponding information: the cryptoasset business of a beneficiary);
+
+c regulation 64E (missing information: intermediaries);
+
+d regulation 64F (retention of information with an inter-cryptoasset business transfer: intermediaries);
+
+e regulation 64G (requesting information: unhosted wallet transfers and cryptoasset businesses);
+
+f regulation 64H (provision of information).
+
+12 The requirements specified in this paragraph are those imposed under—
+
+a regulation 66 (power to require information);
+
+b regulation 69(2) (entry, inspection of premises without a warrant);
+
+c regulation 70(7) (entry of premises under warrant);
+
+ca regulation 74A (reporting requirements: cryptoasset businesses);
+
+cb regulation 74B (report by a skilled person: cryptoasset businesses);
+
+cc regulation 74C (directions: cryptoasset businesses);
+
+d regulation 77(2) and (6) (power to impose civil penalties: suspension and removal of authorisation);
+
+e regulation 78(2) and (5) (power to prohibit individuals from managing).
+
+13 The requirement specified in this paragraph is the requirement imposed in regulation 84(1).
+
+SCHEDULE 6A
+
+The United Kingdom’s Financial Intelligence Unit
+
+Regulation 104A
+
+Interpretation
+
+1 In this Schedule
+
+“external request” means a request to the NCA for information by a foreign FIU which may be relevant for the purpose of the foreign FIU’s performance of FIU functions;
+
+“FIU functions” means the functions of a financial intelligence unit as set out in the fourth money laundering directive;
+
+“foreign competent authority” means an authority in an EEA state other than the United Kingdom which has equivalent functions to those of a United Kingdom competent authority to which a foreign FIU may provide information in connection with its performance of FIU functions;
+
+“foreign FIU” means an authority in an EEA state other than the United Kingdom which performs FIU functions in that state;
+
+“relevant information” means information the NCA possesses in connection with its performance of FIU functions which it considers relevant to an external request;
+
+“the 2000 Act” means the Terrorism Act 2000 ;
+
+“the 2002 Act” means the Proceeds of Crime Act 2002 ;
+
+“United Kingdom competent authority” means any authority other than the NCA concerned in the prevention, investigation, detection or prosecution of criminal offences contained in Part 7 (money laundering) of the 2002 Act or Part 3 (terrorist property) of the 2000 Act, and any supervisory authority, to which the NCA disseminates information in its performance of FIU functions.
+
+Reports to the National Crime Agency
+
+2 Where the NCA has, in its performance of FIU functions, disseminated any information to a United Kingdom competent authority, that authority must, upon request, provide a report to the NCA about the authority’s use of that information, including the outcome of any investigations or inspections conducted on the basis of that information.
+
+Co-operation
+
+3 The NCA must take such steps as it considers appropriate to co-operate with foreign FIUs in their performance of FIU functions.
+
+Provision of information in response to external requests
+
+4 In response to an external request, the NCA must (subject to paragraph 10) provide promptly any relevant information in the NCA’s possession.
+
+5 Where an external request is received and the NCA does not possess information which the NCA considers relevant to the external request, and it suspects a relevant person possesses such information, the NCA—
+
+a may exercise its powers under Parts 7 and 8 (investigations) of the 2002 Act, any orders made under section 445 (external investigations) of that Act, or Part 3 of the 2000 Act , as applicable, to seek an order for information from such person, and
+
+b must (subject to paragraph 10) provide any relevant information received in consequence of any such order promptly to the foreign FIU concerned.
+
+6 The NCA must designate at least one point of contact with responsibility for receiving external requests.
+
+7 Where the NCA has provided relevant information to a foreign FIU, and that foreign FIU makes a request for consent to disseminate some or all of the relevant information to a foreign competent authority, the NCA must (subject to paragraph 11) consent to the dissemination of as much of the requested information as possible and communicate its consent promptly to the foreign FIU.
+
+8 Where the NCA provides relevant information in response to an external request in accordance with this Schedule, the NCA shall take such steps as it considers appropriate to ensure that such information is transmitted securely.
+
+Conditions and restrictions on provision or further dissemination of relevant information
+
+9 The NCA may impose such restrictions and conditions on the use of relevant information provided in response to an external request as the NCA considers appropriate.
+
+10 Where an obligation arises under this Schedule for the NCA to provide relevant information in response to an external request, the NCA may decide not to provide some or all of the information where and to the extent that the NCA considers that doing so could be contrary to national law.
+
+11 The NCA is not required to comply with the duty to give consent to the dissemination of information to a foreign competent authority under paragraph 7 if and to the extent that the NCA considers that the giving of such consent could—
+
+a prejudice an investigation, whether into a criminal cause or matter or in relation to any investigation referred to in section 341 (investigations) of the 2002 Act or to which Schedule 5A (terrorist financing investigations) to the 2000 Act applies; or
+
+b be contrary to national law.
+
+12 The NCA must have particular regard—
+
+a where making a decision under paragraph 10, to the need for as unfettered an exchange of relevant information in response to external requests as possible, or
+
+b where making a decision under paragraph 11, to the need for as unfettered dissemination of information as possible by a foreign FIU to foreign competent authorities,
+
+in order for the foreign FIU concerned to carry out FIU functions efficiently and effectively.
+
+Requests for information by the NCA to foreign FIUs
+
+13 Paragraphs 14 and 15 apply where the NCA wishes to obtain information concerning a relevant person which has its head office in an EEA state other than the United Kingdom.
+
+14 The NCA must address a request for the information to the foreign FIU in the state in which the relevant person has its head office.
+
+15 Where the NCA makes a request to a foreign FIU for information which the NCA considers may be relevant for its performance of FIU functions, the request must contain the relevant facts and background information, reasons for the request and how the information sought is proposed to be used.
+
+Conditions and restrictions on use of information received by the NCA from foreign FIUs
+
+16 Where the NCA receives information from a foreign FIU, the NCA must—
+
+a use the information only for the purpose for which it was sought or provided, unless it has obtained the prior consent of the foreign FIU to any other use of the information;
+
+b comply with any restrictions or conditions of use which have been imposed by the foreign FIU in respect of the information; and
+
+c obtain the prior consent of the foreign FIU to any further dissemination of the information.
+
+Schedule 6B
+
+Changes in Control of Registered Cryptoasset Businesses
+
+Regulation 60B
+
+Modifications: Control over registered cryptoasset businesses registered before 25th October 2027
+
+1 Part 12 of FSMA (control over authorised persons) applies, with the modifications specified in paragraph 2, to a registered cryptoasset business that is included in the register before 25th October 2027 and to which Part 12 of FSMA would not otherwise apply.
+
+2 The modifications specified in this paragraph are—
+
+a references to a “UK authorised person” are to be read as references to a registered cryptoasset business;
+
+b references to “appropriate regulator” and “each regulator” are to be read as references to the FCA;
+
+c section 178 (obligation to notify the appropriate regulator: acquisitions of control) is to be read as if subsections (2ZA) and (2A) were omitted;
+
+d section 181 (acquiring control) is to be read as if it said—
+
+Acquiring control
+
+181 1 For the purposes of this Part, a person (“A”) acquires control over a registered cryptoasset business (“B”) if, should the acquisition proceed—
+
+a A would become a beneficial owner within the meaning of regulation 5 or 6 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 of—
+
+i B; or
+
+ii a parent undertaking of B (“P”); or
+
+b if paragraph (a) does not apply A would—
+
+i hold 10% or more of the shares in B or P;
+
+ii hold 10% or more of the voting power in B or P; or
+
+iii otherwise hold shares or voting power in B or P as a result of which A is able to exercise significant influence over the management of B.
+
+;
+
+e section 182 (increasing control) is to be read as if it said—
+
+Increasing control
+
+182 1 For the purposes of this Part, a person (“A”) increases control over a registered cryptoasset business (“B”) if, should the increase in control proceed—
+
+a A would become a beneficial owner within the meaning given by regulation 5 or 6 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 of—
+
+i B; or
+
+ii a parent undertaking of B (“P”); or
+
+b if paragraph (a) does not apply—
+
+i the percentage of shares which A holds in B or P would increase by any of the steps mentioned in subsection (2);
+
+ii the percentage of voting power A holds in B or P would increase by any of the steps mentioned in subsection (2); or
+
+iii A becomes a parent undertaking of B.
+
+2 The steps are—
+
+a from less than 20% to 20% or more;
+
+b from less than 30% to 30% or more;
+
+c from less than 50% to 50% or more.
+
+;
+
+f section 183 (reducing or ceasing to have control) is to be read as if it said—
+
+Reducing or ceasing to have control
+
+183 1 For the purposes of this Part, a person (“A”) reduces control over a registered cryptoasset business (“B”) if, should the decrease in control proceed—
+
+a A would cease to be a beneficial owner within the meaning given by regulation 5 or 6 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 of—
+
+i B; or
+
+ii a parent undertaking of B (“P”); or
+
+b if paragraph (a) does not apply—
+
+i the percentage of shares which A holds in B or P would decrease by any of the steps mentioned in subsection (2);
+
+ii the percentage of voting power A holds in B or P would decrease by any of the steps mentioned in subsection (2); or
+
+iii A ceases to be a parent undertaking of B.
+
+2 The steps are—
+
+a from 50% or more to less than 50%;
+
+b from 30% or more to less than 30%;
+
+c from 20% or more to less than 20%.
+
+3 For the purposes of this Part, A ceases to have control over B if—
+
+a A ceases to be a beneficial owner within the meaning given by regulation 5 or 6 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 of B or P; or
+
+b if paragraph (a) does not apply, A ceases to be in the position of holding—
+
+i 10% or more of the shares in B;
+
+ii 10% or more of the voting power in B or P; or
+
+iii shares or voting power in B or P as a result of which A is able to exercise significant influence over the management of B.
+
+;
+
+g section 184 (disregarded holdings) is to be read as if subsections (4) to (10) were omitted;
+
+h section 185 (assessment: general) is to be read as if—
+
+i in subsection (2)(a), “and the financial soundness of the acquisition” were omitted;
+
+ii in subsection (3)(a), in relation to a section 178 notice-giver who falls within section 181(a) or 182(1)(a), for “matters” there were substituted “matter”;
+
+i section 186 (assessment criteria) is to be read in relation to a section 178 notice-giver who falls within section 181(a) or 182(1)(a) as if it said—
+
+Assessment criterion
+
+186 The matter specified in section 185(3)(a) is whether the section 178 notice-giver is a fit and proper person within the meaning of regulation 58A of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (fit and proper test: cryptoasset businesses).
+
+;
+
+j section 187 (approval with conditions) is to be read as if subsection (2)(b) were omitted;
+
+k section 187A (assessment: consultation by PRA with FCA) is to be disregarded;
+
+l section 187B (assessment: consultation by FCA with PRA) is to be disregarded;
+
+m section 187C (variation etc of conditions) is to be disregarded;
+
+n section 189 (assessment: procedure) is to be read as if—
+
+i subsections (1A), (1ZB) and (1B) were omitted;
+
+ii in subsection (6), “Unless section 190A applies” were omitted;
+
+o section 190 (requests for further information) is to be read as if subsections (1A) and (4)(b) were omitted;
+
+p section 190A (assessment and resolution) is to be disregarded;
+
+q section 191A (objection by the appropriate regulator) is to be read as if—
+
+i in subsection (2)(c), for “matters in” there were substituted “matter specified in”;
+
+ii subsection (4A) were omitted;
+
+r section 191B (restriction notices) is to be read as if—
+
+i in subsection (2)(a), after “voting power” there were inserted “or otherwise being a beneficial owner (within the meaning of regulations 5 or 6 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017) of the registered cryptoasset business (“B”) or a parent undertaking of B”;
+
+ii in subsection (2)(b), “in relation to the shares or voting power,” were omitted;
+
+iii subsection (2A) were omitted;
+
+iv after subsection (3) there were inserted—
+
+3ZA In a restriction notice, the FCA may direct that, in respect of a beneficial owner of B or P, until further notice, no influence over the management or activities of B is to be exercisable by the beneficial owner.
+
+;
+
+v subsection (3A) were omitted;
+
+vi in subsection (6)(b), after “held in” there were inserted “, or beneficial ownership of,”;
+
+s section 191C (orders for sale of shares) is to be read as if—
+
+i subsections (2A), (7) and (8) were omitted;
+
+ii in subsection (2B) for “Where the appropriate regulator is the FCA, it” there were substituted “The FCA”;
+
+t section 191D (obligation to notify the appropriate regulator: dispositions of control) is to be read as if subsection (1A) were omitted;
+
+u section 191F (offences under this Part) is to be read as if—
+
+i in subsection (2), “or section 190A applies” were omitted;
+
+ii subsection (4A) were omitted;
+
+iii for subsections (8) and (9) there were substituted—
+
+8 A person guilty of an offence under subsection (1) to (3) or (5) to (7) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to a fine;
+
+ii in Scotland or Northern Ireland, to a fine not exceeding the statutory minimum;
+
+b on conviction on indictment, to a fine.
+
+9 A person guilty of an offence under subsection (4) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to a fine;
+
+ii in Scotland and Northern Ireland, to a fine not exceeding the statutory minimum;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years or a fine, or both.
+
+;
+
+iv after subsection (9) there were inserted—
+
+10 A person is not guilty of an offence under this section if that person took all reasonable steps and exercised all due diligence to avoid committing the offence.
+
+;
+
+v section 191G (interpretation) is to be read—
+
+i as if the definitions of “the appropriate regulator”, “qualifying credit institution” and “UK authorised person” were omitted;
+
+ii at the appropriate places there were inserted—
+
+“registered cryptoasset business” means a cryptoasset exchange provider or a custodian wallet provider which is included in the register maintained by the FCA under regulation 54(1A) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.
+
+.
+
+Modifications: Control over registered cryptoasset businesses registered on and after 25 October 2027
+
+3 Part 12 of FSMA (control over authorised persons) applies, with the modifications specified in paragraph 4, to a registered cryptoasset business that is included in the register on or after 25th October 2027 and to which Part 12 of FSMA would not otherwise apply.
+
+4 The modifications specified in this paragraph are—
+
+a references to a “UK authorised person” are to be read as references to a registered cryptoasset business;
+
+b references to “appropriate regulator” and “each regulator” are to be read as references to the FCA;
+
+c section 178 (obligation to notify the appropriate regulator: acquisitions of control) is to be read as if subsections (2ZA) and (2A) were omitted;
+
+d section 184 (disregarded holdings) is to be read as if subsections (4) to (10) were omitted;
+
+e section 185 (assessment: general) is to be read as if in subsection (2)(a), “and the financial soundness of the acquisition” were omitted;
+
+f section 187 (approval with conditions) is to be read as if subsection (2)(b) were omitted;
+
+g section 187A (assessment: consultation by PRA with FCA) is to be disregarded;
+
+h section 187B (assessment: consultation by FCA with PRA) is to be disregarded;
+
+i section 187C (variation etc of conditions) is to be disregarded;
+
+j section 189 (assessment: procedure) is to be read as if—
+
+i subsections (1A), (1ZB) and (1B) were omitted;
+
+ii in subsection (6), “Unless section 190A applies” were omitted;
+
+k section 190 (requests for further information) is to be read as if subsections (1A) and (4)(b) were omitted;
+
+l section 190A (assessment and resolution) is to be disregarded;
+
+m section 191A (objection by the appropriate regulator) is to be read as if—
+
+i in subsection (2)(c), for “matters in” there were substituted “matter specified in”;
+
+ii subsection (4A) were omitted.
+
+n section 191B (restriction notices) is to be read as if subsection (2A) were omitted;
+
+o section 191C (orders for sale of shares) is to be read as if—
+
+i subsections (2A), (7) and (8) were omitted;
+
+ii for “Where the appropriate regulator is the FCA, it” there were substituted “the FCA”;
+
+p section 191D (obligation to notify the appropriate regulator: dispositions of control) is to be read as if subsection (1A) were omitted;
+
+q section 191F (offences under this Part) is to be read as if—
+
+i in subsection (2), “or section 190A applies” were omitted;
+
+ii subsection (4A) were omitted;
+
+iii for subsections (8) and (9) there were substituted—
+
+8 A person guilty of an offence under subsection (1) to (3) or (5) to (7) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to a fine;
+
+ii in Scotland and Northern Ireland, to a fine not exceeding the statutory minimum;
+
+b on conviction on indictment, to a fine.
+
+9 A person guilty of an offence under subsection (4) is liable—
+
+a on summary conviction—
+
+i in England and Wales, to a fine;
+
+ii in Scotland or Northern Ireland, to a fine not exceeding the statutory maximum;
+
+b on conviction on indictment, to imprisonment for a term not exceeding two years or a fine, or both.
+
+;
+
+iv after subsection (9) there were inserted—
+
+10 A person is not guilty of an offence under this section if that person took all reasonable steps and exercised all due diligence to avoid committing the offence.
+
+r section 191G (interpretation) is to be read as if—
+
+i the definitions of “the appropriate regulator”, “qualifying credit institution” and “UK authorised person” were omitted;
+
+ii at the appropriate place there were inserted—
+
+“registered cryptoasset business” means a cryptoasset exchange provider or a custodian wallet provider which is included in the register maintained by the FCA under regulation 54(1A) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.
+
+.
+
+Interpretation
+
+5 In this Schedule—
+
+“cryptoasset business” means a cryptoasset exchange provider or a custodian wallet provider;
+
+“cryptoasset exchange provider” has the meaning given by regulation 14A(1);
+
+“custodian wallet provider” has the meaning given by regulation 14A(2);
+
+“registered cryptoasset business” means a cryptoasset exchange provider which is included in the register maintained by the FCA under regulation 54(1A).
+
+SCHEDULE 7
+
+Consequential Amendments
+
+Regulation 109
+
+PART 1
+
+Consequential Amendments to Primary Legislation
+
+Solicitors (Scotland) Act 1980
+
+1 In section 34 of the Solicitors (Scotland) Act 1980 , after subsection (1C), insert—
+
+1D Rules made under this section may make provision as to the way in which solicitors and incorporated practices are to comply with the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.
+
+.
+
+Northern Ireland Act 1998
+
+2 In Schedule 3 to the Northern Ireland Act 1998 (reserved matters) —
+
+a in paragraph 25, for “the Money Laundering Regulations 2007” substitute “the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017”;
+
+b omit paragraph 25A.
+
+Financial Services and Markets Act 2000
+
+3 1 FSMA is amended as follows.
+
+2 In section 226 (complaints: the ombudsman scheme etc) after subsection (7) insert—
+
+7A The rules must provide that a person within subsection (7B) is eligible in relation to a complaint to which subsection (7C) applies.
+
+7B A person is within this subsection if he or she has been identified by a respondent, in carrying on an activity to which the rules apply, as—
+
+a a politically exposed person;
+
+b a family member of a politically exposed person; or
+
+c a known close associate of a politically exposed person.
+
+7C This subsection applies to a complaint—
+
+a that the complainant has been incorrectly identified as a person within subsection (7B); or
+
+b relating to an act or omission of the respondent in consequence of the identification of the complainant as a person within subsection (7B).
+
+7D In subsection (7B), “politically exposed person”, “family member” and “known close associate” have the meanings given in regulation 35(12) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.
+
+.
+
+3 For the heading of Part 20C (as inserted by the Bank of England and Financial Services Act 2016) , substitute “Politically exposed persons: money laundering and terrorist financing”.
+
+4 In section 333U (guidance relating to money laundering and politically exposed persons)—
+
+a in the heading, after “Money laundering” insert “
+and terrorist financing
+”; and
+
+b in subsection (3)—
+
+i for “Secretary of State” substitute “
+Treasury
+”; and
+
+ii in paragraph (b), after “by the FCA” insert “
+or under the ombudsman scheme
+”.
+
+Terrorism Act 2000
+
+4 1 The Terrorism Act 2000 is amended as follows.
+
+2 In section 21G (other permitted disclosures etc), in subsection (1)(a), for “the Money Laundering Regulations 2007 (S.I. 2007/2157)” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+3 In section 21H(4), for the words from “Directive 2005/60/EC” to “2005” substitute “
+Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015
+”.
+
+4 Part 1 of Schedule 3A (business in the regulated sector) is amended in accordance with sub-paragraphs (5) to (10).
+
+5 In paragraph 1(1)—
+
+a in paragraph (b) —
+
+i at the end of sub-paragraph (i), omit “or”;
+
+ii after sub-paragraph (i), insert—
+
+ia an undertaking whose only listed activity is as a creditor under an agreement which—
+
+aa falls within section 12(a) of the Consumer Credit Act 1974 (debtor-creditor-supplier agreements);
+
+bb provides fixed sum credit (within the meaning given in section 10(1)(b) of the Consumer Credit Act 1974 (running-account credit and fixed-sum credit)) in relation to the provision of services; and
+
+cc provides financial accommodation by way of deferred payment or payment by instalments over a period not exceeding 12 months; or
+
+;
+
+b after paragraph (j) , insert—
+
+ja the carrying on of local audit work within the meaning of Schedule 5 to the Local Audit and Accountability Act 2014 (eligibility and regulation of local auditors) by any firm or individual who is a local auditor within the meaning of section 4(1) of that Act (general requirements for audit);
+
+;
+
+c in paragraph (q)—
+
+i after “involves the” insert “
+making or
+”;
+
+ii for “15,000” substitute “
+10,000
+”.
+
+6 In paragraph 1(5)(b), omit “contained in international standards and are”.
+
+7 In paragraph 1(6) , at the end of paragraph (c) for “or” substitute “
+and
+”.
+
+8 In paragraph 2(1)—
+
+a in paragraph (c) for “25” substitute “
+26
+”;
+
+b in paragraph (d), at the end, omit “or”;
+
+c at the end, insert—
+
+g the carrying on by a local authority (within the meaning given in article 3(1) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001) of an activity which would be a regulated activity for the purposes of the Financial Services and Markets Act 2000 but for article 72G of that Order; or
+
+h the preparation of a home report, which for these purposes means the documents prescribed for the purposes of sections 98, 99(1) or 101(2) of the Housing (Scotland) Act 2006 .
+
+.
+
+9 In paragraph 2(3)—
+
+a in paragraph (a), for “£64,000” substitute “£100,000;
+
+b in paragraph (f), after “(r)” insert “
+to (t)
+”.
+
+10 In paragraph 3—
+
+a in sub-paragraph (1), at the appropriate place insert—
+
+“the Capital Requirements Directive” means Directive 2013/36/EU of the European Parliament and of the Council of 26th June 2013 on access to the activity of credit institutions and the prudential supervision of credit institutions and investment firms ;
+
+;
+
+b in sub-paragraph (3)—
+
+i after “Capital Requirements Regulation” insert “
+, the Capital Requirements Directive
+”;
+
+ii after “Part as” insert “
+in that Regulation or
+”.
+
+11 In Part 2 of Schedule 3A (supervisory authorities), in paragraph 4—
+
+a in sub-paragraph (1), omit paragraphs (b), (ea) and (f) (but not the “and” after paragraph (f));
+
+b in sub-paragraph (2)—
+
+i after paragraph (d), insert—
+
+da the Chartered Institute of Legal Executives;
+
+;
+
+ii omit paragraph (f).
+
+Criminal Justice and Police Act 2001
+
+5 In the Criminal Justice and Police Act 2001 —
+
+a in section 68(2) (application to Scotland)—
+
+i in paragraph (g), for “regulation 39(6) of the Money Laundering Regulations 2007” substitute “regulation 70(7) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017”;
+
+ii omit paragraph (h);
+
+b in Part 1 of Schedule 1 (powers of seizure to which section 50 of the 2001 Act applies)—
+
+i in the heading above paragraph 73J, for “The Money Laundering Regulations 2007” substitute “
+The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+ii in paragraph 73J, for “regulation 39(6) of the Money Laundering Regulations 2007” substitute “
+regulation 70(7) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+iii omit paragraph 73K and the heading above it.
+
+Proceeds of Crime Act 2002
+
+6 1 The Proceeds of Crime Act 2002 is amended as follows.
+
+2 In section 333D (other permitted disclosures etc), in subsection (1)(a) for “the Money Laundering Regulations 2007 (S.I. 2007/2157)” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+3 In section 333E (interpretation), in subsection (4), for the words from “Directive 2005/60/EC” to “2005” substitute “Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015 ”.
+
+4 In Part 1 of Schedule 9 (business in the regulated sector), in paragraph 1(1)—
+
+a in paragraph (b) —
+
+i for “Capital Requirements Regulation”, in both places, substitute “
+Capital Requirements Directive
+”;
+
+ii at the end of sub-paragraph (i), omit “or”;
+
+iii after sub-paragraph (i), insert—
+
+ia an undertaking whose only listed activity is as a creditor under an agreement which—
+
+aa falls within section 12(a) of the Consumer Credit Act 1974 (debtor-creditor-supplier agreements);
+
+bb provides fixed sum credit (within the meaning given in section 10(1)(b) of the Consumer Credit Act 1974 (running-account credit and fixed-sum credit)) in relation to the provision of services; and
+
+cc provides financial accommodation by way of deferred payment or payment by instalments over a period not exceeding 12 months; or
+
+;
+
+b after paragraph (j), insert—
+
+ja the carrying on of local audit work within the meaning of Schedule 5 to the Local Audit and Accountability Act 2014 (eligibility and regulation of local auditors) by any firm or individual who is a local auditor within the meaning of section 4(1) of that Act (general requirements for audit);
+
+;
+
+c in paragraph (q)—
+
+i after “involves the” insert “
+making or
+”;
+
+ii for “15,000” substitute “
+10,000
+”.
+
+5 In paragraph 1(5)(b), omit “contained in international standards and are”.
+
+6 In paragraph 1(6) , at the end of paragraph (c) for “or” substitute “
+and
+”.
+
+7 In paragraph 2—
+
+a in sub-paragraph (1)(c) for “25” substitute “
+26
+”;
+
+b in sub-paragraph (1)(d), at the end, omit “or”;
+
+c at the end, insert—
+
+g the carrying on by a local authority (within the meaning given in article 3(1) of the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 ) of an activity which would be a regulated activity for the purposes of the Financial Services and Markets Act 2000 but for article 72G of that Order ; or
+
+h the preparation of a home report, which for these purposes means the documents prescribed for the purposes of sections 98, 99(1) or 101(2) of the Housing (Scotland) Act 2006 .
+
+;
+
+d in sub-paragraph (3)—
+
+i in paragraph (a), for “£64,000” substitute “£100,000;
+
+ii in paragraph (f), after “(r)” insert “
+to (t)
+”.
+
+8 In paragraph 3—
+
+a in sub-paragraph (1)—
+
+i at the appropriate place insert—
+
+“the Capital Requirements Directive” means Directive 2013/36/EU of the European Parliament and of the Council of 26th June 2013 on access to the activity of credit institutions and the prudential supervision of credit institutions and investment firms ;
+
+;
+
+ii at the end of the definition of “the Capital Requirements Regulation insert “
+of 26th June 2013 on prudential requirements for credit institutions and investment firms
+”; and
+
+b in sub-paragraph (3)—
+
+i for “the Banking Consolidation Directive” substitute “
+the Capital Requirements Regulation, the Capital Requirements Directive
+”;
+
+ii after “Part as”, insert “
+in that Regulation or
+”.
+
+9 In Part 2 of Schedule 9 (supervisory authorities), in paragraph 4—
+
+a in sub-paragraph (1), omit paragraphs (b), (ea) and (f) (but not the “and” after paragraph (f));
+
+b in sub-paragraph (2)—
+
+i after paragraph (d), insert—
+
+da the Chartered Institute of Legal Executives;
+
+;
+
+ii omit paragraph (f).
+
+Counter-Terrorism Act 2008
+
+7 In Schedule 7 to the Counter-Terrorism Act 2008 (terrorist financing and money laundering), for paragraph 45(3), substitute—
+
+3 Unless otherwise defined, expressions used in this Schedule and in Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing have the same meaning as in that Directive.
+
+.
+
+Borders, Citizenship and Immigration Act 2009
+
+8 In section 1 (general customs functions of the Secretary of State) of the Borders, Citizenship and Immigration Act 2009 , in subsection (2)—
+
+a in paragraph (d), for “Directive 2005/60/EC on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing ”;
+
+b in paragraph (e), for “Regulation (EC) No 1781/2006 on information on the payer accompanying transfers of funds” substitute “Regulation (EU) 2015/847 of the European Parliament and of the Council of 20th May 2015 on information accompanying transfers of funds”.
+
+Crime and Courts Act 2013
+
+9 In Schedule 17 (offences in relation to which a deferred prosecution arrangement may be entered into) to the Crime and Courts Act 2013 , in paragraph 27, for “regulation 45 of the Money Laundering Regulations 2007 (S.I. 2007/2157)” substitute “
+regulation 86 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Finance Act 2014
+
+10 In Schedule 34 to the Finance Act 2014 , in paragraph 6(4)(j) (criminal offences) for “regulation 45(1) of the Money Laundering Regulations 2007 (S.I. 2007/2157)” substitute “
+regulation 86(1) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Bank of England and Financial Services Act 2016
+
+11 In the Bank of England and Financial Services Act 2016—
+
+a in the italic heading above section 30, after “Money laundering” insert “
+and terrorist financing
+”;
+
+b in section 30 (politically exposed persons: money laundering) —
+
+i in the heading, after “Money laundering” insert “
+and terrorist financing
+”; and
+
+ii in subsection (1) for “Secretary of State” substitute “
+Treasury
+”.
+
+PART 2
+
+Consequential Amendments to Secondary Legislation
+
+Estate Agents (Undesirable Practices) (No 2) Order 1991
+
+12 Schedule 3 (other matters) to the Estate Agents (Undesirable Practices) (No 2) Order 1991 is amended as follows—
+
+a at the beginning of paragraph 2, insert “
+Subject to paragraph 2A
+”;
+
+b after paragraph 2, insert—
+
+2A Paragraph 2 does not apply if the estate agent does not forward accurate details of the offer because the estate agent is unable to apply the customer due diligence measures required by regulation 28, and where relevant, those required by regulations 33, and 35 to 37 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 in relation to the offeror.
+
+.
+
+Public Interest Disclosure (Prescribed Persons) Order (Northern Ireland) 1999
+
+13 In the Schedule (description of persons and matters) to the Public Interest Disclosure (Prescribed Persons) Order (Northern Ireland) 1999 —
+
+a in the entry relating to Her Majesty's Revenue and Customs, in column 2, for “regulation 23(1)(d)(vii) of the Money Laundering Regulations 2007” substitute “
+regulation 7(1)(c)(vii) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b in the appropriate place, insert the following entry—
+
+National Crime Agency |
+
+Matters relating to compliance with—
+
+a the Terrorism Act 2000;
+
+b the Proceeds of Crime Act 2002; or
+
+c the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+
+|
+
+Terrorism Act 2000 (Crown Servants and Regulators) Regulations 2001
+
+14 In the meaning of “relevant business” in regulation 2 (interpretation) of the Terrorism Act 2000 (Crown Servants and Regulators) Regulations 2001 for “regulation 3(1)(a) to (h) of the Money Laundering Regulations 2007” substitute “
+regulation 8(2)(a) to (h) of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Representation of the People (England and Wales) Regulations 2001
+
+15 In regulation 114(3)(b) in the Representation of the People (England and Wales) Regulations 2001 (sale of full register to credit reference agencies), for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Representation of the People (Scotland) Regulations 2001
+
+16 In regulation 113(3)(b) in the Representation of the People (Scotland) Regulations 2001 (sale of full register to credit reference agencies), for “the Money Laundering Regulations 2007” substitute “
+Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Financial Services and Markets Act 2000 (Regulated Activities) Order 2001
+
+17 In article 72E(9) in the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 (Business and Angel-led Enterprise Capital Funds) for “the Money Laundering Regulations 2007” substitute “the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017”.
+
+Open-Ended Investment Companies Regulations 2001
+
+18 Regulation 48 (bearer shares) of the Open-Ended Investment Companies Regulations 2001 is amended as follows—
+
+a the existing text is renumbered as paragraph (1);
+
+b in that paragraph (1), after “investment company” insert “
+authorised before the day on which the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 came into force (“the relevant date”)
+”;
+
+c after paragraph (1) insert—
+
+2 An open-ended investment company authorised on or after the relevant date may not issue any bearer shares under paragraph (1), and any provision in the instrument of incorporation of such an open-ended investment company purporting to authorise it to do so is void.
+
+3 Paragraph (2) does not apply to an open-ended investment company if—
+
+a an application for an authorisation order was made in relation to that open-ended investment company before the relevant date; and
+
+b that application was not determined until a date on or after the relevant date.
+
+.
+
+Proceeds of Crime Act 2002 (Disclosure of information to and by Lord Advocate and Scottish Ministers) Order 2003
+
+19 In article 3(d) (disclosure of information by Lord Advocate and by Scottish Ministers) of the Proceeds of Crime Act 2002 (Disclosure of Information to and by Lord Advocate and Scottish Ministers) Order 2003 for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Proceeds of Crime Act 2002 (Failure to Disclose Money Laundering: Specified Training) Order 2003
+
+20 In article 2 of the Proceeds of Crime Act 2002 (Failure to Disclose Money Laundering: Specified Training) Order 2003 (training specified), for “regulation 21 of the Money Laundering Regulations 2007” substitute “
+regulation 24 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Legislative and Regulatory Reform (Regulatory Functions) Order 2007
+
+21 1 Part 1 of the Schedule to the Legislative and Regulatory Reform (Regulatory Functions) Order 2007 is amended as follows.
+
+2 In the reference to “Her Majesty's Revenue and Customs” for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+3 In the reference to a “professional body” for “Schedule 3 to the Money Laundering Regulations 2007” substitute “
+Schedule 1 to the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Representation of the People (Northern Ireland) Regulations 2008
+
+22 In regulation 112(3)(b) of the Representation of the People (Northern Ireland) Regulations 2008 (sale of full register etc to credit reference agencies), for paragraph (i), substitute—
+
+i the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017;
+
+.
+
+Transfer of Tribunal Functions and Revenue and Customs Appeals Order 2009
+
+23 In paragraph 2(6) of Schedule 3 (transitional and saving provisions) to the Transfer of Tribunal Functions and Revenue and Customs Appeals Order 2009 , in the definition of “review and appeal provisions”—
+
+a in paragraph (i) for “regulations 43 and 44 of the Money Laundering Regulations 2007” substitute “
+regulations 94 to 100 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b omit paragraph (j).
+
+Payment Services Regulations 2009
+
+24 1 The Payment Services Regulations 2009 are amended as follows.
+
+2 In regulation 2(1) (interpretation) , in the definition of “the money laundering directive” for “Directive 2005/60/EC of the European Parliament and of the Council of 26th October 2005 on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “
+Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing
+”.
+
+3 In regulation 6(7) (conditions for authorisation as a payment institution) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+4 In regulation 13 (conditions for registration as a small payment institution)—
+
+a in sub-paragraph (a) of paragraph (4) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”,
+
+b in paragraph (6) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+5 In regulation 25(4)(a) (supervision of firms exercising passport rights) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+6 In regulation 29 (use of agents)—
+
+a in sub-paragraph (a)(ii)(aa) of paragraph (3) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”,
+
+b in subparagraph (c)(i) of paragraph (6) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+7 In regulation 119(2) (duty to co-operate and exchange of information) for “regulation 49A of the Money Laundering Regulations 2007” substitute “
+regulation 105 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+8 In paragraph 6 of Schedule 2 (information to be included in or with an application for authorisation)—
+
+a for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b for “Regulation (EC) No 1781/2006 of the European Parliament and of the Council of 15 November 2006 on information on the payer accompanying transfers of funds” substitute “Regulation 2015/847/EU of the European Parliament and of the Council of 20 May 2015 on information accompanying transfers of funds”.
+
+9 In paragraph 3(d)(ii) in Part 1 of Schedule 5 (application and modification of the Financial Services and Markets Act 2000) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+10 In paragraph 10(h) in Part 2 of Schedule 5 (application and modification of secondary legislation) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Companies (Disclosure of Address) Regulations 2009
+
+25 In paragraph 7(b) of Schedule 2 (disclosure to a credit reference agency) of the Companies (Disclosure of Address) Regulations 2009 —
+
+a for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b for “Directive 2005/60/EC of the European Parliament and of the Council of 26 October 2005 on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “Directive 2015/849/EU of the European Parliament and of the Council of 20 May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing”.
+
+Overseas Companies Regulations 2009
+
+26 In paragraph 7(b) of Schedule 2 (disclosure to a credit reference agency) of the Overseas Companies Regulations 2009 —
+
+a for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b for “Directive 2005/60/EC of the European Parliament and of the Council of 26 October 2005 on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “
+Directive 2015/849/EU of the European Parliament and of the Council of 20 May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing
+”.
+
+Defence and Security Public Contracts Regulations 2011
+
+27 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Electronic Money Regulations 2011
+
+28 1 The Electronic Money Regulations 2011 are amended as follows.
+
+2 In regulation 2(1) (interpretation), in the definition of “money laundering directive” for “Directive 2005/60/EC of the European Parliament and of the Council of 26th October 2005 on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing”.
+
+3 In regulation 6(7) (conditions for authorisation) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+4 In regulation 13 (conditions for registration) —
+
+a in subparagraph (a) of paragraph (8) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b in paragraph (10) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+5 In regulation 30(4)(a) (supervision of firms exercising passport rights) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+6 In regulation 34 (requirement for agents to be registered)—
+
+a in subparagraph (a)(ii)(aa) in paragraph (3) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b in subparagraph (c)(i) in paragraph (6) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+7 In regulation 71(2) (duty to cooperate and exchange information), in the words before sub-paragraph (a), for “regulation 49A of the Money Laundering Regulations 2007” substitute “
+regulation 105 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+8 In paragraph 6 of Schedule 1 (information to be included in or with an application for authorisation)—
+
+a for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b for “Regulation (EC) No 1781/2006 of the European Parliament and of the Council of 15 November 2006 on information on the payer accompanying transfers of funds” substitute “Regulation 2015/847/EU of the European Parliament and of the Council of 20 May 2015 on information accompanying transfers of funds”.
+
+Terrorism Act 2000 and Proceeds of Crime Act 2002 (Business in the Regulated Sector) (No 2) Order 2012
+
+29 1 Regulation 4 (review) of the Terrorism Act 2000 and Proceeds of Crime Act 2002 (Business in the Regulated Sector) (No 2) Order 2012 is amended as follows.
+
+2 In paragraph (2) for “Directive 2005/60/EC of the European Parliament and of the Council on the protection of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “
+Directive 2015/849/EU of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing
+”
+.
+
+3 In paragraph (4) for “the end of the period of five years beginning with the day on which this Order comes into force” substitute “
+26th June 2022
+”.
+
+Payment to Treasury of Penalties (Enforcement Costs) Order 2013
+
+30 In regulation 2(1)(d) (enforcement of powers) of the Payment to Treasury of Penalties (Enforcement Costs) Order 2013 for “regulation 42 of the Money Laundering Regulations 2007” substitute “
+regulation 76 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Public Interest Disclosure (Prescribed Persons) Order 2014
+
+31 In the Schedule (description of persons and matters) to the Public Interest Disclosure (Prescribed Persons) Order 2014 , in the entry relating to the National Crime Agency, for the words in the second column substitute—
+
+Matters relating to—
+
+a corrupt individuals or companies offering or receiving bribes to secure a benefit for themselves or others;
+
+b compliance with—
+
+i the Terrorism Act 2000;
+
+ii the Proceeds of Crime Act 2002; or
+
+iii the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+
+.
+
+Companies (Disclosure of Date of Birth Information) Regulations 2015
+
+32 In paragraph 7(b) of Schedule 2 (disclosure to a credit reference agency) to the Companies (Disclosure of Date of Birth Information) Regulations 2015 —
+
+a for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b for “Directive 2005/60/EC of the European Parliament and of the Council of 26 October 2005 on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “Directive 2015/849/EU of the European Parliament and of the Council of 20 May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing”.
+
+Payment Accounts Regulations 2015
+
+33 In regulation 25(1)(b) of Part 4 (refusal of application) in the Payment Accounts Regulation 2015 for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+Register of People with Significant Control Regulations 2016
+
+34 In paragraph 8(b) of Schedule 4 (disclosure to a credit reference agency) of the Register of People with Significant Control Regulations 2016 —
+
+a in paragraph (i) for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”;
+
+b in paragraph (iii) for “Directive 2005/60/EC of the European Parliament and of the Council on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing” substitute “
+Directive 2015/849/EU of the European Parliament and of the Council on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing
+”.
+
+Economic Growth (Regulatory Functions) Order 2017
+
+35 In Part 1 of the Schedule to the Economic Growth (Regulatory Functions) Order 2017 , in the entry for Her Majesty's Revenue and Customs, for “the Money Laundering Regulations 2007” substitute “
+the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+”.
+
+(This note is not part of the Regulations)
+
+These Regulations replace the Money Laundering Regulations 2007 (S.I. 2007/2157) and the Transfer of Funds (Information on the Payer) Regulations 2007 (S.I. 2007/3298) with updated provisions that implement in part the Fourth Money Laundering Directive 2015/849/EU (“fourth money laundering directive”) of the European Parliament and of the Council of 20th May 2015 on the prevention of the use of the financial system for the purpose of money laundering or terrorist financing (OJ L 141, 05.06.2015, p.73) and the Funds Transfer Regulation 2015/847/EU (“funds transfer regulation”) of the European Parliament and of the Council of 20th May 2015 on information accompanying transfers of funds (OJ L 141, 05.06.2015, p.1).
+
+Part 1 (introduction) sets out the definitions and meanings that apply throughout these Regulations, and the supervisory authorities for those persons within the scope of these Regulations.
+
+Part 2 (money laundering and terrorist financing) identifies the “relevant persons” to whom the money laundering provisions in these Regulations apply (regulations 8 to 15). Regulations 16 to 25 impose requirements for risk assessments to be carried out by the Treasury and the Home Office, the supervisory authorities and relevant persons to identify and assess the risks of money laundering and terrorist financing. They also require relevant persons to have policies, controls and procedures to mitigate and manage effectively the risks of money laundering and terrorist financing identified through the risk assessments. Regulation 26 prohibits any person from being the beneficial owner, officer or manager of certain firms or a sole practitioner unless that person has been approved by the appropriate supervisory authority.
+
+Part 3 (customer due diligence) makes provision for customer due diligence measures. Regulations 27 to 32 identify what customer due diligence measures must be undertaken by relevant persons, and when those measures must be undertaken. Regulations 33 to 36 identify when enhanced customer due diligence measures must be applied by the relevant person in addition to the general customer due diligence measures required by regulations 27 to 32 and make provision in relation to the duties provided for in section 30 of the Bank of England and Financial Services Act 2016 (c.14), and section 333U of the Financial Services and Markets Act 2000 (c.8). Regulations 37 to 38 identify when simplified customer due diligence measures may be applied by the relevant person (regulation 37) and what customer due diligence measures are required in relation to electronic money (regulation 38). Simplified customer due diligence measures are customer due diligence measures that may be adjusted by the relevant person provided there is sufficient monitoring in place to detect any unusual or suspicious transactions.
+
+Part 4 (reliance and record keeping) sets out the circumstances in which a relevant person may rely on another person to apply customer due diligence measures (regulation 39). It also makes provision as to which records relevant persons are required to keep, and when they are to be deleted (regulation 40), and clarifies the requirements as to data protection (regulation 41).
+
+Part 5 (beneficial ownership information) applies to UK bodies corporate and to trustees. It requires trustees to inform the relevant person of their status, and corporate bodies and trustees to provide specified information to a relevant person in certain circumstances and to provide information to law enforcement authorities (regulations 43 and 44). The trustee is under additional requirements to provide certain information to the Commissioners for Her Majesty's Revenue and Customs (“the Commissioners”) in certain circumstances. The Commissioners are under a requirement to hold the information that has been received from the trustee in a register (regulation 45).
+
+Part 6 (money laundering and terrorist financing: supervision and registration) makes provision in relation to supervisory authorities and the registration of certain relevant persons. Regulations 46 to 52 provide for duties on supervisory authorities in relation to their own sector (regulations 46, 47 and 48). The self-regulatory organisations listed in Schedule 1 to the Regulations are subject to additional duties (regulation 49). All supervisory authorities are subject to a duty to cooperate with other supervisory authorities, the Treasury, law enforcement authorities and overseas authorities (regulation 50), and a duty to collect information (regulation 51). Provision is made for the circumstances in which a supervisory authority may disclose information it holds for supervisory purposes (regulation 52). Regulations 53 to 60 require the Financial Conduct Authority (“FCA”) and the Commissioners to maintain registers of certain relevant persons, and impose corresponding requirements on relevant persons to apply for registration. The FCA and the Commissioners have powers to suspend or cancel the registration of a relevant person in certain circumstances (regulation 60). If a relevant person in the relevant categories is not included in the register, that relevant person may not pursue their business (regulation 56).
+
+Part 7 (transfer of funds (information on the payer) regulations) sets out the transfer of funds supervisory authorities for a payment service provider and the duties of the authorities (regulations 61 to 64). There are only two transfer of funds supervisory authorities for service providers: the FCA and the Commissioners.
+
+Part 8 (information and investigation) gives supervisory authorities (including transfer of funds supervisory authorities) information gathering powers (regulations 65 to 68), gives the FCA and the Commissioners further investigatory powers (regulations 69 to 70) and makes provision for the way in which the powers in Part 8 may be exercised (regulations 71 to 73). The local weights and measures authority and the Department for the Economy may exercise the powers under Part 8 pursuant to arrangements made for the purposes of these Regulations with the FCA or with the Commissioners (regulation 74).
+
+Part 9 (enforcement) identifies “relevant requirements” for the purpose of these Regulations (regulation 75 and Schedule 6 to the Regulations) and gives the FCA and the Commissioners powers to impose civil penalties on any person who has contravened a relevant requirement (regulations 76 to 85). Regulations 86 to 92 provide for criminal offences where a person has contravened a relevant requirement (regulation 86); prejudiced an investigation (regulation 87) or provided false or misleading information to any person in purported compliance with a requirement imposed by or under these Regulations (regulation 88), and make provision in relation to criminal proceedings (regulations 89 to 92).
+
+Part 10 (appeals) provides for an appeal from a decision by the FCA under these Regulations (regulation 93), and for reviews and appeals in relation to decisions of the Commissioners (regulations 94 to 100).
+
+Part 11 (miscellaneous provisions) among other things ensures that charges or penalties imposed by the FCA or the Commissioners may be recovered as a debt in civil proceedings (regulation 101), ensures that the FCA and Commissioners are able to recover the costs of their supervision or enforcement action (regulation 102) and imposes obligations on various public authorities to disclose any suspicions they may have of money laundering or terrorist financing (regulation 103).
+
+A Transposition Note setting out how the fourth money laundering directive and the funds transfer regulation will be transposed in UK law is published with the Explanatory Memorandum with these Regulations on legislation.gov.uk. A full regulatory impact statement of the effect that this instrument will have on the costs of business and the voluntary sector will be published when an opinion has been received from the Regulatory Policy Committee. Copies of the Transposition Note are available from HM Treasury at 1 Horse Guards Road, London SW1A 2HQ. Copies of the Impact Assessment will be available from HM Treasury when it is published.
+
+### Annotations
+
+The amendment annotations printed in the legislation.gov.uk XML are omitted from this copy. For the current text and its amendment history, open the official revised version at https://www.legislation.gov.uk/uksi/2017/692.
+
+## Terrorism Act 2000, Part III (Terrorist Property)
+
+Source. Publisher: legislation.gov.uk (The National Archives; Statute Law Database) | Title: Terrorism Act 2000, Part III (Terrorist Property) | URL: https://www.legislation.gov.uk/ukpga/2000/11/part/III/data.xml | Edition / in-force date as printed: XML snapshot with RestrictStartDate 2026-07-08 (no separate "revised to" date printed in the file) | Status: binding statute / statutory instrument | Retrieved: 2026-12-18 | Method: automated download of legislation.gov.uk revised XML (data.xml); converted by XML tag strip | SHA-256 of original: 8832cab1dbbd0bd17e3460742abe420ad728a698e1e1aed7881abab3fc80cae3 | Rights: the legislation.gov.uk pages saved in this run print: "All content is available under the Open Government Licence v3.0 except where otherwise stated." No separate permission obtained. | Note: Outstanding amendments not yet applied may exist (UnappliedEffect markers in the XML). Annotations are reproduced at the end of the section.
+
+Part III
+
+Terrorist Property
+
+Interpretation
+
+Terrorist property.
+
+14 1 In this Act “terrorist property” means—
+
+a money or other property which is likely to be used for the purposes of terrorism (including any resources of a proscribed organisation),
+
+b proceeds of the commission of acts of terrorism, and
+
+c proceeds of acts carried out for the purposes of terrorism.
+
+2 In subsection (1)—
+
+a a reference to proceeds of an act includes a reference to any property which wholly or partly, and directly or indirectly, represents the proceeds of the act (including payments or other rewards in connection with its commission), and
+
+b the reference to an organisation’s resources includes a reference to any money or other property which is applied or made available, or is to be applied or made available, for use by the organisation.
+
+Offences
+
+Fund-raising.
+
+15 1 A person commits an offence if he—
+
+a invites another to provide money or other property, and
+
+b intends that it should be used, or has reasonable cause to suspect that it may be used, for the purposes of terrorism.
+
+2 A person commits an offence if he—
+
+a receives money or other property, and
+
+b intends that it should be used, or has reasonable cause to suspect that it may be used, for the purposes of terrorism.
+
+3 A person commits an offence if he—
+
+a provides money or other property, and
+
+b knows or has reasonable cause to suspect that it will or may be used for the purposes of terrorism.
+
+4 In this section a reference to the provision of money or other property is a reference to its being given, lent or otherwise made available, whether or not for consideration.
+
+Use and possession.
+
+16 1 A person commits an offence if he uses money or other property for the purposes of terrorism.
+
+2 A person commits an offence if he—
+
+a possesses money or other property, and
+
+b intends that it should be used, or has reasonable cause to suspect that it may be used, for the purposes of terrorism.
+
+Funding arrangements.
+
+17 A person commits an offence if—
+
+a he enters into or becomes concerned in an arrangement as a result of which money or other property is made available or is to be made available to another, and
+
+b he knows or has reasonable cause to suspect that it will or may be used for the purposes of terrorism.
+
+Insurance against payments made in response to terrorist demands
+
+17A 1 The insurer under an insurance contract commits an offence if—
+
+a the insurer makes a payment under the contract, or purportedly under it,
+
+b the payment is made in respect of any money or other property that has been, or is to be, handed over in response to a demand made wholly or partly for the purposes of terrorism, and
+
+c the insurer or the person authorising the payment on the insurer's behalf knows or has reasonable cause to suspect that the money or other property has been, or is to be, handed over in response to such a demand.
+
+2 If an offence under this section committed by a body corporate is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of—
+
+a a director, manager, secretary or other similar officer of the body corporate, or
+
+b any person who was purporting to act in any such capacity,
+
+that person, as well as the body corporate, is guilty of the offence and liable to be proceeded against and punished accordingly.
+
+3 The reference in subsection (2) to a director, in relation to a body corporate whose affairs are managed by its members, is a reference to a member of the body corporate.
+
+4 If an offence under this section is committed by a Scottish partnership and is proved to have been committed with the consent or connivance of, or to be attributable to any neglect on the part of—
+
+a a partner, or
+
+b any person who was purporting to act in that capacity,
+
+that person, as well as the partnership, is guilty of the offence and liable to be proceeded against and punished accordingly.
+
+5 In this section “insurance contract” means a contract under which one party accepts significant insurance risk from another party (“the policyholder”) by agreeing to compensate the policyholder if a specified uncertain future event adversely affects the policyholder.
+
+Money laundering.
+
+18 1 A person commits an offence if he enters into or becomes concerned in an arrangement which facilitates the retention or control by or on behalf of another person of terrorist property—
+
+a by concealment,
+
+b by removal from the jurisdiction,
+
+c by transfer to nominees, or
+
+d in any other way.
+
+2 It is a defence for a person charged with an offence under subsection (1) to prove that he did not know and had no reasonable cause to suspect that the arrangement related to terrorist property.
+
+Disclosure of information: duty.
+
+19 1 This section applies where a person—
+
+a believes or suspects that another person has committed an offence under any of sections 15 to 18, and
+
+b bases his belief or suspicion on information which comes to his attention—
+
+i in the course of a trade, profession or business, or
+
+ii in the course of his employment (whether or not in the course of a trade, profession or business).
+
+1A But this section does not apply if the information came to the person in the course of a business in the regulated sector.
+
+2 The person commits an offence if he does not disclose to a constable as soon as is reasonably practicable—
+
+a his belief or suspicion, and
+
+b the information on which it is based.
+
+3 It is a defence for a person charged with an offence under subsection (2) to prove that he had a reasonable excuse for not making the disclosure.
+
+4 Where—
+
+a a person is in employment,
+
+b his employer has established a procedure for the making of disclosures of the matters specified in subsection (2), and
+
+c he is charged with an offence under that subsection,
+
+it is a defence for him to prove that he disclosed the matters specified in that subsection in accordance with the procedure.
+
+5 Subsection (2) does not require disclosure by a professional legal adviser of—
+
+a information which he obtains in privileged circumstances, or
+
+b a belief or suspicion based on information which he obtains in privileged circumstances.
+
+6 For the purpose of subsection (5) information is obtained by an adviser in privileged circumstances if it comes to him, otherwise than with a view to furthering a criminal purpose—
+
+a from a client or a client’s representative, in connection with the provision of legal advice by the adviser to the client,
+
+b from a person seeking legal advice from the adviser, or from the person’s representative, or
+
+c from any person, for the purpose of actual or contemplated legal proceedings.
+
+7 For the purposes of subsection (1)(a) a person shall be treated as having committed an offence under one of sections 15 to 18 if—
+
+a he has taken an action or been in possession of a thing, and
+
+b he would have committed an offence under one of those sections if he had been in the United Kingdom at the time when he took the action or was in possession of the thing.
+
+7A The reference to a business in the regulated sector must be construed in accordance with Schedule 3A.
+
+7B The reference to a constable includes a reference to a National Crime Agency officer authorised for the purposes of this section by the Director General of that Agency.
+
+8 A person guilty of an offence under this section shall be liable—
+
+a on conviction on indictment, to imprisonment for a term not exceeding five years, to a fine or to both, or
+
+b on summary conviction, to imprisonment for a term not exceeding six months, or to a fine not exceeding the statutory maximum or to both.
+
+Disclosure of information: permission.
+
+20 1 A person may disclose to a constable—
+
+a a suspicion or belief that any money or other property is terrorist property or is derived from terrorist property;
+
+b any matter on which the suspicion or belief is based.
+
+2 A person may make a disclosure to a constable in the circumstances mentioned in section 19(1) and (2).
+
+3 Subsections (1) and (2) shall have effect notwithstanding any restriction on the disclosure of information imposed by statute or otherwise.
+
+4 Where—
+
+a a person is in employment, and
+
+b his employer has established a procedure for the making of disclosures of the kinds mentioned in subsection (1) and section 19(2),
+
+subsections (1) and (2) shall have effect in relation to that person as if any reference to disclosure to a constable included a reference to disclosure in accordance with the procedure.
+
+5 References to a constable include references to a National Crime Agency officer authorised for the purposes of this section by the Director General of that Agency .
+
+Cooperation with police.
+
+21 1 A person does not commit an offence under any of sections 15 to 18 if he is acting with the express consent of a constable.
+
+2 Subject to subsections (3) and (4), a person does not commit an offence under any of sections 15 to 18 by involvement in a transaction or arrangement relating to money or other property if he discloses to a constable—
+
+a his suspicion or belief that the money or other property is terrorist property, and
+
+b the information on which his suspicion or belief is based.
+
+3 Subsection (2) applies only where a person makes a disclosure—
+
+a after he becomes concerned in the transaction concerned,
+
+b on his own initiative, and
+
+c as soon as is reasonably practicable.
+
+4 Subsection (2) does not apply to a person if—
+
+a a constable forbids him to continue his involvement in the transaction or arrangement to which the disclosure relates, and
+
+b he continues his involvement.
+
+5 It is a defence for a person charged with an offence under any of sections 15(2) and (3) and 16 to 18 to prove that—
+
+a he intended to make a disclosure of the kind mentioned in subsections (2) and (3), and
+
+b there is reasonable excuse for his failure to do so.
+
+6 Where—
+
+a a person is in employment, and
+
+b his employer has established a procedure for the making of disclosures of the same kind as may be made to a constable under subsection (2),
+
+this section shall have effect in relation to that person as if any reference to disclosure to a constable included a reference to disclosure in accordance with the procedure.
+
+7 A reference in this section to a transaction or arrangement relating to money or other property includes a reference to use or possession.
+
+Arrangements with prior consent
+
+21ZA 1 A person does not commit an offence under any of sections 15 to 18 by involvement in a transaction or an arrangement relating to money or other property if, before becoming involved, the person—
+
+a discloses to an authorised officer the person's suspicion or belief that the money or other property is terrorist property and the information on which the suspicion or belief is based, and
+
+b has the authorised officer's consent to becoming involved in the transaction or arrangement.
+
+2 A person is treated as having an authorised officer's consent if before the end of the notice period the person does not receive notice from an authorised officer that consent is refused.
+
+3 The notice period is the period of 7 working days starting with the first working day after the person makes the disclosure.
+
+4 A working day is a day other than a Saturday, a Sunday, Christmas Day, Good Friday or a day that is a bank holiday under the Banking and Financial Dealings Act 1971 (c.80) in the part of the United Kingdom in which the person is when making the disclosure.
+
+5
+In this section “
+authorised officer
+” means a National Crime Agency officer authorised for the purposes of this section by the Director General of that Agency.
+
+6 The reference in this section to a transaction or arrangement relating to money or other property includes a reference to use or possession.
+
+Disclosure after entering into arrangements
+
+21ZB 1 A person does not commit an offence under any of sections 15 to 18 by involvement in a transaction or an arrangement relating to money or other property if, after becoming involved, the person discloses to an authorised officer—
+
+a the person's suspicion or belief that the money or other property is terrorist property, and
+
+b the information on which the suspicion or belief is based.
+
+2 This section applies only where—
+
+a there is a reasonable excuse for the person's failure to make the disclosure before becoming involved in the transaction or arrangement, and
+
+b the disclosure is made on the person's own initiative and as soon as it is reasonably practicable for the person to make it.
+
+3 This section does not apply to a person if—
+
+a an authorised officer forbids the person to continue involvement in the transaction or arrangement to which the disclosure relates, and
+
+b the person continues that involvement.
+
+4
+In this section “
+authorised officer
+” means a National Crime Agency officer authorised for the purposes of this section by the Director General of that Agency.
+
+5 The reference in this section to a transaction or arrangement relating to money or other property includes a reference to use or possession.
+
+Reasonable excuse for failure to disclose
+
+21ZC It is a defence for a person charged with an offence under any of sections 15 to 18 to prove that—
+
+a the person intended to make a disclosure of the kind mentioned in section 21ZA or 21ZB, and
+
+b there is a reasonable excuse for the person's failure to do so.
+
+Failure to disclose: regulated sector
+
+21A 1 A person commits an offence if each of the following three conditions is satisfied.
+
+2 The first condition is that he—
+
+a knows or suspects, or
+
+b has reasonable grounds for knowing or suspecting,
+
+that another person has committed or attempted to commit an offence under any of sections 15 to 18.
+
+3 The second condition is that the information or other matter—
+
+a on which his knowledge or suspicion is based, or
+
+b which gives reasonable grounds for such knowledge or suspicion,
+
+came to him in the course of a business in the regulated sector.
+
+4 The third condition is that he does not disclose the information or other matter to a constable or a nominated officer as soon as is practicable after it comes to him.
+
+5 But a person does not commit an offence under this section if—
+
+a he has a reasonable excuse for not disclosing the information or other matter;
+
+b he is a professional legal adviser or relevant professional adviser and the information or other matter came to him in privileged circumstances ; or
+
+c subsection (5A) applies to him.
+
+5A This subsection applies to a person if—
+
+a the person is employed by, or is in partnership with, a professional legal adviser or relevant professional adviser to provide the adviser with assistance or support,
+
+b the information or other matter comes to the person in connection with the provision of such assistance or support, and
+
+c the information or other matter came to the adviser in privileged circumstances.
+
+6 In deciding whether a person committed an offence under this section the court must consider whether he followed any relevant guidance which was at the time concerned—
+
+a issued by a supervisory authority or any other appropriate body,
+
+b approved by the Treasury, and
+
+c published in a manner it approved as appropriate in its opinion to bring the guidance to the attention of persons likely to be affected by it.
+
+7 A disclosure to a nominated officer is a disclosure which—
+
+a is made to a person nominated by the alleged offender’s employer to receive disclosures under this section, and
+
+b is made in the course of the alleged offender’s employment and in accordance with the procedure established by the employer for the purpose.
+
+8 Information or other matter comes to a professional legal adviser or relevant professional adviser in privileged circumstances if it is communicated or given to him—
+
+a by (or by a representative of) a client of his in connection with the giving by the adviser of legal advice to the client,
+
+b by (or by a representative of) a person seeking legal advice from the adviser, or
+
+c by a person in connection with legal proceedings or contemplated legal proceedings.
+
+9 But subsection (8) does not apply to information or other matter which is communicated or given with a view to furthering a criminal purpose.
+
+10 Schedule 3A has effect for the purpose of determining what is—
+
+a a business in the regulated sector;
+
+b a supervisory authority.
+
+11 For the purposes of subsection (2) a person is to be taken to have committed an offence there mentioned if—
+
+a he has taken an action or been in possession of a thing, and
+
+b he would have committed the offence if he had been in the United Kingdom at the time when he took the action or was in possession of the thing.
+
+12 A person guilty of an offence under this section is liable—
+
+a on conviction on indictment, to imprisonment for a term not exceeding five years or to a fine or to both;
+
+b on summary conviction, to imprisonment for a term not exceeding six months or to a fine not exceeding the statutory maximum or to both.
+
+13 An appropriate body is any body which regulates or is representative of any trade, profession, business or employment carried on by the alleged offender.
+
+14 The reference to a constable includes a reference to a National Crime Agency officer authorised for the purposes of this section by the Director General of that Agency.
+
+15
+In this section “
+relevant professional adviser
+” means an accountant, auditor or tax adviser who is a member of a professional body which is established for accountants, auditors or tax advisers (as the case may be) and which makes provision for—
+
+a testing the competence of those seeking admission to membership of such a body as a condition for such admission; and
+
+b imposing and maintaining professional and ethical standards for its members, as well as imposing sanctions for non-compliance with those standards.
+
+Protected disclosures
+
+21B 1 A disclosure which satisfies the following three conditions is not to be taken to breach any restriction on the disclosure of information (however imposed).
+
+2 The first condition is that the information or other matter disclosed came to the person making the disclosure (the discloser) in the course of a business in the regulated sector.
+
+3 The second condition is that the information or other matter—
+
+a causes the discloser to know or suspect, or
+
+b gives him reasonable grounds for knowing or suspecting,
+
+that another person has committed or attempted to commit an offence under any of sections 15 to 18.
+
+4 The third condition is that the disclosure is made to a constable or a nominated officer as soon as is practicable after the information or other matter comes to the discloser.
+
+5 A disclosure to a nominated officer is a disclosure which—
+
+a is made to a person nominated by the discloser’s employer to receive disclosures under this section, and
+
+b is made in the course of the discloser’s employment and in accordance with the procedure established by the employer for the purpose.
+
+6 The reference to a business in the regulated sector must be construed in accordance with Schedule 3A.
+
+7 The reference to a constable includes a reference to a National Crime Agency officer authorised for the purposes of this section by the Director General of that Agency.
+
+Disclosures to the National Crime Agency
+
+21C 1 Where a disclosure is made under a provision of this Part to a constable, the constable must disclose it in full as soon as practicable after it has been made to a National Crime Agency officer authorised for the purposes of that provision by the Director General of that Agency.
+
+2 Where a disclosure is made under section 21 (cooperation with police) to a constable, the constable must disclose it in full as soon as practicable after it has been made to a National Crime Agency officer authorised for the purposes of this subsection by the Director General of that Agency.
+
+Voluntary disclosures within the regulated sector
+
+21CA 1 A person (A) may disclose information to one or more other persons if—
+
+a conditions 1 to 4 are met, and
+
+b where applicable, condition 5 is also met.
+
+2 Condition 1 is that—
+
+a A is carrying on a business in the regulated sector as a relevant undertaking,
+
+b the information on which the disclosure is based came to A in the course of carrying on that business, and
+
+c the person to whom the information is to be disclosed (or each of them, where the disclosure is to more than one person) is also carrying on a business in the regulated sector as a relevant undertaking (whether or not of the same kind as A).
+
+3 Condition 2 is that—
+
+a a constable has requested A to make the disclosure, or
+
+b the person to whom the information is to be disclosed (or at least one of them, where the disclosure is to more than one person) has requested A to do so.
+
+4 Condition 3 is that, before A makes the disclosure, the required notification has been made to a constable (see section 21CB(5) to (7)).
+
+5 Condition 4 is that A is satisfied that the disclosure of the information will or may assist in determining any matter in connection with—
+
+a a suspicion that a person is involved in the commission of a terrorist financing offence, or
+
+b the identification of terrorist property or of its movement or use.
+
+6 Condition 5 is that, before making the disclosure request, the person making the request (or at least one of them, where the request is made by more than one person) has notified a constable that the request is to be made.
+
+7 Condition 5 does not apply where the disclosure request concerned is made by a constable.
+
+8 A person may disclose information to A for the purposes of making a disclosure request if, and to the extent that, the person has reason to believe that A has in A’s possession information that will or may assist in determining any matter of the kind mentioned in paragraph (a) or (b) of subsection (5).
+
+Section 21CA: disclosure requests and notifications
+
+21CB 1 A disclosure request must—
+
+a state that it is made in connection with—
+
+i a suspicion that a person is involved in the commission of a terrorist financing offence, or
+
+ii the identification of terrorist property or of its movement or use,
+
+b identify the person or property (so far as known),
+
+c describe the information that is sought from A, and
+
+d specify the person or persons to whom it is requested that the information is disclosed.
+
+2 Subsections (3) and (4) apply where the disclosure request is made by a person mentioned in section 21CA(3)(b).
+
+3 If the request states that it is made in connection with a suspicion that a person is involved in the commission of a terrorist financing offence, the request must also—
+
+a set out the grounds for the suspicion, or
+
+b provide such other information as the person making the request thinks appropriate for the purposes of enabling A to determine whether the information requested ought to be disclosed under section 21CA.
+
+4 If the request states that it is made in connection with the identification of terrorist property or of its movement or use, the request must also provide such other information as the person making the request thinks appropriate for the purposes of enabling A to determine whether the information requested ought to be disclosed under section 21CA.
+
+5 A required notification for the purposes of section 21CA(4) must be made—
+
+a in the case of a disclosure request made by a constable, by the person who is to disclose information under section 21CA as a result of the request;
+
+b in the case of a disclosure request made by a person mentioned in section 21CA(3)(b), by the person who made the request.
+
+6 In a case within subsection (5)(a), the required notification must state that information is to be disclosed under section 21CA.
+
+7 In a case within subsection (5)(b), the required notification must—
+
+a state that a disclosure request has been made;
+
+b specify the person to whom the request was made;
+
+c where the disclosure request to which the notification relates is made in connection with a suspicion of a person’s involvement in the commission of a terrorist financing offence, identify the person (so far as known);
+
+d where the disclosure request to which the notification relates is made in connection with the identification of terrorist property or of its movement or use, identify the property and the person who holds it (if known).
+
+8 A notification for the purposes of condition 5 in subsection (6) of section 21CA must—
+
+a state that a disclosure request is to be made;
+
+b specify the person to whom it is to be made;
+
+c describe the information to be sought in the request;
+
+d explain why the request is being made.
+
+Section 21CA: effect on disclosures under section 21A
+
+21CC 1 This section applies if in any proceedings a question arises as to whether the required disclosure has been made—
+
+a by a person (A) who discloses information under section 21CA(1) as a result of a disclosure request,
+
+b by a person (B) who makes a required notification in accordance with section 21CB(5)(b), or
+
+c by any other person (C) to whom A discloses information under section 21CA(1) as a result of that request.
+
+2 The making of a required notification in good faith is to be treated as satisfying any requirement to make the required disclosure on the part of A, B and C.
+
+This is subject to section 21CD(1) to (8).
+
+3 The making of a joint disclosure report in good faith is to be treated as satisfying any requirement to make the required disclosure on the part of the persons who jointly make the report.
+
+This is subject to section 21CD(10).
+
+4 A joint disclosure report is a report to a constable that—
+
+a is made jointly by A and B (whether or not also jointly with other persons to whom A discloses information under section 21CA(1)),
+
+b satisfies the requirements as to content mentioned in subsection (5) or (as the case may be) subsection (6),
+
+c is prepared after the making of a disclosure by A to B under section 21CA(1) in connection with—
+
+i a suspicion of a person’s involvement in the commission of a terrorist financing offence, or
+
+ii the identification of terrorist property or of its movement or use, and
+
+d is sent to the constable before the end of the applicable period.
+
+5 In the case of a joint disclosure report prepared in connection with a suspicion of a person’s involvement in the commission of a terrorist financing offence, the requirements as to content are that the report must—
+
+a explain the extent to which there are continuing grounds to suspect that the person is involved in the commission of the offence,
+
+b identify the person (if known),
+
+c set out the grounds for the suspicion, and
+
+d provide any other information relevant to the matter.
+
+6 In the case of a joint disclosure report prepared in connection with the identification of terrorist property or of its movement or use, the requirements as to content are that the report must—
+
+a explain the extent to which there are continuing grounds to suspect that the property is terrorist property,
+
+b identify the property and the person who holds it (if known),
+
+c provide details of its movement or use (if known), and
+
+d provide any other information relevant to the matter.
+
+7 The applicable period is—
+
+a in a case where the disclosure under section 21CA was made as a result of a request from a constable by virtue of subsection (3)(a) of that section, whatever period may be specified by the constable when making the request;
+
+b in a case where the disclosure was made as a result of a request from another person by virtue of subsection (3)(b) of that section, the period of 28 days beginning with the day on which the notification is made for the purposes of condition 3 in section 21CA(4).
+
+8 A constable may vary the period of 28 days (whether by lengthening or shortening it) by giving written notice to the person who made the required notification.
+
+9 A joint disclosure report must be—
+
+a approved by the nominated officer of each person that jointly makes the report, and
+
+b signed by the nominated officer on behalf of each such person.
+
+If there is no nominated officer the report must be approved and signed by another senior officer.
+
+10 References in this section to A, B or C include—
+
+a a nominated officer acting on behalf of A, B or C, and
+
+b any other person who is an employee, officer or partner of A, B or C.
+
+Limitations on application of section 21CC(2) and (3)
+
+21CD 1 Subsections (2) and (3) apply in a case where the required notification is made by A (notification made as a result of disclosure request received from a constable).
+
+2 Section 21CC(2) has effect in the case of A, B or C only so far as relating to—
+
+a the suspicion in connection with which the required notification is made, and
+
+b matters known, suspected or believed as a result of the making of the disclosure request concerned.
+
+3 Accordingly, section 21CC(2) does not remove any requirement to make the required disclosure in relation to anything known, suspected or believed that does not result only from the making of the disclosure request.
+
+4 Subsections (5) to (8) apply in a case where the required notification is made by B (notification made as a result of disclosure request received from another undertaking in the regulated sector).
+
+5 Section 21CC(2) has effect in the case of A or C only so far as relating to—
+
+a the suspicion in connection with which the notification by B is made, and
+
+b matters known, suspected or believed by A or C as a result of the making of that notification.
+
+6 Accordingly, section 21CC(2) does not remove any requirement to make the required disclosure in relation to anything known, suspected or believed that does not result only from the making of the notification.
+
+7 Section 21CC(2) has effect in the case of B only so far as relating to—
+
+a the suspicion in connection with which the notification is made, and
+
+b matters known, suspected or believed by B at the time of the making of the notification.
+
+8 If a joint disclosure report is not made before the end of the applicable period (whether the required notification was made by A or B), section 21CC(2)—
+
+a has effect only so far as relating to any requirement to make the required disclosure that would have otherwise arisen within that period, and
+
+b does not remove a requirement to make the required disclosure so far as arising after the end of that period on the part of any person in respect of matters that may become known, suspected or believed by the person after the time when the required notification was made.
+
+9 If a joint disclosure report is not made before the end of the applicable period, the person who made the required notification must notify a constable that a report is not being made as soon as reasonably practicable after the period ends.
+
+10 Section 21CC(3) has effect only so far as relating to—
+
+a the suspicion in connection with which the report is made, and
+
+b matters known, suspected or believed at the time of the making of the report.
+
+11 Terms used in this section have the same meanings as in section 21CC.
+
+Section 21CA: supplementary
+
+21CE 1 A relevant disclosure made in good faith does not breach—
+
+a an obligation of confidence owed by the person making the disclosure, or
+
+b any other restriction on the disclosure of information,
+
+however imposed.
+
+2 But a relevant disclosure may not include information obtained from a UK law enforcement agency unless that agency consents to the disclosure.
+
+3 In a case where a person is acting on behalf of another (“the undertaking”) as a nominated officer—
+
+a a relevant disclosure by the undertaking must be made by the nominated officer on behalf of the undertaking, and
+
+b a relevant disclosure to the undertaking must be made to that officer.
+
+4 Subsection (1) applies whether or not the conditions in section 21CA were met in respect of the disclosure if the person making the disclosure did so in the reasonable belief that the conditions were met.
+
+5 In this section—
+
+“relevant disclosure” means any disclosure made in compliance, or intended compliance, with section 21CA;
+
+“UK law enforcement agency” means—
+
+the National Crime Agency;
+
+a police force in England, Scotland, Northern Ireland or Wales;
+
+any other person operating in England, Scotland, Northern Ireland or Wales charged with the duty of preventing, detecting, investigating or prosecuting offences.
+
+Sections 21CA to 21CE: interpretation
+
+21CF 1 This section applies for the purposes of sections 21CA to 21CE.
+
+2 References to a constable include references to a National Crime Agency officer authorised for those purposes by the Director General of that Agency.
+
+3 References to a business in the regulated sector are to be construed in accordance with Schedule 3A.
+
+4 “Disclosure request” means a request made for the purposes of condition 2 in section 21CA(3).
+
+5 “Nominated officer” means a person nominated to receive disclosures under section 21A.
+
+6 “Relevant undertaking” means any of the following—
+
+a a credit institution;
+
+b a financial institution;
+
+c a professional legal adviser;
+
+d a relevant professional adviser;
+
+e other persons (not within paragraphs (a) to (d)) whose business consists of activities listed in paragraph 1(1) of Schedule 3A.
+
+7 “Required disclosure” means a disclosure that is made—
+
+a to a constable in connection with a suspicion that a person is involved in the commission of a terrorist financing offence, and
+
+b for the purposes of avoiding the commission of an offence under section 21A by virtue of not satisfying the third condition in subsection (4) of that section.
+
+8 “Required notification” means a notification made for the purposes of condition 3 in section 21CA(4).
+
+9 For the purposes of subsection (6)—
+
+a “credit institution” has the same meaning as in Schedule 3A;
+
+b “financial institution” means an undertaking that carries on a business in the regulated sector by virtue of any of paragraphs (b) to (i) of paragraph 1(1) of that Schedule;
+
+c “relevant professional adviser” has the meaning given by section 21H(5).
+
+10 “Terrorist financing offence” means an offence under any of sections 15 to 18.
+
+Tipping off: regulated sector
+
+21D 1 A person commits an offence if—
+
+a the person discloses any matter within subsection (2);
+
+b the disclosure is likely to prejudice any investigation that might be conducted following the disclosure referred to in that subsection; and
+
+c the information on which the disclosure is based came to the person in the course of a business in the regulated sector.
+
+2 The matters are that the person or another person has made a disclosure under a provision of this Part—
+
+a to a constable,
+
+b in accordance with a procedure established by that person's employer for the making of disclosures under that provision,
+
+c to a nominated officer, or
+
+d to a National Crime Agency officer authorised for the purposes of that provision by the Director General of that Agency,
+
+of information that came to that person in the course of a business in the regulated sector.
+
+3 A person commits an offence if—
+
+a the person discloses that an investigation into allegations that an offence under this Part has been committed is being contemplated or is being carried out;
+
+b the disclosure is likely to prejudice that investigation; and
+
+c the information on which the disclosure is based came to the person in the course of a business in the regulated sector.
+
+4 A person guilty of an offence under this section is liable—
+
+a on summary conviction to imprisonment for a term not exceeding three months, or to a fine not exceeding level 5 on the standard scale, or to both;
+
+b on conviction on indictment to imprisonment for a term not exceeding two years, or to a fine, or to both.
+
+5 This section is subject to—
+
+a section 21E (disclosures within an undertaking or group etc),
+
+b section 21F (other permitted disclosures between institutions etc), and
+
+c section 21G (other permitted disclosures etc).
+
+Disclosures within an undertaking or group etc
+
+21E 1 An employee, officer or partner of an undertaking does not commit an offence under section 21D if the disclosure is to an employee, officer or partner of the same undertaking.
+
+2 A person does not commit an offence under section 21D in respect of a disclosure by a credit institution or a financial institution if—
+
+a the disclosure is to a credit institution or a financial institution,
+
+b the institution to whom the disclosure is made is situated in the United Kingdom or an EEA state or in a country or territory imposing equivalent money laundering requirements, and
+
+c both the institution making the disclosure and the institution to whom it is made belong to the same group.
+
+3
+In subsection (2)
+“
+group
+” has the same meaning as in Directive
+2002/87/EC
+of the European Parliament and of the Council of 16
+th
+December 2002
+
+on the supplementary supervision of credit institutions, insurance undertakings and investment firms in a financial conglomerate.
+
+4 A professional legal adviser or a relevant professional adviser does not commit an offence under section 21D if—
+
+a the disclosure is to a professional legal adviser or a relevant professional adviser,
+
+b both the person making the disclosure and the person to whom it is made carry on business in the United Kingdom or an EEA state or in a country or territory imposing equivalent money laundering requirements, and
+
+c those persons perform their professional activities within different undertakings that share common ownership, management or control.
+
+Other permitted disclosures between institutions etc
+
+21F 1 This section applies to a disclosure—
+
+a by a credit institution to another credit institution,
+
+b by a financial institution to another financial institution,
+
+c by a professional legal adviser to another professional legal adviser, or
+
+d by a relevant professional adviser of a particular kind to another relevant professional adviser of the same kind.
+
+2 A person does not commit an offence under section 21D in respect of a disclosure to which this section applies if—
+
+a the disclosure relates to—
+
+i a client or former client of the institution or adviser making the disclosure and the institution or adviser to whom it is made,
+
+ii a transaction involving them both, or
+
+iii the provision of a service involving them both;
+
+b the disclosure is for the purpose only of preventing an offence under this Part of this Act;
+
+c the institution or adviser to whom the disclosure is made is situated in the United Kingdom or an EEA state or in a country or territory imposing equivalent money laundering requirements; and
+
+d the institution or adviser making the disclosure and the institution or adviser to whom it is made are subject to equivalent duties of professional confidentiality and the protection of personal data (within the meaning of Parts 5 to 7 of the Data Protection Act 2018 (see section 3(2) and (14) of that Act))
+.
+
+Other permitted disclosures etc
+
+21G 1 A person does not commit an offence under section 21D if the disclosure is—
+
+a to the authority that is the supervisory authority for that person by virtue of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017; ...
+
+aa made in good faith by virtue of section 21CA (disclosures within the regulated sector); or
+
+b for the purpose of—
+
+(i) the detection, investigation or prosecution of a criminal offence (whether in the United Kingdom or elsewhere),
+
+(ii) an investigation under the Proceeds of Crime Act 2002, or
+
+(iii) the enforcement of any order of a court under that Act.
+
+2 A professional legal adviser or a relevant professional adviser does not commit an offence under section 21D if the disclosure—
+
+a is to the adviser's client, and
+
+b is made for the purpose of dissuading the client from engaging in conduct amounting to an offence.
+
+3 A person does not commit an offence under section 21D(1) if the person does not know or suspect that the disclosure is likely to have the effect mentioned in section 21D(1)(b).
+
+4 A person does not commit an offence under section 21D(3) if the person does not know or suspect that the disclosure is likely to have the effect mentioned in section 21D(3)(b).
+
+Interpretation of sections 21D to 21G
+
+21H 1 The references in sections 21D to 21G—
+
+a to a business in the regulated sector, and
+
+b to a supervisory authority,
+
+are to be construed in accordance with Schedule 3A.
+
+2 In those sections—
+
+“
+credit institution
+” has the same meaning as in Schedule 3A;
+
+“
+financial institution
+” means an undertaking that carries on a business in the regulated sector by virtue of any of paragraphs (b) to (i) of paragraph 1(1) of that Schedule.
+
+3 References in those sections to a disclosure by or to a credit institution or a financial institution include disclosure by or to an employee, officer or partner of the institution acting on its behalf.
+
+4
+For the purposes of those sections a country or territory imposes “equivalent money laundering requirements” if it imposes requirements equivalent to those laid down in Directive 2015/849/EU
+of the European Parliament and of the Council of 20th May 2015
+
+on the prevention of the use of the financial system for the purpose of money laundering and terrorist financing, as amended by Directive 2018/843 of the European Parliament and of the Council of 30th May 2018.
+
+5
+In those sections “
+relevant professional adviser
+” means an accountant, auditor or tax adviser who is a member of a professional body which is established for accountants, auditors or tax advisers (as the case may be) and which makes provision for—
+
+a testing the competence of those seeking admission to membership of such a body as a condition for such admission; and
+
+b imposing and maintaining professional and ethical standards for its members, as well as imposing sanctions for non-compliance with those standards.
+
+Penalties.
+
+22 A person guilty of an offence under any of sections 15 to 18 shall be liable—
+
+a on conviction on indictment, to imprisonment for a term not exceeding 14 years, to a fine or to both, or
+
+b on summary conviction, to imprisonment for a term not exceeding six months, to a fine not exceeding the statutory maximum or to both.
+
+Meaning of “employment”
+
+22A In sections 19 to 21B—
+
+a
+“
+employment
+” means any employment (whether paid or unpaid) and includes—
+
+i work under a contract for services or as an office-holder,
+
+ii work experience provided pursuant to a training course or programme or in the course of training for employment, and
+
+iii voluntary work;
+
+b “employer” has a corresponding meaning.
+
+Information orders
+
+Information orders
+
+22B 1 A magistrates’ court or (in Scotland) the sheriff may, on an application made by a law enforcement officer, make an information order if satisfied that either condition 1 or condition 2 is met.
+
+1A A magistrates’ court or (in Scotland) the sheriff may, on an application made—
+
+a in the case of a magistrates’ court, by the Director General of the National Crime Agency or an authorised NCA officer, and
+
+b in the case of the sheriff, by a procurator fiscal,
+
+make an information order if satisfied that either condition 3 or condition 4 is met.
+
+2 The application must—
+
+a specify or describe the information sought under the order, and
+
+b specify the person from whom the information is sought (“the respondent”).
+
+3 An information order is an order requiring the respondent to provide—
+
+a the information specified or described in the application for the order, or
+
+b such other information as the court or sheriff making the order thinks appropriate,
+
+so far as the information is in the possession, or under the control, of the respondent.
+
+4 Condition 1 for the making of an information order is met if—
+
+a the information required to be given under the order would relate to a matter arising from a disclosure made under section 21A,
+
+b the respondent is the person who made the disclosure or is otherwise carrying on a business in the regulated sector,
+
+c the information would assist in—
+
+i investigating whether a person is involved in the commission of an offence under any of sections 15 to 18 or in determining whether an investigation of that kind should be started, or
+
+ii identifying terrorist property or its movement or use, and
+
+d it is reasonable in all the circumstances for the information to be provided.
+
+5 Condition 2 for the making of an information order is met if—
+
+a the information required to be given under the order would relate to a matter arising from a disclosure made under a corresponding disclosure requirement,
+
+b an external request has been made to the National Crime Agency for the provision of information in connection with that disclosure,
+
+c the respondent is carrying on a business in the regulated sector,
+
+d the information is likely to be of substantial value to the authority that made the external request in determining any matter in connection with the disclosure, and
+
+e it is reasonable in all the circumstances for the information to be provided.
+
+6 For the purposes of subsection (5), “external request” means a request made by an authority of a foreign country which has responsibility in that country for carrying out investigations into whether a corresponding terrorist financing offence has been committed.
+
+6A Condition 3 for the making of an information order is met if—
+
+a the information would assist an authorised NCA officer to conduct—
+
+i operational analysis of information that is relevant to terrorist financing or suspected terrorist financing, or
+
+ii strategic analysis identifying trends or patterns in the conduct of terrorist financing, or systemic deficiencies or vulnerabilities which have been, are being or are likely to be, exploited for the purposes of terrorist financing,
+
+for the purposes of the criminal intelligence function of the National Crime Agency so far as it relates to terrorist financing,
+
+b the respondent is a person carrying on a business in the regulated sector,
+
+c where the application for the order is made to a magistrates’ court, the person making the application has had regard to the code of practice under section 22F,
+
+d where the application for the order is made to the sheriff—
+
+i the application is made by a procurator fiscal at the request of the Director General of the National Crime Agency or an authorised NCA officer, and
+
+ii the person making that request has had regard to the code of practice under section 22F, and
+
+e it is reasonable in all the circumstances for the information to be provided.
+
+6B Condition 4 for the making of an information order is met if—
+
+a a request has been made by a foreign FIU to the National Crime Agency for the provision of the information required to be given under the order,
+
+b an authorised NCA officer has reasonable grounds to believe that the request was made only for the purpose of assisting the foreign FIU to conduct one or both of the following—
+
+i operational analysis of information that is relevant to terrorist financing or suspected terrorist financing, or
+
+ii strategic analysis identifying trends or patterns in the conduct of terrorist financing, or systematic deficiencies or vulnerabilities which have been, are being or are likely to be, exploited for the purposes of terrorist financing,
+
+and that the information is likely to be of substantial value to the foreign FIU in carrying out such analysis,
+
+c the provision of the information by the National Crime Agency to the foreign FIU would be for the purposes of the criminal intelligence function of the National Crime Agency, so far as it relates to terrorist financing,
+
+d the respondent is a person carrying on a business in the regulated sector,
+
+e where the application for the order is made to a magistrates’ court, the person making the application has had regard to the code of practice under section 22F,
+
+f where the application for the order is made to the sheriff—
+
+i the application is made by a procurator fiscal at the request of the Director General of the National Crime Agency or an authorised NCA officer, and
+
+ii the person making that request has had regard to the code of practice under section 22F, and
+
+g it is reasonable in all the circumstances for the information to be provided.
+
+7 An information order must specify—
+
+a how the information required under the order is to be provided, and
+
+b the date by which it is to be provided.
+
+8 If a person fails to comply with an information order made by a magistrates’ court, the magistrates’ court may order the person to pay an amount not exceeding £5,000.
+
+9 The sum mentioned in subsection (8) is to be treated as adjudged to be paid by a conviction of the court for the purposes of the Magistrates’ Courts Act 1980 or (as the case may be) the Magistrates’ Courts (Northern Ireland) Order 1981 (S.I. 1981/1675 (N.I. 26)).
+
+10 In order to take account of changes in the value of money the Secretary of State may by regulations made by statutory instrument substitute another sum for the sum for the time being specified in subsection (8).
+
+11 A statutory instrument containing regulations under subsection (10) is subject to annulment in pursuance of a resolution of either House of Parliament.
+
+12 A law enforcement officer who is a constable, a National Crime Agency officer or a counter-terrorism financial investigator may not make an application under this section in reliance on Condition 1 or 2 unless the officer is a senior law enforcement officer or is authorised to do so by a senior law enforcement officer.
+
+13 Schedule 3A has effect for the purposes of this section in determining what is a business in the regulated sector.
+
+14 In this section—
+
+“authorised NCA officer” means an officer of the National Crime Agency authorised by the Director General (whether generally or specifically) for the purposes of this section;
+
+“corresponding disclosure requirement” means a requirement to make a disclosure under the law of the foreign country concerned that corresponds to a requirement imposed by virtue of this Part;
+
+“corresponding terrorist financing offence” means an offence under the law of the foreign country concerned that would, if done in the United Kingdom, constitute an offence under any of sections 15 to 18;
+
+“the criminal intelligence function” has the meaning given by section 1(5) of the Crime and Courts Act 2013;
+
+“foreign country” means a country or territory outside the United Kingdom;
+
+“foreign FIU” means a body in a foreign country carrying out the functions of a financial intelligence unit within the meaning of Recommendation 29 of the Financial Action Task Force (as that Recommendation has effect from time to time);
+
+“law enforcement officer” means—
+
+a constable,
+
+a National Crime Agency officer authorised for the purposes of this section by the Director General of that Agency,
+
+a counter-terrorism financial investigator, or
+
+a procurator fiscal;
+
+“senior law enforcement officer” means—
+
+a police officer of at least the rank of superintendent;
+
+the Director General of the National Crime Agency;
+
+any other National Crime Agency officer authorised by the Director General (whether generally or specifically) for this purpose.
+
+“terrorist financing” means—
+
+for the purposes of subsection (6A), an act which constitutes an offence under any of sections 15 to 18;
+
+for the purposes of subsection (6B), an act which constitutes a corresponding terrorist financing offence.
+
+Statements
+
+22C 1 A statement made by a person in response to an information order may not be used in evidence against the person in criminal proceedings.
+
+2 Subsection (1) does not apply—
+
+a in the case of proceedings under this Part,
+
+b on a prosecution for perjury, or
+
+c on a prosecution for some other offence where, in giving evidence, the person makes a statement inconsistent with the statement mentioned in subsection (1).
+
+3 A statement may not be used by virtue of subsection (2)(c) unless—
+
+a evidence relating to it is adduced, or
+
+b a question relating to it is asked,
+
+by or on behalf of the person in the proceedings arising out of the prosecution.
+
+4 In subsection (2)(b) the reference to a prosecution for perjury is—
+
+a in the case of England and Wales, a reference to a prosecution for an offence under section 5 of the Perjury Act 1911;
+
+b in the case of Northern Ireland, a reference to a prosecution for an offence under Article 10 of the Perjury (Northern Ireland) Order 1979 (S.I. 1979/1714 (N.I. 19)).
+
+Appeals
+
+22D 1 An appeal from a decision on an application for an information order lies to the relevant appeal court.
+
+2 An appeal under this section lies at the instance of any person who was a party to the proceedings on the application.
+
+3 The “relevant appeal court” is—
+
+a the Crown Court, in the case of a decision made by a magistrates’ court in England and Wales;
+
+b a county court, in the case of a decision made by a magistrates’ court in Northern Ireland;
+
+c the Sheriff Appeal Court, in the case of a decision made by the sheriff.
+
+4 On an appeal under this section the relevant appeal court may—
+
+a make or (as the case may be) discharge an information order, or
+
+b vary the order.
+
+Supplementary
+
+22E 1 An information order does not confer the right to require a person to provide privileged information.
+
+2 “Privileged information” is information which a person would be entitled to refuse to provide on grounds of legal professional privilege in proceedings in the High Court or, in Scotland, legal privilege as defined by section 412 of the Proceeds of Crime Act 2002.
+
+3 Information provided in pursuance of an information order is not to be taken to breach any restriction on the disclosure of information (however imposed).
+
+4 An application for an information order may be heard and determined in private.
+
+5 Rules of court may make provision as to the practice and procedure to be followed in connection with proceedings relating to ... information orders.
+
+Code of practice about certain information orders
+
+22F 1 The Secretary of State must make a code of practice in connection with the exercise of the following functions by the Director General of the National Crime Agency or an authorised NCA officer—
+
+a the making of an application to the magistrates’ court for an information order under section 22B(1A) (information orders made in reliance on Condition 3 or 4 in section 22B being met);
+
+b the making of a request to a procurator fiscal for the procurator fiscal to apply for an information order under section 22B(1A).
+
+2 Where the Secretary of State proposes to issue a code of practice the Secretary of State must—
+
+a publish a draft,
+
+b consider any representations made about the draft, and
+
+c if the Secretary of State thinks appropriate, modify the draft in the light of any such representations.
+
+3 A requirement in paragraph (a), (b) or (c) of subsection (2) may be satisfied by the carrying out of the action required by the paragraph in question before this section comes into force.
+
+4 The Secretary of State must lay a draft of the code before Parliament.
+
+5 When the Secretary of State has laid a draft of the code before Parliament the Secretary of State may bring it into operation by regulations.
+
+6 The Secretary of State may revise the whole or any part of the code and issue the code as revised; and subsections (2) to (5) apply to a revised code as they apply to the original code.
+
+7 A failure by a person to comply with a provision of the code does not of itself make the person liable to criminal or civil proceedings.
+
+8 The code is admissible in evidence in criminal or civil proceedings and is to be taken into account by a court or tribunal in any case in which it appears to the court or tribunal to be relevant.
+
+9 A code of practice made under this section may be combined with a code of practice under section 339ZL of the Proceeds of Crime Act 2002 (code of practice relating to certain information orders under section 339ZH of that Act).
+
+10 In this section “authorised NCA officer” has the meaning given in section 22B(14).
+
+Forfeiture
+
+Forfeiture: terrorist property offences
+
+23 1 The court by or before which a person is convicted of an offence under any of sections 15 to 18 may make a forfeiture order in accordance with the provisions of this section.
+
+2 Where a person is convicted of an offence under section 15(1) or (2) or 16, the court may order the forfeiture of any money or other property which, at the time of the offence, the person had in their possession or under their control and which—
+
+a had been used for the purposes of terrorism, or
+
+b they intended should be used, or had reasonable cause to suspect might be used, for those purposes.
+
+3 Where a person is convicted of an offence under section 15(3) the court may order the forfeiture of any money or other property which, at the time of the offence, the person had in their possession or under their control and which—
+
+a had been used for the purposes of terrorism, or
+
+b which, at that time, they knew or had reasonable cause to suspect would or might be used for those purposes.
+
+4 Where a person is convicted of an offence under section 17 or 18 the court may order the forfeiture of any money or other property which, at the time of the offence, the person had in their possession or under their control and which—
+
+a had been used for the purposes of terrorism, or
+
+b was, at that time, intended by them to be used for those purposes.
+
+5 Where a person is convicted of an offence under section 17 the court may order the forfeiture of the money or other property to which the arrangement in question related, and which—
+
+a had been used for the purposes of terrorism, or
+
+b at the time of the offence, the person knew or had reasonable cause to suspect would or might be used for those purposes.
+
+5A Where a person is convicted of an offence under section 17A the court may order the forfeiture of the amount paid under, or purportedly under, the insurance contract.
+
+6 Where a person is convicted of an offence under section 18 the court may order the forfeiture of the money or other property to which the arrangement in question related.
+
+7 Where a person is convicted of an offence under any of sections 15 to 18, the court may order the forfeiture of any money or other property which wholly or partly, and directly or indirectly, is received by any person as a payment or other reward in connection with the commission of the offence.
+
+Forfeiture: other terrorism offences and offences with a terrorist connection
+
+23A 1 The court by or before which a person is convicted of an offence to which this section applies may order the forfeiture of any money or other property in relation to which the following conditions are met—
+
+a that it was, at the time of the offence, in the possession or control of the person convicted; and
+
+b that—
+
+i it had been used for the purposes of terrorism,
+
+ii it was intended by that person that it should be used for the purposes of terrorism, or
+
+iii the court believes that it will be used for the purposes of terrorism unless forfeited.
+
+2 This section applies to an offence under—
+
+a any of the following provisions of this Act—
+
+section 54 (weapons training);
+
+section 57, 58 or 58A (possessing things and collecting information for the purposes of terrorism);
+
+section 58B (entering or remaining in a designated area);
+
+section 59, 60 or 61 (inciting terrorism outside the United Kingdom);
+
+b any of the following provisions of Part 1 of the Terrorism Act 2006 (c. 11)—
+
+section 2 (dissemination of terrorist publications);
+
+section 5 (preparation of terrorist acts);
+
+section 6 (training for terrorism);
+
+sections 9 to 11 (offences involving radioactive devices or materials).
+
+3 This section applies to any ancillary offence (as defined in section 94 of the Counter-Terrorism Act 2008) in relation to an offence listed in subsection (2).
+
+4 This section also applies to an offence ... as to which—
+
+a in England and Wales, the court dealing with the offence has determined, in accordance with section 30 of the Counter-Terrorism Act 2008 or section 69 of the Sentencing Code, that the offence has a terrorist connection;
+
+b in Scotland, it has been proved, in accordance with section 31 of that Act, that the offence has a terrorist connection.
+
+5 The Secretary of State may by order amend subsection (2).
+
+6 An order adding an offence to subsection (2) applies only in relation to offences committed after the order comes into force.
+
+Forfeiture: supplementary provisions
+
+23B 1 Before making an order under section 23 or 23A, a court must give an opportunity to be heard to any person, other than the convicted person, who claims to be the owner or otherwise interested in anything which can be forfeited under that section.
+
+2 In considering whether to make an order under section 23 or 23A in respect of any property, a court shall have regard to—
+
+a the value of the property, and
+
+b the likely financial and other effects on the convicted person of the making of the order (taken together with any other order that the court contemplates making).
+
+3 A court in Scotland must not make an order under section 23 or 23A except on the application of the prosecutor—
+
+a in proceedings on indictment, when the prosecutor moves for sentence, and
+
+b in summary proceedings, before the court sentences the accused;
+
+and for the purposes of any appeal or review, an order under either of those sections made by a court in Scotland is a sentence.
+
+4 Schedule 4 makes further provision in relation to forfeiture orders under section 23 or 23A.
+
+Seizure of terrorist cash
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+24 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+25 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+26 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+27 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+28 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+29 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+30 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+31
+
+### Annotations
+
+The amendment annotations printed in the legislation.gov.uk XML are omitted from this copy. For the current text and its amendment history, open the official revised version at https://www.legislation.gov.uk/ukpga/2000/11/part/III.
+
+## Legal professional privilege when working in-house - Guidance
+
+Source. Publisher: Solicitors Regulation Authority (SRA) | Title: Legal professional privilege when working in-house - Guidance | URL: https://www.sra.org.uk/solicitors/guidance/professional-privilege-in-house/ | Edition / in-force date as printed: Updated 23 October 2026 (Date first published: 18 November 2024) | Status: non-binding SRA guidance | Retrieved: 2026-12-18 | Method: automated download; converted with HTML strip (site navigation removed) | SHA-256 of original: 8041cf032f866990198f459a741b1bd17f24feab2c7e2d67c7de2ced3a77c784 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+
+Status
+
+This guidance does not set out any new regulatory standards or requirements beyond those in our current Standards and Regulations. We will have regard to it when exercising our regulatory functions.
+
+Who is this guidance for?
+
+This guidance is for in-house solicitors, Registered European Lawyers and Registered Foreign Lawyers that we regulate. Where we use the term solicitors in this document this includes Registered European Lawyers and Registered Foreign Lawyers.
+
+Purpose of this guidance
+
+This guidance is to help you understand the key issues that in-house solicitors face when considering legal professional privilege (privilege) and how you can navigate them. This guidance does not provide a full examination of the law of privilege however, it is intended as a starting point to explore specific questions relevant to solicitors when working in house.
+
+Legal advice given by in-house solicitors will attract privilege in the same way as any other solicitor. Case law has shown that the scope of privilege in the in-house context is more complex than in private practice. You will need to pay particular attention to:
+
+identifying the client in relation to any given instructions
+
+understanding what communications attract privilege, particularly when your role and any given communications can mix both legal and non-legal elements
+
+when privilege can be lost or in fact never existed.
+
+Finally, we set out steps you can take when you want to report wrongdoing within your client and/or it is seeking to withhold material that is not privileged.
+
+The purpose of legal professional privilege
+
+Legal professional privilege is a fundamental legal right which, when properly applied, allows a party to withhold disclosure of certain communications and documents. It flows from the established relationship of trust that exists between a client and their lawyer. Clients must be able to speak openly with their lawyer in order that they can receive the best advice and do so knowing that those communications, in specific contexts (described further below), will not be disclosed without their consent. It is important to note that not all communications and documents will be privileged.
+
+Confidentiality as a precondition of privilege
+
+Communications and documents must be confidential for privilege to be engaged. However, if a document or communication has been disclosed and the disclosure was not on confidential terms, then both confidentiality and privilege will be lost (see below).
+
+Types of privilege
+
+Privilege has two distinct limbs (i) litigation privilege and (ii) legal advice privilege.
+
+Litigation privilege covers confidential communications between the client, their lawyer and third parties for the purpose of pursuing or defending actual or proposed litigation. It is well established that:
+
+the litigation must be in progress or reasonably in contemplation. The question of whether litigation is reasonably in contemplation will be fact specific and the court will look at the facts as a whole.
+
+the communications must be made with the sole or dominant (main) purpose of pursuing/defending litigation or collecting evidence for use in the litigation. Where a document is not created for a sole purpose (that is because it deals with a mix of issues), then careful consideration must be given to each of the reasons for its creation to decide if there is one dominant purpose.
+
+the litigation must be adversarial, not investigative or inquisitorial.
+
+You do not need a lawyer to be involved for litigation privilege to apply; the communications can be between a client and a third party. It is the litigation itself that triggers the privilege, not the involvement of a lawyer.
+
+Legal advice privilege
+
+Legal advice privilege (LAP) covers confidential communications between a client and lawyer, made for the dominant (main) purpose of giving or receiving legal advice.
+
+This limb of privilege will apply in circumstances where no litigation is in progress or contemplated at the time the communications or documents are created.
+
+Identifying when LAP is engaged will usually be straightforward for external legal advisers and this may be the basis on which your client understands privilege. However, given the varied roles that an in-house lawyer might fulfil, and the way in which we communicate in business and within client organisations (for instance multi-addressee emails), identifying if LAP applies when you are an in-house solicitor can be a complex question.
+
+Whether the dominant purpose of the document or communication is the giving or receiving of legal advice will be fact specific. Case law tells us that:
+
+the communication must be made 'in a legal context' but otherwise 'legal advice' is widely defined. Legal advice relates to the rights, liabilities, obligations or remedies of the client either under private law or under public law. It is wider than telling the client about the law – it can include what should prudently and sensibly be done in the relevant legal context.
+
+Once a legal context is established, LAP applies, not only to communications which expressly seek or give legal advice but also to the 'continuum of communications' between a lawyer and client aimed at keeping both informed so that advice may be sought and given as required. In practice, this would include continuing discussions which might not be prefaced by a formal request for legal advice, as it will usually be implied in the relationship that the lawyer will at each stage (whether or not explicitly asked) provide appropriate advice.
+
+the court will examine documents and communications individually – therefore you must not take a 'broadbrush' approach to considering if privilege applies. For example, it has been held that it is not possible to claim LAP for pre-existing documents merely because they are attached to emails sent between lawyer and client for the purpose of legal advice – each document would need to be assessed individually (Financial Reporting Council Ltd v Sports Direct International plc [2018] EWHC 2284 ch). Where group emails are sent, the fact that an in-house lawyer is on the distribution list is not sufficient to assert privilege across the entirety of the email exchanges. While your response as an in-house solicitor may be privileged, each individual exchange must be considered separately. For example, exchanges between board members about a potential settlement where there is no connection to legal advice from you, will not be privileged, even if you are copied in to see.
+
+LAP will not usually apply where the communications are for non-legal purposes such as pure strategic or commercial advice. For example, where you are involved in a conversation about the commerciality of a deal you will want to consider if your involvement falls into the category of a lawyer acting in the course of their professional duties and providing legal advice. The analogy from Jet2 was to consider whether the lawyer was being asked 'to put on legal spectacles' when reading, considering and commenting on material.
+
+LAP applies not only to the document from the lawyer containing the advice and the client's own written record of advice but in some circumstances it will also apply to communications passing on, considering or applying that advice internally. For example, sharing the privileged advice with a company's board of directors, or with employees if they need the advice for the purpose of their work. However, this will not always apply. For example, privilege may not attract to board minutes which document discussion regarding legal advice. And caution should be taken when sharing the advice outside of the client group to avoid loss of confidentiality and therefore privilege, or inadvertent waiver of privilege (see further below).
+
+Information collected by a client from third parties for the purpose of instructing lawyers is not covered by LAP.
+
+Understanding when LAP arises is particularly important in the in-house context. This only relates to communications between the client and the lawyer (see above). In the in-house context this is limited to your colleagues who are authorised to request and receive legal advice on the client's behalf. We refer to them as the client group – importantly they are not the client (see above).
+
+In order to assist you in identifying your client group to determine if privilege attaches to your communications you might wish to consider:
+
+putting in place a system to record (and keep updated) who is generally authorised to obtain and receive legal advice on matters within your organisation
+
+developing a legal advice request form that asks the requestor to confirm that they are authorised to instruct you and seek legal advice
+
+putting in place special arrangements for specific matters (such as during internal investigations) to designate who is specifically authorised to obtain and receive legal advice.
+
+There will be occasions where you as the in-house lawyer seek and receive advice from external lawyers. In this case you should consider.
+
+who is the external lawyer's client for that instruction and what role you are playing in the matter. Where relevant you should document that you have authorisation from the client to seek and obtain legal advice.
+
+whether any information gathering exercise you are undertaking is captured by litigation privilege. If your role is that of client, then it will be – but you should not assume that this is the case.
+
+The 'iniquity exception'
+
+There may be circumstances where an in-house solicitor believes they are being used by their client, or a third party to perpetrate a crime or a fraud, and, by analogy, any other misconduct akin to fraud. This is known as the 'iniquity exception' to privilege. It is also possible that the client will be used (unwittingly) by a third party as an instrument of fraud and that too will come within the iniquity exception: knowledge of the iniquity, or active participation in it, are not required for the exception to be invoked.
+
+No duty of confidence will exist in these circumstances. This prevents such a communication from attracting legal professional privilege
+
+The iniquity exception to privilege is subject to case law and where you consider that this may apply you may wish to consider seeking legal advice.
+
+The client
+
+Privilege belongs to the 'client'. It is the client who can assert privilege and in turn waive privilege. See our separate guidance for in-house solicitors on identifying your client when working in-house.
+
+Waiving and losing privilege
+
+Privilege can be waived or lost. This might be if the document or communication is provided to a third party deliberately or in error or if your client/you act in a way that undermines its confidential nature. For example, you will want to remind colleagues that referring to extracts or summaries of legal advice in emails, minutes of meetings or other forms of communication might mean that they are inadvertently waiving privilege.
+
+It is important that there are strict controls around sharing privileged material – this is especially important for those working in large organisations. You will want to consider how to store privileged documents to reduce the risk of disclosure in error. Consider the use of passwords to protect confidentiality, separate files and folders, and avoid widespread email distribution of information. Careful and separate consideration must be given to attachments to emails.
+
+Sharing of privileged material beyond the client can be an issue in corporate groups or when material is shared with third parties.
+
+However, you can, in tightly controlled circumstances, share privileged documents with third parties without waiving privilege. If privileged documents need to be shared, for example between parent and subsidiary or with other members of a multi-disciplinary team such as on a corporate transaction, consider whether common interest waiver or limited wavier can be used.
+
+For the former, you should consider what the common interest is, document it and then consider sharing the relevant documents. Case law tells us that relationships where common interest privilege applies include (i) co-defendants, (ii) insured and insurer (iii) companies in the same group. Where this applies, both parties would have to agree to waive any subsequent privilege asserted over the relevant document as against the other party with whom the document was shared on a common interest privilege basis.
+
+Limited waiver is where a privileged document is shared on a confidential basis with a third party for a limited and specific purpose. The basis of and limitations sought should be documented.
+
+As is the case with all the issues raised when considering privilege, you should carefully consider issues at the time, rather than retrospectively. While the court will always look at facts in the round, a file note of your contemporaneous intention can be used to support your case should there be any challenge.
+
+Labelling
+
+Labels can be useful in order to clearly indicate when a document contains privileged advice, and help to avoid inadvertent disclosure/waiver. Labels should also be added to identify that the information is confidential.
+
+However, you must take care not to use labels improperly and to avoid being misleading. Labelling a document privileged doesn't make it so if the necessary features that attract privilege (above) are not present; and documents cannot simply be labelled as 'privileged' in order to prevent disclosure. You should resist any pressure from your client to use the label of privilege to avoid disclosing documents or communications.
+
+Privilege and investigations
+
+If your client is the subject of an investigation (either internal or external), the issue of privilege may be relevant.
+
+Whether LAP applies where in-house solicitors are instructed to conduct an internal investigation will be fact specific. One of the factors that the court took into consideration in Al Sadeq, was that the lawyers involved were engaged to bring their lawyers' skills to the investigatory process and conduct it through lawyers' eyes. This was the case even though some of the work might have been able to be carried out by a non-lawyer. Where a document is created during the investigation but does not have a legal purpose (for instance for PR purposes) it will not be privileged.
+
+As noted above, where legal advice privilege applies, this will only attach to communications between in-house lawyers and their client.
+
+Documents produced during an internal investigation may be protected by litigation privilege where those documents are prepared for the sole or dominant purpose of adversarial litigation. Again, this will be specific to the circumstances before you; for example in ENRC the Court of Appeal found that even though the Serious Fraud Office (SFO) had not commenced a formal investigation, on the facts before it, criminal proceedings were reasonably contemplated for litigation privilege purposes. The SFO had made clear to ENRC the prospect of a criminal prosecution and their legal advisers were engaged in that context. The court noted that legal advice given in order to avoid or settle proceedings was as much protected by litigation privilege as advice given for the purpose of resisting or defending them.
+
+You may also find that there are parallel external investigations conducted by law enforcement agencies and/or regulators that need to be navigated.
+
+Find out further information and guidance on conducting internal investigations.
+
+Reporting wrongdoing
+
+All those we regulate have a duty to report serious concerns regarding the conduct or behaviour of solicitors and authorised firms to us. There might also be occasions where in-house solicitors have concerns about wrongdoing carried out by their client or others outside the scope of our regulation. We strongly support and encourage public interest disclosures and expect the profession to do the same. If you are making a report to us, then we will treat information provided to us sensitively and will always discuss with you any needs or concerns that you may have.
+
+We recognise that making disclosures of this type can be difficult. We have separate guidance on the issue of reporting concerns, to help you in deciding what action to take.
+
+Additionally, there may be questions around privilege to consider.
+
+Whistleblowing
+
+In-house solicitors will need to be mindful that the protections afforded by the Public Interest Disclosure Act 1998 (PIDA) may not apply if the information you wish to disclose would attract privilege. Section 43B(4) of the Employment Rights Act exempts disclosures made in the course of obtaining legal advice from whistleblower protections.
+
+Generally internal whistleblowing does not breach privilege. If your organisation has an internal whistleblowing reporting line, it is likely that in doing so it will have consented to disclosures of this nature. You should review any guidance or policy document in relation to the reporting line to be clear about the status of any report you may want to make.
+
+If you whistleblow and your employer makes a referral to us for breach of confidentiality/privilege, we will consider your intention as part of our wider consideration of the circumstances of the case. You should therefore keep a detailed record of your actions so you can justify your decisions.
+
+Statutory duty to report
+
+All solicitors, including in house solicitors, should be aware of their statutory duties to report, noting where communications will be subject to privilege. For example, to report to the National Crime Agency (NCA) if they suspect or know of money laundering or terrorist financing.
+
+If as an in-house lawyer your employer has a Money Laundering Reporting Officer (MLRO), then an internal suspicious activity report (SAR) would be the appropriate action. The MLRO can then consider the report and submit a SAR to the NCA if appropriate. In these circumstances, again, generally reporting internally in accordance with your organisations policies and procedures will not breach privilege.
+
+However, if your organisation does not have an MLRO you will need to consider submitting a SAR yourself, and it is important that privilege is taken into account in considering the information you are able to provide.
+
+See further AML guidance.
+
+How to make appropriate disclosures
+
+There may be circumstances where an in-house solicitor will need to consider carefully whether they must share information or whether they should report wrongdoing and therefore disclose information which may be the subject of privilege.
+
+It is important to explain to your client at the outset what constitutes privileged information. You may also want to explain the situations where you might be under an obligation to report matters externally, where privilege might be overridden, and that you may wish to seek independent advice in some circumstances. Having an early conversation with your client is beneficial to ensure clarity and mutual understanding in advance of an issue arising.
+
+If you are in doubt about whether information is privileged and to whom it can be shared you should seek advice. You may also want to discuss with your client whether you are entitled to use information, including privileged information, to seek that advice.
+
+Where your client has agreed to this, this will support your conversation with a lawyer. However, we recognise that in some situations difficult judgment calls may need to be made. Where your client does not permit you to use privileged information when seeking advice, you will still be able to seek advice, but you may not be able to share all relevant information. Sources of confidential support and advice are set out in the section headed Further Advice and Support (below).
+
+Pressure to withhold information
+
+We have seen examples where the label of privilege has been used to wrongly suppress the disclosure of information, where the information can and should properly be disclosed. And where privilege has wrongly been asserted solely on the basis that lawyers have been copied into correspondence.
+
+This could be because of pressure brought to bear on in-house solicitors by their client, or due to complacency or even deliberate misconduct by the in-house solicitor. This type of behaviour damages the trust and confidence that the public has in the legal profession.
+
+Solicitors should not withhold information in these circumstances notwithstanding instructions from their client or that this might be in their own interests. Our Principles make clear that solicitors must act with independence and integrity. Solicitors are also officers of the court: They must not mislead the courts or others by their own acts or omissions or by being complicit in those of others, and must uphold the rule of law. These and other principles which safeguard the wider public interest take precedence over an individual client's interests.
+
+In circumstances where colleagues/senior staff/board members are seeking to suppress disclosure of communications/ documentation by wrongly claiming they are privileged: In the first instance you should aim to have a constructive dialogue where you can:
+
+explain the appropriate approach. This includes explaining that whether privilege applies to a document or communication will depend on the facts and is a question of law. It is not determined by what the client wants.
+
+Explain your regulatory obligations.
+
+Follow this up in written advice to your client.
+
+Document your actions.
+
+If this approach is not successful, you will need to resist being pressured or persuaded to act contrary to your regulatory obligations. You should consider reporting the conduct or behaviours you have experienced.
+
+See our guidance on reporting client wrongdoing for in-house solicitors, and our guidance on your obligations to report to us.
+
+Dual reporting
+
+We work with and shares information with other agencies. In circumstances where you make a disclosure to certain agencies, for instance when submitting a suspicious activity report to the NCA, they will share information with us. However, if in doubt, you should err on the side of making a report to us.
+
+Further advice and support
+
+You can speak, on a confidential basis, to:
+
+Protect, the UK's whistleblowing charity has detailed information on whistleblowing as a solicitor. They also run a free and confidential adviceline.
+
+Us - If you require assistance, please contact the Professional Ethics helpline. You can choose to remain anonymous. We can provide advice on what information we may need and our powers to receive and consider confidential and privileged information.
+
+Following the decision of the High Court in Carter-Ruck-Solicitors-and-another-v-Solicitors-Regulation-Authority-Limited (PDF 61 pages, 579KB) on the 21 September 2026 we cannot compel by section 44 B of the Solicitors Act 1974 the production of material subject to a client’s legal professional privilege if that client does not consent. This decision is subject to an ongoing appeal by the SRA.
+
+LawCare - LawCare provides free, confidential emotional support to anyone working in the law.
+
+Solicitors' Assistance Scheme - The Solicitors' Assistance Scheme offers free confidential help, advice and guidance to solicitors with a professional or personal problem, from a fellow practitioner.
+
+Further details of these and other sources of support are available at: The Law Society
+
+Related guidance
+
+We have produced a suite of guidance to support in-house solicitors which you may find it useful to read, relating to:
+
+Guidance on SAR reporting (PDF 30 pages, 1.2MB)
+
+Identifying your client when working in-house
+
+Internal investigations
+
+Key points for governing boards, chief executives and senior officers in organisations employing in-house solicitors
+
+Law Society Guidance on LPP
+
+Proceeds of crime
+
+Reporting concerns about wrongdoing when working in-house
+
+Understanding in-house solicitors professional obligations employer
+
+## Confidentiality of client information - Guidance
+
+Source. Publisher: Solicitors Regulation Authority (SRA) | Title: Confidentiality of client information - Guidance | URL: https://www.sra.org.uk/solicitors/guidance/confidentiality-client-information/ | Edition / in-force date as printed: Updated 30 June 2022 (Date first published: 25 November 2019) | Status: non-binding SRA guidance | Retrieved: 2026-12-18 | Method: automated download; converted with HTML strip (site navigation removed) | SHA-256 of original: a50dbf83fbe4f045719fe15a1d174ce884c58b1e985a1188172fbf6abedf6811 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+
+Status
+
+This guidance is to help you understand your obligations and how to comply with them. We will have regard to it when exercising our regulatory functions.
+
+Who is this guidance for?
+
+All solicitors, registered European lawyers (RELs) or registered foreign lawyers (RFLs).
+
+All SRA regulated firms, their managers, compliance officers and employees.
+
+Purpose of this guidance
+
+To help you to understand your SRA obligations in relation to keeping clients' information confidential.
+
+This guidance advises you on your regulatory obligations. It does not include specific advice on requirements in relation to data protection legislation such as; subjects' rights in relation to personal data, the basis on which you can process or use data and periods of data retention. You should seek your own advice on these issues.
+
+General - duty of confidentiality
+
+Paragraph 6.3 of the Code of Conduct for Solicitors, RELs and RFLs and of the Code of Conduct for Firms (referred to collectively as ("the Codes") requires you to keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents.
+
+This duty of confidentiality exists as an obligation under both common law and data protection legislation as well as being one of the core professional principles set out in section 1(3)(e) of the Legal Services Act 2007 and professional standards in our Codes.
+
+The Courts have stated that the duty to preserve confidentiality is unqualified, in that it is a duty to keep the information confidential, not merely to take all reasonable steps to do so. It is not limited to the duty not to communicate the information to a third party. It is a wider duty not to misuse it, ie, without the consent of a client or former client to make any use of it or to cause any use to be made of it by others otherwise than for the client's benefit. See Prince Jeffrey Bolkiah v KPMG [1998] UKHL.
+
+The duty of confidentiality applies to information about your client's affairs irrespective of the source of the information. It continues despite the end of the retainer or the death of the client when the right to confidentiality passes to the client's personal representatives.
+
+Confidentiality will attach to all information given to you, by your client or a third party, in connection with the retainer in which you or your firm are instructed. Should you have information unrelated to the retainer this may not be covered by your duty.
+
+An example of this would be where you are attending the client at the police station and whilst there, the client steals another's phone. In these circumstances to give a statement to the police would not breach your duty of confidentiality as it is unrelated to the matter on which you are advising.
+
+You will not have a duty of confidence if you are being used by a client to perpetrate a fraud, and, by analogy, any other crime. The common law has long recognised that information of this nature cannot be confidential. For example, in Gartside v Outram [1857] 26 LJ Ch (NS) 113 it was said:
+
+"...there is no confidence as to the disclosure of an iniquity. You cannot make me the confident of a crime or fraud and be entitled to close up my lips upon any secret which you have the audacity to disclose to me relating to any fraudulent intention on your part."
+
+You need to have appropriate arrangements in place to help you to meet your obligations in relation to confidentiality. This will mean that any information supplied to you by clients is kept confidential in accordance with, as well as data protection law, any terms of engagement between you and the client. For example:
+
+Information should not be passed to third parties without the client's consent. This includes via marketing materials (including contributions to law firm directories or league tables) or passing client details by way of referral.
+
+Confidential information regarding one client should not be passed to another.
+
+Consider limiting the confidential information that you obtain from the client before a conflict check has been carried out and it has been established that you can act. This minimises the risk of such information being inadvertently disclosed within the firm.
+
+You should also comply with any special restrictions imposed by law or the court on the passing of confidential information, for example in cases involving children.
+
+If you are a regulated firm, all your staff members including support staff, consultants and locums, owe a duty of confidentiality to all clients and disciplinary proceedings may involve both your firm and its employees.
+
+Firms and individual practitioners should note the need to distinguish their professional obligations of confidentiality from the concept of legal professional privilege. Legal professional privilege can only be waived by the client (and not the firm). In brief terms, confidential information may be disclosed where it is appropriate to do so but privilege is absolute, and privileged information cannot therefore be disclosed. Confidential communications between lawyers and clients for the purpose of obtaining and giving legal advice are privileged. If you are considering whether to disclose information your first question may be whether it is privileged or simply confidential.
+
+This issue arose in a case which highlights the importance of looking at the function and nature of documents. In this case, a client travelled to his solicitors' office after an alleged assault. The police asked the firm to confirm the time of his attendance to enable them to establish the facts. The firm declined on the grounds of privilege. The information was held not to be privileged because it was not a communication for the purpose of legal advice. See R v Manchester Crown Court ex parte Rogers [1999] 1 WLR 832.
+
+This guidance discusses situations which involve communications between lawyer and client. However, it is assumed for the purposes of this guidance that whilst these are confidential, they do not directly relate to the matters on which advice is sought and are not privileged. The issues around disclosure to us and legal privilege are dealt with in our guidance on reporting and notification obligations.
+
+The disclosure of clients' information with consent
+
+Disclosure of information is only allowed where the client consents to it or it is permitted by law. Before approaching a client for consent, you should consider whether disclosure is necessary to proceed with a specific matter.
+
+Consent to disclosure of confidential information must be clear, so that the client knows to whom their information should be made available, when and for what purpose. Where you have their general consent, it may still be appropriate to obtain the client's consent to a specific piece of information being disclosed as the issue arises, for example by sending them a draft letter to the opponent to approve.
+
+However, whatever arrangements that you make for obtaining consent, the ultimate test will be that the client if asked would say "Yes I agreed to that information being disclosed for that purpose" rather than being surprised or concerned or not having understood.
+
+Before seeking the client's consent you should consider
+
+What is the purpose of the third-party access to the information and can the purpose be achieved in other ways?
+
+Should there be any limitations on the access?
+
+Are you satisfied that seeking the client's consent to disclosure would not harm the client's best interests?
+
+When information is shared, firms should consider any actions they can take to mitigate the risks. This may include entering into a formal confidentiality agreement with a third party.
+
+When disclosure of client information is permitted by law
+
+Disclosure may be permitted by law. For example, you may be permitted or even required by law to disclose the potential commission of a criminal offence by your client, such as money laundering.
+
+You will also have certain powers or duties to disclose matters to the Courts. This might be in relation to proceedings or to third parties where they are lawfully acting on behalf of a client, such as an attorney appointed under a power of attorney or a Court appointed Deputy where the disclosure falls within the scope of their authority.
+
+You have obligations to disclose certain information to the SRA - see our guidance on reporting and notification obligations for more details.
+
+Other circumstances when disclosure of client information may be justified
+
+Disclosure of confidential information, which is unauthorised by the client or by the law, could lead to disciplinary action being taken against you. It could also render you liable, in certain circumstances, to a civil action arising out of the misuse of confidential information.
+
+However, we would not want concerns about possible regulatory action to prevent solicitors raising concerns when it is necessary to prevent an event which could lead to harm to the client or a third party. The guidance below does not allow for disclosure after the event (i.e., once the circumstances justifying the disclosure have passed). However, in the situations described below - although from a disciplinary perspective there will be a breach of your duty - the justification will be taken into account and is likely to mitigate against any regulatory action being taken against you by the SRA. You will also need to consider your other duties under the law (for example data protection legislation).
+
+Where a client has indicated their intention to commit suicide or serious self-harm
+
+Where you believe the client is genuine in their intention to commit suicide or serious self- harm, and there is no other way of dealing with the issue, you should consider seeking consent from the client. If  appropriate this will be to disclose the information to a third party so that help  can be given. e.g., to a ward nurse where the client is in hospital. Where it is not possible or appropriate to get consent you may decide, to protect the client or another, to disclose that information without consent.
+
+Safeguarding concerns and  preventing harm to children or vulnerable adults
+
+Abuse can take many different forms and safeguarding and disclosure assessment plans can help inform your approach to these situations when they arise. Your assessment will enable you to think more broadly about safeguarding concerns – in particular it will help you to understand and recognise indicators that may suggest your client is at a particular risk of harm. These could include:
+
+physical abuse or neglect (including self – neglect)
+
+sexual abuse
+
+emotional abuse or appearing under duress
+
+domestic violence
+
+grooming behaviours
+
+modern slavery
+
+Your assessment will also help you to evaluate:
+
+situations where your client is a child and not in a position to protect themselves from certain types of harm
+
+the extent and nature of any safeguarding concerns and the seriousness of the risk of harm to your client if no action is taken, for example – where you identify a risk to a client's life and where immediate action needs to be taken
+
+your client's capacity – see the separate section/ heading on this further below
+
+you should also include consideration of non-physical risks to the individual, such as financial abuse or coercion
+
+There may be circumstances involving children or vulnerable adults where you should consider revealing confidential information to an appropriate authority. This may be where the child or adult in question is a client, and they reveal information which indicates they are suffering a form of sexual or other abuse but refuse to allow disclosure of such information.
+
+Similarly, there may be situations where  a client discloses abuse either by themselves or by another adult against a child or vulnerable adult but refuses to allow any disclosure. As noted above, the examples discussed do not allow for disclosure after the event, however you may have reason to be concerned about the risk of future harm.
+
+You are not required by law to disclose this information. You must therefore consider whether the threat to the person's life,  health or welfare is sufficiently serious to justify a breach of the duty of confidentiality. We recognise that in practice these judgments can be difficult, particularly where the facts or risks are not clear cut. However, we support solicitors erring on the side of disclosure when faced with genuine safeguarding concerns.
+
+Preventing the commission of a criminal offence
+
+You may well be able to disclose information to prevent the commission of a future criminal offence by applying the principles discussed above.  There is no confidence in an iniquity and communications that further a criminal purpose are  not privileged.
+
+Notwithstanding the above, if there is a breach of your duty of confidentiality, that may be mitigated if you have disclosed confidential information to the extent that you believe it necessary to prevent your client, or a third party, from committing a criminal act that you believe, on reasonable grounds, is likely to result in serious bodily harm.
+
+You will need to balance carefully the duty of confidentiality owed to your client with the public interest in preventing harm to others. You  will need to consider carefully the information which is available to you and whether this clearly identifies a proposed victim or is sufficiently detailed or compelling enough for you to form an opinion that a serious criminal offence will occur.
+
+Before disclosure
+
+In considering any disclosure you should have in mind the absolute nature of legal professional privilege and the fundamental nature of the duty of confidentiality. You should remember that the circumstances in which confidentiality can be overridden are rare.
+
+If you are considering the disclosure of information without your client's consent and where it is not otherwise permitted by law, you should always:
+
+consider whether the appropriate course is to discuss your concerns with the client in order to obtain their agreement to steps to prevent the harm which concerns you.
+
+carefully consider the most appropriate person to disclose your concerns to, for example: a family member, the client's doctor, social worker, police, or other public authority.
+
+limit the amount of information being disclosed to that which is strictly necessary.
+
+keep an attendance note detailing your concerns and the factors that you considered prior to making the disclosure. This should include the reasons why you considered that it was not appropriate or practicable to obtain your client's consent to the disclosure.
+
+Telling your client about the disclosure
+
+You may have discussed the disclosure with your client in advance, as part of the process of seeking their consent. However if you have not and have   made the disclosure to the appropriate party, you should assess whether it is appropriate to disclose to the client the fact that you have passed confidential information to a third party. Your fiduciary duty to clients makes your position very difficult if you have disclosed their confidential information to others without their consent. Where you believe that disclosure would result in a risk of harm to your client or a third party, or would prejudice an investigation, you may feel it would not be appropriate to inform the client.
+
+An example of such a circumstance would be where, in a family law case, your client has disclosed that, should the mother be successful in obtaining a residence order for the children, he will murder her. You, believing this to be an earnest intention, make a disclosure to the police to prevent the event. Such a communication from a client would be confidential in that it would not be appropriate to disclose it generally, but could be disclosed, carefully and proportionately, to a proper authority such as the police. Having done so, you would normally both wish and need to cease acting for the client.
+
+Checking that your client has capacity to consent to the disclosure of confidential information
+
+In some circumstances you may also need to consider the extent to which a vulnerable client has capacity to consent to their confidential information being disclosed to a third party. The Mental Capacity Act 2005 sets out principles for capacity assessments for individuals over 16 years old, including that a person:
+
+must be assumed to have capacity, unless it is established that they do not
+
+is not to be treated as unable to make a decision unless all practicable steps to help them to do so have been taken without success
+
+is not to be treated as unable to make a decision merely because they make an unwise decision.
+
+The Act also sets out criteria that can be used to help establish a lack of capacity which will help determine if a client does or does not have capacity to consent to the disclosure of their confidential information. These are that:
+
+the person is unable to make a specific decision at the time it needs to be made
+
+because they have an impairment or disturbance that affects the way their mind or brain works
+
+Safeguarding and disclosure assessment plans can help inform your approach to situations like these and help you to establish your client’s capacity to consent. They will also assist you in identifying any legal basis that allows, or requires you, to disclose confidential client information.
+
+Confidentiality and specific situations
+
+Complex structures
+
+Some firms may have overseas or connected offices or be part of a group structure where they are separate legal entities (such structures are often known as a "Verein" after a type of association of separate legal entities allowed under Swiss law).
+
+Such a firm may wish to share information about their clients with other parts of the group for conflict-of-interest checks or other due diligence. For example, a UK firm may be part of an international group that has set up a business acceptance unit within one overseas jurisdiction to carry out conflict and anti- money laundering checks for all the group's prospective clients.
+
+Firms should provide current and prospective clients with an explanation of the group structure and of any data sharing and confidentiality arrangements within the group before seeking their consent to the disclosure of confidential information to separate legal entities in the group or their individual members or directors. As well as obtaining consent firms should consider whether it is in their client's best interests to share the information across other members of the group and should restrict access in terms of the data supplied, and those who see it, to that necessary for the purpose.
+
+In the example given of the international group structure above, there may well be advantages to having all conflict and other checks carried out by a specific unit which puts in place information barriers to reduce the spread of information around the group. This could help prevent, for example, information about potential competing bids being shared between offices within the group and perhaps inadvertently released to clients (see case studies on reporting duties in the Overseas Rules).
+
+Mergers and acquisitions
+
+We recognise that, where firms are proposing to merge, or one firm is proposing to acquire another or part of another practice, that they will need to understand key information in relation to the other's business. This can present challenges in terms of sharing information about your client base.
+
+You will wish to consider carefully what information you actually need and what is available in the public domain (for example where the firm is on the public record as acting for a key client) or without recourse to client specific information (for example, financial data about billing in respect of the business generally and specific practice areas or aggregated into bands).
+
+During negotiations sufficient steps need to be taken to protect confidential client information and, where appropriate, to seek clients' consent to any disclosure of such information.
+
+Any disclosure of confidential information should only be with consent and should be limited to that necessary for the purpose.
+
+In order to enable conflict checks to be carried out you may wish to disclose the identity of key clients, and in general terms the type of work done for the client. Including a provision in the client's terms of business permitting disclosure expressly limited to this information for the purposes of merger discussions may be sufficient if it amounts to informed consent on the part of the client. More detailed information about work done or client billings is likely to require specific consent to be taken.
+
+It should be borne in mind for example, that the merger or acquisition may not proceed and that the proposed acquiring firm may act for those with interests adverse to the other firm's clients. Therefore, there should be express requirements limiting the data to be disclosed and who sees it, their obligations to protect it and its return or destruction if the transaction does not proceed.
+
+What will be key is to demonstrate that you have not put your business interests above those of the client and have given careful consideration to the question of confidentiality. Therefore, you should keep a note of your proposed course of action and any factors you took into account.
+
+Example
+
+Firm A begins negotiations to acquire the practice of Firm B. In order to assess B's financial stability and the value of its work in progress, A decides it is necessary to examine B's files.
+
+Firm B should:
+
+Ensure that they have their clients consent to the disclosure – what will be disclosed, for what and to whom.
+
+Redact or remove any confidential information from the files that it is unnecessary to disclose for the limited purposes required by A.
+
+Agree with A exactly who will have access to the files, making sure that this is limited to only those necessary for the purpose.
+
+Satisfy itself that A has the appropriate measures in place to protect confidentiality.
+
+Ensure that any inspection takes place in a secure manner, and that for example copies of the clients' confidential documents are not taken.
+
+Ensure that legally privileged information is not disclosed.
+
+Firm A should:
+
+Ensure that it limits its inspection in accordance with the agreement with B and the consent of B's clients.
+
+Have appropriate measures in place to protect the data internally and limit the disclosure of data to only those necessary.
+
+Not disclose the data to third parties unless agreed with B and their clients and ensure that any such third parties have appropriate data protection measures in place.
+
+In 2018 an SRA regulated firm received a large fine after it disclosed unredacted (containing in some cases   sensitive and privileged confidential information)  documents from over 7,000 client matter files to another firm that was proposing to acquire it.
+
+This disclosure was made without the knowledge or consent of the relevant clients. The purchasing firm which inspected that confidential material was also fined. This was on the basis that it had failed to act with independence and behave in a way that maintains public trust in legal services by inspecting the unredacted confidential information and documents provided by the other firm without the knowledge or consent of the relevant clients. It had also disclosed unredacted confidential information and documents from the acquisition targets' client matter files to two other firms without the relevant clients' knowledge or consent.
+
+Outsourcing
+
+Where firms outsource services, they will need to consider the arrangements they have in place to ensure adequate protection of clients' confidential information. Clients may not have agreed or understood that their confidential information may be considered by an unregulated third party and that in certain cases, information will be considered in a foreign jurisdiction. A firm's standard terms of engagement may set out details of any such arrangements and the agreements in place between organisations regarding the sharing of confidential information and personal data.
+
+Outsourcing will include any arrangements for storing data with a third party via the cloud. The National Cyber Security Centre website provides useful guidance on how to determine whether the cloud service provider that you are considering is secure enough to protect your client data.
+
+IT and confidentiality
+
+Our guidance on technology and legal services includes a section on using advanced technology safely. It includes advice on how you can improve your own cyber security and help avoid your client's information being stolen or inadvertently disclosed.
+
+Adverse interests and confidential information
+
+Paragraph 6.5 of the Codes provides:
+
+"You do not act for a client in a matter where that client has an interest adverse to the interest of another current or former client of you or your business or employer, for whom you or your business or employer holds confidential information which is material to that matter."
+
+Example
+
+You work for Y & Co, an authorised firm. Client A has been served with a claim for breach of a contract by a supplier and wishes to instruct you in the case. The search of Y & Co's database reveals that another employee of Y & Co gave advice to the supplier client B, six months ago on possible issues with their supply contract.
+
+A will have an interest which is adverse to the former client B for whom the firm holds confidential information. This will prevent you from acting for client A - unless either of the two exceptions apply (see directly below).
+
+Exceptions
+
+There are two exceptions to the prohibition in paragraph 6.5 of the Codes.
+
+Either
+
+(a) Effective measures are taken which result in there being no real risk of disclosure of the confidential information.
+
+The test for whether such measures (sometime known as "information barriers") can be considered effective is quite high. The measures must protect one client's information from the other client, and you as their solicitor.
+
+The leading case on the matter, Prince Jeffrey Bolkiah v KPMG [1998] UKHL emphasises that the courts will take a strict approach to protecting clients' information. A former client cannot be protected completely from accidental or inadvertent disclosure of confidential information but should be protected from any real risk of the disclosure. A real risk does not have to be substantial - but must be more than merely fanciful or theoretical.
+
+Examples of effective measures which result in no real risk of disclosure could include a combination of:
+
+Systems that identify potential confidentiality issue
+
+Separate teams handling the matters, at all levels including non-fee-earning staff
+
+Separate servers (and printers) so that information cannot be cross accessed
+
+Information being encrypted, and password protected
+
+Individuals in the firm being aware of who else in the organisation is working on the respective matters so that they know who they can and cannot discuss the matter with.
+
+Appropriate organisational policies and training for staff
+
+Or
+
+(b) the current or former client whose information you or your business or employer holds has given informed consent, given or evidenced in writing, to you acting, including to any measures taken to protect their information.
+
+Informed consent will include an understanding by the client of any possible prejudice that could occur if the information were inadvertently disclosed. The onus will be on you to ensure that the client has understood the issues.
+
+Third party complaints to the Legal Ombudsman
+
+The Legal Ombudsman (LeO) has faced isolated difficulties in investigating third party complaints against law firms; mainly complaints brought by residuary beneficiaries against a firm's executor client(s).
+
+The law firms have submitted that they are unable to disclose the information requested by LeO as to do so would breach either their duty of confidentiality owed to their executor client(s) or legal professional privilege (LPP).
+
+This brings into play two possibly competing requirements:
+
+You are required to cooperate with LeO (paragraph 3.2 of the Code of Conduct for Firms and paragraph 7.3 of the Code of Conduct for Solicitors, RELs and RFLs).
+
+You are required to keep the affairs of your client(s) confidential unless disclosure is required or permitted by law or the client consents (paragraph 6.3 of the Code of Conduct for Solicitors, RELs and RFLs and the Code of Conduct for Firms).
+
+If LeO request information from you because they are investigating a third party complaint against your firm, you should write to your client:
+
+notifying them of LeO’s request, what information they have requested and the basis of LeO's stated authority to request it.
+
+Informing them that unless they object, your firm will provide to LeO the information that has been requested.
+
+explaining that in the event that your client does object, your firm will notify LeO of this and require the serving by LeO on your firm of a notice under section 147 of the Legal Services Act which your firm would then comply with.
+
+LeO have advised us that a notice under section 147 overrides any duty of confidentiality that firms may owe to their client(s) although this authority does not, of itself, extend to any material covered by LPP.
+
+Further guidance
+
+See also related guidance:
+
+Guidance on conflicts
+
+Guidance on reporting and notification obligations
+
+The Law Society's guidance Working with clients who may lack mental capacity
+
+Further help
+
+The issues arising from the situations described in this note raise significant legal as well as professional conduct issues. If you require further assistance with understanding your professional conduct obligations in relation to the above, please contact the Ethics Guidance Helpline. For any legal advice as to legal professional privilege and your legal duties, you are advised to speak to a colleague who specialises in this area.
+
+## Fee Disputes and Privilege/Confidentiality
+
+Source. Publisher: The General Council of the Bar (Bar Council) | Title: Fee Disputes and Privilege/Confidentiality | URL: https://www.barcouncilethics.co.uk/wp-content/uploads/2017/10/Fee-disputes-and-privilege-confidentiality-September-2023.pdf | Edition / in-force date as printed: Last reviewed: September 2023 | Status: Bar Council ethics document (the Bar Council states its documents are not "guidance" for the purposes of the BSB Handbook I6.4) | Retrieved: 2026-12-18 | Method: automated download; converted with pdftotext -layout | SHA-256 of original: 95aa4d6fbd6f285bb5c0e53a1eabb48cfa8ca8ce66933d7ac4707fa496835264 | Rights: no permission obtained; publisher terms not reviewed for redistribution.
+
+Fee Disputes and Privilege/Confidentiality
+
+Purpose:                    To assist barristers to understand what use they may make
+of fee notes and other privileged material in fee disputes
+and claims for fees
+Overview:                   Unpaid fee notes – confidential and privileged material in
+fee notes – use of fee notes in seeking payment of fees –
+limited waiver by clients and solicitors – appropriate
+redactions – use of debt recovery agencies – suggested
+terms to add to contracts with clients and solicitors
+
+Scope of application:       All practising barristers
+
+Issued by:                  The Ethics Committee
+
+First issued:               July 2016
+
+Last reviewed:              September 2023
+
+Status and effect:          Please see the notice at end of this document. This is not
+“guidance” for the purposes of the BSB Handbook I6.4.
+
+Introduction
+
+1.      Since 31 January 2013, you have been permitted and encouraged to accept
+instructions on a contractual basis. You are therefore able to sue for unpaid fees.
+Indeed, the Bar Council will not place solicitors or authorised persons on its advisory
+list of defaulting solicitors or other authorised persons unless a barrister has obtained
+a judgment for fees (or there has been a failure to pay a Joint Tribunal or arbitral
+award). In effect, you are expected to sue for unpaid fees.
+
+2.      You are required by the Code of Conduct to provide clear information about
+your fees and the basis of charging; to keep appropriate records; and to provide
+sufficient information in your fee notes. Relevant provisions of the Code include rC19
+
+(not misleading clients and potential clients); rrC22-24 (defining the terms or basis on
+which instructions are accepted); and rC88 (administration and conduct of self-
+employed practice). In a public access or licensed access case, rC125.7 and rC136-137,
+respectively, are relevant.
+
+3.     If you do sue for unpaid fees, you may need to consider issues of privilege and
+confidentiality in relation to the fee note(s) upon which you rely and any work that
+you have undertaken in the particular case. Such issues raise questions of law upon
+which you will need to form your own view. What follows are no more than the Bar
+Council’s views on such questions, which are offered merely to assist you in your
+consideration of the issues. They are neither a binding nor a definitive statement of
+the legal position.
+
+Instructions from a professional or licensed access client
+
+4.     You have a duty to protect the confidentiality of your client’s affairs, “except for
+such disclosures as are required or permitted by law or to which your client gives informed
+consent”; rC15.5. This confidentiality will usually extend to the contents of fee notes.
+However, although there is no direct authority on the point, the Bar Council believes
+that you are permitted to send letters to your professional or licensed access client
+chasing for fees and enclosing copies of the fee note, even if that letter refers to
+privileged or confidential matters. Moreover, if any allegation is made by your
+professional or licensed access client regarding your work, you may send letters to
+them answering such allegations, referring to or attaching privileged documents.
+
+5.     The reason is that although the preponderance of authority suggests that fee
+notes are privileged to the lay client, and you are required to maintain such
+confidentiality and privilege as against the rest of the world, there is no confidentiality
+or privilege between:
+
+(a)    you and your lay client;
+
+(b)    you and your professional client; or
+
+(c)    you and your licensed access client (whether the licensed access client is
+acting on its own behalf or on behalf of a lay client).
+
+6.    Rather, as your professional or licensed access client is contractually liable to
+pay your fees, it is contractually entitled to see the fee note (as well any documents or
+advice that you have been instructed to draft or settle).
+
+7.     The position is more complex in the event that your professional or licensed
+access client refuses to pay and you need to initiate court or arbitration proceedings,
+
+as you are likely to need to disclose to the court or an arbitrator (i.e. a third party)
+prima facie privileged and confidential material. Whilst there is no direct authority on
+the point, the Bar Council believes that such a course is likely to be permissible on the
+basis of an implied waiver of privilege.
+
+8.      If a lay client sues a lawyer, there is an implied waver of privilege: e.g. Lillicrap
+v Nalder [1993] 1 WLR 94 and Paragon Finance v Freshfields [1999] 1 WLR 1183. In the
+latter case Lord Bingham specifically justified the implied waiver of privilege where
+a client sues a solicitor as being on the basis that “he invites the court to adjudicate on
+questions directly arising from the confidential relationship which formerly subsisted between
+them. Since court proceedings are public, the client brings that formerly confidential
+relationship into the public domain. He thereby waives any right to claim the protection of legal
+professional privilege in relation to any communication between them so far as necessary for
+the just determination of his claim: or, putting the same proposition in different terms, he
+releases the solicitor to that extent from the obligation of confidence by which he was formerly
+bound.”.
+
+9.      That implied waiver also applies where a client counterclaims against a claim
+brought by the lawyer for recovery of fees: Hinchcliffe v Gough [1999] Manx LR 77 at
+90. See also Hakendorf v Countess of Rosenburg [2004] EWHC 2821, where the court
+refused to discharge a freezing injunction obtained by a claimant solicitor in support
+of a claim for unpaid fees and it rejected the argument that there had been a breach of
+privilege by the claimant solicitor who had referred to privileged communications. In
+that case the solicitor justified the conclusion that there was no breach of privilege
+because “[privilege] cannot as a general rule apply to proceedings brought by the solicitor
+with a view to obtaining payment of her bill or else no solicitor could ever prove her fees were
+properly incurred”.
+
+10.    The Bar Council believes that there is at least a limited implied waiver of
+confidentiality and privilege where a barrister has to sue a lay client for fees, if and
+insofar as the barrister needs to rely on the privileged material to sue for the unpaid
+fees. This is because:
+
+(a)     If there is no such waiver, the barrister will not be able to bring a claim
+successfully (or overcome any defence to the claim); and
+
+(b)     To the extent that the lay client puts any issue in dispute in the
+proceedings, for the court to adjudicate on, the client waives that
+confidentiality and privilege.
+
+11.    If there is a limited implied waiver when suing a lay client for fees, this must
+also apply when suing a professional or licensed access client, who is the lay client’s
+agent for this purpose.
+
+12.    Assuming that a limited implied waiver operates, you will need to consider the
+extent of the waiver. The waiver would only extend to that which is necessary in order
+for you to protect your interests, so you should take care to ensure that what you
+disclose, and how, when and where it is disclosed, is only what is necessary for this
+task.
+
+13.     For example, the Bar Council believes that you ought to be able to rely on or to
+disclose (e.g. to the court or an arbitrator) the fee note in issue (and any privileged
+material relating to the work on that fee note), if and to the extent that such material
+is relevant to establishing the claim for unpaid fees or overcoming any defence and is
+needed for either purpose. Such disclosure may not be relevant if the only anticipated
+response is that the defendant cannot afford to pay your fees (as opposed to, for
+instance, an allegation about the quality of your work). This means that it may be
+relevant to refer to the delivery of fee notes at all stages of litigation (to show demand
+and non-payment), but not to the contents unless and until the work performed and/or
+those contents are either denied or at least not admitted.
+
+14.    You might also be able to rely on or disclose previous fee notes in respect of the
+same lay client, provided that the work arises out of the same retainer and such
+disclosure is relevant. Again, this would be limited to what is necessary to enable you
+effectively to sue for your fees. If the work arises out of a different retainer then the
+limited implied waiver is unlikely to extend to such material, although in some cases
+it might possible to do so if it is sufficiently relevant: see Lillicrap and Paragon Finance.
+You are unlikely to be able to disclose fee notes rendered to the same professional or
+licensed access client in respect of a different lay client.
+
+Debt recovery agencies
+
+15.    Although there is a lack of direct authority on the point, the Bar Council
+considers that if necessary you are probably permitted to disclose the fee note in issue
+to a debt recovery agency to recover the unpaid fees, without breaching privilege, as
+such an agency would be acting as your agent and would be bound by the
+confidentiality and privilege. Again, however, you should take care to ensure that
+only that which is necessary to disclose is provided to the debt recovery agency, and
+it may be prudent to exercise even greater caution than you might when suing for
+your fees. For example, it might well be sufficient to provide no more than a schedule
+of fees, or redacted versions of the fee notes. Also, when dealing with debt recovery
+
+agencies you should ensure that you have a written contract with them that imposes
+specific obligations on the debt agency inter alia:
+
+(a)    To maintain your lay client’s confidentiality; and
+
+(b)    To process any personal data in accordance with your instructions and,
+for the avoidance of doubt, as though it were a data controller under the
+Data Protection Act.
+
+16.    Whenever you employ someone else to pursue fees on your behalf, it would
+also be good practice to carry out appropriate due diligence, so as to enable you to be
+confident that they are suitable, competent and reputable, and likely to comply with
+confidentiality and data protection obligations.
+
+Contractual terms between you and your professional or licensed access client
+
+17.     You may wish to consider inserting contractual terms in your contract for the
+provision of legal services (i.e. your contract with your professional or licensed access
+client) that specifically state that:
+
+(a)    Instructions are received from, and correspondence and advice is sent
+to, the professional client or licensed access client, and that the
+professional or licensed access client has a right to inspect copies of all
+fee notes and all advice prepared for the lay client;
+
+(b)    Fee notes may be disclosed to a debt recovery agency to the extent
+necessary in order to recover unpaid fees; and
+
+(c)    Privileged documents can be referred to, disclosed and adduced as
+evidence in court or in an arbitration by the barrister or the professional
+client or licensed access client in the event of litigation or a dispute
+between them, insofar as may be necessary for the barrister to protect or
+defend his/her interests.
+
+18.    You may also wish to consider providing a note or other explanatory material
+that explains that the above is in light of the general law that where privileged
+materials are shared as between A, B and C there is no privilege as between the three
+of them, albeit the privilege survives as against the rest of the world – citing USP
+Strategies v London General Holdings [2004] EWHC 373 (Ch) – and that since the
+professional or licensed access client is the lay client’s agent the principles on implied
+waiver in litigation between the barrister and the lay client also apply in litigation
+between the barrister and the professional or licensed access client.
+
+19.    In the event that the matter proceeds to litigation, there should be consideration
+of whether any hearing should be held in private pursuant to CPR 39.2(3)(c),
+particularly if the fact of your being instructed was confidential.
+
+Public access cases
+
+20.      The Bar Council believes that the above analysis should apply a fortiori in the
+event that you seek to recover unpaid fees from a public access client given that
+instead of suing the lay client’s agent, you will be suing the lay client directly. This
+analysis is expected to apply equally when you seek to recover fees directly from a
+non-public access client, such as under the Combar/CoLLS standard terms ‘Basis C’:
+i.e. in cases in which, even though there is a professional client, it is the lay client who
+is personally and directly liable for your fees.
+
+21.    As noted above, rC15.5 permits disclosure of information which would
+otherwise be regarded as confidential if your client gives informed consent to the
+disclosure. You may wish to consider inserting terms in your contracts with public
+access clients that specifically state that
+
+(a)    Fee notes may be disclosed to a debt recovery agency to the extent
+necessary in order to recover unpaid fees; and
+
+(b)    Privileged documents can be referred to, disclosed and adduced as
+evidence in court or in an arbitration by the barrister or the public access
+client in the event of litigation or a dispute between them, insofar as may
+be necessary for the barrister to promote or defend his/her interests.
+
+22.    You should also consider providing to your public access clients a note or other
+explanatory material that explains that the above is in light of the general law that
+where there is litigation between a lawyer and client there is an implied waiver of
+privilege.
+
+23.    In the event that the matter proceeds to litigation, there should be consideration
+of whether the hearing should be held in private pursuant to CPR 39.2(3)(c),
+particularly if the fact of your being instructed was confidential.
+
+Important Notice
+
+This document has been prepared by the Bar Council to assist barristers on matters of
+professional conduct and ethics. It is not “guidance” for the purposes of the BSB
+Handbook I6.4, and neither the BSB nor a disciplinary tribunal nor the Legal
+
+Ombudsman is bound by any views or advice expressed in it. It does not comprise
+– and cannot be relied on as giving – legal advice. It has been prepared in good faith,
+but neither the Bar Council nor any of the individuals responsible for or involved in
+its preparation accept any responsibility or liability for anything done in reliance on
+it. For fuller information as to the status and effect of this document, please see here.
+

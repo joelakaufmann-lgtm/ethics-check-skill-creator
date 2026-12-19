@@ -1,6 +1,6 @@
 # British Columbia (Canada) · British Columbia lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Identify the legislation and regulator in force on the conduct date, including any transition or court order. From the [Law Society of British Columbia](https://www.lawsociety.bc.ca/), select Act, Rules and Code and open chapter 3 of the BC Code. Separate adopted language, commentary and annotations.
 

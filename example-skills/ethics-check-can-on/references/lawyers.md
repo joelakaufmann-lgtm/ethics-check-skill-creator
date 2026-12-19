@@ -1,6 +1,6 @@
 # Ontario (Canada) · Ontario lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Start with the [Law Society Act, RSO 1990, c L.8](https://www.ontario.ca/laws/statute/90l08), applicable by-laws and [Law Society of Ontario Rules of Professional Conduct](https://lso.ca/about-lso/legislation-rules/rules-of-professional-conduct). Verify the original directly. Access to the current consolidation was limited.
 

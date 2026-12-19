@@ -1,6 +1,6 @@
 # Saskatchewan (Canada) · Saskatchewan lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Start with The Legal Profession Act, 1990 and the [Law Society of Saskatchewan’s Codes and Amendments](https://www.lawsociety.sk.ca/regulation/act-code-and-rules/code-of-professional-conduct-and-amendments/). Use the lawyers’ Code and compare changes since the April 2026 consolidation. Separate rules for limited licensees.
 

@@ -1,0 +1,202 @@
+{
+ "profile": "can-qc",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline-1.md",
+   "category": "admission-discipline",
+   "profession": "avocats",
+   "title": "Loi sur le Barreau and Code des professions (Québec) (2 documents)",
+   "publisher": "Barreau du Québec (compilation published with Éditions Yvon Blais, une division de Thomson Reuters Canada Limitée, as printed)",
+   "url": "https://www.barreau.qc.ca/media/gzpj4frb/recueil-doc-professionnelle.pdf",
+   "edition": "compilation à jour au 15 juin 2026 (unofficial consolidation)",
+   "language": "fr",
+   "sha256_original": "b531ebe64bad06f9a9cf9eb4ca065f0838881eda42038c91c871ee7ac3b6791f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; compilation prints \"© 2026 Barreau du Québec\"",
+   "status": "bundled",
+   "bytes": 596543
+  },
+  {
+   "file": "references/admission-discipline-2.md",
+   "category": "admission-discipline",
+   "profession": "avocats",
+   "title": "Admission, training, inspection and disciplinary regulations (Québec avocats) (18 documents)",
+   "publisher": "Barreau du Québec, Barreau du Québec (compilation published with Éditions Yvon Blais, une division de Thomson Reuters Canada Limitée, as printed)",
+   "url": "https://www.barreau.qc.ca/media/vosnxwrk/reglement-stages-perfectionnement-barreau-quebec.pdf",
+   "edition": "stated for each document in the file",
+   "language": "fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 243202
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "avocats",
+   "title": "Generative AI: Barreau du Québec guidance and Québec court notices (10 documents)",
+   "publisher": "Barreau du Québec, Cour supérieure du Québec (copy hosted by the Barreau de Montréal), Cour du Québec (copy hosted by the Barreau de Montréal)",
+   "url": "https://www.barreau.qc.ca/media/bnddaqfd/guide-intelligence-artificielle-generative.pdf",
+   "edition": "stated for each document in the file",
+   "language": "fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 140834
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "avocats",
+   "title": "Client money: comptabilité, fidéicommis and indemnisation (Québec avocats) (7 documents)",
+   "publisher": "Barreau du Québec (compilation published with Éditions Yvon Blais, une division de Thomson Reuters Canada Limitée, as printed), Barreau du Québec",
+   "url": "https://www.barreau.qc.ca/media/gzpj4frb/recueil-doc-professionnelle.pdf",
+   "edition": "stated for each document in the file",
+   "language": "fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; compilation prints \"© 2026 Barreau du Québec\"",
+   "status": "bundled",
+   "bytes": 115724
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "avocats",
+   "title": "Code de déontologie des avocats (Québec) and related practice regulations (9 documents)",
+   "publisher": "Barreau du Québec (compilation published with Éditions Yvon Blais, une division de Thomson Reuters Canada Limitée, as printed), Éditeur officiel du Québec (Gazette officielle du Québec)",
+   "url": "https://www.barreau.qc.ca/media/gzpj4frb/recueil-doc-professionnelle.pdf",
+   "edition": "stated for each document in the file",
+   "language": "fr, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; compilation prints \"© 2026 Barreau du Québec\"",
+   "status": "bundled",
+   "bytes": 263147
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "avocats",
+   "title": "Index: Avis de radiation, de non-inscription, de limitation et de suspension (300 notices; names withheld)",
+   "publisher": "Barreau du Québec",
+   "url": "https://www.barreau.qc.ca/fr/grand-public/avis-radiation-limitation-suspension/",
+   "edition": "notices dated individually; listing undated",
+   "language": "fr",
+   "sha256_original": "cbacea283a5552f3bbab126d7bc8293cca64a967e8c55ff2b721a3281474927a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 151050
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "avocats",
+   "title": "Barreau du Québec practice and ethics guidance (selected guides) (12 documents)",
+   "publisher": "Barreau du Québec, Barreau de Montréal (document hosted by the Barreau du Québec; the Barreau du Québec index page states it was adopted by the Conseil du Barreau de Montréal in March 2006), Comité des organismes accréditeurs en médiation familiale, with the Barreau du Québec among the listed bodies (document hosted by the Barreau du Québec)",
+   "url": "https://www.barreau.qc.ca/media/qcahz3cu/convention-honoraires.docx",
+   "edition": "stated for each document in the file",
+   "language": "fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 560816
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "avocats",
+   "title": "Ethics guidance series, full text (Barreau du Québec, Balises et conseils) (9 documents)",
+   "publisher": "Barreau du Québec",
+   "url": "https://www.barreau.qc.ca/fr/membres-ordre/deontologie-avocats/balises-conseils-conduite-deontologique/",
+   "edition": "not stated",
+   "language": "fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 38061
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "avocats",
+   "title": "Index: Balises et conseils pour une conduite déontologique (Barreau du Québec)",
+   "publisher": "Barreau du Québec",
+   "url": "https://www.barreau.qc.ca/fr/membres-ordre/deontologie-avocats/balises-conseils-conduite-deontologique/",
+   "edition": "not stated",
+   "language": "fr",
+   "sha256_original": "55c04710000d96c4ff1bb4b4fd6f520f11b052cbb441b6eebb78d602ab8e9305",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 4274
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "avocats",
+   "title": "Professional secrecy and anti-money-laundering (Québec avocats) (10 documents)",
+   "publisher": "Barreau du Québec, Fédération des ordres professionnels de juristes du Canada",
+   "url": "https://www.barreau.qc.ca/fr/membres-ordre/obligations-membres/lutte-blanchiment-argent/",
+   "edition": "stated for each document in the file",
+   "language": "fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 356064
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "avocats",
+   "what": "Official consolidated text of the Code de déontologie des avocats (RLRQ, c. B-1, r. 3.1) on LégisQuébec, French and English; refused with HTTP 403 (CloudFront block). Bundled instead: unofficial Barreau compilation (à jour au 15 juin 2026) and the official Gazette texts as enacted (2015, FR and EN) plus amending decrees 1102-2020 and 816-2021 (FR only). No official English consolidation and no English text of the amendments.",
+   "where": "https://www.legisquebec.gouv.qc.ca/fr/pdf/cr/B-1%2C%20R.%203.1.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "avocats",
+   "what": "Official LégisQuébec texts of the Loi sur le Barreau (B-1) and the Code des professions (C-26) refused (HTTP 403); bundled from the unofficial Barreau compilation (à jour au 15 juin 2026). No English versions retrieved.",
+   "where": "http://legisquebec.gouv.qc.ca/fr/ShowDoc/cs/B-1/"
+  },
+  {
+   "category": "client-money",
+   "profession": "avocats",
+   "what": "Official LégisQuébec text of the Règlement sur la comptabilité et les normes d’exercice professionnel des avocats (B-1, r. 5) refused (HTTP 403); the forthcoming AML amendment to B-1, r. 5 announced on the Barreau page was not retrieved. Barreau accounting form templates (.docx, .xls, .xlsx) not downloaded.",
+   "where": "https://legisquebec.gouv.qc.ca/fr/ShowDoc/cr/B-1%2C%20r.%205"
+  },
+  {
+   "category": "decisions",
+   "profession": "avocats",
+   "what": "Full decisions of the Conseil de discipline du Barreau du Québec and of the Tribunal des professions not obtained: CanLII returned a CAPTCHA bot wall (HTTP 403) and SOQUIJ is a script-only page. Only the Barreau notices of outcomes were retrieved (300 of 304 listed); one notice (file 285) has no text layer. Notices name individuals and are not bundled; index only.",
+   "where": "https://www.canlii.org/fr/qc/qccdbq/"
+  },
+  {
+   "category": "opinions",
+   "profession": "avocats",
+   "what": "No published numbered ethics-opinion series found; Info-Déonto answers from the Bureau du syndic are given privately. The Balises et conseils pages are bundled as the closest published equivalent.",
+   "where": "https://www.barreau.qc.ca/fr/membres-ordre/deontologie-avocats/bureau-syndic/"
+  },
+  {
+   "category": "ai",
+   "profession": "avocats",
+   "what": "Joint guidelines of the Québec courts on use of generative AI by judges (adopted 31 août 2026) refused (HTTP 403 at courdappelduquebec.ca); Cour supérieure communiqué of 4 septembre 2026 refused (HTTP 403 Cloudflare challenge); court-hosted copies of the 2023 Cour supérieure and 2024 Cour du Québec notices refused (HTTP 403); those two notices are bundled from copies hosted by the Barreau de Montréal.",
+   "where": "https://courdappelduquebec.ca/fileadmin/dossiers_civils/avis_et_formulaires/LignesDirectricesUtilisationIntelligenceArtificielle-31aout2026.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "avocats",
+   "what": "Cour supérieure du Québec communiqué on AI guidelines (4 septembre 2026) not obtained (HTTP 403 challenge page).",
+   "where": "https://coursuperieureduquebec.ca/fileadmin/cour-superieure/Nouveau/2026-09-04_Communique_Lignes_directrices_IA.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "avocats",
+   "what": "Budget d’honoraires spreadsheet (XLSM) not converted; Questionnaire d’autoévaluation des compétences professionnelles has no extractable text (fillable form, not OCRed). Subject-matter practice guides retrieved but not reproduced are listed at the end of guidance.md.",
+   "where": "https://www.barreau.qc.ca/fr/membres-ordre/ressources/normes-outils-references-guides/guides-pratiques-aide-memoires/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "avocats",
+   "what": "No separate regulator text on professional secrecy beyond the statutes and Code (bundled in admission-discipline-1.md and code.md) and the two Barreau guidelines on lifting secrecy; FLSC landing page and the Barreau notice on title insurers as reporting entities not downloaded.",
+   "where": "https://www.barreau.qc.ca/fr/membres-ordre/obligations-membres/lutte-blanchiment-argent/"
+  }
+ ]
+}

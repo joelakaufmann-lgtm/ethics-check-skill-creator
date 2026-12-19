@@ -1,8 +1,6 @@
 # Hong Kong (SAR of China) · Hong Kong solicitors
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
-
-**Live access only.** Apply the project’s Hong Kong storage rule to all solicitor materials. Record citations and original lessons only.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Use [Hong Kong e-Legislation](https://www.elegislation.gov.hk/hk/cap159) to check the Legal Practitioners Ordinance (Cap. 159), Solicitors’ Practice Rules and Solicitors’ Accounts Rules. Check the version and subsidiary instrument for the act in question.
 

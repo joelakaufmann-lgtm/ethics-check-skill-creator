@@ -1,0 +1,306 @@
+{
+ "profile": "gbr-nir",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "solicitors; barristers",
+   "title": "Northern Ireland - artificial intelligence: court practice direction and regulator guidance (3 documents)",
+   "publisher": "Court of Judicature of Northern Ireland (Office of the Lady Chief Justice; Judiciary NI), The Law Society of Northern Ireland",
+   "url": "https://www.judiciaryni.uk/files/judiciaryni/2026-11/Practice%20Direction%2006%202026%20-%20Use%20of%20AI%20in%20Civil%20Proceedings%20-%20Final%20v1%20-%20231126%20-%20(PUBLISHED).pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 26337
+  },
+  {
+   "file": "references/barristers-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "barristers",
+   "title": "Northern Ireland barristers - regulation, complaints and discipline (12 documents)",
+   "publisher": "The General Council of the Bar of Northern Ireland (Bar Council; publishes as \"The Bar of Northern Ireland\"), legislation.gov.uk (The National Archives); text from the Statute Law Database",
+   "url": "https://barofni.com/page/regulation",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 186950
+  },
+  {
+   "file": "references/barristers-code.md",
+   "category": "code",
+   "profession": "barristers",
+   "title": "Northern Ireland barristers - Code of Conduct (2 documents)",
+   "publisher": "The General Council of the Bar of Northern Ireland (Bar Council; publishes as \"The Bar of Northern Ireland\")",
+   "url": "https://the-bar-ni.s3-assets.com/Regulatory-Documents/Code-of-Conduct-9th-September-2022.pdf?v=1781084832",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 291400
+  },
+  {
+   "file": "references/barristers-guidance.md",
+   "category": "guidance",
+   "profession": "barristers",
+   "title": "Northern Ireland barristers - regulator guidance (2 documents)",
+   "publisher": "The General Council of the Bar of Northern Ireland (Bar Council; publishes as \"The Bar of Northern Ireland\")",
+   "url": "https://www.barofni.com/page/professional-standards",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 5416
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "solicitors; barristers",
+   "title": "Index of Northern Ireland court decisions on solicitors and the professional bodies (38 judgments)",
+   "publisher": "Judiciary NI",
+   "url": "https://www.judiciaryni.uk/judicial-decisions",
+   "edition": "judgments delivered 19/06/2003 to 08/12/2026",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 17704
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "solicitors; barristers",
+   "title": "Northern Ireland - ethics opinions (status note)",
+   "publisher": "not applicable (status note)",
+   "url": "",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 1578
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "title": "Northern Ireland - privilege and anti-money laundering (solicitors and barristers) (6 documents)",
+   "publisher": "Legal Sector Affinity Group (copy published by The Law Society of Northern Ireland), The General Council of the Bar of Northern Ireland (Bar Council; publishes as \"The Bar of Northern Ireland\"), The Law Society of Northern Ireland",
+   "url": "https://lawsoc-ni.org/assets/general/LSAG-AML-Guidance-2026-9-Dec-2026.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 645163
+  },
+  {
+   "file": "references/solicitors-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "title": "Northern Ireland solicitors - admission, practising certificates and discipline (8 documents)",
+   "publisher": "legislation.gov.uk (The National Archives); text from the Statute Law Database, The Law Society of Northern Ireland",
+   "url": "https://www.legislation.gov.uk/nisi/1976/582/data.xml",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 400651
+  },
+  {
+   "file": "references/solicitors-client-money.md",
+   "category": "client-money",
+   "profession": "solicitors",
+   "title": "Northern Ireland solicitors - client money (accounts rules) (4 documents)",
+   "publisher": "The Law Society of Northern Ireland",
+   "url": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors-Accounts-Regulations-2014-Guidance-_NEW_220424.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 79574
+  },
+  {
+   "file": "references/solicitors-code.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Northern Ireland solicitors - conduct and practice regulations (4 documents)",
+   "publisher": "The Law Society of Northern Ireland",
+   "url": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/1987-Practice-Regs-as-amended-to-Sept-2022.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 212286
+  },
+  {
+   "file": "references/solicitors-guidance.md",
+   "category": "guidance",
+   "profession": "solicitors",
+   "title": "Northern Ireland solicitors - regulator guidance (4 documents)",
+   "publisher": "The Law Society of Northern Ireland",
+   "url": "https://lawsoc-ni.org/assets/general/files/REGIPCG7-Non-Disclosure-Agreements-Guidance-Final-March-2026.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 65591
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Solicitors (Conflict of Interest) Practice Regulations 1993: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors-Conflict-of-Interest-Practice-Regulations-1993.pdf"
+  },
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Solicitors Advertising Practice Regulations 1989 and Solicitors (Advertising and Public Relations and Marketing) Practice Regulations 1997 as amended 2006: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors_Advertising_and_Public_Relations_and_Marketing_Practice_Regulations_1997_as_amended2006_PDF.pdf"
+  },
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Solicitors Incorporated Practice Regulations 2007: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Sols-Incorporated-Practice-Regs-2007.pdf"
+  },
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Solicitors Practice (Assistant Solicitor) Regulations 2007: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors_Practice_Assistant_Solicitor_Regulations_2007_1.pdf"
+  },
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Cross-Border Code of Conduct Regulations 2006: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Cross-Border-Code-of-Conduct-Regs-2006.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "what": "Solicitors Admission and Training (Amendment) Regulations 1994: image-only PDF, no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Amendment-Regulations-1994.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "what": "Solicitors Admission and Training (Amendment) Regulations 2008: image-only PDF, no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Amendment-Regulations-2008.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "what": "Solicitors Admission and Training (Mutual Recognition) Regulations 1990: image-only PDF, no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Mutual-Recognition-Regulations-1990.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "what": "Solicitors Overseas Practice Regulations 1989: image-only PDF, no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Overseas-Practice-Regulations-1989.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "what": "Solicitors Training (Practice Management Course) Regulations 1995: image-only PDF, no text layer, not OCRed, not bundled",
+   "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Training-Practice-Management-Course-Regulations-1995.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "barristers",
+   "what": "Admission rules for the Bar of Northern Ireland (call to the Bar / admission to the Bar Library) were not located on the pages fetched",
+   "where": "https://barofni.com/governance-regulation"
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors",
+   "what": "Solicitors' Accounts Regulations 2014 (current accounts rules): image-only 45-page scan, no text layer, not OCRed",
+   "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/solicitorsaccountsregs_20141.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "solicitors",
+   "what": "Law Society of Northern Ireland practice guidance and publications behind the members login (publications page redirects to a login form); not accessed",
+   "where": "https://www.lawsoc-ni.org/publications.aspx"
+  },
+  {
+   "category": "guidance",
+   "profession": "barristers",
+   "what": "Professional Conduct Committee advice and guidance circulated to barristers (not published on the public site); McKenzie Friends consultation response PDF not downloaded",
+   "where": "https://barofni.com/governance-regulation/professional-conduct-committee"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "what": "Proceeds of Crime Act 2002 Part 7 (legislation.gov.uk returned HTTP 202, no content) and the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (only the contents page saved): statutory text not bundled",
+   "where": "https://www.legislation.gov.uk/ukpga/2002/29/part/7 ; https://www.legislation.gov.uk/uksi/2017/692/contents"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors",
+   "what": "Solicitors' Money Laundering Compliance Regulations 2007: image-only PDF, not OCRed",
+   "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/SMLR2007.pdf"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors; barristers",
+   "what": "No stand-alone Northern Ireland regulator guidance on legal professional privilege was retrieved (privilege is addressed in the LSAG guidance and in the LSNI AI summary)",
+   "where": "https://lawsoc-ni.org/about-the-law-society/our-role/regulations-standards"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors",
+   "what": "Full text of the Law Society of Northern Ireland \"Guidance on the Responsible Use of AI\" (members-only area; redirects to a login form; not accessed)",
+   "where": "https://lawsoc-ni.org/members/practice-careers/practice-information-support/artificial-intelligence"
+  },
+  {
+   "category": "ai",
+   "profession": "barristers",
+   "what": "No Bar of Northern Ireland AI guidance was found on the pages searched",
+   "where": "https://barofni.com/publications"
+  },
+  {
+   "category": "decisions",
+   "profession": "solicitors",
+   "what": "Solicitors Disciplinary Tribunal (NI) first-instance decisions: no public database found; full texts of the indexed court judgments name individuals and are not bundled",
+   "where": "https://www.judiciaryni.uk/judicial-decisions"
+  },
+  {
+   "category": "decisions",
+   "profession": "barristers",
+   "what": "Bar of Northern Ireland past disciplinary findings (page returned HTTP 404)",
+   "where": "https://barofni.com/governance-regulation/complaints-standards/past-disciplinary-findings"
+  },
+  {
+   "category": "decisions",
+   "profession": "solicitors",
+   "what": "[2013] NIQB 130 judgment PDF returned HTTP 404 (decision page only)",
+   "where": "https://www.judiciaryni.uk/judicial-decisions/2013-niqb-130"
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "what": "No public ethics opinion series located; LSNI publications area is members-only (login)",
+   "where": "https://www.lawsoc-ni.org/publications.aspx"
+  },
+  {
+   "category": "opinions",
+   "profession": "barristers",
+   "what": "Professional Conduct Committee advice and guidance circulated to barristers is not public",
+   "where": "https://barofni.com/governance-regulation/professional-conduct-committee"
+  }
+ ]
+}

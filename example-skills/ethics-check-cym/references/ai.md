@@ -1,0 +1,6 @@
+# Cayman Islands - Artificial intelligence rules and guidance (status note)
+<!-- MATERIALS STATUS (2026-12-18): no Cayman AI rule, practice direction or regulator guidance found in the material retrieved -->
+
+No rule, practice direction or regulator guidance on artificial intelligence or generative AI for Cayman attorneys-at-law was found on 2026-12-18. The following were checked and contain no AI item: the Code of Professional Conduct, 2026 and its Guidance Notes (searched for "artificial intelligence", "generative", "AI", "machine learning", "large language"); the Grand Court Practice Directions (2024 Consolidation); the judiciary practice-directions index (https://judicial.ky/practice-directions/, latest listed effective 29 December 2025); the judiciary What's New page (https://judicial.ky/whats-new/); the Legal Services Council news listing page 1 (https://legalservicescouncil.ky/blog/); and the LSSA general notices page (https://caymanlssa.ky/general-notices/).
+
+Not retrieved: Cayman judgments that may discuss AI-generated citations, because the judicial.ky judgment search (https://judicial.ky/judgments/unreported-judgments-advanced-search/) returned a bot-check page and was not bypassed.

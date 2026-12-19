@@ -2,7 +2,7 @@
 type: Checklist
 title: Nunavut (Canada)
 description: Obtain Nunavut’s own code and territorial rules before relying on numbering.
-tags: [ethics, international, source-guide, can-nu]
+tags: [ethics, international, text-edition, can-nu]
 generated: { by: Codex, at: 2026-12-17T04:16:39Z }
 sources:
   - id: example-skills-ethics-check-can-nu-build-notes
@@ -10,22 +10,22 @@ sources:
     resource: ../example-skills/ethics-check-can-nu/BUILD-NOTES.md
     title: Nunavut (Canada) build notes
     pinpoint: Sources, edition and coverage
-    sha256: c6a17e34f23194f0ca77cc675759e5603257603f1eca65079cff0a85b991a396
-    last_checked: 2026-12-16
+    sha256: 4204a78633704ba2b6026b9065684c4c0eb96844b4cfb90ac23d9f0db40cce9d
+    last_checked: 2026-12-18
   - id: references-international-can-nu
     kind: authorised-local
     resource: ../references/international/can-nu.md
     title: Nunavut (Canada) profile
     pinpoint: Scope and professional references
     sha256: cea5812490eec56fb5ad129e202dfd9bb642655589c8835c873f9bae693fe30f
-    last_checked: 2026-12-16
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 jurisdiction: Nunavut (Canada)
 document_kind: research-guide
 trigger: Obtain Nunavut’s own code and territorial rules before relying on numbering.
 origin: seeded
 code: can-nu
-coverage: Source guide
+coverage: Text edition
 source_review: 2026-12-12
 roles: "1"
 lessons: "0"
@@ -35,7 +35,7 @@ lessons: "0"
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Source guide** · [ethics-check-can-nu](../../example-skills/ethics-check-can-nu/SKILL.md) · [Publication record](../../example-skills/ethics-check-can-nu/BUILD-NOTES.md)
+**Text edition** · [ethics-check-can-nu](../../example-skills/ethics-check-can-nu/SKILL.md) · [Publication record](../../example-skills/ethics-check-can-nu/BUILD-NOTES.md)
 
 Obtain Nunavut’s own code and territorial rules before relying on numbering. [Scope and exclusions](../../references/international/can-nu.md)
 
@@ -49,7 +49,20 @@ Obtain Nunavut’s own code and territorial rules before relying on numbering. [
 
 **Remaining work.** Obtain Nunavut’s own Act, code, amendments and disciplinary sources. Keep Northwest Territories sources separate. [Collection record](../../example-skills/INTERNATIONAL-COLLECTION.md)
 
-The guide includes research instructions and publication leads. It supplies no rulebook or case files.
+## Bundled texts
+
+Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+
+- [Legal Profession Act ; Rules of the Law Society of Nunavut ; National Discipline Standards ; Discipline Committee ; Complaints ; Complaint Form ; Membership Application ; Table of Issues and Solutions - LPA](../../example-skills/ethics-check-can-nu/references/admission-discipline.md) · admission-discipline · lawyers
+- [AI rules and guidance (status note)](../../example-skills/ethics-check-can-nu/references/ai.md) · ai · lawyers · status note, no text
+- [Rules of the Law Society of Nunavut (Part V, Accounts) ; Model Trust Accounting Rule ; Trust Accounting 101 ; Trust Accounting FAQs ; Trust Account Reconciliation Overview](../../example-skills/ethics-check-can-nu/references/client-money.md) · client-money · lawyers
+- [Code of Professional Conduct](../../example-skills/ethics-check-can-nu/references/code.md) · code · lawyers
+- [Notice of Suspension ; Notice of Suspension ; Notice of Suspension ; Notice of Suspension ; Notice of Suspension ; Notice of Suspension](../../example-skills/ethics-check-can-nu/references/decisions-index.md) · decisions · lawyers
+- [Notice to the Profession - Unauthorized Practice of Law ; Notice to the Profession - Unauthorized Practice of Law (Inuktitut version) ; Notice to the Profession - Acting as an Arbitrator ; Notice to the Profession - Acting as an Arbitrator (Inuktitut version) ; Notice to the Profession - Acting as an Investigator ; Notice to the Profession - Acting as an Investigator (Inuktitut version) ; Notice to the Profession - Mediation ; CEO Notice to the Profession - Communication with Staff, Social Media and Professional Responsibility ; CEO Notice to the Profession - Communication with Staff, Social Media and Professional Responsibility (Inuktitut version) ; Notice to Profession - Practice Advisory - File storage, retention, and destruction ; Information to Supplement the Code of Professional Conduct - Guidelines for Practising Ethically with New Information Technologies ; Practice Directive #45: Proof of Authorized Practice of Law](../../example-skills/ethics-check-can-nu/references/guidance.md) · guidance · lawyers
+- [Ethics opinions (status note)](../../example-skills/ethics-check-can-nu/references/opinions-index.md) · opinions · lawyers · status note, no text
+- [Rules of the Law Society of Nunavut (sections 80 to 80.9) ; Client Identification and Verification Overview ; Receipt of Cash Checklist ; Source of Funds ; Frequently Asked Questions on the Client Identification and Verification Model Rule ; Guidance for the Legal Profession: Your Professional Responsibility to Avoid Facilitating or Participating in Money Laundering and Terrorist Financing ; Complying with the New Client Identification and Verification of Identity Requirements of By-Law 7.1 ; Steps to Assist Lawyers in Complying with the New Client Identification and Verification Requirements - By-Law 7.1](../../example-skills/ethics-check-can-nu/references/privilege-aml.md) · privilege-aml · lawyers
+
+**Not bundled.** 7 items are listed in the [build notes](../../example-skills/ethics-check-can-nu/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

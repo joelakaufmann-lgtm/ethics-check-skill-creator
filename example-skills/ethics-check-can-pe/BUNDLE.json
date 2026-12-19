@@ -1,0 +1,156 @@
+{
+ "profile": "can-pe",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Legal Profession Act; Regulations of the Law Society of Prince Edward Island; Law Society admission, articling, readmission and discipline pages and policies",
+   "publisher": "Legislative Counsel Office, Government of Prince Edward Island; Law Society of Prince Edward Island; Federation of Law Societies of Canada",
+   "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/l-06-1-legal_profession_act.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Regulations.pdf ; https://lawsocietypei.ca/complaints-discipline/ ; https://lawsocietypei.ca/starting-out/ ; https://lawsocietypei.ca/mobility-transfers/ ; https://lawsocietypei.ca/wp-content/uploads/2026/12/Articling-Policy.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/12/Articling-Handbook-2026-11.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Articling-Checklist.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Policy-for-Applicants-with-a-Law-Degree-from-Outside-Canada-or-a-Canadian-Civil-Law-Degree-Regulation-18.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/12/Policy-on-Readmission-Following-Disbarment.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/12/Policy-on-Readmission-Following-Resignation-Reg-53.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Required-Reading.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Certificate-of-Character.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/National-Mobility-Agreement.pdf",
+   "edition": "office consolidation \"current to November 29, 2023\" (the document states it is not the official version of the Act); Regulations: \"Proclaimed on August 1, 1992\"; amendment dates printed on the cover, the latest being August 30, 2025",
+   "language": "English",
+   "sha256_original": "98492ab1c2b6a839acff6d5dd76f1d49c77edbdeab8b523ca8c985746d326bd0 ; 0bb277cb2d31e92f4aba134fc72fa673ca6f87c605b19acbb005ec7ad0f5b3a0 ; 651ec33a2d58657d145c8b11b071b81bcfc87997f2be9d9da561750f487d65eb ; 21896dbc2f28da75ad96572b6971696ccf9e45d7c76dd367eb1031741aa81412 ; 595ef565c8553da7af468289ba5e215ebec0b8c38bba5a5d52ce8f169d27a8f3 ; b76235c845f4cf1478952e3511941494b234bad8d919abfba4b11a9bc8f93a54 ; 94da345167a7c661c75da4c19459e92e415992cc8616009f8f09d60e0aaab1cf ; e16cfa7c2270fe0e74bb8ba614693792514989d53b4aa40a488f3ea3ea2bfd21 ; db09bd19c193e989c0a8ffa8177b428837f6fe208aa07c110f391706d58dd8cd ; a9b9e67bed36d2f94c520e1c7d446a26e06dba5f29a7c4f829032c81f6dfaefc ; ca1c2b988de56e9af74290efc062a38aed4c2cff1cf63c393273c2b738dcc7eb ; 5efb0f4621c447e88be2601055d4711ebcc9a721ba5ec89816d835aed7107a12 ; fc2ef169321d3645dd201b5584a45d4fa6a5c281ab7ff395f2b0714083091e52 ; b4b753f4ae094ed3920948c8ccc2e99498c1e05d26ec595545d8cb2672cdf8dc",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 517758
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Law Society PEI Artificial Intelligence Guidelines; Practice Direction Part III F (Large Language Models of Artificial Intelligence)",
+   "publisher": "Law Society of Prince Edward Island; Courts of Prince Edward Island",
+   "url": "https://lawsocietypei.ca/wp-content/uploads/2026/10/LSPEI-Artificial-Intelligence-Guidelines.pdf ; https://www.courts.pe.ca/sites/test.courts.pe.ca/files/Forms%20and%20Rules/Part%20III%20F-Large%20Language%20Models%20of%20Artificial%20Intelligence.docx",
+   "edition": "not stated",
+   "language": "English",
+   "sha256_original": "d51bc7e169a86c2e4ba558b1de79703dc44aab33f51fbe2f01fe98dc140514d9 ; 7e4092a8b6f168012d154d8afb8c144dc3546b950ec5af81b71d37f6c0557d26",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 14163
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Legal Profession Act Part 5; Regulations Part 7; Trust Accounts page; Forms 11, 17, 18, 19, 20",
+   "publisher": "Legislative Counsel Office, Government of Prince Edward Island; Law Society of Prince Edward Island",
+   "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/l-06-1-legal_profession_act.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Regulations.pdf ; https://lawsocietypei.ca/trust-accounts/ ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Form-17.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Form-18.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Unclaimed-Trust-Money-Form-19.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Form-20.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/Form-11-Initial-Accountants-Report-revised-12-2024.pdf",
+   "edition": "Act current to November 29, 2023; Regulations latest printed amendment August 30, 2025; Form 17 effective January 1, 2025",
+   "language": "English",
+   "sha256_original": "98492ab1c2b6a839acff6d5dd76f1d49c77edbdeab8b523ca8c985746d326bd0 ; 0bb277cb2d31e92f4aba134fc72fa673ca6f87c605b19acbb005ec7ad0f5b3a0 ; 6483c6cc6018fb64b09b955749f367332d6e7a89d1429790163dea524aca5bbe ; 39c78170cb335bfc228e22cbf3731f60b8e5a1d34a8068933fb0041aeb577e6c ; 52dd2a95be9a52b8e9cab2519cb33f8fe374558d1896b1c5132031f324fca07d ; d20574434eee2820f2a6aa98eb39469e7d5be88f001d86b2a3692135a4ca0824 ; f7f27c9d75a4d4002d3ee0220d86eb16cc3e14cf7be64182a3ce56f6a327707c ; ca7502195a66d8bbe72947086111679ad44bb0b07320f3fcb5de5f6a1948f168",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 128693
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Law Society of Prince Edward Island Code of Professional Conduct",
+   "publisher": "Law Society of Prince Edward Island",
+   "url": "https://lawsocietypei.ca/wp-content/uploads/2026/10/PEI-Approved-Code-of-Conduct.pdf",
+   "edition": "Adopted: June 21, 2014; Implementation Date: January 1, 2015; Amended: June 25, 2016; Further Amended: October 6, 2020; Further Amended: October 6, 2023",
+   "language": "English",
+   "sha256_original": "417db88f8630b24c1dfcd2e76ec7c019e8fdfbf69f90f20dc4ac613fc398e502",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 251812
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Discipline Case Summaries (index only)",
+   "publisher": "Law Society of Prince Edward Island",
+   "url": "https://lawsocietypei.ca/regulation/",
+   "edition": "not stated",
+   "language": "English",
+   "sha256_original": "dbe7ca14a0375818b76bdc3f46a9c4f0b9751fae77c7fed9b42841421e31d96f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 9832
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Law Society of Prince Edward Island policies and forms (Resources & Forms page)",
+   "publisher": "Law Society of Prince Edward Island",
+   "url": "https://lawsocietypei.ca/resources-forms/ (individual URLs in each section)",
+   "edition": "various; as printed in each section",
+   "language": "English",
+   "sha256_original": "fbd4ffdbbcbad756c6f5b1cdd9570e8893dff46a7130b06c1d39c4ce725b0c2a ; 0db4c47b9d4fa0479e685d1e845da47c950ae226a58da9165fc3de11c055f8e9 ; f681729a3fd4dc5432a534daf3666999c639407479634e5f4ffabbed2ee3431a ; e6ba07d31958bebea168bd31e3b000f281885ec1f1e30119804e99956dccdd5f ; ca1e5a08d9b58dc281ffe081051cee32d8b42cd8587979ab1d7340bce433d0ff ; 0697a1342fd447e26bd343aff4855fb3e508bcc1e7ec1a8fce1d61f958fbd6b2 ; d6f3319e7bb735ac440117eb62c048a5f69ed70d204ff6bca23d1d56a74db3b2 ; f70d76ce44d6906a7c36d4c3b597a71ca7157e227b96749c53dee2f7b6e0ffe0 ; 4ac3eb671ebe86e718abb9288d2ab091b36a6dbb89a515e5b4273dc2583ef31e ; d27cb2275399f9d964a6ac6306c6802c81fb2159ba33f62381826010b5c682a6 ; 42525fd1e168193e5750b9974019045162747b895275df8e107687dc451ab3d4 ; fd76e6f54801be795b063a099f2629ff669b2264f6e942f15eb85688e5fe9ea2 ; 49f3e515a0e076d02c13b2ea218d4249666ecf3800512b511dc5380dc294a62f ; 4fb1c5078f089495962d86bb27d1b589823ac13e3daeb692c504e911f2cdc083 ; ad6c4cc027bc14e2236cb82817e3a781d9cab2d105adc1738bada0f686c61790 ; b1edd66809d078a0ca682e8264016be20cccb935aba9becdfe59cc56ac530037 ; abdc4c9ae195db1bd4ac25ebc71d0fe939703740f834ed88a963ba8ae7223cf2 ; 732f4f165d03b0f39d1918206abd15d2f72380fc34da2932056a100460213d51 ; 55614a4712b903e9c1998a663322935094abbc5d688e0b30ab80621e6128496e ; 701e5c3c213e9c6cce568c90de86e8d9f22b2066ecc4e7d155edd00190477de3 ; d6a06d30fe3cd213e3eae69e97ee3c5038a4e2cb49607f333039ee57c42812b3 ; c4ddb6ce58614f3b01e2bb1cb74e646934940ab607d8b87e8f07c8c32b2b4a09 ; ac33d3fca9a6532780fbd19f7b9ccfa89a65e7e5a07462bb4dd254cb583d395a ; e7c14610307256e4c15c52cd4535dc40a0b02bf69142c8e0b8f74029b6c769d4 ; a107c5d91b3628a2be9ee04e447caa1582d9fbda1a19d689e83cae576d8f87ae ; 7cfc57b7c0074fb0ab8879f13f77653cb64b5679b381f9e6827fd4308702d0c0 ; b31cc7f50b8e66ce70d67dc8381727ff83a3b8c5771d8860e4d04127c4601b0a ; 0dd6b0889999b1c1d58a12d73a826fe5e3184771aec78a39dc3cfd3dd64cf676 ; 5b403937d8ea474436a92d3dc26ec5688271664d760698f6e409801070b4f25f ; 9e7e7bd65bfb0fcd163bfc4a10cc1b407ce395feaa8350c6014b12cc1f4bd407 ; 1aadcdd11169e9d545f34e8d78d3b44c2e1897e1845b535ead32ee907b7ab68a ; 097bd646d8928aa4658c91795dd0066d63e65390921d3ec19cdf707105546c55 ; c4b4258e41831d58abe79b7cce42ce6e4777b11c040eee8457c8b5849e5d7fef ; b89308cfb3c27506a647ba5605bbd36508ee86e5eb5f8d6c3c83667ca21ff9a2 ; 7b1e9bf3ee53e8d54ecd154381d0352ffe552e922e185a03c24bb9f59e0837aa",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 249743
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics opinions (none retrieved)",
+   "publisher": "Law Society of Prince Edward Island",
+   "url": "https://lawsocietypei.ca/",
+   "edition": "not applicable",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "status-note",
+   "bytes": 910
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Regulations 85-86; LSPEI CIV Quick Facts; FLSC AML working group FAQ and Guidance; FLSC AML web pages",
+   "publisher": "Law Society of Prince Edward Island; Federation of Law Societies of Canada",
+   "url": "https://lawsocietypei.ca/wp-content/uploads/2026/10/Regulations.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/LSPEI-Client-Identification-Quick-Facts-Final-October-2025.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/FAQs-CIV-Model-Rule-October-2020.pdf ; https://lawsocietypei.ca/wp-content/uploads/2026/10/AML-Guidance-to-Legal-Profession-March-2023.pdf ; https://flsc.ca/what-we-do/fighting-money-laundering-and-terrorist-financing/ ; https://flsc.ca/anti-money-laundering/",
+   "edition": "Regulations latest printed amendment August 30, 2025; FAQ October 2020; Guidance March 2023",
+   "language": "English",
+   "sha256_original": "0bb277cb2d31e92f4aba134fc72fa673ca6f87c605b19acbb005ec7ad0f5b3a0 ; 2162a1866fab7afdd33b2747cb0036e5bd12c5552ddbc8d3f365e6784352ad21 ; 9f68bf9783c70158a3f0b79114a89ab9f6f3afc7fee17c3b3c9d09dd82b8b102 ; 0168394b6a0f9ad4511080a864f0efb3c342326f9010da735c3e9ce83c14bf0c ; dfe91b720d46ef28959c4155ef150f8726040e1615a56471312dddec46c91069 ; 91717b2716dc319d0ed289c2a402fae90eb0150e20fe77617d6d3b329a772562",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 199420
+  }
+ ],
+ "gaps": [
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No ethics-opinion series found on the official Law Society pages retrieved; the Complaints & Discipline page says the Society cannot answer hypothetical questions of ethics.",
+   "where": "https://lawsocietypei.ca/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Full reasons for discipline decisions not found; only Law Society case summaries (which name lawyers) were retrieved and are indexed without names. The Complaints & Discipline page says final determinations are made available on the website, but no decision documents are linked.",
+   "where": "https://lawsocietypei.ca/regulation/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "FLSC Model Rule texts (Client Identification and Verification Rule March 2023, Cash Transactions Rule, Trust Accounting Rule) and later FLSC guidance (politically exposed persons, source of funds, risk assessment) were listed on the FLSC page but not downloaded. No standalone PEI solicitor-client privilege instrument retrieved (confidentiality is Code rule 3.3).",
+   "where": "https://flsc.ca/what-we-do/fighting-money-laundering-and-terrorist-financing/"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "Neither AI document prints an edition or in-force date.",
+   "where": "https://lawsocietypei.ca/wp-content/uploads/2026/10/LSPEI-Artificial-Intelligence-Guidelines.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Legal Profession Act text is the government office consolidation current to November 29, 2023, which states it is not the official version; later amendments, if any, not checked.",
+   "where": "https://www.princeedwardisland.ca/sites/default/files/legislation/l-06-1-legal_profession_act.pdf"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Three files linked from Resources & Forms returned HTTP 404: Distinguished Community Service Award form, Scholarship Information and Application, Articling-Policy.docx (the PDF Articling Policy was retrieved).",
+   "where": "https://lawsocietypei.ca/resources-forms/"
+  }
+ ]
+}

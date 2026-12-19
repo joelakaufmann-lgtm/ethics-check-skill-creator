@@ -8,9 +8,9 @@ description: >
 
 # Netherlands professional conduct
 
-**Source guide only.** This skill contains official publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. It includes no rule text or decisions. [Build notes](BUILD-NOTES.md) record the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
 
-If offline without verified primary text, give only the scope, missing sources and research steps. Withhold conclusions until the relevant authority is available.
+Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
 ## Select the applicable rules
 
@@ -19,6 +19,32 @@ Determine the arrondissement, local deken and advocate’s registration. Check D
 - [Nederlandse advocaten](references/advocaten.md)
 
 Establish the conduct date, location, forum, licence, capacity, regulator, client relationships and proposed action. Ask for any fact that would change the applicable regime. If duties overlap, research each separately, including home and host rules. Do not extend a court rule to transactional work or apply one profession’s code to another.
+
+## Bundled texts
+
+- [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 1 of 3)](references/admission-discipline-1.md) · admission-discipline · advocaten · Hof van Discipline; KOOP, Basiswettenbestand (Overheid.nl), State of the Netherlands; Nederlandse orde van advocaten (NOvA); Raden van discipline · Advocatenwet toestand 2026-01-01; Voda and Roda as displayed 2026-12-18; see each section
+- [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 2 of 3)](references/admission-discipline-2.md) · admission-discipline · advocaten · KOOP, Officiele bekendmakingen (Staatscourant / Staatsblad); Nederlandse orde van advocaten (NOvA) · Advocatenwet toestand 2026-01-01; Voda and Roda as displayed 2026-12-18; see each section
+- [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 3 of 3)](references/admission-discipline-3.md) · admission-discipline · advocaten · Nederlandse orde van advocaten (NOvA) · Advocatenwet toestand 2026-01-01; Voda and Roda as displayed 2026-12-18; see each section
+- [Netherlands - advocaten: AI and generative-AI guidance (verbatim)](references/ai.md) · ai · advocaten · Council of Bars and Law Societies of Europe (CCBE); De Rechtspraak / Raad voor de rechtspraak; Nederlandse orde van advocaten (NOvA) · Aanbevelingen AI in de advocatuur, herziene versie november 2026
+- [Netherlands - advocaten: derdengelden (client money) rules and models (verbatim)](references/client-money.md) · client-money · advocaten · Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA) · as displayed 2026-12-18; see each section
+- [Netherlands - advocaten: Gedragsregels advocatuur 2018 and CCBE Code (verbatim)](references/code.md) · code · advocaten · Nederlandse orde van advocaten (NOvA) · Gedragsregels 2018 (vastgesteld door de algemene raad 14 februari 2018) as displayed on advocatenorde.nl on 2026-12-18
+- [Index of disciplinary decisions (raden van discipline and Hof van Discipline)](references/decisions-index.md) · decisions · advocaten · Overheid.nl Tuchtrecht (KOOP) · not applicable
+- [Netherlands - advocaten: regulator guidance, richtlijnen, besluiten and dekens policy (verbatim)](references/guidance.md) · guidance · advocaten · Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA) · as displayed 2026-12-18; see each section
+- [Netherlands - advocaten: dekens Wwft recommendations and letters (verbatim)](references/opinions-full.md) · opinions · advocaten · Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad · see each section
+- [Index of NOvA algemene raad decisions, related court rulings and dekens Wwft letters](references/opinions-index.md) · opinions · advocaten · Nederlandse orde van advocaten (NOvA); Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad · not stated
+- [Netherlands - advocaten: beroepsgeheim, verschoningsrecht and Wwft (verbatim)](references/privilege-aml.md) · privilege-aml · advocaten · KOOP, Basiswettenbestand (Overheid.nl), State of the Netherlands; Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA) · Wwft toestand 2026-07-01; Uitvoeringsbesluit Wwft 2018 toestand 2026-04-30; Rv 2026-07-14; Sv 2026-07-01; AWR 2026-10-01; Advocatenwet 2026-01-01
+
+Not bundled:
+
+- code · advocaten: Amended toelichting to Gedragsregel 3 (Vertrouwelijkheid) and Gedragsregel 9 (kenbare hoedanigheid), in force 1 January 2025: linked PDFs returned HTTP 404 Published at: https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur
+- privilege-aml · advocaten: Wwft boetebesluit (sanction decision) linked from the Wwft BES page: scanned PDF without text layer; not OCRed, title not established Published at: https://www.toezichtadvocatuur.nl/toezicht/wwft/wwft-bes
+- ai · advocaten: First version of NOvA Aanbevelingen AI in de advocatuur (end 2025); superseded by the November 2026 revision; NOvA links returned HTTP 403 Published at: https://www.advocatenorde.nl/node/5682
+- ai · advocaten: Raad voor de rechtspraak bijlage 1 t/m 12 (18 December 2025) PDF returned HTTP 404 Published at: https://www.rechtspraak.nl/organisatie-en-contact/innovatie-binnen-de-rechtspraak/ai-strategie
+- opinions · advocaten: No NOvA series of formal ethics opinions found; algemene raad decisions indexed only (texts name individuals); 20 scanned attachment PDFs without text layer; 10 court-ruling attachments not retrieved (403 / script shell) Published at: https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/beslissingen-AR
+- decisions · advocaten: Only the 300 most recent of 23,768 Advocaten decisions were collected; full texts not bundled (name tribunal members and counsel) Published at: https://tuchtrecht.overheid.nl/zoeken/resultaat?domein=Advocaten
+- admission-discipline · advocaten: wetten.overheid.nl refused automated access (browser challenge); Advocatenwet, Wwft and others were taken from the official BWB repository instead Published at: https://wetten.overheid.nl/BWBR0002093/
+
+Disciplinary decisions that name individuals are indexed without their text.
 
 ## Research and answer
 

@@ -1,0 +1,202 @@
+{
+ "profile": "aus-wa",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "category": "admission-discipline",
+   "profession": "both",
+   "title": "Legal Profession Uniform Law Application Act 2022 (WA); Legal Profession Uniform Admission Rules 2015 (WA); Legal Profession Uniform Regulations 2015 (WA); Legal Profession Uniform Law Application Regulations 2022 (WA); Legal Profession Uniform Law Application (Accreditation) Rules 2022 (WA); Legal Profession Uniform Continuing Professional Development (Solicitors) Rules 2015 (WA); Legal Profession Uniform Continuing Professional Development (Barristers) Rules 2015 (WA); Disciplinary register (web page); Complaint outcomes and review options (web page)",
+   "publisher": "Western Australia, Parliamentary Counsel's Office (State Law Publisher), published on www.legislation.wa.gov.au; Legal Practice Board of Western Australia",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_47480.pdf ; https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49001.pdf/$FILE/Legal%20Profession%20Uniform%20Admission%20Rules%202015%20-%20%5B00-e0-00%5D.pdf?OpenElement ; https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_45735.pdf/$FILE/Legal%20Profession%20Uniform%20Regulations%202015%20-%20%5B00-a0-00%5D.pdf?OpenElement ; https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49002.pdf/$FILE/Legal%20Profession%20Uniform%20Law%20Application%20Regulations%202022%20-%20%5B00-h0-00%5D.pdf?OpenElement ; https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_45246.pdf/$FILE/Legal%20Profession%20Uniform%20Law%20Application%20(Accreditation)%20Rules%202022%20-%20%5B00-a0-00%5D.pdf?OpenElement ; https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_45731.pdf/$FILE/Legal%20Profession%20Uniform%20Continuing%20Professional%20Development%20(Solicitors)%20Rules%202015%20-%20%5B00-a0-00%5D.pdf?OpenElement ; https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49265.pdf/$FILE/Legal%20Profession%20Uniform%20Continuing%20Professional%20Development%20(Barristers)%20Rules%202015%20-%20%5B00-c0-00%5D.pdf?OpenElement ; https://www.lpbwa.org.au/disciplinary-action ; https://www.lpbwa.org.au/outcomes-and-review",
+   "edition": "Legal Profession Uniform Law Application Act 2022 (WA): As at 01 Jul 2024, Official Version [PCO 00-d0-00]; Legal Profession Uniform Admission Rules 2015 (WA): As at 31 Oct 2025, Official Version [PCO 00-e0-00]; Legal Profession Uniform Regulations 2015 (WA): As at 01 Jul 2022, Version 00-a0-00; Legal Profession Uniform Law Application Regulations 2022 (WA): As at 31 Oct 2025, Official Version [PCO 00-h0-00]; Legal Profession Uniform Law Application (Accreditation) Rules 2022 (WA): As at 01 Jul 2022, Version 00-a0-00; Legal Profession Uniform Continuing Professional Development (Solicitors) Rules 2015 (WA): As at 01 Jul 2022, Version 00-a0-00; Legal Profession Uniform Continuing Professional Development (Barristers) Rules 2015 (WA): As at 01 Apr 2026, Official Version [PCO 00-c0-00]; Disciplinary register (web page): not stated; Complaint outcomes and review options (web page): not stated",
+   "language": "en",
+   "sha256_original": "a284d77ab0d7b5423b6da0160e558fdb3825d59563872ac7afe37c8f683eca4f; 00cdd6aece35432481e36f62f9ab4edc94c9b679d85d9416b3bc58dfd39e5017; 5b9d32c589328d5e894a6f4ac170da582fa3c289ee02e35d11fd56f7963516aa; ec064d80b7a7e147a628f62e076fd5c82595907c8c65ec061eefbf5870259217; 76daa6d21b6026b6880f37431dd6c17126ee91fbaa696bcdb4a98cc5f4761f2c; 61056bdc410381b5cd290a92075eed5ee81241ae0d7760574f49e49c04c578ca; f9af7a750fb90e50d0b1928186d8c448bcb13d41b7a438ecbcf775b83871212d; 06005777098fefef258e6d16dbbce315052a9df69e6466d872200df8e5f1d868; 2d7b903fe3dc6be6a075aaf9f61b0bb1a1e68641dab6476d23436cccadce1e89",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/admission-discipline.md",
+   "bytes": 795337
+  },
+  {
+   "category": "ai",
+   "profession": "both",
+   "title": "Guidelines for the use of generative AI (Supreme Court of Western Australia); Statement on the use of artificial intelligence in Australian legal practice; Artificial Intelligence Hub - Using AI, your questions answered",
+   "publisher": "Supreme Court of Western Australia; Legal Practice Board of Western Australia; The Law Society of Western Australia",
+   "url": "https://www.supremecourt.wa.gov.au/_files/Guidelines%20for%20the%20Use%20of%20Generative%20Artificial%20Intelligence.pdf ; https://www.lpbwa.org.au/artificial-intelligence-joint-statement ; https://old.lawsocietywa.asn.au/artificial-intelligence-hub/faqs/",
+   "edition": "Guidelines for the use of generative AI (Supreme Court of Western Australia): not stated; Statement on the use of artificial intelligence in Australian legal practice: not stated; Artificial Intelligence Hub - Using AI, your questions answered: not stated",
+   "language": "en",
+   "sha256_original": "e24334d7a4fd060df81ef65580112139eac5bd0f2cac509f877c53e2cc6c57de; a8db1d427ddec32c0c1997e99a802d5a9b708ad2b52444ee9ca7bcab5aecdfa6; 98fad8c3197f15bc89c18462c4e6adab8c3de108500b1faf75d1d02153baeeb1",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/ai.md",
+   "bytes": 57579
+  },
+  {
+   "category": "code",
+   "profession": "barristers",
+   "title": "Legal Profession Uniform Conduct (Barristers) Rules 2015 (WA)",
+   "publisher": "Western Australia, Parliamentary Counsel's Office (State Law Publisher), published on www.legislation.wa.gov.au",
+   "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_45729.pdf/$FILE/Legal%20Profession%20Uniform%20Conduct%20(Barristers)%20Rules%202015%20-%20%5B00-a0-01%5D.pdf?OpenElement",
+   "edition": "As at 01 Jul 2022, Version 00-a0-01",
+   "language": "en",
+   "sha256_original": "f46a58f860ca3c42d367b014f4d2967632dc04e3d411623115b42a998d3b60bd",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/barristers-code.md",
+   "bytes": 92945
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors",
+   "title": "Legal Profession Uniform General Rules 2015 (WA); Trust accounts (web page); Trust account management (web page); LPB FORM - Notification of Closure of Trust Account; LPB FORM - Notification of Opening or Closing of a Trust Account",
+   "publisher": "Western Australia, Parliamentary Counsel's Office (State Law Publisher), published on www.legislation.wa.gov.au; Legal Practice Board of Western Australia",
+   "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_50072.pdf/$FILE/Legal%20Profession%20Uniform%20General%20Rules%202015%20-%20%5B00-b0-00%5D.pdf?OpenElement ; https://www.lpbwa.org.au/trust-accounts-abd57e1af7762a5c352297923480af02 ; https://www.lpbwa.org.au/trust-account-management ; https://www.lpbwa.org.au/getmedia/65f967a9-d539-4395-b4a2-aa9f2ab8be72/9-Notification-of-Closure-of-Trust-Account-Law-Practice-Closing-Down.pdf ; https://www.lpbwa.org.au/getmedia/edbf2def-d803-49d3-91c5-4cdaa9f8c75a/10-Notification-of-Opening-Closing-a-Trust-Account-v2.pdf",
+   "edition": "Legal Profession Uniform General Rules 2015 (WA): As at 09 Dec 2026, Official Version [PCO 00-b0-00]; Trust accounts (web page): not stated; Trust account management (web page): not stated; LPB FORM - Notification of Closure of Trust Account: Version 2.1 Ref: A1485454; LPB FORM - Notification of Opening or Closing of a Trust Account: Version 2.1 Ref: A1485455",
+   "language": "en",
+   "sha256_original": "f346d57750f08de02af7dc29b03aa6cfcaafc6ab0864a3eba04cc69ba836bbfe; 67a02a70439ab7e2d6398910254afd944358922e52d12db5ea0eb5e3a434c004; 0313ef709d7218c6df35632625e5dca5f4a6129981d6917bb0dc844cdafba7de; ba092e3ecf9e542cf38d2783495209ce25bf2203770b85ff6c47cc9017782a82; 0afe7e93294dec9db1a3947d9437bc5ca18f584c312f554a63b6b997a4026258",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/client-money.md",
+   "bytes": 223255
+  },
+  {
+   "category": "decisions",
+   "profession": "both",
+   "title": "Register of Disciplinary Action (index of decisions, names removed)",
+   "publisher": "Legal Practice Board of Western Australia",
+   "url": "https://www.lpbwa.org.au/disciplinary-action",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "0de288559fbff1a276f3297199f6fa5a97ba74a8f218bcb36d44ba9317b656b3; ce5591c62b8634abf54a9b518d9dfdb7570a45db07b91af56c295ab96f2fbe9a; f9d65260c044c753971f5318593dd655ac9c0e1eab0844c574b1579634cfa350; 16277206d46eefafffa359d750e016778fea0d2582804595100500670c9274ef; 0c265f75ee7fbef572e4de7ff33346758d60112ba0e4dabe28d9024d793c798a",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "file": "references/decisions-index.md",
+   "bytes": 76697
+  },
+  {
+   "category": "guidance",
+   "profession": "both",
+   "title": "Uniform law (web page); Professional Indemnity Insurance (web page); Speak Safely (web page); BOARDsheet (web page); Ethics & Professional Conduct Guidance (web page); Ethical Guidance Panel (web page); Australian Solicitors' Conduct Rules 2022 - Commentary",
+   "publisher": "Legal Practice Board of Western Australia; The Law Society of Western Australia; Law Council of Australia",
+   "url": "https://www.lpbwa.org.au/Uniform-Law ; https://www.lpbwa.org.au/professional-indemnity-insurance ; https://www.lpbwa.org.au/speak-safely ; https://www.lpbwa.org.au/boardsheet-index ; https://old.lawsocietywa.asn.au/resource-centre/practising-resources/ethics-professional-conduct/ ; https://old.lawsocietywa.asn.au/services/ethical-guidance-panel/ ; https://lawcouncil.au/files/pdf/policy-guideline/ASCR%20Commentary.pdf",
+   "edition": "Uniform law (web page): not stated; Professional Indemnity Insurance (web page): not stated; Speak Safely (web page): not stated; BOARDsheet (web page): not stated; Ethics & Professional Conduct Guidance (web page): not stated; Ethical Guidance Panel (web page): not stated; Australian Solicitors' Conduct Rules 2022 - Commentary: not stated",
+   "language": "en",
+   "sha256_original": "e2b4272986425204fc1ad05648a5bf430a3702fe4cd1c87518ba4e8505504e9a; daa34134b0a25d42566dfd4382c686fccf8540839122571819d9ebac056e9630; eceef6aad25144232abf106a1acc3f8409db37ce6807aee64aaf05e3d607ad95; ac3cd6f3e48db54b3a44f81515d71972cbf2cc23cd6cf8661afe6fd8d7db983d; dd06a786819b98ab21800207e87bcd6e27a7478b355a99a34757902ebf608cbc; 4ae596cbfafed124adda1e24e0c2107f8a7490db1bb2d3996f5a9a4d2ea4d2ca; d31c38d4b2d4f6d7992d7832c0ed4cb5384a718704510b6659f6e7e44d14ef96",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/guidance.md",
+   "bytes": 412582
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "title": "Ethical & Practice Guidelines; Information Barrier Guidelines; When a Client's Capacity is in Doubt - A Practical Guide for Solicitors; Professional Obligations when Practitioners Act for Themselves (Lpcc current issues, Legal Profession Complaints Committee); \"My final offer!\": the ethics of negotiation (Editor's Opinion); Ethical and legal obligations in mediations and negotiations; Successively conflicted: Confidentiality has proven the focus for successive conflict disqualification; Doing the wrong thing for the right reason; Uncivil advocacy",
+   "publisher": "The Law Society of Western Australia",
+   "url": "https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/2019NOV22-Ethical-and-Practice-Guidelines.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/Law-Society_Information-Barrier-Guidelines-December-2016.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/2020FEB-When-a-Clients-Capacity-is-in-Doubt-Practical-Guide.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/professional-obigations-when-practitioners-act-for-themselves.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/Editors-Opinion-My-final-Offer-Ethics-of-negotiations.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/ethical-legal-obligations-mediations-negotiations.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/successively-conflicted-conflidentiality-disqualification.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/Doing-wrong-thing-right-reason-ethics.pdf ; https://old.lawsocietywa.asn.au/wp-content/uploads/2023/09/uncivil-advocacy.pdf",
+   "edition": "Ethical & Practice Guidelines: Approved by Council October 2019; Operative 1 November 2019; Information Barrier Guidelines: December 2016; When a Client's Capacity is in Doubt - A Practical Guide for Solicitors: as at December 2019 (file dated 2020FEB); Professional Obligations when Practitioners Act for Themselves (Lpcc current issues, Legal Profession Complaints Committee): not stated; \"My final offer!\": the ethics of negotiation (Editor's Opinion): Brief, August 2015; Ethical and legal obligations in mediations and negotiations: Brief, August 2015; Successively conflicted: Confidentiality has proven the focus for successive conflict disqualification: Brief, August 2015 (per Law Society ethics page); Doing the wrong thing for the right reason: Brief, April 2015 (per Law Society ethics page); Uncivil advocacy: Brief, June 2015 (per Law Society ethics page)",
+   "language": "en",
+   "sha256_original": "0f9624058d7a6dfc8ae1f2395c04c81ebe0626f2ea207709a5d292f12b040799; 280663fe708ff5351ba2d6445382ee398d05f6a6e638ac6feb1bb79b2359c859; dc8b93db366c322ca7c9ff91a3999e4bbf20d415fe868528edbef9d5e970d419; 3707e2e438b35b7e46ebde1bf1269e62a2c13cceca7ea190d8d03ecd810b9696; f5c9170b0a9c335a05ca58ee92690e4362fe481074ff8e24058b4d5e97fa3031; 3a10f582a694ff977238494e37bb35f3a8b67dcf583c12bca5c4e6688d681e13; 22ccfca6d4337cf85f3712721b8d9f2b5ea694000d4e4fc2293c42146bec1715; 48494375bbcaae42826525cf26125ad2ec2984f204d76d9c382141e3fb53db20; 9e814fa0c14b83dbdd9120f764b0dc975aa524701fa3c0b1da6b86daca4a0482",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/opinions-full.md",
+   "bytes": 374563
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "title": "Index of Law Society of WA ethics guidance documents",
+   "publisher": "The Law Society of Western Australia",
+   "url": "https://old.lawsocietywa.asn.au/resource-centre/practising-resources/ethics-professional-conduct/",
+   "edition": "not stated",
+   "language": "en",
+   "sha256_original": "dd06a786819b98ab21800207e87bcd6e27a7478b355a99a34757902ebf608cbc",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "file": "references/opinions-index.md",
+   "bytes": 3922
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "both",
+   "title": "Evidence Act 1906 (WA); Anti-money laundering and counter-terrorism financing; AML/CTF-related amendments to uniform rules; Information Sheet - AML CTF ACT compliance and billing practices under the Uniform Law",
+   "publisher": "Western Australia, Parliamentary Counsel's Office (State Law Publisher), published on www.legislation.wa.gov.au; Legal Practice Board of Western Australia; Legal Services Council",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49340.pdf ; https://www.lpbwa.org.au/anti-money-laundering-and-counter-terrorism-financing ; https://legalservicescouncil.org.au/highlights/aml-ctf-related-amendments-to-uniform-rules-.html ; https://legalservicescouncil.org.au/documents/Information_Sheet_AML_CTF_ACT_compliance_and_billing_practices_under_the_Uniform_Law_July_2026.pdf",
+   "edition": "Evidence Act 1906 (WA): As at 01 May 2026, Official Version [PCO 17-s0-01]; Anti-money laundering and counter-terrorism financing: not stated (page states reforms took effect for legal practitioners from 1 July 2026); AML/CTF-related amendments to uniform rules: Last updated: 19 June 2026; Information Sheet - AML CTF ACT compliance and billing practices under the Uniform Law: July 2026",
+   "language": "en",
+   "sha256_original": "dc70b4da618b4dc1c0ff4e615dea409a620966ee37acde8b3de5ced980e1085c; 13bd7424f50c704d64f7b1184682e518035dc6e1550ef3f2d4b228f2f084b3e6; 05a06ea380700bc7fb9bb15bb5d23da36895c75c345f5c2b64d304704bee9c70; b6cf587ea73dde997879010a02f97d39fbdfcbe69a1efdf12bcef8cf703cac8e",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/privilege-aml.md",
+   "bytes": 421108
+  },
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015 (WA); Legal Profession Uniform Legal Practice (Solicitors) Rules 2015 (WA)",
+   "publisher": "Western Australia, Parliamentary Counsel's Office (State Law Publisher), published on www.legislation.wa.gov.au",
+   "url": "https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49658.pdf/$FILE/Legal%20Profession%20Uniform%20Law%20Australian%20Solicitors%20Conduct%20Rules%202015%20-%20%5B00-b0-00%5D.pdf?OpenElement ; https://www.legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_49659.pdf/$FILE/Legal%20Profession%20Uniform%20Legal%20Practice%20(Solicitors)%20Rules%202015%20-%20%5B00-b0-01%5D.pdf?OpenElement",
+   "edition": "Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015 (WA): As at 01 Jul 2026, Official Version [PCO 00-b0-00]; Legal Profession Uniform Legal Practice (Solicitors) Rules 2015 (WA): As at 01 Jul 2026, Official Version [PCO 00-b0-01]",
+   "language": "en",
+   "sha256_original": "36eb51726517c8643d57106b6b28a37484e15d66082fb1ed7dd4375a3a8a44c5; 48e130062ee3cf71ff8881b64b4577d8eb41b6a979cfe617699d24d7989bcd7e",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "file": "references/solicitors-code.md",
+   "bytes": 107877
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "both",
+   "what": "Legal Profession Uniform Law (WA) consolidated text (the Uniform Law as applied in WA, including Chapter 4 Part 4.2 trust money, Chapter 5 complaints and discipline, costs provisions). The Application Act states it is consolidated and published separately; it was not retrieved.",
+   "where": "https://www.legislation.wa.gov.au/"
+  },
+  {
+   "category": "code",
+   "profession": "barristers",
+   "what": "Any amendment to the Legal Profession Uniform Conduct (Barristers) Rules 2015 made after the 1 Jul 2022 WA consolidation (00-a0-01); the WA register lists no later version.",
+   "where": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s53837_currencies.html"
+  },
+  {
+   "category": "decisions",
+   "profession": "both",
+   "what": "Full reasons of the State Administrative Tribunal and Supreme Court of WA disciplinary decisions; eCourts Portal shows a conditions-of-use page with CAPTCHA (not bypassed). Decisions name practitioners and would not be bundled in any case.",
+   "where": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/"
+  },
+  {
+   "category": "opinions",
+   "profession": "barristers",
+   "what": "WA Bar Association ethics rulings or guidance (e.g. the Guide 01/2009 referred to in the Law Society Ethical & Practice Guidelines); no official URL was retrieved.",
+   "where": "not identified in this run"
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "what": "Law Society of WA ethics pages on the current domain (lawsocietywa.asn.au) returned HTTP 404; material was taken from old.lawsocietywa.asn.au. Any newer guidance only on the current site is missing.",
+   "where": "https://www.lawsocietywa.asn.au/professional-practice-support/ethics-professional-conduct"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "both",
+   "what": "Commonwealth Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (latest version shown in metadata: C2026C00520, 27 November 2026) and AML/CTF Rules; Federal Register served a script-only page and HTTP 500.",
+   "where": "https://www.legislation.gov.au/C2006A00169/latest/text"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "both",
+   "what": "NSW as-made amendment rules 2026 (SL 2026-276, SL 2026-277) returned HTTP 403; their effect is in the WA consolidations as at 01 Jul 2026 in solicitors-code.md.",
+   "where": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2026-276"
+  },
+  {
+   "category": "ai",
+   "profession": "both",
+   "what": "Law Society of WA AI Hub practice-management resources and other hub pages on the current domain (HTTP 404).",
+   "where": "https://lawsocietywa.asn.au/artificial-intelligence-hub/practice-management-resources"
+  },
+  {
+   "category": "guidance",
+   "profession": "both",
+   "what": "Legal Practice Board BOARDsheet newsletter issues (index page lists months without document links) and the LSCC Disciplinary Actions Guidelines PDF (linked from the outcomes page, not downloaded).",
+   "where": "https://www.lpbwa.org.au/outcomes-and-review"
+  }
+ ]
+}

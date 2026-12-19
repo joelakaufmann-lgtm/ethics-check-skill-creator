@@ -1,6 +1,6 @@
 # England and Wales (United Kingdom) · SRA solicitors and firms
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Start with the [Legal Services Act 2007, Schedule 4](https://www.legislation.gov.uk/ukpga/2007/29/schedule/4) and the applicable solicitors legislation. Read the [SRA Principles](https://www.sra.org.uk/solicitors/standards-regulations/principles) and [Standards and Regulations](https://www.sra.org.uk/solicitors/standards-regulations?v=home), including the separate firm code where relevant.
 

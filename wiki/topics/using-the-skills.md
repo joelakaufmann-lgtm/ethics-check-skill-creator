@@ -10,8 +10,8 @@ sources:
     resource: ../SKILL.md
     title: Ethics skill creator
     pinpoint: Identify the work and verify the result
-    sha256: 77a45961f74e31da178b9cfffba57ce6f84a7cce44befcb02784d367556b9c17
-    last_checked: 2026-12-17
+    sha256: c93dcf92049e5b988a55271f6bb6e6e4a31d0b83d4a0aff058114f7707d1bf05
+    last_checked: 2026-12-18
   - id: example-skills-ethics-check-me-build-notes-c3b0ab9fef
     kind: authorised-local
     resource: ../example-skills/ethics-check-me/BUILD-NOTES.md
@@ -43,7 +43,7 @@ Use the [creator](../../SKILL.md) to build or audit a skill. Use a jurisdictionâ
 | Task | Open first | Stop and check |
 |---|---|---|
 | Search an existing U.S. snapshot | The jurisdiction page, then its skill and build notes | A **Complete** label covers categories. [Maine](../jurisdictions/me.md) has an archive guide for #221 alongside 228 opinion texts. Review the issuer and subject limits for [D.C.](../jurisdictions/dc.md) or any other Complete skill. |
-| Find the regulator and publications | The [forum guide](choosing-a-forum.md) and the relevant professional role | International **Source guides** contain research instructions. Obtain the controlling originals. A successful access check can describe a directory. |
+| Find the regulator and publications | The [forum guide](choosing-a-forum.md) and the relevant professional role | International **text editions** bundle dated copies of source texts with research instructions. Check the controlling originals. A successful access check can describe a directory. |
 | Fill a gap | The [review queue](../review/index.md), build notes and [collection checklist](../../references/source-materials-checklist.md) | The [coverage report](../../docs/jurisdictions-needed.md) lists the next check for each U.S. entry. |
 | Install a skill | The [library instructions](../../example-skills/README.md) and the chosen folder | Use **Download .skill** in the interactive directory. Keep all references, build notes, licence and disclaimer together. |
 | Refresh or package | The [creator workflow](../../SKILL.md), [builder documentation](../../tools/README.md) and [contribution guide](../../CONTRIBUTING.md) | Preserve prior editions. Review permissions, run the library checks and test a missing-source question before distributing. |

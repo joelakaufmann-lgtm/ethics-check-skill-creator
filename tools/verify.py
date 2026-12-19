@@ -243,7 +243,7 @@ for d in skills:
         try:
             international.check_guide(folder, s)
             license_text = (Path(E) / 'LICENSE.md').read_text(encoding='utf-8')
-            for name, content in international.render(profiles[code], license_text).items():
+            for name, content in international.render(profiles[code], license_text, international.load_bundle(folder)).items():
                 if (folder / name).read_text(encoding='utf-8') != content:
                     fail(f'{d}: {name} differs from the source guide build')
         except (OSError, ValueError) as error:

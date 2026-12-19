@@ -1,0 +1,240 @@
+{
+ "profile": "gbr-sct",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/advocates-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "advocates",
+   "title": "Faculty of Advocates - admission, direct access and disciplinary rules (12 documents)",
+   "publisher": "Faculty of Advocates",
+   "url": "https://www.advocates.org.uk/media/3znlban3/regulations-as-to-intrants.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 231755
+  },
+  {
+   "file": "references/advocates-code.md",
+   "category": "code",
+   "profession": "advocates",
+   "title": "Faculty of Advocates - Guide to the Professional Conduct of Advocates (2 documents)",
+   "publisher": "Faculty of Advocates",
+   "url": "https://www.advocates.org.uk/media/psyju4k4/guide-to-conduct-7th-edition-october-2019-rev-jan-2022.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 195418
+  },
+  {
+   "file": "references/advocates-guidance.md",
+   "category": "guidance",
+   "profession": "advocates",
+   "title": "Faculty of Advocates - service standards and fee guidance (2 documents)",
+   "publisher": "Faculty of Advocates",
+   "url": "https://www.advocates.org.uk/about-us/governance/professional-standards/advocate-service-standards",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 23047
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "all",
+   "title": "Scotland - artificial intelligence: regulator guidance, court service policy and judicial statements (4 documents)",
+   "publisher": "Law Society of Scotland, Scottish Courts and Tribunals Service, Judiciary of Scotland (judiciary.scot)",
+   "url": "https://www.lawscot.org.uk/media/pl1lnu5n/ai-guide.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 110128
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "advocates",
+   "title": "Scotland - disciplinary decisions index (solicitors and advocates) (2 documents)",
+   "publisher": "Faculty of Advocates, Scottish Solicitors' Discipline Tribunal",
+   "url": "https://www.advocates.org.uk/make-a-complaint/disciplinary-decisions",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 71722
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "all",
+   "title": "Ethics opinions - status note",
+   "publisher": "Law Society of Scotland",
+   "url": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/search/",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable (status note written for this library; no source text)",
+   "status": "status-note",
+   "bytes": 1238
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "solicitors",
+   "title": "Scotland - anti-money laundering and privilege materials (3 documents)",
+   "publisher": "Law Society of Scotland, Legal Sector Affinity Group (as published by the Law Society of Scotland), legislation.gov.uk (The National Archives; Scottish Parliament / UK Parliament legislation)",
+   "url": "https://www.lawscot.org.uk/media/j5xnvbzg/aml-inspection-guide-jan-2025.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.; the saved page prints \"All content is available under the Open Government Licence v3.0 except where otherwise stated.\" No other permission obtained.",
+   "status": "bundled",
+   "bytes": 73145
+  },
+  {
+   "file": "references/solicitors-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "solicitors",
+   "title": "Scotland - admission, regulation and discipline of solicitors (statutes and rules) (9 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.legislation.gov.uk/ukpga/1980/46/data.xml",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "the legislation.gov.uk pages saved in this run print: \"All content is available under the Open Government Licence v3.0 except where otherwise stated.\" (Crown copyright). No other permission obtained.; the document prints \"© Crown Copyright 2026\"; the legislation.gov.uk pages saved in this run print: \"All content is available under the Open Government Licence v3.0 except where otherwise stated.\" No other permission obtained.; no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 1253937
+  },
+  {
+   "file": "references/solicitors-client-money.md",
+   "category": "client-money",
+   "profession": "solicitors",
+   "title": "Scotland - client money and accounts rules for solicitors (gap and related documents) (3 documents)",
+   "publisher": "legislation.gov.uk (The National Archives; Scottish Parliament / UK Parliament legislation), Law Society of Scotland",
+   "url": "https://www.legislation.gov.uk/ukpga/1980/46/data.xml",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "the legislation.gov.uk pages saved in this run print: \"All content is available under the Open Government Licence v3.0 except where otherwise stated.\" (Crown copyright). No other permission obtained.; no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 105616
+  },
+  {
+   "file": "references/solicitors-code.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Law Society of Scotland - Practice Rules 2011 (gap) and related official documents (3 documents)",
+   "publisher": "Law Society of Scotland",
+   "url": "https://www.lawscot.org.uk/media/lbrgkpgs/overarchingwaiverpolicy.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 21603
+  },
+  {
+   "file": "references/solicitors-guidance.md",
+   "category": "guidance",
+   "profession": "solicitors",
+   "title": "Scotland - regulator guidance for solicitors (2 documents)",
+   "publisher": "Law Society of Scotland, Scottish Legal Complaints Commission",
+   "url": "https://www.lawscot.org.uk/media/posfzwfu/who-is-your-client-guidelines.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 45431
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "solicitors",
+   "what": "Law Society of Scotland Practice Rules 2011 (as amended), Sections A-F incl. B1 Standards of Conduct and B2 Conflicts; all pages returned HTTP 403 (Cloudflare challenge)",
+   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/"
+  },
+  {
+   "category": "client-money",
+   "profession": "solicitors",
+   "what": "Law Society of Scotland Practice Rules 2011 Rule B6 (in-force consolidated text) and B6 guidance; HTTP 403 (Cloudflare challenge)",
+   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/"
+  },
+  {
+   "category": "client-money",
+   "profession": "advocates",
+   "what": "No Faculty of Advocates client-money instrument identified or retrieved in this run",
+   "where": "https://www.advocates.org.uk/about-us/governance/professional-standards"
+  },
+  {
+   "category": "guidance",
+   "profession": "solicitors",
+   "what": "Law Society of Scotland Practice Rules guidance pages (Rule B1 guidance B1.1-B1.16, B1.6 confidentiality) and standards-for-solicitors page; HTTP 403 (Cloudflare challenge)",
+   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors",
+   "what": "Law Society of Scotland Practice Rule B9 (money laundering and terrorist financing) and B9 examples of breaches; HTTP 403 (Cloudflare challenge)",
+   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b9/rules/rule-b9-money-laundering-terrorist-financing/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "solicitors",
+   "what": "LSAG Anti-Money Laundering Guidance for the Legal Sector, Part 1 (landing page refused with HTTP 403)",
+   "where": "https://www.lawscot.org.uk/members/regulation-and-compliance/financial-compliance/anti-money-laundering/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Proceeds of Crime Act 2002 Part 7 (HTTP 202 empty response) and full text of SI 2017/692 (only contents page saved)",
+   "where": "https://www.legislation.gov.uk/ukpga/2002/29/part/7"
+  },
+  {
+   "category": "ai",
+   "profession": "advocates",
+   "what": "No Faculty of Advocates AI or generative-AI guidance found (professional standards page, news pages 1-3, site search, Guide to Conduct)",
+   "where": "https://www.advocates.org.uk/about-us/governance/professional-standards"
+  },
+  {
+   "category": "ai",
+   "profession": "solicitors",
+   "what": "Law Society of Scotland Guide to Generative AI landing page (current version check) returned HTTP 403",
+   "where": "https://www.lawscot.org.uk/members/business-support/lawscottech/resources/guide-to-generative-ai/"
+  },
+  {
+   "category": "opinions",
+   "profession": "solicitors",
+   "what": "Law Society of Scotland advice-and-information notes (Practice Rules guidance A-Z); HTTP 403 (Cloudflare challenge)",
+   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/search/"
+  },
+  {
+   "category": "opinions",
+   "profession": "advocates",
+   "what": "No Faculty of Advocates ethics-opinion series identified",
+   "where": "https://www.advocates.org.uk/"
+  },
+  {
+   "category": "decisions",
+   "profession": "advocates",
+   "what": "Disciplinary Tribunal ruling of 30 September 2026 on Ref 2019/04 (not yet published) and Ref 2021/02 decision (no PDF linked)",
+   "where": "https://www.advocates.org.uk/make-a-complaint/disciplinary-decisions"
+  },
+  {
+   "category": "decisions",
+   "profession": "solicitors",
+   "what": "Oldest SSDT findings index entries only partly fetched; several older decision PDFs are image-only scans (not OCRed); one linked court opinion is behind a login (not accessed)",
+   "where": "https://www.ssdt.org.uk/findings/"
+  }
+ ]
+}

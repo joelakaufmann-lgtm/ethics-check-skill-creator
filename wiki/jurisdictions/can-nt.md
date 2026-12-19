@@ -2,7 +2,7 @@
 type: Checklist
 title: Northwest Territories (Canada)
 description: Check the commencement of the replacement Act and identify the matching rules.
-tags: [ethics, international, source-guide, can-nt]
+tags: [ethics, international, text-edition, can-nt]
 generated: { by: Codex, at: 2026-12-17T04:16:39Z }
 sources:
   - id: example-skills-ethics-check-can-nt-build-notes
@@ -10,22 +10,22 @@ sources:
     resource: ../example-skills/ethics-check-can-nt/BUILD-NOTES.md
     title: Northwest Territories (Canada) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 2527086b83b128c5decccddda44e5707d99c94ca5eba58505da23c32354554bf
-    last_checked: 2026-12-16
+    sha256: bed13bc57c4d0aad36a6bf6386cf14aefeb5f2a3a48a017e613774b880cd15fc
+    last_checked: 2026-12-18
   - id: references-international-can-nt
     kind: authorised-local
     resource: ../references/international/can-nt.md
     title: Northwest Territories (Canada) profile
     pinpoint: Scope and professional references
     sha256: 91580ab33d55c8afa09aaaa69b03ebf3a7feb44cf0a130fefa6e7bfc02c205ff
-    last_checked: 2026-12-16
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 jurisdiction: Northwest Territories (Canada)
 document_kind: research-guide
 trigger: Check the commencement of the replacement Act and identify the matching rules.
 origin: seeded
 code: can-nt
-coverage: Source guide
+coverage: Text edition
 source_review: 2026-12-12
 roles: "1"
 lessons: "0"
@@ -35,7 +35,7 @@ lessons: "0"
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Source guide** · [ethics-check-can-nt](../../example-skills/ethics-check-can-nt/SKILL.md) · [Publication record](../../example-skills/ethics-check-can-nt/BUILD-NOTES.md)
+**Text edition** · [ethics-check-can-nt](../../example-skills/ethics-check-can-nt/SKILL.md) · [Publication record](../../example-skills/ethics-check-can-nt/BUILD-NOTES.md)
 
 Check the commencement of the replacement Act and identify the matching rules. [Scope and exclusions](../../references/international/can-nt.md)
 
@@ -49,7 +49,20 @@ Check the commencement of the replacement Act and identify the matching rules. [
 
 **Remaining work.** Check subsequent amendments, trust accounting rules and public adjudication decisions. [Collection record](../../example-skills/INTERNATIONAL-COLLECTION.md)
 
-The guide includes research instructions and publication leads. It supplies no rulebook or case files.
+## Bundled texts
+
+Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+
+- [Legal Profession Act RSNWT 1988 c.L-2 (consolidation); Bill 82 Legal Profession Act (certified, assented 2023-10-06); Rules of the Law Society R-044-2012 (consolidation current 2024-10-07); Policy Manual (2022-03-11); LSNT membership, mobility and complaint-process web pages](../../example-skills/ethics-check-can-nt/references/admission-discipline.md) · admission-discipline · lawyers
+- [LSNT Guidelines for the Use of Generative AI in the Practice of Law (non-binding guidance)](../../example-skills/ethics-check-can-nt/references/ai.md) · ai · lawyers
+- [LSNT Rules Part 6 (Financial Matters) extract; trust accounts web pages; trust practice advisories and guides](../../example-skills/ethics-check-can-nt/references/client-money.md) · client-money · lawyers
+- [Code of Professional Conduct](../../example-skills/ethics-check-can-nt/references/code.md) · code · lawyers
+- [LSNT Discipline Proceedings and Notices - index (6 entries, names omitted)](../../example-skills/ethics-check-can-nt/references/decisions-index.md) · decisions · lawyers
+- [LSNT practice advisories (witnesses, file destruction, photocopying); civility expectations; Notices to the Profession 2021-2026](../../example-skills/ethics-check-can-nt/references/guidance.md) · guidance · lawyers
+- [Ethics opinions - status note (none retrieved)](../../example-skills/ethics-check-can-nt/references/opinions-index.md) · opinions · lawyers · status note, no text
+- [LSNT Rules Part 6 Division 2 (Client Identity and Verification) extract; LSNT AML page, memo and CIV guides; FLSC AML guidance](../../example-skills/ethics-check-can-nt/references/privilege-aml.md) · privilege-aml · lawyers
+
+**Not bundled.** 7 items are listed in the [build notes](../../example-skills/ethics-check-can-nt/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

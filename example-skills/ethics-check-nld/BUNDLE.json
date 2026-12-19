@@ -1,0 +1,204 @@
+{
+ "profile": "nld",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline-1.md",
+   "category": "admission-discipline",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 1 of 3)",
+   "publisher": "Hof van Discipline; KOOP, Basiswettenbestand (Overheid.nl), State of the Netherlands; Nederlandse orde van advocaten (NOvA); Raden van discipline",
+   "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002093/2026-01-01_0/xml/BWBR0002093_2026-01-01_0.xml; https://www.raadvandiscipline.nl/media/4wujflf0/procesreglement-raden-van-discipline-met-ingang-van-17-februari-2026.pdf; https://www.hofvandiscipline.nl/media/dnnc5zjr/procesreglement-hof-van-discipline-per-1-1-26.pdf; ... (32 documents, each listed in the file)",
+   "edition": "Advocatenwet toestand 2026-01-01; Voda and Roda as displayed 2026-12-18; see each section",
+   "language": "nl; en (non-official translations)",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 1214936
+  },
+  {
+   "file": "references/admission-discipline-2.md",
+   "category": "admission-discipline",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 2 of 3)",
+   "publisher": "KOOP, Officiele bekendmakingen (Staatscourant / Staatsblad); Nederlandse orde van advocaten (NOvA)",
+   "url": "https://www.advocatenorde.nl/sites/default/files/2025-06/nova_explanatory_notes_to_the_legal_profession_bye-law_toelichting_voda_english.feb_2019.pdf; https://www.advocatenorde.nl/sites/default/files/2025-06/nova_legal_profession_regulations_roda_english.feb_2019.pdf; https://zoek.officielebekendmakingen.nl/stb-2014-354.html; ... (45 documents, each listed in the file)",
+   "edition": "Advocatenwet toestand 2026-01-01; Voda and Roda as displayed 2026-12-18; see each section",
+   "language": "nl; en (non-official translations)",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 1456783
+  },
+  {
+   "file": "references/admission-discipline-3.md",
+   "category": "admission-discipline",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 3 of 3)",
+   "publisher": "Nederlandse orde van advocaten (NOvA)",
+   "url": "https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/recente-wijzigingsbesluiten/verordening-op-de-advocatuur/vo-14-0; https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/recente-wijzigingsbesluiten/verordening-op-de-advocatuur/vo-14; https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/recente-wijzigingsbesluiten/verordening-op-de-advocatuur/vo-15; ... (28 documents, each listed in the file)",
+   "edition": "Advocatenwet toestand 2026-01-01; Voda and Roda as displayed 2026-12-18; see each section",
+   "language": "nl; en (non-official translations)",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 389994
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: AI and generative-AI guidance (verbatim)",
+   "publisher": "Council of Bars and Law Societies of Europe (CCBE); De Rechtspraak / Raad voor de rechtspraak; Nederlandse orde van advocaten (NOvA)",
+   "url": "https://www.advocatenorde.nl/sites/default/files/2026-11/Aanbevelingen%20AI%20in%20de%20advocatuur%202026%20DEF.pdf; and others listed in the file",
+   "edition": "Aanbevelingen AI in de advocatuur, herziene versie november 2026",
+   "language": "nl; en (CCBE guide)",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 368308
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: derdengelden (client money) rules and models (verbatim)",
+   "publisher": "Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA)",
+   "url": "https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/verordening-op-de-advocatuur/hoofdstuk-6-kantoororganisatie-7; https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/verordening-op-de-advocatuur/hoofdstuk-6-kantoororganisatie-7; https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/regeling-op-de-advocatuur/hoofdstuk-5-kantoororganisatie-4; ... (9 documents, each listed in the file)",
+   "edition": "as displayed 2026-12-18; see each section",
+   "language": "nl",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 114852
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: Gedragsregels advocatuur 2018 and CCBE Code (verbatim)",
+   "publisher": "Nederlandse orde van advocaten (NOvA)",
+   "url": "https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur; https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur/inleiding; https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur/de-maatschappelijke-rol; ... (17 documents, each listed in the file)",
+   "edition": "Gedragsregels 2018 (vastgesteld door de algemene raad 14 februari 2018) as displayed on advocatenorde.nl on 2026-12-18",
+   "language": "nl; en (non-official translation)",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 370638
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "advocaten",
+   "title": "Index of disciplinary decisions (raden van discipline and Hof van Discipline)",
+   "publisher": "Overheid.nl Tuchtrecht (KOOP)",
+   "url": "https://tuchtrecht.overheid.nl/zoeken/resultaat?domein=Advocaten",
+   "edition": "not applicable",
+   "language": "nl",
+   "sha256_original": "multiple: one per row",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. Dataset page prints CC-0 1.0 for the open-data dataset.",
+   "status": "index-only",
+   "bytes": 155379
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: regulator guidance, richtlijnen, besluiten and dekens policy (verbatim)",
+   "publisher": "Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA)",
+   "url": "https://www.toezichtadvocatuur.nl/toezicht/beleid; https://www.toezichtadvocatuur.nl/toezicht/visie-dekenberaad-kwaliteit-en-integriteit; https://www.toezichtadvocatuur.nl/toezicht/centrale-controle-verordening-ccv; ... (121 documents, each listed in the file)",
+   "edition": "as displayed 2026-12-18; see each section",
+   "language": "nl",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 804171
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: dekens Wwft recommendations and letters (verbatim)",
+   "publisher": "Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad",
+   "url": "https://www.toezichtadvocatuur.nl/cms/public/files/Toezicht%20-%20Wwft/20241219-aanbevelingen-na-pro-actief-dekenonderzoek-wwft.pdf; https://www.toezichtadvocatuur.nl/cms/public/files/2026-11/20261111-brf-voor-middel-grote-wwft-kantoren.pdf; https://www.toezichtadvocatuur.nl/cms/public/files/2026-09/brief-over-aml-pakket.pdf; ... (5 documents, each listed in the file)",
+   "edition": "see each section",
+   "language": "nl",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 32509
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "advocaten",
+   "title": "Index of NOvA algemene raad decisions, related court rulings and dekens Wwft letters",
+   "publisher": "Nederlandse orde van advocaten (NOvA); Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad",
+   "url": "https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/beslissingen-AR",
+   "edition": "not stated",
+   "language": "nl",
+   "sha256_original": "multiple: one per row",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "bytes": 188412
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "advocaten",
+   "title": "Netherlands - advocaten: beroepsgeheim, verschoningsrecht and Wwft (verbatim)",
+   "publisher": "KOOP, Basiswettenbestand (Overheid.nl), State of the Netherlands; Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA)",
+   "url": "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002093/2026-01-01_0/xml/BWBR0002093_2026-01-01_0.xml; https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002093/2026-01-01_0/xml/BWBR0002093_2026-01-01_0.xml; https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0001827/2026-07-14_0/xml/BWBR0001827_2026-07-14_0.xml; ... (25 documents, each listed in the file)",
+   "edition": "Wwft toestand 2026-07-01; Uitvoeringsbesluit Wwft 2018 toestand 2026-04-30; Rv 2026-07-14; Sv 2026-07-01; AWR 2026-10-01; Advocatenwet 2026-01-01",
+   "language": "nl",
+   "sha256_original": "multiple: see the Source line of each section in the file",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 466034
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "advocaten",
+   "what": "Amended toelichting to Gedragsregel 3 (Vertrouwelijkheid) and Gedragsregel 9 (kenbare hoedanigheid), in force 1 January 2025: linked PDFs returned HTTP 404",
+   "where": "https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "advocaten",
+   "what": "Wwft boetebesluit (sanction decision) linked from the Wwft BES page: scanned PDF without text layer; not OCRed, title not established",
+   "where": "https://www.toezichtadvocatuur.nl/toezicht/wwft/wwft-bes"
+  },
+  {
+   "category": "ai",
+   "profession": "advocaten",
+   "what": "First version of NOvA Aanbevelingen AI in de advocatuur (end 2025); superseded by the November 2026 revision; NOvA links returned HTTP 403",
+   "where": "https://www.advocatenorde.nl/node/5682"
+  },
+  {
+   "category": "ai",
+   "profession": "advocaten",
+   "what": "Raad voor de rechtspraak bijlage 1 t/m 12 (18 December 2025) PDF returned HTTP 404",
+   "where": "https://www.rechtspraak.nl/organisatie-en-contact/innovatie-binnen-de-rechtspraak/ai-strategie"
+  },
+  {
+   "category": "opinions",
+   "profession": "advocaten",
+   "what": "No NOvA series of formal ethics opinions found; algemene raad decisions indexed only (texts name individuals); 20 scanned attachment PDFs without text layer; 10 court-ruling attachments not retrieved (403 / script shell)",
+   "where": "https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/beslissingen-AR"
+  },
+  {
+   "category": "decisions",
+   "profession": "advocaten",
+   "what": "Only the 300 most recent of 23,768 Advocaten decisions were collected; full texts not bundled (name tribunal members and counsel)",
+   "where": "https://tuchtrecht.overheid.nl/zoeken/resultaat?domein=Advocaten"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "advocaten",
+   "what": "wetten.overheid.nl refused automated access (browser challenge); Advocatenwet, Wwft and others were taken from the official BWB repository instead",
+   "where": "https://wetten.overheid.nl/BWBR0002093/"
+  }
+ ]
+}

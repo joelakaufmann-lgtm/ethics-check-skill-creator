@@ -2,7 +2,7 @@
 type: Checklist
 title: United Arab Emirates (onshore)
 description: Identify the emirate and separate advocate and legal consultant licensing.
-tags: [ethics, international, source-guide, are-onshore]
+tags: [ethics, international, text-edition, are-onshore]
 generated: { by: Codex, at: 2026-12-17T04:16:39Z }
 sources:
   - id: example-skills-ethics-check-are-onshore-build-notes
@@ -10,22 +10,22 @@ sources:
     resource: ../example-skills/ethics-check-are-onshore/BUILD-NOTES.md
     title: United Arab Emirates (onshore) build notes
     pinpoint: Sources, edition and coverage
-    sha256: b4feac5ab51f2124a569ae0a21bc8453ddf515d170ed1a9d40578619e47dffa9
-    last_checked: 2026-12-16
+    sha256: dfde05e035cc9f20bf0503e43d9eadf5797eca901c46300f96a5f76c7c43cdac
+    last_checked: 2026-12-18
   - id: references-international-are-onshore
     kind: authorised-local
     resource: ../references/international/are-onshore.md
     title: United Arab Emirates (onshore) profile
     pinpoint: Scope and professional references
     sha256: b2bc529ca3a983daf492a6c9308dac55df7fa735408bcfc9ff4cc848dc9ac87d
-    last_checked: 2026-12-16
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 jurisdiction: United Arab Emirates (onshore)
 document_kind: research-guide
 trigger: Identify the emirate and separate advocate and legal consultant licensing.
 origin: seeded
 code: are-onshore
-coverage: Source guide
+coverage: Text edition
 source_review: 2026-12-12
 roles: "2"
 lessons: "0"
@@ -35,7 +35,7 @@ lessons: "0"
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Source guide** · [ethics-check-are-onshore](../../example-skills/ethics-check-are-onshore/SKILL.md) · [Publication record](../../example-skills/ethics-check-are-onshore/BUILD-NOTES.md)
+**Text edition** · [ethics-check-are-onshore](../../example-skills/ethics-check-are-onshore/SKILL.md) · [Publication record](../../example-skills/ethics-check-are-onshore/BUILD-NOTES.md)
 
 Identify the emirate and separate advocate and legal consultant licensing. [Scope and exclusions](../../references/international/are-onshore.md)
 
@@ -51,7 +51,20 @@ Identify the emirate and separate advocate and legal consultant licensing. [Scop
 
 **Remaining work.** Obtain the Arabic originals of Decree-Law 34/2022 and Cabinet Resolutions 8 and 9 of 2025, plus the applicable emirate rules. [Collection record](../../example-skills/INTERNATIONAL-COLLECTION.md)
 
-The guide includes research instructions and publication leads. It supplies no rulebook or case files.
+## Bundled texts
+
+Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+
+- [United Arab Emirates (onshore): admission, licensing and discipline of advocates and legal consultants (status note)](../../example-skills/ethics-check-are-onshore/references/admission-discipline.md) · admission-discipline · all · status note, no text
+- [United Arab Emirates (onshore): artificial intelligence rules and guidance for lawyers (status note)](../../example-skills/ethics-check-are-onshore/references/ai.md) · ai · all · status note, no text
+- [United Arab Emirates (onshore): client money, fees and safekeeping (status note)](../../example-skills/ethics-check-are-onshore/references/client-money.md) · client-money · all · status note, no text
+- [United Arab Emirates (onshore): professional conduct rules for advocates and legal consultants (status note)](../../example-skills/ethics-check-are-onshore/references/code.md) · code · all · status note, no text
+- [United Arab Emirates (onshore): disciplinary decisions index (status note)](../../example-skills/ethics-check-are-onshore/references/decisions-index.md) · decisions · all · status note, no text
+- [United Arab Emirates (onshore): regulator guidance for advocates and legal consultants (status note)](../../example-skills/ethics-check-are-onshore/references/guidance.md) · guidance · all · status note, no text
+- [United Arab Emirates (onshore): ethics opinions (status note)](../../example-skills/ethics-check-are-onshore/references/opinions-index.md) · opinions · all · status note, no text
+- [Federal Decree by Law No. (10) of 2025 Regarding Anti-Money Laundering, and Combating the Financing of Terrorism and Proliferation Financing (English); مرسوم بقانون اتحادي رقم (10) لسنة 2025 في شأن مواجهة جرائم غسل الأموال ومكافحة تمويل الإرهاب وتمويل انتشار التسلح (Arabic); Cabinet Resolution No. (134) of 2025 Regarding the Executive Regulations of Federal Decree by Law No. (10) of 2025 Regarding Anti-Money Laundering, and Combating the Financing of Terrorism and Proliferation Financing (English); قرار مجلس الوزراء رقم (134) لسنة 2025 في شأن اللائحة التنفيذية للمرسوم بقانون اتحادي رقم (10) لسنة 2025 في شأن مواجهة جرائم غسل الأموال ومكافحة تمويل الإرهاب وتمويل انتشار التسلح (Arabic); Countering Money Laundering, Terrorism Financing and Proliferation Financing: Guidelines for Designated Non-Financial Businesses and Professions (English)](../../example-skills/ethics-check-are-onshore/references/privilege-aml.md) · privilege-aml · all
+
+**Not bundled.** 11 items are listed in the [build notes](../../example-skills/ethics-check-are-onshore/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

@@ -1,6 +1,6 @@
 # Cayman Islands · Cayman attorneys-at-law and recognised law entities
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Start with the [Legal Services Act, 2020](https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/2020/2020-0057/2020-0057_Act%2057%20of%202020.pdf), especially s 37. Follow the [government commencement and regulations notice](https://gov.ky/w/legal-services-act-to-be-fully-commenced-1-january-2026) to the orders and regulations. Verify the separate effective date of each obligation.
 

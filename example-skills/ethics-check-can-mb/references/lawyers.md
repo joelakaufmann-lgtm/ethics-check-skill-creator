@@ -1,6 +1,6 @@
 # Manitoba (Canada) · Manitoba lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Start with the Legal Profession Act and [Law Society of Manitoba Act, Rules, Code and Practice Directions](https://lawsociety.mb.ca/regulation/act-rules-code-practice-directions/). Use the [Code of Professional Conduct](https://lawsociety.mb.ca/regulation/act-rules-code-practice-directions/code-of-professional-conduct/), including its chapter on the client relationship and amendments.
 

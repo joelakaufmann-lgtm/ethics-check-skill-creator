@@ -81,11 +81,14 @@ def change_log(notes):
     return result
 
 
+INTERNATIONAL = ('Source guide', 'Text edition')
+
+
 def render_indexes(notes):
     places = listing(notes, 'jurisdictions')
     topics = listing(notes, 'topics')
-    us = [n for n in places if n['coverage'] != 'Source guide']
-    intl = [n for n in places if n['coverage'] == 'Source guide']
+    us = [n for n in places if n['coverage'] not in INTERNATIONAL]
+    intl = [n for n in places if n['coverage'] in INTERNATIONAL]
     counts = Counter(n['coverage'] for n in us)
     stubs = [n for n in us if n['coverage'] == 'Stub']
     markets = len({n['code'].split('-')[0] for n in intl})
@@ -239,10 +242,11 @@ def render_indexes(notes):
         home.append(f"- {entry(n, '')} · {n['coverage']} — {n['description']}")
         directory.append(f"| {entry(n)} | `{n['code']}` | {n['coverage']} | "
                          f"{n.get('opinions','—')} | {n['description']} |")
-    home.extend(['', '## International source guides', '',
-                 'Select the legal system and professional role first. These guides require live '
-                 'primary sources. [Hong Kong](jurisdictions/hkg.md) uses live consultation only.', ''])
-    directory.extend(['', '## International source guides', '',
+    home.extend(['', '## International guides', '',
+                 'Select the legal system and professional role first. A text edition bundles dated copies '
+                 'of source texts. Check the official publication before relying on one. Bundled texts have '
+                 'no publisher permission unless a file quotes an open licence.', ''])
+    directory.extend(['', '## International guides', '',
                       f'{roles} role references and {lessons} selected practice lessons. A zero means '
                       'the guide contains no selected lessons. It says nothing about the existence of decisions.', '',
                       '| Forum | Code | Roles | Lessons | Research check |', '|---|---|---|---|---|'])
@@ -271,11 +275,11 @@ def render_indexes(notes):
                    'and [New Hampshire’s](../jurisdictions/nh.md) discipline and admission rules against the courts. '
                    '[Georgia](../jurisdictions/ga.md) flags five judicial research copies. '
                    'See the [library warnings](../../example-skills/README.md).', '',
-                   '**International source gaps** — the [collection record](../../example-skills/INTERNATIONAL-COLLECTION.md) '
-                   'reports no local publication obtained for ' +
-                   links(n for n in intl if n['code'] in {'aus-act','are-onshore','are-difc','can-nb','can-nu'}) + '.', '',
-                   '**Live access only** — the [Hong Kong record](../jurisdictions/hkg.md) explains why '
-                   'the acquisition count differs from retained files.', '',
+                   '**International gaps** — each text edition lists the categories it does not bundle in its '
+                   'build notes. Sources that refused automated access are in the '
+                   '[hand-download list](../../docs/international-hand-downloads.md).', '',
+                   '**Hong Kong** — the [Hong Kong record](../jurisdictions/hkg.md) bundles texts without '
+                   'publisher permission. The Bar’s notice prohibits permanent storage of its website material.', '',
                    '## Which U.S. skills contain some opinion text?', '',
                    'The file name alone is unreliable. [Check the issuer, date and revision](../topics/opinions.md).', ''])
     for category in ('Texts', 'Index only', 'No texts'):
@@ -351,7 +355,8 @@ def validate(notes, pages):
     statuses = dict(re.findall(r'\(ethics-check-([a-z]{2})/[^)]*\) \| (Complete|Partial|Stub) \|',
                                (LIB / 'README.md').read_text(encoding='utf-8')))
     for profile in (ROOT / 'references/international').glob('*.md'):
-        statuses[profile.stem] = 'Source guide'
+        statuses[profile.stem] = ('Text edition' if (LIB / f'ethics-check-{profile.stem}' / 'BUNDLE.json').is_file()
+                                  else 'Source guide')
     folders = {folder.name.removeprefix('ethics-check-'): folder for folder in
                LIB.glob('ethics-check-*') if folder.is_dir()}
     if set(statuses) != set(folders):
@@ -371,7 +376,7 @@ def validate(notes, pages):
                 errors.append(f'{path}: missing direct link to {file.name}')
         if stub == (folder / 'SKILL.md').exists():
             errors.append(f'{path}: installation status differs from library')
-        if statuses.get(code) == 'Source guide':
+        if statuses.get(code) in INTERNATIONAL:
             profile = ROOT / f'references/international/{code}.md'
             text = profile.read_text(encoding='utf-8')
             if (len(re.findall(r'^## .+ \| ', text, re.M)) != int(note.get('roles', -1))

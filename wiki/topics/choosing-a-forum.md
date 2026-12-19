@@ -10,8 +10,8 @@ sources:
     resource: ../references/international.md
     title: International build directory
     pinpoint: Select the profile
-    sha256: c2ad7e489b94c0828fd1ece1902df867ab6cb848de075d7f8e5dde0a1af1b581
-    last_checked: 2026-12-16
+    sha256: f585d87ff11289dc73ddb64fe4cee8d6788fae1ba99aee295d8a27b622482d6b
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 document_kind: research-guide
 trigger: Identify the forum, regulator and professional role across overlapping systems.

@@ -1,0 +1,19 @@
+# France - avocats au Conseil d'État et à la Cour de cassation: index of recommandations du collège de déontologie
+
+<!-- MATERIALS STATUS (2026-12-18): index of every recommandation listed on the collège de déontologie index page; full text in avocats-conseils-opinions-full.md. -->
+
+**Source.** Publisher: Ordre des avocats au Conseil d'État et à la Cour de cassation. Index page: https://www.ordre-avocats-cassation.fr/le-college-de-deontologie-aupres-de-lordre-des-avocats-au-conseil-detat-et-la-cour-de-cassation (HTTP 200, retrieved 2026-12-18, HTML converted by tag stripping; SHA-256 of index page 56e194c1581797ce4b372b1086d985fae06d20e0e8bae600f87fe8f3a8604f0f). Each row links the official PDF; SHA-256 values are those of the PDFs as downloaded. Rights: no permission obtained; publisher terms not reviewed for redistribution.
+
+## Collège de déontologie auprès de l'Ordre des avocats au Conseil d'État et à la Cour de cassation
+
+| Issuer | Identifier | Date | Title (as printed) | Status | URL |
+|---|---|---|---|---|---|
+| Collège de déontologie (Ordre des avocats aux Conseils) | Recommandation n° 2023-01 | 11 octobre 2023 | Recommandation n°2023-01 du 11 octobre 2023 relative au domicile professionnel des avocats au Conseil d'Etat et à la Cour de cassation (subject in file name: Le domicile professionnel) | in force; no withdrawal or supersession stated by the publisher | https://www.ordre-avocats-cassation.fr/sites/default/files/Recommandation%20n%C2%B02023-01%20-%20Le%20domicile%20professionnel.pdf |
+| Collège de déontologie (Ordre des avocats aux Conseils) | Recommandation n° 2023-02 | 11 octobre 2023 | Recommandation n°2023-02 du 11 octobre 2023 relative aux sites internet des cabinets (subject in file name: Les sites internet des cabinets) | in force; no withdrawal or supersession stated by the publisher | https://www.ordre-avocats-cassation.fr/sites/default/files/Recommandation%20n%C2%B02023-02%20-%20Les%20sites%20internet%20des%20cabinets.pdf |
+| Collège de déontologie (Ordre des avocats aux Conseils) | Recommandation n° 2023-03 | 11 octobre 2023 | Recommandation du collège de déontologie du 11 octobre 2023 relative au commentaire doctrinal par un avocat au Conseil d'Etat et à la Cour de cassation N°2023-03 (subject in file name: Le commentaire doctrinal) | in force; no withdrawal or supersession stated by the publisher | https://www.ordre-avocats-cassation.fr/sites/default/files/Recommandation%20n%C2%B02023-03%20-%20Le%20commentaire%20doctrinal.pdf |
+| Collège de déontologie (Ordre des avocats aux Conseils) | Recommandation n° 2025-01 | 8 octobre 2025 | Recommandations du collège de déontologie du 8 octobre 2025 relatives aux dénominations des cabinets d'avocats au Conseil d'Etat et à la Cour de cassation N°2025-01 (subject in file name: La déontologie et les dénominations) | in force; no withdrawal or supersession stated by the publisher | https://www.ordre-avocats-cassation.fr/sites/default/files/Recommandation%20n%C2%B02025-01-%20La%20d%C3%A9ontologie%20des%20d%C3%A9nominations.pdf |
+| Collège de déontologie (Ordre des avocats aux Conseils) | Recommandation n° 2026-01 | 2 avril 2026 | Recommandations du collège de déontologie du 2 avril 2026 relative à l'Intelligence artificielle N°2026-01 (subject in file name: L'intelligence artificielle) | in force; no withdrawal or supersession stated by the publisher | https://www.ordre-avocats-cassation.fr/sites/default/files/Recommandation%20n%C2%B02026-01%20-%20L'intelligence%20artificielle.pdf |
+
+## Conseil national des barreaux (avocats inscrits à un barreau)
+
+No CNB avis déontologique was retrieved: the CNB Encyclopédie folders 408 (avis déontologiques) and 409 (avis techniques et recommandations) answered HTTP 403 to automated requests and were not worked around. See avocats-opinions-index.md.

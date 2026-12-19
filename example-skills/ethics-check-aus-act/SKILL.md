@@ -8,9 +8,9 @@ description: >
 
 # Australian Capital Territory (Australia) professional conduct
 
-**Source guide only.** This skill contains official publication leads and research instructions. It includes no rule text or decisions. [Build notes](BUILD-NOTES.md) record the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
 
-If offline without verified primary text, give only the scope, missing sources and research steps. Withhold conclusions until the relevant authority is available.
+Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
 ## Select the applicable rules
 
@@ -20,6 +20,34 @@ Identify place of conduct, admission, practising certificate, role and forum. Co
 - [Australian Capital Territory barristers](references/barristers.md)
 
 Establish the conduct date, location, forum, licence, capacity, regulator, client relationships and proposed action. Ask for any fact that would change the applicable regime. If duties overlap, research each separately, including home and host rules. Do not extend a court rule to transactional work or apply one profession’s code to another.
+
+## Bundled texts
+
+- [Australian Capital Territory: admission and discipline legislation (status note)](references/admission-discipline.md) · admission-discipline · all · ACT Parliamentary Counsel's Office (ACT Legislation Register) · status note, no text
+- [Australian Capital Territory: rules and guidance on lawyers' use of artificial intelligence (status note)](references/ai.md) · ai · all · ACT courts; ACT Law Society; Federal Court of Australia · status note, no text
+- [Legal Profession (Barristers) Rules 2026 (ACT) - not retrieved](references/barristers-code.md) · code · barristers · ACT Parliamentary Counsel's Office (ACT Legislation Register) · status note, no text
+- [Australian Capital Territory: trust money and client money rules (status note)](references/client-money.md) · client-money · solicitors · ACT Parliamentary Counsel's Office (ACT Legislation Register) · status note, no text
+- [Australian Capital Territory: disciplinary decisions index (status note)](references/decisions-index.md) · decisions · all · The Law Society of the Australian Capital Territory · status note, no text
+- [ACT Law Society guidance pages: Making a Disclosure; External Examination Obligations; Applying for an Unrestricted Practising Certificate; For newly admitted lawyers; Opening a law firm; CPD Frequently Asked Questions](references/guidance.md) · guidance · solicitors · The Law Society of the Australian Capital Territory · not stated
+- [Australian Capital Territory: ethics opinions index (status note)](references/opinions-index.md) · opinions · all · The Law Society of the Australian Capital Territory · status note, no text
+- [Evidence Act 1995 (Cth), Compilation No. 35](references/privilege-aml-1.md) · privilege-aml · all · Office of Parliamentary Counsel (Commonwealth of Australia), Federal Register of Legislation · Compilation date 10 June 2025; C2025C00340 registered 20/11/2025
+- [Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth), Compilation No. 64](references/privilege-aml-2.md) · privilege-aml · all · Office of Parliamentary Counsel (Commonwealth of Australia), Federal Register of Legislation · Compilation date 27 November 2026; C2026C00520
+- [Anti-Money Laundering and Counter-Terrorism Financing Rules 2025 (Cth), Compilation No. 1](references/privilege-aml-3.md) · privilege-aml · all · Office of Parliamentary Counsel (Commonwealth of Australia), Federal Register of Legislation · Compilation date 31 March 2026; F2026C00274
+- [Australian Solicitors Conduct Rules (compilation, 1 July 2026) - national model text, not the ACT instrument](references/solicitors-code.md) · code · solicitors · Law Council of Australia · 1 July 2026 (compilation)
+
+Not bundled:
+
+- code · solicitors: Legal Profession (Solicitors) Conduct Rules 2026 (ACT) SL2026-6 and predecessor SL2025-28: legislation.act.gov.au returned a WAF block page (HTTP 999); only the Law Council national compilation is bundled Published at: https://www.legislation.act.gov.au/sl/2026-6/
+- code · barristers: Legal Profession (Barristers) Rules 2026 (ACT) SL2026-1: WAF block page (HTTP 999) Published at: https://www.legislation.act.gov.au/sl/2026-1/
+- guidance · barristers: No ACT Bar Association guidance was retrieved in this run; no official URL was reached Published at: not identified in this run
+- privilege-aml · all: Evidence Act 2011 (ACT) A2011-12 (client legal privilege in ACT courts) and Legislation Act 2001 (ACT): WAF block page (HTTP 999) Published at: https://www.legislation.act.gov.au/a/2011-12/
+- admission-discipline · all: Legal Profession Act 2006 (ACT) A2006-25 and Legal Profession Regulation 2007 (ACT) SL2007-27: WAF block page (HTTP 999) Published at: https://www.legislation.act.gov.au/a/2006-25/
+- client-money · solicitors: Legal Profession Regulation 2007 (ACT) SL2007-27 and Legal Profession Act 2006 (ACT) trust money provisions: WAF block page (HTTP 999) Published at: https://www.legislation.act.gov.au/sl/2007-27/
+- opinions · all: No published ethics opinions from the ACT Law Society or ACT Bar Association were located or retrieved Published at: https://www.actlawsociety.asn.au/for-the-profession
+- decisions · all: No ACAT or ACT Supreme Court disciplinary decisions and no ACT Law Society register of disciplinary action retrieved Published at: https://actlawsociety.asn.au/client-lawyer/register-of-disciplinary-action
+- ai · all: No ACT court or ACT Law Society AI guidance; Federal Court GPN-AI, FCFCOA and ART AI practice directions not retrieved (403 challenge / connection failure) Published at: https://www.courts.act.gov.au/supreme/practice-directions
+
+Disciplinary decisions that name individuals are indexed without their text.
 
 ## Research and answer
 

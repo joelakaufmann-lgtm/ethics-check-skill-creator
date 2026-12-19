@@ -1,0 +1,162 @@
+{
+ "profile": "can-nb",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "New Brunswick: Law Society Act, 1996, General Rules and related admission and discipline rules (9 documents)",
+   "publisher": "Law Society of New Brunswick / Barreau du Nouveau-Brunswick",
+   "url": "https://lawsociety-barreau.nb.ca/uploads/forms/Law_Society_Act_1996_-_Amended__July__2024_Loi_de_1996_sur_le_Barreau_modifi%C3%A9e_juillet_2024.pdf.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en/fr, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 905225
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "AI rules and guidance (status note)",
+   "publisher": "Law Society of New Brunswick; New Brunswick courts",
+   "url": "https://lawsociety-barreau.nb.ca/en/for-lawyers/court-practice-directions/",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 2388
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "New Brunswick: Uniform Trust Account Rules and trust-account materials (8 documents)",
+   "publisher": "Law Society of New Brunswick / Barreau du Nouveau-Brunswick, New Brunswick Law Foundation (form hosted by the Law Society of New Brunswick)",
+   "url": "https://lawsociety-barreau.nb.ca/uploads/forms/Uniform_Trust_Account_Rules_-_R%C3%A8gles_uniformes_sur_les_comptes_en_fiducie.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en/fr, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 127591
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "New Brunswick: Code of Professional Conduct / Code de déontologie professionnelle (2 documents)",
+   "publisher": "Law Society of New Brunswick / Barreau du Nouveau-Brunswick",
+   "url": "https://lawsociety-barreau.nb.ca/uploads/forms/Code_of_Professional_Conduct.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en, fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 595334
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Discipline Cases (Discipline Hearings, Full List) - index of 116 decision PDFs",
+   "publisher": "Law Society of New Brunswick / Barreau du Nouveau-Brunswick",
+   "url": "https://lawsociety-barreau.nb.ca/en/public/discipline-history-full-list/",
+   "edition": "page prints \"UPDATED: December 3, 2026\"",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 36410
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "New Brunswick: Law Society guidance, standards, fraud alerts and court practice directions (48 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://lawsociety-barreau.nb.ca/en/for-lawyers/court-practice-directions/",
+   "edition": "stated for each document in the file",
+   "language": "en, en/fr",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution; Document prints: \"Copyright © 2010 The Law Society of New Brunswick. All rights reserved These materials may not be reproduced without the prior written permission of the Law Society of New Brunswick\"",
+   "status": "bundled",
+   "bytes": 617474
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics opinions (status note)",
+   "publisher": "Law Society of New Brunswick / Barreau du Nouveau-Brunswick",
+   "url": "https://lawsociety-barreau.nb.ca/en/publications/",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 1141
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "New Brunswick: client identification, cash transactions and anti-money-laundering materials (13 documents)",
+   "publisher": "Law Society of New Brunswick / Barreau du Nouveau-Brunswick, Federation of Law Societies of Canada (Anti-Money Laundering and Terrorist Financing Working Group)",
+   "url": "https://lawsociety-barreau.nb.ca/uploads/Rules_on_Client_Identification_2021_-_July_2026_R%C3%A8gles_de_2021_sur_identification_des_clients_-_July_2026.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en/fr, en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 453083
+  }
+ ],
+ "gaps": [
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No Law Society of New Brunswick ethics-opinion series was found on the pages retrieved; site-wide search not completed",
+   "where": "https://lawsociety-barreau.nb.ca/en/publications/"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "No AI or generative-AI rule, court practice direction or regulator guidance found; LSNB site search returned the home page; court directive bodies checked by title only",
+   "where": "https://www.courtsnb-coursnb.ca/content/cour/en/kings-bench/content/practice-directive.html"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Full texts of 116 discipline decisions not bundled because they name the lawyers concerned (kept in private collection); 13 of the PDFs are image scans with no text layer (not OCR'd); appeal status not printed on the index; about 400 other linked case documents (notices, forms, replies) not downloaded",
+   "where": "https://lawsociety-barreau.nb.ca/en/public/discipline-history-full-list/"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Two PDFs have no text layer and are not bundled: Memo - Model Insolvency Orders - 5 November 2015; Practice Directive Appeal Hearing Dates April 2019",
+   "where": "https://lawsociety-barreau.nb.ca/en/for-lawyers/court-practice-directions/"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Four legacy COVID-19 notice links under /files/ on the practice-directions page not fetched",
+   "where": "https://lawsociety-barreau.nb.ca/en/for-lawyers/court-practice-directions/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Not downloaded in this run: Rules for the Review of Lawyers' Bills, Rules on Mandatory Continuing Professional Development, Rules on Limited Liability Partnerships, Inter-Jurisdictional Practice Protocol, National Mobility Agreement, Territorial Mobility Agreement",
+   "where": "https://lawsociety-barreau.nb.ca/en/regulation/acts-and-rules"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "No New Brunswick instrument specific to solicitor-client privilege was retrieved; confidentiality is covered by Code rule 3.3 in code.md",
+   "where": "https://lawsociety-barreau.nb.ca/en/regulation/acts-and-rules"
+  }
+ ]
+}

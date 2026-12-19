@@ -2,7 +2,7 @@
 type: Checklist
 title: Victoria (Australia)
 description: Look up the Victorian application Act before using a uniform rule or policy.
-tags: [ethics, international, source-guide, aus-vic]
+tags: [ethics, international, text-edition, aus-vic]
 generated: { by: Codex, at: 2026-12-17T04:16:39Z }
 sources:
   - id: example-skills-ethics-check-aus-vic-build-notes
@@ -10,22 +10,22 @@ sources:
     resource: ../example-skills/ethics-check-aus-vic/BUILD-NOTES.md
     title: Victoria (Australia) build notes
     pinpoint: Sources, edition and coverage
-    sha256: dbde2c33ce451c7fe9fcc889926b4668712fead9a82b09ce4b95903a76cf69bb
-    last_checked: 2026-12-16
+    sha256: 1440397860c560a36be4b68e8d6f61d6acf0cd3ea6e5026a0728907ff895fe35
+    last_checked: 2026-12-18
   - id: references-international-aus-vic
     kind: authorised-local
     resource: ../references/international/aus-vic.md
     title: Victoria (Australia) profile
     pinpoint: Scope and professional references
     sha256: c969c9ed1d1a46a8c238e6041894cdc69a6677a5b90ec85224a4b726a4ea96ec
-    last_checked: 2026-12-16
+    last_checked: 2026-12-18
 practice_area: professional-responsibility
 jurisdiction: Victoria (Australia)
 document_kind: research-guide
 trigger: Look up the Victorian application Act before using a uniform rule or policy.
 origin: seeded
 code: aus-vic
-coverage: Source guide
+coverage: Text edition
 source_review: 2026-12-12
 roles: "2"
 lessons: "0"
@@ -35,7 +35,7 @@ lessons: "0"
 
 [All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
 
-**Source guide** · [ethics-check-aus-vic](../../example-skills/ethics-check-aus-vic/SKILL.md) · [Publication record](../../example-skills/ethics-check-aus-vic/BUILD-NOTES.md)
+**Text edition** · [ethics-check-aus-vic](../../example-skills/ethics-check-aus-vic/SKILL.md) · [Publication record](../../example-skills/ethics-check-aus-vic/BUILD-NOTES.md)
 
 Look up the Victorian application Act before using a uniform rule or policy. [Scope and exclusions](../../references/international/aus-vic.md)
 
@@ -51,7 +51,22 @@ Look up the Victorian application Act before using a uniform rule or policy. [Sc
 
 **Remaining work.** The local policies cover specific conduct issues. Obtain the authorised Victorian application Act and local versions of the uniform rules. A WA publication does not establish Victorian coverage. [Collection record](../../example-skills/INTERNATIONAL-COLLECTION.md)
 
-The guide includes research instructions and publication leads. It supplies no rulebook or case files.
+## Bundled texts
+
+Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+
+- [Legal Profession Uniform Law Application Act 2014 (Vic) incl. Schedule 1 Legal Profession Uniform Law (Victoria)](../../example-skills/ethics-check-aus-vic/references/admission-discipline.md) · admission-discipline · all
+- [VLSB+C AI guidance (joint AI statement, AI for lawyers pages, AI checklists)](../../example-skills/ethics-check-aus-vic/references/ai.md) · ai · all
+- [Legal Profession Uniform Conduct (Barristers) Rules 2015 - status note](../../example-skills/ethics-check-aus-vic/references/barristers-code.md) · code · barristers · status note, no text
+- [Victorian Bar: Policy Against Discrimination; Ethics Committee Grievance Protocol](../../example-skills/ethics-check-aus-vic/references/barristers-guidance.md) · guidance · barristers
+- [Uniform Law (Victoria) Part 4.2 Trust money and trust accounts; VLSB+C Policy - Grant of Trust Authorisation](../../example-skills/ethics-check-aus-vic/references/client-money.md) · client-money · solicitors
+- [VLSB+C Register of Disciplinary Action entries and non-lawyer disqualification orders (index, names omitted)](../../example-skills/ethics-check-aus-vic/references/decisions-index.md) · decisions · all
+- [VLSB+C guidance pages: Rules and Compliance; Avoiding complaints](../../example-skills/ethics-check-aus-vic/references/guidance.md) · guidance · all
+- [Ethics opinions and rulings - status note](../../example-skills/ethics-check-aus-vic/references/opinions-index.md) · opinions · all · status note, no text
+- [Evidence Act 2008 (Vic) Authorised Version No. 027; Legal Services Council AML/CTF-related amendments to uniform rules](../../example-skills/ethics-check-aus-vic/references/privilege-aml.md) · privilege-aml · all
+- [Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015 (as at 1 July 2026, WA register copy)](../../example-skills/ethics-check-aus-vic/references/solicitors-code.md) · code · solicitors
+
+**Not bundled.** 11 items are listed in the [build notes](../../example-skills/ethics-check-aus-vic/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

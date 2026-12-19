@@ -1,0 +1,162 @@
+{
+ "profile": "can-nu",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Legal Profession Act ; Rules of the Law Society of Nunavut ; National Discipline Standards ; Discipline Committee ; Complaints ; Complaint Form ; Membership Application ; Table of Issues and Solutions - LPA",
+   "publisher": "Law Society of Nunavut ; Law Society of Nunavut ; Federation of Law Societies of Canada (hosted by the Law Society of Nunavut) ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut",
+   "url": "https://www.lawsociety.nu.ca/sites/default/files/public/LPA/Legal%20Profession%20Act%20consol%202022-11.pdf ; https://www.lawsociety.nu.ca/sites/default/files/website-general/LSN%20Consolidated%20Rules%20June%2023%202025.pdf ; https://www.lawsociety.nu.ca/sites/default/files/public/Committees_Discilpine/National_Discipline_Standards_Oct%2014%202023.pdf ; https://www.lawsociety.nu.ca/index.php/en/discipline-committee ; https://www.lawsociety.nu.ca/index.php/en/complaints ; https://www.lawsociety.nu.ca/sites/default/files/Complaint_Forms_Fillable/LSN%20_Complaint%20Form_EN.pdf ; https://www.lawsociety.nu.ca/en/membership-application ; https://www.lawsociety.nu.ca/sites/default/files/AGM/LSN%20Table%20Issues%20and%20Solutions%20re%20LPA_Jan%202025.pdf",
+   "edition": "page headers print \"consolidated to November 2022\"; the document prints \"Note: This is not an official consolidation. Amendments have been incorporated for convenience, and the original statutes should be consulted for legal purposes.\" ; \"Current to: June 23, 2025\" ; \"Approved by Council October 14, 2023\" ; not stated (page lists \"Committee Officers 2026-2027\") ; not stated ; not stated ; not stated ; running header prints \"January 2025\"",
+   "language": "English",
+   "sha256_original": "86647608ea8963b2b7d220cc678042c75edb1cfd40831fcd9d41049be75d0acc ; 252de73f85234751f1a4f60aa534126cbf27b2a3b22313708b20b0722fcdf966 ; 394b6e0c48ddd92ea9e3ed94f6f664ba3dcc2fddf08c97f00857ff1f87c00974 ; b167b539a68ce582a88fa79a259454f20e1721727b6a0303340fd10e5563047d ; d473b01543593708358b5c32fcf4cf53df6f156ddfe52964c3869a80b7e9f9c4 ; 4050449e7f5778e3b0eeee7a5f32c345186393db9ded6c4ba94cd1cf0000e544 ; 82e94e2f1bda3a78859161fa383c79abd686a8780a115ebda8b0637f76bbb4b4 ; f3e18c3e14ae6d98501e71652aecf203ad6841a818281f97629616de83ee75f9",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 590627
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "AI rules and guidance (status note)",
+   "publisher": "",
+   "url": "",
+   "edition": "",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 1836
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Rules of the Law Society of Nunavut (Part V, Accounts) ; Model Trust Accounting Rule ; Trust Accounting 101 ; Trust Accounting FAQs ; Trust Account Reconciliation Overview",
+   "publisher": "Law Society of Nunavut ; Federation of Law Societies of Canada (hosted by the Law Society of Nunavut) ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut",
+   "url": "https://www.lawsociety.nu.ca/sites/default/files/website-general/LSN%20Consolidated%20Rules%20June%2023%202025.pdf ; https://www.lawsociety.nu.ca/sites/default/files/public/Society%20Rules/Trust-Fund-Final.pdf ; https://www.lawsociety.nu.ca/sites/default/files/Trust%20Accounting%20101%20final.pdf ; https://www.lawsociety.nu.ca/sites/default/files/Trust%20Accounting%20FAQs%20final.pdf ; https://www.lawsociety.nu.ca/sites/default/files/Trust%20Account%20Reconciliation%20Overview%20final.pdf",
+   "edition": "\"Current to: June 23, 2025\" ; \"Approved by the Council of the Federation of Law Societies of Canada on October 19, 2018.\" ; not stated ; not stated ; not stated",
+   "language": "English",
+   "sha256_original": "252de73f85234751f1a4f60aa534126cbf27b2a3b22313708b20b0722fcdf966 ; 0b34aa6791d681e05ecdf0dec49e06b462b8efcf8dd17f33e9b6f11b7fefd2fc ; ec46dc6b30d5d89bd9517059c0fee3d03bc028daa0366800c3473c99644326bd ; dabe5dbdd4d5fdaa3ab053244c774baf0da0b50afcaa06f949d0dd59c52dfbb0 ; f9b2a34599258f08be79370359cb6b5edad37b0802c0a283c988978b4dce5735",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 75904
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Code of Professional Conduct",
+   "publisher": "Law Society of Nunavut",
+   "url": "https://www.lawsociety.nu.ca/sites/default/files/public/LSN%20Code_June%202024_consolidation_new%20layout_May%202025.pdf",
+   "edition": "cover prints \"Adopted November 7, 2016 / Amended June 16, 2022 / Amended June 27, 2024\"; page footers print \"June 2024\"",
+   "language": "English",
+   "sha256_original": "07212eddca19da3889febf0e07e8bf1a1edc2efd919de3179e19df958cb4779b",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 280309
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Notice of Suspension ; Notice of Suspension ; Notice of Suspension ; Notice of Suspension ; Notice of Suspension ; Notice of Suspension",
+   "publisher": "Law Society of Nunavut",
+   "url": "https://www.lawsociety.nu.ca/sites/default/files/News/Suspension-notices/2026%20Notice%20of%20Suspension_Annual%20Renewals_July%2031%2C%202026.pdf ; https://www.lawsociety.nu.ca/sites/default/files/News/Suspension-notices/2025%20Notice%20of%20Suspension_Annual%20Renewals_April%202%2C%202025_0.pdf ; https://www.lawsociety.nu.ca/sites/default/files/2024-04/2024%20Notice%20of%20Suspension_Annual%20Renewals_Feb%2014%202024_Rev.pdf ; https://www.lawsociety.nu.ca/sites/default/files/News/Suspension-notices/2024%20Notice%20of%20Suspension_Annual%20Renewals_Feb%2020%202024.pdf ; https://www.lawsociety.nu.ca/index.php/en/news/notices-suspension (the PDF file name contains the lawyer's name; match by SHA-256) ; https://www.lawsociety.nu.ca/index.php/en/news/notices-suspension (the PDF file name contains the lawyer's name; match by SHA-256)",
+   "edition": "Effective July 31rst ; Effective April 2nd ; Effective February 14 ; Effective February 20th ; Effective February 5th ; Effective February 5th",
+   "language": "English",
+   "sha256_original": "56c493483d738862c8340139ea03c010e867046462fca881db559f44d49c3e4c ; da7192bc2075686d7a4e6ea5da6fed218d480e10c174b031c06b4a1823918562 ; 968fc3da55d41f5c674e0310688ecfde257dbab7b0c60408a4bdbea40126deae ; ab398eeb5d0d5dbe8f090a19a83268e7008e816d3802bd9ee7deb3bbb3b8b013 ; d347979de04c7aec48a2c4cc3a5fd2acd5f707a8d8f1faa1614cd27363b847cb ; 4cdd7152f269185127e0e62775c85de2545decc55ab97d6760300c3808ff08a4",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 5245
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Notice to the Profession - Unauthorized Practice of Law ; Notice to the Profession - Unauthorized Practice of Law (Inuktitut version) ; Notice to the Profession - Acting as an Arbitrator ; Notice to the Profession - Acting as an Arbitrator (Inuktitut version) ; Notice to the Profession - Acting as an Investigator ; Notice to the Profession - Acting as an Investigator (Inuktitut version) ; Notice to the Profession - Mediation ; CEO Notice to the Profession - Communication with Staff, Social Media and Professional Responsibility ; CEO Notice to the Profession - Communication with Staff, Social Media and Professional Responsibility (Inuktitut version) ; Notice to Profession - Practice Advisory - File storage, retention, and destruction ; Information to Supplement the Code of Professional Conduct - Guidelines for Practising Ethically with New Information Technologies ; Practice Directive #45: Proof of Authorized Practice of Law",
+   "publisher": "Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Canadian Bar Association, Ethics and Professional Issues Committee (hosted by the Law Society of Nunavut) ; Nunavut Court of Justice",
+   "url": "https://www.lawsociety.nu.ca/sites/default/files/News/Public%20Notices/Notice%20to%20the%20Profession%20-%20Practice%20of%20Law%20and%20UP%20%20June%202021%20Final%20v2.pdf ; https://www.lawsociety.nu.ca/sites/default/files/AGM/Notice%20to%20the%20Profession%20-%20Practice%20of%20Law%20and%20UP%20June%202021%20Final%20v2_IK.pdf ; https://www.lawsociety.nu.ca/sites/default/files/AGM/LSN%20Notice%20to%20the%20Profession%20-%20Acting%20as%20an%20Arbitrator_%20June%202020%20Final.pdf ; https://www.lawsociety.nu.ca/sites/default/files/News/Public%20Notices/LSN%20Notice%20to%20the%20Profession%20-%20Acting%20as%20an%20Arbitrator_%20June%202020%20Final_IK.pdf ; https://www.lawsociety.nu.ca/sites/default/files/AGM/LSN%20Notice%20to%20the%20Profession%20-%20Acting%20as%20an%20Investigator_June%202020%20Final.pdf ; https://www.lawsociety.nu.ca/sites/default/files/News/Public%20Notices/LSN%20Notice%20to%20the%20Profession%20-%20Acting%20as%20an%20Investigator_June%202020%20Final%20IK.pdf ; https://www.lawsociety.nu.ca/sites/default/files/News/Public%20Notices/Notice%20to%20the%20Profession%20-%20Mediation%20June%202021%20Final%20v2.pdf ; https://www.lawsociety.nu.ca/sites/default/files/News/Public%20Notices/Notice%20to%20the%20Profession%20-%20Civility%20to%20LSN%20Staff%20_%20Social%20Media%20and%20PR%20Final%20v2.pdf ; https://www.lawsociety.nu.ca/sites/default/files/AGM/Notice%20to%20the%20Profession%20-%20Civility%20to%20LSN%20Staff%20_%20Social%20Media%20and%20PR%20FInal%20v2_IK.pdf ; https://www.lawsociety.nu.ca/sites/default/files/News/Public%20Notices/LSN%20Notice%20(Practice)%20File%20Retention%20and%20Destruction%20Oct%202021.pdf ; https://www.lawsociety.nu.ca/sites/default/files/website-general/cba_supplemental.pdf ; https://www.nunavutcourts.ca/sites/default/files/documents/2026-01/PD45.pdf",
+   "edition": "\"June 2021\" ; ᔫᓂ 2021 (as printed) ; \"June 2020\" ; ᔫᓂ 2020 (as printed) ; \"June 2020\" ; ᔫᓂ 2020 (as printed) ; \"June 2021\" ; \"June 2021\" ; \"June 2021\" ; \"October 2021\" ; \"September 2008\" ; not printed in the document; the court's practice-directives index lists publication date 2012-10-01",
+   "language": "English ; Inuktitut (syllabics) ; English ; Inuktitut (syllabics) ; English ; Inuktitut (syllabics) ; English ; English ; Inuktitut (syllabics) ; English ; English ; English",
+   "sha256_original": "6957e2e76ee4a01fd3dcffdaa566d1e65e6d1d448ac0145553dc601ae8d5c3c9 ; 79ff0792f3a17ab225e4f8106f7040ebbb068f0a7f69ffd45acec3f46e6afd50 ; f696e69ff720a148b1c8858584d51c06453d555f56809bbedf7ba4fd543bc4bf ; c4810726021915eb000d5cdeb02be470eee349bad29c9fda64fd4ce454117f3e ; 488e4202f9f594ee188262e896da13688e6062819539b74dcb2b74fcc63fac63 ; 108c5a60c56940e3341a7ad7507fb72441a61b0ab5f057dcba41369e359af44d ; baa6369c90788539fb60740f9df534e69a25baa67c954d04bf525e6716786cf9 ; 0c711c6ceb58e950750dbc2bfcf06e0e7140d28158291cf179519633aeea4294 ; 76f350c4e3cdf4b981f1ed0e747dd062fae682bb0385540e38987deb55a137c5 ; 95fda2cf925f98ff1fd8186f655db7e235e8233ae264492ef060a8005faec49c ; 6ec06a737fd4f6e8767690e4310a78698fea85a26bd1da33712c9d930efcb602 ; 1a7d4c821367b1bfba9345e759b84f6a9d94e6bcb8a15562f8269b85a8b7123e",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 169257
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics opinions (status note)",
+   "publisher": "",
+   "url": "",
+   "edition": "",
+   "language": "English",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 935
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Rules of the Law Society of Nunavut (sections 80 to 80.9) ; Client Identification and Verification Overview ; Receipt of Cash Checklist ; Source of Funds ; Frequently Asked Questions on the Client Identification and Verification Model Rule ; Guidance for the Legal Profession: Your Professional Responsibility to Avoid Facilitating or Participating in Money Laundering and Terrorist Financing ; Complying with the New Client Identification and Verification of Identity Requirements of By-Law 7.1 ; Steps to Assist Lawyers in Complying with the New Client Identification and Verification Requirements - By-Law 7.1",
+   "publisher": "Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Law Society of Nunavut ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (hosted by the Law Society of Nunavut) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (hosted by the Law Society of Nunavut) ; Not stated in the document; refers to By-Law 7.1 approved by \"Convocation\" (Law Society of Upper Canada terminology); hosted by the Law Society of Nunavut ; Not stated in the document (Appendix 1; refers to the Law Society of Upper Canada); hosted by the Law Society of Nunavut",
+   "url": "https://www.lawsociety.nu.ca/sites/default/files/website-general/LSN%20Consolidated%20Rules%20June%2023%202025.pdf ; https://www.lawsociety.nu.ca/sites/default/files/public/AML%20and%20CIV/Client%20ID%20Verification%20Overview_2025_Final_EN.pdf ; https://www.lawsociety.nu.ca/sites/default/files/public/AML%20and%20CIV/Receipt%20of%20Cash%20Checklist_2025_FInal_EN.pdf ; https://www.lawsociety.nu.ca/sites/default/files/public/AML%20and%20CIV/Source%20of%20Funds_2025_Final_EN.pdf ; https://www.lawsociety.nu.ca/sites/default/files/website-general/FLSC%20FAQs%20CIV%20Model%20Rule%20October%202020.pdf ; https://www.lawsociety.nu.ca/sites/default/files/public/Society%20Rules/Guidance-Legal-Profession-REV-Feb-2019.pdf ; https://www.lawsociety.nu.ca/sites/default/files/website-general/client_ID_Intro.pdf ; https://www.lawsociety.nu.ca/sites/default/files/website-general/steps_to_client_ID.pdf",
+   "edition": "\"Current to: June 23, 2025\" ; not stated in the document (file name \"Client ID Verification Overview_2025_Final_EN\") ; not stated in the document (file name \"Receipt of Cash Checklist_2025_FInal_EN\") ; not stated in the document (file name \"Source of Funds_2025_Final_EN\") ; \"October 2020\" ; \"February 19, 2019\" ; not stated; text states amendments \"approved by Convocation on April 24, 2008 and come into effect on December 31, 2008\" ; not stated",
+   "language": "English",
+   "sha256_original": "252de73f85234751f1a4f60aa534126cbf27b2a3b22313708b20b0722fcdf966 ; bef39083c66c6654628f7be8e6974415071962101bbe6484f92243c72c94c74b ; fbc2db2d22708b295a3d0fd9967231a7ab52a62a7e53270b7391a98a707a17c2 ; 8d841d978ee3a041dd53ec1f4d748f47656422bb4451269be5e19e5312208559 ; 9719af56dab896ccefe5504beb9b9b6b28bc61c06f16dd7f2983fb9ac1270abf ; 81fea5fb49ede514bd8319aabb75a834b758c50788c2c267f2fb9b71dd1a9807 ; 03fb7a265c2e1fa36fd2be518b925e0019f63ce41e723e18a818e7acbed4df6c ; 23b5ad849dbc318e32ede26f39ccb7166b1c1ccd80144576c2edc200a13e1803",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 219178
+  }
+ ],
+ "gaps": [
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Official consolidation of the Legal Profession Act (described by the Law Society as consolidated to June 2025); nunavutlegislation.ca returned an HTTP 403 bot-challenge page, so the Law Society unofficial consolidation to November 2022 is bundled instead",
+   "where": "https://www.nunavutlegislation.ca/en/consolidated-law/legal-profession-act-official-consolidation"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "what": "Rules amendments on admission fees adopted November 24, 2025 (not yet incorporated in the consolidated Rules) were not retrieved",
+   "where": "https://www.lawsociety.nu.ca/en/code-conduct-lpa-rules-and-al"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "Law Society \"Rule on Client Identification\" PDF (Rules s. 80) is a 9-page scanned image with no text layer; not OCR'd and not bundled (the same rules appear in the consolidated Rules extract)",
+   "where": "https://www.lawsociety.nu.ca/sites/default/files/website-general/client_ID_rule.pdf"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "CIV Flow Chart linked from the Law Society page was not retrieved",
+   "where": "https://www.lawsociety.nu.ca/en/code-conduct-lpa-rules-and-al"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "No Law Society of Nunavut Discipline Committee decisions are published on the Law Society site; none retrieved. Court decisions on lawyer discipline (if any) were not searched on an official court site in this run",
+   "where": "https://www.lawsociety.nu.ca/index.php/en/discipline-committee"
+  },
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No Law Society of Nunavut ethics opinions retrieved; Legal Ethics and Practice Committee and Practice Advisors pages not checked",
+   "where": "https://www.lawsociety.nu.ca/en/legal-ethics-and-practice-committee"
+  },
+  {
+   "category": "ai",
+   "profession": "lawyers",
+   "what": "No Nunavut AI or generative-AI rule, practice direction or Law Society guidance found; Practice Directive #44 (scanned, no text layer) not searched",
+   "where": "https://www.nunavutcourts.ca/nunavut-court-justice/rules-policies-directives-announcements/practice-directives"
+  }
+ ]
+}

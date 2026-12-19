@@ -8,9 +8,9 @@ description: >
 
 # South Australia (Australia) professional conduct
 
-**Source guide only.** This skill contains official publication leads and research instructions. It includes no rule text or decisions. [Build notes](BUILD-NOTES.md) record the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
 
-If offline without verified primary text, give only the scope, missing sources and research steps. Withhold conclusions until the relevant authority is available.
+Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
 ## Select the applicable rules
 
@@ -20,6 +20,29 @@ Identify place of conduct, admission, practising certificate, role and forum. Co
 - [South Australia barristers](references/barristers.md)
 
 Establish the conduct date, location, forum, licence, capacity, regulator, client relationships and proposed action. Ask for any fact that would change the applicable regime. If duties overlap, research each separately, including home and host rules. Do not extend a court rule to transactional work or apply one profession’s code to another.
+
+## Bundled texts
+
+- [Legal Practitioners Act 1981 (SA); Legal Practitioners Regulations 2014 (SA); Rules of the Legal Practitioners Education and Admission Council 2018; SACAT Guidelines (Disciplinary Complaints; Reviews of LPCC Decisions)](references/admission-discipline.md) · admission-discipline · all · South Australian Legislation; Courts Administration Authority of South Australia (LPEAC Rules); South Australian Civil and Administrative Tribunal · Act Version 1.9.2026; Regulations Version 1.7.2020; LPEAC Rules amended to 20 November 2025; SACAT guidelines September 2026
+- [Guidelines concerning the use of Generative artificial intelligence in litigation in South Australian Courts; self-represented litigants information sheet; CAA, SAET and Law Society SA notices](references/ai.md) · ai · all · Supreme Court of South Australia / Courts Administration Authority of South Australia; South Australian Employment Tribunal; The Law Society of South Australia · Guidelines apply on and from 1 January 2026
+- [Legal Practitioners Act 1981 (SA) Schedule 2; Legal Practitioners Regulations 2014 (SA) Part 6](references/client-money.md) · client-money · all · South Australian Legislation · Act Version 1.9.2026; Regulations Version 1.7.2020
+- [South Australian Legal Practitioners Conduct Rules (amended 1 June 2026; plus superseded 1 January 2022 edition)](references/code.md) · code · all · The Law Society of South Australia (2026 file hosted by the South Australian Bar Association) · amended 1 June 2026 (current); 1 January 2022 (superseded)
+- [Register of Disciplinary Action (Disciplinary Register) - index without practitioner names](references/decisions-index.md) · decisions · all · Legal Profession Conduct Commissioner (South Australia) · register as displayed on 2026-12-18
+- [Law Society of South Australia: Ethical Guidance; SALPCR web page. South Australian Bar Association: limited liability disclosure fact sheet; Professional Standards Scheme 2022](references/guidance.md) · guidance · all · The Law Society of South Australia; South Australian Bar Association · not stated (web pages retrieved 2026-12-18); Professional Standards Scheme commencing 1 July 2022
+- [Ethics opinions - none retrieved](references/opinions-index.md) · opinions · all · The Law Society of South Australia · status note, no text
+- [Evidence Act 1929 (SA)](references/privilege-aml.md) · privilege-aml · all · South Australian Legislation · Version: 3.12.2026
+
+Not bundled:
+
+- code · all: A clean text layer of the 1 June 2026 Conduct Rules: the SABA-hosted PDF drops words containing apostrophes; the Law Society of South Australia "Download the current Rules" resource returned a script viewer shell Published at: https://www.lawsocietysa.asn.au/resource?resource=132
+- admission-discipline · all: Legal Practitioners Disciplinary Tribunal Rules (register page returned a navigation shell with no PDF link) Published at: https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fr%2Flegal%20practitioners%20disciplinary%20tribunal%20rules
+- admission-discipline · all: Supreme Court of South Australia admission rules / practice material (not searched in this run) Published at: https://www.courts.sa.gov.au/rules-forms-fees/rules/
+- opinions · all: Law Society of South Australia Ethics and Practice member resources and any ethics-opinion series (sign-in required) Published at: https://www.lawsocietysa.asn.au/site/for-legal-practitioners/practitioner-services-and-support/ethical-guidance.aspx
+- privilege-aml · all: Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth) and AML/CTF Rules (Federal Register of Legislation returned a script-only shell and HTTP 500) Published at: https://www.legislation.gov.au/C2006A00169/latest/text
+- ai · all: Rules-of-Court amendment (UCR / USSR / JCR) giving force to the Generative AI Guidelines: not located on the Supreme Court rules index page Published at: https://www.courts.sa.gov.au/rules-forms-fees/rules/supreme-rules/
+- decisions · all: Full text of disciplinary decisions not bundled (they name practitioners); 10 saved decision PDFs are image-only scans; 87 register links to older decision files were not downloaded Published at: https://lpcc.sa.gov.au/consumers/disciplinary-register
+
+Disciplinary decisions that name individuals are indexed without their text.
 
 ## Research and answer
 

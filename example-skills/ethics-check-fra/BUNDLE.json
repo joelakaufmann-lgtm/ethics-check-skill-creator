@@ -1,0 +1,340 @@
+{
+ "profile": "fra",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "all",
+   "title": "France - artificial intelligence: rules, recommendations and guidance for avocats and avocats aux Conseils (11 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://cnb.avocat.fr/medias/guide-deontologie-ia-6a4cef5ea1d577.28126431.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 789275
+  },
+  {
+   "file": "references/avocats-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "avocats",
+   "title": "France - avocats: admission and discipline (loi 71-1130, décret 91-1197, décret 2025-77 and related texts) (13 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.legifrance.gouv.fr (official site refused automated access, HTTP 403). Text taken from https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+   "edition": "stated for each document in the file",
+   "language": "French (original), English (CNB web page; not an official translation of any legal text)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 598490
+  },
+  {
+   "file": "references/avocats-client-money.md",
+   "category": "client-money",
+   "profession": "avocats",
+   "title": "France - avocats: maniement des fonds (règlements pécuniaires, CARPA) (7 documents)",
+   "publisher": "Direction de l'information légale et administrative (DILA), Légifrance open data (LEGI database)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "90c9dc4a0a362943eef055881f00a727ac5d5f08fb9b4ec472e9da6da572bda2 (DILA LEGI archive)",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 94158
+  },
+  {
+   "file": "references/avocats-code-1.md",
+   "category": "code",
+   "profession": "avocats",
+   "title": "France - avocats: Règlement intérieur national (RIN), code de déontologie (décret 2023-552) and CNB normative texts (5 documents)",
+   "publisher": "Conseil national des barreaux (CNB), Direction de l'information légale et administrative (DILA), Légifrance open data (LEGI database)",
+   "url": "https://cnb.avocat.fr/medias/rinconsolide-final---maj-26112026-6b07ed11935589.44008166.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 314009
+  },
+  {
+   "file": "references/avocats-code-2.md",
+   "category": "code",
+   "profession": "avocats",
+   "title": "REGLEMENT INTERIEUR du Barreau de Paris",
+   "publisher": "Ordre des avocats au barreau de Paris",
+   "url": "https://codedeonto.avocatparis.org/media/com_deonto/ribps/ribp_66/RIBP.pdf",
+   "edition": "Date de notre dernière mise à jour 1 décembre 2026 (edition ribp_66)",
+   "language": "French (original)",
+   "sha256_original": "ea52ad8b495aeca4b3cc348063821406b331c5a495e27afe58cfa72c26b3a1b6",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1172755
+  },
+  {
+   "file": "references/avocats-conseils-admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "avocats-conseils",
+   "title": "France - avocats au Conseil d'État et à la Cour de cassation: admission and discipline (11 documents)",
+   "publisher": "Direction de l'information légale et administrative (DILA), Légifrance open data (LEGI database), Direction de l'information légale et administrative (DILA), Légifrance open data (JORF database), Ordre des avocats au Conseil d'État et à la Cour de cassation (Cour nationale de discipline)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000527196 (refused automated access, HTTP 403). Text taken from https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 226226
+  },
+  {
+   "file": "references/avocats-conseils-code.md",
+   "category": "code",
+   "profession": "avocats-conseils",
+   "title": "France - avocats au Conseil d'État et à la Cour de cassation: code de déontologie et règlement professionnel (2 documents)",
+   "publisher": "Ordre des avocats au Conseil d'État et à la Cour de cassation",
+   "url": "https://www.ordre-avocats-cassation.fr/sites/default/files/OAC_code_reglement_02_05_2023.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 64426
+  },
+  {
+   "file": "references/avocats-conseils-guidance.md",
+   "category": "guidance",
+   "profession": "avocats-conseils",
+   "title": "France - avocats au Conseil d'État et à la Cour de cassation: collège de déontologie and Cour nationale de discipline reports (5 documents)",
+   "publisher": "Collège de déontologie auprès de l'Ordre des avocats au Conseil d'État et à la Cour de cassation, Ordre des avocats au Conseil d'État et à la Cour de cassation (Cour nationale de discipline)",
+   "url": "https://www.ordre-avocats-cassation.fr/sites/default/files/RAPPORT%20ANNUEL%20ACTIVIT%C3%89%202025_site.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 72809
+  },
+  {
+   "file": "references/avocats-conseils-opinions-full.md",
+   "category": "opinions",
+   "profession": "avocats-conseils",
+   "title": "France - avocats au Conseil d'État et à la Cour de cassation: recommandations du collège de déontologie (full text) (5 documents)",
+   "publisher": "Collège de déontologie auprès de l'Ordre des avocats au Conseil d'État et à la Cour de cassation (published by Ordre des avocats au Conseil d'État et à la Cour de cassation)",
+   "url": "https://www.ordre-avocats-cassation.fr/sites/default/files/Recommandation%20n%C2%B02023-01%20-%20Le%20domicile%20professionnel.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 64921
+  },
+  {
+   "file": "references/avocats-conseils-opinions-index.md",
+   "category": "opinions",
+   "profession": "avocats-conseils",
+   "title": "Index of recommandations du collège de déontologie",
+   "publisher": "Ordre des avocats au Conseil d'État et à la Cour de cassation",
+   "url": "https://www.ordre-avocats-cassation.fr/le-college-de-deontologie-aupres-de-lordre-des-avocats-au-conseil-detat-et-la-cour-de-cassation",
+   "edition": "index page as retrieved 2026-12-18",
+   "language": "French (original)",
+   "sha256_original": "56e194c1581797ce4b372b1086d985fae06d20e0e8bae600f87fe8f3a8604f0f",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 3867
+  },
+  {
+   "file": "references/avocats-guidance-1.md",
+   "category": "guidance",
+   "profession": "avocats",
+   "title": "France - avocats: CNB practice guides and vade-mecums, Paris bar reports (part 1 of 2) (5 documents)",
+   "publisher": "Conseil national des barreaux (CNB)",
+   "url": "https://cnb.avocat.fr/medias/vademecum---l-exercice-du-droit-v6---2026-6af1de8ce28015.68390124.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1308979
+  },
+  {
+   "file": "references/avocats-guidance-2.md",
+   "category": "guidance",
+   "profession": "avocats",
+   "title": "France - avocats: CNB practice guides and vade-mecums, Paris bar reports (part 2 of 2) (8 documents)",
+   "publisher": "Conseil national des barreaux (CNB), Ordre des avocats au barreau de Paris",
+   "url": "https://cnb.avocat.fr/medias/cnb-guidepratique-de-la-collaboration-2025-68f7a711b33de8.05483935.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original), English (CNB web page; not an official translation of any legal text)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1296288
+  },
+  {
+   "file": "references/avocats-opinions-index.md",
+   "category": "opinions",
+   "profession": "avocats",
+   "title": "CNB avis déontologiques (not retrieved)",
+   "publisher": "Conseil national des barreaux (CNB)",
+   "url": "https://encyclopedie.avocat.fr/ListRecord.htm?list=folder&folder=408",
+   "edition": "not applicable",
+   "language": "English (status note)",
+   "sha256_original": "not applicable (nothing retrieved)",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "status-note",
+   "bytes": 1494
+  },
+  {
+   "file": "references/avocats-privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "avocats",
+   "title": "France - avocats: CNB and Paris bar guidance on professional secrecy and anti-money-laundering (7 documents)",
+   "publisher": "Conseil national des barreaux (CNB), Ordre des avocats au barreau de Paris",
+   "url": "https://cnb.avocat.fr/medias/cnb-guidepratique-lutte-blanchiment-capitaux-et-financement-terrorisme-2025-68f7b32b1b2895.27005953.pdf",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 899899
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "all",
+   "title": "Index of lawyer disciplinary and related decisions on disk",
+   "publisher": "DILA (Cour de cassation and Conseil d'État open data); Ordre des avocats au barreau de Paris",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/",
+   "edition": "archives dated 2026-11-08 plus daily increments to 2026-12-18",
+   "language": "French (original)",
+   "sha256_original": "cass 313d5d9e69a35f55d02eca7b521c4c8d2be0e194cb5121a492702bbad6409262; capp 488bbd8883cb3142b0729a0cc718f0c5e2017076b1269ef138e3ede63f3dc21b; inca 4ce5c69bf7b2adef448a4f4c0bdbdbb47b3b95a0e51e3e73acc9ed964c9fce75",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 282987
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "all",
+   "title": "France - professional secrecy and anti-money-laundering legislation (both professions) (5 documents)",
+   "publisher": "Direction de l'information légale et administrative (DILA), Légifrance open data (LEGI database)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+   "edition": "stated for each document in the file",
+   "language": "French (original)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 394552
+  }
+ ],
+ "gaps": [
+  {
+   "category": "opinions",
+   "profession": "avocats",
+   "what": "CNB avis déontologiques (Encyclopédie folder 408) and avis techniques / recommandations (folder 409): HTTP 403 to automated requests, not worked around; no avis text bundled",
+   "where": "https://encyclopedie.avocat.fr/ListRecord.htm?list=folder&folder=408"
+  },
+  {
+   "category": "opinions",
+   "profession": "avocats",
+   "what": "CNB avis techniques et recommandations (Encyclopédie folder 409): HTTP 403",
+   "where": "https://encyclopedie.avocat.fr/ListRecord.htm?list=folder&folder=409"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "avocats",
+   "what": "Circulaire JUSC2503579C (2025) on décret 2025-77 disciplinary procedure: justice.gouv.fr served a maintenance page",
+   "where": "https://www.justice.gouv.fr/sites/default/files/2025-04/JUSC2503579C.pdf"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "avocats",
+   "what": "Circulaire JUSC2230652C (30 November 2022): justice.gouv.fr served a maintenance page",
+   "where": "https://www.justice.gouv.fr/sites/default/files/migrations/portail/bo/2022/20221130/JUSC2230652C.pdf"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "all",
+   "what": "Circulaire JUSD2206745C (31 March 2022) on AML and professional secrecy: justice.gouv.fr served a maintenance page",
+   "where": "https://www.justice.gouv.fr/sites/default/files/migrations/portail/bo/2022/20220331/JUSD2206745C.pdf"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "avocats",
+   "what": "CNB report amending fiche n° 6 (déclaration de soupçon) of the LCB-FT guide, July 2025: marked « DOCUMENT RÉSERVÉ AUX AVOCATS », not requested",
+   "where": "https://cnb.avocat.fr/actualite/le-cnb-modifie-son-guide-sur-la-lcb-ft-dans-sa-partie-relative-a-la-declaration-de-soupcon"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "avocats",
+   "what": "CNB AG report of 4 July 2025 on secret professionnel and the December 2023 LCB-FT guide edition: listed URLs return HTTP 404",
+   "where": "https://www.cnb.avocat.fr/sites/default/files/documents/AGCNB%20040725%20-%20Rapport%20-%20Secret%20professionnel.pdf"
+  },
+  {
+   "category": "ai",
+   "profession": "all",
+   "what": "Cour de cassation charte éthique IA (magistrates, September 2026): courdecassation.fr refuses automated access; not obtained",
+   "where": "https://www.courdecassation.fr"
+  },
+  {
+   "category": "ai",
+   "profession": "avocats",
+   "what": "CNB guide déontologie et IA PDF linked from the 17 March 2026 news item is behind the CNB SSO login; the 1st edition (April 2026) was obtained from a different public CNB URL and is bundled in ai.md",
+   "where": "https://cnb.avocat.fr/actualite/le-cnb-adopte-un-guide-sur-la-deontologie-et-l-intelligence-artificielle"
+  },
+  {
+   "category": "code",
+   "profession": "avocats-conseils",
+   "what": "Décret n° 2023-146 du 1er mars 2023 (code de déontologie des avocats au Conseil d'État et à la Cour de cassation): JORF body not in the DILA dump and Légifrance refused automated access (HTTP 403); text bundled from the Ordre compilation « à jour au 2 mai 2023 »; later amendments not verified",
+   "where": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047246839"
+  },
+  {
+   "category": "code",
+   "profession": "avocats",
+   "what": "CNB normative decisions modifying the RIN as published in the JORF: the DILA JORF records hold the visas and signature only, not the decided text; the consolidated RIN (5 November 2026) is bundled instead",
+   "where": "https://www.legifrance.gouv.fr/eli/decision/2025/9/12/JUSC2531658S/jo/texte"
+  },
+  {
+   "category": "decisions",
+   "profession": "avocats",
+   "what": "Paris bar published disciplinary decisions name the lawyer concerned; indexed without names, full text kept in the private collection only",
+   "where": "https://www.avocatparis.org/conseil-de-l-ordre"
+  },
+  {
+   "category": "decisions",
+   "profession": "all",
+   "what": "Judilibre (courdecassation.fr) returned a JavaScript bot-mitigation shell and Légifrance returned HTTP 403; decisions were taken from DILA bulk archives by keyword filter, so the set is not a complete list of lawyer-discipline decisions",
+   "where": "https://www.courdecassation.fr/recherche-judilibre"
+  },
+  {
+   "category": "decisions",
+   "profession": "avocats-conseils",
+   "what": "Individual decisions of the Cour nationale de discipline auprès de l'Ordre des avocats au Conseil d'État et à la Cour de cassation: the Ordre page lists annual reports only (bundled in avocats-conseils-guidance.md), no decisions",
+   "where": "https://www.ordre-avocats-cassation.fr/la-cour-nationale-de-discipline-aupres-de-lordre-des-avocats-au-conseil-detat-et-la-cour-de"
+  },
+  {
+   "category": "client-money",
+   "profession": "avocats-conseils",
+   "what": "No client-money instrument specific to avocats au Conseil d'État et à la Cour de cassation was retrieved; their règlement professionnel (avocats-conseils-code.md) is the only text on disk",
+   "where": "https://www.ordre-avocats-cassation.fr/les-avocats-aux-conseils/deontologie-et-honoraires"
+  },
+  {
+   "category": "guidance",
+   "profession": "avocats",
+   "what": "CNB guide « Activité commerciale dérogatoire » (2020): PDF has no text layer (about 28 characters extracted), not OCRed; the 2023 guide on the same subject is bundled",
+   "where": "https://cnb.avocat.fr/guides-pratiques"
+  },
+  {
+   "category": "opinions",
+   "profession": "all",
+   "what": "No official English translation of any French rule, decree or opinion was found; only two CNB English explanatory web pages are bundled",
+   "where": "https://cnb.avocat.fr/en/professional-regulations-obligations"
+  },
+  {
+   "category": "decisions",
+   "profession": "avocats",
+   "what": "Full text of 304 court decisions from the DILA open data is withheld. A check found lawyers named in decisions carrying the publisher’s pseudonymisation marker. The decisions are listed in decisions-index.md.",
+   "where": "https://www.legifrance.gouv.fr/"
+  }
+ ]
+}

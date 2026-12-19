@@ -1,0 +1,262 @@
+{
+ "profile": "sgp",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "title": "Singapore: admission and discipline of legal practitioners (18 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.sile.edu.sg/wp-content/uploads/2026/01/Guide-for-Admission-as-Advocate-and-Solicitor-19-January-2026.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 174131
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "practitioners",
+   "title": "Singapore: rules and guidance on lawyers' use of artificial intelligence (9 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://judiciary.gov.sg/docs/default-source/circulars/2024/registrar's_circular_no_1_2024_supreme_court",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 151577
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "practitioners",
+   "title": "Singapore: client money (solicitors' accounts) guidance (17 documents)",
+   "publisher": "The Law Society of Singapore",
+   "url": "https://www.lawsociety.org.sg/wp-content/uploads/2026/03/SAR_Guide.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 290242
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "practitioners",
+   "title": "Singapore: professional conduct code (Legal Profession (Professional Conduct) Rules 2015) - status note",
+   "publisher": "not applicable (status note)",
+   "url": "https://sso.agc.gov.sg/SL/LPA1966-S706-2015",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable (status note written by the builder; no source text)",
+   "status": "status-note",
+   "bytes": 1393
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "practitioners",
+   "title": "Index of lawyer disciplinary decisions (court judgments, Disciplinary Tribunal reports, Law Society disciplinary orders)",
+   "publisher": "Singapore Courts (eLitigation); Disciplinary Tribunals via The Law Society of Singapore (Singapore Law Gazette); The Law Society of Singapore",
+   "url": "https://www.elitigation.sg/gd/",
+   "edition": "compiled 2026-12-18 from 245 judgments, 11 DT reports and 81 disciplinary-order rows",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 101911
+  },
+  {
+   "file": "references/guidance-1.md",
+   "category": "guidance",
+   "profession": "practitioners",
+   "title": "Singapore: Law Society of Singapore practice directions, guidance notes and ethics resources (97 documents)",
+   "publisher": "Singapore Law Gazette / The Law Society of Singapore, The Law Society of Singapore, Attorney-General's Chambers, Public Defender's Office and The Law Society of Singapore (jointly issued; as hosted by the Law Society)",
+   "url": "https://www.lawsociety.org.sg/wp-content/uploads/2023/07/Surviving-Your-First-Year-in-Practice-Singapore-Law-Gazette-The-Young-Lawyers-Supplement-2013.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 513721
+  },
+  {
+   "file": "references/guidance-2.md",
+   "category": "guidance",
+   "profession": "practitioners",
+   "title": "Singapore: Judiciary, Ministry of Law and Singapore Academy of Law guidance on professional conduct and law-practice regulation (18 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://annualreport.sal.sg/wp-content/uploads/2025/12/Guide-to-Ethical-Best-Practices-for-Counsel-and-Arbitrators-in-Singapore.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 723023
+  },
+  {
+   "file": "references/opinions-full.md",
+   "category": "opinions",
+   "profession": "practitioners",
+   "title": "Singapore: Law Society Council rulings and ethics-guidance digests (full text) (4 documents)",
+   "publisher": "The Law Society of Singapore, The Law Society of Singapore (Legal Research and Development Department), Singapore Law Gazette",
+   "url": "https://www.lawsociety.org.sg/wp-content/uploads/2020/03/29.-Council-Ruling-Conflict-of-Interest-Acting-Against-Former-Client-in-Litigation-Pertaining-to-Same-Transaction-PD-7.2.5.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 22998
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "practitioners",
+   "title": "Index of Law Society Council rulings and Professional Ethics Digests",
+   "publisher": "The Law Society of Singapore",
+   "url": "https://www.lawsociety.org.sg/ethics-professional-conduct/",
+   "edition": "compiled 2026-12-18",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 3512
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "title": "Singapore: privilege, confidentiality and anti-money-laundering obligations (19 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.lawsociety.org.sg/wp-content/uploads/2022/10/Legal-Sector-Affinity-Group-AML-guidance-20-January-2022.pdf",
+   "edition": "stated for each document in the file",
+   "language": "en",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1129375
+  }
+ ],
+ "gaps": [
+  {
+   "category": "code",
+   "profession": "practitioners",
+   "what": "Legal Profession (Professional Conduct) Rules 2015 (S 706/2015), complete official text: Singapore Statutes Online returned HTTP 403 (request blocked) on 2026-12-18; no other official full-text copy was retrieved",
+   "where": "https://sso.agc.gov.sg/SL/LPA1966-S706-2015"
+  },
+  {
+   "category": "code",
+   "profession": "practitioners",
+   "what": "Legal Profession Act 1966 (2020 Revised Edition), the statute under which the conduct rules are made: Singapore Statutes Online returned HTTP 403",
+   "where": "https://sso.agc.gov.sg/Act/LPA1966"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Legal Profession Act 1966 (2020 Rev Ed), full text: SSO HTTP 403",
+   "where": "https://sso.agc.gov.sg/Act/LPA1966"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Legal Profession (Admission) Rules 2024 (S 597/2024): SSO HTTP 403",
+   "where": "https://sso.agc.gov.sg/SL/LPA1966-S597-2024"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Legal Profession (Admission) Rules 2011 (S 244/2011): SSO HTTP 403; SILE copy returned HTTP 404",
+   "where": "https://sso.agc.gov.sg/SL-Supp/S244-2011"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Legal Profession (Disciplinary Tribunal) Rules (R 2): SSO HTTP 403",
+   "where": "https://sso.agc.gov.sg/SL/LPA1966-R2"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "practitioners",
+   "what": "Legal Profession (Law Practice Entities) Rules 2015 (S 699/2015), consolidated text, and other LPA subsidiary legislation (Inquiry Committee, Practising Certificate rules): not retrieved",
+   "where": "https://sso.agc.gov.sg/Act/LPA1966"
+  },
+  {
+   "category": "client-money",
+   "profession": "practitioners",
+   "what": "Legal Profession (Solicitors' Accounts) Rules (R 8), official text: SSO HTTP 403",
+   "where": "https://sso.agc.gov.sg/SL/LPA1966-R8"
+  },
+  {
+   "category": "client-money",
+   "profession": "practitioners",
+   "what": "Legal Profession (Deposit Interest) Rules (R 5), official text: SSO HTTP 403",
+   "where": "https://sso.agc.gov.sg/SL/LPA1966-R5"
+  },
+  {
+   "category": "client-money",
+   "profession": "practitioners",
+   "what": "Legal Profession (Accountant's Report) Rules and related rules (R 9, R 10), official text: SSO HTTP 403",
+   "where": "https://sso.agc.gov.sg/SL/LPA1966-R9"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "what": "Legal Profession Act 1966 Part 5A and the Legal Profession (Prevention of Money Laundering and Financing of Terrorism) Rules, official text: SSO HTTP 403",
+   "where": "https://sso.agc.gov.sg/Act/LPA1966"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "practitioners",
+   "what": "Evidence Act 1893 provisions on legal professional privilege (ss 128-131), official text: not retrieved",
+   "where": "https://sso.agc.gov.sg/Act/EA1893"
+  },
+  {
+   "category": "opinions",
+   "profession": "practitioners",
+   "what": "Professional Ethics Digest 2019 (Advisory Committee guidance summaries): login-gated member page (redirect to Membership Dashboard)",
+   "where": "https://www.lawsociety.org.sg/mp-files/professional-ethics-digest-2019.pdf/"
+  },
+  {
+   "category": "opinions",
+   "profession": "practitioners",
+   "what": "Professional Ethics Digest 2020: login-gated member page",
+   "where": "https://www.lawsociety.org.sg/mp-files/professional-ethics-digest-2020.pdf/"
+  },
+  {
+   "category": "opinions",
+   "profession": "practitioners",
+   "what": "Professional Ethics Digest 2026: page retrieved but digest document behind member login",
+   "where": "https://www.lawsociety.org.sg/professional-ethics-digest-2026/"
+  },
+  {
+   "category": "opinions",
+   "profession": "practitioners",
+   "what": "Individual Advisory Committee (Professional Conduct Council) guidances: not published openly",
+   "where": "https://www.lawsociety.org.sg/ethics-professional-conduct/"
+  },
+  {
+   "category": "decisions",
+   "profession": "practitioners",
+   "what": "Singapore Law Gazette Disciplinary Tribunal report archive listing (2013-2026) and older v1.lawgazette.com.sg reports (about 2006-2013): Cloudflare challenge (HTTP 403); not enumerated",
+   "where": "https://lawgazette.com.sg/category/notices/disciplinary-tribunal-reports/"
+  },
+  {
+   "category": "decisions",
+   "profession": "practitioners",
+   "what": "eLitigation judgments dated 2006 and earlier beyond the 115 fetched, and PDF versions of judgments: not fetched",
+   "where": "https://www.elitigation.sg/gd/"
+  },
+  {
+   "category": "decisions",
+   "profession": "practitioners",
+   "what": "Records of Disciplinary Tribunal proceedings held by the DT Secretariat: not published online",
+   "where": "https://www.lawsociety.org.sg/disciplinary-orders/"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 December 17, 2026 · [U.S. inventory](../example-skills/README.md) · [International inventory](../example-skills/INTERNATIONAL.md) · [Wiki](../wiki/index.md)
 
-**All 56 U.S. skills are installable and Complete by category.** There are 0 Partial entries and 0 stubs. With 40 international research guides, the library offers **96 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
+**All 56 U.S. skills are installable and Complete by category.** There are 0 Partial entries and 0 stubs. With 45 international guides, the library offers **101 installable jurisdiction entries**, excluding the skill creator. The ratings describe the materials on file. They do not certify accuracy, currency or reuse rights.
 
 [Download a skill](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/index.md) · [Review the source checklist](us-completion-plan.md) · [Check collection priorities](../example-skills/DOWNLOADS-NEEDED.md) · [Check publisher terms](../example-skills/TERMS-AUDIT.md)
 
@@ -145,8 +145,8 @@ The [international inventory](../example-skills/INTERNATIONAL.md) contains **40 
 | [Nunavut](../wiki/jurisdictions/can-nu.md) | Nunavut’s own Act, code, amendments and disciplinary sources. |
 | [Onshore United Arab Emirates](../wiki/jurisdictions/are-onshore.md) | Arabic originals of Decree-Law 34/2022 and Cabinet Resolutions 8 and 9 of 2025, then emirate rules. |
 
-The [roadmap](../ROADMAP.md) names **New Zealand, Ireland, India, South Korea and South Africa** for new guides. [Northern Ireland](../wiki/jurisdictions/gbr-nir.md) already has its own guide. This report limits expansion targets to those named in the roadmap.
+**New Zealand, Ireland, India, South Korea and South Africa** were added on December 18, 2026. See the [international coverage table](international-coverage.md) for what each guide now bundles. [Northern Ireland](../wiki/jurisdictions/gbr-nir.md) already has its own guide. This report limits expansion targets to those named in the roadmap.
 
-For existing guides, prioritize provision checks and decision indexes for England and Wales, Singapore, Hong Kong, Ontario, British Columbia, Alberta and Québec. Keep [Hong Kong Bar sources](../example-skills/ethics-check-hkg/BUILD-NOTES.md) live-only. Additional work covers individual emirates, Swiss cantons, regional bars and European cross-border practice.
+For existing guides, prioritize provision checks and decision indexes for England and Wales, Singapore, Hong Kong, Ontario, British Columbia, Alberta and Québec. Keep the rights notice with [Hong Kong texts](../example-skills/ethics-check-hkg/BUILD-NOTES.md). Additional work covers individual emirates, Swiss cantons, regional bars and European cross-border practice.
 
 The roadmap also lists six U.S. federal practice areas outside the 56-entry count — USPTO, immigration, tax, securities, military practice by service and federal courts by district.

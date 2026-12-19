@@ -1,0 +1,270 @@
+{
+ "profile": "deu",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "anwaelte",
+   "title": "Germany: admission and discipline of Rechtsanwältinnen und Rechtsanwälte (statutes) (8 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.gesetze-im-internet.de/brao/BJNR005650959.html",
+   "edition": "stated for each document in the file",
+   "language": "de, en (translation)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 886945
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "anwaelte",
+   "title": "Germany: rules and guidance on the use of AI by lawyers (9 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.brak.de/fileadmin/service/publikationen/Handlungshinweise/BRAK_Leitfaden_mit_Hinweisen_zum_KI-Einsatz_Stand_10_2026.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 415306
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "anwaelte",
+   "title": "Germany: client money (Fremdgeld) and Anderkonten (7 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.gesetze-im-internet.de/brao/__43a.html",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 43913
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "anwaelte",
+   "title": "Germany: professional conduct rules for Rechtsanwältinnen und Rechtsanwälte (BORA, FAO, CCBE Code) (6 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/033-BORA_Stand_01.12.2025.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de, en (translation)",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 162762
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "anwaelte",
+   "title": "Index of lawyer-discipline and admission decisions (1288)",
+   "publisher": "Bundesgerichtshof; Anwaltsgerichtshöfe NRW, München, Brandenburg; Anwaltsgerichte Köln, München (via official portals)",
+   "url": "https://nrwe.justiz.nrw.de/ ; https://testphase.rechtsinformationen.bund.de/ ; https://www.rechtsprechung-im-internet.de/ ; https://www.gesetze-bayern.de/ ; https://gerichtsentscheidungen.brandenburg.de/",
+   "edition": "not stated",
+   "language": "de",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 794832
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "anwaelte",
+   "title": "Germany: BRAK practice guidance (non-binding) (8 documents)",
+   "publisher": "Bundesrechtsanwaltskammer (BRAK), Bundesrechtsanwaltskammer (BRAK), Abwickler- und Vertreterausschuss, Bundesrechtsanwaltskammer (BRAK), Ausschuss Steuerrecht",
+   "url": "https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/merkblatt_partgmbb_stand-13.10.2026.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 304289
+  },
+  {
+   "file": "references/opinions-full-1.md",
+   "category": "opinions",
+   "profession": "anwaelte",
+   "title": "Germany: Satzungsversammlung record (motions, resolutions, minutes) - full text (part 1 of 5) (32 documents)",
+   "publisher": "Satzungsversammlung bei der Bundesrechtsanwaltskammer (published on brak.de)",
+   "url": "https://www.brak.de/fileadmin/01_ueber_die_brak/8-sv/Antraege_der_6._Sitzung/SV-Mat_59-2026_AS_7_Antrag___31_BORA.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1435182
+  },
+  {
+   "file": "references/opinions-full-2.md",
+   "category": "opinions",
+   "profession": "anwaelte",
+   "title": "Germany: Satzungsversammlung record (motions, resolutions, minutes) - full text (part 2 of 5) (20 documents)",
+   "publisher": "Satzungsversammlung bei der Bundesrechtsanwaltskammer (published on brak.de)",
+   "url": "https://www.brak.de/fileadmin/01_ueber_die_brak/SV/Protokoll_6-4_Anlage_2.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1271400
+  },
+  {
+   "file": "references/opinions-full-3.md",
+   "category": "opinions",
+   "profession": "anwaelte",
+   "title": "Germany: Satzungsversammlung record (motions, resolutions, minutes) - full text (part 3 of 5) (14 documents)",
+   "publisher": "Satzungsversammlung bei der Bundesrechtsanwaltskammer (published on brak.de)",
+   "url": "https://www.brak.de/fileadmin/01_ueber_die_brak/SV/Protokoll_4-7.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1435454
+  },
+  {
+   "file": "references/opinions-full-4.md",
+   "category": "opinions",
+   "profession": "anwaelte",
+   "title": "Germany: Satzungsversammlung record (motions, resolutions, minutes) - full text (part 4 of 5) (18 documents)",
+   "publisher": "Satzungsversammlung bei der Bundesrechtsanwaltskammer (published on brak.de)",
+   "url": "https://www.brak.de/fileadmin/01_ueber_die_brak/SV/Protokoll_3-4.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1399029
+  },
+  {
+   "file": "references/opinions-full-5.md",
+   "category": "opinions",
+   "profession": "anwaelte",
+   "title": "Germany: Satzungsversammlung record (motions, resolutions, minutes) - full text (part 5 of 5) (5 documents)",
+   "publisher": "Satzungsversammlung bei der Bundesrechtsanwaltskammer (published on brak.de)",
+   "url": "https://www.brak.de/fileadmin/01_ueber_die_brak/SV/Protokoll_1-4.pdf",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 208267
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "anwaelte",
+   "title": "Index of Satzungsversammlung materials",
+   "publisher": "Satzungsversammlung bei der Bundesrechtsanwaltskammer",
+   "url": "https://www.brak.de/die-brak/satzungsversammlung/archiv-protokolle-der-sv-ab-1995/",
+   "edition": "not stated",
+   "language": "de",
+   "sha256_original": "",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "index-only",
+   "bytes": 20044
+  },
+  {
+   "file": "references/privilege-aml-1.md",
+   "category": "privilege-aml",
+   "profession": "anwaelte",
+   "title": "Germany: professional secrecy, privilege and anti-money-laundering (part 1 of 2) (21 documents)",
+   "publisher": "several publishers, each named in the file",
+   "url": "https://www.gesetze-im-internet.de/stgb/__203.html",
+   "edition": "stated for each document in the file",
+   "language": "de",
+   "sha256_original": "stated for each document in the file",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 1446070
+  },
+  {
+   "file": "references/privilege-aml-2.md",
+   "category": "privilege-aml",
+   "profession": "anwaelte",
+   "title": "Sektorspezifische Risikoanalyse",
+   "publisher": "Federal government risk analysis (issuer as printed in the document); PDF hosted by Rechtsanwaltskammer München",
+   "url": "https://www.rak-muenchen.de/fileadmin/downloads/01_Rechtsanwaelte/Berufsrecht/Geldwaesche/Downloads/Sektorspezifische_Risikoanalyse_2020_juristische_Personen_und_sonstige_Rechtsgestaltungen.pdf",
+   "edition": "Berlin, im Dezember 2020",
+   "language": "de",
+   "sha256_original": "2341fbc7058c4dd9f2e2f2b57afeb981c2aa118fa8532b9b190fa23d2246abe0",
+   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
+   "status": "bundled",
+   "bytes": 356049
+  }
+ ],
+ "gaps": [
+  {
+   "category": "privilege-aml",
+   "profession": "anwaelte",
+   "what": "StPO §§ 53a, 97, 148, 160a; ZPO § 383; AO § 102 (privilege and seizure protections) not retrieved: gesetze-im-internet.de connection timeouts and the NeuRIS test-phase dataset does not contain StPO, ZPO or AO",
+   "where": "https://www.gesetze-im-internet.de/stpo/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "anwaelte",
+   "what": "Current Nationale Risikoanalyse (Geldwäsche/Terrorismusfinanzierung) not retrieved: BMF site returned a bot-challenge page; only the 2018/2019 edition hosted by RAK München is bundled",
+   "where": "https://www.bundesfinanzministerium.de/"
+  },
+  {
+   "category": "privilege-aml",
+   "profession": "anwaelte",
+   "what": "RAK München copy of GwG Auslegungs- und Anwendungshinweise 7. Auflage is a scan without text layer (not OCRed); RAK München copy of the 6. Auflage 2021 collected but not bundled because the BRAK 8. Auflage 2024 is bundled; FATF guidance (English, FATF/OECD all rights reserved, not German) not bundled; model risk analyses and draft questionnaire forms not bundled",
+   "where": "https://www.rak-muenchen.de/rechtsanwaelte/geldwaesche/geldwaeschepraevention/"
+  },
+  {
+   "category": "guidance",
+   "profession": "anwaelte",
+   "what": "RAK München Skript Anwaltliches Berufsrecht: old URL 404, chamber pages lead to a member login portal (not bypassed)",
+   "where": "https://www.rak-muenchen.de/"
+  },
+  {
+   "category": "guidance",
+   "profession": "anwaelte",
+   "what": "BRAK-Mitteilungen journal (150 issues collected): not bundled because the publisher (Verlag Dr. Otto Schmidt KG) prints a reservation of all rights and a ban on reproduction without written permission; listed by issue in guidance.md",
+   "where": "https://www.brak-mitteilungen.de/archiv_brak_mitteilungen.htm"
+  },
+  {
+   "category": "guidance",
+   "profession": "anwaelte",
+   "what": "BRAK Leitfaden Kanzleistrategie 06/2026, BRAK-Information RVG 06/2025 and BRAK Fitmacher appear on the BRAK page without a download link; not retrieved",
+   "where": "https://www.brak.de/anwaltschaft/tipps-und-leitfaeden/"
+  },
+  {
+   "category": "opinions",
+   "profession": "anwaelte",
+   "what": "No public numbered ethics-opinion series exists in this collection for Germany; the Satzungsversammlung record is bundled instead. 22 scanned minutes and annexes are raw OCR, not proofread. The motions page for the current Satzungsversammlung is script-driven and was not fully captured",
+   "where": "https://www.brak.de/die-brak/satzungsversammlung/sv-antraege-tagesordnungen-beschluesse-termine/"
+  },
+  {
+   "category": "decisions",
+   "profession": "anwaelte",
+   "what": "Full texts of decisions not bundled (index only). BGH Senat für Anwaltssachen only partly collected: Rechtsprechung-im-Internet items 87 to 588 of the table of contents not attempted (host timeouts); bundesgerichtshof.de and juris.bundesgerichtshof.de returned 403",
+   "where": "https://www.rechtsprechung-im-internet.de/rii-toc.xml"
+  },
+  {
+   "category": "decisions",
+   "profession": "anwaelte",
+   "what": "Anwaltsgerichtshof decisions of Baden-Württemberg (script-only portal), Berlin, Hamburg, Hessen, Schleswig-Holstein (connection timeouts), Sachsen (postback search not submitted) and Niedersachsen (search returned no AGH decisions) not collected; first-instance Anwaltsgerichte other than Köln and one München decision not collected",
+   "where": "https://www.landesrecht-bw.de/"
+  },
+  {
+   "category": "ai",
+   "profession": "anwaelte",
+   "what": "Reported decisions on lawyers filing AI-invented citations (e.g. OLG Zweibrücken, KG Berlin) not found on reachable official portals; 279 NRWE \"Halluzination\" hits screened by snippet only; § 31 Abs. 2 Satz 2 BORA AI amendment adopted 7 Dec 2026 but not in force on 2026-12-18",
+   "where": "https://nrwesuche.justiz.nrw.de/"
+  },
+  {
+   "category": "admission-discipline",
+   "profession": "anwaelte",
+   "what": "English translations exist only for BRAO (official, current) and EuRAG (BRAK, older version); none retrieved for DRiG, RAVPV, RDG or the Eignungsprüfung regulation. DRiG, RAVPV, RDG and the Eignungsprüfung regulation come from the NeuRIS test-phase host",
+   "where": "https://www.gesetze-im-internet.de/englisch_brao/index.html"
+  }
+ ]
+}

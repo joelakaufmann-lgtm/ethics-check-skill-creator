@@ -1,0 +1,5 @@
+# Victoria barristers - Legal Profession Uniform Conduct (Barristers) Rules 2015 (status note)
+<!-- MATERIALS STATUS (2026-12-18): rule text NOT bundled. No copy of the Barristers Rules was saved in this run. -->
+**Source.** Nothing usable on disk. Retrieved: 2026-12-18 (attempts only). The Victorian Legal Services Board + Commissioner "Rules and Compliance" page lists the "Legal Profession Uniform Conduct (Barristers) Rules 2015" as the Uniform Rules that apply only to barristers, and links to the NSW legislation register copy. Attempts made: https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243 (HTTP 403 bot challenge, not bypassed); https://www.vicbar.com.au/node/2899 and https://www.vicbar.com.au/node/1778 (HTTP 404). The Victorian Bar "Ethics at the Bar" page was reachable but its static HTML contained no rules text or rules link.
+
+Official address where the rules are published: NSW legislation register, https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243 (Legal Profession Uniform Conduct (Barristers) Rules 2015). Retrieve by hand from a browser and add to the collection.

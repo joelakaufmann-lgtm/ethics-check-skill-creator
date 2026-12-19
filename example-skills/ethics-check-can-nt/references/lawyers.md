@@ -1,6 +1,6 @@
 # Northwest Territories (Canada) · Northwest Territories lawyers
 
-Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. No source text was retrieved for redistribution. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
+Source review on 2026-12-12 by web search of official publications and inspection where accessible. These are research leads. Bundled texts are listed in the skill instructions. Edition, effective dates, later changes and completeness remain to be verified at the cited publishers.
 
 Open the [Law Society of the Northwest Territories’ Act, Rules and Policies](https://lawsociety.nt.ca/for-lawyers/regulations/act-rules-policies/). Verify commencement of the replacement Legal Profession Act (Bill 82) and the matching rules before selecting the regime. Assent alone is insufficient.
 

@@ -1,0 +1,164 @@
+{
+ "profile": "can-nl",
+ "built": "2026-12-18",
+ "files": [
+  {
+   "file": "references/admission-discipline.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Law Society Act, 1999, SNL1999 c L-9.1 ; Law Society Rules ; Student Admission (web page) ; Bar Admission Course (web page) ; Discipline (process overview) (web page) ; Counsels and Cautions (index page) (web page)",
+   "publisher": "House of Assembly of Newfoundland and Labrador / Queen's Printer ; Law Society of Newfoundland and Labrador ; Law Society of Newfoundland and Labrador ; Law Society of Newfoundland and Labrador ; Law Society of Newfoundland and Labrador ; Law Society of Newfoundland and Labrador",
+   "url": "https://assembly.nl.ca/legislation/sr/statutes/l09-1.htm ; https://lsnl.ca/wp-content/uploads/2026/10/Master-Rules-Last-Rule-Update-7-October-2026.pdf ; https://lsnl.ca/lawyers-students/admission-to-profession/students/ ; https://lsnl.ca/lawyers-students/admission-to-profession/bar-admission/ ; https://lsnl.ca/public/discipline/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/",
+   "edition": "official version; amended to 2021 c27 ; Last Rule Update 7 October 2026 (file name) ; not stated ; not stated ; not stated ; not stated",
+   "language": "en",
+   "sha256_original": "b9d1e46cb67adc601639d7a447a8d3eea94d94a707cadfa6da39544ee80e62b4 ; 3a6a6ce37cc0efc9f4d67732ffe5ceedb0c114472741122a81119ff102dbc0b1 ; 8133cd819cf7c1c022bdafc6505b68324562d615f932d6f4b0005738d133fcd5 ; d8d6e00241d228c70d687b03ec8864b3e799a7dfd331358d93807c914e3f268d ; e5911818514abbe92001671d7c392721fb5a24dbbb0f9c813017804ee25cb780 ; 095947d8369a91a28153c1cfb9596964fc22c3b6eb61e785acca037c4a262b2c",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. Printed notice: Copyright © 2021: Queen’s Printer. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 428372
+  },
+  {
+   "file": "references/ai.md",
+   "category": "ai",
+   "profession": "lawyers",
+   "title": "Supreme Court of NL Notice: Ensuring the Integrity of Court Submissions When Using Large Language Models ; Artificial Intelligence in Legal Practice: A Practice Resource for Members",
+   "publisher": "Supreme Court of Newfoundland and Labrador ; Law Society of Newfoundland and Labrador",
+   "url": "https://www.court.nl.ca/supreme/files/2023-10-12-Notice-to-Profession-and-General-Public-AI-Submissions.pdf ; https://lsnl.ca/wp-content/uploads/2026/12/LSNL-AI-Practice-Resource.pdf",
+   "edition": "October 12, 2023 ; cover prints \"Annual Report 2023-2024 DRAFT\"",
+   "language": "en",
+   "sha256_original": "6629518d5c0d29991ad78c85aa2504c233961ed82c8857aa2769488f42290357 ; d174c9e147be92fa1bed9e903ef58c4456c5cb5e2366dc25d8f781ab77684dc8",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 55246
+  },
+  {
+   "file": "references/client-money.md",
+   "category": "client-money",
+   "profession": "lawyers",
+   "title": "Law Society Rules, Part V - Uniform Trust Account Rules ; Trust Accounts/Funds (web page) ; The Audit Program (web page) ; Trust Forms (web page) ; Form 5.07A - Lawyer's Trust Account Report - 2026 (Annual Trust Account Report required by Rule 5.07(3)) ; Form 5.07B - Declaration Pursuant to Rule 5.07(6) of Uniform Trust Account Rules ; Form 5.07C - Member's Report - New Trust Account (Rule 5.07(2)) ; Electronic Transfer of Funds from a Lawyer's Trust Account (form) ; Form LF1 (Law Foundation of Newfoundland and Labrador)",
+   "publisher": "Law Society of Newfoundland and Labrador",
+   "url": "https://lsnl.ca/wp-content/uploads/2026/10/Master-Rules-Last-Rule-Update-7-October-2026.pdf ; https://lsnl.ca/lawyers-students/trust-funds-accounts/ ; https://lsnl.ca/lawyers-students/trust-funds-accounts/the-audit-program/ ; https://lsnl.ca/lawyers-students/trust-funds-accounts/trust-forms/ ; https://lsnl.ca/wp-content/uploads/2026/08/Form-5.07A-2026.pdf ; https://lsnl.ca/wp-content/uploads/2025/01/Form-5.07B-2025.pdf ; https://lsnl.ca/wp-content/uploads/2023/05/Form-5.07C-MEMBERS-REPORT-NEW-TRUST-ACCOUNT-February-2024-1.pdf ; https://lsnl.ca/wp-content/uploads/2013/07/Electronic-Funds-Transfer-Form.pdf ; https://lsnl.ca/wp-content/uploads/2021/03/LF1-Form.pdf",
+   "edition": "master Rules, Last Rule Update 7 October 2026 (file name) ; not stated ; not stated ; not stated ; LAWYER'S TRUST ACCOUNT REPORT - 2026; reporting period October 1, 2025 to September 30, 2026 ; reporting period January 1, 2025 to December 31, 2025 ; not stated (file name refers to February 2024) ; not stated ; not stated",
+   "language": "en",
+   "sha256_original": "3a6a6ce37cc0efc9f4d67732ffe5ceedb0c114472741122a81119ff102dbc0b1 ; 32875217fa667a4f88cb76c3c496f41de58c8669999c2c41501775dd5209bd06 ; dbe167ba4807b4d900de6b55e7aa9a599cc5069a32defa94c8cc8929b5115fd4 ; fbc63c82393d78b2dda56b8d3705a86a1fac451a2e71f17d27bd279d22ce6fb3 ; 7e999fa4e1762129e15986185ec09680ccf80b40388001b5a10f6f0a94702f64 ; 63ffaadaa82e6a7d615e1432e832d8c5a9c0d87566f22c06dd92ba36825513c8 ; d4d27582bf218c947364224f530603f52e784e988a7f228c298554cd0a22a030 ; 2852c5ff7d67a651cda7114e3dc30e7f45a422776d03ad8319b7a325a37d328d ; 087a3a5ff9e8e30d9533ba84a2a1831d41ba81c5b73a2210d040dfc0cdb2fbd6",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 90919
+  },
+  {
+   "file": "references/code.md",
+   "category": "code",
+   "profession": "lawyers",
+   "title": "Code of Professional Conduct",
+   "publisher": "Law Society of Newfoundland and Labrador",
+   "url": "https://lsnl.ca/wp-content/uploads/2024/10/NL_Code-of-conduct_2024Sep27_PDF.pdf",
+   "edition": "amended to September 27, 2024",
+   "language": "en",
+   "sha256_original": "7751ebb5cd34a805d896d3fd13e29dbf91b06e37897b9f0a2046a69d802ffb76",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 254095
+  },
+  {
+   "file": "references/decisions-full.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Other Decisions - Publication Restricted (anonymised summaries) ; Counsels and Cautions 2026 (anonymised) ; Counsels and Cautions 2025 (anonymised) ; Counsels and Cautions 2024 (anonymised) ; Counsels and Cautions 2023 (anonymised) ; Counsels and Cautions 2022 (anonymised) ; Counsels and Cautions 2021 (anonymised) ; Counsels and Cautions 2020 (anonymised) ; Counsels and Cautions 2019 (anonymised) ; Counsels and Cautions 2018 (anonymised) ; Counsels and Cautions 2017 (anonymised) ; Counsels and Cautions 2016 (anonymised) ; Counsels and Cautions 2015 (anonymised) ; Counsels and Cautions 2014 (anonymised) ; Counsels and Cautions 2013 (anonymised) ; Counsels and Cautions 2012 (anonymised) ; Counsels and Cautions 2011 (anonymised) ; Counsels and Cautions 2010 (anonymised) ; Counsels and Cautions 2009 (anonymised) ; Counsels and Cautions 2008 (anonymised) ; Counsels and Cautions 2007 (anonymised) ; Counsels and Cautions 2006 (anonymised) ; Counsels and Cautions 2005 (anonymised) ; Counsels and Cautions 2004 (anonymised) ; Counsels and Cautions 2003 (anonymised) ; Counsels and Cautions 2002 (anonymised) ; Counsels and Cautions 2001 (anonymised) ; Counsels and Cautions 2000 (anonymised)",
+   "publisher": "Law Society of Newfoundland and Labrador",
+   "url": "https://lsnl.ca/public/discipline/disciplinary-decisions/other/ ; https://lsnl.ca/counsels-and-cautions-2026/ ; https://lsnl.ca/counsels-and-cautions-2025/ ; https://lsnl.ca/counsels-and-cautions-2024/ ; https://lsnl.ca/counsels-and-cautions-2023/ ; https://lsnl.ca/2022-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2021-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2020-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2019-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2018-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2017-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2016-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2015-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2014-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2013-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2012-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2011-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2010-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2009-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2008-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2007-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2006-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2005-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2004-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2003-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2002-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2001-counsels-and-cautions/ ; https://lsnl.ca/public/discipline/counsels-and-cautions/2000-counsels-and-cautions/",
+   "edition": "not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated",
+   "language": "en",
+   "sha256_original": "11c36c6eaf29a425dcfff4019ced15e3636131b43dfd0c66e95960bc72e8b451 ; 8b550c165da296b9d246dde86c58cacf5cfc7fcdb46114abc49ed863985447cd ; 9d26b2ffdd943870c5b0e8f582e167fe2b3293b42a61e1ae1e5336747a0ef6ca ; 2db7f51db2c52f3a102752f17d131be8b580cdc2cf14af2c9641c52ef3f33081 ; 26f5deef2b5d934ef5f1880825f6393c89e0a0f2dcaaf94dde8137b444869624 ; c0b267fe3a49da4042851fb3ef884a426c1d533fe279bc05ec50e92264ef0780 ; 56c43711c8acc7fd923e6c405a5f71c1b1b4516b4976c4b06d4f0f83fa933e9f ; 6ebfddd74280c9982220777d47e100ccc1f24f1c4504acb9ac573a62eec1d68c ; 1ecb7d4fc37ea273f7695fdeaedd68bcf4b06401914a10fcd7f506d4b44790d2 ; 74afc8d4531acf3915b68a0922ade5b8f0dadabb9bc0fbe720417d27cb6c57e3 ; 64a44ce159ba73e29f4a5620ce3bfc2e37b5078f6cfe3c14537749079528f1b5 ; 8e9664c085678db8939fc0f0322a615907ec2e41aa7054dcbe663b838039fbfa ; 13cfa05eac393cb93e3f8ad32e0b1ae367a5cdc24830830bc469d34098e92246 ; 2cc268b34a0dbdf816886fb49f7fc495d6f548eae69cf52966f87d7d0625325b ; 5e04cfba4e9f4597dfaac972dd79de728a9f2e09dea2f06ac5ffa036947ee7e3 ; 7613f2e453a7a1aeac04bf758e49eee2a8c37ee9ea61526a4c08ad6263001f7b ; e56be3df72ff5a69b9c057e1d1cc1b0440b6c1026ce537bb74c04ec8e570a4fd ; 54fc950df1e082376d200487af7885e728be122b8d35772959ca4964df302343 ; ae4a6e4443d8c8ae6130a49687d4fddb5b60a2ee4ebd93e1d1794aa0d3e4f02f ; d067aa61644519703f2f06539f006105310d02960e4871e7034c15fe24bf7441 ; cdad1c6015f33a8a083f4fad35b2cbbf902a69b4b01fccb3529620c77bd66ab7 ; 32497787adbbcaa330cfddbd328aeeb10a1f8d8a04af9551a37be58b2cf7b93d ; 955c708f2ef01204ea653aa24cb40955863c06362b8e5bca65594c675a7fbb4d ; c26b434f4d15e4020048560f2cb671c50a7e8dda7cdcd6871e23b3bf4c0d35f6 ; 783ebb318fb5ef601ce0f2afd5b7d2971c4d3ff79899b2c5c0fa6abdae8a1d1f ; 0736b0754dbe42139954739fc093b858c2a391ce3dfa5ad2f4654adb5ee0499b ; 728e7c61e23e09805c594c6f1711835a0257b3b8ce3260047d29a3b7e4792f0a ; 7475b39a3790d54a8cd54941f00d46d50be2f205eaf246146829c994734254bf",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 123382
+  },
+  {
+   "file": "references/decisions-index.md",
+   "category": "decisions",
+   "profession": "lawyers",
+   "title": "Disciplinary decisions and counsels and cautions - index",
+   "publisher": "Law Society of Newfoundland and Labrador",
+   "url": "https://lsnl.ca/public/discipline/disciplinary-decisions/",
+   "edition": "pages retrieved 2026-12-18",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "index-only",
+   "bytes": 45575
+  },
+  {
+   "file": "references/guidance.md",
+   "category": "guidance",
+   "profession": "lawyers",
+   "title": "Practice Resources (hub page, including disclaimer) (web page) ; Practice Resources - Ethics (web page) ; Practice Resources - Clients (web page) ; Practice Resources - Managing Money (web page) ; Practice Resources - Communication (web page) ; Practice Resources - Law Office Organization and Administration (web page) ; Practice Resources - Complaints (web page) ; Practice Resources - Relationship with the Law Society (web page) ; Practice Resources - Real Estate Transactions (web page)",
+   "publisher": "Law Society of Newfoundland and Labrador",
+   "url": "https://lsnl.ca/lawyers-students/practice-resources/ ; https://lsnl.ca/lawyers-students/practice-resources/ethics/ ; https://lsnl.ca/lawyers-students/practice-resources/clients/ ; https://lsnl.ca/lawyers-students/practice-resources/managing-money/ ; https://lsnl.ca/lawyers-students/practice-resources/communication/ ; https://lsnl.ca/lawyers-students/practice-resources/law-office-organization/ ; https://lsnl.ca/lawyers-students/practice-resources/complaints/ ; https://lsnl.ca/lawyers-students/practice-resources/relationship-with-law-society/ ; https://lsnl.ca/lawyers-students/practice-resources/real-estate-transactions/",
+   "edition": "not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated ; not stated",
+   "language": "en",
+   "sha256_original": "fb4b64f83f35be8f6fd719f39d86a22796d712c2d824ebd09b8939e25a13d12b ; 12b1d6a102c521448d90d996ced1a3d5985b83d6119f8d033ef9c1c2ef459005 ; 015c4bab9986a415a3a82cf020c4e6aeed6297dc510553def5209a2a45e05669 ; a352301f1503c521fa81dd1a092220b425577c8cf0a3c6bb56987043008883e5 ; a8b3a1301a61c9c1623b0e60095baf86f1afbda9bd2a5e93dad1714c02b01afd ; a0c861993d2e376122ec9cc071fdbed23b76b8746fcc64427b5bdaaaf7ae8970 ; dc7d8e7c0e300fe295df84f58637c22143d271efa3bc940f318c8b445be06db9 ; 67dc45531a46513f1aeb102063e08df547b1c2a4f1abcbc3341928a648382a02 ; 2ce4f632313d73e805fd8ec23be5acfd471b100f8e2cdda7bc9457e79fc8a94c",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 11192
+  },
+  {
+   "file": "references/opinions-index.md",
+   "category": "opinions",
+   "profession": "lawyers",
+   "title": "Ethics opinions - status note",
+   "publisher": "Law Society of Newfoundland and Labrador",
+   "url": "https://lsnl.ca/lawyers-students/practice-resources/ethics/",
+   "edition": "not applicable",
+   "language": "en",
+   "sha256_original": "",
+   "rights": "not applicable",
+   "status": "status-note",
+   "bytes": 927
+  },
+  {
+   "file": "references/privilege-aml.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Law Society Rules, Parts XV and XVI ; Anti-Money Laundering and Client Identification and Verification (web page) ; Anti-Money Laundering and Terrorist Financing Guidance to the Legal Profession: Your Professional Responsibility to Avoid Facilitating or Participating in Money Laundering and Terrorist Financing ; Risk Assessment and Compliance ; Guidance on Politically Exposed Persons/Heads of International Organizations ; Red Flags Quick Reference Guide ; Red Flag Guidance on the Source of Funds ; Guidance on Monitoring Obligations ; Guidance on Using an Agent ; Risk Advisories for the Legal Profession ; Risk Assessment Case Studies for the Legal Profession ; The role of legal professionals: Canada's Sanctions Regime ; Notice to the Profession: Title Insurers are Reporting Entities for the Purposes of Anti-Money Laundering as of October 1, 2025 ; Client Identification and Verification (for use where client, beneficiary or principal is an individual) - sample form ; Client Identification and Verification (for use where client, beneficiary or principal is an organization) - sample form",
+   "publisher": "Law Society of Newfoundland and Labrador ; Law Society of Newfoundland and Labrador ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada, Anti-Money Laundering and Terrorist Financing Working Group (document hosted on lsnl.ca) ; Federation of Law Societies of Canada (document hosted on lsnl.ca) ; Federation of Law Societies of Canada ; Law Society of Newfoundland and Labrador (hosted form; issuing body not printed) ; Law Society of Newfoundland and Labrador (hosted form; issuing body not printed)",
+   "url": "https://lsnl.ca/wp-content/uploads/2026/10/Master-Rules-Last-Rule-Update-7-October-2026.pdf ; https://lsnl.ca/lawyers-students/practice-resources/anti-money-laundering-and-client-identification-and-verification/ ; https://lsnl.ca/wp-content/uploads/2023/07/AML-Guidance-to-Legal-Profession-March-2023.pdf ; https://lsnl.ca/wp-content/uploads/2025/10/Compliance_Guidance_Dec_2023.pdf ; https://lsnl.ca/wp-content/uploads/2025/10/Guidance_on_PEPs_v2.pdf ; https://lsnl.ca/wp-content/uploads/2025/10/Red_Flags_Quick_Reference_Dec_20.pdf ; https://lsnl.ca/wp-content/uploads/2025/10/Source_of_Funds_Guidance_V2.pdf ; https://lsnl.ca/wp-content/uploads/2020/07/Guidance-on-Monitoring-Obligations.pdf ; https://lsnl.ca/wp-content/uploads/2020/07/Guidance-on-Using-an-Agent.pdf ; https://lsnl.ca/wp-content/uploads/2020/02/RiskAdvisory6EN.pdf ; https://lsnl.ca/wp-content/uploads/2020/02/Risk-Assessement-Case-Studies-for-the-Legal-Profession.pdf ; https://lsnl.ca/wp-content/uploads/2025/10/Sanctions-obligations-of-legal-professionals.pdf ; https://flsc.ca/wp-content/uploads/2025/09/Notice-to-the-Profession-re-Title-Insurers-under-the-PCMLTFA.pdf ; https://lsnl.ca/wp-content/uploads/2023/07/Client-Identification-and-Verification-July-26-2023.pdf ; https://lsnl.ca/wp-content/uploads/2019/12/Client-Identifcation-and-Verification-for-Organizations-Sample-Form.pdf",
+   "edition": "master Rules, Last Rule Update 7 October 2026 (file name) ; not stated ; March 2023 ; December 2023 ; December 2023 ; December 2023 ; December 2023 ; July 6, 2020 ; July 6, 2020 ; December 2019 ; February 2020 ; October 2025 ; September 4, 2025 ; July 2023 (printed footer) ; January 2020 (printed footer)",
+   "language": "en",
+   "sha256_original": "3a6a6ce37cc0efc9f4d67732ffe5ceedb0c114472741122a81119ff102dbc0b1 ; d22d7494b4d81cb7beda13477cc81239681370273d7f8b1da64ef4df4c5aed44 ; 0168394b6a0f9ad4511080a864f0efb3c342326f9010da735c3e9ce83c14bf0c ; 34b1eefd9866e042d76b5ffb37098c1096556f2dd9aadd54468dc40451245618 ; 69dbfb9b7b1f5cb007c0baed165fa1eb1b7730bd1cb914b834d77c9cf338cb24 ; bc622667d6f7b9301ba660636211cb3739b339600826609bcb68055a26c06f41 ; aab4b40892e9cfa22aed23f8fe86984f8b430fba5a8a0e74d13cc952cb7ac084 ; 6e70fcc57f1cd94c57be80c3a8353cc4069d7407d267b1c2bada9211795bb154 ; f1e083784a44d1a06d9ad4aba2921b5135380a745721d609b12f7d25163abceb ; 9b6751a0830f37d1ae8d4dff11a97009fa414a75133d3d5f7580492875997c44 ; aae0588078ae9616b13a4428e6ebf72a399e3089804999632c44e88446424175 ; a00baa2fb919521ceb06a48608107701c8e226cee9290625b71a74593594eac2 ; b8276215589ca4c72a2ab1ec54f98d4711f1d6bb588e4497de9373cc83a05055 ; b11864e394e5be6cba928287a34251ead5e9a7a239846b09bbfb43f9a7a86350 ; cef964f6c0f5d17d96dec8611e0af7249a59acc55e47819ab009f48e1fcc9516",
+   "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. Printed notice on each page: \"© Federation of Law Societies of Canada\". ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
+   "status": "bundled",
+   "bytes": 333864
+  }
+ ],
+ "gaps": [
+  {
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "what": "No stand-alone Law Society of Newfoundland and Labrador guidance on solicitor-client privilege was retrieved (privilege and confidentiality are addressed in Code of Professional Conduct section 3.3, bundled in code.md).",
+   "where": "https://lsnl.ca/lawyers-students/practice-resources/"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "Individual practice-resource articles linked from the hub pages (for example Answering Letters and Enquiries, Clients with Diminished Capacity, Conflicts of Interest, Withdrawal of Services, Public Appearances and Public Statements, Reasonable Fees, Delivery of Bills, Closing Your Practice, Succession Planning, Limited Scope Retainers, Best Practices When Witnessing, Commissioning, and Notarizing Documents) were not downloaded.",
+   "where": "https://lsnl.ca/lawyers-students/practice-resources/"
+  },
+  {
+   "category": "guidance",
+   "profession": "lawyers",
+   "what": "What Is Good Title? 2024 - Report of the Land Titles Committee (October 2024): retrieved, but the PDF is a scan with almost no text layer; not OCR'd and not bundled.",
+   "where": "https://lsnl.ca/wp-content/uploads/2024/10/What-Is-Good-Title-2024-Report-of-the-Land-Titles-Committee-October-2024.pdf"
+  },
+  {
+   "category": "opinions",
+   "profession": "lawyers",
+   "what": "No formal ethics-opinion series published by the Law Society of Newfoundland and Labrador was found; ethics practice-resource articles not downloaded.",
+   "where": "https://lsnl.ca/lawyers-students/practice-resources/ethics/"
+  },
+  {
+   "category": "decisions",
+   "profession": "lawyers",
+   "what": "Full text of disciplinary decisions (published on CanLII and cited from the Law Society summary pages) was not collected; Law Society summary pages naming lawyers are kept in the private collection only.",
+   "where": "https://lsnl.ca/public/discipline/disciplinary-decisions/"
+  }
+ ]
+}

@@ -3,15 +3,15 @@ type: Checklist
 title: Northwest Territories (Canada)
 description: Check the commencement of the replacement Act and identify the matching rules.
 tags: [ethics, international, text-edition, can-nt]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-can-nt-build-notes
+  - id: example-skills-ethics-check-can-nt-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-can-nt/BUILD-NOTES.md
     title: Northwest Territories (Canada) build notes
     pinpoint: Sources, edition and coverage
-    sha256: bed13bc57c4d0aad36a6bf6386cf14aefeb5f2a3a48a017e613774b880cd15fc
-    last_checked: 2026-12-18
+    sha256: 937302c8768835d70d2be164f64450c7ba714309bfe517b080d3c1e042388409
+    last_checked: 2026-12-20
   - id: references-international-can-nt
     kind: authorised-local
     resource: ../references/international/can-nt.md
@@ -51,7 +51,7 @@ Check the commencement of the replacement Act and identify the matching rules. [
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The court’s AI direction is indexed with a pinpoint for the filing declaration. Private OCR covers 1 PDF. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Legal Profession Act RSNWT 1988 c.L-2 (consolidation); Bill 82 Legal Profession Act (certified, assented 2023-10-06); Rules of the Law Society R-044-2012 (consolidation current 2024-10-07); Policy Manual (2022-03-11); LSNT membership, mobility and complaint-process web pages](../../example-skills/ethics-check-can-nt/references/admission-discipline.md) · admission-discipline · lawyers
 - [LSNT Guidelines for the Use of Generative AI in the Practice of Law (non-binding guidance)](../../example-skills/ethics-check-can-nt/references/ai.md) · ai · lawyers
@@ -61,6 +61,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [LSNT practice advisories (witnesses, file destruction, photocopying); civility expectations; Notices to the Profession 2021-2026](../../example-skills/ethics-check-can-nt/references/guidance.md) · guidance · lawyers
 - [Ethics opinions - status note (none retrieved)](../../example-skills/ethics-check-can-nt/references/opinions-index.md) · opinions · lawyers · status note, no text
 - [LSNT Rules Part 6 Division 2 (Client Identity and Verification) extract; LSNT AML page, memo and CIV guides; FLSC AML guidance](../../example-skills/ethics-check-can-nt/references/privilege-aml.md) · privilege-aml · lawyers
+- [Scanned sources and page references](../../example-skills/ethics-check-can-nt/references/scan-index.md) · source-review · see individual records
 
 **Not bundled.** 7 items are listed in the [build notes](../../example-skills/ethics-check-can-nt/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

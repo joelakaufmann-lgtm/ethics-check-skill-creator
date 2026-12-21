@@ -24,7 +24,7 @@ The Florida Bar's site states that no copying, redistribution or publication of 
 
 ## Not on file
 
-RRTFB Chapters 2, 6-9, 11-13, 16, 18-21; Florida's Standards for Imposing Lawyer Sanctions; later admission orders and exam forms; pro hac vice rules.
+RRTFB Chapters 2, 6-9, 11-13, 16, 18-21; Florida's Standards for Imposing Lawyer Sanctions; the complete history of later admission orders and exam forms; pro hac vice rules.
 
 ## Verification
 
@@ -38,7 +38,7 @@ RRTFB Chapters 2, 6-9, 11-13, 16, 18-21; Florida's Standards for Imposing Lawyer
 ## Next steps
 
 1. Ask The Florida Bar for permission to bundle opinion text, then add topic and rule columns to the index.
-2. Verify admission changes. The Standards for Imposing Lawyer Sanctions were read on 2026-12-09 (PDF dated May 15, 2025) and left as a locator only: they are a Board of Governors document derived from the ABA Standards, on a site that restricts copying. They are included in the permission request.
+2. Verify any later admission changes after the [two decisions](references/admission-orders.md). The Standards for Imposing Lawyer Sanctions were read on 2026-12-09 (PDF dated May 15, 2025) and left as a locator only: they are a Board of Governors document derived from the ABA Standards, on a site that restricts copying. They are included in the permission request.
 
 ## December 16, 2026 source check
 
@@ -47,3 +47,29 @@ RRTFB Chapters 2, 6-9, 11-13, 16, 18-21; Florida's Standards for Imposing Lawyer
 ## Opinion reuse review
 
 [Florida Supreme Court SC20-1220](https://flcourts-media.flcourts.gov/content/download/743446/opinion/sc20-1220.pdf) — SC20-1220 approved guidance on remote practice by an out-of-state lawyer. The package includes the court’s decisions and the approved UPL opinions published with them as judicial texts. Separate Bar professional ethics committee and board opinions remain links only under publisher restrictions.
+
+## December 20, 2026 source review
+
+**Publication.** [Proposed opinions page](https://www.floridabar.org/ethics/etprop-advisory/) — The proposal page listed no pending opinions when reviewed. That does not establish the absence of adopted advice. Rule 4-1.15 refers to the separate trust rules. Keep the unlicensed practice opinions separate from general ethics advice.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 4-1.6](references/rpc.md) · line 1995 |
+| Current clients | [Rule 4-1.7](references/rpc.md) · line 2389 |
+| Safekeeping | [Rule 4-1.15](references/rpc.md) · line 4314 |
+
+See separate trust accounting rules for substantive requirements.
+
+## U.S. rebuild
+
+[SC2026-0249](https://flcourts-media.flcourts.gov/content/download/2497137/opinion/Opinion_SC2026-0249.pdf) — The December 21, 2026 change moves the Rule 4-46 early notice threshold from 7 to 14 days. Read the new comparison for all twelve changed rules. The eight Bar chapters were rebuilt from archive. Verify later amendments and individual advisory status.
+
+### Publication checks · December 20, 2026
+
+- Rebuilt the eight October 22 chapter PDFs, 558 opinion links, October 1 admissions text and three court-approved unlicensed practice opinions from the saved December inputs. These seven earlier references reproduced byte for byte. The Florida Bar media host refused direct automated access. The [updates list](https://www.floridabar.org/rules/rrtfb/updates/) was checked separately. It reports October 22 changes in SC2025-1178. Verify SC2026-1075 directly for bylaws because its displayed adoption and effective dates appear out of sequence. Chapter 2 is outside the bundle.
+- The [admission supplement](references/admission-orders.md) uses two archived court PDFs. Checked the court decisions online and the redline images at pp. 4–7 of SC2026-0249. Plain extraction of deleted and added amounts is unsafe. For example, the joined figures in 4-43.1 mean $325 before and $450 after the change, subject to the filing window. Check reapplication separately. [SC2025-2064](https://flcourts-media.flcourts.gov/content/download/2483731/opinion/Opinion_SC2025-2064.pdf) p. 8 sets October 1, 2026 at 12:01 a.m. Compare 4-13.2(a) and (b) in the admission compilation and verify later orders.
+- All 77 conduct headings reproduced, including the eleven vacant slots. Rule 4-1.6(b) states mandatory disclosure triggers separately from (c). Rule 4-1.7(a) addresses direct adversity and material limitation. Rule 4-1.15 incorporates the trust rules. Read [Chapter 5](https://www-media.floridabar.org/uploads/2026/10/2027_04-OCT-Chapter-5-RRTFB-1.pdf), including 5-1.1 and 5-1.2. The 558 links are distinct locator URLs. They establish neither present status nor permission to include general Bar opinions.
+
+### Reproduction
+
+Run `python3 -I tools/build_southern_refresh.py fl SOURCE STAGE`. Place ch1.pdf, ch3.pdf, ch4.pdf, ch5.pdf, ch10.pdf, ch14.pdf, ch15.pdf, ch17.pdf and fl_ops.out beside flboard.txt, sc13-889.pdf, sc14-211.pdf, sc20-1220.pdf, fl-sc2025-2064.pdf and fl-sc2026-0249.pdf. Use the references path with `--check` for comparison. The builder pins each input. Only the court’s judicial texts and original notes were added. No new general Bar opinions or separate marked appendices are reproduced.

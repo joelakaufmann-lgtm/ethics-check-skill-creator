@@ -16,6 +16,10 @@ description: >
 
 # Kentucky Legal Ethics Analyst (ethics-check-ky)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Order 2026-42, p. 36](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=36) — The July 2027 order moves definitions to 3.01.030 while using 3.06(1.0) for general material. Check the 66-rule table before renumbering. Current connector texts remain unconfirmed.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=71) — Check the transition from SCR 3.130 to 3.06 before citing 5.8. The order uses future numbering for July 1, 2027. Until then keep the 2024 quotation of 1.15 separate from the undated connector extracts. The court compilation remains unconfirmed. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Kentucky Supreme Court Order 2026-42, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Kentucky Bar Association ethics opinions and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
@@ -48,6 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | File | Contents | When to Load |
 |---|---|---|
 | [Recusal review](references/recusal.md) | Kentucky Supreme Court review of JE-101. | Read pp. 5–6 and footnote 6 for staff isolation and disclosure. |
+| `transition.md` | All 66 numbered conduct provisions mapped to Order 2026-42. | Verify the date and separate treatment of definitions. |
 | `future-order-2027.md` | Full Kentucky Supreme Court Order 2026-42. | Only for future amendments, effective July 1, 2027. Verify later orders before use. |
 | `rpc.md` | 64 unconfirmed SCR 3.130 rules, Preamble and Scope. | Check the header and omitted Commentary. |
 | [Safekeeping](references/safekeeping.md) | SCR 3.130(1.15)(a)–(e), amendment dates, the deletion of 2.2 and law-related services under 5.8. | Client property, fees, third-party claims and historical intermediary questions. |

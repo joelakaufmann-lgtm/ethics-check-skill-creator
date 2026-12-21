@@ -3,15 +3,15 @@ type: Checklist
 title: New York
 description: Read historical NYCLA answers separately from modern rules and association guidance.
 tags: [ethics, us, complete, ny]
-generated: { by: Codex, at: 2026-12-17T06:40:25Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ny-build-notes
+  - id: example-skills-ethics-check-ny-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ny/BUILD-NOTES.md
     title: New York build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 19f4d4ba4e064715ffd754547aab3b45ed5728e780bc3e15188fc84ba7cc3faf
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 43fce18bcdcac5ada9cdd93af6ea6499455d0fb8d98562884659dabf04dfd428
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: New York
 document_kind: research-guide
@@ -31,6 +31,14 @@ opinions: Texts
 > **Open question.** The 2018 discipline text omits the 2021 confidentiality amendment. [Review editions](../topics/editions.md) before quoting the local copy.
 
 The 45 historical NYCLA answers predate current rules. The 1919 reprint is for historical research only. The skill also includes the July 2026 conduct rules, 15 Senate sections and Part 6000. The discipline compilation stops at 2018. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[IOLA Fund publications](https://www.iola.org/about-iola/iola-laws) — Read Rule 1.15 and Judiciary Law § 497 with the new [client funds file](../../example-skills/ethics-check-ny/references/client-funds.md). Part 7000 has no verified consolidation date. The § 1300.1 copy stops in 2021. Check later amendments and bank eligibility before relying on either.
+
+**Source basis.** Saved professional rules and historical material. Refetched statutes, examination and IOLA materials.
+
+[All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -64,3 +72,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Puerto Rico](pr.md)
+
+## December 20, 2026 source review
+
+**Publication.** [NYSBA Opinion 1307](https://nysba.org/ethics-opinion-1307-reporting-adverse-party-immigration-status/) — For threats involving immigration status in civil litigation, check the October 25, 2026 posting and the text of Rules 3.4, 4.4 and 8.4. This modern association lead is separate from the historical NYCLA collection. Verify subsequent treatment.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ny/BUILD-NOTES.md#december-20-2026-source-review)

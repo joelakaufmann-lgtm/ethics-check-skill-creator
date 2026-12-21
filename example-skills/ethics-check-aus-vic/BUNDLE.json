@@ -31,18 +31,21 @@
    "bytes": 72600
   },
   {
+   "file": "references/barristers-code.md",
    "category": "code",
    "profession": "barristers",
-   "title": "Legal Profession Uniform Conduct (Barristers) Rules 2015 - status note",
-   "publisher": "not retrieved",
-   "url": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243",
-   "edition": "not stated",
-   "language": "en",
-   "sha256_original": "",
-   "rights": "not applicable (nothing bundled)",
-   "status": "status-note",
-   "file": "references/barristers-code.md",
-   "bytes": 1148
+   "title": "Legal Profession Uniform Conduct (Barristers) Rules 2015",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243",
+   "edition": "Version from 4 March 2022",
+   "language": "English",
+   "sha256_original": "c12f1f6596364534550e379c62318adee3567d3e5e977dd7388217a0785f73a7",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "1748055f0e0b2b7d92d7caa667707de190c7bf27f954828cff38acf9a1d9995f",
+   "bytes": 66398,
+   "sha256_file": "8267799a1dce322dc2389b2e1dd299a8c26c6e68245dffb0efc668a2a26844eb"
   },
   {
    "category": "guidance",
@@ -141,27 +144,43 @@
    "status": "bundled",
    "file": "references/solicitors-code.md",
    "bytes": 91406
+  },
+  {
+   "file": "references/uniform-admission.md",
+   "category": "admission-discipline",
+   "profession": "solicitors and barristers",
+   "title": "Legal Profession Uniform Admission Rules 2015",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0240",
+   "edition": "Version from 31 October 2025",
+   "language": "English",
+   "sha256_original": "abb4c36f101097b09374493f2a29aa868fbe2a083eed46bd5e2f71912b17d67d",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "2a4937f000f3712700107c02115b1ce1df235d8a247a72cd4568acd87d75d6db",
+   "bytes": 122175,
+   "sha256_file": "080f9624e7aedb5ccf272a3fe46546acd17637c2325b0a296fcf5eec09ad6c7b"
+  },
+  {
+   "file": "references/uniform-general.md",
+   "category": "client-money",
+   "profession": "solicitors and barristers",
+   "title": "Legal Profession Uniform General Rules 2015",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0246",
+   "edition": "Version from 6 October 2023",
+   "language": "English",
+   "sha256_original": "a77a4f0b191aaf0d8e7bf35fc31fb1bbd0651ed8126d0357845977d566671776",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "6522b1588740b8566623aaac385230d3c4fc7b00616df9670d45d89299eb1bfc",
+   "bytes": 140253,
+   "sha256_file": "0666a6c4b53e088dbbf8e9932b369a70f6b0263197b68430ec2a95eb10a3775e"
   }
  ],
  "gaps": [
-  {
-   "category": "code",
-   "profession": "barristers",
-   "what": "Legal Profession Uniform Conduct (Barristers) Rules 2015 text (NSW register refused HTTP 403; Victorian Bar node URLs 404)",
-   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243"
-  },
-  {
-   "category": "admission-discipline",
-   "profession": "all",
-   "what": "Legal Profession Uniform Admission Rules 2015 text (NSW register refused HTTP 403)",
-   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0240"
-  },
-  {
-   "category": "client-money",
-   "profession": "solicitors",
-   "what": "Legal Profession Uniform General Rules 2015 (trust account rules) text (NSW register refused HTTP 403)",
-   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0246"
-  },
   {
    "category": "privilege-aml",
    "profession": "all",
@@ -210,5 +229,7 @@
    "what": "Full reasons of VCAT (Legal Practice List) and Supreme Court of Victoria disciplinary decisions (not reached on an official host in this run)",
    "where": "https://www.vcat.vic.gov.au/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Added NSW register copies of three Uniform Rules. Verify their local operation against Victorian enactments for the conduct date."
 }

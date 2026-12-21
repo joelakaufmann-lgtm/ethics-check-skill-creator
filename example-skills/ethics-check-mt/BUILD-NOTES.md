@@ -54,3 +54,23 @@ The reference pair is curated separately from the rules builder. The scans were 
 ## Authority and scope review
 
 [Montana Attorney General, volume 10, pages 175–177](https://courts.mt.gov/external/ag-opinions/10/175.pdf) — Three historical opinions discuss adverse government clients, dual representation and mileage billing by county attorneys. The pre-1931 printed texts are included for historical research only. Check the scan and modern law separately. State Bar opinions remain external.
+
+## December 20, 2026 source review
+
+**Publication.** [Supreme Court rule history](https://courts.mt.gov/courts/rules/Supreme) — The court identifies AF 06-0628 and orders on July 28 and 31, 2026. Check both images and their operative dates before relying on the saved discipline reprint. No conclusion about their effect follows from docket dates.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 369 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 401 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 732 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Civil Rule 26](https://courts.mt.gov/external/rules/civ_proc.pdf) — Check discovery protections for drafts and communications with experts separately from a conduct-rule confidentiality analysis.
+
+Rebuilt from six court publications and the typeset enforcement rules. The 59 conduct and 35 enforcement headings do not resolve differences between the typeset source and scanned orders.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Identify the expert’s role, what the lawyer supplied, whether testimony is expected and which exceptions govern. For discipline check the dated orders in AF 06-0628 before relying on the typeset text.

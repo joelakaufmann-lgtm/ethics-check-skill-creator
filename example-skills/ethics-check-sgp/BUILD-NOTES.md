@@ -21,7 +21,9 @@ Opening a page confirms only that it returned content during review. It may be a
 
 ## Coverage and reuse
 
-Source texts collected on 2026-12-18 are bundled as listed below. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
+Source texts collected on 2026-12-18 and updated on 2026-12-20 are bundled as listed below.
+
+**2026-12-20 update.** The official conduct rules opened in the browser. Use the new rule references and recheck the publisher’s conditions before collecting a copy. Earlier access results describe the original review. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
 
 | Bundled file | Category | Publisher | Edition as printed | Status | Rights |
 |---|---|---|---|---|---|
@@ -35,10 +37,11 @@ Source texts collected on 2026-12-18 are bundled as listed below. Each file reco
 | [Singapore: Law Society Council rulings and ethics-guidance digests (full text) (4 documents)](references/opinions-full.md) | opinions · practitioners | The Law Society of Singapore, The Law Society of Singapore (Legal Research and Development Department), Singapore Law Gazette | stated for each document in the file | bundled | no permission obtained; publisher terms not reviewed for redistribution |
 | [Index of Law Society Council rulings and Professional Ethics Digests](references/opinions-index.md) | opinions · practitioners | The Law Society of Singapore | compiled 2026-12-18 | index-only | no permission obtained; publisher terms not reviewed for redistribution |
 | [Singapore: privilege, confidentiality and anti-money-laundering obligations (19 documents)](references/privilege-aml.md) | privilege-aml · practitioners | several publishers, each named in the file | stated for each document in the file | bundled | no permission obtained; publisher terms not reviewed for redistribution |
+| [Legal Profession (Professional Conduct) Rules 2015 · S 706/2015](references/publication-check.md) | source-review · practitioners | Attorney-General’s Chambers, Singapore Statutes Online | Locator checked 20 December 2026 | index-only | Original research note and official links only |
 
 Not bundled:
 
-- code · practitioners: Legal Profession (Professional Conduct) Rules 2015 (S 706/2015), complete official text: Singapore Statutes Online returned HTTP 403 (request blocked) on 2026-12-18; no other official full-text copy was retrieved Published at: https://sso.agc.gov.sg/SL/LPA1966-S706-2015
+- code · practitioners: The whole document opened on 20 December. Retain live access until the conditions for automated extraction and reuse have been met. Published at: https://sso.agc.gov.sg/SL/LPA1966-S706-2015?WholeDoc=1
 - code · practitioners: Legal Profession Act 1966 (2020 Revised Edition), the statute under which the conduct rules are made: Singapore Statutes Online returned HTTP 403 Published at: https://sso.agc.gov.sg/Act/LPA1966
 - admission-discipline · practitioners: Legal Profession Act 1966 (2020 Rev Ed), full text: SSO HTTP 403 Published at: https://sso.agc.gov.sg/Act/LPA1966
 - admission-discipline · practitioners: Legal Profession (Admission) Rules 2024 (S 597/2024): SSO HTTP 403 Published at: https://sso.agc.gov.sg/SL/LPA1966-S597-2024
@@ -58,4 +61,4 @@ Not bundled:
 - decisions · practitioners: eLitigation judgments dated 2006 and earlier beyond the 115 fetched, and PDF versions of judgments: not fetched Published at: https://www.elitigation.sg/gd/
 - decisions · practitioners: Records of Disciplinary Tribunal proceedings held by the DT Secretariat: not published online Published at: https://www.lawsociety.org.sg/disciplinary-orders/
 
-No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. Third-party text remains the property of its publisher and is outside the library licence. Disciplinary decisions that name individuals are indexed without their text.
+Check each source for an open licence or statutory exclusion. No individual permissions are recorded. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. The library licence does not restrict reuse of legislation or third-party works. Disciplinary decisions that name individuals are indexed without their text.

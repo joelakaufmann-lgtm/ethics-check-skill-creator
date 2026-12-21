@@ -3,15 +3,15 @@ type: Checklist
 title: Montana
 description: Check the vintage of three county attorney advisories and the discipline rules.
 tags: [ethics, us, complete, mt]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-mt-build-notes
+  - id: example-skills-ethics-check-mt-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-mt/BUILD-NOTES.md
     title: Montana build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 278cf5e19ff068205360b907ccf9f3dfa17ef2f25663de263afcaf55de58d507
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 88a3c35346e2c9ccd4b4142aeec6da9833167def60eb54abe53f2089cf914a5f
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Montana
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-mt](../../example-skills/ethics-check-mt/SKILL.md) · [Build notes](../../example-skills/ethics-check-mt/BUILD-NOTES.md)
 
 The collection includes conduct, discipline and admission rules plus three historical Attorney General opinions on county attorneys. Modern State Bar opinions remain external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Civil Rule 26](https://courts.mt.gov/external/rules/civ_proc.pdf) — Check discovery protections for drafts and communications with experts separately from a conduct-rule confidentiality analysis.
+
+**Source basis.** Rebuilt from six court publications and the typeset enforcement rules. The 59 conduct and 35 enforcement headings do not resolve differences between the typeset source and scanned orders.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-mt/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -64,3 +72,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [South Dakota](sd.md) · [Oregon](or.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Supreme Court rule history](https://courts.mt.gov/courts/rules/Supreme) — The court identifies AF 06-0628 and orders on July 28 and 31, 2026. Check both images and their operative dates before relying on the saved discipline reprint. No conclusion about their effect follows from docket dates.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-mt/BUILD-NOTES.md#december-20-2026-source-review)

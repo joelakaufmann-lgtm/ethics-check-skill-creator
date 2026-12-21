@@ -18,6 +18,12 @@ description: >
 
 # Kansas Legal Ethics Analyst (ethics-check-ks)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [K.S.A. 60-426a](https://ksrevisor.gov/statutes/chapters/ch60/060_004_0026a.html) — Read the privilege in 60-426 before applying the waiver provisions in 60-426a. Check the scope of a party agreement and any court order.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Rule 240 history](https://kscourts.gov/KSCourts/media/KsCourts/Rules/Rule-240-Prefatory-Rule.pdf?ext=.pdf#page=1) — The court identifies January 1, 2021 as the renumbering of 226 to 240 without amendment. Carry that mapping into older opinions, then check the individual KRPC provision for later amendments. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Kansas Bar Legal Ethics Opinion 92-5, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check KBA Legal Ethics Opinion 15-01, September 28, 2015 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

@@ -2,29 +2,15 @@
 
 Source: Wiener-Rogers Law Library, University of Nevada, Las Vegas Boyd School of Law, `Resource Guide: Ethics and Professionalism for the New Attorney` (`resource_guide_ethics_professionalism_01_27_10.pdf`).
 
-Note: The source guide is from 2010, so older article links may be moved, archived, or superseded. Use the current official resources below first, then use the older bibliography for background and issue spotting.
+## Official starting points reviewed December 20, 2026
 
-## Good Resources to Check First
+- [Ethics Hotline](https://nvbar.org/for-lawyers/ethics-discipline/ethics-hotline/) for informal guidance for Nevada-licensed attorneys. Confirm the current contact details at the State Bar.
+- [File a complaint](https://nvbar.org/for-the-public/attorney-discipline/file-a-complaint-2/) for public intake and disciplinary jurisdiction. Distinguish intake from service of a formal complaint.
+- [Rule amendments](https://nvcourts.gov/supreme/rules/amendments/supreme_court_rules) and [all-court orders](https://nvcourts.gov/supreme/rules/rule_amendments_for_all_nevada_courts) for dates and docket references.
 
-1. [State Bar of Nevada Ethics & Discipline](https://nvbar.org/for-lawyers/ethics-discipline/)
-   - Best Nevada-specific starting point.
-   - Includes Office of Bar Counsel information, ethics hotline resources, ethics opinions, discipline FAQs, advertising rules, and links to governing rules.
+## Historical bibliography from 2010
 
-2. [Nevada Rules of Professional Conduct](https://www.leg.state.nv.us/courtrules/rpc.html)
-   - Check this for the actual Nevada professional conduct rules.
-   - Especially important for competence, confidentiality, conflicts, candor to tribunal, communication with represented persons, lawyer advertising, and misconduct.
-
-3. [State Bar of Nevada Ethics Opinions](https://nvbar.org/for-lawyers/ethics-discipline/ethics-opinions/)
-   - Useful for practical Nevada guidance on recurring ethics questions.
-   - Good for checking how Nevada has handled issues like confidentiality, former clients, prospective clients, no-contact rules, safekeeping property, advertising, and conflicts.
-
-4. [ABA Center for Professional Responsibility](https://www.americanbar.org/groups/professional_responsibility/)
-   - Strong national resource for legal ethics, professionalism, professional discipline, and client protection.
-   - Useful for ABA ethics opinions, policy updates, and model-rule background.
-
-5. [ABA Model Rules of Professional Conduct](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/)
-   - Good national reference point.
-   - Not a substitute for Nevada rules, but useful for understanding the structure and common language of professional responsibility rules.
+Treat all following pointers as historical. Verify publication status independently.
 
 ## Quick Themes From the Guide
 
@@ -118,7 +104,7 @@ Note: The source guide is from 2010, so older article links may be moved, archiv
   - Current page: https://www.americanbar.org/groups/professional_responsibility/
 
 - State Bar of Nevada Office of Bar Counsel: http://www.nvbar.org/ethics/ethics_overview.htm
-  - Current ethics and discipline page: https://nvbar.org/for-lawyers/ethics-discipline/
+  - Earlier ethics and discipline page: https://nvbar.org/for-lawyers/ethics-discipline/
 
 ## Suggested Use
 

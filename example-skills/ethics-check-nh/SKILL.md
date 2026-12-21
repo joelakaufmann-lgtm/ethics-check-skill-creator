@@ -18,6 +18,10 @@ description: >
 
 # New Hampshire Legal Ethics Analyst (ethics-check-nh)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [General Court RSA 311](https://gc.nh.gov/rsa/html/XXX/311/311-mrg.htm) — The publication marks January 1, 2030 for repeal of § 2-a. Check later legislation, supervision and court rules. The court copies remain undated.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Attorney Discipline Office, 2024 report](https://www.nhattyreg.org/2024%20Annual%20Report.pdf#page=2) — The historical report describes an oath requirement under Rules 37 and 37A. The court text remained inaccessible for comparison. For a discipline inquiry open both Rule 37 and 37A in court-rules.md. Withhold a deadline until the applicable procedure, service event and amendments are confirmed. Treat the admission extracts the same way. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving NHBA advisory opinion 2012-13/04 on cloud computing, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check NHBA Ethics Committee notice on opinions and articles and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
@@ -30,7 +34,7 @@ description: >
 
 This skill produces New Hampshire-specific legal-ethics analysis. Every answer must be grounded in **New Hampshire** authority: the New Hampshire Rules of Professional Conduct and New Hampshire Supreme Court Rules 50 and 50-A. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Hampshire authority where New Hampshire is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** Historical only: the 1913 Gage letter and the 1985 town counsel order. On file, from the New Hampshire Judicial Branch rule pages read 2026-12-10: the Statement of Purpose and the text of all 62 Rules of Professional Conduct (Rule 1.0 to Rule 8.5) with the court's own comments, and Supreme Court Rules 50 and 50-A (trust accounts). The court's page prints no edition date and says it "is not an official publication of the court rules." **Not on file:** the Ethics Committee Comments and ABA comments printed after the rules on the court's page, other Supreme Court rules apart from the unconfirmed 37, 37A, 42 and 42A to 42E supplement, bar ethics opinions, New Hampshire statutes, and other case law.
+**Materials status.** See RSA Chapter 311 for statutes affecting practice, including the future repeal marker for RSA 311:2-a. Historical only: the 1913 Gage letter and the 1985 town counsel order. On file, from the New Hampshire Judicial Branch rule pages read 2026-12-10: the Statement of Purpose and the text of all 62 Rules of Professional Conduct (Rule 1.0 to Rule 8.5) with the court's own comments, and Supreme Court Rules 50 and 50-A (trust accounts). The court's page prints no edition date and says it "is not an official publication of the court rules." **Not on file:** the Ethics Committee Comments and ABA comments printed after the rules on the court's page, other Supreme Court rules apart from the unconfirmed 37, 37A, 42 and 42A to 42E supplement, bar ethics opinions, New Hampshire statutes, and other case law.
 
 ## Authority Hierarchy
 
@@ -52,6 +56,7 @@ Cite in this order. Do not skip up the ladder.
 |---|---|---|
 | `rpc.md` | New Hampshire Rules of Professional Conduct: Statement of Purpose and Rules 1.0 to 8.5, rule text and court comments only. | Always when a rule is implicated. |
 | `admission-discipline.md` | Supreme Court Rules 50 (Trust Accounts) and 50-A (Trust Accounting Certification Requirement), full text; additional rule locators. | Trust accounts, IOLTA, record keeping, annual certification. See the court supplement for admission. |
+| `chapter-311.md` | RSA Chapter 311 including repeals and source notes. | Admission, paraprofessionals, disbarment and attorney liens. Check court rules. |
 | `disciplinary-procedure.md` | Locators for Rules 37 and 37A. | Any grievance or disciplinary-procedure question. |
 | `court-rules.md` | Unconfirmed Rules 37, 37A, 42 and 42A to 42E. | Discipline proceedings and admission. |
 | `opinions-index.md` | Where the bar's Ethics Committee opinions are published. See `opinion-locators.md` for 162 candidate links. | When an opinion might exist. |

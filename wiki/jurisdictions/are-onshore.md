@@ -3,15 +3,15 @@ type: Checklist
 title: United Arab Emirates (onshore)
 description: Identify the emirate and separate advocate and legal consultant licensing.
 tags: [ethics, international, text-edition, are-onshore]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-are-onshore-build-notes
+  - id: example-skills-ethics-check-are-onshore-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-are-onshore/BUILD-NOTES.md
     title: United Arab Emirates (onshore) build notes
     pinpoint: Sources, edition and coverage
-    sha256: dfde05e035cc9f20bf0503e43d9eadf5797eca901c46300f96a5f76c7c43cdac
-    last_checked: 2026-12-18
+    sha256: c3d53f07b264673d7209c54e207ac261ae6ea14dd67d56b42ff721d04a91d689
+    last_checked: 2026-12-20
   - id: references-international-are-onshore
     kind: authorised-local
     resource: ../references/international/are-onshore.md
@@ -53,7 +53,9 @@ Identify the emirate and separate advocate and legal consultant licensing. [Scop
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** Resolution 9 of 2025 has conflicting English and Arabic commencement wording. The Arabic text supports the portal’s 15 March 2025 date. Confirm Gazette 793. Check the dated publication and its reuse terms before relying on a copy.
+
+> **Open question.** Article 4 includes a month in Arabic and omits it in English. The portal gives 15 March 2025. Confirm the text in Gazette 793 and any corrections.
 
 - [United Arab Emirates (onshore): admission, licensing and discipline of advocates and legal consultants (status note)](../../example-skills/ethics-check-are-onshore/references/admission-discipline.md) · admission-discipline · all · status note, no text
 - [United Arab Emirates (onshore): artificial intelligence rules and guidance for lawyers (status note)](../../example-skills/ethics-check-are-onshore/references/ai.md) · ai · all · status note, no text
@@ -63,6 +65,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [United Arab Emirates (onshore): regulator guidance for advocates and legal consultants (status note)](../../example-skills/ethics-check-are-onshore/references/guidance.md) · guidance · all · status note, no text
 - [United Arab Emirates (onshore): ethics opinions (status note)](../../example-skills/ethics-check-are-onshore/references/opinions-index.md) · opinions · all · status note, no text
 - [Federal Decree by Law No. (10) of 2025 Regarding Anti-Money Laundering, and Combating the Financing of Terrorism and Proliferation Financing (English); مرسوم بقانون اتحادي رقم (10) لسنة 2025 في شأن مواجهة جرائم غسل الأموال ومكافحة تمويل الإرهاب وتمويل انتشار التسلح (Arabic); Cabinet Resolution No. (134) of 2025 Regarding the Executive Regulations of Federal Decree by Law No. (10) of 2025 Regarding Anti-Money Laundering, and Combating the Financing of Terrorism and Proliferation Financing (English); قرار مجلس الوزراء رقم (134) لسنة 2025 في شأن اللائحة التنفيذية للمرسوم بقانون اتحادي رقم (10) لسنة 2025 في شأن مواجهة جرائم غسل الأموال ومكافحة تمويل الإرهاب وتمويل انتشار التسلح (Arabic); Countering Money Laundering, Terrorism Financing and Proliferation Financing: Guidelines for Designated Non-Financial Businesses and Professions (English)](../../example-skills/ethics-check-are-onshore/references/privilege-aml.md) · privilege-aml · all
+- [Cabinet Resolution No. 9 of 2025 · Commencement and scope](../../example-skills/ethics-check-are-onshore/references/publication-check.md) · source-review · onshore advocates and legal consultants
 
 **Not bundled.** 11 items are listed in the [build notes](../../example-skills/ethics-check-are-onshore/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

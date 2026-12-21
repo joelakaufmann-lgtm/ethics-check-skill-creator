@@ -18,6 +18,8 @@ description: >
 
 # District of Columbia Legal Ethics Analyst (ethics-check-dc)
 
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Rule XI § 8](https://dcbar.org/about/who-we-are/rules-and-bylaws/rules-governing-the-district-of-columbia-bar/rule-xi-disciplinary-proceedings) — The Bar publication and 2016 extract agree on the 20-day petition answer period in § 8(e), subject to extension. Check service under § 8, default under (f) and controlling court orders before calculating a date. Other sections remain unreconciled. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving D.C. Bar Ethics Opinion 388, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check D.C. Court of Appeals UPL Committee Opinion 20-08 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

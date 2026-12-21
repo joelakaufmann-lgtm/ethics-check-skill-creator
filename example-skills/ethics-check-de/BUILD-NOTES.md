@@ -70,8 +70,28 @@ A browser-saved copy of the DSBA opinion PDFs would not by itself allow bundling
 
 The project treats the identified rulings as official texts under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This limited assessment does not grant a licence to the issuing site, other opinions, editorial material or private bar guidance. Consult the original before quoting and verify current law and subsequent treatment.
 
-The [offline builder](../../tools/build_east26.py) checks the PDF editions. Verify all OCR, especially numbers, punctuation and omissions at redactions. The stage omits signature graphics. No attempt was made to identify requesters.
+The [offline builder](https://github.com/joelakaufmann-lgtm/ethics-check-skill-creator/blob/a3d259b5b40f9f3e5bcd39c4bce84bd29e5247a0/tools/build_east26.py) checks the PDF editions. Verify all OCR, especially numbers, punctuation and omissions at redactions. The stage omits signature graphics. No attempt was made to identify requesters.
 
 ## Advisory opinion review
 
 [Delaware JEAC 2026-1](https://courts.delaware.gov/forms/download.aspx?id=347998) — Compare JEAC 2004-2 before using this 2026 opinion about payment of fees after leaving a law firm for the bench. Check financial ties, case-specific disqualification and who may invoke Rule 18(c). The DSBA series remains external.
+
+## December 20, 2026 source review
+
+**Publication.** [November 18 order, ¶ 6](https://www.courts.delaware.gov/forms/download.aspx?id=311788) — The order addressing Rule 1.15 and the Lawyers’ Fund became effective November 20, 2025. For November 18–19 check the predecessor version. Compare subsequent fund and court rules separately.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 1007 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1314 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 2952 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Superior Court Rule 26(b) order](https://courts.delaware.gov/forms/download.aspx?id=345478) — For litigation funding from September 30, 2026, check repayment and control together. The order also renumbers the discovery protections.
+
+Eight primary sources cover conduct, discipline, court rules and related bar authorities. The September 30 amendment concerns Superior Court civil discovery. Two named DSBA records still lack links in the recovered index.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Read (b)(3)(A)–(B) in the signed order. Check contingent repayment, contractual control and the limited categories sought. Then address work product, privilege, client consent and professional independence separately. Use the markup in the original for old and new numbering.

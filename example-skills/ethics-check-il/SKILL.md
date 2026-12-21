@@ -18,6 +18,12 @@ description: >
 
 # Illinois Legal Ethics Analyst (ethics-check-il)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Supreme Court Rules](https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf) — The December 16 compilation prints the January 1, 2027 version of Rule 756. Use the preserved November 19 text to check registration issues in late 2026.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [ISBA committee](https://www.isba.org/committees/professionalconduct) — ISBA describes an advisory function. Check professional conduct rules and ARDC discipline separately. The Cook County volunteer opinion is limited to its own local context. For records also read 1.15A–C. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Illinois State Bar Association Opinion 26-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check ISBA Opinion 89-04, July 1989 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
@@ -28,7 +34,7 @@ description: >
 
 This skill produces Illinois-specific legal-ethics analysis. Every answer must be grounded in **Illinois** authority: the Illinois Rules of Professional Conduct of 2010 (Article VIII of the Illinois Supreme Court Rules), the Supreme Court Rules on Admission and Discipline of Attorneys (Article VII, Rules 701-799), and Illinois State Bar Association (ISBA) Professional Conduct Advisory Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Illinois authority where Illinois is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: Articles VII and VIII of the Illinois Supreme Court Rules (official compilation current November 19, 2026). One 2013 Cook County Board of Ethics opinion on volunteer legal services by a County employee. No ISBA texts. **Not on file:** the text, titles and subject tags of ISBA opinions (ISBA's site terms prohibit redistribution; `opinions-index.md` lists identifiers and official links only) and the ARDC Commission Rules. For any opinion, retrieve and read the official page before citing it.
+**Materials status.** On file in full: Articles VII and VIII of the Illinois Supreme Court Rules (official compilation current December 16, 2026). One 2013 Cook County Board of Ethics opinion on volunteer legal services by a County employee. No ISBA texts. **Not on file:** the text, titles and subject tags of ISBA opinions (ISBA's site terms prohibit redistribution; `opinions-index.md` lists identifiers and official links only) and the ARDC Commission Rules. For any opinion, retrieve and read the official page before citing it.
 
 ## Authority Hierarchy
 
@@ -149,7 +155,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Illinois Supreme Court Rules: official compilation current November 19, 2026. Cook County opinion of September 18, 2013, checked December 17, 2026. Verify current law and later treatment. ISBA opinion list: as shown on ISBA's site on December 9, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Illinois Supreme Court Rules: official compilation current December 16, 2026. Cook County opinion of September 18, 2013, checked December 17, 2026. Verify current law and later treatment. ISBA opinion list: as shown on ISBA's site on December 9, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

@@ -66,3 +66,23 @@ The research copy of 95-L-154 marks each omission of a private individual’s na
 ## Advisory opinion review
 
 [North Dakota Attorney General 95-L-154](https://attorneygeneral.nd.gov/wp-content/uploads/2023/03/95burk03.pdf) — Check the former prosecutor’s role and the distinction between a parole letter and defense work. Separate criminal exposure from duties to former clients. Compare 2001-L-37 and 2002-L-10 on county authority and who controls representation.
+
+## December 20, 2026 source review
+
+**Comparison.** [Court Rule 1.15](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-15) — The April 1, 2026 date and paragraph (a) match the local text. Follow (f) for accounts and (h) for records. The 359 topical references resolve to 226 distinct PDF addresses. Group repeated links before counting advice and check the original heading and date before translating a rule number. File identity alone cannot establish opinion status.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 391 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 485 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 1028 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Evidence Rule 502](https://www.ndcourts.gov/legal-resources/rules/ndrev/502) — Check the organizational client and representative definitions before assessing privilege. Civil Rule 26 separately governs discovery and trial preparation.
+
+Four indexes and 125 court pages cover conduct, discipline, sanctions and admissions. The separate topical opinion list contains repeat references to the same PDFs. Follow the identified document and check its treatment.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Identify the client, sender and intended recipient. Match the communications to the specific exception claimed. For a production dispute check notice, preservation and court submission under Rule 26.

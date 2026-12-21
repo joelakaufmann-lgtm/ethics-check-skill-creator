@@ -3,15 +3,15 @@ type: Checklist
 title: Kentucky
 description: Compare the Rule 1.15 quotation and Rule 5.8 text with the court edition for the date of conduct.
 tags: [ethics, us, complete, ky]
-generated: { by: Codex, at: 2026-12-18T05:02:51Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ky-build-notes-a7c5ad6ace
+  - id: example-skills-ethics-check-ky-build-notes-a7c5ad6ace-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ky/BUILD-NOTES.md
     title: Kentucky build notes
-    pinpoint: Sources, edition and coverage
-    sha256: a7c5ad6acefb98c7eb048d9acbdaef85be8fc686e315def2be57575d269c9f4a
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 4149ad5fa1dec94047dd6aa7a7e02032ffa8e76fcac79e07485b6db0c4ed4d7d
+    last_checked: 2026-12-20
   - id: example-skills-ethics-check-ky-safekeeping
     kind: authorised-local
     resource: ../example-skills/ethics-check-ky/references/safekeeping.md
@@ -36,6 +36,14 @@ opinions: Texts
 **Complete** · [ethics-check-ky](../../example-skills/ethics-check-ky/SKILL.md) · [Build notes](../../example-skills/ethics-check-ky/BUILD-NOTES.md)
 
 The 64 conduct texts and 12 admission and discipline records remain unconfirmed. Read the [separate rule extracts](../../example-skills/ethics-check-ky/references/safekeeping.md) before verifying the current edition. Two judicial candidate opinions appear in Supreme Court decisions. The 385 Bar links are leads. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Order 2026-42, p. 36](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=36) — The July 2027 order moves definitions to 3.01.030 while using 3.06(1.0) for general material. Check the 66-rule table before renumbering. Current connector texts remain unconfirmed.
+
+**Source basis.** Archived conduct and discipline sources. Future numbering mapped separately for 66 rules.
+
+[2027 numbering comparison](../../example-skills/ethics-check-ky/references/transition.md) · [All state rebuilds](../rebuild/index.md)
 
 ## Source recovery
 
@@ -89,3 +97,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Check similar skill codes](../topics/skill-codes.md) · [Where to look for client funds and trust accounting](../topics/client-funds.md) · [Choose, use or refresh a skill](../topics/using-the-skills.md)
 
 [Tennessee](tn.md) · [Missouri](mo.md) · [New Jersey](nj.md) · [Cayman Islands](cym.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=71) — Check the transition from SCR 3.130 to 3.06 before citing 5.8. The order uses future numbering for July 1, 2027. Until then keep the 2024 quotation of 1.15 separate from the undated connector extracts. The court compilation remains unconfirmed.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ky/BUILD-NOTES.md#december-20-2026-source-review)

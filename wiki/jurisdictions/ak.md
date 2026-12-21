@@ -3,15 +3,15 @@ type: Checklist
 title: Alaska
 description: Compare Bar Rule histories with orders and use opinion numbers to find the originals.
 tags: [ethics, us, complete, ak]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ak-build-notes
+  - id: example-skills-ethics-check-ak-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ak/BUILD-NOTES.md
     title: Alaska build notes
-    pinpoint: Sources, edition and coverage
-    sha256: e9a127ee48c37dba38a60229b6409aa6a0d0a7d62619c35240c3909473dc23ae
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: b67a472d22a9a0164b2da1271c15d38574b4743580a0d82517751c4908f0dda5
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Alaska
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ak](../../example-skills/ethics-check-ak/SKILL.md) · [Build notes](../../example-skills/ethics-check-ak/BUILD-NOTES.md)
 
 The 144 chronological entries are separate from two Commission on Judicial Conduct opinions. Check the dates and scope of reliance. The Bar’s opinions remain external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Evidence Rule 503](https://courts.alaska.gov/rules/docs/ev.pdf) — For a joint representation, test the joint-client exception before claiming privilege. Check Civil Rule 26 separately for discovery and expert material.
+
+**Source basis.** The two court compilations yielded all 58 conduct and 77 bar headings. The additional extracts read each PDF column in sequence. The 144 opinion records remain a separate search aid.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ak/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -73,3 +81,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Alabama](al.md) · [Delaware](de.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Court rules, pp. 33–34](https://courts.alaska.gov/rules/docs/prof.pdf#page=33) — Rule 1.15(a) matches the saved five-year period after termination. Opinion coverage remains a separate question. The four unmatched topical labels are 2001-1, 2022-1, 2023-1 and 76-4. Preserve the exact spelling until the original PDFs resolve possible numbering variants. The 148 topical labels do not establish four additional issued texts.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ak/BUILD-NOTES.md#december-20-2026-source-review)

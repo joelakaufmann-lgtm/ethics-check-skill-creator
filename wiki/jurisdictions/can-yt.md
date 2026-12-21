@@ -3,15 +3,15 @@ type: Checklist
 title: Yukon (Canada)
 description: Compare the 2023 code with later changes and trace public notices to reasons.
 tags: [ethics, international, text-edition, can-yt]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-can-yt-build-notes
+  - id: example-skills-ethics-check-can-yt-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-can-yt/BUILD-NOTES.md
     title: Yukon (Canada) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 689cd2fc1cb92ca16670505ffad463baf61ce0052cc67944051d26d81c5c1770
-    last_checked: 2026-12-18
+    sha256: 8d311cfede2557468b4cbfaa9ab385f7787219b957923342f17ae81eff63149b
+    last_checked: 2026-12-20
   - id: references-international-can-yt
     kind: authorised-local
     resource: ../references/international/can-yt.md
@@ -51,7 +51,7 @@ Compare the 2023 code with later changes and trace public notices to reasons. [S
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The October 2026 citation notice concerns citation format. A separate AI direction remains unconfirmed. Private OCR covers 38 download records covering 37 unique PDFs. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Legal Profession Act, 2017 (SY 2017, c. 12) - unofficial consolidation, English and French](../../example-skills/ethics-check-can-yt/references/admission-discipline-1.md) · admission-discipline · lawyers
 - [Rules - Law Society of Yukon (English and French), amended July 21, 2026](../../example-skills/ethics-check-can-yt/references/admission-discipline-2.md) · admission-discipline · lawyers
@@ -64,8 +64,9 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Law Society of Yukon practice guidance and notices to members; court practice directions posted by the Law Society](../../example-skills/ethics-check-can-yt/references/guidance.md) · guidance · lawyers
 - [Status note: no ethics opinions located](../../example-skills/ethics-check-can-yt/references/opinions-index.md) · opinions · lawyers · status note, no text
 - [Rules Division 17 (EN/FR); Client Identification & Verification page, notices, forms and guidance; FLSC AML guidance and risk advisories](../../example-skills/ethics-check-can-yt/references/privilege-aml.md) · privilege-aml · lawyers
+- [Scanned sources and page references](../../example-skills/ethics-check-can-yt/references/scan-index.md) · source-review · see individual records
 
-**Not bundled.** 42 items are listed in the [build notes](../../example-skills/ethics-check-can-yt/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
+**Not bundled.** 40 items are listed in the [build notes](../../example-skills/ethics-check-can-yt/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

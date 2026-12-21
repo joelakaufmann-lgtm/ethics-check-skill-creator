@@ -1,10 +1,10 @@
 # Massachusetts Bar Discipline: S.J.C. Rule 4:01 and Rule 2:23
 
-<!-- MATERIALS STATUS (2026-12-10): ON FILE in full: S.J.C. Rule 4:01, Bar Discipline (Sections 1 to 24, including Section 12A), and S.J.C. Rule 2:23, Appeals in Bar Discipline Cases. NOT on file: the Rules of the Board of Bar Overseers. -->
+<!-- MATERIALS STATUS (2026-12-10): ON FILE in full: S.J.C. Rule 4:01, Bar Discipline (Sections 1 to 24, including Section 12A), and S.J.C. Rule 2:23, Appeals in Bar Discipline Cases. Separate Board rules in board-rules.md. -->
 
 **Source:** Massachusetts Trial Court Law Libraries, "Massachusetts Rules and Orders of the Supreme Judicial Court", cover line "Including rule amendments effective August 1, 2026", a PDF of 470 pages (PDF title: "Massachusetts Supreme Judicial Court Rules and Orders (Effective August 1, 2026)"; file dated July 8, 2026), offered under "Downloads" on https://www.mass.gov/supreme-judicial-court-rules/supreme-judicial-court-rule-307-rules-of-professional-conduct and served at https://www.mass.gov/doc/massachusetts-supreme-judicial-court-rules-and-orders/download. Saved through the browser on 2026-12-10 (4,693,959 bytes, SHA-256 9fbdc423414039eae62c95bde5ad40fe38e4bf05eea62ff224d42c3ae4193d45). Text extracted with `pdftotext -layout`; page breaks removed; `##` markers added. The PDF's single-character "fi" and "fl" ligature glyphs are written out as the two letters so that words can be searched; line breaks are as extracted. Nothing reworded. The compilation's own first page says the Law Libraries "make every effort to provide a current, accurate copy of the rules of court. However, this is not an official source for the rules", and names print sources to consult. Each rule ends with the "Rule History" the compilation prints.
 
-The `##` markers "Rule 4:01, Section N" are this file's; the source prints "Section N. Title". **Not on file:** the Rules of the Board of Bar Overseers (published by the Board at https://www.massbbo.org/s/rules ), which Rule 4:01 refers to, and any Board policies or decisions.
+The `##` markers "Rule 4:01, Section N" are this file's; the source prints "Section N. Title". See [the Board rules](board-rules.md) separately. Verify policies, decisions and subsequent amendments at https://www.massbbo.org/s/rules .
 
 ---
 

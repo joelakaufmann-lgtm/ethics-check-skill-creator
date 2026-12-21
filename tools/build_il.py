@@ -1,9 +1,11 @@
-import re, sys, os, html
+import re, sys, os, html, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import clean_pdftext
 SRC = sys.argv[1]; OUT = sys.argv[2]
 os.makedirs(OUT, exist_ok=True)
-t = open(f'{SRC}/il_rules_full.txt').read().replace('\f', '\n').split('\n')
+t = subprocess.check_output(['pdftotext', '-layout', f'{SRC}/il_rules_full.pdf', '-'], encoding='utf-8').replace('\f', '\n').split('\n')
+if not any(line.strip() == 'Current December 16, 2026' for line in t[:40]):
+    raise ValueError('Check the December 16 Supreme Court Rules edition before rebuilding Illinois')
 def find(pat, start=0):
     return next(i for i in range(start, len(t)) if re.match(pat, t[i]))
 a7 = find(r'^\s*Article VII\. Rules on Admission'); a8 = find(r'^\s*Article VIII\. Illinois Rules of Professional Conduct'); a9 = find(r'^\s*Article IX\.')
@@ -17,7 +19,7 @@ def seg(a, b, rule_pat, fmt):
         out.append(l)
     return clean_pdftext('\n'.join(out)), k
 PDF = "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf"
-SRCLINE = f"**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, \"Current November 19, 2026\", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules ({PDF}), retrieved 2026-12-09."
+SRCLINE = f"**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, \"Current December 16, 2026\", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules ({PDF}), retrieved 2026-12-20."
 EXTR = "**Extraction:** embedded PDF text via `pdftotext -layout`. No OCR. Rule text, comments and amendment histories are verbatim; only page numbers and page breaks were removed, and `## Rule` markers were added above each rule heading."
 b, k = seg(a8, a9, r'^RULE (\d\.\d+[A-Z]?):', '## Rule {}')
 open(f'{OUT}/rpc.md', 'w').write(f"""# Illinois Rules of Professional Conduct of 2010 (Illinois Supreme Court Rules, Article VIII)

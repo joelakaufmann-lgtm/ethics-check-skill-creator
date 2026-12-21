@@ -3,22 +3,22 @@ type: Checklist
 title: Where to look for client funds and trust accounting
 description: Follow client money and trust account references across conduct and accounting files.
 tags: [ethics, research, client-funds]
-generated: { by: Codex, at: 2026-12-18T05:02:51Z }
+generated: { by: Codex, at: 2026-12-20T06:47:39Z }
 sources:
-  - id: example-skills-ethics-check-nv-skill
+  - id: example-skills-ethics-check-nv-skill-20261220-orders-orders
     kind: authorised-local
     resource: ../example-skills/ethics-check-nv/SKILL.md
     title: Nevada instructions
-    pinpoint: Authority Hierarchy, item 3
-    sha256: efa2fc56b010e2252931b25efe775446b83124d2a118569bdeebf898762d1402
-    last_checked: 2026-12-16
-  - id: example-skills-ethics-check-nv-references-scr
+    pinpoint: Client funds and inspection
+    sha256: 38aebff5ded46b742123d1d99ad9528fe962efba76c7e83e8d309307d34fe356
+    last_checked: 2026-12-20
+  - id: example-skills-ethics-check-nv-references-scr-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-nv/references/scr.md
     title: Nevada Supreme Court Rules
     pinpoint: History of 78.5 and rules 78, 79 and 217
-    sha256: b524eae38a3613c0dda1fef50201f69ea5a40f8355a106bd195be509273d08b4
-    last_checked: 2026-12-16
+    sha256: 92192bf60b682e56dd4899a6c25973233982ae8088e8f2776a5403057c6671e9
+    last_checked: 2026-12-20
   - id: example-skills-ethics-check-md-rpc
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/references/rpc.md
@@ -88,11 +88,11 @@ Break the question into parts. Who owns the funds? Is the issue an advance fee, 
 | [Colorado](../jurisdictions/co.md) | The [conduct file](../../example-skills/ethics-check-co/references/rpc.md) points from the old 1.15 heading to 1.15A through 1.15E. | For account use, records or approved institutions, look at C, D or E respectively. Compare A and B with Rule Change 2024(18) in Part 1. Check the [limits of the compilation](../../example-skills/ethics-check-co/BUILD-NOTES.md). |
 | [Hawaiʻi](../jurisdictions/hi.md) | [HRPC 1.15(a)](../../example-skills/ethics-check-hi/references/rpc.md) points to [Supreme Court Rule 11](../../example-skills/ethics-check-hi/references/admission-discipline.md) and a separate accounting publication. | The [build record](../../example-skills/ethics-check-hi/BUILD-NOTES.md) lists the Rules Governing Trust Accounting as outstanding. Retrieve Rule 4 of that publication before addressing bookkeeping. |
 
-## A citation to check in Nevada
+## Nevada deposits and inspection
 
-The [Nevada](../jurisdictions/nv.md) [skill’s authority list](../../example-skills/ethics-check-nv/SKILL.md) points to SCR 78.5 for interest on lawyers’ trust accounts (IOLTA) and SCR 79 for trust account audits. The [bundled Supreme Court rules](../../example-skills/ethics-check-nv/references/scr.md) go directly from Rule 78 on financial institutions and overdrafts to Rule 79 on member disclosures. Rule 217 covers interest-bearing accounts and itself refers to 78.5.
+For [Nevada](../jurisdictions/nv.md), begin with [NRPC 1.15](../../example-skills/ethics-check-nv/references/nrpc.md). Compare its recordkeeping trigger with [SCR 78(1)(b)](../../example-skills/ethics-check-nv/references/scr.md) on preservation and inspection on request. The [corrected instructions](../../example-skills/ethics-check-nv/SKILL.md) direct researchers to SCR 78(1)(a) and 217 for deposits and interest-bearing accounts. SCR 79 deals with disclosures. A general random audit power needs independent support.
 
-**Leave the discrepancy open.** The history table marks 78.5 with an R on August 22, 2019. Its key defines R as repealed. Obtain the court orders and check the cross-reference. Compare [NRPC 1.15](../../example-skills/ethics-check-nv/references/nrpc.md) and the Supreme Court rules for the event date using the [publication links](../../example-skills/ethics-check-nv/BUILD-NOTES.md). Both local compilations stop in 2024.
+Exhibit A p. 19 of [ADKT 538](../../example-skills/ethics-check-nv/BUILD-NOTES.md) expressly repeals 78.5. Compare the May 23 signature, July 23 filing and August 22, 2019 history entry for transition questions. Surviving references in SCR 110 and 217 and NRPC 7.5A do not establish reinstatement.
 
 ## Follow an advance or disputed payment
 

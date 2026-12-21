@@ -155,13 +155,28 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 142546
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://lawsocietynt.asn.au/wp-content/uploads/2025/09/Barrister-Conduct-Rules.pdf",
+   "language": "English index",
+   "sha256_original": "d9c8bd3a6d2730ca88b4e7f214ac99570d26117e672a62a295c002fda48f8d40",
+   "bytes": 943,
+   "sha256_file": "21cd3d6ca07217165eb3a1a5e8a4b4430cfa7c9d21867da42b6c3ebffc86db01"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "barristers",
-   "what": "Barristers' Conduct Rules (NT) PDF pages 21-37 have no text layer (image pages); rules after rule 67 are not in barristers-code.md and were not OCRed",
+   "what": "Verify and transcribe the continuation after rule 67 (pp. 21–37). Private OCR completed, public text still partial.",
    "where": "https://lawsocietynt.asn.au/wp-content/uploads/2025/09/Barrister-Conduct-Rules.pdf"
   },
   {
@@ -206,5 +221,7 @@
    "what": "Other Law Society Northern Territory guidance linked from the Legal resources page (for example a crowdfunding guidance note) was not downloaded in this run",
    "where": "https://lawsocietynt.asn.au/index.php/legal-resources/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The scan index locates the continuation after barristers’ rule 67. The transcription is unverified. Private OCR covers 1 PDF."
 }

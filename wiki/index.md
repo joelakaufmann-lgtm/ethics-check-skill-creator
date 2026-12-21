@@ -10,6 +10,10 @@ Find a skill, see what it contains and follow the evidence behind a citation. St
 
 > **Coverage is a snapshot.** Verify the governing authority, forum and edition for the date of conduct. The labels below describe the library. A complete skill can include only a single, narrowly scoped advisory.
 
+**[50-state rebuilds](rebuild/index.md)** · [First-pass review of all 56 U.S. skills](us-review/index.md)
+
+Compare rule editions, publication dates and the remaining limits for each state.
+
 **[Source recovery](recovery/index.md)** · [Search Maine’s opinion archive](maine/index.md)
 
 Read the recovered text of Opinion 221, trace the adoption of Rule 5(d) in the Northern Mariana Islands or check Kentucky’s rules on client property.
@@ -48,7 +52,7 @@ Read the recovered text of Opinion 221, trace the adoption of Rule 5(d) in the N
 - [Guam](jurisdictions/gu.md) · Complete — Check the 2011 CLE order against its scan and later amendments.
 - [Hawaiʻi](jurisdictions/hi.md) · Complete — Check competing Board dates, opinion status and the missing accounting rules.
 - [Idaho](jurisdictions/id.md) · Complete — Check opinion scans against page images, particularly the missing page in Opinion 81.
-- [Illinois](jurisdictions/il.md) · Complete — Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
+- [Illinois](jurisdictions/il.md) · Complete — Check ARDC and ISBA sources separately and limit the Cook County volunteer opinion to its local scope.
 - [Indiana](jurisdictions/in.md) · Complete — Match all 13 Commission opinions and distinguish the separate ISBA series.
 - [Iowa](jurisdictions/ia.md) · Complete — Compare a 1925 county attorney conflict advisory with current client duties.
 - [Kansas](jurisdictions/ks.md) · Complete — Trace older references to Rule 226 through the renumbering record.
@@ -63,12 +67,12 @@ Read the recovered text of Opinion 221, trace the adoption of Rule 5(d) in the N
 - [Missouri](jurisdictions/mo.md) · Complete — Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 - [Montana](jurisdictions/mt.md) · Complete — Check the vintage of three county attorney advisories and the discipline rules.
 - [Nebraska](jurisdictions/ne.md) · Complete — Check both versions of Opinion 81-1 against their different index descriptions.
-- [Nevada](jurisdictions/nv.md) · Complete — Compare historical NRPC and SCR editions and resolve conflicting IOLTA references.
+- [Nevada](jurisdictions/nv.md) · Complete — Check trust account records, admissions and remote practice against Nevada orders.
 - [New Hampshire](jurisdictions/nh.md) · Complete — Verify unconfirmed discipline and admission copies against the court’s rules.
 - [New Jersey](jurisdictions/nj.md) · Complete — Trace ACPE 735 through its supplement and verify the court rules.
 - [New Mexico](jurisdictions/nm.md) · Complete — Verify the withdrawal history behind empty rule headings.
 - [New York](jurisdictions/ny.md) · Complete — Read historical NYCLA answers separately from modern rules and association guidance.
-- [North Carolina](jurisdictions/nc.md) · Complete — Search 48 adopted opinions and check admission and discipline provisions separately.
+- [North Carolina](jurisdictions/nc.md) · Complete — Search 49 adopted opinions and check admission and discipline provisions separately.
 - [North Dakota](jurisdictions/nd.md) · Complete — Match 359 topic references to 226 distinct opinion links.
 - [Northern Mariana Islands](jurisdictions/mp.md) · Complete — Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
 - [Ohio](jurisdictions/oh.md) · Complete — Separate the status list cutoff from the date of an advisory opinion.
@@ -83,7 +87,7 @@ Read the recovered text of Opinion 221, trace the adoption of Rule 5(d) in the N
 - [Texas](jurisdictions/tx.md) · Complete — Search the committee series by number to catch entries without topic tags.
 - [U.S. Virgin Islands](jurisdictions/vi.md) · Complete — Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
 - [Utah](jurisdictions/ut.md) · Complete — Check Standing Order 15 and the first page of advisory opinion listings.
-- [Vermont](jurisdictions/vt.md) · Complete — Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
+- [Vermont](jurisdictions/vt.md) · Complete — Compare historical conduct rules and Administrative Order 9 with later orders and the 2027 admission transition.
 - [Virginia](jurisdictions/va.md) · Complete — Trace LEO approvals, amendments and vacatur by order date.
 - [Washington](jurisdictions/wa.md) · Complete — Inspect the 1,492 advisory opinion sections for missing text and status flags.
 - [West Virginia](jurisdictions/wv.md) · Complete — Search 488 OCR pages and verify vacaturs against the Board scans.
@@ -106,7 +110,7 @@ Select the legal system and professional role first. A text edition bundles date
 - [England and Wales (United Kingdom)](jurisdictions/gbr-ew.md) — Identify the individual, firm or counsel and trace later orders in the tribunal record.
 - [France](jurisdictions/fra.md) — Reconcile the national decree, RIN and local barreau and CARPA sources.
 - [Germany](jurisdictions/deu.md) — Identify the chamber and professional status before applying local or cross-border materials.
-- [Hong Kong (SAR of China)](jurisdictions/hkg.md) — Separate solicitor and barrister sources. Bundled texts have no publisher permission.
+- [Hong Kong (SAR of China)](jurisdictions/hkg.md) — Distinguish solicitor and barrister materials and check reuse restrictions on texts bundled without publisher permission.
 - [India](jurisdictions/ind.md) — Identify the advocate's State Bar Council roll, the forum and any court-conferred status (Supreme Court Advocate-on-Record or Senior Advocate).
 - [Ireland](jurisdictions/irl.md) — Identify the branch (solicitor or barrister), practising status, any Law Library membership, and whether the person practises through a firm, LLP or legal partnership.
 - [Japan](jurisdictions/jpn.md) — Use the Japanese original and check local deposit rules and registration class.

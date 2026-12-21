@@ -40,3 +40,30 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [South Carolina State Ethics Commission, SEC AO92-169](https://ethics.sc.gov/sites/ethics/files/Documents/Advisory%20Opinions/Advisory%20Opinion%20Topics/1992/AO92169N.NEW.pdf) — Five 1991–92 public ethics rulings address attorneys representing private clients, agency departures or firm interests. Check the requester’s facts, reliance and subsequent law before applying any ruling. The Commission applies the ethics statute. Three separate Bar opinions remain links only.
+
+## December 20, 2026 source review
+
+**Comparison.** [Rule 407, RPC 1.15](https://www.sccourts.org/resources/judicial-community/court-rules/appellate/rule-407/rule-115/) — Paragraphs (a)–(d) match the capture after normalizing spacing and apostrophes. The court page dates its latest amendment November 12, 2026. Read Comment 4 on charging liens with (e), checking who controls the funds. Check Rule 417 separately before advising on records.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [RPC 1.6](references/rpc.md) · line 385 |
+| Current clients | [RPC 1.7](references/rpc.md) · line 471 |
+| Safekeeping | [RPC 1.15](references/rpc.md) · line 1020 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Supreme Court order, p. 19](https://www.sccourts.org/media/opinions/advSheets/no142026.pdf#page=19) — RLDE 19(g) permits requests no earlier than January 2, 2027. Check the 450-day condition, any stay and action under (d). The Bar series remains link-only.
+
+### Publication checks · December 20, 2026
+
+- Rebuilt the supplied Part IV copy in isolation. The 151 entries cover 62 conduct, 35 discipline and 54 other entries. All five references and the five Commission opinions in the sixth reproduced byte for byte. The three selected Bar opinions remain external. The separate public-lawyer materials do not establish the Bar’s interpretation.
+- Retrieved [three orders](references/amendment-orders.md) and the published [RPC 1.15](https://www.sccourts.org/resources/judicial-community/court-rules/appellate/rule-407/rule-115/). Comment 4 matches both the November 12 order and the December capture after HTML removal and spacing normalization. Read the holder and charging-lien distinction with (e). The August order also addresses solicitation contacts. The April order separates immediate effectiveness from the filing date for investigative review. The judicial procedure attachment is omitted.
+
+### Reproduction
+
+Place the copied December 12 Part IV capture under `part-iv/` with its original manifest. Use the five Commission PDFs listed in `state-ethics.md`, the linked court documents as `no142026.pdf`, `no322026.pdf` and `2026-11-12-01.pdf`, and the live Rule 1.15 HTML as `rule-115.html`.
+
+Use a dedicated input folder containing those sources only. The builder checks the SHA-256 inventory of relative filenames and file digests. Run `python3 -I tools/build_southeast_refresh.py sc INPUT example-skills/ethics-check-sc/references --check` with Poppler available. To stage a new copy, omit `--check` and supply a new destination.

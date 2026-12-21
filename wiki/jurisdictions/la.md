@@ -3,15 +3,15 @@ type: Checklist
 title: Louisiana
 description: Read Rule XIX and its appendices with the relevant court orders.
 tags: [ethics, us, complete, la]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-la-build-notes
+  - id: example-skills-ethics-check-la-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-la/BUILD-NOTES.md
     title: Louisiana build notes
-    pinpoint: Sources, edition and coverage
-    sha256: aea9643082e1d38b4bcb420956d3f11685b6c78a64d141b69bf7de33d5fada10
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: e5bfdb13c883b1efb643af9330d8dd45b0e9de88181f62238677d5bb86aa3414
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Louisiana
 document_kind: research-guide
@@ -29,6 +29,16 @@ opinions: Texts
 **Complete** · [ethics-check-la](../../example-skills/ethics-check-la/SKILL.md) · [Build notes](../../example-skills/ethics-check-la/BUILD-NOTES.md)
 
 Rules XVII, XVIII, XIX with Appendices A–E and XXX, conduct text through May 2023 and 22 Bar opinions. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Court order on Appendix A Rule 9(e)](https://www.lasc.org/rules/orders/2026/Rule_XIX_Appx_A_Rule_9%28e%29.pdf) — The text matches the discipline compilation but the signature and day are blank. Confirm timing independently. The Rule 1.15(d) order also matches its compilation. Check later changes after the 2023 conduct edition.
+
+**Source basis.** Fresh conduct PDF and Bar directory, saved court sources and two order comparisons.
+
+[Amendment orders](../../example-skills/ethics-check-la/references/amendment-orders.md) · [All state rebuilds](../rebuild/index.md)
+
+> **Open question.** Obtain a dated, executed copy before assigning an effective date to the Appendix A order.
 
 ## What to verify
 
@@ -54,3 +64,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [North Carolina](nc.md) · [Virginia](va.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Rule XIX order](https://www.lasc.org/rules/orders/2019/RULE_XIX_%C2%A7%C2%A7_15A_24E%283%29.pdf#page=1) — The 2019 order amends §§ 15A and 24E(3) and ties operation to signature. For a reinstatement question check the applicable section and later modifying orders before using the historical order.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-la/BUILD-NOTES.md#december-20-2026-source-review)

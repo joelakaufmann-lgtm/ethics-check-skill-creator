@@ -12,7 +12,8 @@ This skill is calibrated to New York authority, including:
 - A court-published unofficial rules-only cross-check text (January 1, 2017)
 - 22 NYCRR Part 1215 (Written Letter of Engagement) including §§ 1215.1 and 1215.2
 - The Standards of Civility, 22 NYCRR Part 1200, Appendix A (as amended January 24, 2020)
-- Pointers to the Joint Rules of the Appellate Divisions (Part 1240 discipline, Part 118 registration, Part 137 fee disputes, Part 1400 domestic relations), Judiciary Law counterparts, and IOLA rules
+- Pointers to the Joint Rules of the Appellate Divisions (Part 1240 discipline, Part 118 registration, Part 137 fee disputes, Part 1400 domestic relations), Judiciary Law counterparts
+- [IOLA regulations and bank reporting](references/client-funds.md) with currency cautions
 - 45 historical NYCLA questions and answers in the 1919 printing. Obtain modern association opinions from the issuer and verify every pre-2009 citation under the applicable rules.
 
 It is not an ABA Model Rules skill. ABA, Restatement, and other-state authority should be treated only as background unless New York authority makes it relevant.

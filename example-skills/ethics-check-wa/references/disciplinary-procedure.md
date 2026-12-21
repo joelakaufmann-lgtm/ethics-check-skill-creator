@@ -1,12 +1,8 @@
-# Washington Rules for Enforcement of Lawyer Conduct (ELC) — Full Text
+# Washington Rules for Enforcement of Lawyer Conduct (ELC)
 
-> **Source and provenance.** Text below was downloaded on 2026-09-27 from the Washington Courts official court-rules site (https://www.courts.wa.gov/court_rules/), one PDF per rule, and extracted from the PDFs' embedded text layer with `pdftotext -layout`. **No OCR was required**; no text was reflowed, paraphrased, or edited (form-feed page breaks and trailing whitespace were removed). Each rule block cites its source PDF. Bracketed amendment histories (e.g., "[Amended effective September 1, 2025.]") are part of the official text and should be preserved when quoting.
->
-> **Always confirm currency** against the source URL before relying on a rule in a filing: the Washington Supreme Court amends these rules by order, typically effective September 1 or on the date stated in the rule's bracketed history.
+[Washington Courts](https://www.courts.wa.gov/court_rules/?fa=court_rules.list&group=ga&set=ELC) · 133 PDFs retrieved December 20, 2026. Text layer in PDF reading order. Check original formatting, rule histories and [subsequent orders](orders.md).
 
-> **What this file covers.** The ELC are the procedural rules for lawyer discipline in Washington: jurisdiction and definitions (Title 1); the Supreme Court, Board of Governors, Disciplinary Board, review committees, hearing officers, and the Office of Disciplinary Counsel (Title 2); public and confidential disciplinary information (Title 3); general procedure (Title 4); grievance investigation and disposition (Title 5); diversion (Title 6); interim suspension and custodianship (Title 7); disability proceedings (Title 8); stipulations, reciprocal discipline, and resignation in lieu of discipline (Title 9); hearings (Title 10); Disciplinary Board review (Title 11); Supreme Court review (Title 12); sanctions and remedies (Title 13); duties on suspension or disbarment (Title 14); trust account examinations, overdraft notification, and IOLTA/Legal Foundation of Washington (Title 15); and transition (Title 16).
-
-## Table of Contents
+## Table of contents
 
 - ELC 1.1 — Scope of Rules
 - ELC 1.2 — Disciplinary Authority
@@ -141,10 +137,6 @@
 - ELC 15.6 — Reserved
 - ELC 15.7 — Trust Accounts and the Legal Foundation of Washington
 - ELC 16.1 — Effect on Pending Proceedings
-
----
-
-# Title 1 — Scope, Jurisdiction, and Definitions
 
 ## ELC 1.1 — Scope of Rules
 
@@ -314,8 +306,6 @@ imposed by these rules, including but not limited to the following duties:
 
 [Adopted effective October 1. 2002; Amended effective September 1, 2006; January 1, 2014.]
 ```
-
-# Title 2 — Organization and Structure
 
 ## ELC 2.1 — Supreme Court
 
@@ -1028,8 +1018,6 @@ influence a decision or action of the Board of Governors related to functions un
 [Adopted effective January 1, 2014; Amended effective October 1, 2024.]
 ```
 
-# Title 3 — Access and Notice
-
 ## ELC 3.1 — Open Meetings and Public Disciplinary Information
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/ELC/GA_ELC_03_01_00.pdf
@@ -1504,8 +1492,6 @@ permanent records, may be destroyed at any time in disciplinary counsel’s disc
 [Adopted effective October 1, 2002; Amended effective January 1, 2014; December 8, 2015.]
 ```
 
-# Title 4 — General Procedural Rules
-
 ## ELC 4.1 — Service of Papers
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/ELC/GA_ELC_04_01_00.pdf
@@ -1793,8 +1779,6 @@ under rule 5.3(d) (2).
 
 [Adopted effective January 1, 2014; amended effective January 1, 2014.]
 ```
-
-# Title 5 — Grievance Investigations and Disposition
 
 ## ELC 5.1 — Grievants
 
@@ -2302,8 +2286,6 @@ disciplinary hearing.
 January 1, 2014; January 1, 2023.]
 ```
 
-# Title 6 — Diversion
-
 ## ELC 6.1 — Referral to Diversion
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/ELC/GA_ELC_06_01_00.pdf
@@ -2554,8 +2536,6 @@ allegations.
 
 [Adopted effective October 1, 2002; Amended effective January 1, 2014.]
 ```
-
-# Title 7 — Interim Procedures
 
 ## ELC 7.1 — Interim Suspension for Conviction of A Crime
 
@@ -2831,8 +2811,6 @@ custodian maintains files and papers obtained as custodian until otherwise order
 
 [Adopted effective October 1, 2002; Amended effective January 1, 2014.]
 ```
-
-# Title 8 — Disability Proceedings
 
 ## ELC 8.1 — Action on Adjudication of Incompetency or Incapacity
 
@@ -3332,8 +3310,6 @@ specifically authorized by the Chair to proceed without representation.
 [Adopted effective January 1, 2014.]
 ```
 
-# Title 9 — Resolutions Without Hearing
-
 ## ELC 9.1 — Stipulations
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/ELC/GA_ELC_09_01_00.pdf
@@ -3678,8 +3654,6 @@ are the basis for discipline or a resignation in another jurisdiction.
 
 [Adopted effective January 1, 2014.]
 ```
-
-# Title 10 — Hearing Procedures
 
 ## ELC 10.1 — General Procedure
 
@@ -4504,8 +4478,6 @@ review under Title 12.
 September 1, 2017.]
 ```
 
-# Title 11 — Review by Board
-
 ## ELC 11.1 — Scope of Title
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/ELC/GA_ELC_11_01_00.pdf
@@ -4906,8 +4878,6 @@ order filed with and served by the Clerk under rule 4.2(b).
 [Adopted effective January 1, 2014.]
 ```
 
-# Title 12 — Review by Supreme Court
-
 ## ELC 12.1 — Applicability of Rules of Appellate Procedure
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/ELC/GA_ELC_12_01_00.pdf
@@ -5158,8 +5128,6 @@ are filed, the Board’s decision is final.
 
 [Adopted effective October 1, 2002.]
 ```
-
-# Title 13 — Sanctions and Remedies
 
 ## ELC 13.1 — Sanctions and Remedies
 
@@ -5578,8 +5546,6 @@ payment of a filing fee.
 [Adopted effective October 1, 2002. Amended effective January 1, 2014.]
 ```
 
-# Title 14 — Duties on Suspension or Disbarment
-
 ## ELC 14.1 — Notice to Clients and Others; Providing Client Property
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/ELC/GA_ELC_14_01_00.pdf
@@ -5707,8 +5673,6 @@ of compliance will be available in any subsequent proceeding.
 
 [Adopted effective October 1, 2002. Amended effective January 1, 2023.]
 ```
-
-# Title 15 — Trust Account Examinations, Overdraft Notification, and IOLTA
 
 ## ELC 15.1 — Random Examination of Books and Records
 
@@ -6121,8 +6085,6 @@ accounts.
 
 [Adopted effective December 1, 2009; Amended effective April 28, 2015.]
 ```
-
-# Title 16 — Effect of These Rules On Pending Proceedings
 
 ## ELC 16.1 — Effect on Pending Proceedings
 

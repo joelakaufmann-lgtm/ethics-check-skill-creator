@@ -3,15 +3,15 @@ type: Checklist
 title: Ontario (Canada)
 description: Check a lawyer’s licence class and the applicable by-laws and conduct rules.
 tags: [ethics, international, text-edition, can-on]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-can-on-build-notes
+  - id: example-skills-ethics-check-can-on-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-can-on/BUILD-NOTES.md
     title: Ontario (Canada) build notes
     pinpoint: Sources, edition and coverage
-    sha256: fa3bf9c52925bf806a1062f0b040994c05c374ca4a62402fdc22b8e55f324236
-    last_checked: 2026-12-18
+    sha256: 012171b9d128d09115a5a20bce527ebae495494f59d30319077ceb1d11b06592
+    last_checked: 2026-12-20
   - id: references-international-can-on
     kind: authorised-local
     resource: ../references/international/can-on.md
@@ -51,7 +51,7 @@ Check a lawyer’s licence class and the applicable by-laws and conduct rules. [
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** A historical Ontario PDF supplies a cross-reference. Verify the current Law Society rules and amendment history separately. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Ontario lawyers - licensing, conduct and discipline: Law Society Act and Law Society Tribunal Rules](../../example-skills/ethics-check-can-on/references/admission-discipline.md) · admission-discipline · lawyers
 - [Ontario lawyers - artificial intelligence: tribunal and court directions](../../example-skills/ethics-check-can-on/references/ai.md) · ai · lawyers
@@ -61,6 +61,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Ontario lawyers - Law Society Tribunal practice directions and guides](../../example-skills/ethics-check-can-on/references/guidance.md) · guidance · lawyers
 - [Ontario lawyers - ethics opinions (status note)](../../example-skills/ethics-check-can-on/references/opinions-index.md) · opinions · lawyers · status note, no text
 - [Ontario lawyers - privilege, confidentiality and anti-money-laundering](../../example-skills/ethics-check-can-on/references/privilege-aml.md) · privilege-aml · lawyers
+- [Ontario lawyer rules · Historical cross-reference](../../example-skills/ethics-check-can-on/references/publication-check.md) · source-review · lawyers
 
 **Not bundled.** 7 items are listed in the [build notes](../../example-skills/ethics-check-can-on/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

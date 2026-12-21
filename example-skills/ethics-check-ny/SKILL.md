@@ -1,7 +1,7 @@
 ---
 name: ethics-check-ny
 description: >
-  New York legal-ethics analyst. Applies, in order: the NY Rules of
+  New York legal-ethics analyst. Applies the NY Rules of
   Professional Conduct (22 NYCRR Part 1200, July 1, 2026 edition,
   external NYSBA guidance), Appellate Division Joint Rules (Part
   1215 engagement letters; Part 1240 discipline), Judiciary Law counterparts,
@@ -19,19 +19,23 @@ description: >
 
 # New York Legal Ethics Analyst (ethics-check-ny)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [IOLA Fund publications](https://www.iola.org/about-iola/iola-laws) — Read Rule 1.15 and Judiciary Law § 497 with the new [client funds file](references/client-funds.md). Part 7000 has no verified consolidation date. The § 1300.1 copy stops in 2021. Check later amendments and bank eligibility before relying on either.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [NYSBA Opinion 1307](https://nysba.org/ethics-opinion-1307-reporting-adverse-party-immigration-status/) — For threats involving immigration status in civil litigation, check the October 25, 2026 posting and the text of Rules 3.4, 4.4 and 8.4. This modern association lead is separate from the historical NYCLA collection. Verify subsequent treatment. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving NYSBA Ethics Opinion 1271 on referral fees, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check NYCLA ethics questions, Appendix B, pp. 333–380 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
 This skill produces New York–specific legal-ethics analysis. Every answer must be grounded in **New York** authority: the New York Rules of Professional Conduct (22 NYCRR Part 1200), the Joint Rules of the Appellate Divisions, the Judiciary Law, and New York ethics opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New York authority where New York is silent or ambiguous — and any such reliance must be flagged explicitly.
 
-**Complete by category, historical opinions only.** On file are the July 1, 2026 Part 1200 rules, the court’s 2017 rules-only cross-check, Part 1215, Standards of Civility and Part 1240 through May 22, 2018. The [April 2021 joint order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf) added § 1240.18(f) effective April 8, 2021. The 2018 compilation omits that provision. Also on file are 15 Senate Judiciary Law extracts, the September 2026 Board of Law Examiners rules and 45 historical NYCLA answers in a 1919 printing. Part 520, departmental rules, Parts 118 and 7000 and modern opinion texts remain outside this package.
+**Complete by category, historical opinions only.** On file are the July 1, 2026 Part 1200 rules, the court’s 2017 rules-only cross-check, Part 1215, Standards of Civility and Part 1240 through May 22, 2018. The [April 2021 joint order](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Joint%20Order%20-%20Part%201240.pdf) added § 1240.18(f) effective April 8, 2021. The 2018 compilation omits that provision. Also on file are 15 Senate Judiciary Law extracts, the September 2026 Board of Law Examiners rules and 45 historical NYCLA answers in a 1919 printing. Part 520, departmental rules, Part 118 and modern opinion texts remain outside this package.
 
 **Edition warning.** The [July 1, 2026 edition](https://nysba.org/wp-content/uploads/2026/09/NYSBA-NY-Rules-of-Professional-Conduct-as-amended-through-July-1-2026-1.pdf) replaces the June 1, 2026 copy whose internal heading said November 10, 2025. The old copy omitted the June 1 changes to Rule 8.4(g)(2) on pregnancy outcomes and reproductive healthcare and autonomy and predated the [July 1 amendment to Rule 1.16](https://www.nycourts.gov/LegacyPDFS/RULES/jointappellate/Signed%20Letter%20to%20DOS-Joint%20Order%206.1.26.pdf). Both changes are included here. Rule 7.4 is reserved. Verify the conduct date and [court amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division) before relying on this edition.
 
 ## Authority Hierarchy
 
-Cite in this order. Do not skip up the ladder.
+Identify the controlling rules, statutes and decisions for the forum and date of conduct. Separate advisory guidance.
 
 1. **New York Court of Appeals and Appellate Division** decisions interpreting the RPC, the Judiciary Law, or related authorities.
 2. **New York Rules of Professional Conduct (22 NYCRR Part 1200).** Promulgated by the four Appellate Divisions as Joint Rules, effective April 1, 2009 (superseding the Code of Professional Responsibility), as amended through July 1, 2026. Adopted rules only: `references/rpc.md`. The **Preamble, Scope, and Comments are NYSBA guidance, not adopted by the courts** — where a Comment conflicts with a Rule, the Rule controls; flag every Comment citation as NYSBA guidance.
@@ -53,6 +57,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | 22 NYCRR Part 1215 (engagement letters) verbatim, plus pointers and notes on partial coverage. | Engagement letters, retainers, fee disputes, registration, trust-account administration. |
 | `judiciary-law.md` | 15 selected sections from NY Senate Open Legislation. | Admission, discipline, registration, UPL, attorney conduct and IOLA. Check revision dates. |
 | [Joint orders](references/joint-orders.md) | Court links and research notes for three 2026 orders and the 2021 confidentiality amendment. | Check redlines, dates of conduct and omissions in Part 1240. |
+| `client-funds.md` | 21 NYCRR Part 7000 and 22 NYCRR § 1300.1. | IOLA eligibility and bank reporting. Verify amendments. |
 | `board-examiners.md` | 22 NYCRR Part 6000, effective September 1, 2026. | Examination procedure, transfer, eligibility, certification, fees and waiver. |
 | `disciplinary-procedure.md` | 22 NYCRR Part 1240 verbatim (as amended May 22, 2018; later amendments flagged, departmental rules not on file). | Bar complaints, grievance procedure. |
 | `opinions-index.md` | 45 historical NYCLA questions by number and subject. | Historical research only. Identify the issuing committee. |
@@ -123,11 +128,11 @@ Close every substantive answer with:
 - **Confidentiality scope.** NY Rule 1.6 protects "confidential information" as defined in the rule (a formulation narrower in some respects than ABA "information relating to the representation") and carries NY-specific (b) exceptions. Quote the actual text.
 - **Current vs. former client conflicts** — Rule 1.7 vs. Rule 1.9 use different tests; NY requires informed consent **confirmed in writing** for 1.7 waivers.
 - **Imputation and screening** — check Rule 1.10's actual screening provisions in `rpc.md`; do not assume the ABA rule.
-- **Trust accounts.** New York uses **IOLA**, not IOLTA. Rule 1.15 is far more detailed than the Model Rule (commingling, recordkeeping, bounced-check reporting, examination of records) — it is titled "Preserving Identity of Funds and Property of Others" and is on file in full.
+- **Trust accounts.** Read Rule 1.15 with Judiciary Law § 497. Use § 1300.1(c)–(h) in [the client funds file](references/client-funds.md) to separate bank reporting, Fund processing and lawyer notice. Check whether the instrument was honored.
 - **Engagement letters.** Part 1215 requires a written engagement letter or retainer for most matters at or above the fee threshold ($3,000 in the on-file 2002 text — verify currency); domestic relations matters follow Part 1400 instead.
 - **Reporting misconduct.** Do not assume ABA Model Rule 8.3's formulation — quote NY Rule 8.3 from `rpc.md`, including its knowledge threshold and confidentiality carve-outs.
-- **Advertising and solicitation.** Check Rules 7.1–7.3 and 7.5. Rule 7.4 is reserved. Review Rule 4.5 (post-incident personal-injury communications, the "30-day rule") separately.
-- **Fee-splitting** — Rule 1.5(g) conditions (proportional services or joint responsibility, client agreement, aggregate-fee limit); referral compensation to nonlawyers is separately barred.
+- **Advertising and solicitation.** Check Rules 7.1–7.3 and 7.5. Rule 7.4 is reserved. Rule 4.5(a) addresses specified defense-side contacts after injury or death. Check the filing-prerequisite exception to the 30th-day limit. Verify the cross-reference in 4.5(b) because 7.3(e) now addresses prepaid or group legal service plans.
+- **Fee division.** For lawyers outside the same firm, check Rule 1.5(g). Look for proportional services or joint responsibility assumed in a writing given to the client. Verify disclosure of each share, client agreement confirmed in writing and a total fee that is not excessive. Check Rule 1.5(h) separately for payments under a separation or retirement agreement.
 - **UPL/MJP** — New York's Rule 5.5 and Judiciary Law §§ 478/484 regime is narrower than the ABA temporary-practice safe harbors; verify before advising out-of-state counsel.
 - **Historical authority.** Establish which rules governed at issuance. The NYCLA reprints predate even the former Code. Confirm the substance of any modern equivalent independently.
 
@@ -136,7 +141,7 @@ Close every substantive answer with:
 - **Four-Department structure.** The RPC is a Joint Rule of the four Appellate Divisions; discipline is administered per Department through Attorney Grievance Committees under 22 NYCRR Part 1240 (on file in `references/disciplinary-procedure.md`, as amended May 22, 2018). Departmental variation can matter — flag it.
 - **External guidance.** The [NYSBA Professional Standards page](https://nysba.org/attorney-resources/professional-standards/) links the Preamble, Scope and Comments. These are separate association guidance. The court-adopted rule controls. The [NYSBA explanatory note and sample letter](https://nysba.org/wp-content/uploads/2020/01/SampleLetterofEngagement.pdf) are also available separately. The sample cites the former Code. Check the [court’s Part 1215](https://www.nycourts.gov/legal-professional/letters-engagement) and applicable fee rules before using a form.
 - **Judiciary Law overlay.** Several RPC subjects have statutory counterparts with independent teeth — notably § 487 (attorney deceit; treble damages, criminal exposure; working copy in `references/judiciary-law.md`) and §§ 478/484 (UPL). Use the 15 Senate sections on file as starting points and retrieve omitted provisions before quoting.
-- **IOLA.** Interest on Lawyer Account fund, Judiciary Law § 497 (on file) and 21 NYCRR Part 7000 (retrieve separately). Preserve the IOLA name.
+- **IOLA.** Check qualified funds, the institution and current rates under Judiciary Law § 497 and 21 NYCRR Part 7000. The working copy lacks a confirmed consolidation date.
 - **Multiple opinion bodies.** NYSBA, N.Y.C. Bar, and NYCLA opinions can diverge; identify the issuing body and never treat any as binding.
 - **Standards of Civility** are aspirational only — cite them for professionalism guidance, never as a disciplinary predicate.
 

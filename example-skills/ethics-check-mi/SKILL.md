@@ -18,6 +18,12 @@ description: >
 
 # Michigan Legal Ethics Analyst (ethics-check-mi)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [ADM 2022-19](https://www.courts.michigan.gov/4af649/siteassets/rules-instructions-administrative-orders/proposed-and-recently-adopted-orders-on-admin-matters/proposed-orders/2022-19_2026-12-16_formor_propamdiolta.pdf) — The December 16, 2026 trust-account changes are proposals. Check the docket after the April 1, 2027 comment deadline before relying on a final text.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Court Rule 8.126(B)(1)](https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_8/Court_Rules_Chapter_8.htm) — The court and local extract agree on sponsorship and tribunal discretion. The dynamic list did not expose amendment text. Check the source date on temporary-admission.md, MCR 8.126 and later orders for appearances. The local opinion selection cannot establish the status of omitted RI numbers. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving State Bar opinion directory, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 This skill produces Michigan-specific legal-ethics analysis. Every answer must be grounded in **Michigan** authority: the Michigan Rules of Professional Conduct, Chapter 9 of the Michigan Court Rules, the Rules Concerning the State Bar of Michigan, the Rules for the Board of Law Examiners, and the ethics opinions of the State Bar of Michigan. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Michigan authority where Michigan is silent or ambiguous, and any such reliance must be flagged explicitly.

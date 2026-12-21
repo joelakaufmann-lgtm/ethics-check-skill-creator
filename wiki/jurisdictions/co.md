@@ -3,15 +3,15 @@ type: Checklist
 title: Colorado
 description: Read the 2023 volume together with the later rule change orders.
 tags: [ethics, us, complete, co]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-co-build-notes
+  - id: example-skills-ethics-check-co-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-co/BUILD-NOTES.md
     title: Colorado build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 3c10e5e2057ca43589558137b6ab153eaf6875c8f6287415fb50f1f0e12281e2
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 75a66c1cdc786ebf498bfdf22ebdcc1a35c8540017f1047ccde6f1aada40b758
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Colorado
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-co](../../example-skills/ethics-check-co/SKILL.md) · [Build notes](../../example-skills/ethics-check-co/BUILD-NOTES.md)
 
 Check the 2023 volume against change orders. Three judicial opinions address lawyers who are part-time judges. The 124 Bar listings are locators only. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Colorado Supreme Court adopted orders](https://www.coloradojudicial.gov/supreme-court/adopted-proposed-rule-changes?status_rule_change=adopted) — Use ten conduct orders with the 2023 volume. Rule Change 2026(16) covers recording proceedings from January 15, 2027. Chapter 18 still uses the archived March compilation plus 2026(15).
+
+**Source basis.** 2023 legislative volume and court orders. Chapter 18 retains the March copy with a separate amendment.
+
+[Court order comparison](../../example-skills/ethics-check-co/references/order-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -69,3 +77,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Where to look for client funds and trust accounting](../topics/client-funds.md) · [Which rule edition is in the skill?](../topics/editions.md)
 
 [Arkansas](ar.md) · [Wyoming](wy.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Rule Change 2025(29)](https://www.coloradojudicial.gov/node/15429) — The court adopted this change December 18, 2025 with effect January 1, 2026. Select amendments by effective date. For client funds read 1.15A–E and Rule Change 2024(18) alongside the historical volume.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-co/BUILD-NOTES.md#december-20-2026-source-review)

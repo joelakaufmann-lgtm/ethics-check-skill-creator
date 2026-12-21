@@ -22,7 +22,9 @@ Opening a page confirms only that it returned content during review. It may be a
 
 ## Coverage and reuse
 
-Source texts collected on 2026-12-18 are bundled as listed below. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
+Source texts collected on 2026-12-18 and updated on 2026-12-20 are bundled as listed below.
+
+**2026-12-20 update.** Direct solicitor rule pages opened for confidentiality, conflicts, accounts and custody. Check separate Faculty rules for advocates. Earlier access results describe the original review. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
 
 | Bundled file | Category | Publisher | Edition as printed | Status | Rights |
 |---|---|---|---|---|---|
@@ -37,11 +39,12 @@ Source texts collected on 2026-12-18 are bundled as listed below. Each file reco
 | [Scotland - client money and accounts rules for solicitors (gap and related documents) (3 documents)](references/solicitors-client-money.md) | client-money · solicitors | legislation.gov.uk (The National Archives; Scottish Parliament / UK Parliament legislation), Law Society of Scotland | stated for each document in the file | bundled | the legislation.gov.uk pages saved in this run print: "All content is available under the Open Government Licence v3.0 except where otherwise stated." (Crown copyright). No other permission obtained.; no permission obtained; publisher terms not reviewed for redistribution. |
 | [Law Society of Scotland - Practice Rules 2011 (gap) and related official documents (3 documents)](references/solicitors-code.md) | code · solicitors | Law Society of Scotland | stated for each document in the file | bundled | no permission obtained; publisher terms not reviewed for redistribution. |
 | [Scotland - regulator guidance for solicitors (2 documents)](references/solicitors-guidance.md) | guidance · solicitors | Law Society of Scotland, Scottish Legal Complaints Commission | stated for each document in the file | bundled | no permission obtained; publisher terms not reviewed for redistribution. |
+| [Scottish solicitors · Conduct and accounts](references/publication-check.md) | source-review · solicitors | Law Society of Scotland | Locator checked 20 December 2026 | index-only | Original research note and official links only |
 
 Not bundled:
 
-- code · solicitors: Law Society of Scotland Practice Rules 2011 (as amended), Sections A-F incl. B1 Standards of Conduct and B2 Conflicts; all pages returned HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/
-- client-money · solicitors: Law Society of Scotland Practice Rules 2011 Rule B6 (in-force consolidated text) and B6 guidance; HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/
+- code · solicitors: Obtain a dated consolidation of sections A–F. The key solicitor rule pages are now linked in the publication check. Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/rules/b1-7-conflict-of-interest/
+- client-money · solicitors: B6 opened in the browser. Check amendment dates, related guidance and reuse before adding a full consolidation. Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/b6-accounts-accounts-certificates-professional-practice-guarantee-fund/
 - client-money · advocates: No Faculty of Advocates client-money instrument identified or retrieved in this run Published at: https://www.advocates.org.uk/about-us/governance/professional-standards
 - guidance · solicitors: Law Society of Scotland Practice Rules guidance pages (Rule B1 guidance B1.1-B1.16, B1.6 confidentiality) and standards-for-solicitors page; HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/
 - privilege-aml · solicitors: Law Society of Scotland Practice Rule B9 (money laundering and terrorist financing) and B9 examples of breaches; HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b9/rules/rule-b9-money-laundering-terrorist-financing/
@@ -54,4 +57,4 @@ Not bundled:
 - decisions · advocates: Disciplinary Tribunal ruling of 30 September 2026 on Ref 2019/04 (not yet published) and Ref 2021/02 decision (no PDF linked) Published at: https://www.advocates.org.uk/make-a-complaint/disciplinary-decisions
 - decisions · solicitors: Oldest SSDT findings index entries only partly fetched; several older decision PDFs are image-only scans (not OCRed); one linked court opinion is behind a login (not accessed) Published at: https://www.ssdt.org.uk/findings/
 
-No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. Third-party text remains the property of its publisher and is outside the library licence. Disciplinary decisions that name individuals are indexed without their text.
+Check each source for an open licence or statutory exclusion. No individual permissions are recorded. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. The library licence does not restrict reuse of legislation or third-party works. Disciplinary decisions that name individuals are indexed without their text.

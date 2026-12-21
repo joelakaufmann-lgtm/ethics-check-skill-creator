@@ -15,14 +15,14 @@ DATA = dict(
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
     files="""| `series-review.md` | Opinion coverage and December 16 checks. | Start here to identify the issuer, latest additions and exclusions. |
 | `competence-order.md` | June 17, 2026 order and interim AI guidelines. | Always with Rule 1.1 and for technology questions. |
-| `numbered-2025-26.md` | 29 numbered Panel opinions, dates and official PDF links. | Every opinion search, including topics in the older subject index. |
+| `numbered-2025-26.md` | 29 numbered Panel opinions, dates and official PDF links. | Every opinion search, including topics in the December 10 subject index. |
 | `rpc.md` | Article V, Rules of Professional Conduct, full text with commentary. | Always when a rule is implicated. |
 | `admission-discipline.md` | Article II (admission, including pro hac vice and in-house counsel under Rule 9) and Article IV (registration, trust account overdraft notification, MCLE), full text. | Admission, pro hac vice, registration, MCLE questions. |
 | `disciplinary-procedure.md` | Article III and the Disciplinary Board's Rules of Procedure, full text. | Complaints, Disciplinary Counsel, the Disciplinary Board, discipline, reciprocal discipline, reinstatement. |
 | `opinions-index.md` | Table of the General Informational Opinions; the court's Subject Index of Opinions (numbers by topic, no text); the Rules of the Ethics Advisory Panel. | First, to see whether Panel opinions exist on a topic. |
 | `opinions-full.md` | Full text of General Informational Opinions Nos. 1 to 4 and 6 to 9. | When one of those eight is on point. |""",
     opinions_step="""1. Check the table of General Informational Opinions in `opinions-index.md`; if one is on point, read it in `opinions-full.md`. The older ones quote rules as they stood when issued (General Informational Opinion No. 6, for example, quotes a withdrawal rule numbered 1.17); compare the current text in `rpc.md`.
-2. Search `numbered-2025-26.md` as well as the Subject Index in `opinions-index.md`. The index predates 2026-13 and 2026-14. Read each applicable opinion in full and cite its printed issue date.
+2. Search `numbered-2025-26.md` as well as the Subject Index in `opinions-index.md`. The updated index lists 2026-13 and 2026-14 under CLIENT FILE/PROPERTY. Read each applicable opinion in full and cite its printed issue date.
 3. Use `series-review.md` to check coverage and reliance. Retrieve earlier numbered opinions from the court before stating their date or holding.""",
     committee_short='the Rhode Island Supreme Court Ethics Advisory Panel',
     report_rule='Rule 8.3',
@@ -42,5 +42,5 @@ DATA = dict(
 - **Discipline structure (Article III).** Rule 4 the Disciplinary Board; Rule 5 Disciplinary Counsel; Rule 6 procedure; Rule 12 attorneys convicted of crimes; Rule 13 consent to disbarment; Rule 14 reciprocal discipline; Rule 15 disbarred or suspended attorneys; Rule 16 reinstatement; Rule 21 confidentiality.
 - **Admission (Article II).** Rule 2 temporary attorney admission; Rule 9 nonresident attorneys, in-house counsel and senior law students, including pro hac vice admissions.
 - **Article IV.** Rule 1 periodic registration; Rule 2 trust account overdraft notification; Rule 3 mandatory continuing legal education.""",
-    currency='Article V: "Revised October 2023". Article III: "Revised November 2023". Disciplinary Board rules: "Revised October 2023". Article II: "Revised January 6, 2026". Article IV: "Revised March 11, 2026" and "Revised March 16, 2026". Panel rules: "Revised June 2024". Subject index: "Revised November 12, 2026". Base retrieved 2026-12-09. Rule 1.1 order and numbered opinions through December 10 retrieved 2026-12-16.',
+    currency='Article V: "Revised October 2023". Article III: "Revised November 2023". Disciplinary Board rules: "Revised October 2023". Article II: "Revised January 6, 2026". Article IV: "Revised March 11, 2026" and "Revised March 16, 2026". Panel rules: "Revised June 2024". Subject index: "Revised December 10, 2026". Base retrieved 2026-12-09. Rule 1.1 order and numbered opinions through December 10 retrieved 2026-12-16.',
 )

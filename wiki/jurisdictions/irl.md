@@ -1,28 +1,28 @@
 ---
 type: Checklist
-title: "Ireland"
-description: "Identify the branch (solicitor or barrister), practising status, any Law Library membership, and whether the person practises through a firm, LLP or legal partnership."
+title: Ireland
+description: Identify the branch (solicitor or barrister), practising status, any Law Library membership, and whether the person practises through a firm, LLP or legal partnership.
 tags: [ethics, international, text-edition, irl]
-generated: { by: Claude, at: 2026-12-18T00:00:00Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-irl-build-notes
+  - id: example-skills-ethics-check-irl-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-irl/BUILD-NOTES.md
-    title: "Ireland build notes"
+    title: Ireland build notes
     pinpoint: Sources, edition and coverage
-    sha256: f8e40aa5abc5fad0b38e41ade5fec8234b6d6bead2b56d6ffd02951a84657bf2
-    last_checked: 2026-12-18
+    sha256: 7ef61de013a89225f3786aac81fdf723faad0917ebb7b60c155bc449ac6d52cd
+    last_checked: 2026-12-20
   - id: references-international-irl
     kind: authorised-local
     resource: ../references/international/irl.md
-    title: "Ireland profile"
+    title: Ireland profile
     pinpoint: Scope and professional references
     sha256: b603d2d9da36bb1d78c19d6a5bcdf3aa2a98d08092d260d8248fa1253369f8cf
     last_checked: 2026-12-18
 practice_area: professional-responsibility
-jurisdiction: "Ireland"
+jurisdiction: Ireland
 document_kind: research-guide
-trigger: "Identify the branch (solicitor or barrister), practising status, any Law Library membership, and whether the person practises through a firm, LLP or legal partnership."
+trigger: Identify the branch (solicitor or barrister), practising status, any Law Library membership, and whether the person practises through a firm, LLP or legal partnership.
 origin: seeded
 code: irl
 coverage: Text edition
@@ -51,7 +51,7 @@ Identify the branch (solicitor or barrister), practising status, any Law Library
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** LSRA barristers’ code now indexed with client-money and conflicts pinpoints. The Law Library links to the 2024 Bar code. Private OCR covers 1 PDF. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Ireland - Admission, Regulation and Discipline (solicitors and barristers): Legal Services Regulation Act 2015 and LPDT (7 documents)](../../example-skills/ethics-check-irl/references/admission-discipline.md) · admission-discipline · all
 - [Ireland - Generative AI: Court Practice Directions and Professional Guidance (13 documents)](../../example-skills/ethics-check-irl/references/ai.md) · ai · all
@@ -74,6 +74,8 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Ireland - Solicitors: Law Society of Ireland Guidance and Practice Notes (practice areas) (part 2 of 3) (460 documents)](../../example-skills/ethics-check-irl/references/solicitors-guidance-2.md) · guidance · solicitors
 - [Ireland - Solicitors: Law Society of Ireland Guidance and Practice Notes (practice areas) (part 3 of 3) (66 documents)](../../example-skills/ethics-check-irl/references/solicitors-guidance-3.md) · guidance · solicitors
 - [Ireland - Solicitors: Anti-Money Laundering Regulations and Law Society AML Guidance (10 documents)](../../example-skills/ethics-check-irl/references/solicitors-privilege-aml.md) · privilege-aml · solicitors
+- [Scanned sources and page references](../../example-skills/ethics-check-irl/references/scan-index.md) · source-review · see individual records
+- [Bar of Ireland · 2024 code and commencement](../../example-skills/ethics-check-irl/references/publication-check.md) · source-review · barristers
 
 **Not bundled.** 12 items are listed in the [build notes](../../example-skills/ethics-check-irl/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

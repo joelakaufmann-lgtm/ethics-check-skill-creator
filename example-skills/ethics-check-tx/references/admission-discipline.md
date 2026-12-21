@@ -5,12 +5,12 @@
 | Material | Status |
 |---|---|
 | Rules Governing Admission to the Bar of Texas (Supreme Court of Texas; published by the Texas Board of Law Examiners) | **On file below, in full.** |
-| State Bar Act, Tex. Gov't Code ch. 81 | **Not on file.** Official text: https://statutes.capitol.texas.gov/ (Government Code, Chapter 81). |
-| State Bar Rules (Supreme Court of Texas), including MCLE (Art. XII) and IOLTA provisions | **Not on file.** Official text: State Bar of Texas, Governing Documents, https://www.texasbar.com/ |
+| State Bar Act, Tex. Gov't Code ch. 81 | [Chapter 81](state-bar-act.md) · Texas Legislature, December 20, 2026 capture. |
+| State Bar Rules (Supreme Court of Texas), including MCLE (Art. XII) and IOLTA provisions | [Historical October 2021 compilation](state-bar-rules.md) and [later orders](amendment-orders.md). Check Article XI for client funds. |
 | Trust-account rule | TDRPC Rule 1.15 (Safekeeping Property) is in `rpc.md`. |
 | Advertising review | TDRPC Part VII is in `rpc.md`. |
 
-Do not quote or characterize the State Bar Act or the State Bar Rules from memory. Say the text is not in the reference files and retrieve it from the official source first.
+Verify later legislation and orders before citing these sources. The September 18, 2026 rulebook reserves Rule 22. Check the proposal separately. Article XIV of the State Bar Rules was repealed by 26-9074. Check admission Rule 23 for military applicants.
 
 ---
 

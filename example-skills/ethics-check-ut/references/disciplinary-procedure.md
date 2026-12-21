@@ -2,7 +2,7 @@
 
 <!-- MATERIALS STATUS (2026-12-09): ON FILE in full (56 rules). -->
 
-**Source:** Utah State Courts, Supreme Court Rules of Professional Practice, Chapter 1, rules numbered 1-501 through 1-591, https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=01, retrieved 2026-12-09 by direct download. The page states "Only currently active rules are being displayed. Renumbered, repealed, reserved, and superseded rules are not shown." The site prints an "Effective" date for each rule; it is kept on the line after each heading. Converted from the page to plain text, one paragraph per block; `##` markers added at each rule heading; the site's "Rule printed on ..." notice removed. Nothing reworded.
+**Source:** Utah State Courts, Supreme Court Rules of Professional Practice, Chapter 1, rules numbered 1-501 through 1-591, https://legacy.utcourts.gov/rules/viewall.php?type=SCRP&chapter=01, retrieved 2026-12-20 by direct download. The page states "Only currently active rules are being displayed. Renumbered, repealed, reserved, and superseded rules are not shown." The site prints an "Effective" date for each rule; it is kept on the line after each heading. Converted from the page to plain text, one paragraph per block; `##` markers added at each rule heading; the site's "Rule printed on ..." notice removed. Nothing reworded.
 
 Covers the Office of Professional Conduct (OPC), the Ethics and Discipline Committee and its screening panels, proceedings, actions in district court, diversion, grounds for discipline, interim and reciprocal discipline, sanctions and presumptive sanctions, and reinstatement. The latest effective date printed on any rule in this copy is 11/1/2026.
 

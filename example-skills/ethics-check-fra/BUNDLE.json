@@ -225,6 +225,21 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 394552
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://cnb.avocat.fr/medias/guide---activite-commerciale-derogatoire---2020-6aacfdf544d415.04366404.pdf",
+   "language": "English index",
+   "sha256_original": "a6bec140b13fa19ca0a560799739ae3efa470c0f43985e4f82cba05b57294566",
+   "bytes": 890,
+   "sha256_file": "37ab816b95140f9a4c817d091a50bda81a773e83de90a8b5f1ce3ea3a1a3ec3a"
   }
  ],
  "gaps": [
@@ -321,7 +336,7 @@
   {
    "category": "guidance",
    "profession": "avocats",
-   "what": "CNB guide « Activité commerciale dérogatoire » (2020): PDF has no text layer (about 28 characters extracted), not OCRed; the 2023 guide on the same subject is bundled",
+   "what": "CNB · Activité commerciale dérogatoire (2020). Scan indexed. Verify the private OCR against the original and review reuse before adding text. The 2023 guide is bundled separately.",
    "where": "https://cnb.avocat.fr/guides-pratiques"
   },
   {
@@ -336,5 +351,7 @@
    "what": "Full text of 304 court decisions from the DILA open data is withheld. A check found lawyers named in decisions carrying the publisher’s pseudonymisation marker. The decisions are listed in decisions-index.md.",
    "where": "https://www.legifrance.gouv.fr/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The 2020 CNB guide is indexed separately from the later edition. Private OCR covers 1 PDF."
 }

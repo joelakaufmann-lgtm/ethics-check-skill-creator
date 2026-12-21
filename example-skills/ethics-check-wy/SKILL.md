@@ -18,6 +18,12 @@ description: >
 
 # Wyoming Legal Ethics Analyst (ethics-check-wy)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Wyoming Supreme Court Rule 1.15 order](https://www.wyocourts.gov/app/uploads/2026/07/Order-amending-Rule-1.15-of-the-Rules-of-Prof-Conduct-July-2026.pdf?v=1784914108) — The September 21, 2026 version names the Wyoming Foundation for Civil Justice. Rule 6.1(b) changed separately on August 17. The opinion collection remains limited to specific sources.
+
+Check the [court order comparison](references/order-review.md) for effective dates and differences between editions.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Court compilation, p. 1](https://www.wyocourts.gov/app/uploads/2026/06/WY-Rules-Prof-Conduct-Eff.-9-21-26.pdf?v=1786719132) — Both the court contents and the local rule file distinguish two versions of 1.15 at September 21, 2026. For September 20 start with the earlier text. For September 21 start with the replacement. Check 1.15A and later orders separately. Check the topic table and applicable edition before quoting.
+
 **Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for Legal Services Corporation, Office of Legal Affairs, AO-2017-003. Check the scope, dates and remaining gaps before citing the material.
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Wyoming Rule 10 amendment effective January 26, 2026, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
@@ -161,7 +167,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: court PDF named "Eff. 9-21-26" (latest order effective 9/21/2026). Admission rules: PDF named "eff 8.12.26". Disciplinary procedure: latest orders listed by the court effective 09/01/2019. State Bar rules: PDF named "Nov-2021" and order effective January 26, 2026. Opinions: none bundled. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: court PDF named "Eff. 9-21-26" (latest order effective 9/21/2026). Admission rules: PDF named "eff 8.12.26". Disciplinary procedure: latest orders listed by the court effective 09/01/2019. State Bar rules: PDF named "Nov-2021" and order effective January 26, 2026. See the separate LSC advisory AO-2017-003. Check the Wyoming State Bar for any governing opinion. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

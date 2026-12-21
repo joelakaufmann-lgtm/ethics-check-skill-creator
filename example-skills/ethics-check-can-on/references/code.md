@@ -1,5 +1,7 @@
 # Ontario lawyers - Rules of Professional Conduct (status note)
 
+**20 December 2026.** [Updated publication check](publication-check.md). The access observations below describe the initial collection.
+
 <!-- MATERIALS STATUS (2026-12-18): NOT BUNDLED. The Law Society of Ontario Rules of Professional Conduct were not retrieved in this run. -->
 
 The text of the Law Society of Ontario Rules of Professional Conduct is not in this library. Every automated request to the official publisher on 2026-12-18 was refused, and no other official copy was obtained:

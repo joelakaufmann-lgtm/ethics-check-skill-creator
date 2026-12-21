@@ -3,15 +3,15 @@ type: Checklist
 title: Iowa
 description: Compare a 1925 county attorney conflict advisory with current client duties.
 tags: [ethics, us, complete, ia]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ia-build-notes
+  - id: example-skills-ethics-check-ia-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ia/BUILD-NOTES.md
     title: Iowa build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 56bbbb7af1f62ed367e4a000647f494792908fa67ca4741777a83739a7bd2411
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: ff9bb1f001ddc30a8d0144f1aa8f980140b245421af07eb309f692947a5b65fa
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Iowa
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ia](../../example-skills/ethics-check-ia/SKILL.md) · [Build notes](../../example-skills/ethics-check-ia/BUILD-NOTES.md)
 
 Chapters 32 and 34–36, admission rules and commission materials accompany one 1925 Attorney General opinion. Research current advice separately. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Evidence rules, chapter 5](https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/5.pdf) — For an unintended disclosure, start with 5.501 and the source of the privilege. Read 5.502 with Civil Rule 1.503(5)(b) for waiver and notice.
+
+**Source basis.** Ten official chapters rebuilt the core rules. The separate commission regulations and opinion sources retain their own editions. Selections add Civil Rule 1.503 and the privilege article of chapter 5.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ia/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -65,3 +73,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Kansas](ks.md) · [Nebraska](ne.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Court rules chapter 32](https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/32.pdf) — The published PDF matched the archived source byte for byte. For a former or current government lawyer check 32:1.11 and its interaction with 32:1.10, alongside 32:1.7. Verify any later order before applying the historical county attorney advice to a current conflict.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ia/BUILD-NOTES.md#december-20-2026-source-review)

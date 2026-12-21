@@ -3,15 +3,15 @@ type: Checklist
 title: Michigan
 description: Check the 396 indexed opinions against the wider directory and MCR 8.126.
 tags: [ethics, us, complete, mi]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-mi-build-notes
+  - id: example-skills-ethics-check-mi-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-mi/BUILD-NOTES.md
     title: Michigan build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 0c17d9cfbaac7c5c0cb3799510700e1f0175838b0a4bdce82bc1e5ffa873c53a
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: f41b798578824472defa4705669a0c79b8179e689a216ac7f832168699353eae
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Michigan
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-mi](../../example-skills/ethics-check-mi/SKILL.md) · [Build notes](../../example-skills/ethics-check-mi/BUILD-NOTES.md)
 
 MRPC, MCR Chapter 9 and 8.126, licensing rules, 396 opinion texts and additional opinion leads. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[ADM 2022-19](https://www.courts.michigan.gov/4af649/siteassets/rules-instructions-administrative-orders/proposed-and-recently-adopted-orders-on-admin-matters/proposed-orders/2022-19_2026-12-16_formor_propamdiolta.pdf) — The December 16, 2026 trust-account changes are proposals. Check the docket after the April 1, 2027 comment deadline before relying on a final text.
+
+**Source basis.** The four primary sources yielded 60 conduct rules, 74 chapter 9 rules, State Bar rules and examiner rules. The 396 opinion records use the earlier saved publications. The additional discovery text comes from chapter 2 updated December 16.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-mi/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -56,3 +64,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [District of Columbia](dc.md) · [Rhode Island](ri.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Court Rule 8.126(B)(1)](https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_8/Court_Rules_Chapter_8.htm) — The court and local extract agree on sponsorship and tribunal discretion. The dynamic list did not expose amendment text. Check the source date on temporary-admission.md, MCR 8.126 and later orders for appearances. The local opinion selection cannot establish the status of omitted RI numbers.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-mi/BUILD-NOTES.md#december-20-2026-source-review)

@@ -155,20 +155,35 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
    "status": "bundled",
    "bytes": 45431
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "solicitors",
+   "title": "Scottish solicitors · Conduct and accounts",
+   "publisher": "Law Society of Scotland",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/rules/b1-6-confidentiality/ ; https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/rules/b1-7-conflict-of-interest/ ; https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b2/rules/b2-1-conflict-of-interest/ ; https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/b6-accounts-accounts-certificates-professional-practice-guarantee-fund/",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 1350,
+   "sha256_file": "27c96caeed29b7abda3daa0ad7afda37aaa404a3c90a661ae83fe2105da3ea41"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "solicitors",
-   "what": "Law Society of Scotland Practice Rules 2011 (as amended), Sections A-F incl. B1 Standards of Conduct and B2 Conflicts; all pages returned HTTP 403 (Cloudflare challenge)",
-   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/"
+   "what": "Obtain a dated consolidation of sections A–F. The key solicitor rule pages are now linked in the publication check.",
+   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/rules/b1-7-conflict-of-interest/"
   },
   {
    "category": "client-money",
    "profession": "solicitors",
-   "what": "Law Society of Scotland Practice Rules 2011 Rule B6 (in-force consolidated text) and B6 guidance; HTTP 403 (Cloudflare challenge)",
-   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/"
+   "what": "B6 opened in the browser. Check amendment dates, related guidance and reuse before adding a full consolidation.",
+   "where": "https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/b6-accounts-accounts-certificates-professional-practice-guarantee-fund/"
   },
   {
    "category": "client-money",
@@ -236,5 +251,7 @@
    "what": "Oldest SSDT findings index entries only partly fetched; several older decision PDFs are image-only scans (not OCRed); one linked court opinion is behind a login (not accessed)",
    "where": "https://www.ssdt.org.uk/findings/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Direct solicitor rule pages opened for confidentiality, conflicts, accounts and custody. Check separate Faculty rules for advocates."
 }

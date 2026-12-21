@@ -3,15 +3,15 @@ type: Checklist
 title: Northern Ireland (United Kingdom)
 description: Use local regulations for solicitors and check the provenance of the Bar PDF.
 tags: [ethics, international, text-edition, gbr-nir]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-gbr-nir-build-notes
+  - id: example-skills-ethics-check-gbr-nir-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-gbr-nir/BUILD-NOTES.md
     title: Northern Ireland (United Kingdom) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 42d76929cd2b0422b0548a295d4e4415ea29e4b22ad9d254c7edd9b72c0dcbc8
-    last_checked: 2026-12-18
+    sha256: 39e75af033411257749bf6900343a0f5aef3916dcbf4dc9a4a773c89a2115cd9
+    last_checked: 2026-12-20
   - id: references-international-gbr-nir
     kind: authorised-local
     resource: ../references/international/gbr-nir.md
@@ -53,7 +53,7 @@ Use local regulations for solicitors and check the provenance of the Bar PDF. [S
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The scan index includes conflicts, admissions, accounts and money laundering regulations. Private OCR covers 12 PDFs. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Northern Ireland - artificial intelligence: court practice direction and regulator guidance (3 documents)](../../example-skills/ethics-check-gbr-nir/references/ai.md) · ai · solicitors; barristers
 - [Northern Ireland barristers - regulation, complaints and discipline (12 documents)](../../example-skills/ethics-check-gbr-nir/references/barristers-admission-discipline.md) · admission-discipline · barristers
@@ -66,6 +66,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Northern Ireland solicitors - client money (accounts rules) (4 documents)](../../example-skills/ethics-check-gbr-nir/references/solicitors-client-money.md) · client-money · solicitors
 - [Northern Ireland solicitors - conduct and practice regulations (4 documents)](../../example-skills/ethics-check-gbr-nir/references/solicitors-code.md) · code · solicitors
 - [Northern Ireland solicitors - regulator guidance (4 documents)](../../example-skills/ethics-check-gbr-nir/references/solicitors-guidance.md) · guidance · solicitors
+- [Scanned sources and page references](../../example-skills/ethics-check-gbr-nir/references/scan-index.md) · source-review · see individual records
 
 **Not bundled.** 24 items are listed in the [build notes](../../example-skills/ethics-check-gbr-nir/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

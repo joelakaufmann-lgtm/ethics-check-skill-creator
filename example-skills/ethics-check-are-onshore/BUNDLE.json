@@ -42,7 +42,7 @@
    "sha256_original": "",
    "rights": "not applicable (no text reproduced)",
    "status": "status-note",
-   "bytes": 1367
+   "bytes": 1504
   },
   {
    "file": "references/code.md",
@@ -56,7 +56,7 @@
    "sha256_original": "",
    "rights": "not applicable (no text reproduced)",
    "status": "status-note",
-   "bytes": 1787
+   "bytes": 1924
   },
   {
    "file": "references/decisions-index.md",
@@ -113,6 +113,21 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 915340
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "onshore advocates and legal consultants",
+   "title": "Cabinet Resolution No. 9 of 2025 · Commencement and scope",
+   "publisher": "UAE Legislation",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://uaelegislation.gov.ae/en/legislations/2794 ; https://uaelegislation.gov.ae/ar/legislations/2794/download#page=2 ; https://uaelegislation.gov.ae/en/legislations/2794/download#page=2",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 1207,
+   "sha256_file": "2ab291a4eb48a3cc22fa330d76cb4433752ca39df2887120924201a4197ac35c"
   }
  ],
  "gaps": [
@@ -125,7 +140,7 @@
   {
    "category": "code",
    "profession": "all",
-   "what": "Federal Decree-Law No. 34 of 2022 and Cabinet Resolution No. 9 of 2025 (conduct, duties and professional secrecy of advocates and legal consultants), Arabic original and any English translation",
+   "what": "Check Decree-Law 34 of 2022 and obtain the Gazette copy of Resolution 9 of 2025. The portal and both language versions are linked in the publication check.",
    "where": "https://uaelegislation.gov.ae/ar/legislations/2794"
   },
   {
@@ -182,5 +197,7 @@
    "what": "Dubai Courts, Dubai Legal Affairs Department and Abu Dhabi Judicial Department AI guidance or practice directions (not checked)",
    "where": "not identified in this run"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Resolution 9 of 2025 has conflicting English and Arabic commencement wording. The Arabic text supports the portal’s 15 March 2025 date. Confirm Gazette 793."
 }

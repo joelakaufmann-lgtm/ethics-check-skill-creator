@@ -3,22 +3,22 @@ type: Checklist
 title: Maryland
 description: Trace advance fees to the July 2025 change and check competing versions of Rule 19-728.
 tags: [ethics, us, complete, md]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-21T17:50:59Z }
 sources:
-  - id: example-skills-ethics-check-md-build-notes
+  - id: example-skills-ethics-check-md-build-notes-20261220-rebuild-release
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/BUILD-NOTES.md
     title: Maryland build notes
-    pinpoint: Coverage, editions and verification limits
-    sha256: 7b8152a96745232affd2487844796d9e8ae8100ef736a08f051559ce33d0b581
-    last_checked: 2026-12-17
-  - id: example-skills-ethics-check-md-skill
+    pinpoint: U.S. rebuild and edition checks
+    sha256: a51e5f54f7c2a300152b75f2c276349f3ebefe91d0003416a0025d3dacced170
+    last_checked: 2026-12-21
+  - id: example-skills-ethics-check-md-skill-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/SKILL.md
     title: Maryland skill
     pinpoint: Local authority and research workflow
-    sha256: aa8459f65dfc05fc2b09b250ee9c26aa99cf96b9f363cd4c6c5e3cd9b1c4fb55
-    last_checked: 2026-12-17
+    sha256: 75db0dd3203b50f0789883a0dcdfdb6196216b3541587d48da49b7378dbe0cd5
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Maryland
 document_kind: research-guide
@@ -38,6 +38,14 @@ opinions: Texts
 Selected Judiciary orders and notes cover parts of Title 19. The three State Ethics Commission rulings concern public lawyers in 1980–81. Check the operative orders for every deadline. [Library entry](../../example-skills/README.md)
 
 > **Open question.** The 227th and 228th orders print different language in Rule 19-728(c) about motions. Check the operative text, errata and case orders before computing response time.
+
+## U.S. rebuild
+
+[General Assembly § 10-307](https://mgaleg.maryland.gov/2026RS/Statute_Web/gbo/10-307.pdf) — Compare willfulness and the narrow § 10-303 exception in §§ 10-307 and 10-606(b). These 32 statutory sections supplement selected court notes. Verify current Title 19 separately.
+
+**Source basis.** Selected Judiciary notes, 32 statutory sections and three public service rulings. Incomplete Title 19.
+
+[Title 10 statutory selection](../../example-skills/ethics-check-md/references/statutes.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -76,3 +84,9 @@ The checks below describe earlier searches. See the [latest review](../advisorie
 [Client funds](../topics/client-funds.md) · [Rule editions](../topics/editions.md) · [Opinion checks](../topics/opinions.md) · [Source collection plan](../../docs/us-completion-plan.md)
 
 [Oklahoma](ok.md) · [South Carolina](sc.md) · [U.S. Virgin Islands](vi.md) · [Vermont](vt.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [227th order, p. 160](https://www.mdcourts.gov/sites/default/files/rules/order/ro227th.pdf#page=160) — Rule 19-728(c) in the 227th order includes motions. The [228th order, p. 54](https://www.mdcourts.gov/sites/default/files/rules/order/ro228th_0.pdf#page=54) prints (c) without them while amending (d). Both print 15 days for the other listed responses. Resolve the motion issue against later orders before computing a deadline.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-md/BUILD-NOTES.md#december-20-2026-source-review)

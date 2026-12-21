@@ -90,3 +90,23 @@ See [the index](references/opinions-index.md) for the second locator, the rule v
 ## Coverage reconciliation
 
 [Legal Services Corporation, Office of Legal Affairs, AO-2017-003](https://www.lsc.gov/about-lsc/laws-regulations-and-guidance/advisory-opinions/advisory-opinion-2017-003) — Check the public contract and the source of funding for Legal Aid of Wyoming. Compare the 2017 opinion’s citation with the 2025 text of 45 CFR § 1610.6. For a part-time municipal judge’s criminal defense practice, check the judge’s court and possible conflicts separately.
+
+## December 20, 2026 source review
+
+**Comparison.** [Court compilation, p. 1](https://www.wyocourts.gov/app/uploads/2026/06/WY-Rules-Prof-Conduct-Eff.-9-21-26.pdf?v=1786719132) — Both the court contents and the local rule file distinguish two versions of 1.15 at September 21, 2026. For September 20 start with the earlier text. For September 21 start with the replacement. Check 1.15A and later orders separately.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 1033 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1322 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · lines 2968, 3288 |
+
+Select the correct version at September 21, 2026.
+
+## U.S. rebuild
+
+[Wyoming Supreme Court Rule 1.15 order](https://www.wyocourts.gov/app/uploads/2026/07/Order-amending-Rule-1.15-of-the-Rules-of-Prof-Conduct-July-2026.pdf?v=1784914108) — The September 21, 2026 version names the Wyoming Foundation for Civil Justice. Rule 6.1(b) changed separately on August 17. The opinion collection remains limited to specific sources.
+
+On December 20, 2026 the three primary references matched fresh extractions from all six court PDFs byte for byte. The [order review](references/order-review.md) records those PDFs and four additional orders. It maps 61 conduct headings to 59 numbers, preserving both texts for Rules 1.15 and 6.1. The 2024 nunc pro tunc order and Rule 5.5(c)(2) share the authorization clause. Verify the order for exact connective wording and punctuation. The 2026 bar admission order confirms the August 12 transition. Read the original scans for amendment marks. The December 17 LSC opinion and Part 1610 guide were reproduced from the archive. New retrievals matched all 5,420 non-whitespace characters of the LSC opinion, the quoted sentence in judicial advisory 2016-03 and the entire GovInfo PDF for the 2025 edition of 45 CFR § 1610.6. Other opinion leads remain unverified. This review does not certify a complete amendment history.
+
+Run `python3 tools/replay.py ARCHIVE wy` with the saved publications under `ARCHIVE/wy/src`, then `python3 tools/build_western_refresh.py wy ARCHIVE/wy/src example-skills/ethics-check-wy/references --check`. The source table gives the input names and hashes, including the scanned Rule 6.1 order.

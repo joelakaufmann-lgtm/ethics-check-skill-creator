@@ -8,7 +8,9 @@ description: >
 
 # Netherlands professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review.
+
+**2026-12-20 update.** The Dutch Bar announcement identifies the revised explanation to rule 3 and its effective date. The full amendments remain outstanding. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -33,10 +35,11 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [Netherlands - advocaten: dekens Wwft recommendations and letters (verbatim)](references/opinions-full.md) · opinions · advocaten · Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad · see each section
 - [Index of NOvA algemene raad decisions, related court rulings and dekens Wwft letters](references/opinions-index.md) · opinions · advocaten · Nederlandse orde van advocaten (NOvA); Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad · not stated
 - [Netherlands - advocaten: beroepsgeheim, verschoningsrecht and Wwft (verbatim)](references/privilege-aml.md) · privilege-aml · advocaten · KOOP, Basiswettenbestand (Overheid.nl), State of the Netherlands; Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA) · Wwft toestand 2026-07-01; Uitvoeringsbesluit Wwft 2018 toestand 2026-04-30; Rv 2026-07-14; Sv 2026-07-01; AWR 2026-10-01; Advocatenwet 2026-01-01
+- [Gedragsregel 3 · Confidentiality commentary](references/publication-check.md) · source-review · advocaten · Nederlandse orde van advocaten · Locator checked 20 December 2026
 
 Not bundled:
 
-- code · advocaten: Amended toelichting to Gedragsregel 3 (Vertrouwelijkheid) and Gedragsregel 9 (kenbare hoedanigheid), in force 1 January 2025: linked PDFs returned HTTP 404 Published at: https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur
+- code · advocaten: Obtain the complete revised explanations to rules 3 and 9. The Dutch Bar announcement supplies a locator for rule 3. Published at: https://www.advocatenorde.nl/nieuws/toelichting-bij-gedragsregel-3-vertrouwelijkheid-wijzigt-1-januari-2025
 - privilege-aml · advocaten: Wwft boetebesluit (sanction decision) linked from the Wwft BES page: scanned PDF without text layer; not OCRed, title not established Published at: https://www.toezichtadvocatuur.nl/toezicht/wwft/wwft-bes
 - ai · advocaten: First version of NOvA Aanbevelingen AI in de advocatuur (end 2025); superseded by the November 2026 revision; NOvA links returned HTTP 403 Published at: https://www.advocatenorde.nl/node/5682
 - ai · advocaten: Raad voor de rechtspraak bijlage 1 t/m 12 (18 December 2025) PDF returned HTTP 404 Published at: https://www.rechtspraak.nl/organisatie-en-contact/innovatie-binnen-de-rechtspraak/ai-strategie

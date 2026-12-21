@@ -1,8 +1,8 @@
 # Nebraska Discipline Procedures for Lawyers (Neb. Ct. R. §§ 3-301 to 3-328)
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE in full: preface, definitions and 28 sections. -->
+<!-- MATERIALS STATUS (2026-12-20): ON FILE in full: preface, definitions and 28 sections. -->
 
-**Source:** Nebraska Judicial Branch, Nebraska Supreme Court Rules, Chapter 3: Attorneys and the Practice of Law, "Article 3: Discipline Procedures for Lawyers.", https://nebraskajudicial.gov/supreme-court-rules/chapter-3-attorneys-and-practice-law/article-3-discipline-procedures-lawyers (printer-friendly version https://nebraskajudicial.gov/book/export/html/8748), retrieved 2026-12-09. Converted from the page markup to plain text: tags and navigation removed, the duplicate copy of each section title removed, `##` markers added. Nothing reworded. Links inside the text are dropped but their words are kept. No edition date is printed for the article as a whole; amended sections end with their own amendment notes. One table in the source (when pleadings become public record) is flattened to one cell per paragraph.
+**Source:** Nebraska Judicial Branch, Nebraska Supreme Court Rules, Chapter 3: Attorneys and the Practice of Law, "Article 3: Discipline Procedures for Lawyers.", https://nebraskajudicial.gov/supreme-court-rules/chapter-3-attorneys-and-practice-law/article-3-discipline-procedures-lawyers (printer-friendly version https://nebraskajudicial.gov/book/export/html/8748), retrieved 2026-12-20. Converted from the page markup to plain text: tags and navigation removed, the duplicate copy of each section title removed, `##` markers added. Nothing reworded. Links inside the text are dropped but their words are kept. No edition date is printed for the article as a whole; amended sections end with their own amendment notes. One table in the source (when pleadings become public record) is flattened to one cell per paragraph.
 
 ---
 
@@ -386,7 +386,7 @@ Rule 9(C) and (D) amended March 13, 1998; Rule 9(A) and (B) amended February 28,
 
 (M) If exceptions be filed to the findings or report of the referee, briefs and arguments shall be filed and oral arguments made in the Court as required by the rules of the Court in civil cases. The party filing exceptions to the findings and report of the referee shall serve and file his or her brief within thirty days after the filing of such report and the brief of the adverse party shall be served and filed within thirty days thereafter. The case shall thereupon be placed upon the Court call for hearing.
 
-(N) The Court may disbar, suspend, censure, or reprimand the Respondent, place him or her on probation, or take such other action as shall by the Court be deemed appropriate. All orders of public discipline shall be forwarded by the Clerk to the Supreme Court's Administrator of Attoney Services Division.
+(N) The Court may disbar, suspend, censure, or reprimand the Respondent, place him or her on probation, or take such other action as shall by the Court be deemed appropriate. All orders of public discipline shall be forwarded by the Clerk to the Supreme Court's Administrator of Attorney Services Division.
 
 (O) Any party thereto may file a motion for rehearing at any time within twenty days from the filing of the opinion or rendition of the judgment of the Court.
 

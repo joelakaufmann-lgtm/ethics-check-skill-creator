@@ -74,3 +74,23 @@ The report was printed in the United States before the [Copyright Office’s pub
 ## Authority and scope review
 
 [Iowa Attorney General, June 18, 1925, p. 103](https://publications.iowa.gov/36929/1/Sixteenth_Biennial_Attorney_General_1926_.pdf#page=52) — An advisory to the county attorney in Corning separates the statute then in force from the propriety of appearing for private landowners. The full answer comes from a 1926 public-domain report. Use it for historical research only. Check present law and public-client conflicts separately. Modern Iowa Bar texts remain external.
+
+## December 20, 2026 source review
+
+**Comparison.** [Court rules chapter 32](https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/32.pdf) — The published PDF matched the archived source byte for byte. For a former or current government lawyer check 32:1.11 and its interaction with 32:1.10, alongside 32:1.7. Verify any later order before applying the historical county attorney advice to a current conflict.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 32:1.6](references/rpc.md) · line 884 |
+| Current clients | [Rule 32:1.7](references/rpc.md) · line 1137 |
+| Safekeeping | [Rule 32:1.15](references/rpc.md) · line 2566 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Evidence rules, chapter 5](https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/5.pdf) — For an unintended disclosure, start with 5.501 and the source of the privilege. Read 5.502 with Civil Rule 1.503(5)(b) for waiver and notice.
+
+Ten official chapters rebuilt the core rules. The separate commission regulations and opinion sources retain their own editions. Selections add Civil Rule 1.503 and the privilege article of chapter 5.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Establish the basis of privilege independently. For a production error, separate the steps taken to prevent it, the notice timeline and the recipient’s response. Evaluate professional obligations under chapter 32 independently.

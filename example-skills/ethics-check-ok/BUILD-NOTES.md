@@ -73,3 +73,23 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Advisory opinion review
 
 [Oklahoma Judicial Ethics Advisory Panel 2007-2](https://openjurist.org/162/p3d/985/judicial-ethics-opinion-2007-2-5324872) — Check the replacement of 98-16 before analyzing acknowledgements to campaign contributors. Historical lawyer Rule 8.2(b) connects candidates to the judicial code. Opinion 2010-1 addresses a departing lawyer’s former clients and leaves costs unanswered. Verify the post-2011 code and current disciplinary rules.
+
+## December 20, 2026 source review
+
+**Comparison.** [OSCN Rule 1.15](https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=493000) — Paragraphs (a)–(g) matched the Foundation copy after normalizing spacing and apostrophes. Check (f) for restricted funds. The court history lists 2022 OK 82 effective January 1, 2023. Paragraphs (h) onward and the two full appendices still need comparison.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | External Rule 1.6 |
+| Current clients | External Rule 1.7 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 75 |
+
+External confidentiality and conflicts texts. Foundation copy for funds.
+
+## U.S. rebuild
+
+[Title 12, section 2502](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os12.pdf) — Check the public agency exception in subsection D and the waiver conditions in E. Keep the evidence statute separate from professional confidentiality.
+
+The saved Foundation trust rule, examiner materials and Title 5 locator inputs were replayed. The legislative Title 12 PDF supplies the separate privilege section. This rebuild does not supply the outstanding full conduct or discipline compilation.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For a public client, identify the investigation, claim or action and the judicial finding required. Check Rules 1.6 and 1.7 directly at OSCN before advising on disclosure or conflicts. Both professional rules remain external.

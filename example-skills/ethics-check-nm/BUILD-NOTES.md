@@ -82,3 +82,23 @@ For the separate public procurement inquiry, the [2023 annual report, p. 15](htt
 ## Opinion source review
 
 [New Mexico Judicial Advisory Opinion 18-09](https://lawlibrary.nmcourts.gov/wp-content/uploads/sites/34/2024/03/JAO-No.-18-09.pdf) — Compare firm and court biographies, then check 18-02 for pro tempore practice and 04-02 for police clients. Reliance may show good faith. The letters are nonbinding and use rules from their respective dates.
+
+## December 20, 2026 source review
+
+**Publication.** [Order S-1-RCR-2026-00196](https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2026/10/Rule-16-804-NMRA.pdf#page=1) — The October 30 approval of Rule 16-804(G) lists December 31, 2026 as its effective date. Check the addition of military status for later conduct. Exclude the new language for December 20. Keep withdrawn 16-202, 16-300 and 16-704 through 16-707 historical.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 16-106 NMRA](references/rpc.md) · line 1115 |
+| Current clients | [Rule 16-107 NMRA](references/rpc.md) · line 1427 |
+| Safekeeping | [Rule 16-115 NMRA](references/rpc.md) · line 3254 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Order S-1-RCR-2026-00196](https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2026/10/Rule-16-804-NMRA.pdf) — Rule 16-804(G) adds military status on December 31, 2026. The October 30 approval date does not control earlier conduct.
+
+Rebuilt the five archived NMOneSource compilations after direct retrieval failed. The court’s approval PDF was retrieved separately. It supplements the archived conduct rule for the stated transition only.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · The selection preserves the bracketed deletion on page 1. Underlining is lost in text extraction. Compare the PDF for insertions and the separate committee commentary. Use the predecessor text in rpc.md to research earlier dates.

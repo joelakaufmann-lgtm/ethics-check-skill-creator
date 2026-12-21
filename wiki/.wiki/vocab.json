@@ -98,7 +98,12 @@
   "Washington": "washington",
   "Wisconsin": "wisconsin",
   "West Virginia": "west virginia",
-  "Wyoming": "wyoming"
+  "Wyoming": "wyoming",
+  "India": "india",
+  "Ireland": "ireland",
+  "South Korea (Republic of Korea)": "south korea republic korea",
+  "New Zealand": "new zealand",
+  "South Africa": "south africa"
  },
  "document_kind": {
   "research-guide": "research guide"

@@ -41,3 +41,23 @@ The five base references were reproduced byte-for-byte from the December archive
 ## December 16, 2026 source check
 
 [State Bar opinion directory](https://www.michbar.org/opinions/ethicsopinions) — Search by subject as well as MRPC number. Check RI-391 through RI-394 and RI-396 against the wider directory. Confirm the effective version of MCR 8.126 before addressing temporary practice.
+
+## December 20, 2026 source review
+
+**Comparison.** [Court Rule 8.126(B)(1)](https://www.courts.michigan.gov/siteassets/rules-instructions-administrative-orders/michigan-court-rules/michigan-court-rules-responsive-html5.zip/Michigan_Court_Rules/Court_Rules_Chapter_8/Court_Rules_Chapter_8.htm) — The court and local extract agree on sponsorship and tribunal discretion. The dynamic list did not expose amendment text. Check the source date on temporary-admission.md, MCR 8.126 and later orders for appearances. The local opinion selection cannot establish the status of omitted RI numbers.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 647 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 843 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 1656 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[ADM 2022-19](https://www.courts.michigan.gov/4af649/siteassets/rules-instructions-administrative-orders/proposed-and-recently-adopted-orders-on-admin-matters/proposed-orders/2022-19_2026-12-16_formor_propamdiolta.pdf) — The December 16, 2026 trust-account changes are proposals. Check the docket after the April 1, 2027 comment deadline before relying on a final text.
+
+The four primary sources yielded 60 conduct rules, 74 chapter 9 rules, State Bar rules and examiner rules. The 396 opinion records use the earlier saved publications. The additional discovery text comes from chapter 2 updated December 16.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For a fee deposit compare the governing 1.5, 1.15 and 1.15A with the proposal, including proposed additions 1.15B and 1.15C. For client records sought in litigation use the separate disclosure and protection provisions of MCR 2.302.

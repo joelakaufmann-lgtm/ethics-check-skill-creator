@@ -3,15 +3,15 @@ type: Checklist
 title: Scotland (United Kingdom)
 description: Distinguish solicitor advocates from Faculty members and classify the complaint.
 tags: [ethics, international, text-edition, gbr-sct]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-gbr-sct-build-notes
+  - id: example-skills-ethics-check-gbr-sct-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-gbr-sct/BUILD-NOTES.md
     title: Scotland (United Kingdom) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 99438bdd00daa9e7b3fc46b351fb3cf6203b32d3cfaf569c4dee75dc730fe8d8
-    last_checked: 2026-12-18
+    sha256: c392e229ea0d39d8ce96e7340d49bd261fb02736222ef6b0aa62f141947014cb
+    last_checked: 2026-12-20
   - id: references-international-gbr-sct
     kind: authorised-local
     resource: ../references/international/gbr-sct.md
@@ -57,7 +57,7 @@ Distinguish solicitor advocates from Faculty members and classify the complaint.
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** Direct solicitor rule pages opened for confidentiality, conflicts, accounts and custody. Check separate Faculty rules for advocates. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Faculty of Advocates - admission, direct access and disciplinary rules (12 documents)](../../example-skills/ethics-check-gbr-sct/references/advocates-admission-discipline.md) · admission-discipline · advocates
 - [Faculty of Advocates - Guide to the Professional Conduct of Advocates (2 documents)](../../example-skills/ethics-check-gbr-sct/references/advocates-code.md) · code · advocates
@@ -70,6 +70,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Scotland - client money and accounts rules for solicitors (gap and related documents) (3 documents)](../../example-skills/ethics-check-gbr-sct/references/solicitors-client-money.md) · client-money · solicitors
 - [Law Society of Scotland - Practice Rules 2011 (gap) and related official documents (3 documents)](../../example-skills/ethics-check-gbr-sct/references/solicitors-code.md) · code · solicitors
 - [Scotland - regulator guidance for solicitors (2 documents)](../../example-skills/ethics-check-gbr-sct/references/solicitors-guidance.md) · guidance · solicitors
+- [Scottish solicitors · Conduct and accounts](../../example-skills/ethics-check-gbr-sct/references/publication-check.md) · source-review · solicitors
 
 **Not bundled.** 13 items are listed in the [build notes](../../example-skills/ethics-check-gbr-sct/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

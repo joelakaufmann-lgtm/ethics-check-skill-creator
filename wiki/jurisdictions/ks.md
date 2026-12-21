@@ -3,15 +3,15 @@ type: Checklist
 title: Kansas
 description: Trace older references to Rule 226 through the renumbering record.
 tags: [ethics, us, complete, ks]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ks-build-notes
+  - id: example-skills-ethics-check-ks-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ks/BUILD-NOTES.md
     title: Kansas build notes
-    pinpoint: Sources, edition and coverage
-    sha256: e1557646758f83d49819783c0b54cf9276d20fa31091de2eb7780321720ee666
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 1a470a1ce265ca311b56179968e19b015c1c829ba7604f4f271e7efd95400b8d
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Kansas
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ks](../../example-skills/ethics-check-ks/SKILL.md) · [Build notes](../../example-skills/ethics-check-ks/BUILD-NOTES.md)
 
 Read the recodification record before using a historical rule number. Two local conflict opinions address relationships between government office and law practice. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[K.S.A. 60-426a](https://ksrevisor.gov/statutes/chapters/ch60/060_004_0026a.html) — Read the privilege in 60-426 before applying the waiver provisions in 60-426a. Check the scope of a party agreement and any court order.
+
+**Source basis.** The fresh 712-page 2026 court rulebook reproduced the saved extracts. The compilation ends January 1, 2026. The additional two Revisor sections include the statutory history and exclude annotations.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ks/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -68,3 +76,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Iowa](ia.md) · [Nebraska](ne.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Rule 240 history](https://kscourts.gov/KSCourts/media/KsCourts/Rules/Rule-240-Prefatory-Rule.pdf?ext=.pdf#page=1) — The court identifies January 1, 2021 as the renumbering of 226 to 240 without amendment. Carry that mapping into older opinions, then check the individual KRPC provision for later amendments.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ks/BUILD-NOTES.md#december-20-2026-source-review)

@@ -13,6 +13,7 @@ DATA = dict(
 5. **ABA Model Rules and comments** — interpretive only, and only where Kentucky is silent or ambiguous. Kentucky has rules without a Model Rule number (for example SCR 3.130(1.19), (4.5), (4.6), (5.7) and the 7.01 to 7.60 series).
 6. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.""",
     files="""| [Recusal review](references/recusal.md) | Kentucky Supreme Court review of JE-101. | Read pp. 5–6 and footnote 6 for staff isolation and disclosure. |
+| `transition.md` | All 66 numbered conduct provisions mapped to Order 2026-42. | Verify the date and separate treatment of definitions. |
 | `future-order-2027.md` | Full Kentucky Supreme Court Order 2026-42. | Only for future amendments, effective July 1, 2027. Verify later orders before use. |
 | `rpc.md` | 64 unconfirmed SCR 3.130 rules, Preamble and Scope. | Check the header and omitted Commentary. |
 | [Safekeeping](references/safekeeping.md) | SCR 3.130(1.15)(a)–(e), amendment dates, the deletion of 2.2 and law-related services under 5.8. | Client property, fees, third-party claims and historical intermediary questions. |

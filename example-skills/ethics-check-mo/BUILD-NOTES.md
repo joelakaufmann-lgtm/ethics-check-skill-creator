@@ -78,3 +78,23 @@ The limited reuse basis for these official rulings or court enactments is the go
 ## Advisory opinion review
 
 [Missouri Supreme Court Advisory Committee, Formal Opinion 127](https://mo-legal-ethics.org/formal-opinion/127/) — Read 127 with 115 on electronic copies, originals and client ownership. Eight binding formal opinions are included. Check for Supreme Court review under Rule 5.30(b). Verify the unconfirmed Descrybe copies of Rules 4, 5 and 8 independently. Informal advice and website commentary remain external.
+
+## December 20, 2026 source review
+
+**Comparison.** [Formal opinion directory](https://mo-legal-ethics.org/formal-opinions-search/) — All 13 formal identifiers match the directory, 115 and 117–128. No 116 entry appeared. The directory does not validate the connector’s Rule 4 sequence. Verify the court text before quoting.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 4-1.6](references/rpc.md) · line 346 |
+| Current clients | [Rule 4-1.7](references/rpc.md) · line 414 |
+| Safekeeping | [Rule 4-1.15](references/rpc.md) · line 1002 |
+
+Unconfirmed connector text.
+
+## U.S. rebuild
+
+[RSMo 491.060](https://revisor.mo.gov/main/OneSection.aspx?section=491.060) — For attorney testimony start with subdivision (3), then check client consent and the precise exceptions. Evaluate the separate duty of confidentiality under Rule 4-1.6.
+
+Rebuilt the archived connector text of Rule 4. A separate retrieval of all 16 chunks for 4-1.145 and 4-1.15 matched after whitespace normalization. The additional statute is from the Revisor. These checks do not establish a fresh edition of all court rules.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For a dispute involving client funds identify the account under 4-1.145 and then check the duties and records in 4-1.15. For testimony and discovery, check judicial treatment of the statute independently.

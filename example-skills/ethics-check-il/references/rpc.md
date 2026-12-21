@@ -1,6 +1,6 @@
 # Illinois Rules of Professional Conduct of 2010 (Illinois Supreme Court Rules, Article VIII)
 
-**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current November 19, 2026", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules (https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf), retrieved 2026-12-09.
+**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current December 16, 2026", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules (https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf), retrieved 2026-12-20.
 
 **Extraction:** embedded PDF text via `pdftotext -layout`. No OCR. Rule text, comments and amendment histories are verbatim; only page numbers and page breaks were removed, and `## Rule` markers were added above each rule heading.
 
@@ -9,13 +9,14 @@ The Illinois Rules follow ABA Model Rule numbering with Illinois-specific text a
 ---
 
        Article VIII. Illinois Rules of Professional Conduct of 2010
-                                Preamble: a Lawyer’s Responsibilities
+                             Preamble: a Lawyer’s Responsibilities
     [1] A lawyer, as a member of the legal profession, is a representative of clients, an officer of
 the legal system and a public citizen having special responsibility for the quality of justice.
     [2] As a representative of clients, a lawyer performs various functions. As advisor, a lawyer
 provides a client with an informed understanding of the client’s legal rights and obligations and
 explains their practical implications. As advocate, a lawyer zealously asserts the client’s position
 under the rules of the adversary system. As negotiator, a lawyer seeks a result advantageous to the
+
 client but consistent with requirements of honest dealings with others. As an evaluator, a lawyer
 acts by examining a client’s legal affairs and reporting about them to the client or to others.
     [3] In addition to these representational functions, a lawyer may serve as a third-party neutral,
@@ -37,7 +38,6 @@ and public officials. While it is a lawyer’s duty, when necessary, to challeng
 official action, it is also a lawyer’s duty to uphold legal process.
     [6] As a public citizen, a lawyer should seek improvement of the law, access to the legal
 system, the administration of justice and the quality of service rendered by the legal profession.
-
 As a member of a learned profession, a lawyer should cultivate knowledge of the law beyond its
 use for clients, employ that knowledge in reform of the law and work to strengthen legal education.
 In addition, a lawyer should further the public’s understanding of and confidence in the rule of law
@@ -58,28 +58,28 @@ registration with the Illinois Attorney Registration and Disciplinary Commission
 approximate amount of his or her pro bono legal service and the approximate amount of qualified
 monetary contributions. See also Committee Comment (June 14, 2006) to Illinois Supreme Court
 Rule 756(f).
-    [6B] The absence from the Illinois Rules of a counterpart to ABA Model Rule 6.1 regarding
+
+     [6B] The absence from the Illinois Rules of a counterpart to ABA Model Rule 6.1 regarding
 pro bono and public service should not be interpreted as limiting the responsibility of lawyers to
 render uncompensated service in the public interest. Rather, the rationale is that this responsibility
 is not appropriate for disciplinary rules because it is not possible to articulate an appropriate
 disciplinary standard regarding pro bono and public service.
-    [7] Many of a lawyer’s professional responsibilities are prescribed in the Rules of Professional
+     [7] Many of a lawyer’s professional responsibilities are prescribed in the Rules of Professional
 Conduct, as well as substantive and procedural law. However, a lawyer is also guided by personal
 conscience and the approbation of professional peers. A lawyer should strive to attain the highest
 level of skill, to improve the law and the legal profession and to exemplify the legal profession’s
 ideals of public service.
-    [8] A lawyer’s responsibilities as a representative of clients, an officer of the legal system and
+     [8] A lawyer’s responsibilities as a representative of clients, an officer of the legal system and
 a public citizen are usually harmonious. Thus, when an opposing party is well represented, a lawyer
 can be a zealous advocate on behalf of a client and at the same time assume that justice is being
 done. So also, a lawyer can be sure that preserving client confidences ordinarily serves the public
 interest because people are more likely to seek legal advice, and thereby heed their legal
 obligations, when they know their communications will be private.
-    [9] In the nature of law practice, however, conflicting responsibilities are encountered.
+     [9] In the nature of law practice, however, conflicting responsibilities are encountered.
 Virtually all difficult ethical problems arise from conflict between a lawyer’s responsibilities to
 clients, to the legal system and to the lawyer’s own interest in remaining an ethical person while
 earning a satisfactory living. The Rules of Professional Conduct often prescribe terms for resolving
 such conflicts. Within the framework of these Rules, however, many difficult issues of
-
 professional discretion can arise. Such issues must be resolved through the exercise of sensitive
 professional and moral judgment guided by the basic principles underlying the Rules. These
 principles include the lawyer’s obligation zealously to protect and pursue a client’s legitimate
@@ -100,8 +100,9 @@ government. The profession has a responsibility to assure that its regulations a
 public interest and not in furtherance of parochial or self-interested concerns of the bar. Every
 lawyer is responsible for observance of the Rules of Professional Conduct. A lawyer should also
 aid in securing their observance by other lawyers. Neglect of these responsibilities compromises
+
 the independence of the profession and the public interest which it serves.
-     [13] Lawyers play a vital role in the preservation of society. The fulfillment of this role requires
+    [13] Lawyers play a vital role in the preservation of society. The fulfillment of this role requires
 an understanding by lawyers of their relationship to our legal system. The Rules of Professional
 Conduct, when properly applied, serve to define that relationship.
 
@@ -120,7 +121,6 @@ in compliance with the Rules.
     [15] The Rules presuppose a larger legal context shaping the lawyer’s role. That context
 includes court rules and statutes relating to matters of licensure, laws defining specific obligations
 of lawyers and substantive and procedural law in general. The Comments are sometimes used to
-
 alert lawyers to their responsibilities under such other law.
     [16] Compliance with the Rules, as with all law in an open society, depends primarily upon
 understanding and voluntary compliance, secondarily upon reinforcement by peer and public
@@ -141,6 +141,7 @@ responsibilities of government lawyers may include authority concerning legal ma
 ordinarily reposes in the client in private client-lawyer relationships. For example, a lawyer for a
 government agency may have authority on behalf of the government to decide upon settlement or
 whether to appeal from an adverse judgment. Such authority in various respects is generally vested
+
 in the attorney general and the state’s attorney in state government, and their federal counterparts,
 and the same may be true of other government law officers. Also, lawyers under the supervision
 of these officers may be authorized to represent several government agencies in intragovernmental
@@ -162,7 +163,6 @@ lawyers and to provide a structure for regulating conduct through disciplinary a
 not designed to be a basis for civil liability. Furthermore, the purpose of the Rules can be subverted
 when they are invoked by opposing parties as procedural weapons. The fact that a Rule is a just
 basis for a lawyer’s self-assessment, or for sanctioning a lawyer under the administration of a
-
 disciplinary authority, does not imply that an antagonist in a collateral proceeding or transaction
 has standing to seek enforcement of the Rule. Nevertheless, since the Rules do establish standards
 of conduct by lawyers, a lawyer’s violation of a Rule may be evidence of breach of the applicable
@@ -178,13 +178,15 @@ is authoritative.
 ## Rule 1.0
 
 RULE 1.0: TERMINOLOGY
-     (a) “Belief” or “believes” denotes that the person involved actually supposed the fact in
+    (a) “Belief” or “believes” denotes that the person involved actually supposed the fact in
 question to be true. A person’s belief may be inferred from circumstances.
-     (b) “Confirmed in writing,” when used in reference to the informed consent of a person,
+    (b) “Confirmed in writing,” when used in reference to the informed consent of a person,
 denotes informed consent that is given in writing by the person or a writing that a lawyer promptly
 transmits to the person confirming an oral informed consent. See paragraph (e) for the definition
 of “informed consent.” If it is not feasible to obtain or transmit the writing at the time the person
 gives informed consent, then the lawyer must obtain or transmit it within a reasonable time
+
+
 thereafter.
      (c) “Firm” or “law firm” denotes a lawyer or lawyers in a law partnership, professional
 corporation, sole proprietorship or other association authorized to practice law; or lawyers
@@ -205,27 +207,25 @@ conduct of a reasonably prudent and competent lawyer.
 that the lawyer believes the matter in question and that the circumstances are such that the belief
 is reasonable.
      (j) “Reasonably should know” when used in reference to a lawyer denotes that a lawyer of
-
 reasonable prudence and competence would ascertain the matter in question.
-    (k) “Screened” denotes the isolation of a lawyer from any participation in a matter through the
+     (k) “Screened” denotes the isolation of a lawyer from any participation in a matter through the
 timely imposition of procedures within a firm that are reasonably adequate under the circumstances
 to protect information that the isolated lawyer is obligated to protect under these Rules or other
 law.
-    (l) “Substantial” when used in reference to degree or extent denotes a material matter of clear
+     (l) “Substantial” when used in reference to degree or extent denotes a material matter of clear
 and weighty importance.
-    (m) “Tribunal” denotes a court, an arbitrator in a binding arbitration proceeding or a legislative
+     (m) “Tribunal” denotes a court, an arbitrator in a binding arbitration proceeding or a legislative
 body, administrative agency or other body acting in an adjudicative capacity. A legislative body,
 administrative agency or other body acts in an adjudicative capacity when a neutral official, after
 the presentation of evidence or legal argument by a party or parties, will render a binding legal
 judgment directly affecting a party’s interests in a particular matter.
-    (n) “Writing” or “written” denotes a tangible or electronic record of a communication or
+     (n) “Writing” or “written” denotes a tangible or electronic record of a communication or
 representation, including handwriting, typewriting, printing, photostating, photography, audio or
 video recording and electronic communications. A “signed” writing includes an electronic sound,
 symbol or process attached to or logically associated with a writing and executed or adopted by a
 person with the intent to sign the writing.
 
-    Adopted July 1, 2009, effective January 1, 2010; amended Oct. 15, 2015, eff. Jan. 1, 2016.
-
+   Adopted July 1, 2009, effective January 1, 2010; amended Oct. 15, 2015, eff. Jan. 1, 2016.
 
 Comment
 Confirmed in Writing
@@ -246,7 +246,6 @@ they have mutual access to information concerning the clients they serve. Furthe
 relevant in doubtful cases to consider the underlying purpose of the Rule that is involved. A group
 of lawyers could be regarded as a firm for purposes of the Rule that the same lawyer should not
 represent opposing parties in litigation, while it might not be so regarded for purposes of the Rule
-
 that information acquired by one lawyer is attributed to another.
     [3] With respect to the law department of an organization, including the government, there is
 ordinarily no question that the members of the department constitute a firm within the meaning of
@@ -265,6 +264,7 @@ characterized as such under the substantive or procedural law of the applicable 
 a purpose to deceive. This does not include merely negligent misrepresentation or negligent failure
 to apprise another of relevant information. For purposes of these Rules, it is not necessary that
 anyone has suffered damages or relied on the misrepresentation or failure to inform.
+
 
 Informed Consent
     [6] Many of the Rules of Professional Conduct require the lawyer to obtain the informed
@@ -287,7 +287,6 @@ include whether the client or other person is experienced in legal matters gener
 decisions of the type involved, and whether the client or other person is independently represented
 by other counsel in giving the consent. Normally, such persons need less information and
 explanation than others, and generally a client or other person who is independently represented
-
 by other counsel in giving the consent should be assumed to have given informed consent.
     [7] Obtaining informed consent will usually require an affirmative response by the client or
 other person. In general, a lawyer may not assume consent from a client’s or other person’s silence.
@@ -308,6 +307,7 @@ should be informed that the screening is in place and that they may not communic
 personally disqualified lawyer with respect to the matter. Additional screening measures that are
 appropriate for the particular matter will depend on the circumstances. To implement, reinforce
 and remind all affected lawyers of the presence of the screening, it may be appropriate for the firm
+
 to undertake such procedures as a written undertaking by the screened lawyer to avoid any
 communication with other firm personnel and any contact with any firm files or other information,
 including information in electronic form, relating to the matter, written notice and instructions to
@@ -352,6 +352,7 @@ Competent representation can also be provided through the association of a lawye
 competence in the field in question.
     [3] In an emergency a lawyer may give advice or assistance in a matter in which the lawyer
 does not have the skill ordinarily required where referral to or consultation or association with
+
 another lawyer would be impractical. Even in an emergency, however, assistance should be limited
 to that reasonably necessary in the circumstances, for ill-considered action under emergency
 conditions can jeopardize the client’s interest.
@@ -369,9 +370,8 @@ An agreement between the lawyer and the client regarding the scope of the repres
 limit the matters for which the lawyer is responsible. See Rule 1.2(c).
 
 Retaining Or Contracting With Other Lawyers
-   [6] Before a lawyer retains or contracts with other lawyers outside the lawyer’s own firm to
+    [6] Before a lawyer retains or contracts with other lawyers outside the lawyer’s own firm to
 provide or assist in the provision of legal services to a client, the lawyer should ordinarily obtain
-
 informed consent from the client and must reasonably believe that the other lawyers’ services will
 contribute to the competent and ethical representation of the client. See also Rules 1.2(e) and
 Comment [15], 1.4, 1.5(f), 1.6, and 5.5(a). The reasonableness of the decision to retain or contract
@@ -393,6 +393,7 @@ engage in continuing study and education and comply with all continuing legal ed
 requirements to which the lawyer is subject.
 
    Adopted July 1, 2009, effective January 1, 2010; amended Oct. 15, 2015, eff. Jan. 1, 2016; amended
+
    July 6, 2023, eff. immediately.
 
 
@@ -415,12 +416,11 @@ circumstances and the client gives informed consent.
 knows is criminal or fraudulent, but a lawyer may
         (1) discuss the legal consequences of any proposed course of conduct with a client,
         (2) counsel or assist a client to make a good-faith effort to determine the validity, scope,
-
-   meaning or application of the law, and
-       (3) counsel or assist a client in conduct expressly permitted by Illinois law that may violate
-   or conflict with federal or other law, as long as the lawyer advises the client about that federal
-   or other law and its potential consequences.
-   (e) After accepting employment on behalf of a client, a lawyer shall not thereafter delegate to
+    meaning or application of the law, and
+        (3) counsel or assist a client in conduct expressly permitted by Illinois law that may violate
+    or conflict with federal or other law, as long as the lawyer advises the client about that federal
+    or other law and its potential consequences.
+    (e) After accepting employment on behalf of a client, a lawyer shall not thereafter delegate to
 another lawyer not in the lawyer’s firm the responsibility for performing or completing that
 employment, without the client’s informed consent.
 
@@ -437,6 +437,7 @@ about such decisions. With respect to the means by which the client’s objectiv
 the lawyer shall consult with the client as required by Rule 1.4(a)(2) and may take such action as
 is impliedly authorized to carry out the representation.
     [2] On occasion, however, a lawyer and a client may disagree about the means to be used to
+
 accomplish the client’s objectives. Clients normally defer to the special knowledge and skill of
 their lawyer with respect to the means to be used to accomplish their objectives, particularly with
 respect to technical, legal and tactical matters. Conversely, lawyers usually defer to the client
@@ -457,7 +458,6 @@ revoke such authority at any time.
 to abide by the client’s decisions is to be guided by reference to Rule 1.14.
 
 Independence from Client’s Views or Activities
-
     [5] Legal representation should not be denied to people who are unable to afford legal services,
 or whose cause is controversial or the subject of popular disapproval. By the same token,
 representing a client does not constitute approval of the client’s views or activities.
@@ -478,6 +478,8 @@ to handle a common and typically uncomplicated legal problem, the lawyer and cli
 that the lawyer’s services will be limited to a brief telephone consultation. Such a limitation,
 however, would not be reasonable if the time allotted was not sufficient to yield advice upon which
 the client could rely. Although an agreement for a limited representation does not exempt a lawyer
+
+
 from the duty to provide competent representation, the limitation is a factor to be considered when
 determining the legal knowledge, skill, thoroughness and preparation reasonably necessary for the
 representation. See Rule 1.1.
@@ -498,8 +500,6 @@ passage of the Illinois Compassionate Use of Medical Cannabis Pilot Program Act 
 January 1, 2014. The Act expressly permits the cultivation, distribution, and use of marijuana for
 medical purposes under the conditions stated in the Act. Conduct permitted by the Act may be
 prohibited by the federal Controlled Substances Act, 21 U.S.C. §§801-904 and other law. The
-
-
 conflict between state and federal law makes it particularly important to allow a lawyer to provide
 legal advice and assistance to a client seeking to engage in conduct permitted by Illinois law. In
 providing such advice and assistance, a lawyer shall also advise the client about related federal
@@ -520,6 +520,8 @@ disclosure of information relating to the representation is appropriate. See Rul
 dealings with a beneficiary.
     [13] Paragraph (d) applies whether or not the defrauded party is a party to the transaction.
 Hence, a lawyer must not participate in a transaction to effectuate criminal or fraudulent avoidance
+
+
 of tax liability. Paragraph (d) does not preclude undertaking a criminal defense incident to a general
 retainer for legal services to a lawful enterprise. The last clause of paragraph (d) recognizes that
 determining the validity or interpretation of a statute or regulation may require a course of action
@@ -540,8 +542,6 @@ prevent lawyers from engaging lawyers outside of their firm to stand in for disc
 situations such as personal emergencies, illness or schedule conflicts.
 
    Adopted July 1, 2009, effective January 1, 2010; amended June 14, 2013, eff. July 1, 2013; amended
-
-
    Oct. 15, 2015, eff. Jan. 1, 2016.
 
 
@@ -554,7 +554,7 @@ RULE 1.3: DILIGENCE
 
 
 Comment
-     [1] A lawyer should pursue a matter on behalf of a client despite opposition, obstruction or
+    [1] A lawyer should pursue a matter on behalf of a client despite opposition, obstruction or
 personal inconvenience to the lawyer, and take whatever lawful and ethical measures are required
 to vindicate a client’s cause or endeavor. A lawyer must also act with commitment and dedication
 to the interests of the client and with zeal in advocacy upon the client’s behalf. A lawyer is not
@@ -563,8 +563,10 @@ lawyer may have authority to exercise professional discretion in determining the
 a matter should be pursued. See Rule 1.2. The lawyer’s duty to act with reasonable diligence does
 not require the use of offensive tactics or preclude the treating of all persons involved in the legal
 process with courtesy and respect.
-     [2] A lawyer’s work load must be controlled so that each matter can be handled competently.
-     [3] Perhaps no professional shortcoming is more widely resented than procrastination. A
+    [2] A lawyer’s work load must be controlled so that each matter can be handled competently.
+    [3] Perhaps no professional shortcoming is more widely resented than procrastination. A
+
+
 client’s interests often can be adversely affected by the passage of time or the change of conditions;
 in extreme instances, as when a lawyer overlooks a statute of limitations, the client’s legal position
 may be destroyed. Even when the client’s interests are not affected in substance, however,
@@ -586,8 +588,7 @@ consult with the client about the possibility of appeal before relinquishing res
 matter. See Rule 1.4(a)(2). Whether the lawyer is obligated to prosecute the appeal for the client
 depends on the scope of the representation the lawyer has agreed to provide to the client. See Rule
 1.2.
-
-    [5] To prevent neglect of client matters in the event of a sole practitioner’s death or disability,
+     [5] To prevent neglect of client matters in the event of a sole practitioner’s death or disability,
 the duty of diligence may require that each sole practitioner prepare a plan, in conformity with
 applicable rules, that designates another competent lawyer to review client files, notify each client
 of the lawyer’s death or disability, and determine whether there is a need for immediate protective
@@ -599,16 +600,17 @@ action. See Illinois Supreme Court Rule 776, Appointment of Receiver in Certain 
 ## Rule 1.4
 
 RULE 1.4: COMMUNICATION
-   (a) A lawyer shall:
-       (1) promptly inform the client of any decision or circumstance with respect to which the
-   client’s informed consent, as defined in Rule 1.0(e), is required by these Rules;
-       (2) reasonably consult with the client about the means by which the client’s objectives are
-   to be accomplished;
-       (3) keep the client reasonably informed about the status of the matter;
-       (4) promptly comply with reasonable requests for information; and
-       (5) consult with the client about any relevant limitation on the lawyer’s conduct when the
-   lawyer knows that the client expects assistance not permitted by the Rules of Professional
-   Conduct or other law.
+  (a) A lawyer shall:
+      (1) promptly inform the client of any decision or circumstance with respect to which the
+  client’s informed consent, as defined in Rule 1.0(e), is required by these Rules;
+      (2) reasonably consult with the client about the means by which the client’s objectives are
+  to be accomplished;
+      (3) keep the client reasonably informed about the status of the matter;
+      (4) promptly comply with reasonable requests for information; and
+      (5) consult with the client about any relevant limitation on the lawyer’s conduct when the
+  lawyer knows that the client expects assistance not permitted by the Rules of Professional
+  Conduct or other law.
+
    (b) A lawyer shall explain a matter to the extent reasonably necessary to permit the client to
 make informed decisions regarding the representation.
 
@@ -630,7 +632,6 @@ proposal will be acceptable or unacceptable or has authorized the lawyer to acce
 offer. See Rule 1.2(a).
     [3] Paragraph (a)(2) requires the lawyer to reasonably consult with the client about the means
 to be used to accomplish the client’s objectives. In some situations–depending on both the
-
 importance of the action under consideration and the feasibility of consulting with the client–this
 duty will require consultation prior to taking action. In other circumstances, such as during a trial
 when an immediate decision must be made, the exigency of the situation may require the lawyer
@@ -651,6 +652,7 @@ concerning the objectives of the representation and the means by which they are 
 the extent the client is willing and able to do so. Adequacy of communication depends in part on
 the kind of advice or assistance that is involved. For example, when there is time to explain a
 proposal made in a negotiation, the lawyer should review all important provisions with the client
+
 before proceeding to an agreement. In litigation a lawyer should explain the general strategy and
 prospects of success and ordinarily should consult the client on tactics that are likely to result in
 significant expense or to injure or coerce others. On the other hand, a lawyer ordinarily will not be
@@ -669,9 +671,8 @@ Where many routine matters are involved, a system of limited or occasional repor
 arranged with the client.
 
 Withholding Information
-   [7] In some circumstances, a lawyer may be justified in delaying transmission of information
+    [7] In some circumstances, a lawyer may be justified in delaying transmission of information
 when the client would be likely to react imprudently to an immediate communication. Thus, a
-
 lawyer might withhold a psychiatric diagnosis of a client when the examining psychiatrist indicates
 that disclosure would harm the client. A lawyer may not withhold information to serve the lawyer’s
 own interest or convenience or the interests or convenience of another person. Rules or court orders
@@ -694,9 +695,10 @@ of a fee include the following:
         (3) the fee customarily charged in the locality for similar legal services;
         (4) the amount involved and the results obtained;
         (5) the time limitations imposed by the client or by the circumstances;
-        (6) the nature and length of the professional relationship with the client;
-        (7) the experience, reputation, and ability of the lawyer or lawyers performing the services;
-    and
+
+         (6) the nature and length of the professional relationship with the client;
+         (7) the experience, reputation, and ability of the lawyer or lawyers performing the services;
+   and
         (8) whether the fee is fixed, contingent, or some type of retainer.
     (b) The scope of the representation and the basis or rate of the fee and expenses for which the
 client will be responsible shall be communicated to the client, preferably in writing, before or
@@ -714,70 +716,70 @@ client’s right to obtain a refund of unearned or unreasonable fees is prohibit
     fee may not be deposited in the lawyer’s client trust account.
         (2) Contingent Fees: A fee may be contingent on the outcome of the matter for which the
     service is rendered, except in a matter in which a contingent fee is prohibited by paragraph (c)
+    or other law. A contingent fee agreement shall be in a writing signed by the client and shall
+    state the method by which the fee is to be determined, including the percentage or percentages
+    that shall accrue to the lawyer in the event of settlement, trial or appeal; litigation and other
+    expenses to be deducted from the recovery; and whether such expenses are to be deducted
+    before or after the contingent fee is calculated. The agreement must clearly notify the client of
+    any expenses for which the client will be liable whether or not the client is the prevailing party.
+    Upon conclusion of a contingent fee matter, the lawyer shall provide the client with a written
+    statement stating the outcome of the matter and, if there is a recovery, showing the remittance
+    to the client and the method of its determination.
+        (3) Engagement Retainers: An engagement retainer, also described as a “general,”
+    “classic,” or “true” retainer, is a fixed sum of money paid by a client to the lawyer to ensure a
+    lawyer’s availability during a specified period of time or for a specified matter. Funds
+    received as an engagement retainer are earned when paid and immediately become property
+    of the lawyer, regardless of whether the lawyer ever actually performs any services for the
+    client. A lawyer is compensated separately for any legal services actually rendered by the
+    lawyer. Funds received as an engagement retainer may not be deposited into a client trust
+    account.
+        (4) Security Retainers: A security retainer, also referred to as a “security payment
+    retainer,” describes funds paid to the lawyer intended to secure payment of fees and expenses
+    for future services and costs the lawyer is expected to perform or incur. Funds received as a
+    security retainer remain the property of the client and, therefore, must be deposited in a client
 
-or other law. A contingent fee agreement shall be in a writing signed by the client and shall
-state the method by which the fee is to be determined, including the percentage or percentages
-that shall accrue to the lawyer in the event of settlement, trial or appeal; litigation and other
-expenses to be deducted from the recovery; and whether such expenses are to be deducted
-before or after the contingent fee is calculated. The agreement must clearly notify the client of
-any expenses for which the client will be liable whether or not the client is the prevailing party.
-Upon conclusion of a contingent fee matter, the lawyer shall provide the client with a written
-statement stating the outcome of the matter and, if there is a recovery, showing the remittance
-to the client and the method of its determination.
-    (3) Engagement Retainers: An engagement retainer, also described as a “general,”
-“classic,” or “true” retainer, is a fixed sum of money paid by a client to the lawyer to ensure a
-lawyer’s availability during a specified period of time or for a specified matter. Funds
-received as an engagement retainer are earned when paid and immediately become property
-of the lawyer, regardless of whether the lawyer ever actually performs any services for the
-client. A lawyer is compensated separately for any legal services actually rendered by the
-lawyer. Funds received as an engagement retainer may not be deposited into a client trust
-account.
-    (4) Security Retainers: A security retainer, also referred to as a “security payment
-retainer,” describes funds paid to the lawyer intended to secure payment of fees and expenses
-for future services and costs the lawyer is expected to perform or incur. Funds received as a
-security retainer remain the property of the client and, therefore, must be deposited in a client
-trust account and kept separate from the lawyer’s own property until the lawyer applies the
-retainer to charges for services that are actually rendered. The term “security retainer” should
-be used in any written agreement describing the retainer.
-    (5) Special Purpose Retainers: A special purpose retainer, also referred to as an “advance
-payment retainer,” describes funds paid to the lawyer intended by the client to be present
-payment to the lawyer in exchange for the commitment to provide legal services in the future
-and may be used only when necessary to accomplish some purpose for the client that cannot
-be accomplished by using a security retainer. Ownership of a special purpose retainer passes
-to the lawyer immediately upon payment and is generally the lawyer’s property and,
-therefore, may not be deposited in the lawyer’s client trust account. An agreement for a
-special purpose retainer shall be in a writing signed by the client that uses the term “special
-purpose retainer” to describe the retainer, and states the following:
-         (i) the special purpose for the special purpose retainer and an explanation as to why it
-    is advantageous to the client;
-         (ii) that the retainer will not be held in a client trust account, that it will become the
-    property of the lawyer upon payment, and that it will be deposited in the lawyer’s general
-    account;
-         (iii) the manner in which the retainer will be applied for services rendered and
-    expenses incurred;
-         (iv) that any portion of the retainer that is not earned or required for expenses will be
-    refunded to the client; and
+  trust account and kept separate from the lawyer’s own property until the lawyer applies the
+  retainer to charges for services that are actually rendered. The term “security retainer” should
+  be used in any written agreement describing the retainer.
+       (5) Special Purpose Retainers: A special purpose retainer, also referred to as an “advance
+  payment retainer,” describes funds paid to the lawyer intended by the client to be present
+  payment to the lawyer in exchange for the commitment to provide legal services in the future
+  and may be used only when necessary to accomplish some purpose for the client that cannot
+  be accomplished by using a security retainer. Ownership of a special purpose retainer passes
+  to the lawyer immediately upon payment and is generally the lawyer’s property and,
+  therefore, may not be deposited in the lawyer’s client trust account. An agreement for a
+  special purpose retainer shall be in a writing signed by the client that uses the term “special
+  purpose retainer” to describe the retainer, and states the following:
+            (i) the special purpose for the special purpose retainer and an explanation as to why it
+       is advantageous to the client;
+            (ii) that the retainer will not be held in a client trust account, that it will become the
+       property of the lawyer upon payment, and that it will be deposited in the lawyer’s general
+       account;
+            (iii) the manner in which the retainer will be applied for services rendered and
+       expenses incurred;
+            (iv) that any portion of the retainer that is not earned or required for expenses will be
+       refunded to the client; and
+            (v) that the client has the option to employ a security retainer, provided, however, that
+       if the lawyer is unwilling to represent the client without receiving a special purpose
+       retainer, the agreement must so state and provide the lawyer’s reasons for that condition.
+  (e) A lawyer shall not enter into an arrangement for, charge, or collect:
+       (1) any fee in a domestic relations matter, the payment or amount of which is contingent
+  upon the securing of a divorce or upon the amount of alimony or support, or property settlement
+  in lieu thereof; or
+       (2) a contingent fee for representing a defendant in a criminal case.
+  (f) A division of a fee between lawyers who are not in the same firm may be made only if:
+       (1) the division is in proportion to the services performed by each lawyer, or if the primary
+  service performed by one lawyer is the referral of the client to another lawyer and each lawyer
+  assumes joint financial responsibility for the representation;
+       (2) the client agrees to the arrangement, including the share each lawyer will receive, and
+  the agreement is confirmed in writing; and
+       (3) the total fee is reasonable.
 
-             (v) that the client has the option to employ a security retainer, provided, however, that
-        if the lawyer is unwilling to represent the client without receiving a special purpose
-        retainer, the agreement must so state and provide the lawyer’s reasons for that condition.
-   (e) A lawyer shall not enter into an arrangement for, charge, or collect:
-        (1) any fee in a domestic relations matter, the payment or amount of which is contingent
-   upon the securing of a divorce or upon the amount of alimony or support, or property settlement
-   in lieu thereof; or
-        (2) a contingent fee for representing a defendant in a criminal case.
-   (f) A division of a fee between lawyers who are not in the same firm may be made only if:
-        (1) the division is in proportion to the services performed by each lawyer, or if the primary
-   service performed by one lawyer is the referral of the client to another lawyer and each lawyer
-   assumes joint financial responsibility for the representation;
-        (2) the client agrees to the arrangement, including the share each lawyer will receive, and
-   the agreement is confirmed in writing; and
-        (3) the total fee is reasonable.
-
-       Adopted July 1, 2009, effective January 1, 2010; amended Mar. 1, 2023, eff. July 1, 2023.
+      Adopted July 1, 2009, effective January 1, 2010; amended Mar. 1, 2023, eff. July 1, 2023.
 
 
 Comment
+
 Reasonableness of Fee and Expenses
     [1] Paragraph (a) requires that lawyers charge fees that are reasonable under the circumstances.
 The factors specified in (1) through (8) are not exclusive. Nor will each factor be relevant in each
@@ -797,8 +799,6 @@ nature of the legal services to be provided, the basis, rate or total amount of 
 and to what extent the client will be responsible for any costs, expenses or disbursements in the
 course of the representation. A written statement concerning the terms of the engagement reduces
 the possibility of misunderstanding.
-
-
     [3] Fixed fees are generally not subject to the obligation to refund any portion to the client if
 the lawyer completes the agreed-upon services; however, fixed fees are subject, like any other
 fees, to the reasonableness standard of paragraph (a) of this Rule, and when circumstances so
@@ -821,6 +821,7 @@ matter. This type of retainer is earned when paid and immediately becomes proper
 lawyer, regardless of whether the lawyer ever actually performs any services for the client. The
 second, a “security” retainer, secures payment for future services and expenses, and must be
 deposited in a client trust account pursuant to Rule 1.15B(b). Funds in a security retainer remain
+
 the property of the client until applied for services rendered or expenses incurred. Any unapplied
 funds are refunded to the client. Any written retainer agreement should clearly define the kind of
 retainer being paid. If the parties agree that the client will pay a security retainer, that term
@@ -841,7 +842,6 @@ special purpose retainer is distinguished from a fixed fee (also described as a 
 sum” fee), where the lawyer agrees to provide a specific service (e.g., defense of a criminal
 charge, a real estate closing, or preparation of a will or trust) for a fixed amount. Unlike a special
 purpose retainer, a fixed fee is generally not subject to the obligation to refund any portion to the
-
 client, although a fixed fee is subject, like all fees, to the requirement of Rule 1.5(a) that a lawyer
 may not charge or collect an unreasonable fee.
     [7] The type of retainer that is appropriate will depend on the circumstances of each case, and
@@ -863,6 +863,7 @@ essential qualities of a business transaction with the client.
 arrangements, so long as the fee charged or collected is reasonable for the services performed as
 allowed under Rule 1.5. Where appropriate, lawyers should consider alternative arrangements to
 deliver affordable representation. In structuring any fee agreement, lawyers should strive to make
+
 the cost of legal services transparent and predictable, with the goal of reducing misunderstandings
 and avoiding fee disputes with clients.
     [9] An agreement may not be made whose terms might induce the lawyer improperly to curtail
@@ -881,7 +882,6 @@ or support or property settlement to be obtained. This provision does not preclu
 contingent fee for legal representation in connection with the recovery of postjudgment balances
 due under support, alimony or other financial orders because such contracts do not implicate the
 same policy concerns.
-
 
 Division of Fee
      [11] A division of fee is a single billing to a client covering the fee of two or more lawyers
@@ -903,6 +903,8 @@ work done when lawyers were previously associated in a law firm, or payments mad
 a separation or retirement agreement.
 
 Disputes over Fees
+
+
      [13] If a procedure has been established for resolution of fee disputes, such as an arbitration or
 mediation procedure established by law or rule, the lawyer must comply with the procedure when
 it is mandatory, and, even when it is voluntary, the lawyer should conscientiously consider
@@ -926,7 +928,6 @@ lawyer reasonably believes necessary:
         (1) to prevent the client from committing a crime in circumstances other than those
     specified in paragraph (c);
         (2) to prevent the client from committing fraud that is reasonably certain to result in
-
     substantial injury to the financial interests or property of another and in furtherance of which
     the client has used or is using the lawyer’s services;
         (3) to prevent, mitigate or rectify substantial injury to the financial interests or property of
@@ -946,6 +947,7 @@ harm.
     (d) Information received by a lawyer participating in a meeting or proceeding with a trained
 intervener or panel of trained interveners of an approved lawyers’ assistance program, or in an
 intermediary program approved by a circuit court in which nondisciplinary complaints against
+
 judges or lawyers can be referred, and information contained in communications between a user
 of an intermediary connecting service (ICS) and the ICS for purposes of the user seeking or
 obtaining a connection with a lawyer for the rendition of legal services or for the ICS facilitating
@@ -967,7 +969,6 @@ client and Rules 1.8(b) and 1.9(c)(1) for the lawyer’s duties with respect to 
 information to the disadvantage of clients and former clients.
     [2] A fundamental principle in the client-lawyer relationship is that, in the absence of the
 client’s informed consent, the lawyer must not reveal information relating to the representation.
-
 See Rule 1.0(e) for the definition of informed consent. This contributes to the trust that is the
 hallmark of the client-lawyer relationship. The client is thereby encouraged to seek legal assistance
 and to communicate fully and frankly with the lawyer even as to embarrassing or legally damaging
@@ -988,6 +989,7 @@ not disclose such information except as authorized or required by the Rules of P
 Conduct or other law. See also Scope.
     [4] Paragraph (a) prohibits a lawyer from revealing information relating to the representation
 of a client. This prohibition also applies to disclosures by a lawyer that do not in themselves reveal
+
 protected information but could reasonably lead to the discovery of such information by a third
 person. A lawyer’s use of a hypothetical to discuss issues relating to the representation is
 permissible so long as there is no reasonable likelihood that the listener will be able to ascertain
@@ -1004,11 +1006,10 @@ that particular information be confined to specified lawyers.
 
 
 Disclosure Adverse to Client
-    [6] Although the public interest is usually best served by a strict rule requiring lawyers to
+     [6] Although the public interest is usually best served by a strict rule requiring lawyers to
 preserve the confidentiality of information relating to the representation of their clients, the
 confidentiality rule is subject to limited exceptions. Paragraph (c) recognizes the overriding value
 of life and physical integrity and requires disclosure reasonably necessary to prevent reasonably
-
 certain death or substantial bodily harm. Such harm is reasonably certain to occur if it will be
 suffered imminently or if there is a present and substantial threat that a person will suffer such
 harm at a later date if the lawyer fails to take action necessary to eliminate the threat. Thus, a
@@ -1029,12 +1030,13 @@ result in substantial injury to the financial or property interests of another a
 which the client has used or is using the lawyer’s services. Such a serious abuse of the client-
 lawyer relationship by the client forfeits the protection of this Rule. The client can, of course,
 prevent such disclosure by refraining from the wrongful conduct. Like paragraph (b)(1), paragraph
+
 (b)(2) does not require the lawyer to reveal the client’s misconduct, but the lawyer may not counsel
 or assist the client in conduct the lawyer knows is criminal or fraudulent. See Rule 1.2(d). See also
 Rule 1.16 with respect to the lawyer’s obligation or right to withdraw from the representation of
 the client in such circumstances, and Rule 1.13(c), which permits the lawyer, where the client is
 an organization, to reveal information relating to the representation in limited circumstances.
-     [8] Paragraph (b)(3) addresses the situation in which the lawyer does not learn of the client’s
+    [8] Paragraph (b)(3) addresses the situation in which the lawyer does not learn of the client’s
 crime or fraud until after it has been consummated. Although the client no longer has the option
 of preventing disclosure by refraining from the wrongful conduct, there will be situations in which
 the loss suffered by the affected person can be prevented, rectified or mitigated. In such situations,
@@ -1042,15 +1044,14 @@ the lawyer may disclose information relating to the representation to the extent
 the affected persons to prevent or mitigate reasonably certain losses or to attempt to recoup their
 losses. Paragraph (b)(3) does not apply when a person who has committed a crime or fraud
 thereafter employs a lawyer for representation concerning that offense.
-     [9] A lawyer’s confidentiality obligations do not preclude a lawyer from securing confidential
+    [9] A lawyer’s confidentiality obligations do not preclude a lawyer from securing confidential
 legal advice about the lawyer’s personal responsibility to comply with these Rules. In most
 situations, disclosing information to secure such advice will be impliedly authorized for the lawyer
 to carry out the representation. Even when the disclosure is not impliedly authorized, paragraph
 (b)(4) permits such disclosure because of the importance of a lawyer’s compliance with the Rules
 of Professional Conduct.
-     [10] Where a legal claim or disciplinary charge alleges complicity of the lawyer in a client’s
+    [10] Where a legal claim or disciplinary charge alleges complicity of the lawyer in a client’s
 conduct or other misconduct of the lawyer involving representation of the client, the lawyer may
-
 respond to the extent the lawyer reasonably believes necessary to establish a defense. The same is
 true with respect to a claim involving the conduct or representation of a former client. Such a
 charge can arise in a civil, criminal, disciplinary or other proceeding and can be based on a wrong
@@ -1070,6 +1071,7 @@ information relating to the representation appears to be required by other law, 
 discuss the matter with the client to the extent required by Rule 1.4. If, however, the other law
 supersedes this Rule and requires disclosure, paragraph (b)(6) permits the lawyer to make such
 disclosures as are necessary to comply with the law.
+
 
 Detection of Conflicts of Interest
     [13] Paragraph (b)(7) recognizes that lawyers in different firms may need to disclose limited
@@ -1092,7 +1094,6 @@ of any disclosure pursuant to paragraph (b)(7). Paragraph (b)(7) also does not a
 of information within a law firm when the disclosure is otherwise authorized, see Comment [5],
 such as when a lawyer in a firm discloses information to another lawyer in the same firm to detect
 and resolve conflicts of interest that could arise in connection with undertaking a new
-
 representation.
     [15] A lawyer may be ordered to reveal information relating to the representation of a client
 by a court or by another tribunal or governmental entity claiming authority pursuant to other law
@@ -1113,6 +1114,7 @@ protective orders or other arrangements should be sought by the lawyer to the fu
 practicable.
     [17] Paragraph (b) permits but does not require the disclosure of information relating to a
 client’s representation to accomplish the purposes specified in paragraphs (b)(1) through (b)(7). In
+
 exercising the discretion conferred by this Rule, the lawyer may consider such factors as the nature
 of the lawyer’s relationship with the client and with those who might be injured by the client, the
 lawyer’s own involvement in the transaction and factors that may extenuate the conduct in
@@ -1134,7 +1136,6 @@ others. Where the client is an organization, the lawyer must also consider the p
 Acting Competently to Preserve Confidentiality
     [18] Paragraph (e) requires a lawyer to act competently to safeguard information relating to
 the representation of a client against unauthorized access by third parties and against inadvertent
-
 or unauthorized disclosure by the lawyer or other persons who are participating in the
 representation of the client or who are subject to the lawyer’s supervision. See Rules 1.1, 5.1 and
 5.3. The unauthorized access to, or the inadvertent or unauthorized disclosure of, information
@@ -1155,6 +1156,7 @@ outside the lawyer’s own firm, see Rule 5.3, Comments [3]-[4].
     [19] When transmitting a communication that includes information relating to the
 representation of a client, the lawyer must take reasonable precautions to prevent the information
 from coming into the hands of unintended recipients. This duty, however, does not require that the
+
 lawyer use special security measures if the method of communication affords a reasonable
 expectation of privacy. Special circumstances, however, may warrant special precautions. Factors
 to be considered in determining the reasonableness of the lawyer’s expectation of confidentiality
@@ -1176,7 +1178,6 @@ Lawyers’ Assistance and Court Intermediary Programs
 by a lawyer while participating in an approved lawyers’ assistance program. Protecting the
 confidentiality of such information encourages law students, lawyers and judges to seek assistance
 through such programs. Without such protection, law students, lawyers and judges may hesitate to
-
 seek assistance, to the detriment of clients and the public. Similarly, lawyers participating in an
 approved intermediary program established by a circuit court to resolve nondisciplinary issues
 among lawyers and judges may receive information about the fitness or conduct of a lawyer or
@@ -1197,6 +1198,7 @@ website is not confidential and could be readily attainable by the public. Alter
 believe that his or her information is protected when that may not be true. By protecting that
 information, the public may be willing to seek representation through an ICS more freely.
     [23] Additionally, paragraph (d) recognizes that an ICS may act as a participating lawyer’s
+
 agent when the ICS is transmitting information between the user and lawyer for purposes of the
 lawyer rendering legal services, for instance, when an ICS provides a system by which a
 participating lawyer may communicate with the client. Consequently, a lawyer must act
@@ -1220,26 +1222,27 @@ RULE 1.7: CONFLICT OF INTEREST: CURRENT CLIENTS
 representation involves a concurrent conflict of interest. A concurrent conflict of interest exists if:
         (1) the representation of one client will be directly adverse to another client; or
         (2) there is a significant risk that the representation of one or more clients will be materially
-
-   limited by the lawyer’s responsibilities to another client, a former client or a third person or by
-   a personal interest of the lawyer.
-   (b) Notwithstanding the existence of a concurrent conflict of interest under paragraph (a), a
+    limited by the lawyer’s responsibilities to another client, a former client or a third person or by
+    a personal interest of the lawyer.
+    (b) Notwithstanding the existence of a concurrent conflict of interest under paragraph (a), a
 lawyer may represent a client if:
-       (1) the lawyer reasonably believes that the lawyer will be able to provide competent and
-   diligent representation to each affected client;
-       (2) the representation is not prohibited by law;
-       (3) the representation does not involve the assertion of a claim by one client against another
-   client represented by the lawyer in the same litigation or other proceeding before a tribunal;
-   and
-       (4) each affected client gives informed consent.
+        (1) the lawyer reasonably believes that the lawyer will be able to provide competent and
+    diligent representation to each affected client;
+        (2) the representation is not prohibited by law;
+        (3) the representation does not involve the assertion of a claim by one client against another
+    client represented by the lawyer in the same litigation or other proceeding before a tribunal;
+    and
+        (4) each affected client gives informed consent.
 
-   Adopted July 1, 2009, effective January 1, 2010.
+    Adopted July 1, 2009, effective January 1, 2010.
 
 
 Comment
 General Principles
     [1] Loyalty and independent judgment are essential elements in the lawyer’s relationship to a
 client. Concurrent conflicts of interest can arise from the lawyer’s responsibilities to another client,
+
+
 a former client or a third person or from the lawyer’s own interests. For specific Rules regarding
 certain concurrent conflicts of interest, see Rule 1.8. For former client conflicts of interest, see
 Rule 1.9. For conflicts of interest involving prospective clients, see Rule 1.18. For a definition of
@@ -1261,7 +1264,6 @@ lawyer’s violation of this Rule. As to whether a client-lawyer relationship ex
 been established, is continuing, see Comment to Rule 1.3 and Scope.
     [4] If a conflict arises after representation has been undertaken, the lawyer ordinarily must
 withdraw from the representation, unless the lawyer has obtained the informed consent of the client
-
 under the conditions of paragraph (b). See Rule 1.16. Where more than one client is involved,
 whether the lawyer may continue to represent any of the clients is determined both by the lawyer’s
 ability to comply with duties owed to the former client and by the lawyer’s ability to represent
@@ -1281,6 +1283,8 @@ Identifying Conflicts of Interest: Directly Adverse
 client without that client’s informed consent. Thus, absent consent, a lawyer may not act as an
 advocate in one matter against a person the lawyer represents in some other matter, even when the
 matters are wholly unrelated. The client as to whom the representation is directly adverse is likely
+
+
 to feel betrayed, and the resulting damage to the client-lawyer relationship is likely to impair the
 lawyer’s ability to represent the client effectively. In addition, the client on whose behalf the
 adverse representation is undertaken reasonably may fear that the lawyer will pursue that client’s
@@ -1302,7 +1306,6 @@ Identifying Conflicts of Interest: Material Limitation
 risk that a lawyer’s ability to consider, recommend or carry out an appropriate course of action for
 the client will be materially limited as a result of the lawyer’s other responsibilities or interests.
 For example, a lawyer asked to represent several individuals seeking to form a joint venture is
-
 likely to be materially limited in the lawyer’s ability to recommend or advocate all possible
 positions that each might take because of the lawyer’s duty of loyalty to the others. The conflict in
 effect forecloses alternatives that would otherwise be available to the client. The mere possibility
@@ -1322,6 +1325,7 @@ Personal Interest Conflicts
 representation of a client. For example, if the probity of a lawyer’s own conduct in a transaction is
 in serious question, it may be difficult or impossible for the lawyer to give a client detached advice.
 Similarly, when a lawyer has discussions concerning possible employment with an opponent of
+
 the lawyer’s client, or with a law firm representing the opponent, such discussions could materially
 limit the lawyer’s representation of the client. In addition, a lawyer may not allow related business
 interests to affect representation, for example, by referring clients to an enterprise in which the
@@ -1343,7 +1347,6 @@ lawyers are associated. See Rule 1.10.
 relationship predates the formation of the client-lawyer relationship. See Rule 1.8(j).
 
 Interest of Person Paying for a Lawyer’s Service
-
     [13] A lawyer may be paid from a source other than the client, including a co-client, if the
 client is informed of that fact and consents and the arrangement does not compromise the lawyer’s
 duty of loyalty or independent judgment to the client. See Rule 1.8(f). If acceptance of the payment
@@ -1363,6 +1366,7 @@ be resolved as to each client.
     [15] Consentability is typically determined by considering whether the interests of the clients
 will be adequately protected if the clients are permitted to give their informed consent to
 representation burdened by a conflict of interest. Thus, under paragraph (b)(1), representation is
+
 prohibited if in the circumstances the lawyer cannot reasonably conclude that the lawyer will be
 able to provide competent and diligent representation. See Rule 1.1 (competence) and Rule 1.3
 (diligence).
@@ -1383,8 +1387,7 @@ representation of adverse parties to a mediation (because mediation is not a pro
 
 
 Informed Consent
-   [18] Informed consent requires that each affected client be aware of the relevant circumstances
-
+    [18] Informed consent requires that each affected client be aware of the relevant circumstances
 and of the material and reasonably foreseeable ways that the conflict could have adverse effects
 on the interests of that client. See Rule 1.0(e) (informed consent). The information required
 depends on the nature of the conflict and the nature of the risks involved. When representation of
@@ -1403,6 +1406,8 @@ client in determining whether common representation is in the client’s interes
     [20] Reserved.
 
 Revoking Consent
+
+
     [21] A client who has given consent to a conflict may revoke the consent and, like any other
 client, may terminate the lawyer’s representation at any time. Whether revoking consent to the
 client’s own representation precludes the lawyer from continuing to represent other clients depends
@@ -1425,12 +1430,11 @@ hand, if the client is an experienced user of the legal services involved and is
 regarding the risk that a conflict may arise, such consent is more likely to be effective, particularly
 if, e.g., the client is independently represented by other counsel in giving consent and the consent
 is limited to future conflicts unrelated to the subject of the representation. In any case, advance
-
 consent cannot be effective if the circumstances that materialize in the future are such as would
 make the conflict nonconsentable under paragraph (b).
 
 Conflicts in Litigation
-     [23] Paragraph (b)(3) prohibits representation of opposing parties in the same litigation,
+    [23] Paragraph (b)(3) prohibits representation of opposing parties in the same litigation,
 regardless of the clients’ consent. On the other hand, simultaneous representation of parties whose
 interests in litigation may conflict, such as coplaintiffs or codefendants, is governed by paragraph
 (a)(2). A conflict may exist by reason of substantial discrepancy in the parties’ testimony,
@@ -1440,10 +1444,12 @@ in criminal cases as well as civil. The potential for conflict of interest in re
 defendants in a criminal case is so grave that ordinarily a lawyer should decline to represent more
 than one codefendant. On the other hand, common representation of persons having similar
 interests in civil litigation is proper if the requirements of paragraph (b) are met.
-     [24] Ordinarily a lawyer may take inconsistent legal positions in different tribunals at different
+    [24] Ordinarily a lawyer may take inconsistent legal positions in different tribunals at different
 times on behalf of different clients. The mere fact that advocating a legal position on behalf of one
 client might create precedent adverse to the interests of a client represented by the lawyer in an
 unrelated matter does not create a conflict of interest. A conflict of interest exists, however, if there
+
+
 is a significant risk that a lawyer’s action on behalf of one client will materially limit the lawyer’s
 effectiveness in representing another client in a different case; for example, when a decision
 favoring one client will create a precedent likely to seriously weaken the position taken on behalf
@@ -1466,19 +1472,18 @@ Nonlitigation Conflicts
      [26] Conflicts of interest under paragraphs (a)(1) and (a)(2) arise in contexts other than
 litigation. For a discussion of directly adverse conflicts in transactional matters, see Comment [7].
 Relevant factors in determining whether there is significant potential for material limitation
-
 include the duration and intimacy of the lawyer’s relationship with the client or clients involved,
 the functions being performed by the lawyer, the likelihood that disagreements will arise and the
 likely prejudice to the client from the conflict. The question is often one of proximity and degree.
 See Comment [8].
-    [27] For example, conflict questions may arise in estate planning and estate administration. A
+     [27] For example, conflict questions may arise in estate planning and estate administration. A
 lawyer may be called upon to prepare wills for several family members, such as husband and wife,
 and, depending upon the circumstances, a conflict of interest may be present. In estate
 administration the identity of the client may be unclear under the law of a particular jurisdiction.
 Under one view, the client is the fiduciary; under another view the client is the estate or trust,
 including its beneficiaries. In order to comply with conflict of interest rules, the lawyer should
 make clear the lawyer’s relationship to the parties involved.
-    [28] Whether a conflict is consentable depends on the circumstances. For example, a lawyer
+     [28] Whether a conflict is consentable depends on the circumstances. For example, a lawyer
 may not represent multiple parties to a negotiation whose interests are fundamentally antagonistic
 to each other, but common representation is permissible where the clients are generally aligned in
 interest even though there is some difference in interest among them. Thus, a lawyer may seek to
@@ -1486,13 +1491,14 @@ establish or adjust a relationship between clients on an amicable and mutually a
 for example, in helping to organize a business in which two or more clients are entrepreneurs,
 working out the financial reorganization of an enterprise in which two or more clients have an
 interest or arranging a property distribution in settlement of an estate. The lawyer seeks to resolve
+
 potentially adverse interests by developing the parties’ mutual interests. Otherwise, each party
 might have to obtain separate representation, with the possibility of incurring additional cost,
 complication or even litigation. Given these and other relevant factors, the clients may prefer that
 the lawyer act for all of them.
 
 Special Considerations in Common Representation
-    [29] In considering whether to represent multiple clients in the same matter, a lawyer should
+     [29] In considering whether to represent multiple clients in the same matter, a lawyer should
 be mindful that if the common representation fails because the potentially adverse interests cannot
 be reconciled, the result can be additional cost, embarrassment and recrimination. Ordinarily, the
 lawyer will be forced to withdraw from representing all of the clients if the common representation
@@ -1506,9 +1512,8 @@ possibility that the clients’ interests can be adequately served by common rep
 very good. Other relevant factors are whether the lawyer subsequently will represent both parties
 on a continuing basis and whether the situation involves creating or terminating a relationship
 between the parties.
-    [30] A particularly important factor in determining the appropriateness of common
+     [30] A particularly important factor in determining the appropriateness of common
 representation is the effect on client-lawyer confidentiality and the attorney-client privilege. With
-
 regard to the attorney-client privilege, the prevailing rule is that, as between commonly represented
 clients, the privilege generally does not attach. Hence, it should generally be assumed that if
 litigation eventuates between the clients, the privilege will not protect any such communications,
@@ -1528,12 +1533,13 @@ For example, the lawyer may reasonably conclude that failure to disclose one cli
 to another client will not adversely affect representation involving a joint venture between the
 clients and agree to keep that information confidential with the informed consent of both clients.
      [32] When seeking to establish or adjust a relationship between clients, the lawyer should make
+
 clear that the lawyer’s role is not that of partisanship normally expected in other circumstances
 and, thus, that the clients may be required to assume greater responsibility for decisions than when
 each client is separately represented. Any limitations on the scope of the representation made
 necessary as a result of the common representation should be fully explained to the clients at the
 outset of the representation. See Rule 1.2(c).
-     [33] Subject to the above limitations, each client in the common representation has the right to
+    [33] Subject to the above limitations, each client in the common representation has the right to
 loyal and diligent representation and the protection of Rule 1.9 concerning the obligations to a
 former client. The client also has the right to discharge the lawyer as stated in Rule 1.16.
 
@@ -1549,8 +1555,6 @@ to limit materially the lawyer’s representation of the other client.
      [35] A lawyer for a corporation or other organization who is also a member of its board of
 directors should determine whether the responsibilities of the two roles may conflict. The lawyer
 may be called on to advise the corporation in matters involving actions of the directors.
-
-
 Consideration should be given to the frequency with which such situations may arise, the potential
 intensity of the conflict, the effect of the lawyer’s resignation from the board and the possibility of
 the corporation’s obtaining legal advice from another lawyer in such situations. If there is material
@@ -1562,17 +1566,18 @@ director might not be protected by the attorney-client privilege and that confli
 considerations might require the lawyer’s recusal as a director or might require the lawyer and the
 lawyer’s firm to decline representation of the corporation in a matter.
 
-        Adopted July 1, 2009, effective January 1, 2010.
+       Adopted July 1, 2009, effective January 1, 2010.
 
 
 ## Rule 1.8
 
 RULE 1.8: CONFLICT OF INTEREST: CURRENT CLIENTS: SPECIFIC RULES
-    (a) A lawyer shall not enter into a business transaction with a client or knowingly acquire an
+   (a) A lawyer shall not enter into a business transaction with a client or knowingly acquire an
 ownership, possessory, security or other pecuniary interest adverse to a client unless:
-        (1) the transaction and terms on which the lawyer acquires the interest are fair and
-    reasonable to the client and are fully disclosed and transmitted in writing in a manner that can
-    be reasonably understood by the client;
+       (1) the transaction and terms on which the lawyer acquires the interest are fair and
+   reasonable to the client and are fully disclosed and transmitted in writing in a manner that can
+   be reasonably understood by the client;
+
         (2) the client is informed in writing that the client may seek the advice of independent legal
     counsel on the transaction, and is given a reasonable opportunity to do so; and
         (3) the client gives informed consent, in a writing signed by the client, to the essential terms
@@ -1593,27 +1598,26 @@ substantial part on information relating to the representation.
     (e) A lawyer shall not provide financial assistance to a client in connection with pending or
 contemplated litigation, except that:
         (1) a lawyer may advance court costs and expenses of litigation, the repayment of which
-
-
-     may be contingent on the outcome of the matter; and
-         (2) a lawyer representing an indigent client may pay court costs and expenses of litigation
-     on behalf of the client.
-     (f) A lawyer shall not accept compensation for representing a client from one other than the
-     client unless:
-         (1) the client gives informed consent;
-         (2) there is no interference with the lawyer’s independence of professional judgment or
-     with the client-lawyer relationship; and
-         (3) information relating to representation of a client is protected as required by Rule 1.6.
-     (g) A lawyer who represents two or more clients shall not participate in making an aggregate
+    may be contingent on the outcome of the matter; and
+        (2) a lawyer representing an indigent client may pay court costs and expenses of litigation
+    on behalf of the client.
+    (f) A lawyer shall not accept compensation for representing a client from one other than the
+    client unless:
+        (1) the client gives informed consent;
+        (2) there is no interference with the lawyer’s independence of professional judgment or
+    with the client-lawyer relationship; and
+        (3) information relating to representation of a client is protected as required by Rule 1.6.
+    (g) A lawyer who represents two or more clients shall not participate in making an aggregate
 settlement of the claims of or against the clients, or in a criminal case an aggregated agreement as
 to guilty or nolo contendere pleas, unless each client gives informed consent, in a writing signed
 by the client. The lawyer’s disclosure shall include the existence and nature of all the claims or
 pleas involved and of the participation of each person in the settlement.
-     (h) A lawyer shall not:
-         (1) make an agreement prospectively limiting the lawyer’s liability to a client for
-     malpractice unless the client is independently represented in making the agreement; or
-         (2) settle a claim or potential claim for such liability with an unrepresented client or former
-     client unless that person is advised in writing of the desirability of seeking and is given a
+    (h) A lawyer shall not:
+        (1) make an agreement prospectively limiting the lawyer’s liability to a client for
+    malpractice unless the client is independently represented in making the agreement; or
+        (2) settle a claim or potential claim for such liability with an unrepresented client or former
+    client unless that person is advised in writing of the desirability of seeking and is given a
+
      reasonable opportunity to seek the advice of independent legal counsel in connection therewith.
      (i) A lawyer shall not acquire a proprietary interest in the cause of action or subject matter of
 litigation the lawyer is conducting for a client, except that the lawyer may:
@@ -1630,11 +1634,9 @@ through (i) that applies to any one of them shall apply to all of them.
 
 Comment
 Business Transactions Between Client and Lawyer
-   [1] A lawyer’s legal skill and training, together with the relationship of trust and confidence
+    [1] A lawyer’s legal skill and training, together with the relationship of trust and confidence
 between lawyer and client, create the possibility of overreaching when the lawyer participates in a
 business, property or financial transaction with a client, for example, a loan or sales transaction or
-
-
 a lawyer investment on behalf of a client. The requirements of paragraph (a) must be met even
 when the transaction is not closely related to the subject matter of the representation, as when a
 lawyer drafting a will for a client learns that the client needs money for unrelated expenses and
@@ -1656,6 +1658,7 @@ advice of independent legal counsel and provide a reasonable opportunity for the
 Paragraph (a)(3) requires that the lawyer obtain the client’s informed consent, in a writing signed
 by the client, both to the essential terms of the transaction and to the lawyer’s role. When necessary,
 the lawyer should discuss both the material risks of the proposed transaction, including any risk
+
 presented by the lawyer’s involvement, and the existence of reasonably available alternatives and
 should explain why the advice of independent legal counsel is desirable. See Rule 1.0(e) (definition
 of informed consent). The common law regarding business transactions between lawyer and client
@@ -1696,6 +1699,7 @@ Gifts to Lawyers
 fairness. For example, a simple gift such as a present given at a holiday or as a token of appreciation
 is permitted. If a client offers the lawyer a more substantial gift, paragraph (c) does not prohibit
 the lawyer from accepting it, although such a gift may be voidable by the client under the doctrine
+
 of undue influence, which treats client gifts as presumptively fraudulent. In any event, due to
 concerns about overreaching and imposition on clients, a lawyer may not suggest that a substantial
 gift be made to the lawyer or for the lawyer’s benefit, except where the lawyer is related to the
@@ -1715,8 +1719,6 @@ for the position.
 
 Literary Rights
     [9] An agreement by which a lawyer acquires literary or media rights concerning the conduct
-
-
 of the representation creates a conflict between the interests of the client and the personal interests
 of the lawyer. Measures suitable in the representation of the client may detract from the publication
 value of an account of the representation. Paragraph (d) does not prohibit a lawyer representing a
@@ -1738,6 +1740,7 @@ Person Paying for a Lawyer’s Services
     [11] Lawyers are frequently asked to represent a client under circumstances in which a third
 person will compensate the lawyer, in whole or in part. The third person might be a relative or
 friend, an indemnitor (such as a liability insurance company) or a co-client (such as a corporation
+
 sued along with one or more of its employees). Because third-party payers frequently have interests
 that differ from those of the client, including interests in minimizing the amount spent on the
 representation and in learning how the representation is progressing, lawyers are prohibited from
@@ -1756,7 +1759,6 @@ arrangement or by the lawyer’s responsibilities to the third-party payer (for 
 third-party payer is a co-client). Under Rule 1.7(b), the lawyer may accept or continue the
 representation with the informed consent of each affected client, unless the conflict is
 nonconsentable under that paragraph.
-
 
 Aggregate Settlements
     [13] Differences in willingness to make or accept an offer of settlement are among the risks of
@@ -1779,6 +1781,8 @@ Limiting Liability and Settling Malpractice Claims
 unless the client is independently represented in making the agreement because they are likely to
 undermine competent and diligent representation. Also, many clients are unable to evaluate the
 desirability of making such an agreement before a dispute has arisen, particularly if they are then
+
+
 represented by the lawyer seeking the agreement. This paragraph does not, however, prohibit a
 lawyer from entering into an agreement with the client to arbitrate legal malpractice claims,
 provided such agreements are enforceable and the client is fully informed of the scope and effect
@@ -1797,8 +1801,7 @@ the lawyer must give the client or former client a reasonable opportunity to fin
 independent counsel.
 
 Acquiring Proprietary Interest in Litigation
-   [16] Paragraph (i) states the traditional general rule that lawyers are prohibited from acquiring
-
+     [16] Paragraph (i) states the traditional general rule that lawyers are prohibited from acquiring
 a proprietary interest in litigation. Like paragraph (e), the general rule has its basis in common law
 champerty and maintenance and is designed to avoid giving the lawyer too great an interest in the
 representation. In addition, when the lawyer acquires an ownership interest in the subject of the
@@ -1820,6 +1823,7 @@ Client-Lawyer Sexual Relationships
 the highest position of trust and confidence. The relationship is almost always unequal; thus, a
 sexual relationship between lawyer and client can involve unfair exploitation of the lawyer’s
 fiduciary role, in violation of the lawyer’s basic ethical obligation not to use the trust of the client
+
 to the client’s disadvantage. In addition, such a relationship presents a significant danger that,
 because of the lawyer’s emotional involvement, the lawyer will be unable to represent the client
 without impairment of the exercise of independent professional judgment. Moreover, a blurred
@@ -1863,14 +1867,15 @@ consent.
 matter in which a firm with which the lawyer formerly was associated had previously represented
 a client
          (1) whose interests are materially adverse to that person; and
-         (2) about whom the lawyer had acquired information protected by Rules 1.6 and 1.9(c) that
+
+        (2) about whom the lawyer had acquired information protected by Rules 1.6 and 1.9(c) that
     is material to the matter; unless the former client gives informed consent.
     (c) A lawyer who has formerly represented a client in a matter or whose present or former firm
 has formerly represented a client in a matter shall not thereafter:
-         (1) use information relating to the representation to the disadvantage of the former client
+        (1) use information relating to the representation to the disadvantage of the former client
     except as these Rules would permit or require with respect to a client, or when the information
     has become generally known; or
-         (2) reveal information relating to the representation except as these Rules would permit or
+        (2) reveal information relating to the representation except as these Rules would permit or
     require with respect to a client.
 
    Adopted July 1, 2009, effective January 1, 2010.
@@ -1882,8 +1887,6 @@ with respect to confidentiality and conflicts of interest and thus may not repre
 except in conformity with this Rule. Under this Rule, for example, a lawyer could not properly
 seek to rescind on behalf of a new client a contract drafted on behalf of the former client. So also
 a lawyer who has prosecuted an accused person could not properly represent the accused in a
-
-
 subsequent civil action against the government concerning the same transaction. Nor could a
 lawyer who has represented multiple clients in a matter represent one of the clients against the
 others in the same or a substantially related matter after a dispute arose among the clients in that
@@ -1906,6 +1909,7 @@ information as would normally have been obtained in the prior representation wou
 advance the client’s position in the subsequent matter. For example, a lawyer who has represented
 a businessperson and learned extensive private financial information about that person may not
 then represent that person’s spouse in seeking a divorce. Similarly, a lawyer who has previously
+
 represented a client in securing environmental permits to build a shopping center would be
 precluded from representing neighbors seeking to oppose rezoning of the property on the basis of
 environmental considerations; however, the lawyer would not be precluded, on the grounds of
@@ -1924,8 +1928,7 @@ the nature of the services the lawyer provided the former client and information
 ordinary practice be learned by a lawyer providing such services.
 
 Lawyers Moving Between Firms
-  [4] When lawyers have been associated within a firm but then end their association, the
-
+    [4] When lawyers have been associated within a firm but then end their association, the
 question of whether a lawyer should undertake representation is more complicated. There are
 several competing considerations. First, the client previously represented by the former firm must
 be reasonably assured that the principle of loyalty to the client is not compromised. Second, the
@@ -1948,6 +1951,7 @@ association with the firm.
 deductions or working presumptions that reasonably may be made about the way in which lawyers
 work together. A lawyer may have general access to files of all clients of a law firm and may
 regularly participate in discussions of their affairs; it should be inferred that such a lawyer in fact
+
 is privy to all information about all the firm’s clients. In contrast, another lawyer may have access
 to the files of only a limited number of clients and participate in discussions of the affairs of no
 other clients; in the absence of information to the contrary, it should be inferred that such a lawyer
@@ -1990,6 +1994,7 @@ party neutrals is governed by Rule 1.12.
     (e) When a lawyer becomes associated with a firm, no lawyer associated in the firm shall
 knowingly represent a person in a matter in which that lawyer is disqualified under Rule 1.9 unless
 the personally disqualified lawyer is timely screened from any participation in the matter and is
+
 apportioned no part of the fee therefrom.
 
    Adopted July 1, 2009, effective January 1, 2010.
@@ -2008,8 +2013,6 @@ Principles of Imputed Disqualification
 loyalty to the client as it applies to lawyers who practice in a law firm. Such situations can be
 considered from the premise that a firm of lawyers is essentially one lawyer for purposes of the
 rules governing loyalty to the client, or from the premise that each lawyer is vicariously bound by
-
-
 the obligation of loyalty owed by each lawyer with whom the lawyer is associated. Paragraph (a)
 operates only among the lawyers currently associated in a firm. When a lawyer moves from one
 firm to another, the situation is governed by Rules 1.9(b) and 1.10(b).
@@ -2032,6 +2035,8 @@ that both the nonlawyers and the firm have a legal duty to protect. See Rules 1.
 person with interests directly adverse to those of a client represented by a lawyer who formerly
 was associated with the firm. The Rule applies regardless of when the formerly associated lawyer
 represented the client. However, the law firm may not represent a person with interests adverse to
+
+
 those of a present client of the firm, which would violate Rule 1.7. Moreover, the firm may not
 represent the person where the matter is the same or substantially related to that in which the
 formerly associated lawyer represented the client and any other lawyer currently in the firm has
@@ -2051,7 +2056,6 @@ government lawyers associated with the individually disqualified lawyer. Where a
 joined a private firm after having been a judge or other adjudicative officer or law clerk to such
 person or an arbitrator, mediator or other third-party neutral, imputation is governed by Rule 1.12,
 not this Rule.
-
     [8] Where a lawyer is prohibited from engaging in certain transactions under Rule 1.8,
 paragraph (k) of that Rule, and not this Rule, determines whether that prohibition also applies to
 other lawyers associated in a firm with the personally prohibited lawyer.
@@ -2072,10 +2076,11 @@ lawyers in career mobility, particularly when they are moving involuntarily.
 
 RULE 1.11: SPECIAL CONFLICTS OF INTEREST FOR FORMER AND CURRENT
 GOVERNMENT OFFICERS AND EMPLOYEE
-     (a) Except as law may otherwise expressly permit, a lawyer who has formerly served as a
+   (a) Except as law may otherwise expressly permit, a lawyer who has formerly served as a
 public officer or employee of the government:
-         (1) is subject to Rule 1.9(c); and
-         (2) shall not otherwise represent a client in connection with a matter in which the lawyer
+        (1) is subject to Rule 1.9(c); and
+        (2) shall not otherwise represent a client in connection with a matter in which the lawyer
+
      participated personally and substantially as a public officer or employee, unless the appropriate
      government agency gives its informed consent to the representation.
      (b) When a lawyer is disqualified from representation under paragraph (a), no lawyer in a firm
@@ -2095,27 +2100,26 @@ the government is prohibited by law from disclosing to the public or has a legal
 disclose and which is not otherwise available to the public. A firm with which that lawyer is
 associated may undertake or continue representation in the matter only if the disqualified lawyer
 is timely screened from any participation in the matter and is apportioned no part of the fee
-
 therefrom.
-    (d) Except as law may otherwise expressly permit, a lawyer currently serving as a public
+     (d) Except as law may otherwise expressly permit, a lawyer currently serving as a public
 officer or employee:
-        (1) is subject to Rules 1.7 and 1.9;
-    and
-        (2) shall not:
-            (i) participate in a matter in which the lawyer participated personally and substantially
-        while in private practice or nongovernmental employment, unless the appropriate
-        government agency gives its informed consent; or
-            (ii) negotiate for private employment with any person who is involved as a party or as
-        lawyer for a party in a matter in which the lawyer is participating personally and
-        substantially, except that a lawyer serving as a law clerk to a judge, other adjudicative
-        officer or arbitrator may negotiate for private employment as permitted by Rule 1.12(b)
-        and subject to the conditions stated in Rule 1.12(b).
-    (e) As used in this Rule, the term “matter” includes:
-        (1) any judicial or other proceeding, application, request for a ruling or other
-    determination, contract, claim, controversy, investigation, charge, accusation, arrest or other
-    particular matter involving a specific party or parties, and
-        (2) any other matter covered by the conflict of interest rules of the appropriate government
-    agency.
+         (1) is subject to Rules 1.7 and 1.9;
+     and
+         (2) shall not:
+             (i) participate in a matter in which the lawyer participated personally and substantially
+         while in private practice or nongovernmental employment, unless the appropriate
+         government agency gives its informed consent; or
+             (ii) negotiate for private employment with any person who is involved as a party or as
+         lawyer for a party in a matter in which the lawyer is participating personally and
+         substantially, except that a lawyer serving as a law clerk to a judge, other adjudicative
+         officer or arbitrator may negotiate for private employment as permitted by Rule 1.12(b)
+         and subject to the conditions stated in Rule 1.12(b).
+     (e) As used in this Rule, the term “matter” includes:
+         (1) any judicial or other proceeding, application, request for a ruling or other
+     determination, contract, claim, controversy, investigation, charge, accusation, arrest or other
+     particular matter involving a specific party or parties, and
+         (2) any other matter covered by the conflict of interest rules of the appropriate government
+     agency.
 
    Adopted July 1, 2009, effective January 1, 2010.
 
@@ -2135,8 +2139,6 @@ that provides for screening and notice. Because of the special problems raised b
 a government agency, paragraph (d) does not impute the conflicts of a lawyer currently serving as
 an officer or employee of the government to other associated government officers or employees,
 although ordinarily it will be prudent to screen such lawyers.
-
-
     [3] Paragraphs (a)(2) and (d)(2) apply regardless of whether a lawyer is adverse to a former
 client and are thus designed not only to protect the former client, but also to prevent a lawyer from
 exploiting public office for the advantage of another client. For example, a lawyer who has pursued
@@ -2159,6 +2161,8 @@ a legitimate need to attract qualified lawyers as well as to maintain high ethic
 former government lawyer is disqualified only from particular matters in which the lawyer
 participated personally and substantially. The provisions for screening and waiver in paragraph (b)
 are necessary to prevent the disqualification rule from imposing too severe a deterrent against
+
+
 entering public service. The limitation of disqualification in paragraphs (a)(2) and (d)(2) to matters
 involving a specific party or parties, rather than extending disqualification to all substantive issues
 on which the lawyer worked, serves a similar function.
@@ -2178,7 +2182,6 @@ lawyer is disqualified.
 screening procedures employed, generally should be given as soon as practicable after the need
 for screening becomes apparent.
     [8] Paragraph (c) operates only when the lawyer in question has knowledge of the information,
-
 which means actual knowledge; it does not operate with respect to information that merely could
 be imputed to the lawyer.
     [9] Paragraphs (a) and (d) do not prohibit a lawyer from jointly representing a private party
@@ -2203,6 +2206,7 @@ as a judge or other adjudicative officer or as an arbitrator, mediator or other 
 lawyer serving as a law clerk to a judge or other adjudicative officer may negotiate for employment
 with a party or lawyer involved in a matter in which the clerk is participating personally and
 substantially, but only after the lawyer has notified the judge or other adjudicative officer.
+
     (c) If a lawyer is disqualified by paragraph (a), no lawyer in a firm with which that lawyer is
 associated may knowingly undertake or continue representation in the matter unless:
         (1) the disqualified lawyer is timely screened from any participation in the matter and is
@@ -2222,7 +2226,6 @@ practice law, is not prohibited from representing a client in a matter pending i
 which the former judge did not participate. So also the fact that a former judge exercised
 administrative responsibility in a court does not prevent the former judge from acting as a lawyer
 in a matter where the judge had previously exercised remote or incidental administrative
-
 responsibility that did not affect the merits. Compare the Comment to Rule 1.11. The term
 “adjudicative officer” includes such officials as judges pro tempore, referees, special masters,
 hearing officers and other parajudicial officers, and also lawyers who serve as part-time judges.
@@ -2245,6 +2248,7 @@ matter in which the lawyer is disqualified.
 screening procedures employed, generally should be given as soon as practicable after the need
 for screening becomes apparent.
 
+
    Adopted July 1, 2009, effective January 1, 2010.
 
 
@@ -2266,7 +2270,6 @@ that can act on behalf of the organization as determined by applicable law.
         (1) despite the lawyer’s efforts in accordance with paragraph (b) the highest authority that
     can act on behalf of the organization insists upon or fails to address in a timely and appropriate
     manner an action or a refusal to act, that is clearly a crime or fraud, and
-
         (2) the lawyer reasonably believes that the crime or fraud is reasonably certain to result in
     substantial injury to the organization,
 then the lawyer may reveal information relating to the representation whether or not Rule 1.6
@@ -2287,6 +2290,8 @@ reasonably should know that the organization’s interests are adverse to those 
 with whom the lawyer is dealing.
     (g) A lawyer representing an organization may also represent any of its directors, officers,
 employees, members, shareholders or other constituents, subject to the provisions of Rule 1.7. If
+
+
 the organization’s consent to the dual representation is required by Rule 1.7, the consent shall be
 given by an appropriate official of the organization other than the individual who is to be
 represented, or by the shareholders.
@@ -2307,13 +2312,11 @@ organization’s lawyer in that person’s organizational capacity, the communic
 Rule 1.6. Thus, by way of example, if an organizational client requests its lawyer to investigate
 allegations of wrongdoing, interviews made in the course of that investigation between the lawyer
 and the client’s employees or other constituents are covered by Rule 1.6. This does not mean,
-
-
 however, that constituents of an organizational client are the clients of the lawyer. The lawyer may
 not disclose to such constituents information relating to the representation except for disclosures
 explicitly or impliedly authorized by the organizational client in order to carry out the
 representation or as otherwise permitted by Rule 1.6.
-     [3] When constituents of the organization make decisions for it, the decisions ordinarily must
+    [3] When constituents of the organization make decisions for it, the decisions ordinarily must
 be accepted by the lawyer even if their utility or prudence is doubtful. Decisions concerning policy
 and operations, including ones entailing serious risk, are not as such in the lawyer’s province.
 Paragraph (b) makes clear, however, that when the lawyer knows that the organization is likely to
@@ -2322,7 +2325,7 @@ to the organization or is a crime, fraud or other violation of law that might be
 organization, the lawyer must proceed as is reasonably necessary in the best interest of the
 organization. As defined in Rule 1.0(f), knowledge can be inferred from circumstances, and a
 lawyer cannot ignore the obvious.
-     [4] In determining how to proceed under paragraph (b), the lawyer should give due
+    [4] In determining how to proceed under paragraph (b), the lawyer should give due
 consideration to the seriousness of the misconduct and its consequences, the responsibility in the
 organization and the apparent motivation of those involved, the policies of the organization
 concerning such matters, and any other relevant considerations. Ordinarily, referral to a higher
@@ -2330,6 +2333,7 @@ authority would be necessary. In some circumstances, however, it may be appropri
 lawyer to ask the constituent to reconsider the matter; for example, if the circumstances involve a
 constituent’s innocent misunderstanding of law and subsequent acceptance of the lawyer’s advice,
 the lawyer may reasonably conclude that the best interest of the organization does not require that
+
 the matter be referred to higher authority. If a constituent persists in conduct contrary to the
 lawyer’s advice, it will be necessary for the lawyer to take steps to have the matter reviewed by a
 higher authority in the organization. If the matter is of sufficient seriousness and importance or
@@ -2349,8 +2353,7 @@ However, applicable law may prescribe that under certain conditions the highest 
 elsewhere, for example, in the independent directors of a corporation.
 
 Relation to Other Rules
-   [6] The authority and responsibility provided in this Rule are concurrent with the authority and
-
+    [6] The authority and responsibility provided in this Rule are concurrent with the authority and
 responsibility provided in other Rules. In particular, this Rule does not limit or expand the lawyer’s
 responsibility under Rules 1.8, 1.16, 3.3 or 4.1. Paragraph (c) of this Rule supplements Rule 1.6(b)
 by providing an additional basis upon which the lawyer may reveal information relating to the
@@ -2372,6 +2375,7 @@ by paragraph (c).
     [7] Paragraph (d) makes clear that the authority of a lawyer to disclose information relating to
 a representation in circumstances described in paragraph (c) does not apply with respect to
 information relating to a lawyer’s engagement by an organization to investigate an alleged
+
 violation of law or to defend the organization or an officer, employee or other person associated
 with the organization against a claim arising out of an alleged crime, fraud or other violation of
 law. This is necessary in order to enable organizational clients to enjoy the full benefits of legal
@@ -2392,7 +2396,6 @@ government, such as the executive branch, or the government as a whole. For exam
 or failure to act involves the head of a bureau, either the department of which the bureau is a part
 or the relevant branch of government may be the client for purposes of this Rule. Moreover, in a
 matter involving the conduct of government officials, a government lawyer may have authority
-
 under applicable law to question such conduct more extensively than that of a lawyer for a private
 organization in similar circumstances. Thus, when the client is a governmental organization, a
 different balance may be appropriate between maintaining confidentiality and assuring that the
@@ -2413,6 +2416,7 @@ lawyer for the organization and the individual may not be privileged.
 constituent individual may turn on the facts of each case.
 
 Dual Representation
+
     [12] Paragraph (g) recognizes that a lawyer for an organization may also represent a principal
 officer or major shareholder.
 
@@ -2454,8 +2458,9 @@ reasonably necessary to protect the client’s interests.
 
 
 Comment
-    [1] The normal client-lawyer relationship is based on the assumption that the client, when
+   [1] The normal client-lawyer relationship is based on the assumption that the client, when
 properly advised and assisted, is capable of making decisions about important matters. When the
+
 client is a minor or suffers from a diminished mental capacity, however, maintaining the ordinary
 client-lawyer relationship may not be possible in all respects. In particular, a severely incapacitated
 person may have no power to make legally binding decisions. Nevertheless, a client with
@@ -2476,7 +2481,6 @@ the lawyer must keep the client’s interests foremost and, except for protectiv
 under paragraph (b), must to look to the client, and not family members, to make decisions on the
 client’s behalf.
     [4] If a legal representative has already been appointed for the client, the lawyer should
-
 ordinarily look to the representative for decisions on behalf of the client. In matters involving a
 minor, whether the lawyer should look to the parents as natural guardians may depend on the type
 of proceeding or matter in which the lawyer is representing the minor. If the lawyer represents the
@@ -2498,6 +2502,7 @@ taking any protective action, the lawyer should be guided by such factors as the
 of the client to the extent known, the client’s best interests and the goals of intruding into the
 client’s decisionmaking autonomy to the least extent feasible, maximizing client capacities and
 respecting the client’s family and social connections.
+
     [6] In determining the extent of the client’s diminished capacity, the lawyer should consider
 and balance such factors as: the client’s ability to articulate reasoning leading to a decision,
 variability of state of mind and ability to appreciate consequences of a decision; the substantive
@@ -2517,8 +2522,6 @@ considering alternatives, however, the lawyer should be aware of any law that re
 to advocate the least restrictive action on behalf of the client.
 
 Disclosure of the Client’s Condition
-
-
     [8] Disclosure of the client’s diminished capacity could adversely affect the client’s interests.
 For example, raising the question of diminished capacity could, in some circumstances, lead to
 proceedings for involuntary commitment. Information relating to the representation is protected
@@ -2540,6 +2543,8 @@ another acting in good faith on that person’s behalf has consulted with the la
 an emergency, however, the lawyer should not act unless the lawyer reasonably believes that the
 person has no other lawyer, agent or other representative available, except when that
 representative’s actions or inaction threaten immediate and irreparable harm to the person. The
+
+
 lawyer should take legal action on behalf of the person only to the extent reasonably necessary to
 maintain the status quo or otherwise avoid imminent and irreparable harm. A lawyer who
 undertakes to represent a person in such an exigent situation has the same duties under these Rules
@@ -2562,7 +2567,6 @@ RULE 1.15: GENERAL DUTIES REGARDING SAFEKEEPING PROPERTY
 the lawyer’s own purposes without authorization.
     (b) A lawyer must hold funds or property of clients or third persons that is in the lawyer’s
 possession in connection with a representation separate from the lawyer’s own funds or property.
-
 All such funds must be deposited in one or more separate and identifiable interest- or dividend-
 bearing client trust accounts maintained at an eligible financial institution in the state where the
 lawyer’s office is situated, or elsewhere with the informed consent of the client or third person. A
@@ -2571,19 +2575,20 @@ bearing non-IOLTA client trust account established to hold the funds of a client
 provided in Rule 1.15C(c). Other, tangible property must be identified as such and appropriately
 safeguarded. Each client trust account must be maintained only in an eligible financial institution
 selected by the lawyer in the exercise of ordinary care.
-     (c) A lawyer may deposit the lawyer’s own funds in a client trust account for the sole purpose
+    (c) A lawyer may deposit the lawyer’s own funds in a client trust account for the sole purpose
 of paying bank service charges or minimum balance requirements on that account, but only in an
 amount necessary for that purpose.
-     (d) A lawyer must deposit in a client trust account funds received to secure payment of legal
+    (d) A lawyer must deposit in a client trust account funds received to secure payment of legal
 fees and expenses, to be withdrawn by the lawyer only as fees are earned and expenses are
 incurred. A lawyer must deposit in the lawyer’s general account or other account belonging to the
 lawyer funds received as a fixed fee, an engagement retainer, or a special purpose retainer, as
 described in Rule 1.5.
-     (e) Upon receiving funds or property in which a client or third person has an interest, a lawyer
+    (e) Upon receiving funds or property in which a client or third person has an interest, a lawyer
 must promptly notify the client or third person. Except as stated in this Rule or otherwise permitted
 by law or by agreement with the client, a lawyer must promptly deliver to the client or third person
 any funds or property that the client or third person is entitled to receive. Upon request by the
 client or third person, a lawyer must promptly render a full accounting regarding such funds or
+
 property.
      (f) When in the course of representation a lawyer is in possession of funds or property in which
 two or more persons (one of whom may be the lawyer) claim interests, the funds or property must
@@ -2604,7 +2609,6 @@ Supreme Court has drawn a distinction between the common-law tort of conversion 
 conduct by an attorney that warrants the imposition of discipline, noting that “[a] typical, although
 not necessarily exclusive, type of conversion by an attorney which warrants discipline involves
 the conversion of funds that have been deposited or received by an attorney for a specific purpose
-
 or for the use of another.” In re Thebus, 108 Ill. 2d 255, 264 (1985). Conversion of trust funds
 occurs when a lawyer uses those funds for a purpose other than that for which they were delivered.
 Conversion is typically proven when the client trust account is either overdrawn or when the
@@ -2626,6 +2630,7 @@ of similar import indicating the fiduciary nature of the account. Separate trust
 warranted when administering estate monies or acting in similar fiduciary capacities.
     [4] While normally it is impermissible to commingle the lawyer’s own funds with client funds,
 paragraph (c) provides that it is permissible when necessary to pay bank service charges or to meet
+
 minimum balance requirements on that account. The lawyer must keep accurate records regarding
 which part of the funds belong to the lawyer.
     [5] A lawyer who receives funds or property by any means must take reasonable steps to
@@ -2646,7 +2651,6 @@ duty to understand the benefits and risks of relevant technology. Rule 1.6 gover
 duty to maintain confidentiality of information relating to a representation.
     [7] Paragraph (d) relates to legal fees and expenses that have been paid in advance. The types
 of fee agreements are described, and the reasonableness, structure, and division of legal fees are
-
 governed by Rule 1.5 and other applicable law.
     [8] Lawyers often receive funds from which the lawyer’s fee will be paid. The lawyer is not
 required to remit to the client funds that the lawyer reasonably believes represent fees owed.
@@ -2690,8 +2694,6 @@ the representation.
     the names of all persons to whom such funds were disbursed;
         (3) maintain copies of all accountings to clients or third persons showing the
     disbursement of funds to them or on their behalf, along with copies of those portions of
-
-
     clients’ files that are reasonably necessary for a complete understanding of the financial
     transactions pertaining to them;
         (4) maintain all client trust account checkbook registers, check stubs, bank statements,
@@ -2715,13 +2717,14 @@ provided that printed copies can be produced and the records are readily accessi
     from the receipts journal balance by (i) taking the ending figure calculated for the previous
     period, (ii) adding the receipts journal balance for the period in question, and (iii) subtracting
     the disbursements journal balance for that period.
+
 All three balances (figures from the check register, client ledgers, and receipts/disbursement
 journals) must agree with the adjusted bank statement balance.
 
    Adopted Mar. 1, 2023, eff. July 1, 2023.
 
 Comment
-    [1] A lawyer must maintain on a current basis complete records of client trust account funds,
+     [1] A lawyer must maintain on a current basis complete records of client trust account funds,
 including transfers made electronically, as required by paragraph (b), subparagraphs (1) through
 (8). These are minimum requirements, which articulate recordkeeping principles that provide
 direction to a lawyer in the handling of funds entrusted to the lawyer by a client or third person.
@@ -2729,12 +2732,11 @@ Compliance with these requirements will benefit the lawyer and the client or thi
 these funds will be safeguarded and documentation will be available to fulfill the lawyer’s
 obligation to provide an accounting to the owners of the funds and to refute any charge that the
 funds were handled improperly.
-    [2] A three-way reconciliation is a comparison of the bank statement balance with the
+     [2] A three-way reconciliation is a comparison of the bank statement balance with the
 balances in the lawyer’s records to determine that the figures in the lawyer’s records are accurate
 and in agreement with the bank’s figures. The three-way reconciliation report amount must
 always equal the total sum belonging to all clients and third persons whose money the lawyer is
 holding in trust. While a lawyer must prepare and maintain three-way reconciliation reports of all
-
 trust accounts on at least a quarterly basis, lawyers should note that banks may allow only 30
 days from statement date to notify the bank of errors.
      [3] If the balances in a three-way reconciliation do not agree, records should be reviewed for
@@ -2758,9 +2760,10 @@ interest or pay dividends.
     (b) Account Determination. A lawyer must consider the following factors in determining
 whether the client or third-person funds can earn net income for the benefit of the client or third
 person:
-         (1) The amount of client or third-person funds to be deposited;
-         (2) The expected duration of the deposit, including the likelihood of delay in the matter
+        (1) The amount of client or third-person funds to be deposited;
+        (2) The expected duration of the deposit, including the likelihood of delay in the matter
     for which the funds are held;
+
          (3) The rate of interest at the financial institution where the funds are to be deposited;
          (4) The cost of establishing and administering a non-IOLTA client trust account for the
     benefit of the client, including the cost of the lawyer’s services, financial institution fees and
@@ -2780,55 +2783,55 @@ conduct on the basis of that determination.
          (1) A lawyer must use an IOLTA account established at an eligible financial institution
     that is authorized by federal or state law to do business in the state of Illinois; that has
     complied with the Overdraft Notification provisions of Rule 1.15B(e); and that offers IOLTA
+    accounts within the comparable rate, remittance, and reporting requirements of this
+    paragraph (c) as administered by the Lawyers Trust Fund of Illinois.
+         (2) To be eligible to hold IOLTA funds deposited by Illinois lawyers, a financial
+    institution must offer IOLTA accounts that pay no less than the highest interest rate or
+    dividend generally available from the institution to its non-IOLTA account customers when
+    the IOLTA account meets or exceeds the same minimum balance or other account eligibility
+    guidelines.
+         (3) To meet the requirements of paragraph (c)(2), an eligible financial institution must
+    offer one or more of the account product options identified in this paragraph (c)(3). For all
+    account product options, IOLTA funds must be subject to withdrawal upon request and
+    without delay as soon as permitted by law.
+             (i) An eligible financial institution may hold IOLTA funds in a checking account
+         paying preferred interest rates, such as money market or indexed rates.
+             (ii) An eligible financial institution may use alternative account products for IOLTA
+         accounts with higher balances, including:
+                  (A) A government (such as for municipal deposits) checking account;
+                  (B) A business checking account with an automated investment feature, such as
+             an overnight sweep and investment in repurchase agreements fully collateralized by
+             U.S. Government securities;
+                  (C) A money market fund with, or tied to, check-writing capacity, that must be
+             solely invested in U.S. Government securities or securities fully collateralized by U.S.
+             Government securities, and that has total assets of at least $250 million; or
 
-accounts within the comparable rate, remittance, and reporting requirements of this
-paragraph (c) as administered by the Lawyers Trust Fund of Illinois.
-    (2) To be eligible to hold IOLTA funds deposited by Illinois lawyers, a financial
-institution must offer IOLTA accounts that pay no less than the highest interest rate or
-dividend generally available from the institution to its non-IOLTA account customers when
-the IOLTA account meets or exceeds the same minimum balance or other account eligibility
-guidelines.
-    (3) To meet the requirements of paragraph (c)(2), an eligible financial institution must
-offer one or more of the account product options identified in this paragraph (c)(3). For all
-account product options, IOLTA funds must be subject to withdrawal upon request and
-without delay as soon as permitted by law.
-         (i) An eligible financial institution may hold IOLTA funds in a checking account
-    paying preferred interest rates, such as money market or indexed rates.
-         (ii) An eligible financial institution may use alternative account products for IOLTA
-    accounts with higher balances, including:
-              (A) A government (such as for municipal deposits) checking account;
-              (B) A business checking account with an automated investment feature, such as
-         an overnight sweep and investment in repurchase agreements fully collateralized by
-         U.S. Government securities;
-              (C) A money market fund with, or tied to, check-writing capacity, that must be
-         solely invested in U.S. Government securities or securities fully collateralized by U.S.
-         Government securities, and that has total assets of at least $250 million; or
-              (D) Any other suitable interest-bearing deposit account offered by the eligible
-         financial institution to its non-IOLTA customers.
-         (iii) An eligible financial institution may pay on its existing IOLTA accounts the
-    highest rates it offers on the account product options in paragraph (c)(3)(ii) in lieu of
-    moving the funds into those products.
-         (iv) As an alternative to the account product options in paragraph (c)(3)(i-iii), an
-    eligible financial institution may pay on IOLTA deposits a “safe harbor” yield equal to
-    70% of the current Federal Funds Target Rate, or a rate of 1.0% (100 basis points),
-    whichever is higher. An eligible financial institution that pays the safe harbor yield must
-    agree to pay the rate and then ensure that the monthly IOLTA interest it remits to the
-    Lawyers Trust Fund meets the safe harbor threshold.
-         (v) An eligible financial institution periodically may be required to certify to the
-    Lawyers Trust Fund that the rates it pays on IOLTA deposits, regardless of account type,
-    meet the requirements of this paragraph (c).
-    (4) An eligible financial institution must remit monthly earnings on each IOLTA account
-directly to the Lawyers Trust Fund.
-         (i) For each individual IOLTA account, the eligible financial institution must provide:
-    a statement transmitted with each remittance showing the name of the lawyer or law firm
-    directing that the remittance be sent, the account number, the remittance period, the rate
-    of interest applied, the account balance on which the interest was calculated, the
 
+                 (D) Any other suitable interest-bearing deposit account offered by the eligible
+            financial institution to its non-IOLTA customers.
+            (iii) An eligible financial institution may pay on its existing IOLTA accounts the
+        highest rates it offers on the account product options in paragraph (c)(3)(ii) in lieu of
+        moving the funds into those products.
+            (iv) As an alternative to the account product options in paragraph (c)(3)(i-iii), an
+        eligible financial institution may pay on IOLTA deposits a “safe harbor” yield equal to
+        70% of the current Federal Funds Target Rate, or a rate of 1.0% (100 basis points),
+        whichever is higher. An eligible financial institution that pays the safe harbor yield must
+        agree to pay the rate and then ensure that the monthly IOLTA interest it remits to the
+        Lawyers Trust Fund meets the safe harbor threshold.
+            (v) An eligible financial institution periodically may be required to certify to the
+        Lawyers Trust Fund that the rates it pays on IOLTA deposits, regardless of account type,
+        meet the requirements of this paragraph (c).
+        (4) An eligible financial institution must remit monthly earnings on each IOLTA account
+    directly to the Lawyers Trust Fund.
+            (i) For each individual IOLTA account, the eligible financial institution must provide:
+        a statement transmitted with each remittance showing the name of the lawyer or law firm
+        directing that the remittance be sent, the account number, the remittance period, the rate
+        of interest applied, the account balance on which the interest was calculated, the
         reasonable service fee(s) if any, the gross earnings for the remittance period, and the net
         amount of earnings remitted.
-             (ii) Remittances must be sent to the Lawyers Trust Fund electronically unless
+            (ii) Remittances must be sent to the Lawyers Trust Fund electronically unless
         otherwise agreed.
-             (iii) The financial institution may assess only allowable reasonable fees, as defined in
+            (iii) The financial institution may assess only allowable reasonable fees, as defined in
         Rule 1.15C(i). Fees in excess of the earnings accrued on an individual IOLTA account
         for any month must not be taken from earnings accrued on other IOLTA accounts or
         from the principal of the account.
@@ -2846,6 +2849,7 @@ conduct on the basis of that determination.
 established in compliance with the following provisions on overdraft notification:
         (1) A lawyer must maintain a client trust account only at an eligible financial institution
     that has agreed to notify the Attorney Registration and Disciplinary Commission in the event
+
     any properly payable instrument is presented against a client trust account containing
     insufficient funds, irrespective of whether or not the instrument is honored. The financial
     institution must file an agreement using a form provided by the ARDC. Any such agreement
@@ -2865,8 +2869,6 @@ established in compliance with the following provisions on overdraft notificatio
         payment and the date paid, and the amount of the resulting overdraft. Such reports shall
         be made simultaneously with, and within the time provided by law for, notice of
         dishonor, if any. If an instrument presented against insufficient funds is honored, then the
-
-
         report shall be made within five banking days of the date of presentation for payment
         against insufficient funds.
         (3) Every lawyer admitted to practice in this jurisdiction is conclusively deemed to have
@@ -2890,6 +2892,7 @@ disbursement of such funds, has deposited such funds into a REFA, and:
     dollar amount not less than the total amount being deposited in good funds. Good funds shall
     include only the following forms of deposits:
              (i) a certified check;
+
              (ii) a check issued by the State of Illinois, the United States, or a political subdivision
         of the State of Illinois or the United States;
              (iii) a cashier’s check, teller’s check, bank money order, or official bank check drawn
@@ -2908,8 +2911,6 @@ disbursement of such funds, has deposited such funds into a REFA, and:
         company has guaranteed the funds of that title insurance agent.
 Without limiting the rights of the lawyer against any person, it shall be the responsibility of the
 disbursing lawyer to reimburse the trust account for such funds that are not collected and for any
-
-
 fees, charges and interest assessed by the paying bank on account of such funds being
 uncollected.
 
@@ -2934,6 +2935,7 @@ non-IOLTA accounts. An eligible financial institution may use one or more of the
 products or alternatives described in paragraph (c) for the deposit of IOLTA funds. To assist
 lawyers in identifying eligible financial institutions, the Lawyers Trust Fund maintains a
 periodically updated list of such financial institutions on its website (www.ltf.org).
+
     [4] Paragraph (d) applies when a lawyer cannot document accumulated balances in an
 IOLTA account as belonging to an identifiable client or third person, or to the lawyer or law
 firm. Paragraph (d) provides a mechanism for a lawyer to remove these funds from an IOLTA
@@ -2952,7 +2954,6 @@ bylaws of the Lawyers Trust Fund.
     [6] Paragraph (e) requires that lawyers maintain trust accounts only in financial institutions
 that have agreed to report trust account overdrafts to the ARDC. The trust account overdraft
 notification program is intended to provide early detection of problems in lawyers’ trust
-
 accounts, so that errors by lawyers and/or banks may be corrected and serious lawyer
 transgressions pursued.
     [7] Paragraph (f) applies only to the closing of real estate transactions and adopts the “good-
@@ -2980,6 +2981,7 @@ Insurance Corporation or an open-end investment company registered with the Secu
 Exchange Commission that agrees to provide overdraft notification regarding any type of client
 trust account as provided in Rule 1.15B(e) and that, with respect to IOLTA accounts, offers
 IOLTA accounts within the requirements of Rule 1.15B(c).
+
     (e) “Properly payable” refers to an instrument that, if presented in the normal course of
 business, is in a form requiring payment under the laws of this jurisdiction.
     (f) “Money market fund” is an investment company registered under the Investment
@@ -2998,14 +3000,13 @@ whichever is higher. When the Federal Funds Target Rate is expressed as a range,
 reference for the safe harbor yield should be the top of that range.
     (i) “Allowable reasonable fees” for IOLTA accounts are per-check charges, per-deposit
 charges, a fee in lieu of a minimum balance, federal deposit insurance fees, automated
-
 investment (“sweep”) fees, and a reasonable maintenance fee, if those fees are charged on
 comparable accounts maintained by non-IOLTA depositors. All other fees are the responsibility
 of, and may be charged to, the lawyer or law firm maintaining the IOLTA account.
     (j) “Unidentified funds” are amounts accumulated in an IOLTA account that cannot be
 documented as belonging to a client, a third person, or the lawyer or law firm.
 
-        Adopted Mar. 1, 2023, eff. July 1, 2023.
+       Adopted Mar. 1, 2023, eff. July 1, 2023.
 
 Comment
 
@@ -3026,6 +3027,7 @@ RULE 1.16: DECLINING OR TERMINATING REPRESENTATION
 representation has commenced, shall withdraw from the representation of a client if:
         (1) the representation will result in violation of the Rules of Professional Conduct or other
     law;
+
         (2) the lawyer’s physical or mental condition materially impairs the lawyer’s ability to
     represent the client; or
         (3) the lawyer is discharged.
@@ -3042,7 +3044,6 @@ representation has commenced, shall withdraw from the representation of a client
     obligation is fulfilled;
         (6) the representation will result in an unreasonable financial burden on the lawyer or has
     been rendered unreasonably difficult by the client; or
-
         (7) other good cause for withdrawal exists.
     (c) A lawyer must comply with applicable law requiring notice to or permission of a tribunal
 when terminating a representation. When ordered to do so by a tribunal, a lawyer shall continue
@@ -3053,7 +3054,7 @@ time for employment of other counsel, surrendering papers and property to which 
 entitled and refunding any advance payment of fee or expense that has not been earned or incurred.
 The lawyer may retain papers relating to the client to the extent permitted by other law.
 
-   Adopted July 1, 2009, effective January 1, 2010.
+    Adopted July 1, 2009, effective January 1, 2010.
 
 
 Comment
@@ -3066,6 +3067,7 @@ Mandatory Withdrawal
     [2] A lawyer ordinarily must decline or withdraw from representation if the client demands
 that the lawyer engage in conduct that is illegal or violates the Rules of Professional Conduct or
 other law. The lawyer is not obliged to decline or withdraw simply because the client suggests
+
 such a course of conduct; a client may make such a suggestion in the hope that a lawyer will not
 be constrained by a professional obligation.
     [3] When a lawyer has been appointed to represent a client, withdrawal ordinarily requires
@@ -3083,7 +3085,6 @@ Discharge
 liability for payment for the lawyer’s services. Where future dispute about the withdrawal may be
 anticipated, it may be advisable to prepare a written statement reciting the circumstances.
     [5] Whether a client can discharge appointed counsel may depend on applicable law. A client
-
 seeking to do so should be given a full explanation of the consequences. These consequences may
 include a decision by the appointing authority that appointment of successor counsel is unjustified,
 thus requiring self-representation by the client.
@@ -3106,6 +3107,7 @@ to the representation, such as an agreement concerning fees or court costs or an
 the objectives of the representation.
 
 Assisting the Client Upon Withdrawal
+
     [9] Even if the lawyer has been unfairly discharged by the client, a lawyer must take all
 reasonable steps to mitigate the consequences to the client. The lawyer may retain papers as
 security for a fee only to the extent permitted by law. See Rule 1.15.
@@ -3113,7 +3115,7 @@ security for a fee only to the extent permitted by law. See Rule 1.15.
 Refund of Unearned Fees
    [10] See Rule 1.5(c) and (d), Comments [3] through [7] to Rule 1.5, and Rule 1.16(d).
 
-   Adopted July 1, 2009, effective January 1, 2010; amended July 6, 2023, eff. immediately.
+    Adopted July 1, 2009, effective January 1, 2010; amended July 6, 2023, eff. immediately.
 
 
 ## Rule 1.17
@@ -3125,8 +3127,6 @@ the following conditions are satisfied:
         (a) The seller ceases to engage in the private practice of law in the geographic area in which
     the practice has been conducted;
         (b) The entire practice is sold to one or more lawyers or law firms;
-
-
         (c) The seller gives written notice to each of the seller’s clients regarding:
              (1) the proposed sale;
              (2) the client’s right to retain other counsel or to take possession of the file; and
@@ -3150,6 +3150,7 @@ obtain compensation for the reasonable value of the practice as may withdrawing 
 firms. See Rules 5.4 and 5.6.
 
 Termination of Practice by the Seller
+
     [2] The requirement that all of the private practice be sold is satisfied if the seller in good faith
 makes the entire practice available for sale to the purchasers. The fact that a number of the seller’s
 clients decide not to be represented by the purchasers but take their matters elsewhere, therefore,
@@ -3167,7 +3168,6 @@ the practice on the occasion of moving to another state. Some states, like Illin
 a move from one locale therein to another is tantamount to leaving the jurisdiction in which the
 lawyer has engaged in the practice of law. To also accommodate lawyers so situated, the Rule also
 permits the sale of the practice when the lawyer leaves the geographic area rather than the
-
 jurisdiction. In such cases, it is advisable for the parties’ agreement to define the geographic area.
     [5] Reserved.
 
@@ -3191,6 +3191,7 @@ notice of the contemplated sale, including the identity of the purchaser, and mu
 decision to consent or make other arrangements must be made within 90 days. If nothing is heard
 from the client within that time, consent to the sale is presumed.
     [8] A lawyer or law firm ceasing to practice cannot be required to remain in practice because
+
 some clients cannot be given actual notice of the proposed purchase. Since these clients cannot
 themselves consent to the purchase or direct any other disposition of their files, the Rule requires
 an order from a court having jurisdiction authorizing their transfer or other disposition. The Court
@@ -3206,7 +3207,6 @@ Fee Arrangements Between Client and Purchaser
     [10] The sale may not be financed by increases in fees charged the clients of the practice.
 Existing arrangements between the seller and the client as to fees and the scope of the work must
 be honored by the purchaser.
-
 
 Other Applicable Ethical Standards
     [11] Lawyers participating in the sale of a law practice are subject to the ethical standards
@@ -3231,6 +3231,8 @@ see to it that they are met.
 plans and similar arrangements, and a sale of tangible assets of a law practice, do not constitute a
 sale or purchase governed by this Rule.
     [15] This Rule does not apply to the transfers of legal representation between lawyers when
+
+
 such transfers are unrelated to the sale of a practice.
 
    Adopted July 1, 2009, effective January 1, 2010; amended Oct. 15, 2015, eff. Jan. 1, 2016.
@@ -3251,7 +3253,6 @@ in the matter, except as provided in paragraph (d). If a lawyer is disqualified 
 under this paragraph, no lawyer in a firm with which that lawyer is associated may knowingly
 undertake or continue representation in such a matter, except as provided in paragraph (d).
     (d) When the lawyer has received disqualifying information as defined in paragraph (c),
-
 representation is permissible if:
         (1) both the affected client and the prospective client have given informed consent, or
         (2) the lawyer who received the information took reasonable measures to avoid exposure
@@ -3263,17 +3264,18 @@ representation is permissible if:
 
 
 Comment
-     [1] Prospective clients, like clients, may disclose information to a lawyer, place documents or
+    [1] Prospective clients, like clients, may disclose information to a lawyer, place documents or
 other property in the lawyer’s custody, or rely on the lawyer’s advice. A lawyer’s consultations
 with a prospective client usually are limited in time and depth and leave both the prospective client
 and the lawyer free (and sometimes required) to proceed no further. Hence, prospective clients
 should receive some but not all of the protection afforded clients.
-     [2] Not all persons who communicate information to a lawyer are prospective clients. A person
+    [2] Not all persons who communicate information to a lawyer are prospective clients. A person
 becomes a prospective client by consulting with a lawyer about the possibility of forming a client-
 lawyer relationship with respect to a matter. Whether communications, including written, oral, or
 electronic communications, constitute a consultation depends on the circumstances. For example,
 a consultation is likely to have occurred if a lawyer, either in person or through the lawyer’s
 advertising in any medium, specifically requests or invites the submission of information about a
+
 potential representation without clear and reasonably understandable warnings and cautionary
 statements that limit the lawyer’s obligations, and a person provides information in response. See
 also Comment [4]. In contrast, a consultation does not occur if a person provides information to a
@@ -3292,22 +3294,21 @@ even if the client or lawyer decides not to proceed with the representation. The
 regardless of how brief the initial conference may be.
      [4] In order to avoid acquiring disqualifying information from a prospective client, a lawyer
 considering whether or not to undertake a new matter should limit the initial consultation to only
-
 such information as reasonably appears necessary for that purpose. Where the information
 indicates that a conflict of interest or other reason for non-representation exists, the lawyer should
 so inform the prospective client or decline the representation. If the prospective client wishes to
 retain the lawyer, and if consent is possible under Rule 1.7, then consent from all affected present
 or former clients must be obtained before accepting the representation.
-    [5] A lawyer may condition a consultation with a prospective client on the person’s informed
+     [5] A lawyer may condition a consultation with a prospective client on the person’s informed
 consent that no information disclosed during the consultation will prohibit the lawyer from
 representing a different client in the matter. See Rule 1.0(e) for the definition of informed consent.
 If the agreement expressly so provides, the prospective client may also consent to the lawyer’s
 subsequent use of information received from the prospective client.
-    [6] Even in the absence of an agreement, under paragraph (c), the lawyer is not prohibited from
+     [6] Even in the absence of an agreement, under paragraph (c), the lawyer is not prohibited from
 representing a client with interests adverse to those of the prospective client in the same or a
 substantially related matter unless the lawyer has received from the prospective client information
 that could be significantly harmful if used in the matter.
-    [7] Under paragraph (c), the prohibition in this Rule is imputed to other lawyers as provided in
+     [7] Under paragraph (c), the prohibition in this Rule is imputed to other lawyers as provided in
 Rule 1.10, but, under paragraph (d)(1), imputation may be avoided if the lawyer obtains the
 informed consent of both the prospective and affected clients. In the alternative, imputation may
 be avoided if the conditions of paragraph (d)(2) are met and all disqualified lawyers are timely
@@ -3315,7 +3316,8 @@ screened. See Rule 1.0(k) (requirements for screening procedures). Paragraph (d)
 prohibit the screened lawyer from receiving a salary or partnership share established by
 independent agreement, but that lawyer may not receive compensation directly related to the
 matter in which the lawyer is disqualified.
-    [8] Reserved.
+     [8] Reserved.
+
     [9] For the duty of competence of a lawyer who gives assistance on the merits of a matter to a
 prospective client, see Rule 1.1. For a lawyer’s duties when a prospective client entrusts valuables
 or papers to the lawyer’s care, see Rule 1.15.
@@ -3335,8 +3337,7 @@ such as moral, economic, social and political factors, that may be relevant to t
 
 Comment
 Scope of Advice
-   [1] A client is entitled to straightforward advice expressing the lawyer’s honest assessment.
-
+    [1] A client is entitled to straightforward advice expressing the lawyer’s honest assessment.
 Legal advice often involves unpleasant facts and alternatives that a client may be disinclined to
 confront. In presenting advice, a lawyer endeavors to sustain the client’s morale and may put
 advice in as acceptable a form as honesty permits. However, a lawyer should not be deterred from
@@ -3359,6 +3360,7 @@ competence of the accounting profession or of financial specialists. Where consu
 professional in another field is itself something a competent lawyer would recommend, the lawyer
 should make such a recommendation. At the same time, a lawyer’s advice at its best often consists
 of recommending a course of action in the face of conflicting recommendations of experts.
+
 
 Offering Advice
     [5] In general, a lawyer is not expected to give advice until asked by the client. However, when
@@ -3383,7 +3385,6 @@ RULE 2.3: EVALUATION FOR USE BY THIRD PERSONS
     (a) A lawyer may provide an evaluation of a matter affecting a client for the use of someone
 other than the client if the lawyer reasonably believes that making the evaluation is compatible
 with other aspects of the lawyer’s relationship with the client.
-
     (b) When the lawyer knows or reasonably should know that the evaluation is likely to affect
 the client’s interests materially and adversely, the lawyer shall not provide the evaluation unless
 the client gives informed consent.
@@ -3407,6 +3408,7 @@ other instances, the evaluation may be required by a third person, such as a pur
 the lawyer does not have a client-lawyer relationship. For example, a lawyer retained by a
 purchaser to analyze a vendor’s title to property does not have a client-lawyer relationship with
 the vendor. So also, an investigation into a person’s affairs by a government lawyer, or by special
+
 counsel by a government lawyer, or by special counsel employed by the government, is not an
 evaluation as that term is used in this Rule. The question is whether the lawyer is retained by the
 person whose affairs are being examined. When the lawyer is retained by that person, the general
@@ -3425,7 +3427,6 @@ the client. For example, if the lawyer is acting as advocate in defending the cl
 of fraud, it would normally be incompatible with that responsibility for the lawyer to perform an
 evaluation for others concerning the same or a related transaction. Assuming no such impediment
 is apparent, however, the lawyer should advise the client of the implications of the evaluation,
-
 particularly the lawyer’s responsibilities to third persons and the duty to disseminate the findings.
 
 Access to and Disclosure of Information
@@ -3448,6 +3449,7 @@ an evaluation to a third party poses no significant risk to the client; thus, th
 impliedly authorized to disclose information to carry out the representation. See Rule 1.6(a).
 Where, however, it is reasonably likely that providing the evaluation will affect the client’s
 interests materially and adversely, the lawyer must first obtain the client’s consent after the client
+
 has been adequately informed concerning the important possible effects on the client’s interests.
 See Rules 1.6(a) and 1.0(e).
 
@@ -3468,7 +3470,6 @@ RULE 2.4: LAWYER SERVING AS THIRD-PARTY NEUTRAL
 are not clients of the lawyer to reach a resolution of a dispute or other matter that has arisen between
 them. Service as a third-party neutral may include service as an arbitrator, a mediator or in such
 other capacity as will enable the lawyer to assist the parties to resolve the matter.
-
     (b) A lawyer serving as a third-party neutral shall inform unrepresented parties that the lawyer
 is not representing them and shall explain to them the difference between the lawyer’s role as a
 third-party neutral and a lawyer’s role as one who represents a client.
@@ -3492,6 +3493,7 @@ subject to various codes of ethics.
     [3] Unlike nonlawyers who serve as third-party neutrals, lawyers serving in this role may
 experience unique problems as a result of differences between the role of a third-party neutral and
 a lawyer’s service as a client representative. The potential for confusion is significant when the
+
 parties are unrepresented in the process. Thus, paragraph (b) requires a lawyer-neutral to inform
 unrepresented parties that the lawyer is not representing them. For some parties, particularly parties
 who frequently use dispute-resolution processes, this information will be sufficient. For others,
@@ -3509,7 +3511,6 @@ the Rules of Professional Conduct. When the dispute-resolution process takes pla
 tribunal, as in binding arbitration (see Rule 1.0(m)), the lawyer’s duty of candor is governed by
 Rule 3.3. Otherwise, the lawyer’s duty of candor toward both the third-party neutral and other
 parties is governed by Rule 4.1.
-
 
    Adopted July 1, 2009, effective January 1, 2010.
 
@@ -3536,12 +3537,14 @@ law’s ambiguities and potential for change.
 because the facts have not first been fully substantiated or because the lawyer expects to develop
 vital evidence only by discovery. What is required of lawyers, however, is that they inform
 themselves about the facts of their clients’ cases and the applicable law and determine that they
+
+
 can make good-faith arguments in support of their clients’ positions. Such action is not frivolous
 even though the lawyer believes that the client’s position ultimately will not prevail. The action is
 frivolous, however, if the lawyer is unable either to make a good-faith argument on the merits of
 the action taken or to support the action taken by a good-faith argument for an extension,
 modification or reversal of existing law.
-     [3] The lawyer’s obligations under this Rule are subordinate to federal or state constitutional
+    [3] The lawyer’s obligations under this Rule are subordinate to federal or state constitutional
 law that entitles a defendant in a criminal matter to the assistance of counsel in presenting a claim
 or contention that otherwise would be prohibited by this Rule.
 
@@ -3574,13 +3577,15 @@ the client.
 ## Rule 3.3
 
 RULE 3.3: CANDOR TOWARD THE TRIBUNAL
-    (a) A lawyer shall not knowingly:
-        (1) make a false statement of fact or law to a tribunal or fail to correct a false statement of
-    material fact or law previously made to the tribunal by the lawyer;
-        (2) fail to disclose to the tribunal legal authority in the controlling jurisdiction known to
-    the lawyer to be directly adverse to the position of the client and not disclosed by opposing
-    counsel; or
-        (3) offer evidence that the lawyer knows to be false. If a lawyer, the lawyer’s client, or a
+  (a) A lawyer shall not knowingly:
+      (1) make a false statement of fact or law to a tribunal or fail to correct a false statement of
+  material fact or law previously made to the tribunal by the lawyer;
+      (2) fail to disclose to the tribunal legal authority in the controlling jurisdiction known to
+  the lawyer to be directly adverse to the position of the client and not disclosed by opposing
+  counsel; or
+      (3) offer evidence that the lawyer knows to be false. If a lawyer, the lawyer’s client, or a
+
+
     witness called by the lawyer, has offered material evidence and the lawyer comes to know of
     its falsity, the lawyer shall take reasonable remedial measures, including, if necessary,
     disclosure to the tribunal. A lawyer may refuse to offer evidence, other than the testimony of
@@ -3599,8 +3604,7 @@ adverse.
 
 
 Comment
-  [1] This Rule governs the conduct of a lawyer who is representing a client in the proceedings
-
+    [1] This Rule governs the conduct of a lawyer who is representing a client in the proceedings
 of a tribunal. See Rule 1.0(m) for the definition of “tribunal.” It also applies when the lawyer is
 representing a client in an ancillary proceeding conducted pursuant to the tribunal’s adjudicative
 authority, such as a deposition. Thus, for example, paragraph (a)(3) requires a lawyer to take
@@ -3622,6 +3626,8 @@ documents ordinarily present assertions by the client, or by someone on the clie
 not assertions by the lawyer. Compare Rule 3.1. However, an assertion purporting to be on the
 lawyer’s own knowledge, as in an affidavit by the lawyer or in a statement in open court, may
 properly be made only when the lawyer knows the assertion is true or believes it to be true on the
+
+
 basis of a reasonably diligent inquiry. There are circumstances where failure to make a disclosure
 is the equivalent of an affirmative misrepresentation. The obligation prescribed in Rule 1.2(d) not
 to counsel a client to commit or assist the client in committing a fraud applies in litigation.
@@ -3641,7 +3647,6 @@ Offering Evidence
 be false, regardless of the client’s wishes. This duty is premised on the lawyer’s obligation as an
 officer of the court to prevent the trier of fact from being misled by false evidence. A lawyer does
 not violate this Rule if the lawyer offers the evidence for the purpose of establishing its falsity.
-
     [6] If a lawyer knows that the client intends to testify falsely or wants the lawyer to introduce
 false evidence, the lawyer should seek to persuade the client that the evidence should not be
 offered. If the persuasion is ineffective and the lawyer continues to represent the client, the lawyer
@@ -3663,6 +3668,7 @@ an obvious falsehood.
 to be false, it permits the lawyer to refuse to offer testimony or other proof that the lawyer
 reasonably believes is false. Offering such proof may reflect adversely on the lawyer’s ability to
 discriminate in the quality of evidence and thus impair the lawyer’s effectiveness as an advocate.
+
 Because of the special protections historically provided criminal defendants, however, this Rule
 does not permit a lawyer to refuse to offer the testimony of such a client where the lawyer
 reasonably believes but does not know that the testimony will be false. Unless the lawyer knows
@@ -3683,7 +3689,6 @@ action. If withdrawal from the representation is not permitted or will not undo 
 false evidence, the advocate must make such disclosure to the tribunal as is reasonably necessary
 to remedy the situation, even if doing so requires the lawyer to reveal information that otherwise
 would be protected by Rule 1.6. It is for the tribunal then to determine what should be done–
-
 making a statement about the matter to the trier of fact, ordering a mistrial or perhaps nothing.
     [11] The disclosure of a client’s false testimony can result in grave consequences to the client,
 including not only a sense of betrayal but also loss of the case and perhaps a prosecution for
@@ -3704,6 +3709,7 @@ to take reasonable remedial measures, including disclosure if necessary, wheneve
 knows that a person, including the lawyer’s client, intends to engage, is engaging or has engaged
 in criminal or fraudulent conduct related to the proceeding.
 
+
 Duration of Obligation
     [13] A practical time limit on the obligation to rectify false evidence or false statements of law
 and fact has to be established. The conclusion of the proceeding is a reasonably definite point for
@@ -3722,8 +3728,7 @@ represented party has the correlative duty to make disclosures of material facts
 and that the lawyer reasonably believes are necessary to an informed decision.
 
 Withdrawal
-   [15] Normally, a lawyer’s compliance with the duty of candor imposed by this Rule does not
-
+    [15] Normally, a lawyer’s compliance with the duty of candor imposed by this Rule does not
 require that the lawyer withdraw from the representation of a client whose interests will be or have
 been adversely affected by the lawyer’s disclosure. The lawyer may, however, be required by Rule
 1.16(a) to seek permission of the tribunal to withdraw if the lawyer’s compliance with this Rule’s
@@ -3740,13 +3745,14 @@ with this Rule or as otherwise permitted by Rule 1.6.
 ## Rule 3.4
 
 RULE 3.4: FAIRNESS TO OPPOSING PARTY AND COUNSEL
-    A lawyer shall not:
-    (a) unlawfully obstruct another party’s access to evidence or unlawfully alter, destroy or
+   A lawyer shall not:
+   (a) unlawfully obstruct another party’s access to evidence or unlawfully alter, destroy or
 conceal a document or other material having potential evidentiary value. A lawyer shall not
 counsel or assist another person to do any such act;
-    (b) falsify evidence, counsel or assist a witness to testify falsely, or offer an inducement to a
+   (b) falsify evidence, counsel or assist a witness to testify falsely, or offer an inducement to a
 witness that is prohibited by law;
-    (c) knowingly disobey an obligation under the rules of a tribunal, except for an open refusal
+   (c) knowingly disobey an obligation under the rules of a tribunal, except for an open refusal
+
 based on an assertion that no valid obligation exists;
     (d) in pretrial procedure, make a frivolous discovery request or fail to make reasonably diligent
 effort to comply with a legally proper discovery request by an opposing party;
@@ -3764,10 +3770,8 @@ to another party unless:
 
 
 Comment
-   [1] The procedure of the adversary system contemplates that the evidence in a case is to be
+    [1] The procedure of the adversary system contemplates that the evidence in a case is to be
 marshalled competitively by the contending parties. Fair competition in the adversary system is
-
-
 secured by prohibitions against destruction or concealment of evidence, improperly influencing
 witnesses, obstructive tactics in discovery procedure, and the like.
     [2] Documents and other items of evidence are often essential to establish a claim or defense.
@@ -3789,6 +3793,8 @@ reimbursement for reasonable charges for travel to the place of a deposition or 
 place of consultation with the lawyer and for reasonable related out-of-pocket costs, such as for
 hotel, meals, or child care, as well as compensation for the reasonable value of time spent attending
 a deposition or hearing or in consulting with the lawyer. An offer or payment of expenses may not
+
+
 be contingent on the content of the testimony or the outcome of the litigation, or otherwise
 prohibited by law.
     [4] Paragraph (f) permits a lawyer to advise employees of a client to refrain from giving
@@ -3810,11 +3816,10 @@ by law or court order;
         (1) the communication is prohibited by law or court order;
         (2) the juror has made known to the lawyer a desire not to communicate; or
         (3) the communication involves misrepresentation, coercion, duress or harassment;
-
 or
-     (d) engage in conduct intended to disrupt a tribunal.
+    (d) engage in conduct intended to disrupt a tribunal.
 
-     Adopted July 1, 2009, effective January 1, 2010.
+   Adopted July 1, 2009, effective January 1, 2010.
 
 
 Comment
@@ -3831,13 +3836,15 @@ not engage in improper conduct during the communication.
     [4] The advocate’s function is to present evidence and argument so that the cause may be
 decided according to law. Refraining from abusive or obstreperous conduct is a corollary of the
 advocate’s right to speak on behalf of litigants. A lawyer may stand firm against abuse by a judge
+
+
 but should avoid reciprocation; the judge’s default is no justification for similar dereliction by an
 advocate. An advocate can present the cause, protect the record for subsequent review and preserve
 professional integrity by patient firmness no less effectively than by belligerence or theatrics.
     [5] The duty to refrain from disruptive conduct applies to any proceeding of a tribunal,
 including a deposition. See Rule 1.0(m).
 
-     Adopted July 1, 2009, effective January 1, 2010.
+   Adopted July 1, 2009, effective January 1, 2010.
 
 
 ## Rule 3.6
@@ -3853,7 +3860,6 @@ threat to the fairness of an adjudicative proceeding in the matter.
         (2) information contained in a public record;
         (3) that an investigation of a matter is in progress;
         (4) the scheduling or result of any step in litigation;
-
         (5) a request for assistance in obtaining evidence and information necessary thereto;
         (6) a warning of danger concerning the behavior of a person involved, when there is reason
     to believe that there exists the likelihood of substantial harm to an individual or to the public
@@ -3872,6 +3878,7 @@ paragraph shall be limited to such information as is necessary to mitigate the r
 publicity.
     (d) No lawyer associated in a firm or government agency with a lawyer subject to paragraph
 (a) shall make a statement prohibited by paragraph (a).
+
 
     Adopted July 1, 2009, effective January 1, 2010.
 
@@ -3894,7 +3901,6 @@ requires compliance with such rules.
     [3] The Rule sets forth a basic general prohibition against a lawyer’s making statements that
 the lawyer knows or should know would pose a serious and imminent threat to the fairness of an
 adjudicative proceeding. Recognizing that the public value of informed commentary is great and
-
 the likelihood of prejudice to a proceeding by the commentary of a lawyer who is not involved in
 the proceeding is small, the Rule applies only to lawyers who are, or who have been involved in
 the investigation or litigation of a case, and their associates.
@@ -3907,14 +3913,15 @@ a lawyer may make a statement, but statements on other matters may be subject to
 to the fairness of a proceeding, particularly when they refer to a civil matter triable to a jury, a
 criminal matter, or any other proceeding that could result in incarceration. These subjects relate
 to:
-        (1) the character, credibility, reputation or criminal record of a party, suspect in a criminal
+         (1) the character, credibility, reputation or criminal record of a party, suspect in a criminal
     investigation or witness, or the identity of a witness, or the expected testimony of a party or
     witness;
-        (2) in a criminal case or proceeding that could result in incarceration, the possibility of a
+         (2) in a criminal case or proceeding that could result in incarceration, the possibility of a
     plea of guilty to the offense or the existence or contents of any confession, admission, or
     statement given by a defendant or suspect or that person’s refusal or failure to make a
     statement;
-        (3) the performance or results of any examination or test or the refusal or failure of a person
+         (3) the performance or results of any examination or test or the refusal or failure of a person
+
     to submit to an examination or test, or the identity or nature of physical evidence expected to
     be presented;
         (4) any opinion as to the guilt or innocence of a defendant or suspect in a criminal case or
@@ -3935,7 +3942,6 @@ be permissible when they are made in response to statements made publicly by ano
 another party’s lawyer, or third persons, where a reasonable lawyer would believe a public
 response is required in order to avoid prejudice to the lawyer’s client. When prejudicial statements
 have been publicly made by others, responsive statements may have the salutary effect of lessening
-
 any resulting adverse impact on the adjudicative proceeding. Such responsive statements should
 be limited to contain only such information as is necessary to mitigate undue prejudice created by
 the statements made by others.
@@ -3943,7 +3949,7 @@ the statements made by others.
 statements about criminal proceedings. Cf. Devine v. Robinson, 131 F. Supp. 2d 963 (N.D. Ill.
 2001).
 
-   Adopted July 1, 2009, effective January 1, 2010.
+    Adopted July 1, 2009, effective January 1, 2010.
 
 
 ## Rule 3.7
@@ -3957,8 +3963,7 @@ witness unless:
     (b) A lawyer may act as advocate in a trial in which another lawyer in the lawyer’s firm is
 likely to be called as a witness unless precluded from doing so by Rule 1.7 or Rule 1.9.
 
-   Adopted July 1, 2009, effective January 1, 2010.
-
+    Adopted July 1, 2009, effective January 1, 2010.
 
 Comment
     [1] Combining the roles of advocate and witness can prejudice the tribunal and the opposing
@@ -3978,7 +3983,6 @@ ambiguities in the dual role are purely theoretical. Paragraph (a)(2) recognizes
 testimony concerns the extent and value of legal services rendered in the action in which the
 testimony is offered, permitting the lawyers to testify avoids the need for a second trial with new
 counsel to resolve that issue. Moreover, in such a situation the judge has firsthand knowledge of
-
 the matter in issue; hence, there is less dependence on the adversary process to test the credibility
 of the testimony.
     [4] Apart from these two exceptions, paragraph (a)(3) recognizes that a balancing is required
@@ -3995,10 +3999,12 @@ which another lawyer in the lawyer’s firm will testify as a necessary witness,
 the lawyer to do so except in situations involving a conflict of interest.
 
 Conflict of Interest
-     [6] In determining if it is permissible to act as advocate in a trial in which the lawyer will be a
+    [6] In determining if it is permissible to act as advocate in a trial in which the lawyer will be a
 necessary witness, the lawyer must also consider that the dual role may give rise to a conflict of
 interest that will require compliance with Rules 1.7 or 1.9. For example, if there is likely to be
 substantial conflict between the testimony of the client and that of the lawyer the representation
+
+
 involves a conflict of interest that requires compliance with Rule 1.7. This would be true even
 though the lawyer might not be prohibited by paragraph (a) from simultaneously serving as
 advocate and witness because the lawyer’s disqualification would work a substantial hardship on
@@ -4022,7 +4028,6 @@ the client by Rule 1.10 unless the client gives informed consent under the condi
 ## Rule 3.8
 
 RULE 3.8: SPECIAL RESPONSIBILITIES OF A PROSECUTOR
-
     The duty of a public prosecutor is to seek justice, not merely to convict. The prosecutor in a
 criminal case shall:
     (a) refrain from prosecuting a charge that the prosecutor knows is not supported by probable
@@ -4042,6 +4047,8 @@ about a past or present client unless the prosecutor reasonably believes:
         (2) the evidence sought is essential to the successful completion of an ongoing
     investigation or prosecution; and
         (3) there is no other feasible alternative to obtain the information;
+
+
     (f) except for statements that are necessary to inform the public of the nature and extent of the
 prosecutor’s action and that serve a legitimate law enforcement purpose, refrain from making
 extrajudicial comments that pose a serious and imminent threat of heightening public
@@ -4062,7 +4069,6 @@ convicted, the prosecutor shall:
     (h) When a prosecutor knows of clear and convincing evidence establishing that a defendant
 in the prosecutor’s jurisdiction was convicted of an offense that the defendant did not commit, the
 prosecutor shall seek to remedy the conviction.
-
     (i) A prosecutor’s judgment, made in good faith, that evidence does not rise to the standards
 stated in paragraphs (g) or (h), though subsequently determined to have been erroneous, does not
 constitute a violation of this rule.
@@ -4083,6 +4089,7 @@ In 1935, the United States Supreme Court described the duty of a federal prosecu
 following passage:
         “The United States Attorney is the representative not of an ordinary party to a controversy,
         but of a sovereignty whose obligation to govern impartially is as compelling as its
+
         obligation to govern at all; and whose interest, therefore, in a criminal prosecution is not
         that it shall win a case, but that justice shall be done. As such, he is in a peculiar and very
         definite sense the servant of the law, the twofold aim of which is that guilt shall not escape
@@ -4104,7 +4111,6 @@ of the tribunal. Nor does it forbid the lawful questioning of an uncharged suspe
 knowingly waived the rights to counsel and silence.
     [3] The exception in paragraph (d) recognizes that a prosecutor may seek an appropriate
 protective order from the tribunal if disclosure of information to the defense could result in
-
 substantial harm to an individual or to the public interest.
     [4] Paragraph (e) is intended to limit the issuance of lawyer subpoenas in grand jury and other
 criminal proceedings to those situations in which there is a genuine need to intrude into the client-
@@ -4125,6 +4131,7 @@ connection with the unique dangers of improper extrajudicial statements in a cri
 addition, paragraph (f) requires a prosecutor to exercise reasonable care to prevent persons
 assisting or associated with the prosecutor from making improper extrajudicial statements, even
 when such persons are not under the direct supervision of the prosecutor. Ordinarily, the
+
 reasonable care standard will be satisfied if the prosecutor issues the appropriate cautions to law-
 enforcement personnel and other relevant individuals.
     [7] When a prosecutor knows of new, credible and material evidence creating a reasonable
@@ -4145,7 +4152,6 @@ to remedy the conviction. Necessary steps may include disclosure of the evidence
 requesting that the court appoint counsel for an unrepresented defendant and, where appropriate,
 notifying the court that the prosecutor has knowledge that the defendant did not commit the offense
 of which the defendant was convicted.
-
 
    Adopted July 1, 2009, effective January 1, 2010; amended Oct. 15, 2015, eff. Jan. 1, 2016.
 
@@ -4170,6 +4176,7 @@ appearing before such a body must deal with it honestly and in conformity with a
 of procedure. See Rules 3.3(a) through (c), and 3.4(a) through (c).
     [2] Lawyers have no exclusive right to appear before nonadjudicative bodies, as they do before
 a court. The requirements of this Rule therefore may subject lawyers to regulations inapplicable to
+
 advocates who are not lawyers. However, legislatures and administrative agencies have a right to
 expect lawyers to deal with them as they deal with courts.
     [3] This Rule only applies when a lawyer represents a client in connection with an official
@@ -4194,7 +4201,6 @@ RULE 4.1: TRUTHFULNESS IN STATEMENTS TO OTHERS
     (b) fail to disclose a material fact when disclosure is necessary to avoid assisting a criminal or
 fraudulent act by a client, unless disclosure is prohibited by Rule 1.6.
 
-
    Adopted July 1, 2009, effective January 1, 2010.
 
 
@@ -4214,6 +4220,7 @@ be regarded as one of fact can depend on the circumstances. Under generally acce
 in negotiation, certain types of statements ordinarily are not taken as statements of material fact.
 Estimates of price or value placed on the subject of a transaction and a party’s intentions as to an
 acceptable settlement of a claim are ordinarily in this category, and so is the existence of an
+
 undisclosed principal except where nondisclosure of the principal would constitute fraud. Lawyers
 should be mindful of their obligations under applicable law to avoid criminal and tortious
 misrepresentation.
@@ -4236,8 +4243,7 @@ avoid assisting a client’s crime or fraud only by disclosing this information,
 ## Rule 4.2
 
 RULE 4.2: COMMUNICATION WITH PERSON REPRESENTED BY COUNSEL
-  In representing a client, a lawyer shall not communicate about the subject of the representation
-
+    In representing a client, a lawyer shall not communicate about the subject of the representation
 with a person the lawyer knows to be represented by another lawyer in the matter, unless the lawyer
 has the consent of the other lawyer or is authorized to do so by law or a court order.
 
@@ -4245,19 +4251,20 @@ has the consent of the other lawyer or is authorized to do so by law or a court 
 
 
 Comment
-     [1] This Rule contributes to the proper functioning of the legal system by protecting a person
+    [1] This Rule contributes to the proper functioning of the legal system by protecting a person
 who has chosen to be represented by a lawyer in a matter against possible overreaching by other
 lawyers who are participating in the matter, interference by those lawyers with the client-lawyer
 relationship and the uncounselled disclosure of information relating to the representation.
-     [2] This Rule applies to communications with any person who is represented by counsel,
+    [2] This Rule applies to communications with any person who is represented by counsel,
 including counsel in a limited scope representation pursuant to Rule 1.2(c), concerning the matter
 to which the communication relates.
-     [3] The Rule applies even though the represented person initiates or consents to the
+    [3] The Rule applies even though the represented person initiates or consents to the
 communication. A lawyer must immediately terminate communication with a person if, after
 commencing communication, the lawyer learns that the person is one with whom communication
 is not permitted by this Rule.
-     [4] This Rule does not prohibit communication with a represented person, or an employee or
+    [4] This Rule does not prohibit communication with a represented person, or an employee or
 agent of such a person, concerning matters outside the representation. For example, the existence
+
 of a controversy between a government agency and a private party, or between two organizations,
 does not prohibit a lawyer for either from communicating with nonlawyer representatives of the
 other regarding a separate matter. Nor does this Rule preclude communication with a represented
@@ -4279,10 +4286,9 @@ permissible under this Rule.
      [6] A lawyer who is uncertain whether a communication with a represented person is
 permissible may seek a court order. A lawyer may also seek a court order in exceptional
 circumstances to authorize a communication that would otherwise be prohibited by this Rule, for
-
 example, where communication with a person represented by counsel is necessary to avoid
 reasonably certain injury.
-    [7] In the case of a represented organization, this Rule prohibits communications with a
+     [7] In the case of a represented organization, this Rule prohibits communications with a
 constituent of the organization who supervises, directs or regularly consults with the organization’s
 lawyer concerning the matter or has authority to obligate the organization with respect to the matter
 or whose act or omission in connection with the matter may be imputed to the organization for
@@ -4292,14 +4298,15 @@ matter by his or her own counsel, the consent by that counsel to a communication
 for purposes of this Rule. Compare Rule 3.4(f). In communicating with a current or former
 constituent of an organization, a lawyer must not use methods of obtaining evidence that violate
 the legal rights of the organization. See Rule 4.4.
-    [8] The prohibition on communications with a represented person only applies in
+     [8] The prohibition on communications with a represented person only applies in
 circumstances where the lawyer knows that the person is in fact represented in the matter to be
 discussed. This means that the lawyer has actual knowledge of the fact of the representation; but
 such actual knowledge may be inferred from the circumstances. See Rule 1.0(f). Thus, the lawyer
 cannot evade the requirement of obtaining the consent of counsel by closing eyes to the obvious.
-    [8A] For purposes of this Rule, when a person is being represented on a limited basis under
+     [8A] For purposes of this Rule, when a person is being represented on a limited basis under
 Rule 1.2(c), a lawyer is only deemed to know that the person is represented by another lawyer, and
 the subject of that representation, upon receipt of (i) a proper Notice of Limited Scope Appearance
+
 under Supreme Court Rule 13(c)(6), or (ii) with respect to a matter not involving court
 proceedings, written notice advising that the client is being represented by specified counsel with
 respect to an identified subject matter and time frame. A lawyer is permitted to communicate with
@@ -4324,6 +4331,7 @@ being in conflict with the interests of the client.
 
    Adopted July 1, 2009, effective January 1, 2010.
 
+
 Comment
     [1] An unrepresented person, particularly one not experienced in dealing with legal matters,
 might assume that a lawyer is disinterested in loyalties or is a disinterested authority on the law
@@ -4343,6 +4351,7 @@ has explained that the lawyer represents an adverse party and is not representin
 lawyer may inform the person of the terms on which the lawyer’s client will enter into an
 agreement or settle a matter, prepare documents that require the person’s signature and explain the
 lawyer’s own view of the meaning of the document or the lawyer’s view of the underlying legal
+
 obligations.
 
    Adopted July 1, 2009, effective January 1, 2010.
@@ -4366,8 +4375,6 @@ Comment
 the client, but that responsibility does not imply that a lawyer may disregard the rights of third
 persons. It is impractical to catalogue all such rights, but they include legal restrictions on methods
 of obtaining evidence from third persons and unwarranted intrusions into privileged relationships,
-
-
 such as the client-lawyer relationship.
     [2] Paragraph (b) recognizes that lawyers sometimes receive a document or electronically
 stored information that was mistakenly sent or produced by opposing parties or their lawyers. A
@@ -4389,6 +4396,7 @@ documents creates an obligation under this Rule only if the receiving lawyer kno
 metadata was inadvertently sent to the receiving lawyer.
     [3] Some lawyers may choose to return a document or delete electronically stored information
 unread, for example, when the lawyer learns before receiving it that it was inadvertently sent.
+
 Where a lawyer is not required by applicable law to do so, the decision to voluntarily return such
 a document or delete electronically stored information is a matter of professional judgment
 ordinarily reserved to the lawyer. See Rules 1.2 and 1.4.
@@ -4411,10 +4419,9 @@ Conduct if:
          (1) the lawyer orders or, with knowledge of the specific conduct, ratifies the conduct
     involved; or
          (2) the lawyer is a partner or has comparable managerial authority in the law firm in which
-
-   the other lawyer practices, or has direct supervisory authority over the other lawyer, and knows
-   of the conduct at a time when its consequences can be avoided or mitigated but fails to take
-   reasonable remedial action.
+    the other lawyer practices, or has direct supervisory authority over the other lawyer, and knows
+    of the conduct at a time when its consequences can be avoided or mitigated but fails to take
+    reasonable remedial action.
 
    Adopted July 1, 2009, effective January 1, 2010.
 
@@ -4433,6 +4440,8 @@ all lawyers in the firm will conform to the Rules of Professional Conduct. Such 
 procedures include those designed to detect and resolve conflicts of interest, promote a firm
 environment free of the harassment and discrimination prohibited by Rule 8.4(j), identify dates by
 which actions must be taken in pending matters, account for client funds and property and ensure
+
+
 that inexperienced lawyers are properly supervised.
     [3] Other measures that may be required to fulfill the responsibility prescribed in paragraph (a)
 can depend on the firm’s structure and the nature of its practice. In a small firm of experienced
@@ -4453,7 +4462,6 @@ in particular circumstances is a question of fact. Partners and lawyers with com
 have at least indirect responsibility for all work being done by the firm, while a partner or manager
 in charge of a particular matter ordinarily also has supervisory responsibility for the work of other
 firm lawyers engaged in the matter. Appropriate remedial action by a partner or managing lawyer
-
 would depend on the immediacy of that lawyer’s involvement and the seriousness of the
 misconduct. A supervisor is required to intervene to prevent avoidable consequences of
 misconduct if the supervisor knows that the misconduct occurred. Thus, if a supervising lawyer
@@ -4475,7 +4483,8 @@ personal duty of each lawyer in a firm to abide by the Rules of Professional Con
 ## Rule 5.2
 
 RULE 5.2: RESPONSIBILITIES OF A SUBORDINATE LAWYER
-    (a) A lawyer is bound by the Rules of Professional Conduct notwithstanding that the lawyer
+  (a) A lawyer is bound by the Rules of Professional Conduct notwithstanding that the lawyer
+
 acted at the direction of another person.
     (b) A subordinate lawyer does not violate the Rules of Professional Conduct if that lawyer acts
 in accordance with a supervisory lawyer’s reasonable resolution of an arguable question of
@@ -4496,7 +4505,6 @@ professional judgment as to ethical duty, the supervisor may assume responsibili
 judgment. Otherwise a consistent course of action or position could not be taken. If the question
 can reasonably be answered only one way, the duty of both lawyers is clear and they are equally
 responsible for fulfilling it. However, if the question is reasonably arguable, someone has to decide
-
 upon the course of action. That authority ordinarily reposes in the supervisor, and a subordinate
 may be guided accordingly. For example, if a question arises whether the interests of two clients
 conflict under Rule 1.7, the supervisor’s reasonable resolution of the question should protect the
@@ -4520,10 +4528,11 @@ lawyer; and
 Rules of Professional Conduct if engaged in by a lawyer if:
         (1) the lawyer orders or, with the knowledge of the specific conduct, ratifies the conduct
     involved; or
-        (2) the lawyer is a partner or has comparable managerial authority in the law firm in which
-    the person is employed, or has direct supervisory authority over the person, and knows of the
-    conduct at a time when its consequences can be avoided or mitigated but fails to take
-    reasonable remedial action.
+
+       (2) the lawyer is a partner or has comparable managerial authority in the law firm in which
+   the person is employed, or has direct supervisory authority over the person, and knows of the
+   conduct at a time when its consequences can be avoided or mitigated but fails to take
+   reasonable remedial action.
 
    Adopted July 1, 2009, effective January 1, 2010; amended Oct. 15, 2015, eff. Jan. 1, 2016.
 
@@ -4539,8 +4548,7 @@ which a lawyer is responsible for the conduct of such nonlawyers within or outsi
 that would be a violation of the Rules of Professional Conduct if engaged in by a lawyer.
 
 Nonlawyers Within the Firm
-   [2] Lawyers generally employ assistants in their practice, including secretaries, investigators,
-
+    [2] Lawyers generally employ assistants in their practice, including secretaries, investigators,
 law student interns, and paraprofessionals. Such assistants, whether employees or independent
 contractors, act for the lawyer in rendition of the lawyer’s professional services. A lawyer
 must give such assistants appropriate instruction and supervision concerning the ethical aspects
@@ -4562,10 +4570,11 @@ nonlawyer; the nature of the services involved; the terms of any arrangements co
 protection of client information; and the legal and ethical environments of the jurisdictions in
 which the services will be performed, particularly with regard to confidentiality. See also Rules
 1.1, 1.2, 1.4, 1.6, 5.4(a), and 5.5(a). When retaining or directing a nonlawyer outside the firm, a
+
 lawyer should communicate directions appropriate under the circumstances to give reasonable
 assurance that the nonlawyer’s conduct is compatible with the professional obligations of the
 lawyer.
-     [4] Where the client directs the selection of a particular nonlawyer service provider outside the
+    [4] Where the client directs the selection of a particular nonlawyer service provider outside the
 firm, the lawyer ordinarily should agree with the client concerning the allocation of responsibility
 for monitoring as between the client and the lawyer. See Rule 1.2. When making such an
 allocation in a matter pending before a tribunal, lawyers and parties may have additional
@@ -4577,14 +4586,13 @@ obligations that are a matter of law beyond the scope of these Rules.
 ## Rule 5.4
 
 RULE 5.4: PROFESSIONAL INDEPENDENCE OF A LAWYER
-  (a) A lawyer or law firm shall not share legal fees with a nonlawyer, except that:
-      (1) an agreement by a lawyer with the lawyer’s firm, partner, or associate may provide for
-  the payment of money, over a reasonable period of time after the lawyer’s death, to the lawyer’s
-  estate or to one or more specified persons;
-      (2) a lawyer who purchases the practice of a deceased, disabled, or disappeared lawyer
-  may, pursuant to the provisions of Rule 1.17, pay to the estate or other representative of that
-  lawyer the agreed-upon purchase price;
-
+    (a) A lawyer or law firm shall not share legal fees with a nonlawyer, except that:
+        (1) an agreement by a lawyer with the lawyer’s firm, partner, or associate may provide for
+    the payment of money, over a reasonable period of time after the lawyer’s death, to the lawyer’s
+    estate or to one or more specified persons;
+        (2) a lawyer who purchases the practice of a deceased, disabled, or disappeared lawyer
+    may, pursuant to the provisions of Rule 1.17, pay to the estate or other representative of that
+    lawyer the agreed-upon purchase price;
         (3) a lawyer or law firm may include nonlawyer employees in a compensation or retirement
     plan, even though the plan is based in whole or in part on a profit-sharing arrangement; and
         (4) a lawyer may share court-awarded legal fees with a nonprofit organization that
@@ -4627,8 +4635,6 @@ PRACTICE OF LAW
     (a) A lawyer shall not practice law in a jurisdiction in violation of the regulation of the legal
 profession in that jurisdiction, or assist another in doing so.
     (b) A lawyer who is not admitted to practice in this jurisdiction shall not:
-
-
         (1) except as authorized by these Rules or other law, establish an office or other systematic
     and continuous presence in this jurisdiction for the practice of law; or
         (2) hold out to the public or otherwise represent that the lawyer is admitted to practice law
@@ -4649,6 +4655,7 @@ jurisdiction that:
         (4) are not within paragraphs (c)(2) or (c)(3) and arise out of or are reasonably related to
     the lawyer’s practice in a jurisdiction in which the lawyer is admitted to practice.
     (d) A lawyer admitted in another United States jurisdiction or admitted or otherwise authorized
+
 to practice in a foreign jurisdiction, and not disbarred or suspended from practice in any
 jurisdiction or the equivalent thereof, may provide legal services through an office or other
 systematic and continuous presence in this jurisdiction that:
@@ -4668,7 +4675,6 @@ authorized by court rule or order or by law to practice for a limited purpose or
 Paragraph (a) applies to unauthorized practice of law by a lawyer, whether through the lawyer’s
 direct action or by the lawyer assisting another person.
     [2] The definition of the practice of law is established by law and varies from one jurisdiction
-
 to another. Whatever the definition, limiting the practice of law to members of the bar protects the
 public against rendition of legal services by unqualified persons. This Rule does not prohibit a
 lawyer from employing the services of paraprofessionals and delegating functions to them, so long
@@ -4689,6 +4695,8 @@ systematic and continuous even if the lawyer is not physically present here. Suc
 must not hold out to the public or otherwise represent that the lawyer is admitted to practice law
 in this jurisdiction. See also Rules 7.1(a) and 7.5(b).
     [5] There are occasions in which a lawyer admitted to practice in another United States
+
+
 jurisdiction, and not disbarred or suspended from practice in any jurisdiction, may provide legal
 services on a temporary basis in this jurisdiction under circumstances that do not create an
 unreasonable risk to the interests of their clients, the public or the courts. Paragraph (c) identifies
@@ -4710,7 +4718,6 @@ lawyer who while technically admitted is not authorized to practice.
     [8] Paragraph (c)(1) recognizes that the interests of clients and the public are protected if a
 lawyer admitted only in another jurisdiction associates with a lawyer licensed to practice in this
 jurisdiction. For this paragraph to apply, however, the lawyer admitted to practice in this
-
 jurisdiction must actively participate in and share responsibility for the representation of the client.
     [9] Lawyers not admitted to practice generally in a jurisdiction may be authorized by law or
 order of a tribunal or an administrative agency to appear before the tribunal or agency. This
@@ -4731,6 +4738,7 @@ is or reasonably expects to be authorized to appear, including taking deposition
     [11] When a lawyer has been or reasonably expects to be admitted to appear before a court or
 administrative agency, paragraph (c)(2) also permits conduct by lawyers who are associated with
 that lawyer in the matter, but who do not expect to appear before the court or administrative
+
 agency. For example, subordinate lawyers may conduct research, review documents, and attend
 meetings with witnesses in support of the lawyer responsible for the litigation.
     [12] Paragraph (c)(3) permits a lawyer admitted to practice law in another jurisdiction to
@@ -4752,7 +4760,6 @@ lawyer, or may be resident in or have substantial contacts with the jurisdiction
 is admitted. The matter, although involving other jurisdictions, may have a significant connection
 with that jurisdiction. In other cases, significant aspects of the lawyer’s work might be conducted
 in that jurisdiction or a significant aspect of the matter may involve the law of that jurisdiction.
-
 The necessary relationship might arise when the client’s activities or the legal issues involve
 multiple jurisdictions, such as when the officers of a multinational corporation survey potential
 business sites and seek the services of their lawyer in assessing the relative merits of each. In
@@ -4773,28 +4780,27 @@ legal services to the client or its organizational affiliates, i.e., entities th
 by, or are under common control with the employer. This paragraph does not authorize the
 provision of personal legal services to the employer’s officers or employees. The paragraph applies
 to in-house corporate lawyers, government lawyers and others who are employed to render legal
+
 services to the employer. The lawyer’s ability to represent the employer outside the jurisdiction in
 which the lawyer is licensed generally serves the interests of the employer and does not create an
 unreasonable risk to the client and others because the employer is well situated to assess the
 lawyer’s qualifications and the quality of the lawyer’s work.
-    [17] If an employed lawyer establishes an office or other systematic presence in this
+     [17] If an employed lawyer establishes an office or other systematic presence in this
 jurisdiction for the purpose of rendering legal services to the employer, the lawyer may be subject
 to registration or other requirements, including assessments for client protection funds and
 mandatory continuing legal education. See Illinois Supreme Court Rules 706(f), (g), 716, and 717
 concerning requirements for house counsel and legal service program lawyers admitted to practice
 in other jurisdictions who wish to practice in Illinois.
-    [18] Paragraph (d)(2) recognizes that a U.S. or foreign lawyer may provide legal services in a
+     [18] Paragraph (d)(2) recognizes that a U.S. or foreign lawyer may provide legal services in a
 jurisdiction in which the lawyer is not licensed when authorized to do so by federal or other law,
 which includes statute, court rule, executive regulation or judicial precedent.
-    [19] A lawyer who practices law in this jurisdiction pursuant to paragraphs (c) or (d) or
+     [19] A lawyer who practices law in this jurisdiction pursuant to paragraphs (c) or (d) or
 otherwise is subject to the disciplinary authority of this jurisdiction. See Rule 8.5(a).
-    [20] In some circumstances, a lawyer who practices law in this jurisdiction pursuant to
+     [20] In some circumstances, a lawyer who practices law in this jurisdiction pursuant to
 paragraphs (c) or (d) may have to inform the client that the lawyer is not licensed to practice law
 in this jurisdiction. For example, that may be required when the representation occurs primarily in
 this jurisdiction and requires knowledge of the law of this jurisdiction. See Rule 1.4(b).
-    [21] Paragraphs (c) and (d) do not authorize communications advertising legal services in
-
-
+     [21] Paragraphs (c) and (d) do not authorize communications advertising legal services in
 this jurisdiction by lawyers who are admitted to practice in other jurisdictions. Whether and how
 lawyers may communicate the availability of their services in this jurisdiction is governed by
 Rules 7.1 to 7.5.
@@ -4816,8 +4822,9 @@ Court Rule 716 to be admitted as house counsel.
 ## Rule 5.6
 
 RULE 5.6: RESTRICTIONS ON RIGHT TO PRACTICE
-    A lawyer shall not participate in offering or making:
-    (a) a partnership, shareholders, operating, employment, or other similar type of agreement that
+  A lawyer shall not participate in offering or making:
+  (a) a partnership, shareholders, operating, employment, or other similar type of agreement that
+
 restricts the right of a lawyer to practice after termination of the relationship, except an agreement
 concerning benefits upon retirement; or
     b) an agreement in which a restriction on the lawyer’s right to practice is part of the settlement
@@ -4837,7 +4844,6 @@ with settling a claim on behalf of a client.
 sale of a law practice pursuant to Rule 1.17.
 
    Adopted July 1, 2009, effective January 1, 2010.
-
 
 RULES 5.7 & 6.1: RESERVED.
 
@@ -4862,6 +4868,7 @@ Comment
 regards as repugnant. The lawyer’s freedom to select clients is, however, qualified. All lawyers
 have a responsibility to assist in providing pro bono publico service. See Preamble. An individual
 lawyer fulfills this responsibility by accepting a fair share of unpopular matters or indigent or
+
 unpopular clients. A lawyer may also be subject to appointment by a court to serve unpopular
 clients or persons unable to afford legal services.
 
@@ -4884,8 +4891,7 @@ Rules.
 ## Rule 6.3
 
 RULE 6.3: MEMBERSHIP IN LEGAL SERVICES ORGANIZATION
-  A lawyer may serve as a director, officer or member of a not-for-profit legal services
-
+    A lawyer may serve as a director, officer or member of a not-for-profit legal services
 organization, apart from the law firm in which the lawyer practices, notwithstanding that the
 organization serves persons having interests adverse to a client of the lawyer. The lawyer shall not
 knowingly participate in a decision or action of the organization:
@@ -4906,6 +4912,7 @@ the possibility of such conflict disqualified a lawyer from serving on the board
 organization, the profession’s involvement in such organizations would be severely curtailed.
     [2] It may be necessary in appropriate cases to reassure a client of the organization that the
 representation will not be affected by conflicting loyalties of a member of the board. Established,
+
 written policies in this respect can enhance the credibility of such assurances.
 
    Adopted July 1, 2009, effective January 1, 2010.
@@ -4930,7 +4937,6 @@ involved in a bar association law reform program that might indirectly affect a 
 Rule 1.2(b). For example, a lawyer specializing in antitrust litigation might be regarded as
 disqualified from participating in drafting revisions of rules governing that subject. In determining
 the nature and scope of participation in such activities, a lawyer should be mindful of obligations
-
 to clients under other Rules, particularly Rule 1.7. A lawyer is professionally obligated to protect
 the integrity of the program by making an appropriate disclosure within the organization when the
 lawyer knows a private client might be materially benefitted.
@@ -4954,7 +4960,6 @@ governed by this Rule.
 
    Adopted July 1, 2009, effective January 1, 2010.
 
-
 Comment
     [1] Legal services organizations, courts and various nonprofit organizations have established
 programs through which lawyers provide short-term limited legal services–such as advice or the
@@ -4974,7 +4979,6 @@ are applicable to the limited representation.
     [3] Because a lawyer who is representing a client in the circumstances addressed by this Rule
 ordinarily is not able to check systematically for conflicts of interest, paragraph (a) requires
 compliance with Rules 1.7 or 1.9(a) only if the lawyer knows that the representation presents a
-
 conflict of interest for the lawyer, and with Rule 1.10 only if the lawyer knows that another lawyer
 in the lawyer’s firm is disqualified by Rules 1.7 or 1.9(a) in the matter.
     [4] Because the limited nature of the services significantly reduces the risk of conflicts of
@@ -4997,7 +5001,8 @@ lawyer undertakes to represent the client in the matter on an ongoing basis, Rul
 ## Rule 7.1
 
 RULE 7.1: COMMUNICATIONS CONCERNING A LAWYER’S SERVICES
-    A lawyer shall not make a false or misleading communication about the lawyer or the lawyer’s
+  A lawyer shall not make a false or misleading communication about the lawyer or the lawyer’s
+
 services. A communication is false or misleading if it contains a material misrepresentation of fact
 or law, or omits a fact necessary to make the statement considered as a whole not materially
 misleading.
@@ -5019,7 +5024,6 @@ former clients may be misleading if presented so as to lead a reasonable person 
 unjustified expectation that the same results could be obtained for other clients in similar matters
 without reference to the specific factual and legal circumstances of each client’s case. Similarly,
 an unsubstantiated comparison of the lawyer’s services or fees with the services or fees of other
-
 lawyers may be misleading if presented with such specificity as would lead a reasonable person to
 conclude that the comparison can be substantiated. The inclusion of an appropriate disclaimer or
 qualifying language may preclude a finding that a statement is likely to create unjustified
@@ -5041,7 +5045,9 @@ or law firm responsible for its content.
     (b) A lawyer shall not give anything of value to a person for recommending the lawyer’s
 services except that a lawyer may
         (1) pay the reasonable costs of advertisements or communications permitted by this Rule;
-             (2) pay for a law practice in accordance with Rule 1.17; and
+            (2) pay for a law practice in accordance with Rule 1.17; and
+
+
         (3) refer clients to another lawyer or a nonlawyer professional pursuant to an agreement
     not otherwise prohibited under these Rules that provides for the other person to refer clients or
     customers to the lawyer, if
@@ -5063,7 +5069,6 @@ steps, such as obtaining written verification from the ICS, to ensure that:
           (3) the ICS does not provide legal advice or legal services to a potential client or
     otherwise engage in the practice of law in a jurisdiction in violation of that jurisdiction’s
     regulation of the legal profession;
-
           (4) the ICS does not make any false or misleading statement about the ICS, its services,
     the lawyer, or the lawyer’s fees or services provided;
           (5) the ICS, including its agents and employees, does not engage in improper solicitation
@@ -5076,14 +5081,15 @@ steps, such as obtaining written verification from the ICS, to ensure that:
           (8) except for a bar association or legal aid organization ICS,
              (i) the charges or fees of the ICS are not contingent on the outcome of the matter;
              (ii) the usual charges that the ICS charges or collects are not calculated as a percentage
-         of the lawyer’s anticipated or actual legal fees;
+        of the lawyer’s anticipated or actual legal fees;
              (iii) the ICS does not refer or recommend, or state, imply, or create a reasonable
-         impression that the ICS refers or recommends a lawyer, except that the ICS may permit
-         reviews and ratings of lawyers and the ICS may offer a list of lawyers based upon a user-
-         defined search from which the potential client can select a lawyer; and
+        impression that the ICS refers or recommends a lawyer, except that the ICS may permit
+        reviews and ratings of lawyers and the ICS may offer a list of lawyers based upon a user-
+        defined search from which the potential client can select a lawyer; and
              (iv) the ICS does not receive any funds a potential client pays for the lawyer’s services
-         or advances for the lawyer to pay costs or expenses except if the ICS uses a payment
-         processing system that remits those funds to the lawyer at the time payment is collected,
+        or advances for the lawyer to pay costs or expenses except if the ICS uses a payment
+        processing system that remits those funds to the lawyer at the time payment is collected,
+
          and the ICS does not otherwise place any restriction or condition on the lawyer’s receipt
          or retention of such funds.
     (d) If the ICS provides to the lawyer written confirmation, whether in paper or electronic form,
@@ -5099,14 +5105,12 @@ withdraw from matters that were previously referred to him or her by the ICS.
 knowledge of the specific conduct, ratify any act of the ICS that would violate the Illinois Rules
 of Professional Conduct.
 
-   Adopted July 1, 2009, effective January 1, 2010; amended Apr. 1, 2025, eff. July 1, 2025.
+    Adopted July 1, 2009, effective January 1, 2010; amended Apr. 1, 2025, eff. July 1, 2025.
 
 
 Comment
     [1] To assist the public in learning about and obtaining legal services, lawyers should be
 allowed to make known their services not only through reputation but also through organized
-
-
 information campaigns in the form of advertising. Advertising involves an active quest for clients,
 contrary to the tradition that a lawyer should not seek clientele. However, the public’s need to
 know about legal services can be fulfilled in part through advertising. This need is particularly
@@ -5127,6 +5131,7 @@ against “undignified” advertising. Television, the Internet, and other forms
 communication are now among the most powerful media for getting information to the public,
 particularly persons of low and moderate income; prohibiting television, Internet, and other
 forms of electronic advertising, therefore, would impede the flow of information about legal
+
 services to many sectors of the public. Limiting the information that may be advertised has a
 similar effect and assumes that the bar can accurately forecast the kind of information that
 the public would regard as relevant. But see Rule 7.3(a) for the prohibition against a solicitation
@@ -5147,7 +5152,6 @@ advertisements, and group advertising. A lawyer may compensate employees, agents
 who are engaged to provide marketing or client development services, such as publicists, public-
 relations personnel, business-development staff and website designers.
 
-
 Participating in an Intermediary Connecting Service (ICS)
     [6] Rule 7.2(c) permits lawyers to participate in intermediary connecting services, provided
 that the lawyer’s participation in the ICS is in compliance with the Rules. An “intermediary
@@ -5167,6 +5171,7 @@ connecting service” means:
              (2) reciprocal lawyer-to-lawyer or lawyer-to-nonlawyer professional referrals; or
              (3) a tribunal appointing or assigning lawyers to represent parties before the tribunal or
         a government agency performing such functions on behalf of a tribunal.
+
     [7] A lawyer may pay the usual charges of an ICS. The usual charges of an ICS may include
 paying the ICS for generating client leads or paying the ICS a reasonable connecting fee for every
 connection that results in a potential client hiring the lawyer, provided that, in addition to the
@@ -5187,8 +5192,6 @@ provides unbiased referrals to lawyers with appropriate experience in the subjec
 representation and affords other client protections, such as complaint procedures or malpractice
 insurance requirements. The usual charges of a bar association or legal aid organization ICS may
 include any fees or charges that are calculated, charged, or collected based upon the lawyer’s
-
-
 anticipated or actual attorney’s fees. Payment of the usual charges pursuant to Rule 7.2(c) does not
 constitute fee-splitting under 5.4(a).
     [8] Paragraph (c) requires a lawyer to engage in due diligence before and while participating in
@@ -5210,6 +5213,7 @@ the client’s financial criteria, an ICS cannot unilaterally set the fee the la
 client. An ICS restricting the right of the lawyer to practice, such as by requiring the lawyer to
 participate exclusively with the ICS, prohibiting the lawyer from accepting clients outside of the
 ICS, or requesting the lawyer to enter into an agreement that restricts the public’s access to the
+
 lawyer after the lawyer’s participation with the ICS ends, constitutes influencing the lawyer’s
 independent professional judgment, in violation of paragraph (c)(2). See Rule 5.6, which
 prohibits a lawyer from participating in offering or making an employment agreement that
@@ -5229,8 +5233,6 @@ violate Rule 7.3.
 return for the undertaking of that person to refer clients or customers to the lawyer. Such reciprocal
 referral arrangements must not interfere with the lawyer’s professional judgment as to making
 referrals or as to providing substantive legal services. See Rules 2.1 and 5.4(c). Except as provided
-
-
 in Rule 1.5(f), a lawyer who receives referrals from a lawyer or nonlawyer professional must not
 pay anything solely for the referral, but the lawyer does not violate paragraph (b) of this Rule by
 agreeing to refer clients to the other lawyer or nonlawyer professional, so long as the reciprocal
@@ -5254,6 +5256,7 @@ pecuniary gain, unless the person contacted:
         (2) has a family, close personal, or prior professional relationship with the lawyer.
     (b) A lawyer shall not solicit professional employment by written, recorded or electronic
 communication or by in-person, telephone or real-time electronic contact even when not otherwise
+
 prohibited by paragraph (a), if:
         (1) the target of the solicitation has made known to the lawyer a desire not to be solicited
     by the lawyer; or
@@ -5272,8 +5275,6 @@ uses in-person or telephone contact to solicit memberships or subscriptions for 
 persons who are not known to need legal services in a particular matter covered by the plan.
 
    Adopted July 1, 2009, effective January 1, 2010; amended Oct. 15, 2015, eff. Jan. 1, 2016; amended
-
-
    July 17, 2020, eff. immediately.
 
 
@@ -5296,6 +5297,8 @@ possibility of undue influence, intimidation, and over-reaching.
 solicitation justifies its prohibition, particularly since lawyers have alternative means of
 conveying necessary information to those who may be in need of legal services. In particular,
 communications can be mailed or transmitted by email or other electronic means that do not
+
+
 involve real-time contact and do not violate other laws governing solicitations. These forms of
 communications and solicitations make it possible for the public to be informed about the need
 for legal services, and about the qualifications of available lawyers and law firms, without
@@ -5315,8 +5318,6 @@ and misleading.
     [5] There is far less likelihood that a lawyer would engage in abusive practices against a
 former client, or a person with whom the lawyer has close personal or family relationship, or
 in situations in which the lawyer is motivated by considerations other than the lawyer’s
-
-
 pecuniary gain. Nor is there a serious potential for abuse when the person contacted is a lawyer.
 Consequently, the general prohibition in Rule 7.3(a) and the requirements of Rule 7.3(c) are
 not applicable in those situations. Also, paragraph (a) is not intended to prohibit a lawyer from
@@ -5339,6 +5340,7 @@ seeking legal services for themselves. Rather, it is usually addressed to an ind
 a fiduciary capacity seeking a supplier of legal services for others who may, if they choose,
 become prospective clients of the lawyer. Under these circumstances, the activity which the
 lawyer undertakes in communicating with such representatives and the type of information
+
 transmitted to the individual are functionally similar to and serve the same purpose as advertising
 permitted under Rule 7.2.
     [8] The requirement in Rule 7.3(c) that certain communications be marked “Advertising
@@ -5358,7 +5360,6 @@ these organizations also must not be directed to a person known to need legal se
 particular matter, but is to be designed to inform potential plan members generally of another
 means of affordable legal services. Lawyers who participate in a legal service plan must
 reasonably assure that the plan sponsors are in compliance with Rules 7.1, 7.2 and 7.3(b). See
-
 8.4(a).
     [10] Paragraph (b)(3) is meant to address lawyers’ contact with prospective clients at a point
 in an ex parte proceeding when contact poses a substantial risk of physical harm to the party
@@ -5383,6 +5384,8 @@ agency, governmental or private, or by any group, organization or association. A
 to engage in patent practice before the United States Patent and Trademark Office may use the
 designation “Patent Attorney” or a substantially similar designation.
     (c) Except when identifying certificates, awards or recognitions issued to him or her by an
+
+
 agency or organization, a lawyer may not use the terms “certified,’’ “specialist,’’ “expert,’’ or any
 other, similar terms to describe his qualifications as a lawyer or his qualifications in any
 subspecialty of the law. If such terms are used to identify any certificates, awards or recognitions
@@ -5394,15 +5397,14 @@ reference must meet the following requirements:
     certifications of specialties in the practice of law and that the certificate, award or recognition
     is not a requirement to practice law in Illinois.
 
-   Adopted July 1, 2009, effective January 1, 2010.
+    Adopted July 1, 2009, effective January 1, 2010.
 
 
 Comment
-   [1] Paragraph (a) of this Rule permits a lawyer to indicate areas of practice in communications
+    [1] Paragraph (a) of this Rule permits a lawyer to indicate areas of practice in communications
 about the lawyer’s services. If a lawyer practices only in certain fields, or will not accept matters
 except in a specified field or fields, the lawyer is permitted to so indicate.
-   [2] Paragraph (b) states the general policy of the Supreme Court of Illinois not to recognize
-
+    [2] Paragraph (b) states the general policy of the Supreme Court of Illinois not to recognize
 certifications of specialties or expertise, except that it recognizes that admission to patent practice
 before the Patent and Trademark Office confers a long-established and well-recognized status. The
 omission of reference to lawyers engaged in trademark or admiralty practice that were contained
@@ -5427,11 +5429,12 @@ firm shall indicate the jurisdictional limitations on those not licensed to prac
 where the office is located.
     (c) The name of a lawyer holding a public office shall not be used in the name of a law firm,
 or in communications on its behalf, during any substantial period in which the lawyer is not
+
 actively and regularly practicing with the firm.
     (d) Lawyers may state or imply that they practice in a partnership or other organization only
 when that is the fact.
 
-    Adopted July 1, 2009, effective January 1, 2010.
+   Adopted July 1, 2009, effective January 1, 2010.
 
 
 Comment
@@ -5446,8 +5449,6 @@ disclaimer that it is a public legal aid agency may be required to avoid a misle
 It may be observed that any firm name including the name of a deceased partner is, strictly
 speaking, a trade name. The use of such names to designate law firms has proven a useful means
 of identification. However, it is misleading to use the name of a lawyer not associated with the
-
-
 firm or a predecessor of the firm, or the name of a nonlawyer.
     [2] With regard to paragraph (d), lawyers sharing office facilities, but who are not in fact
 associated with each other in a law firm, may not denominate themselves as, for example, “Smith
@@ -5470,7 +5471,9 @@ information otherwise protected by these Rules or by law.
    Adopted July 1, 2009, effective January 1, 2010.
 
 Comment
-     [1] The duty imposed by this Rule extends to persons seeking admission to the bar as well as
+  [1] The duty imposed by this Rule extends to persons seeking admission to the bar as well as
+
+
 to lawyers. Hence, if a person makes a material false statement in connection with an application
 for admission, it may be the basis for subsequent disciplinary action if the person is admitted, and
 in any event may be relevant in a subsequent admission application. The duty imposed by this Rule
@@ -5488,7 +5491,7 @@ nondisclosure as a justification for failure to comply with this Rule.
 is the subject of a disciplinary inquiry or proceeding, is governed by the Rules applicable to the
 client-lawyer relationship, including Rule 1.6 and, in some cases, Rule 3.3.
 
-   Adopted July 1, 2009, effective January 1, 2010.
+    Adopted July 1, 2009, effective January 1, 2010.
 
 
 ## Rule 8.2
@@ -5515,7 +5518,7 @@ on political activity.
     [3] To maintain the fair and independent administration of justice, lawyers are encouraged to
 continue traditional efforts to defend judges and courts unjustly criticized.
 
-    Adopted July 1, 2009, effective January 1, 2010.
+   Adopted July 1, 2009, effective January 1, 2010.
 
 
 ## Rule 8.3
@@ -5535,7 +5538,6 @@ which nondisciplinary complaints against judges or lawyers can be referred.
 equivalent) or transferred to disability inactive status as a result of an action brought before any
 body other than the Illinois Attorney Registration and Disciplinary Commission shall report that
 fact to the Commission.
-
 
    Adopted July 1, 2009, effective January 1, 2010; amended Mar. 29, 2024, eff. Apr. 1, 2024.
 
@@ -5558,12 +5560,14 @@ therefore, required in complying with the provisions of this Rule. A report shou
 Illinois Attorney Registration and Disciplinary Commission unless some other agency is more
 appropriate in the circumstances. See Skolnick v. Altheimer & Gray, 191 Ill. 2d 214 (2000). Similar
 considerations apply to the reporting of judicial misconduct.
-     [4] The duty to report professional misconduct does not apply to a lawyer retained to represent
+
+
+    [4] The duty to report professional misconduct does not apply to a lawyer retained to represent
 a lawyer whose professional conduct is in question or to a lawyer consulted in a professional
 capacity by another lawyer on whether the inquiring lawyer has a duty to report a third party
 lawyer’s professional misconduct. Such a situation is governed by the Rules applicable to the
 client-lawyer relationship.
-     [5] Information about a lawyer’s or judge’s misconduct or fitness may be received by a lawyer
+    [5] Information about a lawyer’s or judge’s misconduct or fitness may be received by a lawyer
 in the course of that lawyer’s participation in an approved lawyers’ or judges’ assistance program
 or an approved intermediary program. In these circumstances, providing for an exception to the
 reporting requirements of paragraphs (a) and (b) of this Rule encourages lawyers and judges to
@@ -5571,7 +5575,7 @@ seek treatment or assistance through such programs. Conversely, without such an 
 lawyers and judges may hesitate to seek assistance from these programs, which may then result in
 additional harm to their professional careers and additional injury to the welfare of clients and the
 public. See also Comment [19] to Rule 1.6.
-     [6] Rule 8.3(d) requires a lawyer to bring to the attention of the Illinois Attorney Registration
+    [6] Rule 8.3(d) requires a lawyer to bring to the attention of the Illinois Attorney Registration
 and Disciplinary Commission any disciplinary sanction imposed by any other body against that
 lawyer. The Rule must be read in conjunction with Illinois Supreme Court Rule 763.
 
@@ -5581,7 +5585,6 @@ lawyer. The Rule must be read in conjunction with Illinois Supreme Court Rule 76
 ## Rule 8.4
 
 RULE 8.4: MISCONDUCT
-
     It is professional misconduct for a lawyer to:
     (a) violate or attempt to violate the Rules of Professional Conduct, knowingly assist or induce
 another to do so, or do so through the acts of another.
@@ -5601,6 +5604,8 @@ reasonably believes to be a political committee supporting such judge or candida
 volunteer services by a lawyer to a political committee shall not be deemed to violate this
 paragraph.
     (g) present, participate in presenting, or threaten to present criminal or professional
+
+
 disciplinary charges to obtain an advantage in a civil matter.
     (h) enter into an agreement with a client or former client limiting or purporting to limit the
 right of the client or former client to file or pursue any complaint before the Illinois Attorney
@@ -5617,31 +5622,31 @@ ability of a lawyer to accept, decline, or, in accordance with Rule 1.16, withdr
 representation. This paragraph does not preclude or limit the giving of advice, assistance, or
 advocacy consistent with these Rules.
     (k) if the lawyer holds public office:
-         (1) use that office to obtain, or attempt to obtain, a special advantage in a legislative matter
+        (1) use that office to obtain, or attempt to obtain, a special advantage in a legislative matter
     for a client under circumstances where the lawyer knows or reasonably should know that such
     action is not in the public interest;
-         (2) use that office to influence, or attempt to influence, a tribunal to act in favor of a client;
+        (2) use that office to influence, or attempt to influence, a tribunal to act in favor of a client;
+    or
+        (3) represent any client, including a municipal corporation or other public body, in the
+    promotion or defeat of legislative or other proposals pending before the public body of which
+    such lawyer is a member or by which such lawyer is employed.
 
-   or
-      (3) represent any client, including a municipal corporation or other public body, in the
-   promotion or defeat of legislative or other proposals pending before the public body of which
-   such lawyer is a member or by which such lawyer is employed.
-
-   Adopted July 1, 2009, effective January 1, 2010; amended May 25, 2022, eff. immediately; amended
-   Dec. 30, 2022, eff. Jan. 1, 2023; amended May 30, 2024, eff. July 1, 2024.
+    Adopted July 1, 2009, effective January 1, 2010; amended May 25, 2022, eff. immediately; amended
+    Dec. 30, 2022, eff. Jan. 1, 2023; amended May 30, 2024, eff. July 1, 2024.
 
 
 Comment
-     [1] Lawyers are subject to discipline when they violate or attempt to violate the Rules of
+    [1] Lawyers are subject to discipline when they violate or attempt to violate the Rules of
 Professional Conduct, knowingly assist or induce another to do so or do so through the acts of
 another, as when they request or instruct an agent to do so on the lawyer’s behalf. Paragraph (a),
 however, does not prohibit a lawyer from advising a client concerning action the client is legally
 entitled to take.
-     [2] Many kinds of illegal conduct reflect adversely on fitness to practice law, such as offenses
+    [2] Many kinds of illegal conduct reflect adversely on fitness to practice law, such as offenses
 involving fraud and the offense of willful failure to file an income tax return. However, some kinds
 of offenses carry no such implication. Traditionally, the distinction was drawn in terms of offenses
 involving “moral turpitude.” That concept can be construed to include offenses concerning some
 matters of personal morality, such as adultery and comparable offenses, that have no specific
+
 connection to fitness for the practice of law. Although a lawyer is personally answerable to the
 entire criminal law, a lawyer should be professionally answerable only for offenses that indicate
 lack of those characteristics relevant to law practice. Offenses involving violence, dishonesty,
@@ -5663,8 +5668,6 @@ paragraph [14]. Discrimination means harmful verbal or physical conduct directed
 person or group that manifests bias or prejudice on the basis of any characteristics identified in
 paragraph (j). Harassment includes conduct directed at another person or group that is invasive,
 pressuring, or intimidating in relation to any characteristic identified in paragraph (j). It includes
-
-
 sexual harassment and derogatory or demeaning verbal or physical conduct. Sexual harassment
 includes unwelcome sexual advances, requests for sexual favors, and other unwelcome verbal or
 physical conduct of a sexual nature. The substantive law of antidiscrimination and antiharassment
@@ -5685,6 +5688,8 @@ client does not constitute an endorsement by the lawyer of the client’s views 
 1.2(b).
      [4] A lawyer may refuse to comply with an obligation imposed by law upon a good-faith belief
 that no valid obligation exists. The provisions of Rule 1.2(d) concerning a good-faith challenge to
+
+
 the validity, scope, meaning or application of the law apply to challenges of legal regulation of the
 practice of law.
      [5] Lawyers holding public office assume legal responsibilities going beyond those of other
@@ -5708,14 +5713,12 @@ for the same conduct.
     (b) Choice of Law. In any exercise of the disciplinary authority of this jurisdiction, the rules
 of professional conduct to be applied shall be as follows:
         (1) for conduct in connection with a matter pending before a tribunal, the rules of the
-
-
-   jurisdiction in which the tribunal sits, unless the rules of the tribunal provide otherwise; and
-       (2) for any other conduct, the rules of the jurisdiction in which the lawyer’s conduct
-   occurred, or, if the predominant effect of the conduct is in a different jurisdiction, the rules of
-   that jurisdiction shall be applied to the conduct. A lawyer shall not be subject to discipline if
-   the lawyer’s conduct conforms to the rules of a jurisdiction in which the lawyer reasonably
-   believes the predominant effect of the lawyer’s conduct will occur.
+    jurisdiction in which the tribunal sits, unless the rules of the tribunal provide otherwise; and
+        (2) for any other conduct, the rules of the jurisdiction in which the lawyer’s conduct
+    occurred, or, if the predominant effect of the conduct is in a different jurisdiction, the rules of
+    that jurisdiction shall be applied to the conduct. A lawyer shall not be subject to discipline if
+    the lawyer’s conduct conforms to the rules of a jurisdiction in which the lawyer reasonably
+    believes the predominant effect of the lawyer’s conduct will occur.
 
    Adopted July 1, 2009, effective January 1, 2010.
 
@@ -5730,6 +5733,7 @@ jurisdiction’s disciplinary findings may advance the purposes of this Rule, su
 need to avoid unjust results. For purposes of reciprocal discipline, suspension of the privilege to
 provide legal services on a temporary basis, pursuant to Rule 5.5(c) shall not necessarily be
 considered equivalent to suspension of licensure for a lawyer admitted to practice in this
+
 jurisdiction. The fact that the lawyer is subject to the disciplinary authority of this jurisdiction may
 be a factor in determining whether personal jurisdiction may be asserted over the lawyer for civil
 matters.
@@ -5750,8 +5754,6 @@ determination of which set of rules applies to particular conduct as straightfor
 consistent with recognition of appropriate regulatory interests of relevant jurisdictions, and (iii)
 providing protection from discipline for lawyers who act reasonably in the face of uncertainty.
     [4] Paragraph (b)(1) provides that as to a lawyer’s conduct relating to a proceeding pending
-
-
 before a tribunal, the lawyer shall be subject only to the rules of the jurisdiction in which the
 tribunal sits unless the rules of the tribunal, including its choice of law rule, provide otherwise. As
 to all other conduct, including conduct in anticipation of a proceeding not yet pending before a
@@ -5772,6 +5774,8 @@ confirmed in writing.
     [6] If two admitting jurisdictions were to proceed against a lawyer for the same conduct, they
 should, applying this Rule, identify the same governing ethics rules. They should take all
 appropriate steps to see that they do apply the same rule to the same conduct, and in all events
+
+
 should avoid proceeding against a lawyer on the basis of two inconsistent rules.
     [7] The choice of law provision applies to lawyers engaged in transnational practice, unless
 international law, treaties or other agreements between competent regulatory authorities in the

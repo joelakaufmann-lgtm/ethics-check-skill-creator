@@ -8,7 +8,9 @@ description: >
 
 # Singapore professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review.
+
+**2026-12-20 update.** The official conduct rules opened in the browser. Use the new rule references and recheck the publisher’s conditions before collecting a copy. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -32,10 +34,11 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [Singapore: Law Society Council rulings and ethics-guidance digests (full text) (4 documents)](references/opinions-full.md) · opinions · practitioners · The Law Society of Singapore, The Law Society of Singapore (Legal Research and Development Department), Singapore Law Gazette · stated for each document in the file
 - [Index of Law Society Council rulings and Professional Ethics Digests](references/opinions-index.md) · opinions · practitioners · The Law Society of Singapore · compiled 2026-12-18
 - [Singapore: privilege, confidentiality and anti-money-laundering obligations (19 documents)](references/privilege-aml.md) · privilege-aml · practitioners · several publishers, each named in the file · stated for each document in the file
+- [Legal Profession (Professional Conduct) Rules 2015 · S 706/2015](references/publication-check.md) · source-review · practitioners · Attorney-General’s Chambers, Singapore Statutes Online · Locator checked 20 December 2026
 
 Not bundled:
 
-- code · practitioners: Legal Profession (Professional Conduct) Rules 2015 (S 706/2015), complete official text: Singapore Statutes Online returned HTTP 403 (request blocked) on 2026-12-18; no other official full-text copy was retrieved Published at: https://sso.agc.gov.sg/SL/LPA1966-S706-2015
+- code · practitioners: The whole document opened on 20 December. Retain live access until the conditions for automated extraction and reuse have been met. Published at: https://sso.agc.gov.sg/SL/LPA1966-S706-2015?WholeDoc=1
 - code · practitioners: Legal Profession Act 1966 (2020 Revised Edition), the statute under which the conduct rules are made: Singapore Statutes Online returned HTTP 403 Published at: https://sso.agc.gov.sg/Act/LPA1966
 - admission-discipline · practitioners: Legal Profession Act 1966 (2020 Rev Ed), full text: SSO HTTP 403 Published at: https://sso.agc.gov.sg/Act/LPA1966
 - admission-discipline · practitioners: Legal Profession (Admission) Rules 2024 (S 597/2024): SSO HTTP 403 Published at: https://sso.agc.gov.sg/SL/LPA1966-S597-2024

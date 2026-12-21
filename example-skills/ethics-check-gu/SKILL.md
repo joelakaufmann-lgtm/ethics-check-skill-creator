@@ -19,6 +19,8 @@ description: >
 
 # Guam Legal Ethics Analyst (ethics-check-gu)
 
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Order 11-004-01](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — The CLE publication includes the 2011 promulgation order. Verify the image, later amendments and member class before calculating compliance. Check Rule 5(c) of the disciplinary rules separately for advisory authority. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Guam Promulgation Order 11-004-01 on continuing education, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Guam Bar Association’s 2019 regulatory report and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

@@ -77,3 +77,15 @@ The two historical advice files replace the original empty opinion placeholders 
 ## Opinion source review
 
 [Puerto Rico Attorney-General, December 16, 1901, vol. I, p. 87](https://archive.org/download/opinionsattorne00genegoog/opinionsattorne00genegoog.pdf#page=108) — The Attorney-General advised the Acting Governor that a prosecutor could not properly practice as a notary. A separate 1902 recommendation on character leaves admission unresolved. Federal OLC excerpts discuss representing judges in the District of Puerto Rico. Check current professional, notarial and public employment rules independently. No modern Colegio series is bundled.
+
+## December 20, 2026 source review
+
+**Publication.** [Tribunal Supremo notice](https://poderjudicial.pr/tribunal-supremo-aprueba-las-nuevas-reglas-de-conducta-profesional-para-la-abogacia-y-la-notaria-en-puerto-rico/) — The court places the transition from the 1970 code to the new rules on January 1, 2026. Keep the Spanish text and check later orders. Identify whether the person acted as abogado or notario before applying the rule.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Regla 1.6](references/rpc.md) · line 1571 |
+| Current clients | [Regla 1.7](references/rpc.md) · line 2017 |
+| Safekeeping | [Regla 1.15](references/rpc.md) · line 4343 |
+
+Check the applicable edition and later amendments.

@@ -8,7 +8,9 @@ description: >
 
 # Ontario (Canada) professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review.
+
+**2026-12-20 update.** A historical Ontario PDF supplies a cross-reference. Verify the current Law Society rules and amendment history separately. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -30,10 +32,11 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [Ontario lawyers - Law Society Tribunal practice directions and guides](references/guidance.md) · guidance · lawyers · Law Society Tribunal (Ontario) · not stated in document (upload path dated 2020/12) \| not stated in document (upload path dated 2021/11) \| not stated in document (upload path dated 2022/03) \| not stated in document (upload path dated 2022/06) \| Effective January 1, 2023 \| not stated in document (upload path dated 2023/08) \| not stated in document (upload path dated 2024/03) \| Effective date: 2015-05-28 \| not stated in document (upload path dated 2026/02) \| not stated in document (upload path dated 2026/03) \| January 1, 2018 (date printed on page) \| not stated
 - [Ontario lawyers - ethics opinions (status note)](references/opinions-index.md) · opinions · lawyers · not stated · status note, no text
 - [Ontario lawyers - privilege, confidentiality and anti-money-laundering](references/privilege-aml.md) · privilege-aml · lawyers · Federation of Law Societies of Canada \| Law Society Tribunal (Ontario) · Adopted by the Council of the Federation of Law Societies of Canada March 20, 2008; amended December 12, 2008; amended October 19, 2018, amended March 14, 2023. \| Adopted September 11, 2004; amended October 19, 2018 \| March 2023 \| February 2024 \| December 2023 \| not stated in document (upload path dated 2024/11)
+- [Ontario lawyer rules · Historical cross-reference](references/publication-check.md) · source-review · lawyers · Law Society of Ontario · Locator checked 20 December 2026
 
 Not bundled:
 
-- code · lawyers: Law Society of Ontario Rules of Professional Conduct (full text). lso.ca returned HTTP 403 (Cloudflare challenge); LAC web archive returned a session-verification challenge. Published at: https://lso.ca/about-lso/legislation-rules/rules-of-professional-conduct/complete-rules-of-professional-conduct
+- code · lawyers: Current Ontario lawyer rules still require an accessible official edition. The 2014 publication is historical. Published at: https://lso.ca/about-lso/legislation-rules/rules-of-professional-conduct
 - admission-discipline · lawyers: Law Society of Ontario By-Laws (including By-Law 4, Licensing). lso.ca returned HTTP 403 (Cloudflare challenge). Published at: https://lso.ca/about-lso/legislation-rules/by-laws
 - client-money · lawyers: Law Society of Ontario By-Law 9, Financial Transactions and Records (trust accounting, cash, client identification and verification). lso.ca HTTP 403; LAC archive challenge. Published at: https://lso.ca/about-lso/legislation-rules/by-laws/by-law-9
 - ai · lawyers: Law Society of Ontario generative-AI guidance, including the Futures Committee White Paper (April 2024) referred to in Superior Court practice directions. lso.ca HTTP 403. Published at: https://lso.ca/

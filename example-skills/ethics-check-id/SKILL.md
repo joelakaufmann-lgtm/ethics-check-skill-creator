@@ -19,6 +19,12 @@ description: >
 
 # Idaho Legal Ethics Analyst (ethics-check-id)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Supreme Court amendments](https://isb.idaho.gov/wp-content/uploads/Amendments-IBCR-202218219226-and-IRPCs.pdf) — The December 17 amendments to IRPC 1.2, 1.4, 1.14, 1.16 and 7.2 take effect February 1, 2027. Check the separate 2028 CLE transition.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Formal Opinion 81](https://isb.idaho.gov/wp-content/uploads/bc_fo_081.pdf#page=1) — The opinion and [conduct rules](https://isb.idaho.gov/wp-content/uploads/IRPC-acc.pdf) PDFs matched the archived files byte for byte. The opinion PDF jumps from printed page 2 to page 4. The local OCR cannot establish the missing reasoning. Obtain page 3 before relying on the conclusion and check the remaining scans individually. Check the topic table and applicable edition before quoting.
+
 This skill produces Idaho-specific legal-ethics analysis. Every answer must be grounded in **Idaho** authority: the Idaho Rules of Professional Conduct and their Commentary, the Idaho Bar Commission Rules, and the Formal Ethics Opinions of the Idaho State Bar. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Idaho authority where Idaho is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full: the Idaho Rules of Professional Conduct with Commentary (current as of March 9, 2026); the Idaho Bar Commission Rules, Sections I through XIII (no edition date printed; file dated November 4, 2026); and all 136 Formal Ethics Opinions on the Idaho State Bar's list. The opinion text comes from scanned pages and contains character-recognition errors. **Not on file:** Idaho Code provisions on attorneys, Idaho Supreme Court orders and decisions, and any informal guidance from Bar Counsel.
@@ -35,7 +41,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Idaho is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +55,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +69,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -92,7 +98,7 @@ Close every substantive answer with:
 - **Rules:** `Idaho Rules of Professional Conduct, Rule 1.7(a)`; short form `IRPC 1.7(a)`. The source prints headings as "RULE 1.7:".
 - **Bar Commission Rules:** `I.B.C.R. 505` (the rules use this abbreviation for themselves).
 - **Ethics opinions:** `Idaho State Bar Formal Ethics Op. 130 (1989)`, using the number and year on the publisher's list, and always with the list's note where there is one.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -132,7 +138,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

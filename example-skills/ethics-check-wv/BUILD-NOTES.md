@@ -38,3 +38,23 @@ Method: web pages downloaded directly with a generic client, one request at a ti
 ## December 16, 2026 source check
 
 [Disciplinary Counsel opinion scans](https://wvodc.org/Legal-Ethics-Opinion) — Read the scan before quoting any OCR. Check the eight vacated items and reconcile the dates on the 2012 order. Confirm the requesting lawyer and forum before assigning weight under Rule 2.16.
+
+## December 20, 2026 source review
+
+**Publication.** [Board directory](https://wvodc.org/Legal-Ethics-Opinion) — Under the Board’s explanation of Rule 2.16, distinguish the effect on the hearing panel in a subsequent proceeding involving the requesting lawyer from the advisory role before the Supreme Court of Appeals. Use the chronological and subject indexes to locate the same record. Confirm the text from the scan and check later vacatur before quoting. Historical citations may point to a different rule edition.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 369 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 424 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 821 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[No. 25-810](https://www.courtswv.gov/sites/default/pubfilesmnt/2026-07/25-810%20Approval%20Order.pdf) — The June 26 order and clean admission rules both show 36 months. Rule 3.2(d) measures from the general exam and Rule 4.4 from the motion application.
+
+Rebuilt the three court collections for conduct, admission and lawyer discipline. The clean text resolves the deleted 25-month wording in the order. State Bar bylaws and administrative rules remain separate.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For admission on motion check whether use of an out-of-state score was requested and timely notice given. Keep Board discretion separate from the examination route. Verify the effective date for transition cases.

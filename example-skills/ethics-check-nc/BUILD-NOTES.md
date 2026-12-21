@@ -41,3 +41,31 @@ The North Carolina State Bar is a state agency and the rules are codified in the
 ## Opinion reuse review
 
 [North Carolina State Bar reprint permission](https://www.ncbar.gov/publications-resources/reprint-permission/) — The State Bar expressly permits reproduction of adopted ethics opinions and administrative rules with attribution. The selection includes 2024 FEO 1 on artificial intelligence and extends through 2026 FEO 1. Check earlier series, amendments and separate examiner requirements at the source.
+
+## December 20, 2026 source review
+
+**Publication.** [Proposed 2026 FEO 2](https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/ethics-opinions/opinions/proposed-2026-formal-ethics-opinion-2/) — The State Bar marks the proposed fee dispute and non-disparagement opinion withdrawn. Exclude it from the adopted series. The bundled 2026 FEO 1 addresses a different subject. Verify any later reissue.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 445 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 541 |
+| Safekeeping | [Rule 1.15-1 through 1.15-4](references/rpc.md) · lines 1245, 1299, 1365, 1453 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[2026 FEO 3](https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/ethics-opinions/opinions/proposed-2026-formal-ethics-opinion-3/) — Adopted July 24 despite its “proposed” URL. Search the 48-entry index and the new supplement for 49 adopted texts. The two versions of FEO 2 remain outside that selection.
+
+### Publication checks · December 20, 2026
+
+- Rebuilt 67 conduct pages, 54 discipline and 29 practice provisions and the 48-entry opinion selection. A fresh governing directory, sitemap and 2026 FEO 1 page produced the same earlier references. Check the separate trust accounting rules 1.15-1 through 1.15-3 and their histories before relying on the general trust provision.
+- Inspected all six proposal URLs for 2026 in the [sitemap](https://www.ncbar.gov/sitemap-1.xml) against their individual status labels. The [new supplement](references/opinions-2026.md) adds the adopted text on editable electronic documents. Read the discussion of metadata, confidentiality and technological competence. The first FEO 2 page says withdrawn. The [other FEO 2](https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/ethics-opinions/opinions/proposed-2026-formal-ethics-opinion-2-1/) and numbers 4, 5 and 6 show publication for comment on October 29, 2026. No proposed text is included.
+- The State Bar’s [reprint permission](https://www.ncbar.gov/publications-resources/reprint-permission/) applies to adopted texts with attribution. Older series remain outside this selection.
+
+### Reproduction
+
+Combine the archived `urls.txt` and `rules/` with the 131 `nc*.html` advisory and administrative inputs described above. Use December 20 captures for `gr.html`, `sitemap1.xml` and `nc2026-1.html`. Save each additional page from the supplement as `proposed-N.html` using the final URL suffix (2, 2-1, 3, 4, 5 or 6).
+
+Use a dedicated input folder containing those sources only. The builder checks the SHA-256 inventory of relative filenames and file digests. Run `python3 -I tools/build_southeast_refresh.py nc INPUT example-skills/ethics-check-nc/references --check` with Poppler available. To stage a new copy, omit `--check` and supply a new destination.

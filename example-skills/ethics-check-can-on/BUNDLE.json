@@ -56,7 +56,7 @@
    "sha256_original": "",
    "rights": "",
    "status": "status-note",
-   "bytes": 1505
+   "bytes": 1642
   },
   {
    "file": "references/decisions-index.md",
@@ -113,14 +113,29 @@
    "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. | Rights: no permission obtained; not cleared for redistribution. The Law Society Tribunal terms page (https://lawsocietytribunal.ca/terms/, saved 2026-12-18) prints: \"Copyright © Law Society Tribunal (unless otherwise indicated). All rights reserved.\" and \"The contents of this Site may not be transmitted, transcribed, reproduced, stored or translated into any other form without the prior written permission of the Tribunal, unless specifically provided for as follows.\"",
    "status": "bundled",
    "bytes": 286482
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "lawyers",
+   "title": "Ontario lawyer rules · Historical cross-reference",
+   "publisher": "Law Society of Ontario",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://lso.ca/about-lso/legislation-rules/rules-of-professional-conduct ; https://www.lso.ca/uploadedFiles/NewRulesofProfessionalConduct-effectiveOct2014.pdf",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 860,
+   "sha256_file": "c8b34f7e5753e8303facfc68d01a7edfc124088c1b2b411335448878632e7923"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "lawyers",
-   "what": "Law Society of Ontario Rules of Professional Conduct (full text). lso.ca returned HTTP 403 (Cloudflare challenge); LAC web archive returned a session-verification challenge.",
-   "where": "https://lso.ca/about-lso/legislation-rules/rules-of-professional-conduct/complete-rules-of-professional-conduct"
+   "what": "Current Ontario lawyer rules still require an accessible official edition. The 2014 publication is historical.",
+   "where": "https://lso.ca/about-lso/legislation-rules/rules-of-professional-conduct"
   },
   {
    "category": "admission-discipline",
@@ -158,5 +173,7 @@
    "what": "Law Society Tribunal written reasons (105 rows in the newest-300 selection) published on CanLII; CanLII returned HTTP 403 bot challenge.",
    "where": "https://lawsocietytribunal.ca/case-documents/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "A historical Ontario PDF supplies a cross-reference. Verify the current Law Society rules and amendment history separately."
 }

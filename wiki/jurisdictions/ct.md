@@ -3,15 +3,15 @@ type: Checklist
 title: Connecticut
 description: Separate the public ethics statute from professional duties in outside work.
 tags: [ethics, us, complete, ct]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ct-build-notes
+  - id: example-skills-ethics-check-ct-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ct/BUILD-NOTES.md
     title: Connecticut build notes
-    pinpoint: Sources, edition and coverage
-    sha256: d62d067188991ea87b9b021b23ae57993354adf13cf779f680323cea6568cf90
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 92aee94c6f2ee52d9666b1c730b83a25b98a5b91915b6ec2da050dcc40487d8f
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Connecticut
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ct](../../example-skills/ethics-check-ct/SKILL.md) · [Build notes](../../example-skills/ethics-check-ct/BUILD-NOTES.md)
 
 The 2026 Practice Book includes conduct rules with commentary and Chapter 2 on admission and discipline. Three Citizens’ Ethics Advisory Board rulings cover public lawyers. Bar opinions remain external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Bar Examining Committee regulations](https://ctbaradmissions.jud.ct.gov/regulations) — Use the new [regulations file](../../example-skills/ethics-check-ct/references/bar-examiners.md) with the 2026 Practice Book. Check the August 17, 2026 education amendment and separate the January 1, 2027 discipline changes from the March 1, 2027 examination changes. The Practice Book was rebuilt from an archive.
+
+**Source basis.** Saved 2026 Practice Book and public rulings, new examining regulations and notices.
+
+[All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -64,3 +72,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Pennsylvania](pa.md) · [Wisconsin](wi.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Office of State Ethics 2025-3](https://portal.ct.gov/-/media/ethics/advisory_opinions/2025/advisory-opinion-no-2025-3.pdf?hash=E1BFCBC386C0797A0B0A1B9C30994EC0&rev=9dceed3d7cfa416692fc584758aee8d8#page=1) — The September 18, 2025 date and subjects of private mediation and drafting agree with the index. Use the saved 2026 Practice Book and check the later publication notices. For outside work separate Rules 1.7 and 1.11 from state public ethics rulings 2013-2, 2014-7 and 2025-3. The court compilation could not be reconfirmed online.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ct/BUILD-NOTES.md#december-20-2026-source-review)

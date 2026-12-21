@@ -18,6 +18,12 @@ description: >
 
 # Alaska Legal Ethics Analyst (ethics-check-ak)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Evidence Rule 503](https://courts.alaska.gov/rules/docs/ev.pdf) — For a joint representation, test the joint-client exception before claiming privilege. Check Civil Rule 26 separately for discovery and expert material.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Court rules, pp. 33–34](https://courts.alaska.gov/rules/docs/prof.pdf#page=33) — Rule 1.15(a) matches the saved five-year period after termination. Opinion coverage remains a separate question. The four unmatched topical labels are 2001-1, 2022-1, 2023-1 and 76-4. Preserve the exact spelling until the original PDFs resolve possible numbering variants. The 148 topical labels do not establish four additional issued texts. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Alaska Bar Ethics Opinion 2026-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Alaska Bar Opinion 2003-2 and earlier 91-2 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

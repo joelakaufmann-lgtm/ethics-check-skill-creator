@@ -3,15 +3,15 @@ type: Checklist
 title: Tennessee
 description: Read Supreme Court Rules 8 and 9 and flag the vacatur of 2017-F-163.
 tags: [ethics, us, complete, tn]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-tn-build-notes
+  - id: example-skills-ethics-check-tn-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-tn/BUILD-NOTES.md
     title: Tennessee build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 89dded145b6135703653fb7752c51d7bb81e42001ec48a7c6334da8526187cc0
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: a00cee1901f6ed70eeb600865a31fdcd37cb7b50a872ca2d4f5b7daaba2990ba
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Tennessee
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-tn](../../example-skills/ethics-check-tn/SKILL.md) · [Build notes](../../example-skills/ethics-check-tn/BUILD-NOTES.md)
 
 Supreme Court Rules 6, 7, 8, 9, 19 and 21, plus 204 Board opinion entries. Both records of 2017-F-163 are flagged vacated. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Supreme Court decision, p. 14](https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf#page=14) — The full decision now accompanies both vacated 2017-F-163 entries. Check its qualifications on prosecutor disclosure. The Board archive stops in 2025.
+
+**Source basis.** Saved court rules and 204 formal entries plus the court decision on prosecutor disclosure.
+
+[Prosecutor disclosure decision](../../example-skills/ethics-check-tn/references/prosecutor-disclosure.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -54,3 +62,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Missouri](mo.md) · [Kentucky](ky.md) · [New Jersey](nj.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Supreme Court disposition](https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf#page=1) — The court vacated 2017-F-163 on August 23, 2019. A search hit is historical. Check the applicable prosecutor disclosure rule and subsequent orders independently.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-tn/BUILD-NOTES.md#december-20-2026-source-review)

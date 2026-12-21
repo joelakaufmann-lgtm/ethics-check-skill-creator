@@ -94,8 +94,8 @@ o2, _ = with_sections('2:23', block('2:23'))
 dp = tidy(o1) + '\n\n' + tidy(o2)
 print('discipline: 4:01 sections', len(s1), 'chars', len(dp))
 open(f'{out}/disciplinary-procedure.md', 'w').write(head('Massachusetts Bar Discipline: S.J.C. Rule 4:01 and Rule 2:23',
-    f'ON FILE in full: S.J.C. Rule 4:01, Bar Discipline (Sections 1 to 24, including Section 12A), and S.J.C. Rule 2:23, Appeals in Bar Discipline Cases. NOT on file: the Rules of the Board of Bar Overseers.',
-    'The `##` markers "Rule 4:01, Section N" are this file\'s; the source prints "Section N. Title". **Not on file:** the Rules of the Board of Bar Overseers (published by the Board at https://www.massbbo.org/s/rules ), which Rule 4:01 refers to, and any Board policies or decisions.') + dp)
+    f'ON FILE in full: S.J.C. Rule 4:01, Bar Discipline (Sections 1 to 24, including Section 12A), and S.J.C. Rule 2:23, Appeals in Bar Discipline Cases. Separate Board rules in board-rules.md.',
+    'The `##` markers "Rule 4:01, Section N" are this file\'s; the source prints "Section N. Title". See [the Board rules](board-rules.md) separately. Verify policies, decisions and subsequent amendments at https://www.massbbo.org/s/rules .') + dp)
 
 # ---------- admission-discipline.md : Rules 3:01-3:06, 3:15, 3:16, 4:02-4:09
 parts, info = [], []

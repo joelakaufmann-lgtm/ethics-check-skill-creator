@@ -3,15 +3,15 @@ type: Checklist
 title: Arkansas
 description: Check three historical advisory opinion leads against later rule changes.
 tags: [ethics, us, complete, ar]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ar-build-notes
+  - id: example-skills-ethics-check-ar-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ar/BUILD-NOTES.md
     title: Arkansas build notes
-    pinpoint: Sources, edition and coverage
-    sha256: f1288a4f488946a36232f06ab6a92185c1de1750ea55c6116363e154324f5142
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 795feafae25cf3f626af8ed795ef8c911a3d96f12b0088f9e7fbad515fdd15cf
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Arkansas
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ar](../../example-skills/ethics-check-ar/SKILL.md) · [Build notes](../../example-skills/ethics-check-ar/BUILD-NOTES.md)
 
 Conduct, admission, procedure and CLE materials accompany three opinion leads and historical public-lawyer advice adopted by the Arkansas Ethics Commission. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Administrative Order 25](https://opinions.arcourts.gov/ark/ao/en/item/16691/index.do#!fragment/zoupio-_Toc220582557) — For generative AI, apply the awareness provisions in section 1 and then identify who has internal CourtConnect access before applying section 2.
+
+**Source basis.** Six saved judicial rule PDFs and their index pages were rebuilt after the publisher declined direct downloads. The new order is a connector transcription with an adoption history dated December 11, 2025. Check subsequent court orders.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ar/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -69,3 +77,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Colorado](co.md) · [Wyoming](wy.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Office of Professional Conduct](https://arcourts.gov/professional-conduct) — The Judiciary’s disciplinary decisions are enforcement materials. Compare the three historical sources in advisory-leads.md separately with current conduct rules before applying advice to a public lawyer.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ar/BUILD-NOTES.md#december-20-2026-source-review)

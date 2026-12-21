@@ -8,6 +8,7 @@
 | `references/rpc-official-2017.md` | On file. Court-published unofficial rules-only compilation (January 1, 2017) for cross-checking. |
 | `references/civility-standards.md` | On file. Standards of Civility (22 NYCRR Part 1200, App. A). |
 | `references/admission-discipline.md` | Part 1215 and separate practice-rule leads. |
+| `references/client-funds.md` | Part 7000 and § 1300.1 with separate currency cautions. |
 | `references/board-examiners.md` | Board rules, Part 6000, §§ 6000.1–.15. |
 | `references/judiciary-law.md` | 15 sections, with Senate links and revision dates. |
 | `references/disciplinary-procedure.md` | On file: 22 NYCRR Part 1240 as posted by the First Department (as amended May 22, 2018), retrieved 2026-12-09 through a browser because nycourts.gov refuses automated retrieval. A Joint Order dated April 7, 2021 (effective April 8, 2021) amending Part 1240 is not reflected. Departmental rules not on file. |
@@ -27,7 +28,7 @@ For Part 1215 the complete adopted order from the 2002 copy was retained through
 
 1. The April 7, 2021 joint order amending Part 1240, and the departmental rules.
 2. Obtain other relevant Judiciary Law sections and check legislative changes.
-3. Court admission rules (Part 520), registration (Part 118), IOLA, and fee-dispute (Part 137) rules.
+3. Court admission rules (Part 520), registration (Part 118), and fee-dispute (Part 137) rules.
 4. Modern ethics opinions from NYSBA, the New York City Bar, and NYCLA, kept separately identified, subject to each publisher's terms of use.
 
 Imported into this library on 2026-12-09. The edition and scope notes were revised on 2026-12-11.
@@ -74,3 +75,26 @@ The repository’s `tools/build_ny_history.py SOURCE NEW_DIRECTORY` reads the ar
 ## Opinion reuse review
 
 [NYCLA ethics questions, Appendix B, pp. 333–380](https://archive.org/details/lawbusinessorpro00coheiala/page/333/mode/1up) — Historical research only. Check the scan against the OCR of 45 answers reprinted in 1919. The questions predate the current rules. Obtain modern NYCLA, NYSBA or city bar guidance separately. The download omits private NYSBA commentary and the sample letter. Check the July 2026 rule text against the court’s joint orders.
+
+## December 20, 2026 source review
+
+**Publication.** [NYSBA Opinion 1307](https://nysba.org/ethics-opinion-1307-reporting-adverse-party-immigration-status/) — For threats involving immigration status in civil litigation, check the October 25, 2026 posting and the text of Rules 3.4, 4.4 and 8.4. This modern association lead is separate from the historical NYCLA collection. Verify subsequent treatment.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 173 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 203 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 439 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[IOLA Fund publications](https://www.iola.org/about-iola/iola-laws) — Read Rule 1.15 and Judiciary Law § 497 with the new [client funds file](references/client-funds.md). Part 7000 has no verified consolidation date. The § 1300.1 copy stops in 2021. Check later amendments and bank eligibility before relying on either.
+
+### December 20, 2026
+
+- Rebuilt the July 1 Part 1200 edition from the December archive. All 60 rule identifiers and titles matched, including reserved 2.2, 6.2 and 7.4. Removed association commentary. The result matched the previous text byte for byte. Confirm the 1.6(a) definition and 1.7(b) consent conditions before advising. Check [joint amendments](https://www.nycourts.gov/rules/amendments-joint-rules-departments-appellate-division), including the June advertising changes and July 1 change to 1.16, against the date of conduct. Rule 4.5(b) still refers to 7.3(e), which now addresses prepaid or group legal services. Verify the cross-reference before applying it.
+- Fetched all 15 Senate sections and the Board's September 1 Part 6000 anew. The two generated files matched. Reconciled all 22 Part 7000 headings with the contents and all eight paragraphs of § 1300.1. Check the [April 7 order](https://www.nycourts.gov/courts/ad2/pdf/20210407JointAppellateOrder-AmendmentstoPart1200%28Rule1.15%29Part1300.pdf) for retained brackets in (c). Separate bank reporting under (e), Fund processing under (f)–(g) and lawyer notice under (h). The new file includes regulatory text only.
+- Rebuilt 45 historical NYCLA answers and their index from archived OCR. For modern government conflicts consult [NYSBA Opinion 1308](https://nysba.org/ethics-opinion-1308-former-client-conflicts-interest-imputation-conflicts-government-agencies-material-limitation-conflicts-of-interest/) separately. Verify status and reuse terms. No modern text imported. The separate 2017 RPC, 2018 discipline, civility, engagement and order materials retain their original limits.
+- Reproduce offline with Poppler and Python 3.10+ using `python3 -I tools/build_atlantic_refresh.py ny INPUTS example-skills/ethics-check-ny/references --check`. Use the history inputs named above, the archived July edition as `ny-july.pdf` and the two PDFs linked in the client funds file as `ny175.pdf` and `ny176.pdf` respectively. To generate the six files, replace the destination and flag with a new directory.

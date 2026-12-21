@@ -56,7 +56,7 @@
    "sha256_original": "",
    "rights": "not applicable (status note written by the builder; no source text)",
    "status": "status-note",
-   "bytes": 1393
+   "bytes": 1530
   },
   {
    "file": "references/decisions-index.md",
@@ -141,14 +141,29 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 1129375
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "practitioners",
+   "title": "Legal Profession (Professional Conduct) Rules 2015 · S 706/2015",
+   "publisher": "Attorney-General’s Chambers, Singapore Statutes Online",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://sso.agc.gov.sg/SL/LPA1966-S706-2015?WholeDoc=1 ; https://sso.agc.gov.sg/Terms-of-Use",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 1052,
+   "sha256_file": "c089f92635b474faed9ea65f0f9f0f2419e227c00374287a94f748e0074ae633"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "practitioners",
-   "what": "Legal Profession (Professional Conduct) Rules 2015 (S 706/2015), complete official text: Singapore Statutes Online returned HTTP 403 (request blocked) on 2026-12-18; no other official full-text copy was retrieved",
-   "where": "https://sso.agc.gov.sg/SL/LPA1966-S706-2015"
+   "what": "The whole document opened on 20 December. Retain live access until the conditions for automated extraction and reuse have been met.",
+   "where": "https://sso.agc.gov.sg/SL/LPA1966-S706-2015?WholeDoc=1"
   },
   {
    "category": "code",
@@ -258,5 +273,7 @@
    "what": "Records of Disciplinary Tribunal proceedings held by the DT Secretariat: not published online",
    "where": "https://www.lawsociety.org.sg/disciplinary-orders/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The official conduct rules opened in the browser. Use the new rule references and recheck the publisher’s conditions before collecting a copy."
 }

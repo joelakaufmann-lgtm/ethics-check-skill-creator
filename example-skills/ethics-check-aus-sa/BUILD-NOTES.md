@@ -16,7 +16,9 @@ Opening a page confirms only that it returned content during review. It may be a
 
 ## Coverage and reuse
 
-Source texts collected on 2026-12-18 are bundled as listed below. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
+Source texts collected on 2026-12-18 and updated on 2026-12-20 are bundled as listed below.
+
+**2026-12-20 update.** The Law Society confirms the June 2026 adoption and explains the separate Part A and Part B tests. The existing extraction still needs checking. Earlier access results describe the original review. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
 
 | Bundled file | Category | Publisher | Edition as printed | Status | Rights |
 |---|---|---|---|---|---|
@@ -28,10 +30,11 @@ Source texts collected on 2026-12-18 are bundled as listed below. Each file reco
 | [Law Society of South Australia: Ethical Guidance; SALPCR web page. South Australian Bar Association: limited liability disclosure fact sheet; Professional Standards Scheme 2022](references/guidance.md) | guidance · all | The Law Society of South Australia; South Australian Bar Association | not stated (web pages retrieved 2026-12-18); Professional Standards Scheme commencing 1 July 2022 | bundled | no permission obtained; publisher terms not reviewed for redistribution |
 | [Ethics opinions - none retrieved](references/opinions-index.md) | opinions · all | The Law Society of South Australia | not stated | status-note | not stated |
 | [Evidence Act 1929 (SA)](references/privilege-aml.md) | privilege-aml · all | South Australian Legislation | Version: 3.12.2026 | bundled | no permission obtained; publisher terms not reviewed for redistribution |
+| [South Australia · Which part applies?](references/publication-check.md) | source-review · legal practitioners | Law Society of South Australia | Locator checked 20 December 2026 | index-only | Original research note and official links only |
 
 Not bundled:
 
-- code · all: A clean text layer of the 1 June 2026 Conduct Rules: the SABA-hosted PDF drops words containing apostrophes; the Law Society of South Australia "Download the current Rules" resource returned a script viewer shell Published at: https://www.lawsocietysa.asn.au/resource?resource=132
+- code · all: Obtain a clean version of the 1 June 2026 rules. Compare missing apostrophe words in the SABA copy against the Law Society download. Published at: https://www.lawsocietysa.asn.au/site/for-legal-practitioners/working-as-a-legal-practitioner/south-australian-legal-practitioners-conduct-rules.aspx
 - admission-discipline · all: Legal Practitioners Disciplinary Tribunal Rules (register page returned a navigation shell with no PDF link) Published at: https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fr%2Flegal%20practitioners%20disciplinary%20tribunal%20rules
 - admission-discipline · all: Supreme Court of South Australia admission rules / practice material (not searched in this run) Published at: https://www.courts.sa.gov.au/rules-forms-fees/rules/
 - opinions · all: Law Society of South Australia Ethics and Practice member resources and any ethics-opinion series (sign-in required) Published at: https://www.lawsocietysa.asn.au/site/for-legal-practitioners/practitioner-services-and-support/ethical-guidance.aspx
@@ -39,4 +42,4 @@ Not bundled:
 - ai · all: Rules-of-Court amendment (UCR / USSR / JCR) giving force to the Generative AI Guidelines: not located on the Supreme Court rules index page Published at: https://www.courts.sa.gov.au/rules-forms-fees/rules/supreme-rules/
 - decisions · all: Full text of disciplinary decisions not bundled (they name practitioners); 10 saved decision PDFs are image-only scans; 87 register links to older decision files were not downloaded Published at: https://lpcc.sa.gov.au/consumers/disciplinary-register
 
-No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. Third-party text remains the property of its publisher and is outside the library licence. Disciplinary decisions that name individuals are indexed without their text.
+Check each source for an open licence or statutory exclusion. No individual permissions are recorded. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. The library licence does not restrict reuse of legislation or third-party works. Disciplinary decisions that name individuals are indexed without their text.

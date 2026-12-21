@@ -113,6 +113,21 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 219178
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://www.lawsociety.nu.ca/sites/default/files/website-general/client_ID_rule.pdf",
+   "language": "English index",
+   "sha256_original": "a6d848a7d951738e7e6b1bb689ad066979240331f91240a115e3ee36920bd102",
+   "bytes": 885,
+   "sha256_file": "bd681e2371bb6e168da2665932c46558b9b766f3751e90c2e88842f131938679"
   }
  ],
  "gaps": [
@@ -131,7 +146,7 @@
   {
    "category": "privilege-aml",
    "profession": "lawyers",
-   "what": "Law Society \"Rule on Client Identification\" PDF (Rules s. 80) is a 9-page scanned image with no text layer; not OCR'd and not bundled (the same rules appear in the consolidated Rules extract)",
+   "what": "Rule 80 · Client identification. Scan indexed. Verify the private OCR against the original and review reuse before adding text. Compare the existing consolidated extract.",
    "where": "https://www.lawsociety.nu.ca/sites/default/files/website-general/client_ID_rule.pdf"
   },
   {
@@ -158,5 +173,7 @@
    "what": "No Nunavut AI or generative-AI rule, practice direction or Law Society guidance found; Practice Directive #44 (scanned, no text layer) not searched",
    "where": "https://www.nunavutcourts.ca/nunavut-court-justice/rules-policies-directives-announcements/practice-directives"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The historical Rule 80 scan is indexed separately from the consolidated Rules. Private OCR covers 1 PDF."
 }

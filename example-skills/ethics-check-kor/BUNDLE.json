@@ -56,7 +56,7 @@
    "sha256_original": "not applicable",
    "rights": "not applicable",
    "status": "status-note",
-   "bytes": 1755
+   "bytes": 1892
   },
   {
    "file": "references/decisions-full-1.md",
@@ -168,7 +168,7 @@
    "sha256_original": "per source file; see downloads.jsonl in the private collection",
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "index-only",
-   "bytes": 733704
+   "bytes": 733841
   },
   {
    "file": "references/flc-admission-discipline.md",
@@ -210,7 +210,7 @@
    "sha256_original": "stated for each document in the file",
    "rights": "the publisher's page prints the notice \"공공누리 2유형\" (Korea Open Government License, Type 2) for this item; no permission obtained; licence conditions not further reviewed",
    "status": "bundled",
-   "bytes": 171651
+   "bytes": 171788
   },
   {
    "file": "references/opinions-full.md",
@@ -253,6 +253,21 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 217082
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "attorneys and foreign legal consultants",
+   "title": "South Korea · Ministry guidance and disciplinary volumes",
+   "publisher": "Ministry of Justice and Korean Bar Association",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://www.moj.go.kr/bbs/moj/182/481571/download.do ; https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5133 ; https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5134 ; https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5135 ; https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5136",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 1765,
+   "sha256_file": "3afbbdef33fc9989282e755d7e7491a874d15304a2c1a3b39d9d5b8ce8a9f2f5"
   }
  ],
  "gaps": [
@@ -283,13 +298,13 @@
   {
    "category": "ai",
    "profession": "all",
-   "what": "법원행정처 AI-use guideline (2025) and the full 「법관을 위한 AI 가이드북」 not located in the court press-release list",
+   "what": "The 1 September 2025 court release documents a judicial discussion. Obtain the separate AI guideline and judicial guidebook.",
    "where": "https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=6"
   },
   {
    "category": "guidance",
    "profession": "attorneys",
-   "what": "「변호사검색서비스 운영 가이드라인」 text (MOJ annex 481571, HWP 5 binary saved but not converted)",
+   "what": "Compare the extracted 20 articles against the HWP layout and verify later amendments and reuse before adding a copy.",
    "where": "https://www.moj.go.kr/bbs/moj/182/595589/artclView.do"
   },
   {
@@ -297,12 +312,6 @@
    "profession": "all",
    "what": "No dedicated client-money / trust-account instrument identified; KBA 법규집 attachment list pages 2-10 not opened",
    "where": "https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3"
-  },
-  {
-   "category": "decisions",
-   "profession": "attorneys",
-   "what": "KBA 징계사례집 제1집-제4집 (1993-2005), HWP only, not converted",
-   "where": "https://www.koreanbar.or.kr/pages/board/list.asp?types=9"
   },
   {
    "category": "decisions",
@@ -357,6 +366,40 @@
    "profession": "attorneys",
    "what": "About 150 other KBA 회규 (for example 변호사신분증규칙 and committee rules) are in the 2026 법규집 but not bundled; superseded versions not collected",
    "where": "https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3"
+  }
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Converted the Ministry’s search-service guidance and four historic disciplinary volumes for private research. The court attachment was a press release. Check separate client-money rules.",
+ "source_checks": [
+  {
+   "url": "https://www.moj.go.kr/bbs/moj/182/481571/download.do",
+   "sha256": "bf6abafcfd9e1e575dcaaa0d40fded91c862c743355ef1173f6ffc45ffba9728",
+   "checked": "2026-12-20",
+   "method": "HWP body paragraphs, layout unverified"
+  },
+  {
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5136",
+   "sha256": "dc6747527d0078f5d18770e7b61c01738b114c9d336005c243c92978d3fb6b8e",
+   "checked": "2026-12-20",
+   "method": "HWP body paragraphs, layout unverified"
+  },
+  {
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5135",
+   "sha256": "a985069c0e90d970da6634199adad7ea816b4a7288788942b577e5c44bf1075e",
+   "checked": "2026-12-20",
+   "method": "HWP body paragraphs, layout unverified"
+  },
+  {
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5134",
+   "sha256": "a9ef93a7beb36841c80f3f10342fc48c6c6231fd4f3dace6221a2443022292fc",
+   "checked": "2026-12-20",
+   "method": "HWP body paragraphs, layout unverified"
+  },
+  {
+   "url": "https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5133",
+   "sha256": "bec366668ec46fee4d912d7f492109685b86f6cb4e291cd29e84603f438aa30b",
+   "checked": "2026-12-20",
+   "method": "HWP body paragraphs, layout unverified"
   }
  ]
 }

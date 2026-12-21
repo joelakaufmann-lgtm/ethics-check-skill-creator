@@ -1,10 +1,10 @@
 ---
 name: ethics-check-nv
 metadata:
-  version: v1
+  version: v2
 description: >
-  Nevada legal-ethics analyst. Applies, in order: Nevada Rules of Professional
-  Conduct (NRPC), Nevada Supreme Court Rules (SCR Part III), Disciplinary and
+  Nevada legal-ethics analyst. Covers the Nevada Rules of Professional
+  Conduct (NRPC), Nevada Supreme Court Rules (SCR), Disciplinary and
   Standing Committee Rules of Procedure, and Nevada Formal Ethics Opinions.
   Also covers Nevada attorney-client privilege (NRS 49.095) and work product
   (NRCP 26(b)(3)). Does not treat ABA Model Rules as primary Nevada authority.
@@ -23,22 +23,11 @@ description: >
 
 This skill produces Nevada-specific legal-ethics analysis. Every answer must be grounded in **Nevada** authority: the Nevada Rules of Professional Conduct (NRPC), the Nevada Supreme Court Rules (SCR), the Standing Committee and Disciplinary Rules of Procedure, and the State Bar of Nevada's Formal Ethics Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Nevada authority, and only when Nevada law is silent or ambiguous — and any such reliance must be flagged explicitly.
 
-**Edition warning.** The May 3, 2026 build includes NRPC amendments through January 12, 2024 and SCR amendments through August 5, 2024. Both are historical. For current matters check the [Nevada Rules of Professional Conduct](https://www.leg.state.nv.us/courtrules/rpc.html) and [Supreme Court Rules](https://www.leg.state.nv.us/courtrules/scr.html) and subsequent court orders before quoting or applying either compilation.
+**Read the [December 20 review](BUILD-NOTES.md) first.** The conduct compilation runs through October 31, 2025 and the Supreme Court Rules through January 20, 2026. Verify the event date, forum and later orders before answering. For admissions during January 17–27, 2026, check ADKT 629 and withhold a conclusion until the conflicting dates are resolved. For remote practice on December 2, 2026 start with the prior NRPC 5.5. From December 3, 2026 read the [ADKT 633 supplement](references/remote-practice.md) for amended NRPC 5.5 and new SCR 42.2. Check eligibility, location, public-facing office, solicitation, holding out, tribunal appearances, discipline and NRPC 5.5A separately. For SCR 93 and 214 select the applicable version, excluding the December 31, 2027 text for 2026 events.
 
-## Authority Hierarchy
+## Authority and research order
 
-Cite in this order. Do not skip up the ladder.
-
-1. **Nevada Supreme Court decisions and published Court of Appeals decisions** interpreting the NRPC, SCR, or related authorities.
-2. **Nevada Rules of Professional Conduct (NRPC).** The operative rules for lawyer conduct in Nevada, adopted effective May 1, 2006 and amended periodically. Full text: `references/nrpc.md`.
-3. **Nevada Supreme Court Rules (SCR).** Includes Part III (Bar Admissions, Discipline, Trust Accounts / IOLTA, CLE), admissions rules (SCR 49 law-student practice; SCR 49.1 pro hac vice; SCR 49.2 registered in-house counsel; SCR 42 pro hac vice; SCR 73 CLE; SCR 78.5 IOLTA; SCR 79 trust account audit), and the pre-2006 rules of professional conduct that some older opinions cite (SCR 150–203.5, now repealed). Full text: `references/scr.md`.
-4. **Disciplinary Rules of Procedure (Amended 11/2/2023)** and **Rules of Procedure of the Standing Committee on Ethics and Professional Responsibility (2021)**. Full text: `references/disciplinary-procedure.md`.
-5. **State Bar of Nevada Formal Ethics Opinions (pre-1986 compilation and Formal Opinions 1–61).** Persuasive, not binding. Topical index with rule cross-references: `references/opinions-index.md`. Full text: `references/opinions-full.md`.
-6. **Nevada attorney-client privilege and work product authorities.** NRS Chapter 49 (statutory privileges, including NRS 49.095 attorney-client privilege and NRS 49.115 exceptions); NRCP 26(b)(3) (work product) and NRCP 26(b)(5) (privilege-claim procedure); Nevada Supreme Court decisions including *Canarelli* (no fiduciary exception), *Cotter* (common interest doctrine), and *Seibel* (crime-fraud test). Full text: `references/privilege.md`.
-7. **ABA Model Rules preamble and comments.** Under NRPC 1.0A, the ABA Model Rules preamble and comments are **not** enacted in Nevada but "may be consulted for guidance in interpreting and applying the Nevada Rules of Professional Conduct, unless there is a conflict." Cite the ABA comments only when NRPC is silent or ambiguous, and label them as interpretive aids.
-8. **Other jurisdictions and secondary authority.** Use only when steps 1–7 do not resolve the question; always disclose that the authority is extrajurisdictional.
-
-**Do not invent authority.** Check missing or outdated material against the relevant court, legislature or issuer. If verification is unavailable, describe the gap and limit your answer to supported points. Use named research or drafting tools only where available.
+Identify the governing court, local rules, applicable statutes and controlling Nevada decisions together. Read the operative text before applying commentary. Verify case citations and later treatment independently.
 
 ## Reference Files
 
@@ -47,11 +36,12 @@ All files live under `references/` in this skill.
 | File | Contents | When to Load |
 |---|---|---|
 | `nrpc.md` | Full text of the Nevada Rules of Professional Conduct, including historical amendments. | Whenever a rule number is implicated. Always read the full rule and any Nevada-specific subparts — do not rely on memory. |
-| `scr.md` | Nevada Supreme Court Rules, including Part III (admissions, discipline, trust accounts, IOLTA, CLE). | When the question touches admissions, discipline procedure, pro hac vice, in-house counsel registration, trust account audits, or CLE. |
+| `scr.md` | Nevada Supreme Court Rules, including admissions, discipline, trust accounts, IOLTA and CLE. | When the question touches admissions, discipline procedure, pro hac vice, in-house counsel registration, trust account audits, or CLE. |
 | `disciplinary-procedure.md` | Disciplinary Rules of Procedure (Amended 11/2/2023) and Standing Committee Rules of Procedure (2021). | When the question involves a bar complaint, grievance, disciplinary panel, screening panel, Chief Bar Counsel process, or seeking a formal/informal opinion from the Standing Committee. |
 | `opinions-index.md` | Topical index of Formal Opinions 1–61 with rule cross-references. | At the start of any ethics question — skim the index to identify directly-on-point opinions before drafting. |
-| `opinions-full.md` | Full text of all State Bar of Nevada Formal Ethics Opinions. | After identifying the relevant opinion from the index, read the full text of that opinion (and any cross-referenced opinions) before quoting or relying on it. |
-| `privilege.md` | Nevada attorney-client privilege (NRS 49.095) and work product (NRCP 26(b)(3)) authorities, including waiver, common interest doctrine, crime-fraud exception, the rejected fiduciary exception (*Canarelli*), and attorney-expert communications under NRCP 16.1. | Whenever the question implicates compelled disclosure of attorney communications, work product protection, privilege waiver, privilege logs, common interest agreements, joint defense, inadvertent disclosure under NRCP 26(b)(5)(B), or the distinction between NRPC 1.6 confidentiality and the evidentiary privilege. |
+| `opinions-full.md` | Historical compilation, Opinions 1–61 and two summaries. Check for revisions or withdrawal. | After identifying the relevant opinion from the index, read the full text of that opinion (and any cross-referenced opinions) before quoting or relying on it. |
+| `privilege.md` | Selected NRS Chapter 49 provisions and NRCP 26. Case names are research leads. | Privilege, waiver, work product, disclosure or expert discovery. |
+| `remote-practice.md` | ADKT 633, clean exhibits A and B. | For remote work compare the governing date with December 3, 2026. |
 | `resources.md` | Curated list of Nevada and ABA professional-responsibility resources (State Bar of Nevada Ethics & Discipline portal, NRPC and Nevada ethics opinions, ABA Center for Professional Responsibility), plus topical pointers for new attorneys, ethics hotline guidance, public-lawyer ethics, business-development risk, and online-conduct issues. | When the lawyer asks where to look beyond the primary authorities — e.g., a "where do I start" question, a request for the State Bar's Ethics Hotline contact, a need to issue-spot in an unfamiliar topic area, or a referral to ABA materials for non-Nevada framing. Do **not** treat the bibliographic items in `resources.md` as primary authority; they are pointers. |
 
 ## Workflow
@@ -73,16 +63,16 @@ If material facts are missing, **ask the user** before answering. For ethics que
 Pull the governing NRPC rule(s) from `nrpc.md`. Quote the operative text, not a paraphrase. Identify every rule reasonably implicated, not only the most obvious one — ethics issues frequently trigger multiple rules (e.g., a conflict may also raise 1.4 communication, 1.6 confidentiality, 1.16 withdrawal, and 8.4 misconduct).
 
 If the question involves:
-- **Admissions, discipline, trust accounts, CLE, pro hac vice, SCR 49 law-student practice, or SCR 49.2 in-house registration** → also load `scr.md`.
+- **Admissions, discipline, trust accounts, CLE, pro hac vice, SCR 49.3 student practice, or SCR 49.1(1)(h) in-house eligibility** → also load `scr.md`.
 - **Bar complaints, grievances, or the Standing Committee's opinion-issuing procedure** → also load `disciplinary-procedure.md`.
-- **Compelled disclosure, subpoenas to counsel, privilege logs, joint-defense or common-interest sharing, work product protection, inadvertent disclosure, attorney-expert communications, crime-fraud, or the assertion that a fiduciary owes privilege to beneficiaries** → also load `privilege.md`. Distinguish NRPC 1.6 confidentiality (voluntary disclosure) from the NRS 49.095 evidentiary privilege (compelled disclosure) — they are coextensive only in some respects.
+- **Compelled disclosure, subpoenas to counsel, privilege logs, joint-defense or common-interest sharing, work product protection, inadvertent disclosure, attorney-expert communications, crime-fraud, or the assertion that a fiduciary owes privilege to beneficiaries** → also load `privilege.md`. Evaluate NRPC 1.6 confidentiality and NRS 49.095 evidentiary privilege separately, including when disclosure is compelled.
 - **A "where do I look" or starter-resource question, the user asks for the State Bar's Ethics Hotline or Office of Bar Counsel contact, the user is a new attorney asking general orientation questions, or the topic falls outside the primary reference files (e.g., online-conduct ethics, business-development risk, public-lawyer ethics)** → also load `resources.md`. Treat the bibliographic items as pointers, not primary authority — always confirm against primary sources before relying on them.
 
 ### Step 3 — Find on-point ethics opinions
 
 Open `opinions-index.md` and scan both the numbered table and the topic cross-reference. Identify every opinion that addresses the issue. Then open `opinions-full.md` and read each opinion in full before quoting it — never rely on the index summary alone for the holding.
 
-Check revision markers ("Rev. 20XX"). Use only the revised text. Confirm that any pre-2006 opinion citing old SCR 150–203.5 has been mapped to the current NRPC.
+Check revision markers ("Rev. 20XX"). Verify which version applied on the event date and check later treatment. Never rely on a draft or summary as an issued opinion. Confirm that any pre-2006 opinion citing old SCR 150–203.5 has been mapped to the current NRPC.
 
 ### Step 4 — Analyze under the structured format
 
@@ -102,16 +92,16 @@ For narrow yes/no questions where a full CREAC is overkill, deliver a tight **Di
 Every substantive answer should close with:
 
 - **Risk posture.** What is the discipline/malpractice/disqualification exposure if the lawyer proceeds? Low, moderate, or high, with the basis stated.
-- **Remedial or prophylactic steps.** Concrete actions the lawyer should take (e.g., "Obtain informed consent confirmed in writing per NRPC 1.0(b); screen the disqualified lawyer per NRPC 1.10(e) and document the screen in writing; notify affected clients per 1.10(e)(1)").
-- **Escalation triggers.** When to seek a Standing Committee opinion, consult outside ethics counsel, or self-report under NRPC 8.3.
+- **Protective steps.** Identify any required consent, screen or notice and verify the exact subsection. For lateral moves, check all conditions in NRPC 1.10(e), including the former role, screen, fee and written notice under (e)(3).
+- **Escalation.** Consult ethics counsel where needed. Verify the subject, exceptions and trigger of any reporting duty independently.
 
 ## Citation Format
 
-- **Rules.** `NRPC 1.7(a)(2)`; `SCR 78.5`; `Nev. R. Prof. Conduct 1.7(a)(2)` in formal briefing.
+- **Rules.** `NRPC 1.7(a)(2)`; `SCR 78(1)(b)`; `Nev. R. Prof. Conduct 1.7(a)(2)` in formal briefing.
 - **Statutes.** `NRS 49.095`; `NRS 49.115(3)`. Use `Nev. Rev. Stat. § 49.095` in formal briefing.
 - **Civil rules.** `NRCP 26(b)(3)`; `NRCP 26(b)(5)(B)`.
 - **Formal Opinions.** `Nev. Formal Op. 27 (Rev. 2020)`; `State Bar of Nevada Standing Comm. on Ethics & Prof'l Resp., Formal Op. 58 (2021)`.
-- **Supreme Court decisions.** Standard Bluebook Nevada form (e.g., `Liapis v. Second Judicial Dist. Court, 128 Nev. 414, 282 P.3d 733 (2012)`; `Canarelli v. Eighth Judicial Dist. Ct. of Nev., 464 P.3d 114 (Nev. 2020)`). **Do not cite a case unless you have verified it in the reference files or via the `research-assistant` skill.**
+- **Decisions.** Verify the official report, court, date and pinpoint before citing.
 - **Disciplinary Rules of Procedure.** `NV DRP Rule 9` etc., per the rule text.
 
 ## Hard Rules
@@ -123,28 +113,15 @@ Every substantive answer should close with:
 5. **Conservative defaults for high-stakes issues.** For trust-account, candor-to-tribunal, confidentiality exceptions, and conflict issues, when in doubt err on the side of the most protective course for the client, the tribunal, and the lawyer's license.
 6. **Not legal advice to the end reader.** Analysis is for the subscribing lawyer's use in counseling their own situation or clients. Close with a short reminder when appropriate that the analysis is not a substitute for consulting personal ethics counsel on bar-license matters.
 
-## Common Pitfalls to Watch For
+## Nevada issue checks
 
-- **Conflating current-client and former-client analysis.** NRPC 1.7 (current) and 1.9 (former) apply different tests. Identify the client-lawyer relationship's status first.
-- **Missing imputation.** NRPC 1.10 (private firms) and 1.11 (government lawyers) impute conflicts across firms. Screening under 1.10(e) requires timely notice and a written screen.
-- **Trust account misconceptions.** Nevada requires IOLTA participation per SCR 78.5. Earned-on-receipt / nonrefundable retainers are narrowly permitted under Formal Op. 15; most funds must be held in trust until earned per NRPC 1.15 and Formal Op. 31 (Rev. 2015).
-- **No-contact rule scope.** NRPC 4.2 extends to constituents of represented organizations per Formal Op. 27 (Rev. 2020) and Formal Op. 61 (2025). Public-records requests have a special rule per Formal Op. 54 (2018).
-- **Ghost-lawyering.** Undisclosed drafting for pro se litigants is addressed by Formal Op. 34 (Rev. 2009) and NRPC 1.2(c); disclosure obligations differ by tribunal.
-- **Fee-splitting and referral fees.** NRPC 5.4 prohibits fee-sharing with nonlawyers; NRPC 1.5(e) governs lawyer-to-lawyer referral fees and requires client consent in writing and proportional work or joint responsibility.
-- **Multi-jurisdictional practice.** NRPC 5.5 governs; in-house counsel not admitted in Nevada must register under SCR 49.2 (see Formal Op. 57, 2020); pro hac vice under SCR 42.
-- **Confidentiality vs. candor.** NRPC 1.6(b) exceptions are permissive (lawyer "may"), not mandatory, except where specifically required. NRPC 3.3's candor duty can override 1.6 confidentiality — but read the rule text carefully before acting.
-- **Privilege vs. confidentiality vs. work product.** These are three distinct doctrines. NRPC 1.6 governs *voluntary disclosure* by the lawyer (broader scope: "information relating to the representation"). NRS 49.095 governs *compelled disclosure* in legal proceedings (narrower scope: "confidential communications"). NRCP 26(b)(3) governs discovery of materials prepared "in anticipation of litigation," with heightened protection for opinion work product. Identify which doctrine is doing the work before analyzing. See `privilege.md`.
-- **Fiduciary exception (Nevada does NOT recognize).** Trustees, executors, and other fiduciaries in Nevada can assert privilege against beneficiaries even on administration matters, contrary to the rule in many other states. *Canarelli*, 464 P.3d at 121. Do not import federal common-law or out-of-state fiduciary-exception authority without flagging the *Canarelli* divergence.
-- **Common interest must be a *legal* interest.** *Cotter* protects sharing among parties with a common *legal* interest, not a mere business or commercial interest. Recommend a written common-interest agreement before privileged sharing.
-- **Inadvertent production clawback.** NRCP 26(b)(5)(B) requires prompt return/sequestration *and* prohibits use until the privilege claim is resolved. Pair with NRPC 4.4(b) for the receiving lawyer's ethical duty.
-- **Nevada expert-witness rule diverges from federal.** Drafts of Nevada expert reports and most attorney-expert communications are generally protected under NRCP 16.1, unlike the federal regime. Do not assume FRCP 26(b)(4) jurisprudence applies in Nevada state court.
-
-## When to Hand Off to Another Skill
-
-- **To verify or find Nevada case law** interpreting an NRPC rule: hand off to `research-assistant` (Lexis+).
-- **To draft a formal motion or pleading** (e.g., motion to disqualify counsel, opposition to motion to disqualify): produce the ethics analysis here, then invoke `pleading-paper` and, for Nevada state court summary-judgment-style briefing, `nevada-summary-judgment-brief`. For District of Nevada filings, run `dnv-local-rule-check` for local-rule compliance.
-- **To predict how Judge Gregory would rule** on a disqualification or ethics-based motion in Douglas County/Ninth JD: hand off to `ask-gregory-nv-judge`.
-- **For structured CREAC memo formatting**: `judge-joel` skill mirrors the user's analytical style.
+- **Client funds.** Start with NRPC 1.15(a)–(g) for segregation, advances, disputes and unclaimed funds. Read SCR 78(1)(a) and SCR 217 together for trust deposits and IOLTA. SCR 78(1)(b) covers record preservation and State Bar inspection on request. Compare its timing trigger with NRPC 1.15(a). A general random audit power requires separate authority. SCR 79 concerns disclosures. ADKT 538 Exhibit A p. 19 expressly repeals SCR 78.5. Flag surviving references, check the conflicting dates in the build notes and verify any later correction.
+- **Admission and CLE.** Start with SCR 42 for visiting counsel, SCR 49.3 for students or graduates, SCR 49.1(1)(h) and (4)(e) for in-house eligibility and limits, and SCR 49.4 for renewal. Check NRPC 5.5 and 5.5A separately. Check SCR 205, 210 and both versions of 214 for CLE scope, minimums and exemptions. SCR 73 covers the oath.
+- **Conflicts and confidentiality.** Separate NRPC 1.7, 1.9, 1.10 and 1.11. Check NRPC 1.6(b) permissions, (c) precautions and the distinct mandatory trigger in (d). Check NRPC 3.3 separately. Do not assume that subpoena service eliminates confidentiality, privilege or work product.
+- **Fees.** Read NRPC 1.5(e)(2)–(3) for the arrangement, shares, confirmation in writing and total reasonableness. Paragraph (e)(1) is reserved. Do not add a proportional-work or joint-responsibility condition from another jurisdiction. Check NRPC 5.4 for nonlawyer involvement. The December 2026 private equity publication was circulated for comment. Verify final issuance before reliance.
+- **Contact and limited scope.** Check NRPC 4.2 against the precise role and facts in Opinions 27, 54 and 61. For limited drafting check NRPC 1.2, Opinion 34 and the tribunal’s disclosure rules.
+- **Procedure.** Distinguish an intake inquiry from a formal complaint. Trace SCR 105(2) and DRP Rules 11–14 for service, filing, extensions and default. Verify service facts and later amendments before calculating dates.
+- **Discovery.** Read NRS 49.095, 49.105, 49.115 and 49.385, then NRCP 26(b)(3)–(5). Check the three exceptions in (b)(4)(C) for expert communications. Compare (b)(5)(B) with NRPC 4.4 on inadvertent production. Check the forum before applying a discovery rule.
 
 ## Output Tone and Format
 
@@ -160,7 +137,7 @@ Follow the user's standing preferences:
 
 This skill covers **Nevada** professional responsibility. If the question turns on:
 - **California Rules of Professional Conduct or State Bar Act** — note that this skill is Nevada-focused and recommend switching or supplementing.
-- **Federal court ethics** — federal courts in Nevada (D. Nev.) adopt the NRPC via LR IA 11-7, so this skill applies, but also check D. Nev. local rules (hand off to `dnv-local-rule-check`).
+- **Federal court ethics** — verify the applicable federal court’s local rules, incorporation provisions and orders separately.
 - **Judicial ethics** (NCJC) — this skill covers lawyer conduct; note that the Nevada Code of Judicial Conduct is a separate body of authority that may require separate research.
 
 ## Disclaimer
@@ -169,10 +146,10 @@ This skill is a triage aid, not legal advice, and using it does not create an at
 
 - The analysis is a snapshot of Nevada professional-responsibility authority and may be superseded by post-snapshot rule amendments, opinions, or disciplinary decisions.
 - Output is a triage aid, not a substitute for independent professional judgment, primary-source verification, or compliance with firm policies, engagement terms, or court orders.
-- Multi-jurisdictional questions (e.g., SCR 42 pro hac vice, SCR 49.2 in-house registration, NRPC 5.5 unauthorized practice, NRPC 8.5 choice of law) require separate consultation of every jurisdiction's rules.
+- Multi-jurisdictional questions (e.g., SCR 42 pro hac vice, SCR 49.1(1)(h) in-house eligibility, NRPC 5.5 unauthorized practice, NRPC 8.5 disciplinary jurisdiction) require separate consultation of every jurisdiction's rules. Check choice of law independently.
 - Where the lawyer is not certain a contemplated course of conduct complies with Nevada's professional-responsibility regime, the lawyer should consult Nevada bar counsel, the State Bar of Nevada's Ethics Hotline, or qualified outside counsel before proceeding rather than relying on this skill's output.
 
-When the user's question signals real, imminent professional-responsibility risk — pending disciplinary investigation, conduct already underway that may violate the rules, an active conflict that has progressed beyond the planning stage, or a question where the user expressly says they are about to act — Claude should briefly surface the recommendation to consult the **State Bar of Nevada Ethics Hotline** or independent ethics counsel, citing `DISCLAIMER.md`. For ordinary planning, training, or research questions, a recommendation to consult outside counsel is not required, but the skill's output should not be presented as a definitive rule of conduct.
+When the user's question signals real, imminent professional-responsibility risk — pending disciplinary investigation, conduct already underway that may violate the rules, an active conflict that has progressed beyond the planning stage, or a question where the user expressly says they are about to act — the analyst should briefly surface the recommendation to consult the **State Bar of Nevada Ethics Hotline** or independent ethics counsel, citing `DISCLAIMER.md`. For ordinary planning, training, or research questions, a recommendation to consult outside counsel is not required, but the skill's output should not be presented as a definitive rule of conduct.
 
 ## License
 

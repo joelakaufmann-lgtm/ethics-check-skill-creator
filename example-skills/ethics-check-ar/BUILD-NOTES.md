@@ -36,7 +36,7 @@ Method: direct download with `curl` (generic client name, one request at a time)
 2. **MCLE rules.** The same list shows a proposal of October 16, 2025 (2025 Ark. 160) to amend MCLE Rules 3 and 5 with comments due December 31, 2025. Whether it was adopted was not checked.
 3. **No table of contents** in the conduct-rules PDF. Completeness was checked by the run of rule numbers: the only break is from Rule 2.1 to Rule 2.3; no Rule 2.2 heading appears in the source.
 4. The three Arkansas Bar Association research links supply no opinion text. Verify later treatment separately.
-5. Not on file: Regulations of the Arkansas Continuing Legal Education Board, JLAP rules, administrative orders (including Administrative Order No. 25, which Preamble paragraph [22] mentions), attorney-disciplinary decisions, the Arkansas Code, case law.
+5. Not on file: Regulations of the Arkansas Continuing Legal Education Board, JLAP rules, other administrative orders (see the December 20 supplement for Administrative Order 25), attorney-disciplinary decisions, the Arkansas Code, case law.
 6. The site also lists "[Superseded] Arkansas Model Rules of Professional Conduct" (item 1872); it was not used.
 
 ## Verification
@@ -67,3 +67,23 @@ The limited reuse basis for these official rulings or court enactments is the go
 ## Advisory opinion review
 
 [Arkansas Ethics Commission 91-EC-006, attachment 89-E-19](https://www.arkansasethics.com/wp-content/uploads/2020/01/91-EC-006.pdf#page=7) — The Commission adopted the 1989 opinion’s conclusions in 1991. For a lawyer voting on legislation that affects a firm client, separate disclosure from abstention and test loyalty and confidentiality under the current rules. Bar association opinions remain external.
+
+## December 20, 2026 source review
+
+**Publication.** [Office of Professional Conduct](https://arcourts.gov/professional-conduct) — The Judiciary’s disciplinary decisions are enforcement materials. Compare the three historical sources in advisory-leads.md separately with current conduct rules before applying advice to a public lawyer.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 797 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1053 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 2387 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Administrative Order 25](https://opinions.arcourts.gov/ark/ao/en/item/16691/index.do#!fragment/zoupio-_Toc220582557) — For generative AI, apply the awareness provisions in section 1 and then identify who has internal CourtConnect access before applying section 2.
+
+Six saved judicial rule PDFs and their index pages were rebuilt after the publisher declined direct downloads. The new order is a connector transcription with an adoption history dated December 11, 2025. Check subsequent court orders.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Distinguish client data and sealed information from internal court data. Assess retention and reuse, the type of system and who has access. Read the exception for approved research before relying on it.

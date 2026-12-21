@@ -52,3 +52,23 @@ The repository’s `tools/build_west_advisories.py` takes a folder with the reta
 ## Opinion reuse review
 
 [Oregon State Bar copyright notice](https://www.osbar.org/copyright.html) — The public directory has 209 identifiers. The skill includes 194 opinion texts, including a visually verified correction to 2024-204, and lists 15 withdrawn or superseded items separately. Use OSB material only for informational, noncommercial purposes and keep the entire notice with every copy or excerpt.
+
+## December 20, 2026 source review
+
+**Publication.** [Bar publication history](https://www.osbar.org/ethics/ethicsops.html) — The publisher withdrew the 1991–2004 series as formal authority on issuing the 2005 replacements. Match the conduct date, then check the individual PDF for later revisions or withdrawal. Preserve the full publisher notice and noncommercial limits.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 494 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 599 |
+| Safekeeping | [Rule 1.15-1 through 1.15-2](references/rpc.md) · lines 1353, 1436 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[ORS chapter 40](https://www.oregonlegislature.gov/bills_laws/ors/ors040.html) — Read ORS 40.225 and 40.227 together for law practitioner communications, exceptions and evidence obtained without the client’s consent.
+
+Four Bar rule publications cover conduct, procedure, admissions and licensure. The evidence text comes from the Legislature. Historical opinions from the earlier series require an independent replacement and withdrawal check.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Identify the practitioner and any representative. Examine confidentiality and the privilege holder under Rule 503, then the specific communication and admissibility protections of 503-1. Check subsequent session laws.

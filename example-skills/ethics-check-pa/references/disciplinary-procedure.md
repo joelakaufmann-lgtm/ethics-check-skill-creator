@@ -1,8 +1,10 @@
 # Pennsylvania Rules of Disciplinary Enforcement (204 Pa. Code Chapter 83)
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE in full (56 sections). -->
+<!-- MATERIALS STATUS (2026-12-09): ARCHIVED PUBLICATION (56 sections). -->
 
 **Source:** Pennsylvania Code, Title 204, Chapter 83, https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/204/chapter83/chap83toc.html&d=reduce, retrieved 2026-12-09. The site states that it reflects Pennsylvania Code changes effective through 56 Pa.B. 6640 (October 3, 2026). The Pennsylvania Code is the Commonwealth's official codification. Converted from the chapter page to plain text, one paragraph per block; `##` markers added at each section heading; the "Source" history notes after each section are kept. Nothing reworded.
+
+**Edition gap.** This copy omits Rule 222. Check [No. 266 and the judicial service changes](court-orders.md) before using Rules 102, 201 and 219. Rule 403 appears first as reserved and then with the later emeritus text.
 
 Cite as Pa.R.D.E. Covers the Disciplinary Board, grounds and types of discipline, procedure, reciprocal discipline, disability, reinstatement, annual registration (Rule 219), and the Lawyers Fund for Client Security (Subchapter E).
 

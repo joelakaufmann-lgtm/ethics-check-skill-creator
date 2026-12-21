@@ -18,6 +18,12 @@ description: >
 
 # Utah Legal Ethics Analyst (ethics-check-ut)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Supreme Court order](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rules-1.0-1.4-1.5-5.4-new-rule-5.8-and-8.4-effective-11-1-26-signed.pdf) — The November 1, 2026 amendments include new Rule 5.8. Use the corrected 3-1.0(r) referral fee and (s) screened definitions when checking cross-references.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Standing order list](https://legacy.utcourts.gov/rules/urap-scso.php) — The list describes Order 15 as a pilot and shows a September 21, 2022 amendment. Verify later program orders and the provider’s actual authorization. Participation cannot be inferred from a business model. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Standing Order 15, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Utah Opinion 25-02 and later Rule 3-5.8 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
@@ -28,7 +34,7 @@ description: >
 
 This skill produces Utah-specific legal-ethics analysis. Every answer must be grounded in **Utah** authority: the Utah Rules of Professional Conduct and the other Supreme Court Rules of Professional Practice on file. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Utah authority where Utah is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Complete by category.** Two historical judicial ethics opinions on combining law practice with a referee or justice court role. No State Bar texts. Added the complete Rule 5.8, six comments and the July 31 order on December 16. On file as posted by the Utah State Courts on December 9, 2026: Chapter 3 (Rules of Professional Conduct, with comments), Chapter 1 rules 1-501 to 1-591 (discipline and disability), Chapter 4 (Rules Governing the Utah State Bar), and Chapter 1 rules 1-601 to 1-619 (MCLE) and 1-701 to 1-705 (Legal Services Innovation). Also included are Standing Order No. 15 (amended September 21, 2022) and a first-page Bar opinion index. **Not on file:** Bar opinion texts, Chapter 5 (Licensed Paralegal Practitioners), Chapter 2 (Code of Judicial Conduct), Utah Code provisions, and case law.
+**Complete by category.** Two historical judicial ethics opinions on combining law practice with a referee or justice court role. No State Bar texts. Added the complete Rule 5.8, six comments and the July 31 order on December 16. On file as posted by the Utah State Courts on December 20, 2026: Chapter 3 (Rules of Professional Conduct, with comments), Chapter 1 rules 1-501 to 1-591 (discipline and disability), Chapter 4 (Rules Governing the Utah State Bar), and Chapter 1 rules 1-601 to 1-619 (MCLE) and 1-701 to 1-705 (Legal Services Innovation). Also included are Standing Order No. 15 (amended September 21, 2022) and a first-page Bar opinion index. **Not on file:** Bar opinion texts, Chapter 5 (Licensed Paralegal Practitioners), Chapter 2 (Code of Judicial Conduct), Utah Code provisions, and case law.
 
 ## Authority Hierarchy
 
@@ -154,7 +160,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All rule text: as posted by the Utah State Courts on December 9, 2026; the latest effective date printed on any bundled rule is 11/1/2026. Standing Order No. 15 retrieved 2026-12-16. Bar opinion metadata as of 2026-12-09, first page only. Judicial opinions from 1996 and 2007, checked December 16, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All rule text: as posted by the Utah State Courts on December 20, 2026; the latest effective date printed on any bundled rule is 11/1/2026. Standing Order No. 15 retrieved 2026-12-16. Bar opinion metadata as of 2026-12-09, first page only. Judicial opinions from 1996 and 2007, checked December 16, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

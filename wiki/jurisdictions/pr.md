@@ -3,15 +3,15 @@ type: Checklist
 title: Puerto Rico
 description: Compare the Spanish 2026 conduct materials with the former code and later orders.
 tags: [ethics, us, complete, pr]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
 sources:
-  - id: example-skills-ethics-check-pr-build-notes
+  - id: example-skills-ethics-check-pr-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-pr/BUILD-NOTES.md
     title: Puerto Rico build notes
     pinpoint: Sources, edition and coverage
-    sha256: 3bc4a829e7bf7ea7fd29eff25598d116a8a17233758dba7637314a7d7781777e
-    last_checked: 2026-12-17
+    sha256: 3a1d7c43a58c8bd3d7d8dcb4b6bb7d3d2baf27e909c409bdd8090b35fcf13f07
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Puerto Rico
 document_kind: research-guide
@@ -77,3 +77,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Confidentiality, privilege and conflicts](../topics/confidentiality-and-conflicts.md)
 
 [New York](ny.md) · [Brazil](bra.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Tribunal Supremo notice](https://poderjudicial.pr/tribunal-supremo-aprueba-las-nuevas-reglas-de-conducta-profesional-para-la-abogacia-y-la-notaria-en-puerto-rico/) — The court places the transition from the 1970 code to the new rules on January 1, 2026. Keep the Spanish text and check later orders. Identify whether the person acted as abogado or notario before applying the rule.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-pr/BUILD-NOTES.md#december-20-2026-source-review)

@@ -3,15 +3,15 @@ type: Checklist
 title: Northern Mariana Islands
 description: Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders.
 tags: [ethics, us, complete, mp]
-generated: { by: Codex, at: 2026-12-18T05:02:51Z }
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
 sources:
-  - id: example-skills-ethics-check-mp-build-notes-2607a61c90
+  - id: example-skills-ethics-check-mp-build-notes-2607a61c90-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/BUILD-NOTES.md
     title: Northern Mariana Islands build notes
     pinpoint: Sources, edition and coverage
-    sha256: 2607a61c908655cbae2fa11a21f6fd48f09341e5bc08763f32a6ebf600c7b5fd
-    last_checked: 2026-12-17
+    sha256: 08afb0ff0812635dd1348389ec5a3853447056a81be74c0018db176cbb453e2e
+    last_checked: 2026-12-20
   - id: example-skills-ethics-check-mp-amendments
     kind: authorised-local
     resource: ../example-skills/ethics-check-mp/references/amendments.md
@@ -95,3 +95,9 @@ The following checks record earlier searches. [Review all five updated skills](.
 [Where to look for client funds and trust accounting](../topics/client-funds.md) · [Which rule edition is in the skill?](../topics/editions.md)
 
 [American Samoa](as.md) · [Hawaiʻi](hi.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Judiciary adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary reports adoption of Rule 5(d) in February 2026. The 2015 text stops at (c). Verify the signed order before describing the scope of lawyer assistance confidentiality. Rule 3(1) requires a separate incorporation check.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-mp/BUILD-NOTES.md#december-20-2026-source-review)

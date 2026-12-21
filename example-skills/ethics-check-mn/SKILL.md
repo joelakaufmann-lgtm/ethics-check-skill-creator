@@ -19,6 +19,12 @@ description: >
 
 # Minnesota Legal Ethics Analyst (ethics-check-mn)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Evidence Rule 502](https://www.revisor.mn.gov/court_rules/ev/id/502/pdf/) — For accidental production, establish privilege first. Apply Rule 502 to waiver and Civil Rule 26.02(f)(2) to what follows notice.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Board opinion register](https://lprb.mncourts.gov/lawyers-professional-responsibility-board-opinions/) — The Board lists 1, 8, 13, 17, 19, 20 and 22–26 outside the repeal group. The other 15 numbers are repeal records, including the entry labeled Option 15. Never count those records as operative texts. Check the topic table and applicable edition before quoting.
+
 This skill produces Minnesota-specific legal-ethics analysis. Every answer must be grounded in **Minnesota** authority: the Minnesota Rules of Professional Conduct, the Rules on Lawyers Professional Responsibility, the admission and registration rules, and the opinions of the Lawyers Professional Responsibility Board. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Minnesota authority where Minnesota is silent or ambiguous, and any such reliance must be flagged explicitly.
 
 **Materials status.** On file in full, from the Minnesota Office of the Revisor of Statutes (retrieved 2026-12-09): the Minnesota Rules of Professional Conduct with comments and Appendix 1; the Rules on Lawyers Professional Responsibility; the Rules for Admission to the Bar; the Rules of the Supreme Court on Lawyer Registration; the Rules of the Minnesota State Board of Continuing Legal Education; the Rules of the Minnesota Client Security Board; and all 26 numbered Lawyers Professional Responsibility Board Opinions (15 are repealed and carry dates only). **Not on file:** the Supervised Practice Rules, the legal certification rules, the Code of Judicial Conduct, Minnesota Statutes, and case law.
@@ -35,7 +41,7 @@ Cite in this order. Do not skip up the ladder.
 6. **ABA Model Rules and comments** — interpretive only, and only where Minnesota is silent or ambiguous.
 7. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
-**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and propose research via the `research-assistant` skill or the official source. Never fabricate a case citation, opinion number, or rule text.
+**Do not invent authority.** If the answer requires a case, statute, rule, or opinion that is not in the reference files, say so and check the issuing authority or a reliable research service. Never fabricate a case citation, opinion number, or rule text.
 
 ## Reference Files
 
@@ -49,7 +55,7 @@ Cite in this order. Do not skip up the ladder.
 
 ## Workflow
 
-Use the TodoList tool for substantive questions.
+Read the source status first. Check the edition and effective dates against the official publication and amendment orders for the relevant date. If the text is missing or unconfirmed, identify the gap and limit conclusions to verified material.
 
 ### Step 1 — Frame the issue
 
@@ -63,7 +69,7 @@ Ask the user for missing material facts. Ethics turns on details (written inform
 
 ### Step 2 — Identify applicable rules
 
-Pull the governing rule(s) from `rpc.md`. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
+Use `rpc.md` only for rules it actually contains. Quote operative text, not a paraphrase. Identify every implicated rule, not just the most obvious one.
 
 Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vice questions, and `disciplinary-procedure.md` for grievance and disciplinary procedure.
 
@@ -93,7 +99,7 @@ Close every substantive answer with:
 - **Disciplinary procedure:** `Rule 8, Rules on Lawyers Professional Responsibility` (short form `Rule 8, RLPR`).
 - **Admission:** `Rule 7, Minnesota Rules for Admission to the Bar`.
 - **Board opinions:** `Minn. Lawyers Prof. Resp. Bd. Op. 24 (adopted September 30, 2016)`.
-- **Court decisions:** standard Bluebook form. **Do not cite a case unless it has been verified in the reference files or through `research-assistant`.**
+- **Court decisions:** standard Bluebook form. **Do not cite a case without verifying the opinion and its status.**
 
 ## Hard Rules
 
@@ -131,7 +137,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## When to Hand Off
 
-- **Case law verification:** `research-assistant`.
+- **Case law verification** requires the court opinion and a check of subsequent history.
 - **Motion drafting:** produce the analysis here, then hand to a drafting skill.
 
 ## Output Tone and Format

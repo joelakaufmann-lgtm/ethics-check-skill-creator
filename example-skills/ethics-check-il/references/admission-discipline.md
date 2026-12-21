@@ -1,6 +1,6 @@
 # Illinois Admission, MCLE and Professionalism Rules (Illinois Supreme Court Rules, Article VII, Parts A, C and D)
 
-**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current November 19, 2026", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules (https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf), retrieved 2026-12-09.
+**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current December 16, 2026", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules (https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf), retrieved 2026-12-20.
 
 **Extraction:** embedded PDF text via `pdftotext -layout`. No OCR. Rule text, comments and amendment histories are verbatim; only page numbers and page breaks were removed, and `## Rule` markers were added above each rule heading.
 
@@ -1737,7 +1737,6 @@ for the following persons, who shall be exempt from the Rules’ requirements:
     any federal or state court;
         (4) All attorneys serving in the office of judicial law clerk, administrative assistant,
     secretary, or assistant secretary to a justice, judge, associate judge or magistrate of any federal
-
     court or any court of the State of Illinois, or in any other office included within the Supreme
     Court budget that assists the Supreme Court in its adjudicative responsibilities, provided that
     the exemption applies only if the attorney is prohibited by the terms of his or her employment
@@ -1756,8 +1755,9 @@ for the following persons, who shall be exempt from the Rules’ requirements:
         attorney has no office, the individual attorney’s only or primary residence is in that state;
             (iii)the attorney is required by that state to complete credits to be in compliance with
         the continuing legal education requirements established by court rule or legislation in that
+
         state; and
-            (iv) the attorney has appropriate proof that he or she is in full compliance with the
+             (iv) the attorney has appropriate proof that he or she is in full compliance with the
         continuing legal education requirements established by court rule or legislation in that
         state; and
         (7) In rare cases, upon a clear showing of good cause, the Minimum Continuing Legal
@@ -1778,16 +1778,15 @@ for the following persons, who shall be exempt from the Rules’ requirements:
     An attorney shall be exempt from these Rules for an entire reporting period applicable to that
 attorney, if:
         (1) The attorney is exempt from these Rules pursuant to paragraphs (a)(1), (a)(2), (a)(3),
-
     (a)(4),(a)(5), or (a)(6), on the last day of that reporting period;
-         (2) For the two-year periods ending June 30, 2019, and June 30, 2020, the attorney is
+        (2) For the two-year periods ending June 30, 2019, and June 30, 2020, the attorney is
     exempt from these Rules pursuant to paragraphs (a)(1), (a)(2), (a)(3), (a)(4), (a)(5), or (a)(6),
     for at least 365 days of that reporting period. For all other reporting periods, the attorney is
     exempt from these Rules pursuant to paragraph (a)(6) for at least 365 days of that reporting
     period;
-         (3) The attorney is exempt from these Rules pursuant to paragraphs (a)(3), (a)(4), or (a)(5)
+        (3) The attorney is exempt from these Rules pursuant to paragraphs (a)(3), (a)(4), or (a)(5)
     for at least one day of the reporting period; or
-         (4) The attorney receives a temporary exemption from the Board pursuant to paragraph
+        (4) The attorney receives a temporary exemption from the Board pursuant to paragraph
     (a)(7), for that reporting period.
     (c) Partial Exemptions
     For the reporting periods ending June 30, 2019, and June 30, 2020, an attorney who is exempt
@@ -1796,6 +1795,8 @@ of a two-year reporting period, and who is not exempt for the entire reporting p
 paragraph (b), shall be required to earn one-half of the CLE activity hours that would otherwise be
 required pursuant to Rule 794(a) and (d). In all subsequent reporting periods, there are no partial
 exemptions from the MCLE requirements.
+
+
     (d) Nonexemptions
     Beginning with the reporting periods ending June 30, 2021, and June 30, 2022, an attorney
 who is not exempt for the entire reporting period pursuant to paragraph (b) shall be required to
@@ -1818,26 +1819,25 @@ reporting period, and they must be completed even if the attorney returns his or
 inactive, retirement, or disability inactive status. These 60 total hours of credit are in addition to
 any credits that may need to be completed for that third reporting period.
     If the attorney does not earn the required credits and report their compliance no later than 365
-
-
 days after returning to active status in the third reporting period, the attorney shall pay a late fee,
 in an amount as set by the Board in the Court-approved fee schedule, and the attorney shall be
 referred to the ARDC pursuant to Rule 796(e).
     (f) Attorneys on Discipline Status
     Paragraphs (f)(1) and (2) shall apply to attorneys on discipline status for reporting periods
 ending June 30, 2012, and thereafter.
-        (1) Discipline Imposed Pursuant to Rule 770(a), (b), (c) and (e)
-            (i) An attorney whose discipline is imposed pursuant to Rule 770(a), (b), (c) and (e) is
-        not required to comply with the MCLE requirements for any reporting period in which the
-        discipline is in effect.
-            (ii) If the attorney is reinstated to the master roll by order of the Supreme Court
-        (“Court”), the attorney must thereafter earn no less than 30 hours of MCLE credit and no
-        more than 90 hours of MCLE credit which will be set by the MCLE Board based on the
-        length of the attorney’s discipline and whether credits need to be earned for the current
-        reporting period. Those MCLE credits shall be earned and reported to the MCLE Board no
-        later than 365 days after entry of the order reinstating the attorney to the master roll. The
-        attorney shall contact the MCLE Board promptly after entry of the order reinstating the
-        attorney to the master roll to establish the number of credits that need to be earned by the
+         (1) Discipline Imposed Pursuant to Rule 770(a), (b), (c) and (e)
+             (i) An attorney whose discipline is imposed pursuant to Rule 770(a), (b), (c) and (e) is
+         not required to comply with the MCLE requirements for any reporting period in which the
+         discipline is in effect.
+             (ii) If the attorney is reinstated to the master roll by order of the Supreme Court
+         (“Court”), the attorney must thereafter earn no less than 30 hours of MCLE credit and no
+         more than 90 hours of MCLE credit which will be set by the MCLE Board based on the
+         length of the attorney’s discipline and whether credits need to be earned for the current
+         reporting period. Those MCLE credits shall be earned and reported to the MCLE Board no
+         later than 365 days after entry of the order reinstating the attorney to the master roll. The
+         attorney shall contact the MCLE Board promptly after entry of the order reinstating the
+         attorney to the master roll to establish the number of credits that need to be earned by the
+
         attorney. The attorney may apply any MCLE credits earned while the discipline imposed
         pursuant to Rule 770(a), (b), (c) or (e) was in effect. If the attorney does not earn the needed
         credits and report no later than 365 days after entry of the order reinstating the attorney to
@@ -1863,68 +1863,67 @@ not apply to foreign legal consultants licensed under Rule 712.
 ## Rule 792
 
 Rule 792. The MCLE Board
-
    (a) Administration
    The administration of the program for MCLE shall be under the supervision of the Minimum
 Continuing Legal Education Board (“Board”).
    (b) Selection of Members; Qualifications; Terms
-        (1) The Board shall consist of nine members, appointed by the Supreme Court (“Court”).
+       (1) The Board shall consist of nine members, appointed by the Supreme Court (“Court”).
    At least one member may be a nonattorney and at least one member shall be a circuit court
    judge. The Executive Director of the Supreme Court Commission on Professionalism and the
    Administrator of the Attorney Registration and Disciplinary Commission shall serve as ex-
    officio members in addition to the nine members appointed by the Court but shall have no vote.
-        (2) To be eligible for appointment to the Board, an attorney must have actively practiced
+       (2) To be eligible for appointment to the Board, an attorney must have actively practiced
    law in Illinois for a minimum of 10 years.
-        (3) Three members, including the chairperson, shall initially be appointed to a three-year
+       (3) Three members, including the chairperson, shall initially be appointed to a three-year
    term. Three members shall be appointed to an initial two-year term, and three members shall
    be appointed to an initial one-year term. Thereafter, all members shall be appointed or re-
    appointed to three-year terms.
-        (4) Board members shall be limited to serving three consecutive three-year terms.
-        (5) No individual may be appointed to the Board who stands to gain financially, directly
-   or indirectly, from accreditation or other decisions made by the Board.
-        (6) Any member of the Board may be removed by the Court at any time, without cause.
-        (7) Should a vacancy occur, the Court shall appoint a replacement to serve for the
-   unexpired term of the member.
-        (8) Board members shall serve without compensation, but shall be reimbursed for
-   reasonable and necessary expenses incurred in performing their official duties, including
-   reasonable travel costs to and from Board meetings.
-        (9) The chairperson and vice-chairperson shall be designated by the Court. Other officers
-   shall be elected by the members of the Board at the first meeting of each year.
-   (c) Powers and Duties
-   The Board shall have the following powers and duties:
-        (1) To recommend to the Court rules and regulations for MCLE not inconsistent with the
-   rules of the Court and these Rules, including fees sufficient to ensure that the MCLE program
-   is financially self-supporting; to implement MCLE rules and regulations adopted by the Court;
-   and to adopt forms necessary to insure attorneys’ compliance with the rules and regulations.
-        (2) To meet at least twice a year, or more frequently as needed, either in person, by
-   conference telephone communications, or by electronic means. Six members of the Board shall
-   constitute a quorum for the transaction of business. A majority of the quorum present shall be
-   required for any official action taken by the Board.
-        (3) To accredit commercial and noncommercial continuing legal education (“CLE”)
-   courses and activities, and to determine the number of hours to be awarded for attending such
+       (4) Board members shall be limited to serving three consecutive three-year terms.
+       (5) No individual may be appointed to the Board who stands to gain financially, directly
 
+or indirectly, from accreditation or other decisions made by the Board.
+     (6) Any member of the Board may be removed by the Court at any time, without cause.
+     (7) Should a vacancy occur, the Court shall appoint a replacement to serve for the
+unexpired term of the member.
+     (8) Board members shall serve without compensation, but shall be reimbursed for
+reasonable and necessary expenses incurred in performing their official duties, including
+reasonable travel costs to and from Board meetings.
+     (9) The chairperson and vice-chairperson shall be designated by the Court. Other officers
+shall be elected by the members of the Board at the first meeting of each year.
+(c) Powers and Duties
+The Board shall have the following powers and duties:
+     (1) To recommend to the Court rules and regulations for MCLE not inconsistent with the
+rules of the Court and these Rules, including fees sufficient to ensure that the MCLE program
+is financially self-supporting; to implement MCLE rules and regulations adopted by the Court;
+and to adopt forms necessary to insure attorneys’ compliance with the rules and regulations.
+     (2) To meet at least twice a year, or more frequently as needed, either in person, by
+conference telephone communications, or by electronic means. Six members of the Board shall
+constitute a quorum for the transaction of business. A majority of the quorum present shall be
+required for any official action taken by the Board.
+     (3) To accredit commercial and noncommercial continuing legal education (“CLE”)
+courses and activities, and to determine the number of hours to be awarded for attending such
+courses or participating in such activities.
+     (4) To review applications for accreditation of those courses, activities or portions of either
+that are offered to fulfill the professional responsibility requirement in Rule 794(d)(1) for
+conformity with the accreditation standards and hours enumerated in Rule 795, exclusive of
+review as to substantive content. Those courses and activities determined to be in conformance
+shall be referred to the Supreme Court Commission on Professionalism for substantive review
+and approval as provided in Rules 799(c)(5) and (d)(6)(i). Professional responsibility courses
+or activities approved by both the Commission on Professionalism and the MCLE Board as
+specified in this subsection shall be eligible for accreditation by the MCLE Board.
+     (5) To submit an annual report to the Court evaluating the effectiveness of the MCLE Rules
+and the quality of the CLE courses, and presenting the Board’s recommendations, if any, for
+changes in the Rules or their implementation, a financial report for the previous fiscal year,
+and its recommendations for the new fiscal year. There shall be an independent annual audit
+of the MCLE fund as directed by the Court, the expenses of which shall be paid out of the fund.
+The audit shall be submitted as part of the annual report to the Court.
+     (6) To coordinate its administrative responsibilities with the Attorney Registration and
+Disciplinary Commission (“ARDC”), and to reimburse expenses incurred by the ARDC
+attributable to enforcement of MCLE requirements.
 
-    courses or participating in such activities.
-         (4) To review applications for accreditation of those courses, activities or portions of either
-    that are offered to fulfill the professional responsibility requirement in Rule 794(d)(1) for
-    conformity with the accreditation standards and hours enumerated in Rule 795, exclusive of
-    review as to substantive content. Those courses and activities determined to be in conformance
-    shall be referred to the Supreme Court Commission on Professionalism for substantive review
-    and approval as provided in Rules 799(c)(5) and (d)(6)(i). Professional responsibility courses
-    or activities approved by both the Commission on Professionalism and the MCLE Board as
-    specified in this subsection shall be eligible for accreditation by the MCLE Board.
-         (5) To submit an annual report to the Court evaluating the effectiveness of the MCLE Rules
-    and the quality of the CLE courses, and presenting the Board’s recommendations, if any, for
-    changes in the Rules or their implementation, a financial report for the previous fiscal year,
-    and its recommendations for the new fiscal year. There shall be an independent annual audit
-    of the MCLE fund as directed by the Court, the expenses of which shall be paid out of the fund.
-    The audit shall be submitted as part of the annual report to the Court.
-         (6) To coordinate its administrative responsibilities with the Attorney Registration and
-    Disciplinary Commission (“ARDC”), and to reimburse expenses incurred by the ARDC
-    attributable to enforcement of MCLE requirements.
-         (7) To take all action reasonably necessary to implement, administer and enforce these
+        (7) To take all action reasonably necessary to implement, administer and enforce these
     rules and the decisions of the MCLE Director, staff and Board.
-         (8) To establish policies and procedures for notification and reimbursement of course fees,
+        (8) To establish policies and procedures for notification and reimbursement of course fees,
     if appropriate, in those instances where course accreditation is withheld or withdrawn.
     (d) Administration
     The Board shall appoint, with the approval of the Supreme Court, a Director of MCLE
@@ -1944,7 +1943,6 @@ Board may elect to charge fees up to the amount approved by the Court and the Bo
 deems appropriate, charge fees less than the amount approved by the Court.
 
    Adopted September 29, 2005, effective immediately; amended December 6, 2005, effective
-
    immediately; amended June 5, 2007, effective immediately; amended November 23, 2009, effective
    December 1, 2009; amended September 27, 2011, effective immediately; amended Jan. 17, 2013, eff.
    immediately; amended Nov. 19, 2015, eff. immediately.
@@ -1965,6 +1963,7 @@ the month that occurs one year after the newly-admitted attorney’s admission t
     techniques and procedures under the Illinois Rules of Professional Conduct, client
     communications, use of trust accounts, attorneys’ other obligations under the Court’s Rules,
     required record keeping, professional responsibility topics (which may include
+
     professionalism, diversity and inclusion, mental health and substance abuse, and civility) and
     may cover other rudimentary elements of practice. The Basic Skills Course must include at
     least six hours approved for professional responsibility credit. Attorneys admitted to the Illinois
@@ -1987,8 +1986,6 @@ requirements contained in Rule 794 shall commence, following the deadline for th
 complete the newly-admitted attorney requirement, on the next July 1 of an even-numbered year
 for lawyers whose last names begin with a letter A through M, and on the next July 1 of an odd-
 numbered year for lawyers whose last names begin with a letter N through Z.
-
-
     (f) Prior Practice
     The newly-admitted attorney requirements of Rule 793(c) do not apply to attorneys who were
 admitted in Illinois after practicing law in other states for a period of at least one year in the three
@@ -2026,38 +2023,38 @@ June 30.
 lawyers whose last names begin with the letters A through M, and on July 1 of odd-numbered
 years for lawyers whose last names begin with the letters N through Z.
     (c) Carryover of Hours
-        (1) For attorneys with two-year reporting periods
-        All CLE hours may be earned in one year or split in any manner between the two-year
+         (1) For attorneys with two-year reporting periods
+         All CLE hours may be earned in one year or split in any manner between the two-year
     reporting period.
-        An attorney who earns more than the required 30 CLE hours for a two-year reporting period
+         An attorney who earns more than the required 30 CLE hours for a two-year reporting period
     may carry over to the next reporting period a maximum of 10 hours. Those carryover hours
+    may include up to six hours approved for professional responsibility credit. Professional
+    responsibility credit carried over to the next reporting period may be used to meet the
+    professional responsibility requirement of the next reporting period.
+    (2) For newly-admitted attorneys subject to Rule 793
+         A newly-admitted attorney may carry over to his or her first two-year reporting period a
+    maximum of 15 CLE hours earned in excess of those required by Rule 793(c) or Rule 793(f)(2)
+    if those excess hours were earned after the attorney’s admission to the Illinois bar and before
+    the start of the attorney’s first two-year reporting period. Those carryover hours may include
+    up to six hours approved for professional responsibility credit. Professional responsibility
+    credit carried over to the next reporting period may be used to meet the professional
+    responsibility requirement of the next reporting period. Attorneys removed from the master
+    roll pursuant to Rule 796(e) for failure to comply with their newly-admitted attorney
+    requirement and who are reinstated to the master roll pursuant to Rule 796(h) before the start
+    of their first two-year reporting period may carry over a maximum of 15 CLE hours, including
+    up to six hours approved for professional responsibility credit, earned after reinstatement but
+    before the start of their first two-year reporting period.
+    (d) Professional Responsibility Requirement
+         (1) Each attorney subject to these Rules shall complete a minimum of six of the total CLE
 
 
-   may include up to six hours approved for professional responsibility credit. Professional
-   responsibility credit carried over to the next reporting period may be used to meet the
-   professional responsibility requirement of the next reporting period.
-   (2) For newly-admitted attorneys subject to Rule 793
-        A newly-admitted attorney may carry over to his or her first two-year reporting period a
-   maximum of 15 CLE hours earned in excess of those required by Rule 793(c) or Rule 793(f)(2)
-   if those excess hours were earned after the attorney’s admission to the Illinois bar and before
-   the start of the attorney’s first two-year reporting period. Those carryover hours may include
-   up to six hours approved for professional responsibility credit. Professional responsibility
-   credit carried over to the next reporting period may be used to meet the professional
-   responsibility requirement of the next reporting period. Attorneys removed from the master
-   roll pursuant to Rule 796(e) for failure to comply with their newly-admitted attorney
-   requirement and who are reinstated to the master roll pursuant to Rule 796(h) before the start
-   of their first two-year reporting period may carry over a maximum of 15 CLE hours, including
-   up to six hours approved for professional responsibility credit, earned after reinstatement but
-   before the start of their first two-year reporting period.
-   (d) Professional Responsibility Requirement
-        (1) Each attorney subject to these Rules shall complete a minimum of six of the total CLE
    hours for each two-year reporting period in the area of professionalism, civility, legal ethics,
    sexual harassment prevention, diversity and inclusion, or mental health and substance abuse.
-        (2) Beginning with the two-year reporting period ending June 30, 2019, these minimum
+       (2) Beginning with the two-year reporting period ending June 30, 2019, these minimum
    six hours shall include either completing the Rule 795(d)(11) yearlong Lawyer-to-Lawyer
    Mentoring Program or:
-            (i) At least one hour in the area of diversity and inclusion and
-            (ii) At least one hour in the area of mental health and substance abuse.
+           (i) At least one hour in the area of diversity and inclusion and
+           (ii) At least one hour in the area of mental health and substance abuse.
 
    Adopted September 29, 2005, effective immediately; amended October 1, 2010, effective immediately;
    amended September 27, 2011, effective immediately; amended Apr. 3, 2017; eff. July 1, 2017; amended
@@ -2069,31 +2066,31 @@ years for lawyers whose last names begin with the letters N through Z.
 Rule 795. Accreditation Standards and Hours
    (a) Standards
    Eligible CLE courses and activities shall satisfy the following standards:
-       (1) The course or activity must have significant intellectual, educational or practical
+        (1) The course or activity must have significant intellectual, educational or practical
    content, and its primary objective must be to increase each participant’s professional
    competence as an attorney.
-       (2) The course or activity must deal primarily with matters related to the practice of law.
-       (3) The course or activity must be offered by a provider having substantial, recent
+        (2) The course or activity must deal primarily with matters related to the practice of law.
+        (3) The course or activity must be offered by a provider having substantial, recent
    experience in offering CLE or demonstrated ability to organize and effectively present CLE.
+   Demonstrated ability arises partly from the extent to which individuals with legal training or
+   educational experience are involved in the planning, instruction and supervision of the activity.
+        (4) The course or activity itself must be conducted by an individual or group qualified by
+   practical or academic experience. The course or activity, including the named advertised
+   participants, must be conducted substantially as planned, subject to emergency withdrawals
+   and alterations.
+        (5) Thorough, high quality, readable and carefully prepared written materials should be
+   made available to all participants at or before the time the course is presented, unless the
+   absence of such materials is recognized as reasonable and approved by the Board.
+        (6) Traditional CLE courses or activities shall be conducted in a physical setting conducive
+   to learning and free of interruptions from telephone calls, electronic communications, and other
+   office or personal matters. The activity must be open to observation, without charge, by
+   members of the Board, its staff, or their designees.
+        (7) The course or activity may be presented using one or more of these delivery methods
+   as approved by the Board: in person or by live or recorded technology methods. Each delivery
+   method must have interactivity as a key component, including the opportunity for participants
+   to ask questions and have them answered by the course faculty or other qualified commentator.
+        (8) The course or activity must consist of not less than one-half hour of actual instruction,
 
-    Demonstrated ability arises partly from the extent to which individuals with legal training or
-    educational experience are involved in the planning, instruction and supervision of the activity.
-         (4) The course or activity itself must be conducted by an individual or group qualified by
-    practical or academic experience. The course or activity, including the named advertised
-    participants, must be conducted substantially as planned, subject to emergency withdrawals
-    and alterations.
-         (5) Thorough, high quality, readable and carefully prepared written materials should be
-    made available to all participants at or before the time the course is presented, unless the
-    absence of such materials is recognized as reasonable and approved by the Board.
-         (6) Traditional CLE courses or activities shall be conducted in a physical setting conducive
-    to learning and free of interruptions from telephone calls, electronic communications, and other
-    office or personal matters. The activity must be open to observation, without charge, by
-    members of the Board, its staff, or their designees.
-         (7) The course or activity may be presented using one or more of these delivery methods
-    as approved by the Board: in person or by live or recorded technology methods. Each delivery
-    method must have interactivity as a key component, including the opportunity for participants
-    to ask questions and have them answered by the course faculty or other qualified commentator.
-         (8) The course or activity must consist of not less than one-half hour of actual instruction,
     unless the Board determines that a specific program of less than one-half hour warrants
     accreditation.
          (9) For each course or activity, the provider shall submit to the MCLE Board the name,
@@ -2116,49 +2113,48 @@ organization which is found not to comply with standards. The Board shall assess
 over and above the fees assessed to the provider for each course, for the privilege of being an
 “Accredited CLE Provider.” An Accredited CLE Provider shall submit an annual report to the
 Board in the manner and at the time specified by the Board.
+    (c) Accreditation of Individual Courses or Activities
+         (1) Any provider not included in paragraph (b) desiring advance accreditation of an
+    individual course or other activity shall apply to the Board by submitting a required application
+    form, the course advance accreditation fee set by the Board, and supporting documentation no
+    less than 45 days prior to the date for which the course or activity is scheduled. Documentation
+    shall include a statement of the provider’s intention to comply with the accreditation standards
+    of this Rule, the written materials distributed or to be distributed to participants at the course
+    or activity, if available, or a detailed outline of the proposed course or activity and list of
+    instructors, and such further information as the Board shall request. The Board staff will advise
+    the applicant in writing within 30 days of the receipt of the completed application of its
+    approval or disapproval.
+         (2) Providers denied approval of a course or activity shall promptly provide written notice
+    of the Board’s denial to all attorneys who requested Illinois MCLE credit for the course.
+    Providers denied approval of a course or activity or individual attorneys who have attended
+    such course or activity may request reconsideration of the Board’s initial decision by filing a
+    form approved by the Board no later than 30 days after the Board’s initial decision. The
+    Director shall consider the request within 30 days of its receipt, and promptly notify the
+    provider and/or the individual attorney. If the Director denies the request, the provider shall
+    have 30 days from the date of that denial to submit an appeal to the Board for consideration at
 
-(c) Accreditation of Individual Courses or Activities
-     (1) Any provider not included in paragraph (b) desiring advance accreditation of an
-individual course or other activity shall apply to the Board by submitting a required application
-form, the course advance accreditation fee set by the Board, and supporting documentation no
-less than 45 days prior to the date for which the course or activity is scheduled. Documentation
-shall include a statement of the provider’s intention to comply with the accreditation standards
-of this Rule, the written materials distributed or to be distributed to participants at the course
-or activity, if available, or a detailed outline of the proposed course or activity and list of
-instructors, and such further information as the Board shall request. The Board staff will advise
-the applicant in writing within 30 days of the receipt of the completed application of its
-approval or disapproval.
-     (2) Providers denied approval of a course or activity shall promptly provide written notice
-of the Board’s denial to all attorneys who requested Illinois MCLE credit for the course.
-Providers denied approval of a course or activity or individual attorneys who have attended
-such course or activity may request reconsideration of the Board’s initial decision by filing a
-form approved by the Board no later than 30 days after the Board’s initial decision. The
-Director shall consider the request within 30 days of its receipt, and promptly notify the
-provider and/or the individual attorney. If the Director denies the request, the provider shall
-have 30 days from the date of that denial to submit an appeal to the Board for consideration at
-the next scheduled Board meeting. Submission of a request for reconsideration or an appeal
-does not stay any MCLE submission deadlines or fee payments.
-     (3) Providers who do not seek prior approval of their course or activity may apply for
-approval for the course or activity after its presentation by submitting an application provided
-by MCLE staff, the supporting documentation described above, and the accreditation fee set
-by the Board.
-     (4) For each course or activity, the provider shall submit to the MCLE Board the name,
-ARDC registration number, and actual CLE hours, including professional responsibility hours,
-earned by each Illinois-licensed attorney attending or teaching its course or activity in the
-manner and at the time specified by the Board. A list of the names of participants shall be
-maintained by the provider for a period of three years. The provider shall issue a certificate, in
-written or electronic form, to each participant evincing his or her attendance or teaching. Such
-lists and certificates shall state the actual number of CLE hours, including professional
-responsibility hours, earned by each attorney at that course or activity. Teaching credit is
-calculated pursuant to paragraph (d)(5).
-     (5) An attorney may submit an individual out-of-state CLE course for Illinois CLE
-attendance or teaching credit if the following provisions are satisfied: (i) the attorney
-participated in the course either in person or via live audio or video conference; (ii) (a) for a
-course held in person in a state with a comparable MCLE requirement, the course must be
-approved for MCLE credit by that state; or (b) for a course held in person in a state or the
-District of Columbia without a comparable MCLE requirement, the course must be approved
-for MCLE credit by at least one other state with a comparable MCLE requirement; or (c) for a
-
+    the next scheduled Board meeting. Submission of a request for reconsideration or an appeal
+    does not stay any MCLE submission deadlines or fee payments.
+         (3) Providers who do not seek prior approval of their course or activity may apply for
+    approval for the course or activity after its presentation by submitting an application provided
+    by MCLE staff, the supporting documentation described above, and the accreditation fee set
+    by the Board.
+         (4) For each course or activity, the provider shall submit to the MCLE Board the name,
+    ARDC registration number, and actual CLE hours, including professional responsibility hours,
+    earned by each Illinois-licensed attorney attending or teaching its course or activity in the
+    manner and at the time specified by the Board. A list of the names of participants shall be
+    maintained by the provider for a period of three years. The provider shall issue a certificate, in
+    written or electronic form, to each participant evincing his or her attendance or teaching. Such
+    lists and certificates shall state the actual number of CLE hours, including professional
+    responsibility hours, earned by each attorney at that course or activity. Teaching credit is
+    calculated pursuant to paragraph (d)(5).
+         (5) An attorney may submit an individual out-of-state CLE course for Illinois CLE
+    attendance or teaching credit if the following provisions are satisfied: (i) the attorney
+    participated in the course either in person or via live audio or video conference; (ii) (a) for a
+    course held in person in a state with a comparable MCLE requirement, the course must be
+    approved for MCLE credit by that state; or (b) for a course held in person in a state or the
+    District of Columbia without a comparable MCLE requirement, the course must be approved
+    for MCLE credit by at least one other state with a comparable MCLE requirement; or (c) for a
     course attended by live audio or video conference, the course must be approved for MCLE
     credit by at least one other state with a comparable MCLE requirement; and (iii) the course
     provider has chosen not to seek accreditation of the course for Illinois MCLE credit.
@@ -2170,37 +2166,37 @@ for MCLE credit by at least one other state with a comparable MCLE requirement; 
     (d) Nontraditional Courses or Activities
     In addition to traditional CLE courses, the following courses or activities will receive CLE
 credit:
-        (1) “In-House” Programs. Attendance at “in-house” seminars, courses, lectures or other
+         (1) “In-House” Programs. Attendance at “in-house” seminars, courses, lectures or other
     CLE activity presented by law firms, corporate legal departments, governmental agencies or
     similar entities, either individually or in cooperation with other such entities, subject to the
     following conditions:
              (i) The CLE course or activity must meet the rules and regulations for any other CLE
-        course or activity, as applicable, including submitting applications, attendance, and fees
-        due under the fee schedule.
-             (ii) No credit will be afforded for discussions relating to the handling of specific cases,
-        or issues relating to the management of a specific law firm, corporate law department,
-        governmental agency or similar entity.
-        (2) Law School Courses. Attendance at J.D. or graduate level law courses offered by
-    American Bar Association (“ABA”) accredited law schools, subject to the following
-    conditions:
-             (i) Credit ordinarily is given only for courses taken after admission to practice in
-        Illinois, but the Board may approve giving credit for courses taken prior to admission to
-        practice in Illinois if giving credit will advance CLE objectives.
-             (ii) Credit towards MCLE requirements shall be for the actual number of class hours
-        attended, but the maximum number of credits that may be earned during any two-year
-        reporting period by attending courses offered by ABA accredited law schools shall be the
-        minimum number of CLE hours required by Rule s 794(a) and (d).
-             (iii) The attorney must comply with registration procedures of the law school, including
-        the payment of tuition.
-             (iv) The course need not be taken for law school credit towards a degree; auditing a
-        course is permitted. However, the attorney must comply with all law school rules for
-        attendance, participation and examination, if any, to receive CLE credit.
-             (v) The law school shall give each attorney a written certification evincing that the
-        attorney has complied with requirements for the course and attended sufficient classes to
-        justify the awarding of course credit if the attorney were taking the course for credit.
+         course or activity, as applicable, including submitting applications, attendance, and fees
+         due under the fee schedule.
 
 
-        (vi) The attorney must report the credit earned from this activity to the MCLE Board
+         (ii) No credit will be afforded for discussions relating to the handling of specific cases,
+    or issues relating to the management of a specific law firm, corporate law department,
+    governmental agency or similar entity.
+    (2) Law School Courses. Attendance at J.D. or graduate level law courses offered by
+American Bar Association (“ABA”) accredited law schools, subject to the following
+conditions:
+         (i) Credit ordinarily is given only for courses taken after admission to practice in
+    Illinois, but the Board may approve giving credit for courses taken prior to admission to
+    practice in Illinois if giving credit will advance CLE objectives.
+         (ii) Credit towards MCLE requirements shall be for the actual number of class hours
+    attended, but the maximum number of credits that may be earned during any two-year
+    reporting period by attending courses offered by ABA accredited law schools shall be the
+    minimum number of CLE hours required by Rule s 794(a) and (d).
+         (iii) The attorney must comply with registration procedures of the law school, including
+    the payment of tuition.
+         (iv) The course need not be taken for law school credit towards a degree; auditing a
+    course is permitted. However, the attorney must comply with all law school rules for
+    attendance, participation and examination, if any, to receive CLE credit.
+         (v) The law school shall give each attorney a written certification evincing that the
+    attorney has complied with requirements for the course and attended sufficient classes to
+    justify the awarding of course credit if the attorney were taking the course for credit.
+         (vi) The attorney must report the credit earned from this activity to the MCLE Board
     using the Board’s online submission process no later than the reporting deadline for the
     reporting period in which the credit was earned.
     (3) Bar Association Meetings. Attendance or teaching at bar association or professional
@@ -2219,6 +2215,7 @@ certificate, in written or electronic form, to each participant evincing his or 
 teaching. Such lists and certificates shall state the actual number of CLE hours, including
 professional responsibility hours, earned by each attorney at that meeting. Teaching credit is
 calculated pursuant to paragraph (d)(5).
+
     (4) Cross-Disciplinary Programs. Attendance at courses or activities that cross academic
 lines, such as accounting-tax seminars or medical-legal seminars, may be considered by the
 Board for full or partial credit. Purely nonlegal subjects, such as personal financial planning,
@@ -2240,68 +2237,67 @@ during the two-year reporting term, subject to the following:
     deadline for the reporting period in which the credit was earned.
     (6) Part-Time Teaching of Law Courses. Teaching at an ABA-accredited law school, or
 teaching a law course at a university, college, or community college, subject to the following:
-
-
-    (i) Teaching credit may be earned for teaching law courses offered for credit toward a
-degree at a law school accredited by the ABA, but only by lawyers who are not employed
-full-time by a law school, university, college, or community college. Those full-time
-teachers at a law school, university, college, or community college who choose to maintain
-their licenses to practice law are fully subject to the MCLE requirements established herein,
-and may not earn any credits by their ordinary teaching assignments. Presentations shall
-be counted at the full hour or fraction thereof for the initial presentation; a repeat
-presentation of the same material shall be counted at one-half; no further hours may be
-earned for additional presentations of the same material.
-    Teaching credit may be earned by appearing as a guest instructor, moderator, or
-participant in a law school class for a presentation which meets the overall guidelines for
-CLE courses or activities, as well as for serving as a judge at a law school training
-simulation, including but not limited to moot court arguments, mock trials, mock
-transactional exercises, and mock arbitrations/mediations.
-    Time spent in preparation for an eligible law school activity shall be counted at three
-times the actual presentation time. For an eligible law school activity with more than one
-teacher or judge, actual presentation time is first divided equally among the teachers or
-judges. The attorney must report the credit earned from this activity to the MCLE Board
-using the Board’s online submission process no later than the reporting deadline for the
-reporting period in which the credit was earned.
-    Appearing as a guest speaker before a law school assembly or group shall not count
-toward CLE credit.
-    (ii) Teaching credit may be earned for teaching law courses at a university, college, or
-community college by lawyers who are not full-time teachers if the teaching involves
-significant intellectual, educational or practical content, such as a civil procedure course
-taught to paralegal students or a commercial law course taught to business students.
-    Presentations shall be counted at the full hour or fraction thereof for the initial
-presentation; a repeat presentation of the same material shall be counted at one-half; no
-further hours may be earned for additional presentations of the same material. For a course
-or segment of a course with more than one teacher, actual presentation time is divided
-equally among the teachers. The attorney must report the credit earned from this activity
-to the MCLE Board using the Board’s online submission process no later than the reporting
-deadline for the reporting period in which the credit was earned.
-(7) Legal Scholarship. Writing law books and law review articles, subject to the following:
-    (i) An attorney may earn credit for legal textbooks, casebooks, treatises and other
-scholarly legal books written by the attorney that are published during the two-year
-reporting period.
-    (ii) An attorney may earn credit for writing law-related articles in responsible legal
-journals or other legal sources, published during the two-year reporting period, that deal
-primarily with matters related to the practice of law, professionalism, diversity and
-
-    inclusion, mental illness and addiction issues, civility, or ethical obligations of attorneys.
-    Republication of any article shall receive no additional CLE credits unless the author made
-    substantial revisions or additions.
-        (iii)An attorney may earn credit towards MCLE requirements for the actual number of
-    hours spent researching and writing, but the maximum number of credits that may be
-    earned during any two-year reporting period on a single publication shall be one-half the
-    minimum number of CLE hours required by Rule 794(a) and (d). Credit is accrued when
-    the eligible book or article is published, regardless of whether the work in question was
-    performed in the then-current two-year reporting period. To receive CLE credit, the
-    attorney shall maintain contemporaneous records evincing the number of hours spent on a
-    publication.
-        (iv) The attorney must report the credit earned from this activity to the MCLE Board
+        (i) Teaching credit may be earned for teaching law courses offered for credit toward a
+    degree at a law school accredited by the ABA, but only by lawyers who are not employed
+    full-time by a law school, university, college, or community college. Those full-time
+    teachers at a law school, university, college, or community college who choose to maintain
+    their licenses to practice law are fully subject to the MCLE requirements established herein,
+    and may not earn any credits by their ordinary teaching assignments. Presentations shall
+    be counted at the full hour or fraction thereof for the initial presentation; a repeat
+    presentation of the same material shall be counted at one-half; no further hours may be
+    earned for additional presentations of the same material.
+        Teaching credit may be earned by appearing as a guest instructor, moderator, or
+    participant in a law school class for a presentation which meets the overall guidelines for
+    CLE courses or activities, as well as for serving as a judge at a law school training
+    simulation, including but not limited to moot court arguments, mock trials, mock
+    transactional exercises, and mock arbitrations/mediations.
+        Time spent in preparation for an eligible law school activity shall be counted at three
+    times the actual presentation time. For an eligible law school activity with more than one
+    teacher or judge, actual presentation time is first divided equally among the teachers or
+    judges. The attorney must report the credit earned from this activity to the MCLE Board
     using the Board’s online submission process no later than the reporting deadline for the
-    reporting period in which the credit was accrued.
-    (8) Pro Bono Training. Attendance at courses or activities designed to train lawyers who
+
+   reporting period in which the credit was earned.
+       Appearing as a guest speaker before a law school assembly or group shall not count
+   toward CLE credit.
+       (ii) Teaching credit may be earned for teaching law courses at a university, college, or
+   community college by lawyers who are not full-time teachers if the teaching involves
+   significant intellectual, educational or practical content, such as a civil procedure course
+   taught to paralegal students or a commercial law course taught to business students.
+       Presentations shall be counted at the full hour or fraction thereof for the initial
+   presentation; a repeat presentation of the same material shall be counted at one-half; no
+   further hours may be earned for additional presentations of the same material. For a course
+   or segment of a course with more than one teacher, actual presentation time is divided
+   equally among the teachers. The attorney must report the credit earned from this activity
+   to the MCLE Board using the Board’s online submission process no later than the reporting
+   deadline for the reporting period in which the credit was earned.
+   (7) Legal Scholarship. Writing law books and law review articles, subject to the following:
+       (i) An attorney may earn credit for legal textbooks, casebooks, treatises and other
+   scholarly legal books written by the attorney that are published during the two-year
+   reporting period.
+       (ii) An attorney may earn credit for writing law-related articles in responsible legal
+   journals or other legal sources, published during the two-year reporting period, that deal
+   primarily with matters related to the practice of law, professionalism, diversity and
+   inclusion, mental illness and addiction issues, civility, or ethical obligations of attorneys.
+   Republication of any article shall receive no additional CLE credits unless the author made
+   substantial revisions or additions.
+       (iii)An attorney may earn credit towards MCLE requirements for the actual number of
+   hours spent researching and writing, but the maximum number of credits that may be
+   earned during any two-year reporting period on a single publication shall be one-half the
+   minimum number of CLE hours required by Rule 794(a) and (d). Credit is accrued when
+   the eligible book or article is published, regardless of whether the work in question was
+   performed in the then-current two-year reporting period. To receive CLE credit, the
+   attorney shall maintain contemporaneous records evincing the number of hours spent on a
+   publication.
+       (iv) The attorney must report the credit earned from this activity to the MCLE Board
+   using the Board’s online submission process no later than the reporting deadline for the
+   reporting period in which the credit was accrued.
+   (8) Pro Bono Training. Attendance at courses or activities designed to train lawyers who
 have agreed to provide pro bono services shall earn CLE credit to the same extent as other
 courses and seminars.
-    (9) Bar Review Courses. Attendance at bar review courses before admission to the Illinois
+   (9) Bar Review Courses. Attendance at bar review courses before admission to the Illinois
 Bar shall not be used for CLE credit.
+
     (10) Reading Legal Materials. No credit shall be earned by reading advance sheets,
 newspapers, law reviews, books, cases, statutes, newsletters or other such sources.
     (11) Activity of Lawyer-to-Lawyer Mentoring. Lawyers completing a comprehensive year-
@@ -2316,14 +2312,13 @@ addressing unmet legal needs, pro bono, limited scope representation, or other a
 topics for participation to satisfy the Rule 793(c)(1) newly admitted attorney Basic Skills
 Course requirement. The Commission on Professionalism shall report credit earned from
 participation in this mentoring program to the MCLE Board.
-        (i) Eligibility Requirements:
+         (i) Eligibility Requirements:
              (A) The mentor has been in practice for a minimum of five years, and the mentee
-        completes the program within the first five years of his or her practice; or
+         completes the program within the first five years of his or her practice; or
              (B) The mentor and mentee are approved to participate in the ARDC Mentoring
-        Program imposed as a condition of disciplinary sanction or as a condition of a deferral
-        program.
+         Program imposed as a condition of disciplinary sanction or as a condition of a deferral
+         program.
     (12) Service on Certain Boards, Commissions, Committees, or Task Forces of the Supreme
-
 Court of Illinois. An attorney appointed by the Court to a qualifying Court entity earns one
 hour of MCLE credit by attending a qualifying meeting of their board, commission, committee,
 or task force. “A qualifying meeting” is any meeting of that board, commission, committee, or
@@ -2344,28 +2339,28 @@ this attendance is limited to 3 hours for each qualifying legislative session an
 hours in each two-year reporting period. There is no carryover of these credits to another two-
 year reporting period and no professional responsibility credit is available. The attorney must
 report the credit earned from this activity to the MCLE Board using the Board’s online
-submission process no later than the reporting deadline for the reporting period in which the
-attorney earned the credit. Newly admitted attorneys do not earn Illinois MCLE credit under
-this provision.
-    (14) Participation in Illinois Free Legal Answers During the Period from July 1, 2025, to
-June 30, 2027
-         (i) An attorney may earn 1 credit hour for every 2 hours of participation in Illinois Free
-    Legal Answers, up to 5 credits per reporting period, under Rules 793(c)(2), 793(f), and
-    794(a).
-         (ii) To report participation, the Public Interest Law Initiative, as administrator of
-    Illinois Free Legal Answers, shall submit a report, monthly, to the MCLE Board with the
-    attorney names, ARDC registration numbers, and actual CLE hours earned by each Illinois-
-    licensed attorney. Said report shall be prepared no later than June 30 of each calendar year
-    in the manner specified by the Board. The Public Interest Law Initiative shall maintain a
-    list of the names of all those who participated in Illinois Free Legal Answers and shall issue
-    a certificate, in written or electronic form, to each participant, as credit hours are earned,
-    evincing his or her participation. The Public Interest Law Initiative shall maintain the list
-    of participants for a period of three years after completion of the credit hours earned. Such
-    certificates and lists shall state the actual number of CLE hours earned by each participating
-    attorney.
-(e) Credit Hour Guidelines
-Hours of CLE credit will be determined under the following guidelines:
 
+     submission process no later than the reporting deadline for the reporting period in which the
+     attorney earned the credit. Newly admitted attorneys do not earn Illinois MCLE credit under
+     this provision.
+         (14) Participation in Illinois Free Legal Answers During the Period from July 1, 2025, to
+     June 30, 2027
+              (i) An attorney may earn 1 credit hour for every 2 hours of participation in Illinois Free
+         Legal Answers, up to 5 credits per reporting period, under Rules 793(c)(2), 793(f), and
+         794(a).
+              (ii) To report participation, the Public Interest Law Initiative, as administrator of
+         Illinois Free Legal Answers, shall submit a report, monthly, to the MCLE Board with the
+         attorney names, ARDC registration numbers, and actual CLE hours earned by each Illinois-
+         licensed attorney. Said report shall be prepared no later than June 30 of each calendar year
+         in the manner specified by the Board. The Public Interest Law Initiative shall maintain a
+         list of the names of all those who participated in Illinois Free Legal Answers and shall issue
+         a certificate, in written or electronic form, to each participant, as credit hours are earned,
+         evincing his or her participation. The Public Interest Law Initiative shall maintain the list
+         of participants for a period of three years after completion of the credit hours earned. Such
+         certificates and lists shall state the actual number of CLE hours earned by each participating
+         attorney.
+     (e) Credit Hour Guidelines
+     Hours of CLE credit will be determined under the following guidelines:
          (1) Sixty minutes shall equal one hour of credit. Partial credit shall be earned for qualified
      activities of less than 60 minutes duration.
          (2) The following are not counted for credit: (i) coffee breaks; (ii) introductory and closing
@@ -2384,6 +2379,7 @@ Hours of CLE credit will be determined under the following guidelines:
 its courses, but for whom the cost of such courses would be a financial hardship. Such policy may
 be in the form of scholarships, waivers of course fees, reduced course fees, or discounts. Upon
 request by the Board, the provider must produce the detailed financial hardship policy. The Board
+
 may require, on good cause shown, a provider to set aside without cost, or at reduced cost, a
 reasonable number of places in the course for those attorneys determined by the Board to have
 good cause to attend the course for reduced or no cost.
@@ -2409,47 +2405,45 @@ applies.
     (a) Report of Compliance
         The MCLE Board maintains a list of MCLE credits earned during an attorney’s reporting
     period and reported to the MCLE Board. An attorney’s credit list is available to the attorney
+    via a secured login through the MCLE Board’s website.
+        The MCLE Board determines an attorney’s compliance with the MCLE requirements
+    based on the attorney’s credit list. On the date an attorney’s credit list reflects the attorney’s
+    compliance with the MCLE requirements for a given reporting period, the MCLE Board will
+    automatically enter a report of compliance on behalf of the attorney.
+        (1) Notice of Requirement to Comply With the MCLE Requirements
+    The MCLE Board shall send to attorneys as set forth in (i), (ii), and (iii) below a notice of the
+    requirement to comply with the MCLE requirements, request a grace period extension of time
+    to comply with the MCLE requirements or report an exemption (“Initial MCLE Notice”).
+            (i) Newly-admitted attorney requirement
+        On or before the first day of the month preceding the end of an attorney’s newly-admitted
+        attorney requirement reporting period, the Director shall mail or email to the attorney, at a
+        mailing or email address maintained by the ARDC, an Initial MCLE Notice.
+            (ii) Two-year reporting period
+        On or before May 1 of each two-year reporting period, the Director shall mail or email to
+        the attorney, at a mailing or email address maintained by the ARDC, an Initial MCLE
+        notice.
+            (iii) The MCLE Board does not need to send an Initial MCLE Notice to the following:
 
-via a secured login through the MCLE Board’s website.
-    The MCLE Board determines an attorney’s compliance with the MCLE requirements
-based on the attorney’s credit list. On the date an attorney’s credit list reflects the attorney’s
-compliance with the MCLE requirements for a given reporting period, the MCLE Board will
-automatically enter a report of compliance on behalf of the attorney.
-    (1) Notice of Requirement to Comply With the MCLE Requirements
-The MCLE Board shall send to attorneys as set forth in (i), (ii), and (iii) below a notice of the
-requirement to comply with the MCLE requirements, request a grace period extension of time
-to comply with the MCLE requirements or report an exemption (“Initial MCLE Notice”).
-        (i) Newly-admitted attorney requirement
-    On or before the first day of the month preceding the end of an attorney’s newly-admitted
-    attorney requirement reporting period, the Director shall mail or email to the attorney, at a
-    mailing or email address maintained by the ARDC, an Initial MCLE Notice.
-        (ii) Two-year reporting period
-    On or before May 1 of each two-year reporting period, the Director shall mail or email to
-    the attorney, at a mailing or email address maintained by the ARDC, an Initial MCLE
-    notice.
-        (iii) The MCLE Board does not need to send an Initial MCLE Notice to the following:
              (A) Attorneys on inactive or retirement status pursuant to Supreme Court Rule
-        756(a)(5) or (a)(6), respectively, or on inactive status pursuant to the former Supreme
-        Court Rule 770 or who have previously been placed on voluntarily removed status by
-        the ARDC;
+         756(a)(5) or (a)(6), respectively, or on inactive status pursuant to the former Supreme
+         Court Rule 770 or who have previously been placed on voluntarily removed status by
+         the ARDC;
              (B) Attorneys on disability inactive status pursuant to Supreme Court Rules 757 or
-        758;
+         758;
              (C) Attorneys known by the Director to be fully exempt from these Rules pursuant
-        to Rule 791(b);
+         to Rule 791(b);
              (D) Attorneys who have already been removed from the master roll of attorneys due
-        to the attorney’s failure to comply with the MCLE requirements for two consecutive
-        reporting periods or more;
+         to the attorney’s failure to comply with the MCLE requirements for two consecutive
+         reporting periods or more;
              (E) Attorneys whose compliance has been determined by the MCLE Board based
-        on the credit list;
+         on the credit list;
              (F) Attorneys who have reported to the MCLE Board a full exemption under Rule
-        791(a)(3), (a)(5), or (a)(6) by means of the Board’s online reporting system; or
+         791(a)(3), (a)(5), or (a)(6) by means of the Board’s online reporting system; or
              (G) Attorneys who have requested a grace period extension under Rule 796(c).
     (2) Every Illinois attorney who is either subject to these Rules or who is sent an MCLE
 Initial Notice must have one of the following reports on file with the MCLE Board no later
 than 31 days after the end of their reporting period (the “initial reporting deadline”): (i) a report
 of compliance entered by the MCLE Board indicating that, based on the attorney’s credit list,
-
-
 the attorney completed all the required credits for the reporting period by the last day of that
 reporting period (“initial credit completion deadline”), (ii) a request for a grace period
 extension submitted by the attorney using the Board’s online reporting system, or (iii) a valid
@@ -2469,33 +2463,33 @@ MCLE Board or fail to report an exemption under Rule 791(a)(6) by the initial re
 deadline, or who request a grace period extension and pay the late fee required under paragraph
 (d)(2) by the initial reporting deadline, shall be given 92 additional days from the initial
 reporting deadline provided in Rule 796(a)(2) to achieve compliance (the “grace period
-completion deadline”).
-    (2) The Director shall mail or e-mail a noncompliance notice to each attorney given the
-additional time pursuant to paragraph (b)(1). The Director shall not send a noncompliance
-notice to attorneys (i) whom the Director knows, based on the status of the attorneys’ licenses
-with the ARDC as inactive, retirement, disability inactive, judicial, judicial staff, or military
-are fully exempt from these Rules; or (ii) who have already been removed from the master roll
-of attorneys due to the attorney’s failure to comply with the MCLE requirements for two
-consecutive reporting periods or more.
-    (3) Attorneys with a Grace Period Extension to Achieve Compliance.
-         (i) Attorneys with a grace period extension to achieve compliance pursuant to
-    paragraph (b)(1) must have one of the following reports on file with any outstanding
-    applicable late fees as required by paragraph (d)(1) paid no later than the reporting
-    deadlines listed in paragraph (b)(3)(ii) below (“grace period reporting deadlines”):
-              (A) A report of having complied, entered by the MCLE Board based on the credit
-         list demonstrating that the attorney achieved compliance by the grace period deadline;
-         or
-              (B) A report of a valid full exemption under Rule 791(a)(6) submitted by the
-         attorney using the Board’s online reporting system.
-         (ii) Grace period reporting deadlines and fees
-              (A) For attorneys in two-year reporting periods, the grace period reporting deadline
 
 
+    completion deadline”).
+        (2) The Director shall mail or e-mail a noncompliance notice to each attorney given the
+    additional time pursuant to paragraph (b)(1). The Director shall not send a noncompliance
+    notice to attorneys (i) whom the Director knows, based on the status of the attorneys’ licenses
+    with the ARDC as inactive, retirement, disability inactive, judicial, judicial staff, or military
+    are fully exempt from these Rules; or (ii) who have already been removed from the master roll
+    of attorneys due to the attorney’s failure to comply with the MCLE requirements for two
+    consecutive reporting periods or more.
+        (3) Attorneys with a Grace Period Extension to Achieve Compliance.
+            (i) Attorneys with a grace period extension to achieve compliance pursuant to
+        paragraph (b)(1) must have one of the following reports on file with any outstanding
+        applicable late fees as required by paragraph (d)(1) paid no later than the reporting
+        deadlines listed in paragraph (b)(3)(ii) below (“grace period reporting deadlines”):
+                 (A) A report of having complied, entered by the MCLE Board based on the credit
+            list demonstrating that the attorney achieved compliance by the grace period deadline;
+            or
+                 (B) A report of a valid full exemption under Rule 791(a)(6) submitted by the
+            attorney using the Board’s online reporting system.
+            (ii) Grace period reporting deadlines and fees
+                 (A) For attorneys in two-year reporting periods, the grace period reporting deadline
             is 30 days after the grace period completion deadline. Attorneys in two-year reporting
             periods must have on file one of the reports in paragraph (b)(3)(i) and have paid any
             outstanding late fee required by paragraph (d)(1) below by the grace period reporting
             deadline.
-                (B) For attorneys in newly-admitted attorney reporting periods, the grace period
+                 (B) For attorneys in newly-admitted attorney reporting periods, the grace period
             reporting deadline is 60 days after the grace period completion deadline. Attorneys in
             newly-admitted attorney reporting periods must have on file one of the reports in
             paragraph (b)(3)(i) and have paid any outstanding late fees required by paragraph (d)(1)
@@ -2510,47 +2504,48 @@ respect to the same reporting period, and the grace period shall not be extended
 to send, or the attorney fails to receive, a notice pursuant to paragraph (b).
     (d) Late Fees
         (1) Attorneys who are not fully exempt under Rule 791(a)(1), (2), (3), (4), or (5) and who,
-    for whatever reason, fail to have a report of compliance or exemption submitted pursuant to
-    Rule 796(a)(2) within 31 days after the end of their reporting period shall pay a late fee, in an
-    amount set by the MCLE Board fee schedule. The Director shall not assess a late fee to an
-    attorney whom the Director knows, based on the status of the attorney’s license with the ARDC
-    as inactive, retirement, disability inactive, judicial, judicial staff, or military are fully exempt
-    from these Rules.
-        (2) Attorneys who submit a request for the grace period extension to complete their credits
-    within 31 days after their reporting period ends shall pay a late fee with that request, in an
-    amount set by the MCLE Board fee schedule and that is less than the late fee imposed pursuant
-    to paragraph (d)(1).
-    (e) Failure to Comply, Failure to Report, or Failure to Pay Outstanding Fee
-        (1) The Director shall refer to the ARDC the names of attorneys who were mailed or
-    emailed a notice of noncompliance and who, by their grace period reporting deadlines, failed
-    to have on file with the MCLE Board: (i) a report entered by the MCLE Board that the attorney
-    achieved compliance with the requirements of these Rules by the grace period completion
-    deadline; or (ii) a report of a valid, full exemption from the requirements of these Rules under
-    Rule 791(a)(6) submitted by the attorney using the Board’s online reporting system. The
-    Director shall also refer to the ARDC the names of attorneys who, by their grace period
-    reporting deadlines, failed to pay any outstanding MCLE fee. On the same date as the referrals
-    are made by the Director, the ARDC shall remove the names of the referred attorneys from the
-    master roll for MCLE noncompliance.
 
-        (2) An attorney removed from the master roll for MCLE noncompliance by the ARDC
-    shall be mailed or e-mailed a notice by the Director informing the attorney of his or her
-    removal. The Director need not send a notice of removal to an attorney who has already been
-    removed from the master roll of attorneys due to the attorney’s failure to comply with the
-    MCLE requirements for two consecutive reporting periods or more.
-    (f) Audits
-        (1)      The Board may conduct a reasonable number of audits, under a plan approved by
-    the Court. At least some of these audits shall be randomly selected, to determine the accuracy
-    of attorneys’ compliance or exemption. With respect to audits that are not randomly selected,
-    in choosing subjects for those audits the Board shall give increased consideration to attorneys
-    who assumed inactive or retirement status under Supreme Court Rule 756(a)(5) or (a)(6), and
-    were thereby fully exempt from these Rules pursuant to Rule 791(b) or (c), and who
-    subsequently resumed active status.
-        (2) The ARDC may investigate an attorney’s compliance with these Rules only upon
-    referral from the Director; the ARDC will not investigate an attorney’s compliance with these
-    Rules as part of its other investigations. When the Director refers a matter to the ARDC, the
-    investigation, and any resulting prosecution, shall be conducted in accordance with the rules
-    pertaining to ARDC proceedings.
-    (g) Audits That Reveal an Inaccurate Report
+for whatever reason, fail to have a report of compliance or exemption submitted pursuant to
+Rule 796(a)(2) within 31 days after the end of their reporting period shall pay a late fee, in an
+amount set by the MCLE Board fee schedule. The Director shall not assess a late fee to an
+attorney whom the Director knows, based on the status of the attorney’s license with the ARDC
+as inactive, retirement, disability inactive, judicial, judicial staff, or military are fully exempt
+from these Rules.
+    (2) Attorneys who submit a request for the grace period extension to complete their credits
+within 31 days after their reporting period ends shall pay a late fee with that request, in an
+amount set by the MCLE Board fee schedule and that is less than the late fee imposed pursuant
+to paragraph (d)(1).
+(e) Failure to Comply, Failure to Report, or Failure to Pay Outstanding Fee
+    (1) The Director shall refer to the ARDC the names of attorneys who were mailed or
+emailed a notice of noncompliance and who, by their grace period reporting deadlines, failed
+to have on file with the MCLE Board: (i) a report entered by the MCLE Board that the attorney
+achieved compliance with the requirements of these Rules by the grace period completion
+deadline; or (ii) a report of a valid, full exemption from the requirements of these Rules under
+Rule 791(a)(6) submitted by the attorney using the Board’s online reporting system. The
+Director shall also refer to the ARDC the names of attorneys who, by their grace period
+reporting deadlines, failed to pay any outstanding MCLE fee. On the same date as the referrals
+are made by the Director, the ARDC shall remove the names of the referred attorneys from the
+master roll for MCLE noncompliance.
+    (2) An attorney removed from the master roll for MCLE noncompliance by the ARDC
+shall be mailed or e-mailed a notice by the Director informing the attorney of his or her
+removal. The Director need not send a notice of removal to an attorney who has already been
+removed from the master roll of attorneys due to the attorney’s failure to comply with the
+MCLE requirements for two consecutive reporting periods or more.
+(f) Audits
+    (1)     The Board may conduct a reasonable number of audits, under a plan approved by
+the Court. At least some of these audits shall be randomly selected, to determine the accuracy
+of attorneys’ compliance or exemption. With respect to audits that are not randomly selected,
+in choosing subjects for those audits the Board shall give increased consideration to attorneys
+who assumed inactive or retirement status under Supreme Court Rule 756(a)(5) or (a)(6), and
+were thereby fully exempt from these Rules pursuant to Rule 791(b) or (c), and who
+subsequently resumed active status.
+    (2) The ARDC may investigate an attorney’s compliance with these Rules only upon
+referral from the Director; the ARDC will not investigate an attorney’s compliance with these
+Rules as part of its other investigations. When the Director refers a matter to the ARDC, the
+investigation, and any resulting prosecution, shall be conducted in accordance with the rules
+pertaining to ARDC proceedings.
+(g) Audits That Reveal an Inaccurate Report
+
         (1) If an audit conducted pursuant to paragraph (f)(1) reveals that the attorney was not in
     compliance with or exempt from these Rules for any reporting period for which the attorney
     had filed a report of compliance or exemption, the Director shall provide the attorney with
@@ -2572,7 +2567,6 @@ That reinstatement by the ARDC shall take place on the same date as the recommen
 by the Board. Such recommendation may be made only after the removed attorney’s records with
 the MCLE Board show full compliance with or valid exemption from the applicable MCLE
 requirements for each reporting period for which the attorney was removed from the master roll
-
 due to MCLE noncompliance. For attorneys who have existing removals from the master roll of
 attorneys encompassing three MCLE reporting periods or more, the credits and reinstatement fees
 required to address those existing removals are capped at the credits and reinstatement fees
@@ -2588,10 +2582,10 @@ requirements. The MCLE credits needed to address the existing removals are in ad
 credits that the attorney must earn for the reporting period in which the attorney returns to active
 status.
 
-   Adopted September 29, 2005, effective immediately; amended October 5, 2006, effective immediately;
-   amended September 27, 2011, effective immediately; amended Nov. 19, 2015, eff. Feb. 1, 2016;
-   amended Jan. 29, 2019, eff. Mar. 1, 2019; amended Mar. 18, 2022, eff. May 1, 2022; amended Apr. 11,
-   2023, eff. immediately; amended Jan. 31, 2024, eff. Feb. 1, 2024.
+    Adopted September 29, 2005, effective immediately; amended October 5, 2006, effective immediately;
+    amended September 27, 2011, effective immediately; amended Nov. 19, 2015, eff. Feb. 1, 2016;
+    amended Jan. 29, 2019, eff. Mar. 1, 2019; amended Mar. 18, 2022, eff. May 1, 2022; amended Apr. 11,
+    2023, eff. immediately; amended Jan. 31, 2024, eff. Feb. 1, 2024.
 
 
 ## Rule 797
@@ -2609,7 +2603,7 @@ of competent jurisdiction.
 
 Rule 798. Reserved
 
-                        Part D. Commission on Professionalism
+                         Part D. Commission on Professionalism
 
 ## Rule 799
 
@@ -2621,7 +2615,6 @@ foster commitment to the elimination of bias and divisiveness within the legal a
 and to ensure that those systems provide equitable, effective and efficient resolution of problems
 and disputes for the people of Illinois.
     (b) Membership and Terms
-
     (1) The Court shall appoint 14 members to the Commission, one of whom shall be designated
 the Chair and one of whom shall be designated the Vice-Chair. The Director of the Minimum
 Continuing Legal Education Program and the Administrator of the Attorney Registration and
@@ -2640,6 +2633,7 @@ members’ terms expire in any given year.
     (5) None of the members of the Commission shall receive compensation for their service, but
 all members shall be reimbursed for their necessary expenses.
     (c) Duties
+
     The Commission’s duties shall include:
     (1) Creating and promoting an awareness of professionalism by all members of the Illinois bar
 and bench;
@@ -2661,7 +2655,6 @@ Education (MCLE) Board;
     (7) Monitoring activities related to professionalism outside the State of Illinois;
     (8) Collaborating with law schools in the development and presentation of professionalism
 programs for law student orientation and other events as coordinated with law school faculty;
-
     (9) Facilitating cooperation among practitioners, bar associations, law schools, courts, civic
 and lay organizations and others in addressing matters of professionalism, ethics, and public
 understanding of the legal profession; and
@@ -2680,6 +2673,7 @@ necessary to perform the Commission’s responsibilities.
 A majority of its members shall constitute a quorum for any action. Meetings may be held at any
 place within the state and may also be held by means of telecommunication that permits reasonably
 accurate and contemporaneous participation by the members attending by such means.
+
     (3) The Chair may appoint committees of members and assign them to such responsibilities,
 consistent with the purposes, powers and duties of the Commission, as the Chair may deem
 appropriate.
@@ -2701,12 +2695,10 @@ effectiveness of its activities.
         (ii) Providers that have been designated “Accredited Continuing Legal Education
     Providers” under Rule 795(b) must, in addition to that accreditation, obtain Commission
     approval of any course or activity offered to fulfill the professional responsibility requirement
-
-
-   of Rule 794(d)(1), but will not be required to pay an accreditation fee in addition to the fee the
-   provider has paid to the Minimum Continuing Legal Education Board.
-   (e) Funding
-   The Commission shall be funded by an annual assessment as provided in Rule 756.
+    of Rule 794(d)(1), but will not be required to pay an accreditation fee in addition to the fee the
+    provider has paid to the Minimum Continuing Legal Education Board.
+    (e) Funding
+    The Commission shall be funded by an annual assessment as provided in Rule 756.
 
    Adopted September 29, 2005, effective immediately; amended December 6, 2005, effective
    immediately; amended June 5, 2007, effective immediately; amended September 27, 2011, effective

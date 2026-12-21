@@ -1,3 +1,7 @@
+# Nevada committee and disciplinary procedures
+
+Historical PDF extracts from 2021 and 2023. See [verification limits](../BUILD-NOTES.md). For a formal complaint compare DRP 11–14 with SCR 105(2) in `scr.md`. Verify service, time computation and intervening orders before calculating a deadline.
+
 ## Document 2: Standing_Committee_Rules_of_Procedure_2021.pdf
 
 - Relative source path: `Standing_Committee_Rules_of_Procedure_2021.pdf`

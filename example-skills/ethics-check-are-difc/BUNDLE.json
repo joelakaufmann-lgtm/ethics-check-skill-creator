@@ -127,6 +127,21 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 659412
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct/directory-of-code-of-conduct/decision-no-1-of-2015-issued-on-17-september-2015 ; https://www.difccourts.ae/rules-and-decisions/code-of-conduct/directory-of-code-of-conduct/decision-no-2-of-2015-issued-on-29-october-2015 ; https://www.difccourts.ae/media/nyvbupop/code-of-conduct-complaint-decision-1-of-2019-1.pdf",
+   "language": "English index",
+   "sha256_original": "7330e7db9e5f535ab391fb696946557db19ad0fd62599070f91c4dbf1177708f ; 5fc71ed086b52eb40d184e64a2d1fae040c68ef8122291db15897157dd284351 ; 15d90a5031acac171aac3af13ecb373856af6f7bd85d6816654f69adae7ca6a7",
+   "bytes": 1409,
+   "sha256_file": "2497189887eb32c74f8eba906ea46606cd114be94cd12f7aa08c14f8c846ca56"
   }
  ],
  "gaps": [
@@ -187,7 +202,7 @@
   {
    "category": "decisions",
    "profession": "practitioners",
-   "what": "Text of Code of Conduct Decisions 1/2015, 2/2015 and 1/2019 (scanned image PDFs, no text layer; not OCRed)",
+   "what": "Check the page images and subsequent history for 1/2015, 2/2015 and 1/2019. Retain only the decision index in the library.",
    "where": "https://www.difccourts.ae/rules-and-decisions/code-of-conduct"
   },
   {
@@ -208,5 +223,7 @@
    "what": "No DIFC Courts AI instrument dated 2024-2026 found on the practice-directions pages checked (listing is script-rendered)",
    "where": "https://www.difccourts.ae/rules-and-decisions/practice-directions/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Three earlier conduct decisions are indexed without personal case text. Private OCR covers 3 PDFs."
 }

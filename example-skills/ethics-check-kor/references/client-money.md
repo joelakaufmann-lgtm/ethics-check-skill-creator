@@ -1,5 +1,7 @@
 # South Korea — Client money
 
+**20 December 2026.** [Updated publication check](publication-check.md). The access observations below describe the initial collection.
+
 <!-- MATERIALS STATUS (2026-12-18): status note only; no dedicated client-money or trust-account instrument was found in the official sources collected -->
 
 **Source.** Status note, not a bundled text. Sources searched: Korean Bar Association 2026 법규집 (https://www.koreanbar.or.kr/img/img_www/data/2026%20%EB%B2%95%EA%B7%9C%EC%A7%91.pdf, "2026. 11. 09. 현재"), the KBA 법규집 attachment list (https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3, page 1 of 10) and the KBA 의뢰인 보호제도 page; retrieved 2026-12-18 by automated download. Rights: not applicable (no text bundled).

@@ -3,15 +3,15 @@ type: Checklist
 title: New South Wales (Australia)
 description: Trace local application of the Uniform Law and NSW disciplinary orders.
 tags: [ethics, international, text-edition, aus-nsw]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-aus-nsw-build-notes
+  - id: example-skills-ethics-check-aus-nsw-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-aus-nsw/BUILD-NOTES.md
     title: New South Wales (Australia) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 5baec06c34d1ace83e018cb8431758b35b93bf78cc7ef9799a7d9b3e6d2ebed2
-    last_checked: 2026-12-18
+    sha256: 2d487145b453a6958cf21129202b4779ad900dea8728eb30f65c683e365b55c2
+    last_checked: 2026-12-20
   - id: references-international-aus-nsw
     kind: authorised-local
     resource: ../references/international/aus-nsw.md
@@ -53,7 +53,9 @@ Trace local application of the Uniform Law and NSW disciplinary orders. [Scope a
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** Use the NSW register editions for conduct, admission, trust accounts, privilege and the Application Regulation. The Application Act date remains unresolved. Check the dated publication and its reuse terms before relying on a copy.
+
+> **Open question.** The Application Act page returned 25 December 2026 before that date. Confirm the version for the conduct date against the register history and commencement instruments.
 
 - [Legal Profession Uniform Law (Vic authorised copy, as at 1 July 2022)](../../example-skills/ethics-check-aus-nsw/references/admission-discipline.md) · admission-discipline · solicitors; barristers
 - [Generative AI rules and guidance (NSW)](../../example-skills/ethics-check-aus-nsw/references/ai.md) · ai · solicitors; barristers
@@ -67,8 +69,14 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Australian Solicitors' Conduct Rules 2022 (with Commentary)](../../example-skills/ethics-check-aus-nsw/references/solicitors-guidance.md) · guidance · solicitors
 - [Law Society of NSW ethics guidance and FAQs (full text)](../../example-skills/ethics-check-aus-nsw/references/solicitors-opinions-full.md) · opinions · solicitors
 - [Index of Law Society of NSW ethics guidance](../../example-skills/ethics-check-aus-nsw/references/solicitors-opinions-index.md) · opinions · solicitors
+- [Legal Profession Uniform Conduct (Barristers) Rules 2015](../../example-skills/ethics-check-aus-nsw/references/barristers-code.md) · code · barristers
+- [Legal Profession Uniform Law Australian Solicitors’ Conduct Rules 2015](../../example-skills/ethics-check-aus-nsw/references/solicitors-code-nsw.md) · code · solicitors
+- [Legal Profession Uniform Admission Rules 2015](../../example-skills/ethics-check-aus-nsw/references/uniform-admission.md) · admission-discipline · solicitors and barristers
+- [Legal Profession Uniform General Rules 2015](../../example-skills/ethics-check-aus-nsw/references/uniform-general.md) · client-money · solicitors and barristers
+- [Evidence Act 1995 No 25](../../example-skills/ethics-check-aus-nsw/references/evidence-act-nsw.md) · privilege-aml · solicitors and barristers
+- [Legal Profession Uniform Law Application Regulation 2025](../../example-skills/ethics-check-aus-nsw/references/application-regulation.md) · admission-discipline · solicitors and barristers
 
-**Not bundled.** 19 items are listed in the [build notes](../../example-skills/ethics-check-aus-nsw/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
+**Not bundled.** 15 items are listed in the [build notes](../../example-skills/ethics-check-aus-nsw/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

@@ -67,11 +67,11 @@ Begin with the [State Board of Law Examiners]({COURT}/ble/baradmissionrules). Id
 - The Board directs certain applicants who passed a Maryland general or out-of-state attorney exam administered before March 1, 2019 to the [2016 materials, pp. 8–65 and 87–106]({ATTACH}178title19chapters100x300.pdf#page=8). Check the continuing-application conditions. A reapplication calls for the rules then current.
 - Read the [225th order, pp. 1–2]({ORDER}ro225th.pdf) before using an older rule. Its March 1, 2026 transition turns on having passed a Maryland general or attorney examination administered before that date. Trace the actual route and check the exclusions, including the treatment of proposed 19-210(d).
 - For NextGen UBE materials, check 19-209(b). On September 11, 2026 the Board announced a change to Board Rule 1 on fees and repeal of former Board Rule 8 on review of legacy answers. Avoid promising a right of review or quoting the old fee schedule.
-- The [orders register]({RECENT}) lists a November 20, 2026 **proposal** for 19-220. Confirm an actual adoption and effective date before relying on it. For special admission, character, transfer or filing deadlines obtain current rules, Board instructions and forms.
+- The [orders register]({RECENT}) lists a November 20, 2026 **proposal** for 19-220. The [second amended notice]({COURT}/sites/default/files/rules/reports/rule_19-220.pdf) addresses student practice, supervision and compensation. Written comments on 19-220 are due December 28, 2026 and the court scheduled an open meeting for January 5, 2027. Confirm an actual adoption and effective date before relying on it. For special admission, character, transfer or filing deadlines obtain current rules, Board instructions and forms.
 
 ## Client funds · Chapter 400
 
-Start with [19-301.15](rpc.md), the [Commission index]({INDEX}) and the [historical Chapter 400 attachment]({ATTACH}178title19chapters400x700.pdf). Identify whose funds they are, why received, whether earned, deposit and disbursement dates and the account type.
+Check the [Title 10 statutory selections](statutes.md), especially §§ 10-301 through 10-307 and 10-606(b), for independent duties and exceptions. Start with [19-301.15](rpc.md), the [Commission index]({INDEX}) and the [historical Chapter 400 attachment]({ATTACH}178title19chapters400x700.pdf). Identify whose funds they are, why received, whether earned, deposit and disbursement dates and the account type.
 
 | Check | Source and action |
 |---|---|

@@ -59,7 +59,7 @@
    "sha256_original": "291fbcd239740736d63dc100cea469bb4a4ef8e02419861367f05f9c1983f6e9",
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
-   "bytes": 166889,
+   "bytes": 167146,
    "documents": 9
   },
   {
@@ -164,19 +164,51 @@
    "status": "bundled",
    "bytes": 618702,
    "documents": 27
+  },
+  {
+   "file": "references/regulations-3779.md",
+   "category": "admission-discipline",
+   "profession": "attorneys and advocates",
+   "title": "Legal Practice Act · Amendment of Regulations, R. 3779",
+   "publisher": "Department of Justice and Constitutional Development",
+   "url": "https://www.justice.gov.za/legislation/notices/2023/20230811-gg49104rg11614gon3779-LPA-Regulations.pdf",
+   "edition": "Government Gazette 49104, 11 August 2023, pp. 20–30",
+   "language": "English",
+   "sha256_original": "96fa672856766a64cab0fb94d5297b05869805f8496c43c40f8ae292cee61fef",
+   "rights": "Official regulatory text · Copyright Act 98 of 1978, s 12(8)(a)",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "082bbff246a6f668096e5da585de01309ef74f185cc4678017ec4f65830c75e4",
+   "bytes": 32476,
+   "sha256_file": "94cefdca1ea3075ff7b35f53e449394894ddc685783bedb6d5ff2f5ddf3d7bda"
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "attorneys and advocates",
+   "title": "South Africa · Amendments to read with the original instruments",
+   "publisher": "Legal Practice Council, Department of Justice and Constitutional Development and the Presidency",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202208/46739gen1230.pdf ; https://www.justice.gov.za/legislation/notices/2023/20231208-gg49833gen2235-LPA.pdf ; https://www.gov.za/sites/default/files/gcis_document/202411/51637gen2847.pdf ; https://justice.gov.za/legislation/notices/2022/20221231-gg47805-p109-AntiMoneyLaundering.pdf",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 2267,
+   "sha256_file": "3e8b9ac81ca6cb0c94bed5735f3b64c3d9e423a5569eac1c942e1abafe0684ea"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "attorneys; advocates",
-   "what": "No official consolidated Code of Conduct incorporating the 2021 to 2024 amendments; the 2022 (Notice 1230), 2023 (Notice 2235) and 2024 (Notice 2847) amendment notices were scans and are bundled as OCR text only.",
+   "what": "Obtain a consolidated code and check later amendments. The 2022–24 changes are mapped to the Gazette pages in the publication check.",
    "where": "https://lpc.org.za/legal-practitioners/rules-regulation/"
   },
   {
    "category": "admission-discipline",
    "profession": "attorneys; advocates",
-   "what": "No consolidated text of the Act, the section 109 Regulations or the LPC Rules; the amendment of the Regulations by GN R. 3779 (Government Gazette 49104, 11 August 2023), cited in the LPC bookkeeping guide, was not retrieved; commencement notices were not fetched.",
+   "what": "Obtain consolidated legislation, section 109 regulations, LPC Rules and remaining commencement notices. R. 3779 amends R. 921 and is included separately.",
    "where": "https://www.gov.za/documents/legal-practice-act"
   },
   {
@@ -206,7 +238,7 @@
   {
    "category": "privilege-aml",
    "profession": "attorneys; advocates",
-   "what": "No official consolidation of the FIC Act 38 of 2001 incorporating Act 22 of 2022; no commencement proclamation for Act 22 of 2022 found; legal professional privilege is common law and no separate official text was retrieved; FIC Directive 3A draft file had no text layer.",
+   "what": "Verify the consolidated FIC Act, privilege authorities, remaining commencement exceptions and Directive 3A. Proclamation 109 is now indexed by section group.",
    "where": "https://www.fic.gov.za/accountable-institut/legal-practitioners/"
   },
   {
@@ -214,6 +246,34 @@
    "profession": "attorneys; advocates",
    "what": "No binding AI rule, LPC directive or court practice direction found; the LSSA AI guidelines announced in August 2026 were not yet published; the Mavundla (KZP) and Northbound Processing (case 2025-072038) judgments were not found on judiciary.org.za.",
    "where": "https://lpc.org.za/publications/notice-advisory/"
+  }
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Added R. 3779 and checked three conduct amendments and the AML commencement proclamation against Gazette images. See the amendment table before reading the 2019 code.",
+ "source_checks": [
+  {
+   "url": "https://justice.gov.za/legislation/notices/2022/20221231-gg47805-p109-AntiMoneyLaundering.pdf",
+   "sha256": "c25d2a6d05268357cc165f204543259474f8f512f608f379712719878d180e82",
+   "checked": "2026-12-20",
+   "method": "Official PDF page image, English notice"
+  },
+  {
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202208/46739gen1230.pdf",
+   "sha256": "c70b2b55090f413be40366484251e5b4523c95c33ae796f60f679a80bf58750d",
+   "checked": "2026-12-20",
+   "method": "Official PDF page image, English notice"
+  },
+  {
+   "url": "https://www.justice.gov.za/legislation/notices/2023/20231208-gg49833gen2235-LPA.pdf",
+   "sha256": "47f3fb68672d1448fd8b9f92936dd999ac2cd2942622eb08b12b28656fb87748",
+   "checked": "2026-12-20",
+   "method": "Official PDF page image, English notice"
+  },
+  {
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202411/51637gen2847.pdf",
+   "sha256": "9736202d3ffab7c61f906ba46a0ba36f3887a8edaa643f3eca48da947e7f62eb",
+   "checked": "2026-12-20",
+   "method": "Official PDF page image, English notice"
   }
  ]
 }

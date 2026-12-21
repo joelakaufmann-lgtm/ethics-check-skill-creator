@@ -3,15 +3,15 @@ type: Checklist
 title: Idaho
 description: Check opinion scans against page images, particularly the missing page in Opinion 81.
 tags: [ethics, us, complete, id]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-id-build-notes
+  - id: example-skills-ethics-check-id-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-id/BUILD-NOTES.md
     title: Idaho build notes
-    pinpoint: Sources, edition and coverage
-    sha256: c284c80021029a2d43f4695dff8a5f2fb808d0f0d24f371e91e504c3082ef970
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 4d6b7b2666ceb0a6692c052ea613980990ced24d344a0e6f3ddd72b983c8c013
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Idaho
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-id](../../example-skills/ethics-check-id/SKILL.md) · [Build notes](../../example-skills/ethics-check-id/BUILD-NOTES.md)
 
 Conduct rules with commentary (Mar. 9, 2026), Bar Commission Rules, and 136 formal opinions (uncorrected scan text). [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Supreme Court amendments](https://isb.idaho.gov/wp-content/uploads/Amendments-IBCR-202218219226-and-IRPCs.pdf) — The December 17 amendments to IRPC 1.2, 1.4, 1.14, 1.16 and 7.2 take effect February 1, 2027. Check the separate 2028 CLE transition.
+
+**Source basis.** Rebuilt both bar compilations and checked the effective clauses on the last page of each of the three signed orders. The 136 archived opinions retain their publication dates.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-id/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -50,3 +58,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Hawaiʻi](hi.md) · [West Virginia](wv.md) · [Indiana](in.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Formal Opinion 81](https://isb.idaho.gov/wp-content/uploads/bc_fo_081.pdf#page=1) — The opinion and [conduct rules](https://isb.idaho.gov/wp-content/uploads/IRPC-acc.pdf) PDFs matched the archived files byte for byte. The opinion PDF jumps from printed page 2 to page 4. The local OCR cannot establish the missing reasoning. Obtain page 3 before relying on the conclusion and check the remaining scans individually.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-id/BUILD-NOTES.md#december-20-2026-source-review)

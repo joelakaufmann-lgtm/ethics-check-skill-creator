@@ -22,7 +22,9 @@ Opening a page confirms only that it returned content during review. It may be a
 
 ## Coverage and reuse
 
-Source texts collected on 2026-12-18 are bundled as listed below. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
+Source texts collected on 2026-12-18 and updated on 2026-12-20 are bundled as listed below.
+
+**2026-12-20 update.** The Dutch Bar announcement identifies the revised explanation to rule 3 and its effective date. The full amendments remain outstanding. Earlier access results describe the original review. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
 
 | Bundled file | Category | Publisher | Edition as printed | Status | Rights |
 |---|---|---|---|---|---|
@@ -37,10 +39,11 @@ Source texts collected on 2026-12-18 are bundled as listed below. Each file reco
 | [Netherlands - advocaten: dekens Wwft recommendations and letters (verbatim)](references/opinions-full.md) | opinions · advocaten | Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad | see each section | bundled | Rights: no permission obtained; publisher terms not reviewed for redistribution. |
 | [Index of NOvA algemene raad decisions, related court rulings and dekens Wwft letters](references/opinions-index.md) | opinions · advocaten | Nederlandse orde van advocaten (NOvA); Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad | not stated | index-only | Rights: no permission obtained; publisher terms not reviewed for redistribution. |
 | [Netherlands - advocaten: beroepsgeheim, verschoningsrecht and Wwft (verbatim)](references/privilege-aml.md) | privilege-aml · advocaten | KOOP, Basiswettenbestand (Overheid.nl), State of the Netherlands; Landelijke Organisatie Toezicht Advocatuur (LOTA) / dekenberaad; Nederlandse orde van advocaten (NOvA) | Wwft toestand 2026-07-01; Uitvoeringsbesluit Wwft 2018 toestand 2026-04-30; Rv 2026-07-14; Sv 2026-07-01; AWR 2026-10-01; Advocatenwet 2026-01-01 | bundled | Rights: no permission obtained; publisher terms not reviewed for redistribution. |
+| [Gedragsregel 3 · Confidentiality commentary](references/publication-check.md) | source-review · advocaten | Nederlandse orde van advocaten | Locator checked 20 December 2026 | index-only | Original research note and official links only |
 
 Not bundled:
 
-- code · advocaten: Amended toelichting to Gedragsregel 3 (Vertrouwelijkheid) and Gedragsregel 9 (kenbare hoedanigheid), in force 1 January 2025: linked PDFs returned HTTP 404 Published at: https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur
+- code · advocaten: Obtain the complete revised explanations to rules 3 and 9. The Dutch Bar announcement supplies a locator for rule 3. Published at: https://www.advocatenorde.nl/nieuws/toelichting-bij-gedragsregel-3-vertrouwelijkheid-wijzigt-1-januari-2025
 - privilege-aml · advocaten: Wwft boetebesluit (sanction decision) linked from the Wwft BES page: scanned PDF without text layer; not OCRed, title not established Published at: https://www.toezichtadvocatuur.nl/toezicht/wwft/wwft-bes
 - ai · advocaten: First version of NOvA Aanbevelingen AI in de advocatuur (end 2025); superseded by the November 2026 revision; NOvA links returned HTTP 403 Published at: https://www.advocatenorde.nl/node/5682
 - ai · advocaten: Raad voor de rechtspraak bijlage 1 t/m 12 (18 December 2025) PDF returned HTTP 404 Published at: https://www.rechtspraak.nl/organisatie-en-contact/innovatie-binnen-de-rechtspraak/ai-strategie
@@ -48,4 +51,4 @@ Not bundled:
 - decisions · advocaten: Only the 300 most recent of 23,768 Advocaten decisions were collected; full texts not bundled (name tribunal members and counsel) Published at: https://tuchtrecht.overheid.nl/zoeken/resultaat?domein=Advocaten
 - admission-discipline · advocaten: wetten.overheid.nl refused automated access (browser challenge); Advocatenwet, Wwft and others were taken from the official BWB repository instead Published at: https://wetten.overheid.nl/BWBR0002093/
 
-No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. Third-party text remains the property of its publisher and is outside the library licence. Disciplinary decisions that name individuals are indexed without their text.
+Check each source for an open licence or statutory exclusion. No individual permissions are recorded. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. The library licence does not restrict reuse of legislation or third-party works. Disciplinary decisions that name individuals are indexed without their text.

@@ -1,12 +1,12 @@
 # California · State Bar procedure
 
-The State Bar of California · December 16, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
+The State Bar of California · December 20, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
 
 Use the contents for the relevant type of proceeding and the sanctions standards. Read [Title 9](rules-of-court-title-9.md) separately for Supreme Court involvement. Verify later [Title 5 rules](https://www.calbar.ca.gov/legal-professionals/rules/rules-state-bar/title-5-discipline) and local practice requirements.
 
 ## Rules of Procedure · November 1, 2026
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/media/9c/9cd220c0-015b-49a1-919e-1230343fcbb2.pdf) · PDF pages 1–232 · retrieved December 16, 2026 · original SHA-256 `9d98a5d42a37fb545a37035cf24f47ccf998dbd4bb6fda98e678aebdbb617ccc`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/media/9c/9cd220c0-015b-49a1-919e-1230343fcbb2.pdf) · PDF pages 1–232 · retrieved December 20, 2026 · original SHA-256 `9d98a5d42a37fb545a37035cf24f47ccf998dbd4bb6fda98e678aebdbb617ccc`
 
 **PDF page 1**
 

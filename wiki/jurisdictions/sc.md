@@ -3,22 +3,22 @@ type: Checklist
 title: South Carolina
 description: Distinguish public lawyer conflicts from separate Bar advice on client matters.
 tags: [ethics, us, complete, sc]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-sc-build-notes
+  - id: example-skills-ethics-check-sc-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/BUILD-NOTES.md
     title: South Carolina build notes
-    pinpoint: Coverage, editions and verification limits
-    sha256: 22ae0a3a0fe410b99610ff03e2b288d98195c18ecd0cbac2103dd9ffb3b783e4
-    last_checked: 2026-12-16
-  - id: example-skills-ethics-check-sc-skill
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 1f30aea5d1f321d0944664fe1742929dc277a13153d5e2a46ffb1df27dca8a6c
+    last_checked: 2026-12-20
+  - id: example-skills-ethics-check-sc-skill-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-sc/SKILL.md
     title: South Carolina skill
     pinpoint: Local authority and research workflow
-    sha256: d3ba4f36eb09682399caae12045c4fa26854dd58ed9cd6701cafd9e8d34662d3
-    last_checked: 2026-12-16
+    sha256: 6ced5774063201d310a957fcf5a20ea2cc33efc9c0fce5c2cdfcc560da8532dc
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: South Carolina
 document_kind: research-guide
@@ -38,6 +38,14 @@ opinions: Texts
 The 151 Part IV entries are an unofficial December 2026 research copy with omitted appendices. Five State Ethics Commission rulings cover public lawyers. The separate Bar series has three links only. [Library entry](../../example-skills/README.md)
 
 > **Open question.** For a charging lien, who controlled the proceeds and when did they reach the client or agent? Check the November 12, 2026 amendment to Comment 4 before relying on older guidance.
+
+## U.S. rebuild
+
+[Supreme Court order, p. 19](https://www.sccourts.org/media/opinions/advSheets/no142026.pdf#page=19) — RLDE 19(g) permits requests no earlier than January 2, 2027. Check the 450-day condition, any stay and action under (d). The Bar series remains link-only.
+
+**Source basis.** Saved Part IV capture and five public rulings, three new court orders and a Rule 1.15 comparison.
+
+[Amendment orders](../../example-skills/ethics-check-sc/references/amendment-orders.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -72,3 +80,9 @@ The preceding reuse check records the earlier search. Use the [latest review](..
 [Client funds](../topics/client-funds.md) · [Rule editions](../topics/editions.md) · [Opinion checks](../topics/opinions.md) · [Source collection plan](../../docs/us-completion-plan.md)
 
 [Maryland](md.md) · [Oklahoma](ok.md) · [U.S. Virgin Islands](vi.md) · [Vermont](vt.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Rule 407, RPC 1.15](https://www.sccourts.org/resources/judicial-community/court-rules/appellate/rule-407/rule-115/) — Paragraphs (a)–(d) match the capture after normalizing spacing and apostrophes. The court page dates its latest amendment November 12, 2026. Read Comment 4 on charging liens with (e), checking who controls the funds. Check Rule 417 separately before advising on records.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-sc/BUILD-NOTES.md#december-20-2026-source-review)

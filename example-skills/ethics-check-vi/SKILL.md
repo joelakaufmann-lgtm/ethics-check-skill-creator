@@ -13,6 +13,8 @@ description: >
 
 # U.S. Virgin Islands Legal Ethics Analyst (ethics-check-vi)
 
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Supreme Court discipline page](https://supreme.vicourts.org/offices_of_the_court/office_of_disciplinary_counsel/attorney_discipline) — The Court names the Board on Professional Responsibility and assigns complaint investigation to Disciplinary Counsel. A general Judiciary page uses different terminology. Use Rule 207 for procedure and Rule 211 for lawyer conduct. Resolve the disciplinary body and current filing route with the Judiciary before directing a complaint. The federal prosecutor opinion has a different scope. Check the topic table and applicable edition before quoting.
+
 **Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for U.S. DOJ, Office of Legal Counsel, 77-31, 1 Op. O.L.C. 123 (1977). Check the scope, dates and remaining gaps before citing the material.
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Virgin Islands Supreme Court Rule 212, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.

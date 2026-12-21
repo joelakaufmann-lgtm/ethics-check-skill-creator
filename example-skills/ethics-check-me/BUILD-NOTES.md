@@ -70,3 +70,23 @@ The original five sources were retrieved 2026-12-09 with `curl`, one request at 
 ## Source recovery
 
 [Maine Professional Ethics Commission, Opinion 221, March 13, 2020](https://web.archive.org/web/20210116212933/https://www.mebaroverseers.org/attorney_services/opinion.html?id=2261243) — Four archived copies agree through footnote 4. Check government service, consent and supervision in both directions. The live page is blank. The Board’s 54 labeled attachment rows cover 51 distinct PDFs. A further unlabeled link under #226 supplies four footnotes.
+
+## December 20, 2026 source review
+
+**Comparison.** [Board Opinion 206](https://www.mebaroverseers.org/attorney_services/opinion.html?id=469412) — The Board confirms vacatur by 211 on December 12, 2012. The index flags 121, 126, 146, 206 and 214 as vacated. Keep the archival copy of 221 separate from live authority. Later treatment of 221 and attachment rights remain open.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 1722 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 2259 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 5452 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Maine Evidence Rule 502](https://www.courts.maine.gov/rules/text/mr_evid_only_2018-06-29.pdf) — For shared communications, check the persons covered by Rule 502 and the exceptions. Civil Rule 26 separately addresses inadvertent production.
+
+Rebuilt the conduct, bar and admission compilations and retained the Board opinion archive. The separately recovered Opinion 221 and vacatur checks remain necessary. The old review dates printed on the compilations still matter.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Confirm who received the communication and in what capacity. For disclosure during discovery, record notice, preservation and return steps before assessing waiver. The November 1, 2026 evidence amendment reviewed here addresses Rule 902.

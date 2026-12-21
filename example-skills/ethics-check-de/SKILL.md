@@ -19,6 +19,12 @@ description: >
 
 # Delaware Legal Ethics Analyst (ethics-check-de)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Superior Court Rule 26(b) order](https://courts.delaware.gov/forms/download.aspx?id=345478) — For litigation funding from September 30, 2026, check repayment and control together. The order also renumbers the discovery protections.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [November 18 order, ¶ 6](https://www.courts.delaware.gov/forms/download.aspx?id=311788) — The order addressing Rule 1.15 and the Lawyers’ Fund became effective November 20, 2025. For November 18–19 check the predecessor version. Compare subsequent fund and court rules separately. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Supreme Court amendment, paragraph 2, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Delaware State Bar Association Committee on Professional Ethics and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

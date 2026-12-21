@@ -1,0 +1,61 @@
+# wiki-version: jurisdictions/ne.md @ 20261220T064632Z
+---
+type: Checklist
+title: Nebraska
+description: Check both versions of Opinion 81-1 against their different index descriptions.
+tags: [ethics, us, complete, ne]
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
+sources:
+  - id: example-skills-ethics-check-ne-build-notes-20261220
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-ne/BUILD-NOTES.md
+    title: Nebraska build notes
+    pinpoint: Sources, edition and coverage
+    sha256: 9ac91bb8e50e91ed9b928de9c074977e706336175a95617f890d02c288621e00
+    last_checked: 2026-12-20
+practice_area: professional-responsibility
+jurisdiction: Nebraska
+document_kind: research-guide
+trigger: Check both versions of Opinion 81-1 against their different index descriptions.
+origin: seeded
+code: ne
+coverage: Complete
+opinions: Texts
+---
+
+# Nebraska
+
+[All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
+
+**Complete** · [ethics-check-ne](../../example-skills/ethics-check-ne/SKILL.md) · [Build notes](../../example-skills/ethics-check-ne/BUILD-NOTES.md)
+
+> **Open question.** Two index rows for 81-1 name different subjects, but the saved texts match. [Compare both records](../topics/opinions.md) before citing either.
+
+The local files cover conduct, discipline and admission. The opinion index has 290 entries and the text file has 267 sections. [Library entry](../../example-skills/README.md)
+
+## What to verify
+
+Check the filenames for Opinions 12-11 and 81-1 before citing either. Each number appears twice with different files, and the publisher’s list supplies no status. [Source record](../../example-skills/ethics-check-ne/BUILD-NOTES.md)
+
+## Where to search
+
+Conduct search terms follow this order — confidentiality, current-client conflicts and client property. Check the full version and later amendments.
+
+| Subject | Local starting point |
+|---|---|
+| [Conduct](../../example-skills/ethics-check-ne/references/rpc.md) | 3-501.6 · 3-501.7 · 3-501.15 |
+| [Admission and related materials](../../example-skills/ethics-check-ne/references/admission-discipline.md) | Local rules and coverage notes |
+| [Discipline](../../example-skills/ethics-check-ne/references/disciplinary-procedure.md) | Procedure and source notes |
+| [Opinion leads](../../example-skills/ethics-check-ne/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-ne/references/opinions-full.md) | Check duplicate bodies |
+
+## Compare
+
+[Where to look for client funds and trust accounting](../topics/client-funds.md) · [Finding an ethics opinion you can verify](../topics/opinions.md)
+
+[Iowa](ia.md) · [Kansas](ks.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Opinion 81-1, first PDF](https://nebraskajudicial.gov/sites/default/files/opinions/81-1_0.pdf) — This PDF and the [second file](https://nebraskajudicial.gov/sites/default/files/opinions/81-1_1.pdf) both address membership in a nonprofit. The foreclosure summary is mismatched. Do not attribute it to either file. Of 290 rows, 267 have text, 18 lack a text layer and five lack a PDF.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ne/BUILD-NOTES.md#december-20-2026-source-review)

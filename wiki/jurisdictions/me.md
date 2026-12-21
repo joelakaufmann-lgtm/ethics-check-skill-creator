@@ -3,15 +3,15 @@ type: Checklist
 title: Maine
 description: Compare recovered Opinion 221 and the 55 attachment links with later rules and vacatur notices.
 tags: [ethics, us, complete, me]
-generated: { by: Codex, at: 2026-12-18T05:02:51Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-me-build-notes-c3b0ab9fef
+  - id: example-skills-ethics-check-me-build-notes-c3b0ab9fef-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-me/BUILD-NOTES.md
     title: Maine build notes
-    pinpoint: Sources, edition and coverage
-    sha256: c3b0ab9fefc51e094d5a38deacf2af4a666cad6b5b89f6b3c0244f563222d62d
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 6cf462286af3052c8764c71ff4bf87acb231ab7dfec32fbd6b4ef382f6af39e3
+    last_checked: 2026-12-20
   - id: example-skills-ethics-check-me-opinion-221
     kind: authorised-local
     resource: ../example-skills/ethics-check-me/references/opinion-221.md
@@ -45,6 +45,14 @@ opinions: Texts
 > **Open question.** The Board’s current page for Opinion 221 lacks the body. Four archive copies match. Confirm later treatment with the Commission before relying on it.
 
 The package has 228 opinion bodies and a [guide to recovered Opinion 221](../../example-skills/ethics-check-me/references/opinion-221.md). [Search the attachment table](../maine/index.md) by number or topic. Five vacaturs remain marked. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Maine Evidence Rule 502](https://www.courts.maine.gov/rules/text/mr_evid_only_2018-06-29.pdf) — For shared communications, check the persons covered by Rule 502 and the exceptions. Civil Rule 26 separately addresses inadvertent production.
+
+**Source basis.** Rebuilt the conduct, bar and admission compilations and retained the Board opinion archive. The separately recovered Opinion 221 and vacatur checks remain necessary. The old review dates printed on the compilations still matter.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-me/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## Source recovery
 
@@ -82,3 +90,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Choose, use or refresh a skill](../topics/using-the-skills.md)
 
 [Minnesota](mn.md) · [Ohio](oh.md) · [Washington](wa.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Board Opinion 206](https://www.mebaroverseers.org/attorney_services/opinion.html?id=469412) — The Board confirms vacatur by 211 on December 12, 2012. The index flags 121, 126, 146, 206 and 214 as vacated. Keep the archival copy of 221 separate from live authority. Later treatment of 221 and attachment rights remain open.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-me/BUILD-NOTES.md#december-20-2026-source-review)

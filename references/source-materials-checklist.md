@@ -21,7 +21,7 @@ The state's operative body of lawyer-discipline rules.
 
 Usually published separately from the RPC.
 
-- **Nevada**: Nevada Supreme Court Rules Part III (SCR 39–119, 49, 49.1, 49.2, 42, 73, 78.5, 79, etc.).
+- **Nevada**: Check SCR 42, 49.1, 49.3, 78, 105, 205–214 and 217, including later orders. Trace the surviving references to repealed 78.5 before relying on them.
 - **California**: California Rules of Court Title 9 (Rules on Law Practice, Attorneys, and Judges) + State Bar Rules + State Bar Act.
 - **Utah**: Utah Supreme Court Rules of Professional Practice (Rules 14-100 et seq.), including Rule 14-111 (IOLTA).
 - **Arizona**: Arizona Supreme Court Rule 31 et seq., Rule 41 (duties), Rule 43 (trust account), Rule 48 (admissions).
@@ -115,7 +115,7 @@ See the [opinion source review](../wiki/provenance/index.md) for historical and 
 | Missouri | Complete | https://www.courts.mo.gov/page.jsp?id=46 |
 | Montana | Complete | https://courts.mt.gov/external/rules/mtr_prof_cond.pdf |
 | Nebraska | Complete | https://nebraskajudicial.gov/supreme-court-rules/chapter-3-attorneys-and-practice-law/article-5-nebraska-rules-professional-conduct |
-| Nevada | Complete | [Legislature, NRPC](https://www.leg.state.nv.us/courtrules/rpc.html) • [SCR](https://www.leg.state.nv.us/courtrules/scr.html) • both newer than the bundled copies |
+| Nevada | Complete | [Legislature, NRPC](https://www.leg.state.nv.us/courtrules/rpc.html) • [SCR](https://www.leg.state.nv.us/courtrules/scr.html) • bundled through October 31, 2025 and January 20, 2026 respectively. Check [later orders and conflicts](../example-skills/ethics-check-nv/BUILD-NOTES.md) |
 | New Hampshire | Complete | https://www.courts.nh.gov/new-hampshire-rules-professional-conduct |
 | New Jersey | Complete | https://www.njcourts.gov/attorneys/rules-of-court |
 | New Mexico | Complete | https://nmonesource.com/nmos/nmra/en/item/5699/index.do |

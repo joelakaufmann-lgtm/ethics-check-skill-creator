@@ -61,3 +61,15 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Authority and scope review
 
 [D.C. Court of Appeals, M-250-15](https://www.dccourts.gov/sites/default/files/2017-06/M-250-15.pdf) — The court publication contains all 22 Rule XI section headings for January 31, 2016. Apply the March 1 deletion of § 19(f) and verify later orders before using any provision. The 2015 conduct texts supplement the 2025 orders. Only court committee Rule 49 opinions are bundled. Consult the Bar’s separate conduct opinions online.
+
+## December 20, 2026 source review
+
+**Comparison.** [Rule XI § 8](https://dcbar.org/about/who-we-are/rules-and-bylaws/rules-governing-the-district-of-columbia-bar/rule-xi-disciplinary-proceedings) — The Bar publication and 2016 extract agree on the 20-day petition answer period in § 8(e), subject to extension. Check service under § 8, default under (f) and controlling court orders before calculating a date. Other sections remain unreconciled.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/conduct-orders.md) · lines 16, 172 |
+| Current clients | [Rule 1.7](references/conduct-orders.md) · line 26 |
+| Safekeeping | [Rule 1.15](references/conduct-2015.md) · line 401 |
+
+Selected orders only. Verify the full current provisions.

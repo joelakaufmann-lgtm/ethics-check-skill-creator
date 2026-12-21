@@ -3,7 +3,7 @@ type: Checklist
 title: Choose, use or refresh a skill
 description: Choose an analyst skill, international guide or creator workflow and test a gap.
 tags: [ethics, research, using-the-skills]
-generated: { by: Codex, at: 2026-12-18T05:02:51Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
   - id: skill
     kind: authorised-local
@@ -12,13 +12,13 @@ sources:
     pinpoint: Identify the work and verify the result
     sha256: c93dcf92049e5b988a55271f6bb6e6e4a31d0b83d4a0aff058114f7707d1bf05
     last_checked: 2026-12-18
-  - id: example-skills-ethics-check-me-build-notes-c3b0ab9fef
+  - id: example-skills-ethics-check-me-build-notes-c3b0ab9fef-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-me/BUILD-NOTES.md
     title: Maine build notes
     pinpoint: December 17 coverage reconciliation
-    sha256: c3b0ab9fefc51e094d5a38deacf2af4a666cad6b5b89f6b3c0244f563222d62d
-    last_checked: 2026-12-17
+    sha256: 6cf462286af3052c8764c71ff4bf87acb231ab7dfec32fbd6b4ef382f6af39e3
+    last_checked: 2026-12-20
   - id: example-skills-ethics-check-ky-safekeeping
     kind: authorised-local
     resource: ../example-skills/ethics-check-ky/references/safekeeping.md

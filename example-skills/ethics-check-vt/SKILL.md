@@ -13,6 +13,12 @@ description: >
 
 # Vermont Legal Ethics Analyst (ethics-check-vt)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [VRE 502 order](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATED--VRE502--STAMPED.pdf) — From January 1, 2026 check the referral and information service provisions of Rule 502(a) and (b). Analyze formation of a lawyer-client relationship separately.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Promulgated orders](https://www.vtcourts.gov/attorneys/rules/promulgated) — For screening dismissals check the Rule 12.D amendment effective July 1, 2025 and intervening orders. Separately apply the A.O. 9 electronic filing changes effective July 1, 2026 to panel proceedings. Keep the January 2027 admission changes prospective for 2026 events. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Vermont Advisory Ethics Opinion 00-03, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Vermont Supreme Court, 2009 VT 115 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

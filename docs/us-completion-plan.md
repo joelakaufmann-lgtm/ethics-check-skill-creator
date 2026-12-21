@@ -1,5 +1,7 @@
 # U.S. ethics skills · remaining source checks
 
+Read the [December 20 findings](us-source-review.md) alongside the [Nevada pilot and U.S. review queue](us-source-improvement.md). Use the checklist below for missing publications and prior recovery work.
+
 **December 17, 2026.** The [coverage report](jurisdictions-needed.md) records 56 U.S. skills Complete by category and 0 Partial. [Coverage reconciliation](../wiki/reconciliation/index.md) · [Download the four additions and Maine](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/reconciliation/index.md). Scope varies by role and date, including the public, judicial or historical sources for Maryland, Vermont, Oklahoma and South Carolina.
 
 ## Browser download checklist

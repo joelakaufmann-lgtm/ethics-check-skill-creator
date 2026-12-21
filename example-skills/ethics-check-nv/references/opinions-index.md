@@ -1,10 +1,10 @@
 # Nevada Standing Committee on Ethics and Professional Responsibility — Formal Opinions Index
 
-This index summarizes the **Formal Ethics Opinions** issued by the State Bar of Nevada Standing Committee on Ethics and Professional Responsibility. Opinions are advisory; they are not binding on the Supreme Court, but Nevada courts, the Office of Bar Counsel, and disciplinary panels treat them as persuasive authority when applying the Nevada Rules of Professional Conduct (NRPC).
+This historical collection covers 1–61. Topic labels and rule links are research aids. Check the version, issuing status, later treatment and underlying rule independently. The day is blank on the reproduced January 2025 Opinion 61. Exclude the [private equity draft](https://nvbar.org/for-attorneys/bar-service-opportunities/volunteer-for-a-committee/professional-responsibility-ethics/ethics-opinion-drafts-feedback-form/) unless final issuance is confirmed. See the [review](../BUILD-NOTES.md) for revisions, summaries and limits on reuse.
 
 **How to use this index.** Skim the table for the topic keyword. Then open `opinions-full.md` and search for the opinion title (e.g., "Opinion_27") to load the full text, holding, rationale, and cited authorities before quoting or paraphrasing. Never summarize an opinion's holding from memory — always pull it from `opinions-full.md`.
 
-Filenames below correspond to sections in `opinions-full.md` and to the PDFs in the user's NV Ethics folder.
+Filenames below correspond to sections in `opinions-full.md` and to the supplied PDFs.
 
 ## Pre-1986 Opinions
 
@@ -44,7 +44,7 @@ Filenames below correspond to sections in `opinions-full.md` and to the PDFs in 
 | 28 | Insurance_Case_Files (Rev. 2007) | 2002/2007 | Ownership and return of insurance defense files | NRPC 1.15, 1.16(d), 1.8(f) |
 | 29 | Litigation_Funding | 2003 | Disclosure and ethical limits on third-party litigation funding | NRPC 1.6, 1.7, 1.8(f), 5.4 |
 | 30 | Confidentiality_Child_Abuse | 2005 | Duty to report suspected child abuse vs. confidentiality | NRPC 1.6, 1.13, 3.3, 8.4; NRS 432B |
-| 31 | Client_Funds (Rev. 2015) | 2005/2015 | Trust account management, earned/unearned fees | NRPC 1.5, 1.15, SCR 78.5, 79 |
+| 31 | Client_Funds (Rev. 2015) | 2005/2015 | Trust account management, earned/unearned fees | NRPC 1.5, 1.15, check SCR 78 and 217 for current research |
 | 32 | Prospective_Clients | 2005 | Duties to prospective (consulting) clients | NRPC 1.18, 1.6, 1.7, 1.9 |
 | 33 | Electronic_File_Storage | 2006 | Cloud/electronic storage of client files | NRPC 1.1, 1.6, 1.15 |
 | 34 | Ghost_Lawyering (Rev. 2009) | 2006/2009 | Undisclosed drafting for pro se litigants | NRPC 1.2(c), 3.3, 8.4 |
@@ -70,7 +70,7 @@ Filenames below correspond to sections in `opinions-full.md` and to the PDFs in 
 | 54 | Public_Records_Rule_4.2 | 2018 | Public-records requests to represented agencies | NRPC 4.2 |
 | 55 | Ineffective_Assistance_Disclosure | 2019 | Duty to disclose own ineffective assistance | NRPC 1.4, 1.6, 1.7, 1.16, 3.3 |
 | 56 | In_House_Noncompete | 2019 | Noncompete clauses for in-house counsel | NRPC 5.6 |
-| 57 | In_House_Counsel_Multi_Jurisdictional | 2020 | Nevada in-house practice by non-NV-admitted lawyers | NRPC 5.5, SCR 49.2 |
+| 57 | In_House_Counsel_Multi_Jurisdictional | 2020 | Nevada in-house practice by non-NV-admitted lawyers | NRPC 5.5, SCR 49.1(1)(h) |
 | 58 | Prospective_Conflict_Waivers | 2021 | Advance/blanket conflict waivers | NRPC 1.7, 1.0(e) |
 | 59 | Coworking_Office_Space | 2022 | Confidentiality in shared/coworking office space | NRPC 1.6, 1.10, 5.3 |
 | 60 | Confidentiality_NDA | 2023 | NDAs limiting lawyer's ability to represent future clients | NRPC 5.6, 1.6 |
@@ -105,7 +105,7 @@ When a user's question touches a topic below, load `opinions-full.md` and read t
 - **Misconduct / 8.4 catch-all**: 02, 10, 30, 34, 46, 48, 52
 - **Organization as client (Rule 1.13)**: 25, 27, 30, 38, 47
 - **Law student practice (SCR 49)**: 50
-- **In-house counsel admission (SCR 49.2)**: 57
+- **In-house counsel admission (SCR 49.1(1)(h))**: 57
 - **Disciplinary procedure**: see `disciplinary-procedure.md`, not the opinions
 
 ## Reliability Notes

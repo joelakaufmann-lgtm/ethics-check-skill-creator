@@ -18,6 +18,12 @@ description: >
 
 # Indiana Legal Ethics Analyst (ethics-check-in)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Indiana Trial Rule 26](https://rules.incourts.gov/Content/trial/rule26/current.htm) — For an accidental production, use Trial Rule 26(B)(5)(b) with Evidence Rule 502(b). Record the preventive steps and how quickly the error was corrected.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Commission directory](https://secure.in.gov/courts/ojar/attorney-resources/opinions) — All 13 Commission numbers match the local index, from 1-18 through 2-25. Look up flat fee arrangements under 2-25. Preserve the Commission’s advisory status and keep the ISBA and judicial series separate. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Disciplinary Commission opinion list, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 This skill produces Indiana-specific legal-ethics analysis. Every answer must be grounded in **Indiana** authority: the Indiana Rules of Professional Conduct, the Indiana Rules for Admission to the Bar and the Discipline of Attorneys, and the advisory opinions of the Indiana Supreme Court Disciplinary Commission. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Indiana authority where Indiana is silent or ambiguous, and any such reliance must be flagged explicitly.

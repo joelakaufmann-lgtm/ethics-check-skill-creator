@@ -1,17 +1,11 @@
-# Washington Rules of Professional Conduct (RPC) — Full Text
+# Washington Rules of Professional Conduct (RPC)
 
-> **Source and provenance.** Text below was downloaded on 2026-09-27 from the Washington Courts official court-rules site (https://www.courts.wa.gov/court_rules/), one PDF per rule, and extracted from the PDFs' embedded text layer with `pdftotext -layout`. **No OCR was required**; no text was reflowed, paraphrased, or edited (form-feed page breaks and trailing whitespace were removed). Each rule block cites its source PDF. Bracketed amendment histories (e.g., "[Amended effective September 1, 2025.]") are part of the official text and should be preserved when quoting.
->
-> **Always confirm currency** against the source URL before relying on a rule in a filing: the Washington Supreme Court amends these rules by order, typically effective September 1 or on the date stated in the rule's bracketed history.
+[Washington Courts](https://www.courts.wa.gov/court_rules/?fa=court_rules.list&group=ga&set=RPC) · 67 PDFs retrieved December 20, 2026. Text layer in PDF reading order. Check original formatting, rule histories and [subsequent orders](orders.md).
 
-> **Scope note.** This file contains the **lawyer** RPC only. Washington also publishes separate rules for Limited License Legal Technicians (**LLLT RPC**) and Limited Practice Officers (**LPO RPC**) at the same site; they are **not** included here and are out of scope for this skill. Where the lawyer RPC cross-reference them (e.g., RPC 1.15A cmt. [22], RPC 5.8–5.10), read the cross-reference as pointing to authority not reproduced in this file.
->
-> **Numbering note.** Washington's terminology rule is split into **RPC 1.0A** (Terminology) and **RPC 1.0B** (Additional Washington Terminology). Trust-account duties are in **RPC 1.15A** (Safeguarding Property) and **RPC 1.15B** (Required Trust Account Records) — there is no RPC 1.15. RPC 2.2 is deleted; RPC 7.2, 7.4, and 7.5 are reserved. Comments marked "[Washington revision]" depart from the ABA Model Rule comment text.
-
-## Table of Contents
+## Table of contents
 
 - Fundamental Principles of Professional Conduct
-- Preamble: A Lawyer's Responsibilities; and Scope
+- Preamble and scope
 - RPC 1.0A — Terminology
 - RPC 1.0B — Additional Washington Terminology
 - RPC 1.1 — Competence
@@ -76,9 +70,7 @@
 - RPC 8.3 — Reporting Professional Misconduct
 - RPC 8.4 — Misconduct
 - RPC 8.5 — Disciplinary Authority; Choice of Law
-- Appendix — Guidelines for Applying Rule of Professional Conduct 3.6
-
----
+- Appendix · RPC 3.6 guidelines
 
 ## Fundamental Principles of Professional Conduct
 
@@ -120,6 +112,8 @@ compromise.
 January 1, 2023.]
 
 
+
+
 1
   These Fundamental Principles of the Rules of Professional Conduct are taken from the former
 Preamble to the Rules of Professional Conduct as approved and adopted by the Supreme Court in
@@ -132,7 +126,7 @@ alter any of the obligations expressly set forth in the Rules of Professional Co
 intended to affect in any way the manner in which the Rules are to be interpreted or applied.
 ```
 
-## Preamble: A Lawyer's Responsibilities; and Scope
+## Preamble and scope
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_PREAMBLEANDSCOPE.pdf
 
@@ -360,8 +354,6 @@ within their limited licensure. See Preamble Comment [6].
 
 [Adopted effective September 1, 1985; Amended effective September 1, 2006.]
 ```
-
-# Preliminary Materials and Terminology
 
 ## RPC 1.0A — Terminology
 
@@ -655,8 +647,6 @@ and related regulations; LLLT RPC 1.2, 1.5, 4.2, 4.3. See also RPC 5.10.
 
 [Comments adopted effective April 14, 2015; Amended effective June 4, 2019; January 1, 2023.]
 ```
-
-# Title 1 — Client-Lawyer Relationship
 
 ## RPC 1.1 — Competence
 
@@ -4753,8 +4743,6 @@ The government lawyer shall comply with Rule 4.3 in obtaining such information.
 [Comments adopted effective September 1, 2006; Amended effective April 14, 2015.]
 ```
 
-# Title 2 — Counselor
-
 ## RPC 2.1 — Advisor
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_02_01_00.pdf
@@ -5006,8 +4994,6 @@ third-party neutral and other parties is governed by Rule 4.1.
 
 [Comments adopted effective September 1, 2006.]
 ```
-
-# Title 3 — Advocate
 
 ## RPC 3.1 — Meritorious Claims and Contentions
 
@@ -5816,8 +5802,6 @@ by Rules 4.1 through 4.4.
 [Comments adopted effective September 1, 2006.]
 ```
 
-# Title 4 — Transactions With Persons Other Than Clients
-
 ## RPC 4.1 — Truthfulness in Statements to Others
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_04_01_00.pdf
@@ -6185,8 +6169,6 @@ relationship.
 
 [Comment 5 adopted effective April 14, 2015.]
 ```
-
-# Title 5 — Law Firms and Associations
 
 ## RPC 5.1 — Responsibilities of Partners, Managers, and Supervisory Lawyers
 
@@ -7121,8 +7103,6 @@ professional and ethical obligations.
 [Comment adopted effective April 14, 2015.]
 ```
 
-# Title 6 — Public Service
-
 ## RPC 6.1 — Pro Bono Publico Service
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_06_01_00.pdf
@@ -7509,8 +7489,6 @@ of retaliation.
 [Comments adopted effective September 1, 2006; Amended effective April 14, 2015;
 September 1, 2016; September 1, 2021.]
 ```
-
-# Title 7 — Information About Legal Services
 
 ## RPC 7.1 — Communications Concerning a Lawyer's Services
 
@@ -7946,8 +7924,6 @@ bribery or another crime, Rule 8.4(b) is implicated.
 
 [Comments adopted effective September 1, 2006.]
 ```
-
-# Title 8 — Maintaining the Integrity of the Profession
 
 ## RPC 8.1 — Bar Admission and Disciplinary Matters
 
@@ -8385,7 +8361,7 @@ to federal judges, administrative law judges, and tribal judges.
 January 1, 2023.]
 ```
 
-## Appendix — Guidelines for Applying Rule of Professional Conduct 3.6
+## Appendix · RPC 3.6 guidelines
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_Appendix.pdf
 

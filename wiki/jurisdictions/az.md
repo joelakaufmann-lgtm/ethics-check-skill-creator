@@ -3,15 +3,15 @@ type: Checklist
 title: Arizona
 description: Distinguish the 297 historical identifiers from court committee and unauthorized practice guidance.
 tags: [ethics, us, complete, az]
-generated: { by: Codex, at: 2026-12-17T08:13:37Z }
+generated: { by: Codex, at: 2026-12-21T17:50:08Z }
 sources:
-  - id: example-skills-ethics-check-az-build-notes
+  - id: example-skills-ethics-check-az-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-az/BUILD-NOTES.md
     title: Arizona build notes
-    pinpoint: Sources, edition and coverage
-    sha256: f6985b7b8de4d4e0966c8804cb153b4e56b7c0ccf51968eb5d0a38c9bbe4f4db
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 37f04ba3b41882579fc3dd79b244a62a5e496821d0cc775e5d49b2697a6595aa
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Arizona
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-az](../../example-skills/ethics-check-az/SKILL.md) · [Build notes](../../example-skills/ethics-check-az/BUILD-NOTES.md)
 
 Selected conduct, authorization and screening texts accompany 297 historical Bar identifiers. County counsel advice is limited to a 1920 Attorney General letter. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Arizona Supreme Court order R-23-0006](https://www.azcourts.gov/Portals/0/20/2023%20Rules/R-23-0006%20Final%20Rules%20Order.PDF?ver=ngfyu21SSvVoO1nCRz8u4g%3D%3D#page=3) — The historical ER 1.15 stops at (f). Read (g), ER 2.4(c) and Rule 43 for advance funds paid to neutrals or experts from January 1, 2024. The orders provide selected amendments. Obtain the full current rules separately.
+
+**Source basis.** Selected orders and 12 checked passages, ten advisory documents and a saved historical import. No consolidated conduct text.
+
+[Conduct orders](../../example-skills/ethics-check-az/references/conduct-orders.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -58,7 +66,7 @@ Conduct search terms follow this order — confidentiality, current-client confl
 
 | Subject | Local starting point |
 |---|---|
-| [Conduct](../../example-skills/ethics-check-az/references/rpc.md) | ER 1.0 · ER 1.5 · ER 1.15. Retrieve ERs 1.6 and 1.7 separately. |
+| [Conduct](../../example-skills/ethics-check-az/references/rpc.md) | ER 1.0 · ER 1.5 · ER 1.15. Obtain ER 1.6 separately. Check the [dated extracts for ER 1.7 and ER 1.15(g)](../../example-skills/ethics-check-az/references/conduct-orders.md) against the operative edition. |
 | [Admission and related materials](../../example-skills/ethics-check-az/references/admission-discipline.md) | Research outline |
 | [Discipline](../../example-skills/ethics-check-az/references/disciplinary-procedure.md) | Research outline |
 | [Opinion leads](../../example-skills/ethics-check-az/references/opinions-index.md) · [Opinion material](../../example-skills/ethics-check-az/references/opinions-full.md) | 1920 county counsel advice. No historical Bar texts. |
@@ -73,3 +81,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [California](ca.md) · [Nevada](nv.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Court committee proposals](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Proposed-Ethics-Opinions) — The court describes a 90-day comment period under Rule 42.1(h). Verify adoption before treating a proposal as committee advice. The historical ER 1.15 selection cannot answer a current trust question on its own.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-az/BUILD-NOTES.md#december-20-2026-source-review)

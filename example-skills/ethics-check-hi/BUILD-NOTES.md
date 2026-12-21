@@ -33,3 +33,23 @@ Run `tools/build_hi.py` and `tools/build_hi_opinions.py` on the dated local sour
 - Poppler extracted columns in reading order. The builders remove page furniture, restore the HRPC font’s ʻokina and add navigation headings. All three numbered sequences matched the contents. A separate whole-document comparison found equal normalized word counts by word after removing headings and page furniture. This check cannot establish reading order.
 - Compared the operative text of HRPC 1.6, 1.7 and 1.15 against separately cropped columns on PDF pages 22, 27 and 56, ignoring whitespace. Inspected the page images. Twelve opinions used PDF text. Tesseract OCR of seven scans (31, 32, 36, 40, 44, 47 and 48) was checked against all eight images. The reviewed transcripts include corrections to citations, date lines and reading order. Use the images for exact typography and signatures.
 - Tested retrieval for concurrent conflicts and the need for separate accounting rules. No independent legal review, exhaustive amendment search or full line-by-line comparison was performed.
+
+## December 20, 2026 source review
+
+**Publication.** [Trust accounting Rule 4(c)](https://www.courts.state.hi.us/wp-content/uploads/2024/09/rgta_ada.pdf#page=5) — The separate court publication measures six years from the later of completion of employment or the last account transaction. Check its record categories and amendments alongside HRPC 1.15 and RSCH 11. The separate publication remains external.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 1535 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1980 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 4883 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Disciplinary Board order DB No. 25-8001](https://dbhawaii.org/wp-content/uploads/250712-Order-Amending-DB-Rules-22-and-8b.pdf) — The order gives June 26, 2025 for Rules 8(b) and 22. The compilation gives October 23. Check the governing date and the strikeout on page 4. Court texts remain the December 12 browser editions.
+
+On December 20, 2026 the builders reproduced all five base files byte for byte from three manually saved court PDFs, the Board list, 19 opinion PDFs and reviewed OCR. The separately retrieved Board list matched the archived listing for all 22 entries, including the joint document and three deletions. The linked opinion PDFs were not downloaded again. No automated Judiciary requests were made. The [order review](references/order-review.md) maps all 57 conduct rules and distinguishes adoption, signature, filing, publication and effectiveness. The trust accounting publication and later Judiciary orders still require separate review.
+
+Run `python3 tools/replay.py ARCHIVE hi` with the saved materials under `ARCHIVE/hi/src`. Add the two Board publications named in the review to that directory. Run `python3 tools/build_western_refresh.py hi ARCHIVE/hi/src example-skills/ethics-check-hi/references --check`. Inspect the original deletion marks if the order or its hash changes.

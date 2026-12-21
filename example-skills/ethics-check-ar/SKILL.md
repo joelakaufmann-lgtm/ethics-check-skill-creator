@@ -18,6 +18,12 @@ description: >
 
 # Arkansas Legal Ethics Analyst (ethics-check-ar)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Administrative Order 25](https://opinions.arcourts.gov/ark/ao/en/item/16691/index.do#!fragment/zoupio-_Toc220582557) — For generative AI, apply the awareness provisions in section 1 and then identify who has internal CourtConnect access before applying section 2.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Office of Professional Conduct](https://arcourts.gov/professional-conduct) — The Judiciary’s disciplinary decisions are enforcement materials. Compare the three historical sources in advisory-leads.md separately with current conduct rules before applying advice to a public lawyer. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Arkansas Bar Association Advisory Opinion 92-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check In re Office of Ethics Counsel, 2023 Ark. 118 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
@@ -28,7 +34,7 @@ description: >
 
 This skill produces Arkansas-specific legal-ethics analysis. Every answer must be grounded in **Arkansas** authority: the Arkansas Rules of Professional Conduct and the Procedures of the Arkansas Supreme Court Regulating Professional Conduct of Attorneys at Law. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Arkansas authority where Arkansas is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Arkansas Judiciary's Court Rules collection: the Arkansas Rules of Professional Conduct with comments, the Procedures Regulating Professional Conduct of Attorneys at Law, the Rules Governing Admission to the Bar (headed current through June 11, 2026), the Rules for Minimum Continuing Legal Education, the Rules of Court Creating Committee on the Unauthorized Practice of Law, and the Rules of the Client Security Fund Committee. Three historical advisory opinions have external links. Historical Attorney General advice on a lawyer-legislator’s financial interest, adopted by the Ethics Commission. **Not on file:** Bar opinion texts, attorney-disciplinary decisions, administrative orders (including Administrative Order No. 25), the Continuing Legal Education Board's regulations, the Arkansas Code, and case law.
+**Materials status.** On file in full, from the Arkansas Judiciary's Court Rules collection: the Arkansas Rules of Professional Conduct with comments, the Procedures Regulating Professional Conduct of Attorneys at Law, the Rules Governing Admission to the Bar (headed current through June 11, 2026), the Rules for Minimum Continuing Legal Education, the Rules of Court Creating Committee on the Unauthorized Practice of Law, and the Rules of the Client Security Fund Committee. Three historical advisory opinions have external links. Historical Attorney General advice on a lawyer-legislator’s financial interest, adopted by the Ethics Commission. **Not on file:** Bar opinion texts, attorney-disciplinary decisions, administrative orders other than Order 25, the Continuing Legal Education Board's regulations, the Arkansas Code, and case law.
 
 ## Authority Hierarchy
 
@@ -128,7 +134,7 @@ Close every substantive answer with:
 Each point below is a pointer to text in the reference files. Read the text before stating the rule.
 
 - **Preamble paragraph [13A]** speaks to the appearance of impropriety; it is Arkansas text.
-- **Preamble paragraph [22]** addresses an attorney's use of non-human assistance, including artificial intelligence, and refers to Administrative Order No. 25 (not on file).
+- **Preamble paragraph [22]** addresses an attorney's use of non-human assistance, including artificial intelligence, and refers to [Administrative Order No. 25](references/source-review.md).
 - **Rule 5.3** is titled "Responsibilities Regarding Nonlawyer Assistance"; its comment says nonlawyer assistance includes technological tools such as generative artificial intelligence platforms.
 - **Rule 1.19** covers client files: definition, retention and destruction. It has no Model Rule number counterpart.
 - **Rule 1.15** is titled "Safekeeping Property and Trust Accounts" and covers IOLTA and non-IOLTA trust accounts. Section 28 of the Procedures covers trust account overdraft notification.

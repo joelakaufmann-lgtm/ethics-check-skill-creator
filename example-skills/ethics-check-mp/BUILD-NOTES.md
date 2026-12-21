@@ -103,3 +103,15 @@ The [advisory index](references/opinions-index.md) separates LSC program require
 ## Source recovery
 
 [Northern Mariana Islands Judiciary, Rule 5(d) announcement](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary confirms adoption. The Senate journal and House vote document the proposal. The signed February 12, 2026 order, operative language and exact effective date remain unverified. Read the separate Rule 3(1) and Guam reciprocity orders for their own purposes.
+
+## December 20, 2026 source review
+
+**Publication.** [Judiciary adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary reports adoption of Rule 5(d) in February 2026. The 2015 text stops at (c). Verify the signed order before describing the scope of lawyer assistance confidentiality. Rule 3(1) requires a separate incorporation check.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 3](references/rpc.md) · line 11 |
+| Current clients | [Rule 3](references/rpc.md) · line 11 |
+| Safekeeping | [Rule 3](references/rpc.md) · line 11 |
+
+Incorporation only. Check the applicable ABA text and local exceptions.

@@ -18,6 +18,12 @@ description: >
 
 # Missouri Legal Ethics Analyst (ethics-check-mo)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [RSMo 491.060](https://revisor.mo.gov/main/OneSection.aspx?section=491.060) — For attorney testimony start with subdivision (3), then check client consent and the precise exceptions. Evaluate the separate duty of confidentiality under Rule 4-1.6.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Formal opinion directory](https://mo-legal-ethics.org/formal-opinions-search/) — All 13 formal identifiers match the directory, 115 and 117–128. No 116 entry appeared. The directory does not validate the connector’s Rule 4 sequence. Verify the court text before quoting. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Missouri Advisory Committee formal opinions, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Missouri Advisory Committee formal opinions and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

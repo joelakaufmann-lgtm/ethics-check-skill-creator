@@ -3,15 +3,15 @@ type: Checklist
 title: Wyoming
 description: Check the funding source, judicial role and two dated versions of the trust-account rule.
 tags: [ethics, us, complete, wy]
-generated: { by: Codex, at: 2026-12-17T15:02:24Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-wy-build-notes
+  - id: example-skills-ethics-check-wy-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-wy/BUILD-NOTES.md
     title: Wyoming build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 39d67fddbbb03beb7bc4a6695c04ea5c17657e50ab4a6cf024a27aeb6e03d6c9
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: c518f2a540c4beda1a818509fba025282466dc332fedded151521b782f8a5688
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Wyoming
 document_kind: research-guide
@@ -31,6 +31,14 @@ opinions: Texts
 The skill includes one LSC funding opinion and a short judicial advisory extract. The county-client guide covers ten public bodies. The full county attorney letter and the State Bar series remain external. [Library entry](../../example-skills/README.md)
 
 > **Open question.** The two LSC sources give different May 2017 dates for AO-2017-003. Use the identifier until the signed document resolves them.
+
+## U.S. rebuild
+
+[Wyoming Supreme Court Rule 1.15 order](https://www.wyocourts.gov/app/uploads/2026/07/Order-amending-Rule-1.15-of-the-Rules-of-Prof-Conduct-July-2026.pdf?v=1784914108) — The September 21, 2026 version names the Wyoming Foundation for Civil Justice. Rule 6.1(b) changed separately on August 17. The opinion collection remains limited to specific sources.
+
+**Source basis.** Six fresh court sources, four separate orders and targeted advisory comparisons.
+
+[Court order comparison](../../example-skills/ethics-check-wy/references/order-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -80,3 +88,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Arkansas](ar.md) · [Colorado](co.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Court compilation, p. 1](https://www.wyocourts.gov/app/uploads/2026/06/WY-Rules-Prof-Conduct-Eff.-9-21-26.pdf?v=1786719132) — Both the court contents and the local rule file distinguish two versions of 1.15 at September 21, 2026. For September 20 start with the earlier text. For September 21 start with the replacement. Check 1.15A and later orders separately.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-wy/BUILD-NOTES.md#december-20-2026-source-review)

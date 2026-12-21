@@ -151,7 +151,7 @@ Fill in every `<PLACEHOLDER>` with state-specific content before saving SKILL.md
 | `<COURT_RULES_SHORT>` | SCR | Cal. R. Ct. Title 9 |
 | `<DISCIPLINARY_PROCEDURE_NAME>` | Disciplinary Rules of Procedure | State Bar Court Rules of Procedure |
 | `<ETHICS_COMMITTEE_NAME>` | State Bar of Nevada Standing Committee on Ethics and Professional Responsibility | State Bar of California Standing Committee on Professional Responsibility and Conduct (COPRAC) |
-| `<IOLTA_RULE>` | SCR 78.5 | Cal. Bus. & Prof. Code § 6211; Cal. R. Prof. Conduct 1.15 |
+| `<IOLTA_RULE>` | SCR 217 and 78(1)(a), check order history | Cal. Bus. & Prof. Code § 6211; Cal. R. Prof. Conduct 1.15 |
 | `<IOLTA_NAME>` | IOLTA | IOLTA |
 | `<ADMISSIONS_RULE>` | SCR 49 et seq. | Cal. R. Ct. 9.3–9.49 |
 | `<PHV_RULE>` | SCR 42 | Cal. R. Ct. 9.40 |

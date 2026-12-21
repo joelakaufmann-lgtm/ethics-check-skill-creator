@@ -86,3 +86,15 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Coverage reconciliation
 
 [Legal Services Corporation, Office of Legal Affairs, AO-2014-008 (2014)](https://www.lsc.gov/sites/default/files/LSC/pdfs/AO-2014-008.pdf) — Identify where the program would provide legal services. Check current funding terms and Part 1626 before relying on the 2014 advice. Verify HCR 104 and its incorporated edition separately. No territorial advisory series is included. The LSC opinion file is under CC BY-SA 4.0.
+
+## December 20, 2026 source review
+
+**Publication.** [High Court Rule 104](https://asbar.org/high-court-rules/) — The published text names the ABA Model Rules without a dated edition. Check the incorporating authority for the event date. Legal Services Corporation advice on a funded program does not resolve the local edition.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [HCR Rule 104](references/rpc.md) · line 85 |
+| Current clients | [HCR Rule 104](references/rpc.md) · line 85 |
+| Safekeeping | [HCR Rule 104](references/rpc.md) · line 85 |
+
+Incorporation only. Confirm the ABA edition.

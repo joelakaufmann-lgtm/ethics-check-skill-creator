@@ -6,18 +6,24 @@ Start here before quoting from a snapshot. Each entry links to the files needed 
 
 ## Conflicting or incomplete records
 
-- **[Georgia](../jurisdictions/ga.md)** — Resolve the two dates on the research copy of 24-1 against the final Georgia Reports version.
-- **[Hawaiʻi](../jurisdictions/hi.md)** — The Board’s effective dates differ across records. The opinion index also flags competing descriptions of the weight of formal opinions. [See the comparison](../topics/opinions.md).
+- **[Georgia](../jurisdictions/ga.md)** — Obtain the court copy of FAO 13-1 and check the scanned attachment to 16-2 before quoting either.
+- **[Hawaiʻi](../jurisdictions/hi.md)** — Check the effective dates for Board Rules 8(b) and 22 and the conflicting accounts of the weight of formal opinions. [See the comparison](../topics/opinions.md).
+- **[Louisiana](../jurisdictions/la.md)** — Obtain a dated, executed copy before assigning an effective date to the Appendix A order.
 - **[Maine](../jurisdictions/me.md)** — The Board’s current page for Opinion 221 lacks the body. Four archive copies match. Confirm later treatment with the Commission before relying on it.
 - **[Maryland](../jurisdictions/md.md)** — The 227th and 228th orders print different language in Rule 19-728(c) about motions. Check the operative text, errata and case orders before computing response time.
-- **[Nebraska](../jurisdictions/ne.md)** — Two index rows for 81-1 name different subjects, but the saved texts match. [Compare both records](../topics/opinions.md) before citing either.
-- **[Nevada](../jurisdictions/nv.md)** — The skill’s IOLTA and audit citations conflict with its saved Supreme Court rules. [Compare the referenced provisions](../topics/client-funds.md) before relying on those numbers.
+- **[Massachusetts](../jurisdictions/ma.md)** — Resolve the Board’s 2022 heading and 2024 index dates against amendment orders for the relevant period.
+- **[Nebraska](../jurisdictions/ne.md)** — Both publisher PDFs for 81-1 address nonprofit membership. Seek a corrected source for the [foreclosure summary](../topics/opinions.md).
+- **[Nebraska](../jurisdictions/ne.md)** — For historical discovery disputes verify which version of § 6-326 governed the event. The print export and current rule page have different cutoffs.
+- **[Nevada](../jurisdictions/nv.md)** — The signed ADKT 538 repeals 78.5. Its signature and filing dates differ and references survive in other rules. Check [trust account provisions](../topics/client-funds.md) before citing them.
+- **[New South Wales (Australia)](../jurisdictions/aus-nsw.md)** — The Application Act page returned 25 December 2026 before that date. Confirm the version for the conduct date against the register history and commencement instruments.
 - **[New York](../jurisdictions/ny.md)** — The 2018 discipline text omits the 2021 confidentiality amendment. [Review editions](../topics/editions.md) before quoting the local copy.
 - **[Northern Mariana Islands](../jurisdictions/mp.md)** — The signed Rule 5(d) order is missing. The examination order and the admission volume use different numbers for local essays. [Compare the two citations](../topics/editions.md).
 - **[Oklahoma](../jurisdictions/ok.md)** — Two Oklahoma Bar pages use 242 and 242-2 for different subjects. Match the actual question and original opinion before treating a suffix as a revision.
+- **[Pennsylvania](../jurisdictions/pa.md)** — Does a later consolidation incorporate all the related amendments? Compare Rules 102, 201 and 219 with the orders.
 - **[Rhode Island](../jurisdictions/ri.md)** — The date listed for 2025-15 differs from the date in the document. Verify both before citing.
 - **[South Carolina](../jurisdictions/sc.md)** — For a charging lien, who controlled the proceeds and when did they reach the client or agent? Check the November 12, 2026 amendment to Comment 4 before relying on older guidance.
 - **[U.S. Virgin Islands](../jurisdictions/vi.md)** — Rule 207.2 and the Supreme Court page identify the Board on Professional Responsibility. A general Judiciary page describes a Bar committee. Confirm the current body and filing route directly.
+- **[United Arab Emirates (onshore)](../jurisdictions/are-onshore.md)** — Article 4 includes a month in Arabic and omits it in English. The portal gives 15 March 2025. Confirm the text in Gazette 793 and any corrections.
 - **[Vermont](../jurisdictions/vt.md)** — Which edition governed the event? Check the 2022 confidentiality and pooled-account changes and the 2026 changes to A.O. 9. Keep the January 1, 2027 admission changes separate until effective.
 - **[West Virginia](../jurisdictions/wv.md)** — The date recorded for the 2012 vacatur differs from the order. Confirm the entry date against the Board record.
 - **[Wyoming](../jurisdictions/wy.md)** — The two LSC sources give different May 2017 dates for AO-2017-003. Use the identifier until the signed document resolves them.

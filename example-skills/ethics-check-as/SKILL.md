@@ -14,6 +14,8 @@ description: >
 
 # American Samoa Legal Ethics Analyst (ethics-check-as)
 
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [High Court Rule 104](https://asbar.org/high-court-rules/) — The published text names the ABA Model Rules without a dated edition. Check the incorporating authority for the event date. Legal Services Corporation advice on a funded program does not resolve the local edition. Check the topic table and applicable edition before quoting.
+
 **Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for Legal Services Corporation, Office of Legal Affairs, AO-2014-008 (2014). Check the scope, dates and remaining gaps before citing the material.
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving American Samoa High Court Rule 104, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.

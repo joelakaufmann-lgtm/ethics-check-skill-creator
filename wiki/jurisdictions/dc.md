@@ -3,15 +3,15 @@ type: Checklist
 title: District of Columbia
 description: Check Rule XI against its amendments and use Rule 49 guidance for unauthorized practice.
 tags: [ethics, us, complete, dc]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
 sources:
-  - id: example-skills-ethics-check-dc-build-notes
+  - id: example-skills-ethics-check-dc-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-dc/BUILD-NOTES.md
     title: District of Columbia build notes
     pinpoint: Sources, edition and coverage
-    sha256: 1ae31195b82589656d19b83fa9c7b7e5bd96319be262078340e76746e42f9e5a
-    last_checked: 2026-12-16
+    sha256: a4809ea2e4df8806e5b859eccf5f1eacf589e0ca0794aa62f7fa59cfbdb37e30
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: District of Columbia
 document_kind: research-guide
@@ -67,3 +67,9 @@ The preceding reuse check records the earlier search. Use the [latest review](..
 [Check similar skill codes](../topics/skill-codes.md) · [Finding an ethics opinion you can verify](../topics/opinions.md) · [Choose, use or refresh a skill](../topics/using-the-skills.md)
 
 [Michigan](mi.md) · [Rhode Island](ri.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Rule XI § 8](https://dcbar.org/about/who-we-are/rules-and-bylaws/rules-governing-the-district-of-columbia-bar/rule-xi-disciplinary-proceedings) — The Bar publication and 2016 extract agree on the 20-day petition answer period in § 8(e), subject to extension. Check service under § 8, default under (f) and controlling court orders before calculating a date. Other sections remain unreconciled.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-dc/BUILD-NOTES.md#december-20-2026-source-review)

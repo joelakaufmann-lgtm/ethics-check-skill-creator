@@ -6,6 +6,8 @@ Opinions of the Lawyers' Advisory Committee, whose members the list page describ
 
 **How to use.** Find candidate opinions here, then read each in full in `opinions-full.md` (section `## Opinion NN-N`). The "Question presented" column is the text the list page shows for the row, cut at about 400 characters where long; it is a finding aid, not a substitute for the opinion. Rows are in the site's order, newest first. Two numbers appear twice on the list, each time with a different file; the second row carries the file name.
 
+**December 20, 2026 correction.** Both PDFs labeled 81-1 address nonprofit membership. The publisher’s foreclosure summary is preserved below for identification only. Do not cite it as a holding of either PDF. See the [comparison](../BUILD-NOTES.md#december-20-2026-source-review).
+
 **Currency warning printed on the list page:** "Please note that the Lawyer's Rules of Professional Conduct was revised effective September 1, 2005. Opinions before the revision have not necessarily been revised to fit the current Rules." The site gives no per-opinion status (withdrawn, superseded), so none is recorded here. Opinions are advisory.
 
 | Opinion | Year | Text | Question presented (as listed) | File |

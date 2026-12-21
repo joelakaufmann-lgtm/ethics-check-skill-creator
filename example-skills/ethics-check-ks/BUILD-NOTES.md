@@ -62,3 +62,23 @@ The limited reuse basis for these official rulings or court enactments is the go
 ## Advisory opinion review
 
 [Kansas Commission on Governmental Standards and Conduct 1997-15](https://www.kansas.gov/kpdc-opinion/opinion/view/971) — Two historical local-conflict opinions concern a city attorney’s law partner and a municipal judge’s continuing firm work. Check which person or firm contracts with the city and distinguish statutory disclosures from professional or judicial disqualification. Consult KBA texts separately.
+
+## December 20, 2026 source review
+
+**Publication.** [Rule 240 history](https://kscourts.gov/KSCourts/media/KsCourts/Rules/Rule-240-Prefatory-Rule.pdf?ext=.pdf#page=1) — The court identifies January 1, 2021 as the renumbering of 226 to 240 without amendment. Carry that mapping into older opinions, then check the individual KRPC provision for later amendments.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [KRPC 1.6](references/rpc.md) · line 817 |
+| Current clients | [KRPC 1.7](references/rpc.md) · line 1107 |
+| Safekeeping | [KRPC 1.15](references/rpc.md) · line 2533 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[K.S.A. 60-426a](https://ksrevisor.gov/statutes/chapters/ch60/060_004_0026a.html) — Read the privilege in 60-426 before applying the waiver provisions in 60-426a. Check the scope of a party agreement and any court order.
+
+The fresh 712-page 2026 court rulebook reproduced the saved extracts. The compilation ends January 1, 2026. The additional two Revisor sections include the statutory history and exclude annotations.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Identify the communication, client and any exceptions. Record who received the information, where the disclosure occurred and what was done to correct an inadvertent disclosure. Check subsequent court-rule orders separately.

@@ -19,6 +19,12 @@ description: >
 
 # North Dakota Legal Ethics Analyst (ethics-check-nd)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Evidence Rule 502](https://www.ndcourts.gov/legal-resources/rules/ndrev/502) — Check the organizational client and representative definitions before assessing privilege. Civil Rule 26 separately governs discovery and trial preparation.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Court Rule 1.15](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-15) — The April 1, 2026 date and paragraph (a) match the local text. Follow (f) for accounts and (h) for records. The 359 topical references resolve to 226 distinct PDF addresses. Group repeated links before counting advice and check the original heading and date before translating a rule number. File identity alone cannot establish opinion status. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving State Bar opinion directory, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check North Dakota 2002-01 under Rule 1.15 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

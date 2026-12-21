@@ -59,3 +59,23 @@ The repository’s `tools/build_central_advisories.py` uses Poppler and verifies
 ## Opinion reuse review
 
 [Fuston, 343 So. 3d 1118 (Ala. 2021)](https://law.justia.com/cases/alabama/supreme-court/2021/1180875.html) — Two Alabama Supreme Court decisions reproduce the Bar’s informal advice in context. Read the February 2017 reply on Rule 1.16 with the court’s rejection of the supermajority clause, and the February 1999 reply in Waverlee against the specific arbitration facts. The judicial texts are included as government edicts. The 141 formal listings remain links only.
+
+## December 20, 2026 source review
+
+**Comparison.** [Bar Opinion 2008-03](https://www.alabar.org/assets/2019/02/2008-03-1.pdf#page=3) — The indexed PDF addresses holding advance flat fees in IOLTA until earned. Verify later treatment before applying it. The 141 formal entries are locators. The two informal letters reproduced in court materials belong to a different series. Require the actual formal document and later treatment before stating its advice.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 914 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1142 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 2559 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Evidence Rule 502](https://judicial.alabama.gov/docs/library/rules/ev502.pdf) — Separate a lawyer’s duty of confidentiality from evidentiary privilege and the procedure for claiming protection after production under Civil Rule 26.
+
+Rebuilt from three judicial library indexes and 114 PDFs, including forms and appendices. The two additional rules end before the advisory and committee notes. The 141 opinion records do not establish the status of a particular opinion.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For email copied to a third party, identify that person’s role and the reason for disclosure. Check the definitions and exceptions in Rule 502 before assessing waiver. Follow Rule 26 for the production dispute.

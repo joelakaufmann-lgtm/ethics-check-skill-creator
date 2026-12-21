@@ -18,6 +18,12 @@ description: >
 
 # Mississippi Legal Ethics Analyst (ethics-check-ms)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Mississippi Civil Rule 26](https://courts.ms.gov/research/rules/msrulesofcourt/2026-07-01%20Rules%20of%20Civil%20Procedure%20with%20Advisory%20Committee%20Notes%20(with%20Forms%206-8%20attached).pdf) — For withheld material use 26(b)(6)(A). If production has already occurred, follow the notice, retrieval and preservation provisions in (B).
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Court PDF, p. 74](https://courts.ms.gov/research/rules/msrulesofcourt/rules_of_professional_conduct.pdf#page=74) — Rule 2.4 on third-party neutrals occurs in the court text and explains the 57 body headings against 56 table entries. Include 2.4 in neutral-role research and check later amendments independently. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Mississippi court discussion of Ethics Opinion 80, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Mississippi Bar Opinion 267 in The Mississippi Lawyer and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

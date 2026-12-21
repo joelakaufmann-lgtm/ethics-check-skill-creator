@@ -19,6 +19,12 @@ description: >
 
 # Maine Legal Ethics Analyst (ethics-check-me)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Maine Evidence Rule 502](https://www.courts.maine.gov/rules/text/mr_evid_only_2018-06-29.pdf) — For shared communications, check the persons covered by Rule 502 and the exceptions. Civil Rule 26 separately addresses inadvertent production.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Board Opinion 206](https://www.mebaroverseers.org/attorney_services/opinion.html?id=469412) — The Board confirms vacatur by 211 on December 12, 2012. The index flags 121, 126, 146, 206 and 214 as vacated. Keep the archival copy of 221 separate from live authority. Later treatment of 221 and attachment rights remain open. Check the topic table and applicable edition before quoting.
+
 **Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for Maine Board of Overseers of the Bar, Commission index. Check the scope, dates and remaining gaps before citing the material.
 
 This skill produces Maine-specific legal-ethics analysis. Every answer must be grounded in **Maine** authority: the Maine Rules of Professional Conduct, the Maine Bar Rules, the Maine Bar Admission Rules and the opinions of the Professional Ethics Commission. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Maine authority where Maine is silent or ambiguous, and any such reliance must be flagged explicitly.

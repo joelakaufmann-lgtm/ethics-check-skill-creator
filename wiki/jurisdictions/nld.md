@@ -3,15 +3,15 @@ type: Checklist
 title: Netherlands
 description: Compare the local deken, Dutch conduct materials and the appeal record.
 tags: [ethics, international, text-edition, nld]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-nld-build-notes
+  - id: example-skills-ethics-check-nld-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-nld/BUILD-NOTES.md
     title: Netherlands build notes
     pinpoint: Sources, edition and coverage
-    sha256: b1d7d8982f5db898ee217e41e23c85d238534d5def8c0b59a1c0bfc1d1cfd37c
-    last_checked: 2026-12-18
+    sha256: b6f9ffd3ef17feaefa2dc9a9467d8e2ff6e6158d317eba2df660003a3ad566db
+    last_checked: 2026-12-20
   - id: references-international-nld
     kind: authorised-local
     resource: ../references/international/nld.md
@@ -55,7 +55,7 @@ Compare the local deken, Dutch conduct materials and the appeal record. [Scope a
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The Dutch Bar announcement identifies the revised explanation to rule 3 and its effective date. The full amendments remain outstanding. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 1 of 3)](../../example-skills/ethics-check-nld/references/admission-discipline-1.md) · admission-discipline · advocaten
 - [Netherlands - advocaten: Advocatenwet, Voda, Roda, disciplinary procedure and admission rules (verbatim) (part 2 of 3)](../../example-skills/ethics-check-nld/references/admission-discipline-2.md) · admission-discipline · advocaten
@@ -68,6 +68,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Netherlands - advocaten: dekens Wwft recommendations and letters (verbatim)](../../example-skills/ethics-check-nld/references/opinions-full.md) · opinions · advocaten
 - [Index of NOvA algemene raad decisions, related court rulings and dekens Wwft letters](../../example-skills/ethics-check-nld/references/opinions-index.md) · opinions · advocaten
 - [Netherlands - advocaten: beroepsgeheim, verschoningsrecht and Wwft (verbatim)](../../example-skills/ethics-check-nld/references/privilege-aml.md) · privilege-aml · advocaten
+- [Gedragsregel 3 · Confidentiality commentary](../../example-skills/ethics-check-nld/references/publication-check.md) · source-review · advocaten
 
 **Not bundled.** 7 items are listed in the [build notes](../../example-skills/ethics-check-nld/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

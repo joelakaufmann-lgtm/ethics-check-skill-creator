@@ -3,15 +3,15 @@ type: Checklist
 title: Alabama
 description: Distinguish two informal letters from the 141 formal listings.
 tags: [ethics, us, complete, al]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-al-build-notes
+  - id: example-skills-ethics-check-al-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-al/BUILD-NOTES.md
     title: Alabama build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 712e55cb25227e976ea3900eeb10e8575bdad6af4342cee02dc82f34159b071e
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: c9ebc1ec67fdc0e14f8d41184ff44d06cfacf5a340df2b618705aac47fbc0a74
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Alabama
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-al](../../example-skills/ethics-check-al/SKILL.md) · [Build notes](../../example-skills/ethics-check-al/BUILD-NOTES.md)
 
 The court materials include conduct, discipline and admission rules and two informal ethics letters. The 141 formal opinions are indexed only. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Evidence Rule 502](https://judicial.alabama.gov/docs/library/rules/ev502.pdf) — Separate a lawyer’s duty of confidentiality from evidentiary privilege and the procedure for claiming protection after production under Civil Rule 26.
+
+**Source basis.** Rebuilt from three judicial library indexes and 114 PDFs, including forms and appendices. The two additional rules end before the advisory and committee notes. The 141 opinion records do not establish the status of a particular opinion.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-al/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -59,3 +67,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Alaska](ak.md) · [Delaware](de.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Bar Opinion 2008-03](https://www.alabar.org/assets/2019/02/2008-03-1.pdf#page=3) — The indexed PDF addresses holding advance flat fees in IOLTA until earned. Verify later treatment before applying it. The 141 formal entries are locators. The two informal letters reproduced in court materials belong to a different series. Require the actual formal document and later treatment before stating its advice.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-al/BUILD-NOTES.md#december-20-2026-source-review)

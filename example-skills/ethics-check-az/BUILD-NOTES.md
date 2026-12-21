@@ -54,3 +54,27 @@ Rebuild this supplement separately with `python3 -I tools/build_west26.py SOURCE
 ## Advisory opinion review
 
 [Arizona Attorney General, June 17, 1920, pp. 144–145](https://archive.org/download/biennialreporta11offigoog/biennialreporta11offigoog.pdf#page=155) — The county attorney letter concerns protecting public funds and identifying the client. Use it only for history. Practice authority and screening are dated January 2021. Verify all three imported Ethical Rules and obtain current committee opinions separately.
+
+## December 20, 2026 source review
+
+**Publication.** [Court committee proposals](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Proposed-Ethics-Opinions) — The court describes a 90-day comment period under Rule 42.1(h). Verify adoption before treating a proposal as committee advice. The historical ER 1.15 selection cannot answer a current trust question on its own.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | External ER 1.6 |
+| Current clients | [ER 1.7](references/conduct-orders.md) · line 29 |
+| Safekeeping | [ER 1.15](references/rpc.md) · line 76 |
+
+Read the dated conflict order separately. Supplement the historical safekeeping selection with [ER 1.15(g) in R-23-0006](references/conduct-orders.md) and verify the current edition.
+
+## U.S. rebuild
+
+[Arizona Supreme Court order R-23-0006](https://www.azcourts.gov/Portals/0/20/2023%20Rules/R-23-0006%20Final%20Rules%20Order.PDF?ver=ngfyu21SSvVoO1nCRz8u4g%3D%3D#page=3) — The historical ER 1.15 stops at (f). Read (g), ER 2.4(c) and Rule 43 for advance funds paid to neutrals or experts from January 1, 2024. The orders provide selected amendments. Obtain the full current rules separately.
+
+On December 20, 2026 we fetched 16 effective orders, an intermediate order requesting comment, and ten committee documents from the court. The [order inventory and selected text](references/conduct-orders.md) links every source and records SHA-256 hashes. It includes twelve extracts from nine final orders. The [court amendment digest](https://www.azcourts.gov/rules/rule-amendments-from-recent-rules-agenda-s) helped locate orders. It cannot establish a complete amendment history.
+
+- Signed orders R-23-0018 and R-24-0003 both label different text ER 1.4(d). The extracts preserve the duplication for review. Verify current numbering before citing either paragraph.
+- We checked all twelve extracts against page images. The builder removes struck punctuation from ER 1.7, struck language from ERs 1.16 and 8.3 and replaced text in Rule 42.1(h), (i) and (k). It joins Rule 43(a) across pages without the editorial footnote. Check unchanged provisions separately. For ER 1.6 the orders point to comments and leave the operative paragraphs external.
+- The ten committee files covered twelve file numbers, including one joint document. Their first pages matched the identifiers. Confirm the current index, court disposition and reconsideration history, particularly for EO-19-0010. We added original topic labels only. The State Bar inventory and the earlier limits on reproduction remain unchanged.
+- The existing Arizona builder reproduced Rules 31–31.3, 35 and the Rule 55 selection from fresh copies of R-20-0034 and R-25-0024, plus the Attorney General letter from the saved 1919–1920 report. The 2020 order has two court URLs with distinct PDF hashes. Use the copy specified by each builder.
+- Run `python3 tools/build_arizona_refresh.py SOURCE example-skills/ethics-check-az/references --check` using the 27 filenames in the order inventory. For the existing admission, screening and Attorney General references use the separately pinned inputs in `tools/build_west26.py`. The three undated ER imports remain historical.

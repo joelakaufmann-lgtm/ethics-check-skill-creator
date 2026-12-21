@@ -48,3 +48,23 @@ The rules site's home page states: "The rules published here are current as of A
 ## December 16, 2026 source check
 
 [Disciplinary Commission opinion list](https://www.in.gov/courts/ojar/attorney-resources/opinions) — All 13 Commission identifiers match the court list. Confirm the issuer before applying those opinions. For an ISBA citation, use the separate Legal Ethics Committee index and obtain the text independently.
+
+## December 20, 2026 source review
+
+**Comparison.** [Commission directory](https://secure.in.gov/courts/ojar/attorney-resources/opinions) — All 13 Commission numbers match the local index, from 1-18 through 2-25. Look up flat fee arrangements under 2-25. Preserve the Commission’s advisory status and keep the ISBA and judicial series separate.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 361 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 437 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 987 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Indiana Trial Rule 26](https://rules.incourts.gov/Content/trial/rule26/current.htm) — For an accidental production, use Trial Rule 26(B)(5)(b) with Evidence Rule 502(b). Record the preventive steps and how quickly the error was corrected.
+
+Replayed the saved court pages and Commission materials. Court-site terms remain unresolved for automated collection. The additional discovery and evidence texts are Descrybe transcriptions of the published rules. Check the originals for quotations.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Separate the effect of a private agreement from an agreement incorporated into a court order. Verify the effective date of the forum’s rule and the underlying privilege before assuming any protection.

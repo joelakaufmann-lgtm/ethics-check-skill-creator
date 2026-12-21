@@ -22,7 +22,7 @@ Use [the creator](SKILL.md) to build a skill from official materials, or choose 
 
 The [international library](example-skills/INTERNATIONAL.md) contains **45 guides for 22 markets** covering the United Kingdom, Germany, France, China (mainland), Singapore, Japan, the United Arab Emirates, the Cayman Islands, the British Virgin Islands, Luxembourg, the Netherlands, Belgium, Switzerland, Hong Kong (SAR of China), Australia, Canada, Brazil, New Zealand, Ireland, India, South Korea and South Africa.
 
-Select the local regulator, legal system and professional branch before looking up a duty. Since December 18, 2026 each guide is a text edition. It bundles source texts collected that day, where they could be retrieved, with the publisher, edition as printed and rights status in every file. The [coverage table](docs/international-coverage.md) shows what each guide holds and the [hand-download list](docs/international-hand-downloads.md) shows what refused automated access. **A bundled text is a dated copy. Check the official publication before relying on it.**
+Select the local regulator, legal system and professional branch before looking up a duty. Each guide bundles dated source texts where retrieval was possible, with the publisher, edition as printed and rights status in every file. The [December 20 update](docs/international-source-update.md) covers 21 guides. The [coverage table](docs/international-coverage.md) shows what each guide holds and the [hand-download list](docs/international-hand-downloads.md) shows what refused automated access. **A bundled text is a dated copy. Check the official publication before relying on it.**
 
 **Rights.** No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The maintainer chose to include the texts in this free public library and to seek permission afterwards. [Draft requests](docs/permission-requests/README.md) are on file and none has been sent. A publisher that wants its text removed can open an issue. Disciplinary decisions that name individuals are indexed without their text.
 
@@ -39,6 +39,8 @@ python3 scripts/package_skill.py outputs/review/ethics-check-hkg outputs/package
 The standalone creator includes all profiles, the [access log](references/international-sources.csv), templates and builder. Links into `example-skills/` refer to the repository checkout. Use Python 3.10 or newer and install PyYAML for packaging.
 
 ### United States
+
+[50-state rebuilds](wiki/rebuild/index.md) · [December 20 source review](docs/us-source-review.md) · [Nevada rebuild](example-skills/ethics-check-nv/BUILD-NOTES.md) · [Remaining work](docs/us-source-improvement.md)
 
 The U.S. library covers all 50 states, D.C. and five territories. Each has an installable skill rated **Complete by category**.
 
@@ -105,7 +107,7 @@ The preceding review added these five collections.
 | [Alabama](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/al.md) | Two informal Bar letters in Supreme Court decisions. The formal series remains an index. |
 | [Florida](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/fl.md) | Three court-approved advisories on unlicensed practice only, plus admission rules. |
 | [New York](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/ny.md) | 45 historical NYCLA questions and answers from a 1919 printing, 15 statutory sections and Board of Law Examiners rules. No modern opinion series. |
-| [North Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/nc.md) | 48 adopted formal opinions, 54 disciplinary rules and 29 admission and related rules. Retain attribution. |
+| [North Carolina](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/nc.md) | 49 adopted formal opinions, 54 disciplinary rules and 29 admission and related rules. Retain attribution. |
 | [Oregon](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/jurisdictions/or.md) | 194 formal opinions. Use only for informational, noncommercial purposes and preserve the entire State Bar notice with each copy or excerpt. |
 
 The [earlier review of 47 skills](https://joelakaufmann-lgtm.github.io/ethics-check-skill-creator/#/coverage/index.md) moved nine to Complete.
@@ -239,7 +241,7 @@ The meta-skill flags OCR uncertainty and missing categories where it can detect 
 
 ## Scope and Limitations
 
-International sources were reviewed on December 12, 2026 and texts were collected on December 18, 2026. U.S. snapshots have independent dates and limitations. Check each applicable edition and subsequent amendments. The [roadmap](ROADMAP.md) identifies work still needed, including specialist federal practice regimes.
+International source research began December 12, 2026. The December 18 text editions include [updates to 21 guides on December 20](docs/international-source-update.md). U.S. snapshots have independent dates and limitations. Check each applicable edition and subsequent amendments. The [roadmap](ROADMAP.md) identifies work still needed, including specialist federal practice regimes.
 
 ---
 
@@ -266,6 +268,10 @@ If you are not sure whether a particular set of source materials, a particular t
 ---
 
 ## Version
+
+**December 21, 2026** — Reconciled the wiki history and restored missing snapshots. Added checks for the history and packaged builder dependencies. The reader now preserves links to specific sections and filters international text editions.
+
+**December 20, 2026** — Rebuilt or supplemented [all 50 state skills](wiki/rebuild/index.md) after the Nevada pilot, checked [56 U.S. jurisdictions](docs/us-source-review.md) and updated [21 international guides](docs/international-source-update.md). Each state record identifies which editions and supplements were checked.
 
 **December 18, 2026** — Added New Zealand, Ireland, India, South Korea and South Africa. Converted all 45 international guides to text editions with source texts collected by automated download. No publisher permission has been obtained. See the [coverage table](docs/international-coverage.md).
 

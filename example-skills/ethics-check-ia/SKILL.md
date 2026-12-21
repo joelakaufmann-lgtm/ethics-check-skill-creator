@@ -19,6 +19,12 @@ description: >
 
 # Iowa Legal Ethics Analyst (ethics-check-ia)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Evidence rules, chapter 5](https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/5.pdf) — For an unintended disclosure, start with 5.501 and the source of the privilege. Read 5.502 with Civil Rule 1.503(5)(b) for waiver and notice.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Court rules chapter 32](https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/32.pdf) — The published PDF matched the archived source byte for byte. For a former or current government lawyer check 32:1.11 and its interaction with 32:1.10, alongside 32:1.7. Verify any later order before applying the historical county attorney advice to a current conflict. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Iowa Court Rules Chapter 38, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Iowa Supreme Court Attorney Disciplinary Board v. Willey, No. 21-0214, pp. 9–10 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

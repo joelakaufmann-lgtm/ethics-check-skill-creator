@@ -1,6 +1,6 @@
 # Illinois Registration and Discipline of Attorneys (Illinois Supreme Court Rules, Article VII, Part B)
 
-**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current November 19, 2026", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules (https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf), retrieved 2026-12-09.
+**Source:** Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current December 16, 2026", linked from https://www.illinoiscourts.gov/rules/supreme-court-rules (https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf), retrieved 2026-12-20.
 
 **Extraction:** embedded PDF text via `pdftotext -layout`. No OCR. Rule text, comments and amendment histories are verbatim; only page numbers and page breaks were removed, and `## Rule` markers were added above each rule heading.
 
@@ -564,7 +564,7 @@ services as otherwise allowed pursuant to paragraph (k) of this rule.
          the attorney shall be closed and any proceeding against the attorney shall be dismissed. The
          Administrator may resume such investigations pursuant to Commission Rule 54 and may
          initiate additional investigations and proceedings of the attorney as circumstances warrant.
-         The permanently retired attorney shall notify other jurisdictions in which the he or she is
+         The permanently retired attorney shall notify other jurisdictions in which he or she is
          licensed to practice law of his or her permanent retirement in Illinois. The permanently
          retired attorney may not reactivate a license to practice law or obtain a license to practice
          law in any other jurisdiction.
@@ -635,67 +635,87 @@ state the reason why no such account is required.
     responsibility credit and to provide the attorney with results of the self-assessment and
 
 
-   resources for the attorney to use to address any issues raised by the self-assessment. All
-   information related to the self-assessment shall be confidential, except for the fact of
-   completion of the self-assessment, whether the information is in the possession of the
-   Administrator or the attorney. Neither the Administrator nor the attorney may offer this
-   information into evidence in a disciplinary proceeding. The Administrator may report self-
-   assessment data publicly in the aggregate.
-   (f) Disclosure of Voluntary Pro Bono Service. Each attorney shall report the approximate
-amount of his or her pro bono legal service and the amount of qualified monetary contributions
-made during the preceding 12 months.
-       (1) Pro bono legal service includes the delivery of legal services or the provision of
-   training without charge or expectation of a fee, as defined in the following subparagraphs:
-           (a) legal services rendered to a person of limited means;
-           (b) legal services to charitable, religious, civic, community, governmental or
-       educational organizations in matters designed to address the needs of persons of limited
-       means;
-           (c) legal services to charitable, religious, civic, or community organizations in matters
-       in furtherance of their organizational purposes; and
-           (d) training intended to benefit legal service organizations or attorneys who provide
-       pro bono services.
-       In a fee case, an attorney’s billable hours may be deemed pro bono when the client and
-   attorney agree that further services will be provided voluntarily. Legal services for which
-   payment was expected, but is uncollectible, do not qualify as pro bono legal service.
-       (2) Pro bono legal service to persons of limited means refers not only to those persons
-   whose household incomes are below the federal poverty standard, but also to those persons
-   frequently referred to as the “working poor.” Attorneys providing pro bono legal service need
-   not undertake an investigation to determine client eligibility. Rather, a good-faith
-   determination by the attorney of client eligibility is sufficient.
-       (3) Qualified monetary contribution means a financial contribution to an organization as
-   enumerated in subparagraph (1)(b) which provides legal services to persons of limited means
-   or which contributes financial support to such an organization.
-       (4) As part of the attorney’s annual registration fee statement, the report required by
-   subsection (f) shall be made by answering the following questions:
-           (a) Did you, within the past 12 months, provide any pro bono legal services as
-       described in subparagraphs (1) through (4) below? ____ Yes ____ No
-       If no, are you prohibited from providing legal services because of your employment? ____
-       Yes ____ No
-       If yes, identify the approximate number of hours provided in each of the following
-       categories where the service was provided without charge or expectation of a fee:
-                (1) hours of legal services to a person/persons of limited means;
+    resources for the attorney to use to address any issues raised by the self-assessment. All
+    information related to the self-assessment shall be confidential, except for the fact of
+    completion of the self-assessment, whether the information is in the possession of the
+    Administrator or the attorney. Neither the Administrator nor the attorney may offer this
+    information into evidence in a disciplinary proceeding. The Administrator may report self-
+    assessment data publicly in the aggregate.
+    (f) Voluntary Pro Bono Service. The Illinois Rules of Professional Conduct of 2010 provide
+in the Preamble that providing voluntary pro bono representation of persons unable to pay for legal
+services is one way to satisfy an attorney’s professional responsibility to serve the public interest.
+Although the Illinois Rules of Professional Conduct do not impose a disciplinary rule or otherwise
+quantify the responsibility, the absence of such a rule does not in any way limit the attorney’s
+responsibility to serve the public interest.
+        (1) To meet this responsibility, an attorney should aspire to render at least fifty (50) hours
+    of pro bono legal services each year without fee or expectation of fee. Pro bono legal services
+    are defined in paragraph (3)(A) and can consist of a full range of litigation and transactional
+    legal services, brief advice, and limited scope representation as well as substantive trainings.
+        (2) By defining legal services broadly, the variety of activities should facilitate
+    participation by many attorneys, including government attorneys, even when restrictions exist
+    on their engaging in the outside practice of law. Nonetheless, there may be times when it is not
+    feasible for an attorney to provide pro bono services. At such times, an attorney may also fulfill
+    the pro bono responsibility by making qualified monetary contributions to organizations
+    providing legal services to persons of limited means or which contribute financial support to
+    such an organization. Such financial support should be made in an amount that is personally
+    meaningful to the attorney.
+        (3) Each attorney shall report the approximate amount of his or her pro bono legal service
+    and the amount of qualified monetary contributions made during the preceding 12 months.
+            (A) Pro bono legal service includes the delivery of legal services or the provision of
+        training without charge or expectation of a fee, as defined in the following subparagraphs:
+                (i) legal services rendered to a person of limited means;
+                (ii) legal services to charitable, religious, civic, community, governmental or
+            educational organizations in matters designed to address the needs of persons of limited
+            means;
+                (iii)legal services to charitable, religious, civic, or community organizations in
+            matters in furtherance of their organizational purposes; and
+                (iv) training intended to benefit legal service organizations or attorneys who provide
+            pro bono services.
+            In a fee case, an attorney’s billable hours may be deemed pro bono when the client and
+        attorney agree that further services will be provided voluntarily. Legal services for which
+        payment was expected, but is uncollectible, do not qualify as pro bono legal service.
 
-                  (2) hours of legal services to charitable, religious, civic, community, governmental
-             or educational organizations in matters designed to address the needs of persons of
-             limited means;
-                  (3) hours of legal services to charitable, religious, civic or community organizations
-             in furtherance of their organizational purposes; and
-                  (4) hours providing training intended to benefit legal service organizations or
-             attorneys who provide pro bono services.
-         Legal services for which payment was expected, but is not collectible, do not qualify as
-         pro bono services and should not be included.
-             (b) Have you made a monetary contribution to an organization which provides legal
-         services to persons of limited means or which contributes financial support to such
-         organization? ____ Yes ____ No
-         If yes, approximate amount: $_____.
-         (5) Information provided pursuant to this subsection (f) shall be deemed confidential
-     pursuant to the provisions of Rule 766, but the Commission may report such information in
-     the aggregate.
-     (g) Practice Related Information. Each attorney shall provide the following practice related
+
+            (B) Pro bono legal service to persons of limited means refers not only to those persons
+        whose household incomes are below the federal poverty standard, but also to those persons
+        frequently referred to as the “working poor.” Attorneys providing pro bono legal service
+        need not undertake an investigation to determine client eligibility. Rather, a good-faith
+        determination by the attorney of client eligibility is sufficient.
+            (C) Qualified monetary contribution means a financial contribution to an organization
+        as enumerated in subparagraph (1)(b) which provides legal services to persons of limited
+        means or which contributes financial support to such an organization.
+            (D) As part of the attorney’s annual registration fee statement, the report required by
+        subsection (f) shall be made by answering the following questions:
+                (i) Did you, within the past 12 months, provide any pro bono legal services as
+            described in subparagraphs (1) through (4) below? ____ Yes ____ No
+            If no, are you prohibited from providing legal services because of your employment?
+            ____ Yes ____ No
+            If yes, identify the approximate number of hours provided in each of the following
+            categories where the service was provided without charge or expectation of a fee:
+                     (1) hours of legal services to a person/persons of limited means;
+                     (2) hours of legal services to charitable, religious, civic, community,
+                governmental or educational organizations in matters designed to address the needs
+                of persons of limited means;
+                     (3) hours of legal services to charitable, religious, civic or community
+                organizations in furtherance of their organizational purposes; and
+                     (4) hours providing training intended to benefit legal service organizations or
+                attorneys who provide pro bono services.
+            Legal services for which payment was expected, but is not collectible, do not qualify
+            as pro bono services and should not be included.
+                (ii) Have you made a monetary contribution to an organization which provides legal
+            services to persons of limited means or which contributes financial support to such
+            organization? ____ Yes ____ No
+            If yes, approximate amount: $_____.
+            (E) Information provided pursuant to this subsection (f) shall be deemed confidential
+        pursuant to the provisions of Rule 766, but the Commission may report such information
+        in the aggregate.
+    (g) Practice Related Information. Each attorney shall provide the following practice related
 information:
-         (1) An address, e-mail address, and telephone number designated by the attorney as the
-     attorney’s listings on the master roll;
-         (2) The attorney’s residential address, which shall be deemed to be the address required by
+        (1) An address, e-mail address, and telephone number designated by the attorney as the
+    attorney’s listings on the master roll;
+        (2) The attorney’s residential address, which shall be deemed to be the address required by
+
+
      paragraph (g)(1) above if the attorney has not provided such an address;
          (3) The name of all other states of the United States in which the attorney is licensed to
          practice law; and
@@ -714,7 +734,6 @@ payment of a fee pursuant to paragraph (a)(3) of this rule. The Administrator ma
 confidential information pursuant to paragraph (g)(1) of this rule upon written application
 demonstrating good cause and the absence of risk of harm to the attorney. The Commission may
 report in the aggregate information made confidential by paragraph (g).
-
      (h) Removal from the Master Roll. On or after February 1 of each year the Administrator
 shall remove from the master roll the name of any attorney who has not registered for that year.
 An attorney will be deemed not registered for the year if the attorney has not paid all required fees and
@@ -737,47 +756,50 @@ otherwise be due for the cumulative months on each such status.
      (j) No Effect on Disciplinary Proceedings. The provisions of this rule pertaining to
 registration status shall not bar, limit, or stay any disciplinary investigations or proceedings against
 an attorney except to the extent provided in Rule 756(a)(8) regarding permanent retirement status.
-     (k) Pro Bono Authorization for Attorneys on Inactive or Retirement Status and
-Attorneys Admitted in Other States.
-         (1) Authorization to Provide Pro Bono Services. An attorney who is registered as inactive
-     pursuant to Rule 756(a)(5) or who has elected retirement status pursuant to Rule 756(a)(6), or
-     an attorney who is admitted in another state and is not disbarred or otherwise suspended from
-     practice in any jurisdiction shall be authorized to provide pro bono legal services under the
-     following circumstances:
-             (a) without charge or an expectation of a fee by the attorney;
-             (b) to persons of limited means or to organizations, as defined in paragraph (f) of this
-         rule; and
-             (c) under the auspices of a sponsoring entity, which must be a not-for-profit legal
-         services organization, governmental entity, law school clinical program, or bar association
-         providing pro bono legal services as defined in paragraph (f)(1) of this rule.
-         (2) Duties of Sponsoring Entities. In order to qualify as a sponsoring entity, an organization
-     must submit to the Administrator an application identifying the nature of the organization as
-     one described in section (k)(1)(c) of this rule and describing any program for providing pro
-     bono services which the entity sponsors and in which attorneys covered pursuant to paragraph
-     (k) may participate. In the application, a responsible attorney shall verify that the program will
 
-provide appropriate training and support and malpractice insurance for volunteers and that the
-sponsoring entity will notify the Administrator as soon as any attorney authorized to provide
-services pursuant to this rule has ended his or her participation in the program. The organization
-is required to provide malpractice insurance coverage for any attorneys participating in the
-program and must inform the Administrator if the organization ceases to be a sponsoring entity
-under this rule.
-    (3) Procedure for Attorneys Seeking Authorization to Provide Pro Bono Services. An
-attorney admitted in Illinois who is registered as inactive or who is on retirement status, or an
-attorney who is admitted in another state but not Illinois, who seeks to provide pro bono
-services pursuant to this rule shall submit a statement to the Administrator so indicating, along
-with a verification from a sponsoring entity or entities that the attorney will be participating in
-a pro bono program under the auspices of that entity. An attorney who is seeking authorization
-based on admission in another state shall also disclose all other state admissions and whether
-the attorney is the subject of any disbarment or suspension orders in any jurisdiction. The
-attorney’s statement shall include the attorney’s agreement that he or she will participate in
-any training required by the sponsoring entity and that he or she will notify the Administrator
-within 30 days of ending his or her participation in a pro bono program. Upon receiving the
-attorney’s statement and the entity’s verification, the Administrator shall cause the master roll
-to reflect that the attorney is authorized to provide pro bono services. That authorization shall
-continue until the end of the calendar year in which the statement and verification are
-submitted, unless the attorney or the sponsoring entity sends notice to the Administrator that
-the program or the attorney’s participation in the program has ended.
+
+   (k) Pro Bono Authorization for Attorneys on Inactive or Retirement Status and
+Attorneys Admitted in Other States.
+       (1) Authorization to Provide Pro Bono Services. An attorney who is registered as inactive
+   pursuant to Rule 756(a)(5) or who has elected retirement status pursuant to Rule 756(a)(6), or
+   an attorney who is admitted in another state and is not disbarred or otherwise suspended from
+   practice in any jurisdiction shall be authorized to provide pro bono legal services under the
+   following circumstances:
+           (a) without charge or an expectation of a fee by the attorney;
+           (b) to persons of limited means or to organizations, as defined in paragraph (f) of this
+       rule; and
+           (c) under the auspices of a sponsoring entity, which must be a not-for-profit legal
+       services organization, governmental entity, law school clinical program, or bar association
+       providing pro bono legal services as defined in paragraph (f)(3)(A) of this rule.
+       (2) Duties of Sponsoring Entities. In order to qualify as a sponsoring entity, an organization
+   must submit to the Administrator an application identifying the nature of the organization as
+   one described in section (k)(1)(c) of this rule and describing any program for providing pro
+   bono services which the entity sponsors and in which attorneys covered pursuant to paragraph
+   (k) may participate. In the application, a responsible attorney shall verify that the program will
+   provide appropriate training and support and malpractice insurance for volunteers and that the
+   sponsoring entity will notify the Administrator as soon as any attorney authorized to provide
+   services pursuant to this rule has ended his or her participation in the program. The organization
+   is required to provide malpractice insurance coverage for any attorneys participating in the
+   program and must inform the Administrator if the organization ceases to be a sponsoring entity
+   under this rule.
+       (3) Procedure for Attorneys Seeking Authorization to Provide Pro Bono Services. An
+   attorney admitted in Illinois who is registered as inactive or who is on retirement status, or an
+   attorney who is admitted in another state but not Illinois, who seeks to provide pro bono
+   services pursuant to this rule shall submit a statement to the Administrator so indicating, along
+   with a verification from a sponsoring entity or entities that the attorney will be participating in
+   a pro bono program under the auspices of that entity. An attorney who is seeking authorization
+   based on admission in another state shall also disclose all other state admissions and whether
+   the attorney is the subject of any disbarment or suspension orders in any jurisdiction. The
+   attorney’s statement shall include the attorney’s agreement that he or she will participate in
+   any training required by the sponsoring entity and that he or she will notify the Administrator
+   within 30 days of ending his or her participation in a pro bono program. Upon receiving the
+   attorney’s statement and the entity’s verification, the Administrator shall cause the master roll
+   to reflect that the attorney is authorized to provide pro bono services. That authorization shall
+   continue until the end of the calendar year in which the statement and verification are
+   submitted, unless the attorney or the sponsoring entity sends notice to the Administrator that
+   the program or the attorney’s participation in the program has ended.
+
+
     (4) Renewal of Authorization. An attorney who has been authorized to provide pro bono
 services pursuant to this rule may renew the authorization on an annual basis by submitting a
 statement that he or she continues to participate in a qualifying program, along with verification
@@ -797,30 +819,29 @@ pursuant to this rule, except that such attorneys shall participate in training 
 required by the sponsoring entity.
     (7) Disciplinary Authority. Attorneys admitted in another state who are providing legal
 services in this jurisdiction pursuant to this paragraph are subject to this Court’s disciplinary
+authority and the Rules of Professional Conduct of this jurisdiction, as provided in Rule 8.5 of
+the Rules of Professional Conduct of 2010. Any attorney who provides legal services pursuant
+to this rule shall not be considered to be engaged in the unlawful practice of law in this
+jurisdiction.
 
-   authority and the Rules of Professional Conduct of this jurisdiction, as provided in Rule 8.5 of
-   the Rules of Professional Conduct of 2010. Any attorney who provides legal services pursuant
-   to this rule shall not be considered to be engaged in the unlawful practice of law in this
-   jurisdiction.
-
-   Adopted January 25, 1973, effective February 1, 1973; amended effective May 17, 1973, April 1, 1974,
-   and February 17, 1977; amended August 9, 1983, effective October 1, 1983; amended April 27, 1984,
-   and June 1, 1984, effective July 1, 1984; amended July 1, 1985, effective August 1, 1985; amended
-   effective November 1, 1986; amended December 1, 1988, effective December 1, 1988; amended
-   November 20, 1991, effective immediately; amended June 29, 1999, effective November 1, 1999;
-   amended July 6, 2000, effective November 1, 2000; amended July 26, 2001, effective immediately;
-   amended October 4, 2002, effective immediately; amended June 15, 2004, effective October 1, 2004;
-   amended May 23, 2005, effective immediately; amended September 29, 2005, effective immediately;
-   amended June 14, 2006, effective immediately; amended September 14, 2006, effective immediately;
-   amended March 26, 2008, effective July 1, 2008; amended July 29, 2011, effective September 1, 2011;
-   amended June 5, 2012, eff. immediately; amended June 21, 2012, eff. immediately; amended Nov. 28,
-   2012, eff. immediately; amended Apr. 8, 2013, eff. immediately; amended June 18, 2013, eff. July 1,
-   2013; amended March 20, 2014, eff. immediately; amended June 23, 2014, eff. immediately; amended
-   Feb. 2, 2015, eff. immediately; amended May 27, 2015, eff. June 1, 2015; amended Apr. 1, 2016, eff.
-   immediately; amended June 15, 2016, eff. immediately; amended Jan. 25, 2017, eff. immediately;
-   amended May 25, 2018, eff. immediately; amended June 14, 2021, eff. July 1, 2021; amended Sept.
-   21, 2021, eff. Jan. 1, 2022; amended Oct. 24, 2022, eff. immediately; amended July 5, 2023, eff.
-   immediately; amended Sept. 26, 2024, eff. Oct. 1, 2024.
+Adopted January 25, 1973, effective February 1, 1973; amended effective May 17, 1973, April 1, 1974,
+and February 17, 1977; amended August 9, 1983, effective October 1, 1983; amended April 27, 1984,
+and June 1, 1984, effective July 1, 1984; amended July 1, 1985, effective August 1, 1985; amended
+effective November 1, 1986; amended December 1, 1988, effective December 1, 1988; amended
+November 20, 1991, effective immediately; amended June 29, 1999, effective November 1, 1999;
+amended July 6, 2000, effective November 1, 2000; amended July 26, 2001, effective immediately;
+amended October 4, 2002, effective immediately; amended June 15, 2004, effective October 1, 2004;
+amended May 23, 2005, effective immediately; amended September 29, 2005, effective immediately;
+amended June 14, 2006, effective immediately; amended September 14, 2006, effective immediately;
+amended March 26, 2008, effective July 1, 2008; amended July 29, 2011, effective September 1, 2011;
+amended June 5, 2012, eff. immediately; amended June 21, 2012, eff. immediately; amended Nov. 28,
+2012, eff. immediately; amended Apr. 8, 2013, eff. immediately; amended June 18, 2013, eff. July 1,
+2013; amended March 20, 2014, eff. immediately; amended June 23, 2014, eff. immediately; amended
+Feb. 2, 2015, eff. immediately; amended May 27, 2015, eff. June 1, 2015; amended Apr. 1, 2016, eff.
+immediately; amended June 15, 2016, eff. immediately; amended Jan. 25, 2017, eff. immediately;
+amended May 25, 2018, eff. immediately; amended June 14, 2021, eff. July 1, 2021; amended Sept.
+21, 2021, eff. Jan. 1, 2022; amended Oct. 24, 2022, eff. immediately; amended July 5, 2023, eff.
+immediately; amended Sept. 26, 2024, eff. Oct. 1, 2024; amended Dec. 16, 2026, eff. Jan. 1, 2027.
 
 
 ## Rule 757
@@ -889,11 +910,10 @@ shall hear the matter.
 provided in Rule 753 for disciplinary cases.
      (c) Disposition. The court may impose reasonable conditions upon an attorney’s restoration
 to active status as may be warranted by the circumstances. A restoration ordered under this rule
-
 shall be effective seven days after entry of the court’s order allowing the petition provided that the
 petitioner produces to the Administrator within the seven days verification from the Director of
 MCLE that the attorney has complied with MCLE requirements as set forth in Rule 790 et seq.
-    (d) Resumption of Disciplinary Proceedings. If an attorney is restored to active status,
+     (d) Resumption of Disciplinary Proceedings. If an attorney is restored to active status,
 disciplinary proceedings pending against the attorney may be resumed.
 
    Adopted March 30, 1973, effective April 1, 1973; amended September 8, 1975, effective October 1,
@@ -912,6 +932,8 @@ shall be conducted by a member of a panel of physicians chosen for their special
 the Administrative Office of the Illinois Courts.
     (2) Service of the motion shall be made in any manner in which service of process is authorized
 by Rule 765(a).
+
+
     (3) The examining physician shall prepare a report of his examination, and copies of the report
 shall be given to the court, the Hearing Board, the Administrator, and the attorney.
     (4) The Administrator, the attorney, or the Hearing Board may call the examining physician to
@@ -935,8 +957,6 @@ court of a felony or misdemeanor to notify the Administrator of the conviction i
         (2) regardless of the pendency of an appeal or other post-conviction proceeding.
     (b) Conviction of Crime Involving Moral Turpitude. If an attorney is convicted of a crime
 involving fraud or moral turpitude, the Administrator shall file a petition with the court alleging
-
-
 the fact of such conviction and praying that the attorney be suspended from the practice of law
 until further order of the court. A certified copy of the judgment of conviction shall be attached to
 the petition and shall be prima facie evidence of the fact that the attorney was convicted of the
@@ -956,6 +976,8 @@ crime charged.
         Roll or in the equivalent of the Master Roll in any jurisdiction, as defined in Rule 763, in
         which the attorney is or was licensed to practice law, and at his or her last known business
         or residence address. The Administrator’s certificate of mailing or delivery is sufficient
+
+
         proof of service; or
             (iv) by the attorney or counsel for the attorney filing with the court a statement
         accepting service of the rule to show cause, in which case no proof of service shall be
@@ -976,8 +998,6 @@ warrants discipline, and, if so, the extent thereof.
     completion of the appellate process the conviction has not been reversed, the attorney shall
     notify the Administrator within 30 days of the mandate being filed in the trial court that the
     conviction was affirmed. Upon becoming aware that the conviction has been affirmed, the
-
-
     Administrator shall file a complaint with the Hearing Board as described in (1) above.
     (e) Time of Hearing. Hearings pursuant to this rule shall commence within 60 days after the
 complaint is filed.
@@ -1001,6 +1021,7 @@ State, the clerk of the court shall immediately file with the Administrator a co
 Within 21 days thereafter the Administrator shall file with the court and serve upon the attorney
 respondent a statement of charges which shall set forth a description of the evidence which would
 be presented against the attorney respondent if the cause proceeded to hearing and the findings of
+
 misconduct which that evidence would support. Within 14 days after the statement of charges is
 filed with the court, the attorney respondent shall file with the court his affidavit stating that:
          (1) he has received a copy of the statement of charges;
@@ -1021,57 +1042,56 @@ conclusions of misconduct set forth in the Administrator’s statement of charge
 established and conclusive in any future disciplinary proceedings related to the attorney, including
 any proceedings under Rule 767.
     (b) Other Discipline on Consent.
+         (1) Petition. The Administrator and respondent may file with the court as an agreed matter
+    a petition to impose discipline on consent under the following circumstances:
+             (a) during the pendency of a proceeding before the court; or
+             (b) during the pendency of a proceeding before the Review, Hearing or Inquiry Boards
+         and with the approval of the board before which the proceeding is pending.
+         (2) Content of Petition. The petition shall be prepared by the Administrator and shall set
+    forth the misconduct and a recommendation for discipline.
+         (3) Affidavit. Attached to the petition shall be an affidavit executed by the attorney stating
+    that:
+             (a) he has read the petition;
+             (b) the assertions in the petition are true and complete;
+             (c) he joins in the petition freely and voluntarily; and
+             (d) he understands the nature and consequences of the petition.
+    The affidavit may recite any other facts which the attorney wishes to present to the court in
+    mitigation.
+         (4) Submission to Court. The Administrator shall file the petition and affidavit with the
+    Clerk of the court. The Clerk shall submit the matter to the court as an agreed matter.
+         (5) Action on Petition. The court may allow the petition and impose the discipline
 
-       (1) Petition. The Administrator and respondent may file with the court as an agreed matter
-   a petition to impose discipline on consent under the following circumstances:
-            (a) during the pendency of a proceeding before the court; or
-            (b) during the pendency of a proceeding before the Review, Hearing or Inquiry Boards
-       and with the approval of the board before which the proceeding is pending.
-       (2) Content of Petition. The petition shall be prepared by the Administrator and shall set
-   forth the misconduct and a recommendation for discipline.
-       (3) Affidavit. Attached to the petition shall be an affidavit executed by the attorney stating
-   that:
-            (a) he has read the petition;
-            (b) the assertions in the petition are true and complete;
-            (c) he joins in the petition freely and voluntarily; and
-            (d) he understands the nature and consequences of the petition.
-   The affidavit may recite any other facts which the attorney wishes to present to the court in
-   mitigation.
-       (4) Submission to Court. The Administrator shall file the petition and affidavit with the
-   Clerk of the court. The Clerk shall submit the matter to the court as an agreed matter.
-       (5) Action on Petition. The court may allow the petition and impose the discipline
-   recommended in the petition. Otherwise, the court shall deny the petition. If the petition is
-   denied, the proceeding will resume as if no petition had been submitted. No admission in the
-   petition may be used against the respondent. If the proceeding resumes before the Inquiry or
-   Hearing Board, the proceeding will be assigned to a different panel of the Board.
+    recommended in the petition. Otherwise, the court shall deny the petition. If the petition is
+    denied, the proceeding will resume as if no petition had been submitted. No admission in the
+    petition may be used against the respondent. If the proceeding resumes before the Inquiry or
+    Hearing Board, the proceeding will be assigned to a different panel of the Board.
 
-   Adopted March 30, 1973, effective April 1, 1973; amended May 21, 1975; amended October 13, 1989,
-   effective immediately; amended January 5, 1993; amended June 22, 2017, eff. July 1, 2017.
+    Adopted March 30, 1973, effective April 1, 1973; amended May 21, 1975; amended October 13, 1989,
+    effective immediately; amended January 5, 1993; amended June 22, 2017, eff. July 1, 2017.
 
 
 ## Rule 763
 
 Rule 763. Reciprocal Discipline and Disability Inactive Status
-   (a) If an attorney licensed to practice law in Illinois has been
-       (1) Disciplined (including resignation in lieu of discipline or the equivalent) in another
-   jurisdiction, the attorney may be subjected to the same or comparable discipline in Illinois,
-   upon proof of the order of the other jurisdiction imposing the discipline; or
-       (2) Transferred to disability inactive status in another jurisdiction, the attorney may be
-   transferred to disability inactive status until further order of the court in Illinois, upon proof of
-   the order of the other jurisdiction imposing disability inactive status.
-   (b) For purposes of this rule,
-       (1) “other jurisdiction” is defined as the District of Columbia; a country other than the
-   United States; a state, province, territory, or commonwealth of the United States or another
-   country; or a federal court;
-
-         (2) “federal court” is defined as the Supreme Court of the United States, the United States
-     District Courts and Circuit Courts of Appeal, the United States Bankruptcy Courts, or the
-     United States Tax Court, for final regulatory actions entered on or after April 1, 2024.
-     (c) The Administrator shall initiate proceedings under this rule by filing a petition with the
+    (a) If an attorney licensed to practice law in Illinois has been
+        (1) Disciplined (including resignation in lieu of discipline or the equivalent) in another
+    jurisdiction, the attorney may be subjected to the same or comparable discipline in Illinois,
+    upon proof of the order of the other jurisdiction imposing the discipline; or
+        (2) Transferred to disability inactive status in another jurisdiction, the attorney may be
+    transferred to disability inactive status until further order of the court in Illinois, upon proof of
+    the order of the other jurisdiction imposing disability inactive status.
+    (b) For purposes of this rule,
+        (1) “other jurisdiction” is defined as the District of Columbia; a country other than the
+    United States; a state, province, territory, or commonwealth of the United States or another
+    country; or a federal court;
+        (2) “federal court” is defined as the Supreme Court of the United States, the United States
+    District Courts and Circuit Courts of Appeal, the United States Bankruptcy Courts, or the
+    United States Tax Court, for final regulatory actions entered on or after April 1, 2024.
+    (c) The Administrator shall initiate proceedings under this rule by filing a petition with the
 court, to which a certified copy of the order of the other jurisdiction is attached. The Administrator
 shall serve the petition upon the attorney in any manner in which service of process is authorized
 by Rule 765(a).
-     (d) Within 21 days after service of a copy of the petition upon him the attorney may file a
+    (d) Within 21 days after service of a copy of the petition upon him the attorney may file a
 request for a hearing on the petition. If the court allows the request for a hearing, the hearing shall
 be held before the Hearing Board no less than 14 days after notice thereof is given to the attorney
 respondent and the Administrator. At the hearing the attorney may be heard only on the issues as
@@ -1083,7 +1103,8 @@ the order was conducted pursuant to an investigative process comparable to the i
 process that would have been conducted in Illinois; and (6) whether the conduct of the attorney
 warrants substantially less discipline in Illinois or the reason for the original transfer to disability
 inactive status no longer exists.
-     (e) If an attorney is suspended until further order of the Court or disbarred in Illinois pursuant
+    (e) If an attorney is suspended until further order of the Court or disbarred in Illinois pursuant
+
 to this rule, reinstatement in Illinois shall be governed by the provisions of Rule 767. If an attorney
 is transferred to disability inactive status pursuant to this rule, restoration to active status in Illinois
 shall be governed by the provisions of Rule 759.
@@ -1102,12 +1123,11 @@ shall not be limited by the order entered by the other jurisdiction.
 
 Rule 764. Duties of a Disciplined Attorney and Attorneys Affiliated with Disciplined
 Attorney
-   An attorney who is disbarred, disbarred on consent, or suspended for six months or more shall
+    An attorney who is disbarred, disbarred on consent, or suspended for six months or more shall
 comply with each of the following requirements. Compliance with each requirement shall be a
 condition to the reinstatement of the disciplined attorney. Failure to comply shall constitute
 contempt of court.
-   Any and all attorneys who are affiliated with the disciplined attorney as a partner or associate
-
+    Any and all attorneys who are affiliated with the disciplined attorney as a partner or associate
 shall take reasonable action necessary to insure that the disciplined attorney complies with the
 provisions of paragraphs (a), (b), (c), (d), and (e) below. Within 35 days of the effective date of
 the order of discipline, each affiliated attorney or a representative thereof shall file with the clerk
@@ -1127,6 +1147,8 @@ actions taken to insure compliance with paragraphs (a), (b), (c), (d), and (e) b
     statements, tax returns and tax reports; and
         (5) all records related to compliance with this rule.
     (b) Withdrawal from Law Office and Removal of Indicia as Lawyer. Upon entry of the
+
+
 final order of discipline, the disciplined attorney shall not maintain a presence or occupy an office
 where the practice of law is conducted. The disciplined attorney shall take such action necessary
 to cause the removal of any indicia of the disciplined attorney as lawyer, counsellor at law, legal
@@ -1147,7 +1169,6 @@ whom the disciplined attorney represented on the date of, or during the year pri
 of discipline. At the same time, the disciplined attorney shall serve upon the Administrator a copy
 of each notification served pursuant to paragraph (c) above.
     (e) Notification to Courts. Within 21 days of the effective date of the order of discipline, the
-
 disciplined attorney shall file a notice before the court in all pending matters in which the
 disciplined attorney is counsel of record and request withdrawal of his appearance. The notice shall
 advise the court of the action taken by the supreme court. The notice shall be served upon the
@@ -1167,27 +1188,27 @@ in the State of Illinois:
     a person.
     (g) Affidavit of Disciplined Attorney. Within 35 days after the effective date of an order of
 discipline, the disciplined attorney shall file with the clerk of the supreme court and serve upon
+
 the Administrator an affidavit stating:
-        (1) the action the disciplined attorney has taken to comply with the order of discipline;
-        (2) the action the disciplined attorney has taken to comply with this rule;
-        (3) the arrangements made to maintain the files and other records specified in paragraph
+         (1) the action the disciplined attorney has taken to comply with the order of discipline;
+         (2) the action the disciplined attorney has taken to comply with this rule;
+         (3) the arrangements made to maintain the files and other records specified in paragraph
     (a) above;
-        (4) the address and telephone number at which subsequent communications may be
+         (4) the address and telephone number at which subsequent communications may be
     directed to him; and
-        (5) the identity and address of all other State, Federal, and administrative jurisdictions to
+         (5) the identity and address of all other State, Federal, and administrative jurisdictions to
     which the disciplined attorney is admitted to practice law.
     (h) Compensation Arising from Former Law Practice. Provided that the disciplined
 attorney complies with the provisions of this rule, the disciplined attorney may receive
 compensation on a quantum meruit basis for legal services rendered prior to the effective date of
 the order of discipline. The disciplined attorney may not receive any compensation related to the
 referral of a legal matter to an attorney or attributed to the “good will” of his former law office.
-        (1) Matters in which Legal Proceedings Instituted. The disciplined attorney shall not
+         (1) Matters in which Legal Proceedings Instituted. The disciplined attorney shall not
     receive any compensation regarding a matter in which a legal proceeding was instituted at any
     time prior to the imposition of discipline without first receiving approval of the tribunal.
-        (2) Other Aspects of Former Law Office. The disciplined attorney shall not receive any
+         (2) Other Aspects of Former Law Office. The disciplined attorney shall not receive any
     compensation related to any agreement, sale, assignment or transfer of any aspect of the
     disciplined attorney’s former law office without first receiving the approval of the supreme
-
     court. Prior to entering into any such transaction, the disciplined attorney shall file a petition
     in the supreme court and serve a copy upon the Administrator. The petition shall disclose fully
     the transaction contemplated, shall attach any and all related proposed agreements and
@@ -1210,6 +1231,7 @@ or respondent, the supreme court may modify any of the above requirements.
 Rule 765. Service
     (a) Service of Process. If service of process is required in proceedings before the court under
 these rules, except as otherwise provided, such service shall be made by a party or agent of the
+
 party over the age of 18 in any of the following ways, or by any manner agreed upon by the parties:
         (1) In any manner authorized by the Code of Civil Procedure;
         (2) By delivery, mailing, or electronic transmission. Delivery or mailing shall be made to
@@ -1231,7 +1253,6 @@ pursuant to Rule 11, unless otherwise provided.
 the clerk of the court in accordance with Rule 12. If service is effectuated by personal or abode
 service (as defined in section 2-203(a) of the Code of Civil Procedure), proof of service shall
 include the information required by section 2-203(b) of the Code of Civil Procedure. Proof of
-
 service effectuated under paragraph (a)(2) of this rule shall include a recitation of the due inquiry
 conducted and the information acquired during the inquiry.
 
@@ -1252,6 +1273,7 @@ Because the revised rule allows for service to be perfected by delivery of an it
 address, resources presently committed to serving recalcitrant attorneys could be devoted to
 conducting investigations and reducing unnecessary delay in processing charges.
     Additionally, the revised rule allows for service to be obtained on attorneys who fail to register
+
 or who fail to give the Administrator a registration address by filing documents with the clerk of
 the supreme court. The revision is modeled, in part, on the Illinois Vehicle Code, which provides
 that use of a vehicle on Illinois roads constitutes consent to the appointment of the Secretary of
@@ -1275,7 +1297,6 @@ exception of the following matters, which shall be private and confidential:
        (5) deliberations of the Hearing Board, the Review Board and the court;
        (6) proceedings before the Hearing and Review Boards pursuant to Rule 758;
        (7) proceedings pursuant to Rule 760;
-
        (8) deliberations of the Commission and minutes of Commission meetings;
        (9) deliberations related to a claim submitted under the Client Protection Program;
        (10) information concerning trust accounts provided by lawyers as part of the annual
@@ -1294,6 +1315,8 @@ exception of the following matters, which shall be private and confidential:
    documents, evidence or transcripts in the Administrator’s possession.
        (3) Referral to Lawyers’ Assistance Program. When an investigation by the Administrator
    reveals reasonable cause to believe that a respondent is or may be addicted to alcohol or other
+
+
    chemicals, is or may be abusing the use of alcohol or other chemicals, or is or may be
    experiencing a mental health condition or other problem that is impairing the respondent’s
    ability to practice law, the information giving rise to this belief may be communicated to the
@@ -1319,7 +1342,6 @@ for reinstatement, or one year after an order allowing the petition for reinstat
 withdrawn. No petition for reinstatement shall be filed by an attorney suspended for a specified
 period and until further order of the court, until the specified period of time has elapsed. The
 petition shall set forth the date on which discipline was imposed, the attorney’s intent to be
-
 reinstated to the roll of attorneys admitted to practice law in this State, and a statement that the
 attorney has deposited $1500 with the Attorney Registration and Disciplinary Commission to be
 applied against the costs of the reinstatement proceeding and that a receipt of payment is attached
@@ -1339,9 +1361,10 @@ petitioner shall pay the excess at the conclusion of the matter pursuant to the 
     (d) Notice of Petition. The Administrator shall give notice to the following:
         (1) the chief judge of each circuit in which the petitioner maintained an office or engaged
     in the practice of law; and
-        (2) the president of each local or county bar association in each county in which the
-    petitioner maintained an office or engaged in the practice of law.
-    (e) Form of Notice. The notice shall be in substantially the following form:
+
+       (2) the president of each local or county bar association in each county in which the
+   petitioner maintained an office or engaged in the practice of law.
+   (e) Form of Notice. The notice shall be in substantially the following form:
 
                                    NOTICE OF PETITION FOR
                                 REINSTATEMENT AS ATTORNEY
@@ -1359,7 +1382,6 @@ shall consider the following factors, and such other factors as the panel deems 
 determining the petitioner’s rehabilitation, present good character and current knowledge of the
 law:
         (1) the nature of the misconduct for which the petitioner was disciplined;
-
         (2) the maturity and experience of the petitioner at the time discipline was imposed;
         (3) whether the petitioner recognizes the nature and seriousness of the misconduct;
         (4) when applicable, whether petitioner has made restitution;
@@ -1372,11 +1394,11 @@ Administrator.
     (h) Hearing and Review Procedure. The hearing and review procedure shall be the same as
 provided in Rule 753 for disciplinary cases.
 
-    Adopted March 30, 1973, effective April 1, 1973; amended September 8, 1975, effective October 1,
-    1975; amended effective February 17, 1977; amended May 26, 1978, effective July 1, 1978; amended
-    August 9, 1983, effective October 1, 1983; amended June 1, 1984, effective July 1, 1984; amended
-    May 23, 2005, effective immediately; amended May 23, 2019, eff. July 1, 2019; amended Sept. 20,
-    2019, eff. Jan. 1, 2020.
+   Adopted March 30, 1973, effective April 1, 1973; amended September 8, 1975, effective October 1,
+   1975; amended effective February 17, 1977; amended May 26, 1978, effective July 1, 1978; amended
+   August 9, 1983, effective October 1, 1983; amended June 1, 1984, effective July 1, 1984; amended
+   May 23, 2005, effective immediately; amended May 23, 2019, eff. July 1, 2019; amended Sept. 20,
+   2019, eff. Jan. 1, 2020.
 
 
                                             Commentary
@@ -1406,26 +1428,26 @@ administered by the American Bar Association.
 Rule 769. Maintenance of Records
 It shall be the duty of every attorney to maintain originals, copies or computer-generated images
 of the following:
+         (1) records which identify the name and last known address of each of the attorney’s clients
+    and which reflect whether the representation of the client is ongoing or concluded; and
+         (2) all financial records related to the attorney’s practice, for a period of not less than seven
+    years, including but not limited to bank statements, time and billing records, checks, check
+    stubs, journals, ledgers, audits, financial statements, tax returns and tax reports.
 
-       (1) records which identify the name and last known address of each of the attorney’s clients
-   and which reflect whether the representation of the client is ongoing or concluded; and
-       (2) all financial records related to the attorney’s practice, for a period of not less than seven
-   years, including but not limited to bank statements, time and billing records, checks, check
-   stubs, journals, ledgers, audits, financial statements, tax returns and tax reports.
+    Adopted October 20, 1989, effective November 1, 1989; amended July 18, 1990, effective
+    August 1, 1990 Adopted December 2, 1986, effective January 1, 1987; amended June 12, 1987,
+    effective August 1, 1987; amended November 25, 1987, effective November 25, 1987;
+    amended August 6, 1993, effective immediately; amended October 15, 1993, effective
+    immediately; amended March 26, 2001, effective immediately; amended April 1, 2003,
+    effective immediately.
 
-   Adopted October 20, 1989, effective November 1, 1989; amended July 18, 1990, effective
-   August 1, 1990 Adopted December 2, 1986, effective January 1, 1987; amended June 12, 1987,
-   effective August 1, 1987; amended November 25, 1987, effective November 25, 1987;
-   amended August 6, 1993, effective immediately; amended October 15, 1993, effective
-   immediately; amended March 26, 2001, effective immediately; amended April 1, 2003,
-   effective immediately.
-
-                                       Committee Comment
-                                           (April 1, 2003)
+                                      Committee Comment
+                                          (April 1, 2003)
     This amendment gives attorneys the option of maintaining records in forms that save space
 and reduce cost without increasing the risk of premature destruction. For example, CDs and DVDs
 have a normal life exceeding seven years, so an attorney might use them to maintain financial
 records. At present, however, floppy disks, tapes, hard drives, zip drives, and other magnetic media
+
 have insufficient normal life to meet the requirements of this rule.
 
 
@@ -1443,14 +1465,12 @@ these rules shall be grounds for discipline by the Court. Discipline may be:
     (g) censure; or
     (h) reprimand by the Court, the Review Board or a hearing panel.
 
-   Adopted May 26, 1978, effective July 1, 1978; amended June 3, 1980, effective July 1, 1980; amended
-   August 9, 1983, effective October 1, 1983; amended October 13, 1989, effective immediately; amended
-   and renumbered March 23, 2004, effective April 1, 2004; amended Jan. 25, 2017, eff. immediately.
+    Adopted May 26, 1978, effective July 1, 1978; amended June 3, 1980, effective July 1, 1980; amended
+    August 9, 1983, effective October 1, 1983; amended October 13, 1989, effective immediately; amended
+    and renumbered March 23, 2004, effective April 1, 2004; amended Jan. 25, 2017, eff. immediately.
 
 
-                                            Commentary
-
-
+                                         Commentary
                                        (March 23, 2004)
    Effective April 1, 2004, former Rule 771 (“Types of Discipline”) was renumbered as Rule 770
 and a new Rule 771 (“Finality of Orders and Effective Date of Discipline”) was adopted.
@@ -1472,14 +1492,16 @@ and 368, all orders of discipline are effective when filed by the clerk of the c
 of suspension for a specified period of time which do not continue until further order of court or
 any orders of suspension which are stayed, in part, by a period of probation become effective 21
 days after the date they are filed by the clerk of the court.
-    (c) Interim Suspension. Unless otherwise ordered by the court, all interim suspension orders
+
+
+   (c) Interim Suspension. Unless otherwise ordered by the court, all interim suspension orders
 imposed under Rule 761 or Rule 774 and all subsequent disciplinary orders entered while the
 lawyer is on interim suspension are effective when filed by the clerk of the court.
 
-    Adopted March 23, 2004, effective April 1, 2004.
+   Adopted March 23, 2004, effective April 1, 2004.
 
-                                            Commentary
-                                          (March 23, 2004)
+                                           Commentary
+                                         (March 23, 2004)
 
    Effective April 1, 2004, a new Rule 771 (“Finality of Orders and Effective Date of Discipline”)
 was adopted and the former Rule 771 (“Types of Discipline”) was renumbered as Rule 770.
@@ -1496,7 +1518,6 @@ has demonstrated that he:
     conditions of probation can be adequately supervised;
         (3) has a disability which is temporary or minor and does not require treatment and transfer
     to disability inactive status; and
-
         (4) is not guilty of acts warranting disbarment.
     Probation shall be ordered for a specified period of time or until further order of the court in
 conjunction with a suspension which may be stayed in whole or in part.
@@ -1514,6 +1535,7 @@ such others as the court deems appropriate, may be imposed:
         (8) psychological counseling and treatment;
         (9) the abstinence from alcohol or drugs; and
         (10) the payment of disciplinary costs.
+
     (c) Administration. The Administrator shall be responsible for the supervision of attorneys
 placed on probation. Where appropriate, the Administrator shall report to the court the
 probationer’s failure to comply with the conditions of probation and may request that the court
@@ -1535,7 +1557,6 @@ shall serve the rule upon the probationer:
     address. The Administrator’s certificate of mailing or delivery is sufficient proof of service.
 
    Adopted August 9, 1983, effective October 1, 1983; amended June 29, 1999, effective November 1,
-
    1999; amended Dec. 28, 2017, eff. Feb. 1, 2018.
 
 
@@ -1558,6 +1579,8 @@ hearing and review of matters brought pursuant to article VII of these rules whi
 imposition of discipline, (2) costs involved in the investigation of alleged violations of the terms
 and conditions of any such disciplinary order, when such violations are later proved, (3) costs
 involved in any proceedings for the enforcement of any rule, judgment or order of this court which
+
+
 was made necessary by any act or omission on the part of the respondent, (4) costs incurred to
 compel the appearance of respondent and to transcribe respondent’s testimony when the
 appearance followed respondent’s failure to comply with a request from the Inquiry Board or
@@ -1580,7 +1603,6 @@ directing the respondent to pay the costs, in full or in part, to the Commission
 shall serve the petition on the respondent in any manner authorized by Rule 11. Costs shall be paid
 by the respondent attorney within 30 days after the entry of the order and judgment assessing costs.
 Proceedings for the collection of costs assessed against the respondent attorney may be initiated
-
 by the Administrator on the order and judgment entered by the court. A petition for reinstatement
 pursuant to Rule 767 must be accompanied by a receipt verifying payment of any costs imposed
 in connection with prior disciplinary proceedings involving the petitioner.
@@ -1600,9 +1622,10 @@ Rule 774. Interim Suspension
 information, disciplinary proceeding or disciplinary investigation, the court on its own motion, or
 on the Administrator’s petition for a rule to show cause, may suspend an attorney from the practice
 of law until further order of the court. The petition shall allege:
-         (1) the attorney has been formally charged with the commission of a crime which involves
+        (1) the attorney has been formally charged with the commission of a crime which involves
     moral turpitude or reflects adversely upon his fitness to practice law, and there appears to be
     persuasive evidence to support the charge; or
+
          (2) a complaint has been voted by the Inquiry Board; the attorney has committed a
     violation of the Rules of Professional Conduct which involves fraud or moral turpitude or
     threatens irreparable injury to the public, his or her clients, or to the orderly administration of
@@ -1624,7 +1647,6 @@ Administrator shall serve the rule upon the attorney:
     to practice law, and at his or her last known business or residence address. The Administrator’s
     certificate of mailing or delivery is sufficient proof of service; or
          (4) by the attorney or counsel for the attorney filing with the court a statement accepting
-
     service of the rule to show cause, in which case no proof of service shall be required.
 After consideration of the petition and any answer to the rule to show cause, the court may enter
 an order, effective immediately, suspending the attorney from the practice of law until the further
@@ -1632,10 +1654,10 @@ order of the court.
     (d) Suspension Order and Conditions of Suspension. The court may make such orders and
 impose such conditions of the interim suspension as it deems necessary to protect the interests of
 the public and the orderly administration of justice, including but not limited to:
-        (1) notification to clients of the respondent’s interim suspension;
-        (2) audit of the respondent’s books, records, and accounts;
-        (3) appointment of a trustee to manage respondent’s affairs; and
-        (4) physical and mental examination of the respondent.
+         (1) notification to clients of the respondent’s interim suspension;
+         (2) audit of the respondent’s books, records, and accounts;
+         (3) appointment of a trustee to manage respondent’s affairs; and
+         (4) physical and mental examination of the respondent.
 
    Adopted June 1, 1984, effective July 1, 1984; amended March 25, 1991, effective immediately;
    amended Dec. 28, 2017, eff. Feb. 1, 2018.
@@ -1644,16 +1666,17 @@ the public and the orderly administration of justice, including but not limited 
 ## Rule 775
 
 Rule 775. Immunity
-    Any person who submits a claim to the Client Protection Program or who communicates a
+   Any person who submits a claim to the Client Protection Program or who communicates a
 complaint concerning an attorney or allegations regarding the unauthorized practice of law to the
+
 Attorney Registration and Disciplinary Commission, or its administrators, staff, investigators or
 any member of its boards, shall be immune from all civil liability which, except for this rule, might
 result from such communications or complaint. The grant of immunity provided by this rule shall
 apply only to those communications made by such persons to the Attorney Registration and
 Disciplinary Commission, its administrators, staff, investigators and members of its boards.
 
-   Adopted October 13, 1989, effective immediately; amended March 28, 1994, effective immediately;
-   amended December 7, 2011, effective immediately.
+    Adopted October 13, 1989, effective immediately; amended March 28, 1994, effective immediately;
+    amended December 7, 2011, effective immediately.
 
 
 ## Rule 776
@@ -1671,7 +1694,6 @@ Disciplinary Commission either at his Chicago or Springfield office, as appropri
 said notice shall be served on the affected attorney, or on his or her personal representative,
 guardian of the estate, or court-appointed representative in any manner in which service of process
 is authorized by Rule 765(a).
-
     (b) Duties of the Receiver. As expeditiously as possible, the receiver shall take custody of
 and make an inventory of the lawyer’s files, notify the lawyer’s clients in all pending cases as to
 the lawyer’s disability, or inability to continue legal representation, and recommend prompt
@@ -1690,6 +1712,8 @@ her last known residence address.
     of the Attorney Registration and Disciplinary Commission shall be appointed to serve as
     receiver.
         (3) Any objections by or on behalf of the disabled, absent, or deceased lawyer, or any other
+
+
     interested party to the appointment of or conduct by the receiver shall be raised and heard in
     the appointing court prior to or during the pendency of the receivership.
     (c) Effect of Appointment of Receiver. Where appropriate, a receiver appointed by the court
@@ -1711,15 +1735,13 @@ for an additional 30 days.
         (1) The receiver shall normally serve without compensation.
         (2) On motion by the receiver, with notice to the Administrator of the Attorney
     Registration and Disciplinary Commission, and upon showing by the receiver that the nature
-
-
-   of the receivership was extraordinary and that failure to award compensation would work
-   substantial hardship on the receiver, the court may award reasonable compensation to the
-   receiver to be paid out of the Disciplinary Fund, or any other fund that may be designated by
-   the Supreme Court. In such event, compensation shall be awarded only to the extent that the
-   efforts of the receiver have exceeded those normally required in an amount to be determined
-   by the court.
-   (f) Termination of Receivership. Upon completion of the receiver’s duties as above
+    of the receivership was extraordinary and that failure to award compensation would work
+    substantial hardship on the receiver, the court may award reasonable compensation to the
+    receiver to be paid out of the Disciplinary Fund, or any other fund that may be designated by
+    the Supreme Court. In such event, compensation shall be awarded only to the extent that the
+    efforts of the receiver have exceeded those normally required in an amount to be determined
+    by the court.
+    (f) Termination of Receivership. Upon completion of the receiver’s duties as above
 enumerated, he or she shall file with the appointing court a final report with a copy thereof served
 upon the Administrator of the Attorney Registration and Disciplinary Commission.
 
@@ -1734,6 +1756,8 @@ Consultants
     (a) Supervision and Control of Foreign Legal Consultants. The registration of, and
 disciplinary proceedings affecting, persons who are licensed (pursuant to Rule 712) to practice as
 foreign legal consultants shall be subject to the supreme court rules (Rule 751 et seq.) and to the
+
+
 rules of the Attorney Registration and Disciplinary Commission relating to the registration and
 discipline of attorneys. As used in those rules, the terms “attorney” and “attorney and counselor at
 law” shall include foreign legal consultants except to the extent that those rules concern matters
@@ -1756,8 +1780,6 @@ empowered to issue subpoenas for the attendance of witnesses and production of b
 documents before the Administrator or Inquiry Board or Hearing Board.
     (d) Taking Evidence. The Administrator or Inquiry Board conducting an investigation and
 any Hearing Board conducting a hearing pursuant to this rule is empowered to take and transcribe
-
-
 the evidence of witnesses, who shall be sworn by any person authorized by law to administer oaths.
     (e) Disciplinary Procedure. Disciplinary proceedings and proceedings under Rules 757, 758,
 or 759 against any foreign legal consultant shall be initiated and conducted in the manner and by
@@ -1770,15 +1792,17 @@ the same agencies as prescribed by law for such proceedings against those admitt
 ## Rule 778
 
 Rule 778. Retention of Records by Administrator
-     (a) Retention of Records. The Administrator is permitted to retain the record of investigation
+    (a) Retention of Records. The Administrator is permitted to retain the record of investigation
 for all matters resulting in the imposition of discipline as defined by Rule 770 , for investigations
 which have been stayed or deferred by the transfer of the attorney to disability inactive status, or
 for investigations that have resulted in the filing of unauthorized practice of law proceedings.
-     (b) Expungement. The Administrator shall expunge the record of an investigation concluded
+    (b) Expungement. The Administrator shall expunge the record of an investigation concluded
 by dismissal or closure by the Administrator or Inquiry Board three years after the disposition of
 the investigation, unless deferral of expunction is warranted under paragraph (c). Expungement
 shall consist of the Administrator’s destruction of the investigative file and other related materials
 maintained by the Administrator relating to the attorney, including any computer record
+
+
 identifying the attorney as a subject of an investigation.
      (c) Deferral of Expungement of Investigative Materials. Expungement of an investigative
 file and all related materials under paragraph (b) shall be deferred until the passage of three years
@@ -1803,8 +1827,6 @@ attorney who is suspended or against a lawyer licensed in another jurisdiction i
 shall be instituted by the Administrator by the filing of a disciplinary complaint before the Hearing
 Board, and the hearing and review procedure shall be governed by Rule 753.
     (b) Proceedings Against Disbarred Illinois Lawyers and Unlicensed Persons.
-
-
 Unauthorized practice of law proceedings authorized by the Inquiry Board against an Illinois
 attorney who is disbarred or disbarred on consent or against a person, entity or association that is
 not licensed to practice law in any other United States’ jurisdiction may be brought by the
@@ -1822,10 +1844,12 @@ governed by Rule 301 of this court.
 ## Rule 780
 
 Rule 780. Client Protection Program
-    (a) There is established under the auspices of the Attorney Registration and Disciplinary
+   (a) There is established under the auspices of the Attorney Registration and Disciplinary
 Commission a Client Protection Program to reimburse claimants from the Client Protection
 Program Trust Fund for losses:
-        (1) caused by dishonest conduct committed by lawyers admitted to practice law in the State
+       (1) caused by dishonest conduct committed by lawyers admitted to practice law in the State
+
+
     of Illinois; or
         (2) involving unearned, unrefunded fees paid to lawyers admitted to practice law in the
     State of Illinois who later died or were transferred to disability inactive status.
@@ -1848,9 +1872,8 @@ Trust Fund for any payments arising from his or her conduct prior to the termina
 of suspension or probation. Prior to filing a petition for reinstatement or restoration to active
 practice, a petitioner shall reimburse the Client Protection Program Trust Fund for all payments
 arising from petitioner’s conduct. The petition must be accompanied by a statement from the
-
 Administrator indicating that all such payments have been made.
-   (f) The Commission may make rules related to the investigation and consideration of a Client
+    (f) The Commission may make rules related to the investigation and consideration of a Client
 Protection Program claim.
 
    Adopted March 28, 1994, effective immediately; amended September 14, 2006, effective immediately;

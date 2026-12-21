@@ -8,7 +8,9 @@ description: >
 
 # Dubai International Financial Centre (United Arab Emirates) professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review.
+
+**2026-12-20 update.** Three earlier conduct decisions are indexed without personal case text. Private OCR covers 3 PDFs. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -31,6 +33,7 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [PD 1/2016; RD 3/2013; PGN 1/2023; RDC Parts 37-38](references/guidance.md) · guidance · practitioners · DIFC Courts · 2013-2023; RDC 2014 as published 2026
 - [Ethics opinions: status note](references/opinions-index.md) · opinions · practitioners · DIFC Courts · status note, no text
 - [RDC Part 28 and Rules 30.71-30.74, 30.83-30.89; DFSA AML module; Regulatory Law; DNF module](references/privilege-aml.md) · privilege-aml · practitioners · DIFC Courts; Dubai Financial Services Authority · RDC 2014; AML/VER30/04-26; Regulatory Law Consolidated Version (October 2025); DNF/VER1/06-11
+- [Scanned sources and page references](references/scan-index.md) · source-review · see individual records · See individual source links · Index updated 20 December 2026
 
 Not bundled:
 
@@ -43,7 +46,7 @@ Not bundled:
 - opinions · practitioners: No advisory ethics-opinion series found for DIFC Courts practitioners Published at: https://www.difccourts.ae/rules-and-decisions/
 - decisions · practitioners: CFI 090/2023 (Registrar of the DIFC Courts v practitioner and firm) first-instance decision of 15 March 2024 and reasons of 18 April 2024 Published at: https://www.difccourts.ae/rules-and-decisions/judgements-orders
 - decisions · practitioners: Code of Conduct Decision No. 1 of 2025 (HTTP 404 at the official file address) Published at: https://www.difccourts.ae/rules-and-decisions/code-of-conduct
-- decisions · practitioners: Text of Code of Conduct Decisions 1/2015, 2/2015 and 1/2019 (scanned image PDFs, no text layer; not OCRed) Published at: https://www.difccourts.ae/rules-and-decisions/code-of-conduct
+- decisions · practitioners: Check the page images and subsequent history for 1/2015, 2/2015 and 1/2019. Retain only the decision index in the library. Published at: https://www.difccourts.ae/rules-and-decisions/code-of-conduct
 - privilege-aml · practitioners: DFSA AML/CTF regulatory framework pages, registered DNFBP page and DNFBP regime announcement (HTTP 403 to automated client) Published at: https://dfsa.ae/what-we-do/aml-ctf-sanctions-compliance/regulatory-framework
 - privilege-aml · practitioners: UAE Ministry of Justice Guideline for Law Firms and Legal Consultancy Offices on Combating Money Laundering (access-control rejection page returned) Published at: https://www.moj.gov.ae/
 - ai · practitioners: No DIFC Courts AI instrument dated 2024-2026 found on the practice-directions pages checked (listing is script-rendered) Published at: https://www.difccourts.ae/rules-and-decisions/practice-directions/

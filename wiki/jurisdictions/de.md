@@ -3,15 +3,15 @@ type: Checklist
 title: Delaware
 description: Distinguish the date of an order from the effective date of the amended rule.
 tags: [ethics, us, complete, de]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-21T17:50:58Z }
 sources:
-  - id: example-skills-ethics-check-de-build-notes
+  - id: example-skills-ethics-check-de-build-notes-20261220-rebuild-release
     kind: authorised-local
     resource: ../example-skills/ethics-check-de/BUILD-NOTES.md
     title: Delaware build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 154cd86260285f5c85589fa2c40ee61bc429315f7e9b0028a74589f2c7ec45c6
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: fcda81374f57506ea50ee7d5552515803346248638ea519075abd1ebc67593c7
+    last_checked: 2026-12-21
 practice_area: professional-responsibility
 jurisdiction: Delaware
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-de](../../example-skills/ethics-check-de/SKILL.md) · [Build notes](../../example-skills/ethics-check-de/BUILD-NOTES.md)
 
 The skill covers conduct, discipline and admission and includes two judicial opinions on keeping or winding down interests in a former firm. The 80 Bar numbers remain locators. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Superior Court Rule 26(b) order](https://courts.delaware.gov/forms/download.aspx?id=345478) — For litigation funding from September 30, 2026, check repayment and control together. The order also renumbers the discovery protections.
+
+**Source basis.** Eight primary sources cover conduct, discipline, court rules and related bar authorities. The September 30 amendment concerns Superior Court civil discovery. Two named DSBA records still lack links in the recovered index.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-de/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -69,3 +77,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Check similar skill codes](../topics/skill-codes.md) · [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Alabama](al.md) · [Alaska](ak.md) · [Germany](deu.md)
+
+## December 20, 2026 source review
+
+**Publication.** [November 18 order, ¶ 6](https://www.courts.delaware.gov/forms/download.aspx?id=311788) — The order addressing Rule 1.15 and the Lawyers’ Fund became effective November 20, 2025. For November 18–19 check the predecessor version. Compare subsequent fund and court rules separately.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-de/BUILD-NOTES.md#december-20-2026-source-review)

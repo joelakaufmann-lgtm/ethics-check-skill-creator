@@ -3,15 +3,15 @@ type: Checklist
 title: Wisconsin
 description: Distinguish Chapter 20 and its appendices from Chapters 21–22 on discipline.
 tags: [ethics, us, complete, wi]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-wi-build-notes
+  - id: example-skills-ethics-check-wi-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-wi/BUILD-NOTES.md
     title: Wisconsin build notes
-    pinpoint: Sources, edition and coverage
-    sha256: e5c1f01ab3bbb89dbf65c2b0578e98eae4fe9e447403a3b201e4029336c9741b
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 9b143e899145656894cbb5d4b6392db8e18f8730be7c29e908d4dc870fe63bc8
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Wisconsin
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-wi](../../example-skills/ethics-check-wi/SKILL.md) · [Build notes](../../example-skills/ethics-check-wi/BUILD-NOTES.md)
 
 Chapters 20 through 22 and related rules accompany two public-service opinions on legal advertising and an of-counsel role. No State Bar opinions are reproduced. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Pending Supreme Court petitions](https://www.wicourts.gov/scrules/pending/) — Petition 26-05 concerns the bar-examination requirement in SCR 40.04(1)(b). Check for a disposing order before treating the petition as an amendment.
+
+**Source basis.** Eleven court publications cover both parts of SCR 20 and nine additional chapters. All 62 conduct headings matched the contents. The pending matters list is a dated research lead.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-wi/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -68,3 +76,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Connecticut](ct.md) · [Pennsylvania](pa.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Court trust account program](https://www.wicourts.gov/services/attorney/trust.htm) — For electronic transactions check the July 1, 2023 changes to SCR 20:1.0, 20:1.5(g) and 20:1.15 together. Identify fiduciary versus trust accounts and overdraft arrangements before applying an exception.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-wi/BUILD-NOTES.md#december-20-2026-source-review)

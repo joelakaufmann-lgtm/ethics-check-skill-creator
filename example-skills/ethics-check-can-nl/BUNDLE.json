@@ -127,6 +127,21 @@
    "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. Printed notice on each page: \"© Federation of Law Societies of Canada\". ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution. ; Rights: no permission obtained; publisher terms not reviewed for redistribution.",
    "status": "bundled",
    "bytes": 333864
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://lsnl.ca/wp-content/uploads/2024/10/What-Is-Good-Title-2024-Report-of-the-Land-Titles-Committee-October-2024.pdf",
+   "language": "English index",
+   "sha256_original": "410437deb3d631323f150b96e6503b3eb7c6c5152f43ddacec53e52fa6694519",
+   "bytes": 920,
+   "sha256_file": "fea650e826b1ec2dba96a32b1cb678fc45a0d655cc94c3b219b4058ef0bafe31"
   }
  ],
  "gaps": [
@@ -145,7 +160,7 @@
   {
    "category": "guidance",
    "profession": "lawyers",
-   "what": "What Is Good Title? 2024 - Report of the Land Titles Committee (October 2024): retrieved, but the PDF is a scan with almost no text layer; not OCR'd and not bundled.",
+   "what": "What Is Good Title? (October 2024). Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lsnl.ca/wp-content/uploads/2024/10/What-Is-Good-Title-2024-Report-of-the-Land-Titles-Committee-October-2024.pdf"
   },
   {
@@ -160,5 +175,7 @@
    "what": "Full text of disciplinary decisions (published on CanLII and cited from the Law Society summary pages) was not collected; Law Society summary pages naming lawyers are kept in the private collection only.",
    "where": "https://lsnl.ca/public/discipline/disciplinary-decisions/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The land titles committee report is indexed for page review. Private OCR covers 1 PDF."
 }

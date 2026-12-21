@@ -4,7 +4,7 @@ The [Appellate Divisions’ order](https://www.nycourts.gov/legal-professional/l
 
 ## Related authorities and gaps
 
-Read [the historical Part 1240](disciplinary-procedure.md) with later amendments and departmental rules. See [the examination rules](board-examiners.md) for Part 6000 and [Judiciary Law](judiciary-law.md) for the 15 collected sections. For IOLA, start with Rule 1.15 and obtain 21 NYCRR Part 7000.
+Read [the historical Part 1240](disciplinary-procedure.md) with later amendments and departmental rules. See [the examination rules](board-examiners.md) for Part 6000 and [Judiciary Law](judiciary-law.md) for the 15 collected sections. For IOLA, start with Rule 1.15 and check [Part 7000 and § 1300.1](client-funds.md).
 
 Check missing authorities directly with the courts, including Parts 118, 130, 137, 520 and 1400, local grievance rules and any relevant statutory provisions outside the collection.
 

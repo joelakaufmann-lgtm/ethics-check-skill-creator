@@ -8,7 +8,9 @@ description: >
 
 # Scotland (United Kingdom) professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Use the selected practice lessons to frame questions. Check each finding, its limits and any appeal before relying on it. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review.
+
+**2026-12-20 update.** Direct solicitor rule pages opened for confidentiality, conflicts, accounts and custody. Check separate Faculty rules for advocates. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -34,11 +36,12 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [Scotland - client money and accounts rules for solicitors (gap and related documents) (3 documents)](references/solicitors-client-money.md) · client-money · solicitors · legislation.gov.uk (The National Archives; Scottish Parliament / UK Parliament legislation), Law Society of Scotland · stated for each document in the file
 - [Law Society of Scotland - Practice Rules 2011 (gap) and related official documents (3 documents)](references/solicitors-code.md) · code · solicitors · Law Society of Scotland · stated for each document in the file
 - [Scotland - regulator guidance for solicitors (2 documents)](references/solicitors-guidance.md) · guidance · solicitors · Law Society of Scotland, Scottish Legal Complaints Commission · stated for each document in the file
+- [Scottish solicitors · Conduct and accounts](references/publication-check.md) · source-review · solicitors · Law Society of Scotland · Locator checked 20 December 2026
 
 Not bundled:
 
-- code · solicitors: Law Society of Scotland Practice Rules 2011 (as amended), Sections A-F incl. B1 Standards of Conduct and B2 Conflicts; all pages returned HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/
-- client-money · solicitors: Law Society of Scotland Practice Rules 2011 Rule B6 (in-force consolidated text) and B6 guidance; HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/
+- code · solicitors: Obtain a dated consolidation of sections A–F. The key solicitor rule pages are now linked in the publication check. Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/rules/b1-7-conflict-of-interest/
+- client-money · solicitors: B6 opened in the browser. Check amendment dates, related guidance and reuse before adding a full consolidation. Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b6/rules/b6-accounts-accounts-certificates-professional-practice-guarantee-fund/
 - client-money · advocates: No Faculty of Advocates client-money instrument identified or retrieved in this run Published at: https://www.advocates.org.uk/about-us/governance/professional-standards
 - guidance · solicitors: Law Society of Scotland Practice Rules guidance pages (Rule B1 guidance B1.1-B1.16, B1.6 confidentiality) and standards-for-solicitors page; HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b1/
 - privilege-aml · solicitors: Law Society of Scotland Practice Rule B9 (money laundering and terrorist financing) and B9 examples of breaches; HTTP 403 (Cloudflare challenge) Published at: https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-b/rule-b9/rules/rule-b9-money-laundering-terrorist-financing/

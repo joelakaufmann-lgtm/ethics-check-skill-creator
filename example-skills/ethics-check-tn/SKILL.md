@@ -11,6 +11,10 @@ description: >
 
 # Tennessee Legal Ethics Analyst (ethics-check-tn)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Supreme Court decision, p. 14](https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf#page=14) — The full decision now accompanies both vacated 2017-F-163 entries. Check its qualifications on prosecutor disclosure. The Board archive stops in 2025.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Supreme Court disposition](https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf#page=1) — The court vacated 2017-F-163 on August 23, 2019. A search hit is historical. Check the applicable prosecutor disclosure rule and subsequent orders independently. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Board opinion archive, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 Use this collection for Tennessee legal ethics research by a lawyer. Request anonymized roles, forum, licensure, client relationships, conduct dates, proceeding type and any relevant service dates. Never request privileged files, identity documents or account identifiers. This supports independent professional judgment.
@@ -30,7 +34,7 @@ The Court's published rules were captured on December 16, 2026. The history in R
 
 ## Determine the weight of an opinion
 
-Search `references/opinions-index.md` for the subject and number. Read candidates in `references/opinions-full.md` including the listed status. The Board listed 204 entries on December 9, 2026. Some opinions predate the January 1, 2011 replacement of Rule 8. Compare the governing edition and check for withdrawal, vacatur or supersession. **2017-F-163 was vacated.** Both entries concern the same vacated opinion, even though one lacks a status label. Follow the Court decision linked in the index.
+Search `references/opinions-index.md` for the subject and number. Read candidates in `references/opinions-full.md` including the listed status. The Board listed 204 entries on December 9, 2026. Some opinions predate the January 1, 2011 replacement of Rule 8. Compare the governing edition and check for withdrawal, vacatur or supersession. **2017-F-163 was vacated.** Both entries concern the same vacated opinion, even though one lacks a status label. Read `references/prosecutor-disclosure.md`, especially the qualifications on page 14, alongside RPC 3.8(d).
 
 Apply Rule 9 § 5.4(a) to a valid formal opinion issued and distributed by the Board. It binds the Board and requester and offers guidance to others. Check § 5.4(b) for written requests and the pending-matter certification. Distinguish § 5.4(c) confidential advisory opinions from Disciplinary Counsel, which do not bind the Board.
 

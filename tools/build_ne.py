@@ -45,7 +45,8 @@ def article(n):
 
 def src_line(n):
     node, slug, title = ART[n]
-    return f'Nebraska Judicial Branch, Nebraska Supreme Court Rules, Chapter 3: Attorneys and the Practice of Law, "{title}", {CH3}/{slug} (printer-friendly version {SITE}/book/export/html/{node}), retrieved {RET}'
+    retrieved = '2026-12-20' if n == '3' else RET
+    return f'Nebraska Judicial Branch, Nebraska Supreme Court Rules, Chapter 3: Attorneys and the Practice of Law, "{title}", {CH3}/{slug} (printer-friendly version {SITE}/book/export/html/{node}), retrieved {retrieved}'
 
 METHOD = ('Converted from the page markup to plain text: tags and navigation removed, the duplicate copy of each section title removed, '
           '`##` markers added. Nothing reworded. Links inside the text are dropped but their words are kept. No edition date is printed for the article as a whole; '
@@ -75,7 +76,7 @@ b, s3, _ = article('3')
 print('article 3 sections', len(s3), s3[0], s3[-1])
 open(f'{out}/disciplinary-procedure.md', 'w').write(f"""# Nebraska Discipline Procedures for Lawyers (Neb. Ct. R. §§ {s3[0]} to {s3[-1]})
 
-<!-- MATERIALS STATUS ({RET}): ON FILE in full: preface, definitions and {len(s3)} sections. -->
+<!-- MATERIALS STATUS (2026-12-20): ON FILE in full: preface, definitions and {len(s3)} sections. -->
 
 **Source:** {src_line('3')}. {METHOD} One table in the source (when pleadings become public record) is flattened to one cell per paragraph.
 
@@ -156,6 +157,8 @@ open(f'{out}/opinions-index.md', 'w').write(f"""# Nebraska Ethics Advisory Opini
 {WHO}
 
 **How to use.** Find candidate opinions here, then read each in full in `opinions-full.md` (section `## Opinion NN-N`). The "Question presented" column is the text the list page shows for the row, cut at about 400 characters where long; it is a finding aid, not a substitute for the opinion. Rows are in the site's order, newest first. Two numbers appear twice on the list, each time with a different file; the second row carries the file name.
+
+**December 20, 2026 correction.** Both PDFs labeled 81-1 address nonprofit membership. The publisher’s foreclosure summary is preserved below for identification only. Do not cite it as a holding of either PDF. See the [comparison](../BUILD-NOTES.md#december-20-2026-source-review).
 
 **Currency warning printed on the list page:** "Please note that the Lawyer's Rules of Professional Conduct was revised effective September 1, 2005. Opinions before the revision have not necessarily been revised to fit the current Rules." The site gives no per-opinion status (withdrawn, superseded), so none is recorded here. Opinions are advisory.
 

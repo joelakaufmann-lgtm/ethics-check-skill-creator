@@ -3,15 +3,15 @@ type: Checklist
 title: Minnesota
 description: Distinguish the 11 opinion texts from the 15 repeal entries.
 tags: [ethics, us, complete, mn]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-mn-build-notes
+  - id: example-skills-ethics-check-mn-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-mn/BUILD-NOTES.md
     title: Minnesota build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 18f7281d348c42d076ff74991fd6478dc91dfa72c64a0b2baa4816b24a704bc4
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 32fdc1349181ae7c6551e77dce7f83f195efe054df8a32b6931d3923d9ac0855
+    last_checked: 2026-12-20
   - id: example-skills-ethics-check-mn-references-opinions-index
     kind: authorised-local
     resource: ../example-skills/ethics-check-mn/references/opinions-index.md
@@ -37,6 +37,14 @@ opinions: Texts
 
 The library reports conduct, admission and discipline materials and 26 Board opinion numbers. The index separates repeal records from texts. [Library entry](../../example-skills/README.md)
 
+## U.S. rebuild
+
+[Evidence Rule 502](https://www.revisor.mn.gov/court_rules/ev/id/502/pdf/) — For accidental production, establish privilege first. Apply Rule 502 to waiver and Civil Rule 26.02(f)(2) to what follows notice.
+
+**Source basis.** Reprocessed 194 Revisor pages. The conduct extract includes 59 rules. The specialist certification source groups numbered subsections under four main sections. The Board table includes 15 repeal entries among 26 numbers.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-mn/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
+
 ## What to verify
 
 Check the status column before looking for an opinion. Only 11 of the 26 entries have text, while 15 provide dates of repeal, including Opinion 15. [Source record](../../example-skills/ethics-check-mn/references/opinions-index.md)
@@ -57,3 +65,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Maine](me.md) · [Ohio](oh.md) · [Washington](wa.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Board opinion register](https://lprb.mncourts.gov/lawyers-professional-responsibility-board-opinions/) — The Board lists 1, 8, 13, 17, 19, 20 and 22–26 outside the repeal group. The other 15 numbers are repeal records, including the entry labeled Option 15. Never count those records as operative texts.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-mn/BUILD-NOTES.md#december-20-2026-source-review)

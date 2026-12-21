@@ -1,217 +1,275 @@
-# Attorney-Client Privilege and Work Product (Nevada)
+# Nevada privilege and discovery
 
-> **Note on authority.** The attorney-client privilege in Nevada is a statutory evidentiary privilege under NRS Chapter 49, distinct from the lawyer's confidentiality duty under NRPC 1.6. The privilege governs *compelled disclosure* in legal proceedings; NRPC 1.6 governs *voluntary disclosure* of "information relating to the representation." Most information protected by NRPC 1.6 is broader than what the evidentiary privilege protects. When analyzing an ethics question, always identify which body of law is doing the work.
->
-> The work product doctrine is a distinct **discovery-protection** doctrine codified at NRCP 26(b)(3), not a statutory privilege.
+Nevada Legislature publications retrieved December 20, 2026. HTML paragraphs with spacing normalized. Verify later legislation, rule orders, forum and case treatment before reliance.
 
-## Table of Contents
-1. [Privileges Generally](#privileges-generally)
-2. [The Attorney-Client Privilege](#the-attorney-client-privilege)
-3. [Exceptions to the Attorney-Client Privilege](#exceptions-to-the-attorney-client-privilege)
-4. [Waiver](#waiver)
-5. [Fiduciary Exception (Nevada Does Not Recognize)](#fiduciary-exception-nevada-does-not-recognize)
-6. [Common Interest Doctrine](#common-interest-doctrine)
-7. [Crime-Fraud Exception](#crime-fraud-exception)
-8. [Work Product Doctrine](#work-product-doctrine)
-9. [Communications Between Attorney and Expert Witness](#communications-between-attorney-and-expert-witness)
-10. [Public Agency's Fact Work Product](#public-agencys-fact-work-product)
+## Research directions
 
----
+Identify the client and holder, the communication, its recipients and purpose, and any exception or waiver. Check NRS 49.095(3) and 49.115 separately for shared interests. Distinguish the lawyer’s duties under NRPC 1.6 from privilege and from trial preparation under NRCP 26(b)(3). For experts read (b)(4)(B)–(D), including the exceptions in (C). For withheld or produced material compare (b)(5)(A) and (B), NRCP 45 for subpoenas and NRPC 4.4 for inadvertent transmission.
 
-## Privileges Generally
+Case research leads only — check Canarelli (fiduciaries), Cotter (common interests) and Seibel (crime or fraud) in the published decisions and check subsequent treatment before attributing a holding. No opinions are reproduced here.
 
-Nevada has recognized several confidential relationships which are deemed privileged by statute. **NRS 49.095** codifies the attorney-client privilege, which grants the right of non-disclosure for confidential communications:
+## [NRS Chapter 49](https://www.leg.state.nv.us/nrs/nrs-049.html) · 2025 edition
 
-- Between the client or the client's representative and the client's lawyer or the representative of the client's lawyer;
-- Between the client's lawyer and the lawyer's representative; and/or
-- Made for the purpose of facilitating the rendition of professional legal services to the client, by the client or the client's lawyer to a lawyer representing another in a matter of common interest.
+Selected sections 49.015–49.115 and 49.385–49.405. Intervening privileges omitted.
 
-NRS 49.095.
+NRS 49.015 Privileges recognized only as provided.
 
-Other statutory privileges include communications between:
+1. Except as otherwise required by the Constitution of the United States or of the State of Nevada, and except as otherwise provided in this title or title 14 of NRS, or NRS 41.071 or 463.120 or any other specific statute, no person has a privilege to:
 
-- Physician and patient (NRS 49.215–49.245);
-- Committees for review of medical and dental care (NRS 49.265);
-- Psychologist and patient (NRS 49.207–49.213);
-- Clinical professional counselor and client (NRS 49.2502–49.2508);
-- Counselor and pupil (NRS 49.290);
-- Social worker and client (NRS 49.251–49.254);
-- Victim's advocate and victim (NRS 49.2541–49.2549);
-- Confessor and confessant (NRS 49.255);
-- Accountant and client (NRS 49.125–49.205);
-- News media (NRS 49.275);
-- Public officer (NRS 49.285);
-- Teacher and pupil (NRS 49.291); and
-- Law enforcement and public safety personnel and counselor (NRS 49.293).
+(a) Refuse to be a witness;
 
----
+(b) Refuse to disclose any matter;
 
-## The Attorney-Client Privilege
+(c) Refuse to produce any object or writing; or
 
-The attorney-client privilege is sacrosanct in the legal community and is widely considered a cornerstone of the legal system. NRS 49.095 provides:
+(d) Prevent another from being a witness or disclosing any matter or producing any object or writing.
 
-> A client has a privilege to refuse to disclose, and to prevent any other person from disclosing, confidential communications:
->
-> 1. Between the client or the client's representative and the client's lawyer or the representative of the client's lawyer;
-> 2. Between the client's lawyer and the lawyer's representative; and
-> 3. Made for the purpose of facilitating the rendition of professional legal services to the client, by the client or the client's lawyer to a lawyer representing another in a matter of common interest.
+2. This section does not:
 
-NRS 49.095.
+(a) Impair any privilege created by title 14 of NRS or by the Nevada Rules of Civil Procedure which is limited to a particular stage of the proceeding; or
 
-**Scope.** The privilege is not limited to testimonial situations. *Tahoe Reg'l Planning Agency v. McKay*, 769 F.2d 534, 541 (9th Cir. 1985); *see also City of Reno v. Reno Police Protective Ass'n*, 118 Nev. 889, 897 (2002) (email is protected). There is a presumption that the privilege also applies to consultations with outside counsel. *Phillips v. C.R. Bard Inc.*, 290 F.R.D. 615 (D. Nev. 2013).
+(b) Extend any such privilege to any other stage of a proceeding.
 
-**Persuasive authority.** Due to the relatively limited body of Nevada case law on attorney-client privilege issues, Nevada courts will look to nearby jurisdictions (particularly the Ninth Circuit and Arizona) for guidance.
+(Added to NRS by 1971, 782; A 2009, 1043; 2017, 4066)
 
----
+NRS 49.025 Required reports privileged by statute.
 
-## Exceptions to the Attorney-Client Privilege
+1. A person making a return or report required by law to be made has a privilege to refuse to disclose and to prevent any other person from disclosing the return or report, if the law requiring it to be made so provides.
 
-The attorney-client privilege does **not** apply in the following scenarios:
+2. A public officer or agency to whom a return or report is required by law to be made has a privilege to refuse to disclose the return or report if the law requiring it to be made so provides.
 
-1. **Crime-fraud.** If the services of the lawyer were sought or obtained to enable or aid anyone to commit or plan to commit what the client knew or reasonably should have known to be a crime or fraud;
-2. **Same-deceased-client claims.** As to a communication relevant to an issue between parties who claim through the same deceased client, regardless of whether the claims are by testate or intestate succession or by inter vivos transaction;
-3. **Breach of duty between lawyer and client.** As to a communication relevant to an issue of breach of duty by the lawyer to the client or by the client to the lawyer;
-4. **Attested document.** As to a communication relevant to an issue concerning an attested document to which the lawyer is an attesting witness; and
-5. **Joint-client litigation.** As to a communication relevant to a matter of common interest between two or more clients if the communication was made by any of them to a lawyer retained or consulted in common, when offered in an action between any of the clients.
+3. No privilege exists under this section in actions involving false statements or fraud in the return or report or when the report is contained in health care records furnished in accordance with the provisions of NRS 629.061.
 
-NRS 49.115.
+(Added to NRS by 1971, 782; A 1977, 1314)
 
----
+NRS 49.027 Prevention of disclosure of privileged matter by interpreter. A person who has a privilege against the disclosure of a matter may prevent the disclosure of that matter by an interpreter to whom the matter was disclosed merely to facilitate a privileged communication of the matter.
 
-## Waiver
+(Added to NRS by 1995, 803)
 
-The attorney-client privilege is owned by the **client**. NRS 49.095. It may be waived intentionally or inadvertently. *See Molina v. State*, 120 Nev. 185, 193 (2004).
+LAWYER AND CLIENT
 
-### Inadvertent disclosure: NRCP 26(b)(5)(B)
+NRS 49.035 Definitions. As used in NRS 49.035 to 49.115, inclusive, the words and phrases defined in NRS 49.045 to 49.085, inclusive, have the meanings ascribed to them in NRS 49.045 to 49.085, inclusive.
 
-NRCP 26(b)(5)(B) addresses accidental disclosure during discovery. It provides:
+(Added to NRS by 1971, 782)
 
-- If information produced in discovery is subject to a claim of privilege or of protection as trial-preparation material, the party making the claim may notify any party that received the information of the claim and the basis for it.
-- After being notified, a party must **promptly return, sequester, or destroy** the specified information and any copies in its possession.
-- The receiving party must **not use or disclose** the information until the claim is resolved.
-- The receiving party **must take reasonable steps to retrieve** the information if it disclosed the information before being notified.
-- The receiving party may promptly present the information to the court under seal for a determination of the claim.
-- The producing party must **preserve the information** until the claim is resolved.
+NRS 49.045 “Client” defined. “Client” means a person, including a public officer, corporation, association or other organization or entity, either public or private, who is rendered professional legal services by a lawyer, or who consults a lawyer with a view to obtaining professional legal services from the lawyer.
 
-### Self-defense exception
+(Added to NRS by 1971, 782)
 
-**SCR 156(3)(b)** permits an attorney to break privilege when necessary in self-defense from a claim advanced by the client. Specifically, if the client's claim is for ineffective assistance of counsel, the privilege is automatically waived. NRS 34.735(6); *see also* NRS 49.115(3); SCR 121.
+NRS 49.055 “Confidential” defined. A communication is “confidential” if it is not intended to be disclosed to third persons other than those to whom disclosure is in furtherance of the rendition of professional legal services to the client or those reasonably necessary for the transmission of the communication.
 
-> **Cross-reference to NRPC.** This statutory waiver mirrors the lawyer's NRPC 1.6(b)(5) discretion to reveal information "to establish a claim or defense on behalf of the lawyer in a controversy between the lawyer and the client . . . or to respond to allegations in any proceeding concerning the lawyer's representation of the client." Both should be cited together when the issue involves a lawyer defending against a former-client claim.
+(Added to NRS by 1971, 782)
 
----
+NRS 49.065 “Lawyer” defined. “Lawyer” means a person authorized, or reasonably believed by the client to be authorized, to practice law in any state or nation.
 
-## Fiduciary Exception (Nevada Does Not Recognize)
+(Added to NRS by 1971, 783)
 
-Although some states recognize a "fiduciary exception" to the attorney-client privilege — under which a fiduciary (such as a trustee) is disabled from asserting privilege against beneficiaries on matters of trust administration — **Nevada has expressly declined to adopt it**. *Canarelli v. Eighth Judicial Dist. Ct. of Nev.*, 464 P.3d 114, 121 (2020) (the Legislature enumerated other exceptions in NRS 49.115 but did not include a fiduciary exception).
+NRS 49.075 “Representative of the client” defined. “Representative of the client” means a person having authority to obtain professional legal services, or to act on advice rendered pursuant thereto, on behalf of the client.
 
-> **Practical implication.** A Nevada trustee may withhold communications with trust counsel from beneficiaries even in administration matters. This is a notable divergence from federal common law (see *Riggs Nat'l Bank v. Zimmer*, 355 A.2d 709 (Del. Ch. 1976)) and from many other jurisdictions. Anchor any opinion to *Canarelli*.
+(Added to NRS by 1971, 783)
 
----
+NRS 49.085 “Representative of the lawyer” defined. “Representative of the lawyer” means a person employed by the lawyer to assist in the rendition of professional legal services.
 
-## Common Interest Doctrine
+(Added to NRS by 1971, 783)
 
-The common interest doctrine is an exception to the rule that attorney-client privilege is waived following voluntary disclosure of privileged information to a third party. *Cotter v. Eighth Judicial Dist. Ct. of Nev.*, 134 Nev. 247, 250 (2018). Nevada **expressly adopted** the doctrine in 2018. *Id.* The doctrine protects privileged information shared between:
+NRS 49.095 General rule of privilege. A client has a privilege to refuse to disclose, and to prevent any other person from disclosing, confidential communications:
 
-- Parties having the same attorney; or
-- Parties having multiple attorneys, where the shared information remains in furtherance of a common legal interest, without waiver.
+1. Between the client or the client’s representative and the client’s lawyer or the representative of the client’s lawyer.
 
-> **Best practice.** Memorialize the common-interest relationship in a written common-interest / joint-defense agreement before sharing privileged communications. The agreement should specify: (a) the common legal interest, (b) the scope of shared materials, (c) confidentiality obligations of each participant, (d) consequences of withdrawal, and (e) conflict and consent provisions consistent with NRPC 1.7.
+2. Between the client’s lawyer and the lawyer’s representative.
 
----
+3. Made for the purpose of facilitating the rendition of professional legal services to the client, by the client or the client’s lawyer to a lawyer representing another in a matter of common interest.
 
-## Crime-Fraud Exception
+(Added to NRS by 1971, 783)
 
-Nevada recognizes the crime-fraud exception by statute. NRS 49.115. In 2022, the Nevada Supreme Court adopted the **Ninth Circuit's two-part test** for application of the exception:
+NRS 49.105 Who may claim privilege.
 
-1. The party seeking to overcome the privilege must show that **"the client was engaged in or planning a criminal or fraudulent scheme when it sought the advice of counsel to further the scheme"**; and
-2. The party must demonstrate that the attorney-client communications for which production is sought are **"sufficiently related to" and were made "in furtherance of [the] intended, or present, continuing illegality."**
+1. The privilege may be claimed by the client, the client’s guardian or conservator, the personal representative of a deceased client, or the successor, trustee or similar representative of a corporation, association or other organization, whether or not in existence.
 
-*Seibel v. Eighth Jud. Dist. Court of Nev.*, 520 P.3d 350, 355 (2022).
+2. The person who was the lawyer at the time of the communication may claim the privilege but only on behalf of the client. The person’s authority to do so is presumed in the absence of evidence to the contrary.
 
-Because Nevada has aligned with Ninth Circuit doctrine on this issue, Ninth Circuit authority may be cited persuasively where Nevada authority is silent.
+(Added to NRS by 1971, 783)
 
-> **NRPC cross-reference.** The crime-fraud exception is closely tied to NRPC 1.2(d) (lawyer "shall not counsel a client to engage, or assist a client, in conduct that the lawyer knows is criminal or fraudulent") and NRPC 1.6(b)(2)–(3) (permissive disclosure to prevent reasonably certain death, substantial bodily harm, or substantial financial injury from the client's crime/fraud in which the lawyer's services were used). See also NRPC 4.1 (truthfulness in statements to others) and NRPC 8.4(c) (misconduct).
+NRS 49.115 Exceptions. There is no privilege under NRS 49.095 or 49.105:
 
----
+1. If the services of the lawyer were sought or obtained to enable or aid anyone to commit or plan to commit what the client knew or reasonably should have known to be a crime or fraud.
 
-## Work Product Doctrine
+2. As to a communication relevant to an issue between parties who claim through the same deceased client, regardless of whether the claims are by testate or intestate succession or by inter vivos transaction.
 
-> **Distinguish.** Work product is a discovery-protection doctrine, not a privilege. It is conferred by procedural rule (NRCP 26(b)(3)), not by NRS Chapter 49. The doctrine protects materials "prepared in anticipation of litigation"; the attorney-client privilege protects "confidential communications" regardless of litigation posture.
+3. As to a communication relevant to an issue of breach of duty by the lawyer to his or her client or by the client to his or her lawyer.
 
-NRCP 26(b)(3) provides, in relevant part:
+4. As to a communication relevant to an issue concerning an attested document to which the lawyer is an attesting witness.
 
-> [A] party may obtain discovery of documents and tangible things otherwise discoverable under subdivision (b)(1) of this rule and prepared in anticipation of litigation . . . only upon a showing that the party seeking discovery has substantial need of the materials in the preparation of his case and that he is unable without undue hardship to obtain the substantial equivalent of the materials by other means. In ordering discovery of such materials when the required showing has been made, the court shall protect against disclosure of the mental impressions, conclusions, opinions, or legal theories of an attorney or other representative of a party concerning the litigation.
+5. As to a communication relevant to a matter of common interest between two or more clients if the communication was made by any of them to a lawyer retained or consulted in common, when offered in an action between any of the clients.
 
-NRCP 26(b)(3); *see also Columbia/HCA Healthcare Corp. v. Eight Judicial Dist. Court*, 113 Nev. 521, 526 (1997).
+(Added to NRS by 1971, 783)
 
-### General application
+## Waiver and related provisions
 
-Generally, a party may not discover documents and tangible things prepared in anticipation of litigation or for trial by or for another party or its representative (including the other party's attorney, consultant, surety, indemnitor, insurer, or agent). Subject to NRCP 26(b)(4), those materials may be discovered only if:
+NRS 49.385 Waiver of privilege by voluntary disclosure; exceptions.
 
-- They are otherwise discoverable under NRCP 26(b)(1); **and**
-- The party shows that it has **substantial need** of the materials to prepare its case and **cannot, without undue hardship, obtain their substantial equivalent** by other means.
+1. A person upon whom these rules confer a privilege against disclosure of a confidential matter waives the privilege if the person or the person’s predecessor while holder of the privilege voluntarily discloses or consents to disclosure of any significant part of the matter.
 
-NRCP 26(b)(3)(A).
+2. This section does not apply if the disclosure is:
 
-If the court orders discovery of those materials, it must **protect against disclosure of the mental impressions, conclusions, opinions, or legal theories** of a party's attorney concerning the litigation. NRCP 26(b)(3)(B).
+(a) Itself a privileged communication;
 
-If a claim of work product is made, consult NRCP 26(b)(5) for procedural mechanics.
+(b) Made to an interpreter employed merely to facilitate communications; or
 
-### Opinion vs. fact work product
+(c) Made to the Department of Indigent Defense Services or a designee of the Department for the purpose of:
 
-| Type | Definition | Protection |
-|---|---|---|
-| **Opinion work product** | Mental impressions, conclusions, opinions, or legal theories of an attorney or party representative prepared in anticipation of litigation or in preparation for trial. | Near-absolute. Not discoverable. |
-| **Fact work product** | Material an attorney or representative prepares in anticipation of litigation or trial that does **not** contain mental impressions, conclusions, opinions, or legal theories. | Qualified. Discoverable on showing of substantial need + undue hardship. |
+(1) Requesting prior approval of a claim pursuant to paragraph (a) of subsection 1 of NRS 7.135;
 
-*See* Ariz. R. Civ. P. 26(b)(3) (frequently consulted by Nevada courts where Nevada authority is sparse).
+(2) Submitting a claim for compensation or expenses pursuant to NRS 7.125 or 7.135; or
 
-### Persuasive authority
+(3) Submitting a complaint against an attorney providing indigent defense services pursuant to NRS 180.320.
 
-In view of the limited Nevada case law, Nevada courts often look to neighboring jurisdictions. For example, Arizona has held that not all material prepared by an attorney for litigation purposes is automatically protected. *Zimmerman v. Superior Ct.*, 98 Ariz. 85, 88–90 (1965), *citing Dean v. Superior Court*, 84 Ariz. 104 (1958). Other representatives of a party covered by the doctrine include consultants, sureties, indemnitors, insurers, and agents.
+(Added to NRS by 1971, 787; A 1995, 803; 2023, 527)
 
----
+NRS 49.395 Privileged matter disclosed under compulsion or without opportunity to claim privilege. Evidence of a statement or other disclosure of privileged matter is inadmissible against the holder of the privilege if the disclosure was:
 
-## Communications Between Attorney and Expert Witness
+1. Compelled erroneously; or
 
-Nevada has **diverged from the federal rule** on attorney-expert communications, providing **broader protection** to those communications.
+2. Made without opportunity to claim the privilege.
 
-The Nevada Supreme Court has held:
+(Added to NRS by 1971, 787)
 
-> Rule 16.1(a)(2) incorporates the federal rule requirement that the report of a retained expert witness disclose "the facts or data considered by the witness" in forming his or her opinions. The former language—"the data or other information considered by the witness"—has been construed broadly by most federal courts to include drafts of expert reports and virtually any communications between counsel and the expert. The new language avoids that result. The 2019 amendments do not abrogate the 2012 drafter's notes to Rule 16.1.
+NRS 49.405 Comment upon or inference from claim of privilege; instruction.
 
-*In re Creating a Committee to Update and Revise the Nevada Rules of Civil Procedure*, 2018 Nev. LEXIS 127, at *91 (2018).
+1. The claim of a privilege, whether in the present proceeding or upon a prior occasion, is not a proper subject of comment by judge or counsel. No inference may be drawn therefrom.
 
-> **Practical implication.** Drafts of Nevada expert reports and most attorney-expert communications are **not** automatically discoverable under NRCP 16.1. This is more protective than FRCP 26(b)(4)(B)–(C). Practitioners should not assume federal expert-disclosure jurisprudence applies in Nevada state court.
+2. In jury cases, proceedings shall be conducted, to the extent practicable, so as to facilitate the making of claims of privilege outside the presence of the jury.
 
----
+3. Upon request, any party against whom the jury might draw an adverse inference from a claim of privilege is entitled to an instruction that no inference may be drawn therefrom.
 
-## Public Agency's Fact Work Product
+(Added to NRS by 1971, 788)
 
-Under the Nevada Public Records Act (NRS 239.001–239.44), **fact work product is not necessarily protected from disclosure** by a public agency. There is limited Nevada authority directly on this issue, and courts may consult authorities from other jurisdictions for guidance on fact work product issues arising in the public-records context.
+## [Nevada Rules of Civil Procedure](https://www.leg.state.nv.us/courtrules/nrcp.html) · through October 31, 2025
 
-> **Practical implication.** A government attorney should not assume that fact work product enjoys the same level of protection in a public-records dispute as in ordinary civil discovery. Opinion work product remains protected.
+Rule 26. General Provisions Governing Discovery
 
----
+(a) Discovery Methods. At any time after the filing of a joint case conference report, or not sooner than 14 days after a party has filed a separate case conference report, or upon order by the court or discovery commissioner, any party who has complied with Rule 16.1(a)(1), 16.2, or 16.205 may obtain discovery by any means permitted by these rules.
 
-## Quick Reference: Privilege vs. Confidentiality vs. Work Product
+(b) Discovery Scope and Limits.
 
-| Doctrine | Source | What it protects | What triggers it | Who holds it |
-|---|---|---|---|---|
-| **Attorney-client privilege** | NRS 49.095 | Confidential communications between lawyer and client made for the purpose of legal services | Compelled disclosure (subpoena, deposition, testimony, discovery) | Client (lawyer asserts on client's behalf) |
-| **NRPC 1.6 confidentiality** | NRPC 1.6 | All "information relating to the representation," however acquired | Voluntary disclosure by the lawyer | Lawyer's ethical duty (client may consent to disclosure) |
-| **Work product doctrine** | NRCP 26(b)(3) | Materials prepared in anticipation of litigation; opinion work product receives heightened protection | Discovery requests | Party (and lawyer/representative) |
-| **Common interest doctrine** | *Cotter v. Eighth Jud. Dist. Ct.*, 134 Nev. 247 (2018) | Privileged communications shared with aligned parties under a common legal interest | Argument that sharing waived privilege | Each participating client |
+(1) Scope. Unless otherwise limited by order of the court in accordance with these rules, the scope of discovery is as follows: Parties may obtain discovery regarding any nonprivileged matter that is relevant to any party’s claims or defenses and proportional to the needs of the case, considering the importance of the issues at stake in the action, the amount in controversy, the parties’ relative access to relevant information, the parties’ resources, the importance of the discovery in resolving the issues, and whether the burden or expense of the proposed discovery outweighs its likely benefit. Information within this scope of discovery need not be admissible in evidence to be discoverable.
 
----
+(2) Limitations.
 
-## See Also
+(A) Frequency. The court may alter the limits in these rules on the number of depositions and interrogatories, the length of depositions under Rule 30, or the number of requests under Rule 36.
 
-- **NRPC 1.6** (confidentiality of information) — see `nrpc.md`
-- **NRPC 1.18** (duties to prospective client) — see `nrpc.md`
-- **NRPC 1.9(c)** (duties to former client — confidentiality) — see `nrpc.md`
-- **NRPC 3.3** (candor toward the tribunal — may override 1.6) — see `nrpc.md`
-- **NRPC 4.4(b)** (treatment of inadvertently received documents) — see `nrpc.md`
-- **SCR 121** (confidentiality of disciplinary proceedings) — see `scr.md`
-- **Formal Opinion 41** and other opinions touching confidentiality — consult `opinions-index.md`
+(B) Electronically Stored Information. A party need not provide discovery of electronically stored information from sources that the party identifies as not reasonably accessible because of undue burden or cost. On motion to compel discovery or for a protective order, the party from whom discovery is sought must show that the information is not reasonably accessible because of undue burden or cost. If that showing is made, the court may nonetheless order discovery from such sources if the requesting party shows good cause, considering the limitations of Rule 26(b)(2)(C). The court may specify conditions for the discovery, including costs of complying with the court’s order.
+
+(C) When Required. On motion or on its own, the court must limit the frequency or extent of discovery otherwise allowed by these rules or by local rule if it determines that:
+
+(i) the discovery sought is unreasonably cumulative or duplicative, or can be obtained from some other source that is more convenient, less burdensome, or less expensive;
+
+(ii) the party seeking discovery has had ample opportunity to obtain the information by discovery in the action; or
+
+(iii) the proposed discovery is outside the scope permitted by Rule 26(b)(1).
+
+(3) Trial Preparation: Materials.
+
+(A) Documents and Tangible Things. Ordinarily, a party may not discover documents and tangible things that are prepared in anticipation of litigation or for trial by or for another party or its representative (including the other party’s attorney, consultant, surety, indemnitor, insurer, or agent). But, subject to Rule 26(b)(4), those materials may be discovered if:
+
+(i) they are otherwise discoverable under Rule 26(b)(1); and
+
+(ii) the party shows that it has substantial need for the materials to prepare its case and cannot, without undue hardship, obtain their substantial equivalent by other means.
+
+(B) Protection Against Disclosure. If the court orders discovery of those materials, it must protect against disclosure of the mental impressions, conclusions, opinions, or legal theories of a party’s attorney or other representative concerning the litigation.
+
+(C) Previous Statement. Any party or other person may, on request and without the required showing, obtain the person’s own previous statement about the action or its subject matter. If the request is refused, the person may move for a court order, and Rule 37(a)(5) applies to the award of expenses. A previous statement is either:
+
+(i) a written statement that the person has signed or otherwise adopted or approved; or
+
+(ii) a contemporaneous stenographic, mechanical, electrical, or other recording—or a transcription of it—that recites substantially verbatim the person’s oral statement.
+
+(4) Trial Preparation: Experts.
+
+(A) Deposition of an Expert Who May Testify. A party may depose any person who has been identified as an expert whose opinions may be presented at trial. If a report from the expert is required under Rule 16.1(a)(2)(B), 16.2(e)(3), or 16.205(e)(3), the deposition may not be conducted until after the report is provided.
+
+(B) Trial-Preparation Protection for Draft Reports or Disclosures. Rule 26(b)(3) protects drafts of any report or disclosure required under Rule 16.1(a), 16.2(d) or (e), 16.205(d) or (e), or 26(b)(1), regardless of the form in which the draft is recorded.
+
+(C) Trial-Preparation Protection for Communications Between a Party’s Attorney and Expert Witnesses. Rule 26(b)(3) protects communications between the party’s attorney and any witness required to provide a report under Rule 16.1(a), 16.2(d) or (e), or 16.205(d) or (e), regardless of the form of the communications, except to the extent that the communications:
+
+(i) relate to compensation for the expert’s study or testimony;
+
+(ii) identify facts or data that the party’s attorney provided and that the expert considered in forming the opinions to be expressed; or
+
+(iii) identify assumptions that the party’s attorney provided and that the expert relied on in forming the opinions to be expressed.
+
+(D) Expert Employed Only for Trial Preparation. Ordinarily, a party may not, by interrogatories or deposition, discover facts known or opinions held by an expert who has been retained or specially employed by another party in anticipation of litigation or to prepare for trial and who is not expected to be called as a witness at trial. But a party may do so only:
+
+(i) as provided in Rule 35(b); or
+
+(ii) on showing exceptional circumstances under which it is impracticable for the party to obtain facts or opinions on the same subject by other means.
+
+(5) Claiming Privilege or Protecting Trial Preparation Materials.
+
+(A) Information Withheld. When a party withholds information otherwise discoverable by claiming that the information is privileged or subject to protection as trial-preparation material, the party must:
+
+(i) expressly make the claim; and
+
+(ii) describe the nature of the documents, communications, or tangible things not produced or disclosed—and do so in a manner that, without revealing information itself privileged or protected, will enable other parties to assess the claim.
+
+(B) Information Produced. If information produced in discovery is subject to a claim of privilege or of protection as trial-preparation material, the party making the claim may notify any party that received the information of the claim and the basis for it. After being notified, a party must promptly return, sequester, or destroy the specified information and any copies it has; must not use or disclose the information until the claim is resolved; must take reasonable steps to retrieve the information if the party disclosed it before being notified; and may promptly present the information to the court under seal for a determination of the claim. The producing party must preserve the information until the claim is resolved.
+
+(c) Protective Orders.
+
+(1) In General. A party or any person from whom discovery is sought may move for a protective order in the court where the action is pending—or as an alternative on matters relating to an out-of-state deposition, in the court for the judicial district where the deposition will be taken. The motion must include a certification that the movant has in good faith conferred or attempted to confer with other affected parties in an effort to resolve the dispute without court action. The court may, for good cause, issue an order to protect a party or person from annoyance, embarrassment, oppression, or undue burden or expense, including one or more of the following:
+
+(A) forbidding the disclosure or discovery;
+
+(B) specifying terms, including time and place or the allocation of expenses, for the disclosure or discovery;
+
+(C) prescribing a discovery method other than the one selected by the party seeking discovery;
+
+(D) forbidding inquiry into certain matters, or limiting the scope of disclosure or discovery to certain matters;
+
+(E) designating the persons who may be present while the discovery is conducted;
+
+(F) requiring that a deposition be sealed and opened only on court order;
+
+(G) requiring that a trade secret or other confidential research, development, or commercial information not be revealed or be revealed only in a specified way; and
+
+(H) requiring that the parties simultaneously file specified documents or information in sealed envelopes, to be opened as the court directs.
+
+(2) Ordering Discovery. If a motion for a protective order is wholly or partially denied, the court may, on just terms, order that any party or person provide or permit discovery.
+
+(3) Awarding Expenses. Rule 37(a)(5) applies to the award of expenses.
+
+(d) Sequence of Discovery. Unless the parties stipulate or the court orders otherwise for the parties’ and witnesses’ convenience and in the interests of justice:
+
+(1) methods of discovery may be used in any sequence; and
+
+(2) discovery by one party does not require any other party to delay its discovery.
+
+(e) Supplementing Disclosures and Responses.
+
+(1) In General. A party who has made a disclosure under Rule 16.1, 16.2, or 16.205—or responded to a request for discovery with a disclosure or response—is under a duty to timely supplement or correct the disclosure or response to include information thereafter acquired if the party learns that in some material respect the information disclosed is incomplete or incorrect and if the additional or corrective information has not otherwise been made known to the other parties during the discovery process or in writing.
+
+(2) Expert Witness. With respect to testimony of an expert from whom a report is required under Rule 16.1(a)(2)(B), 16.2(e)(3), or 16.205(e)(3), the duty extends both to information contained in the report and to information provided through a deposition of the expert. Any additions or other changes to this information must be disclosed by the time the party’s disclosures under Rule 16.1(a)(3), 16.2(f), or 16.205(f) are due.
+
+(f) Form of Responses. Answers and objections to interrogatories or requests for production must identify and quote each interrogatory or request for production in full immediately preceding the statement of any answer or objections thereto. Answers, denials, and objections to requests for admission must identify and quote each request for admission in full immediately preceding the statement of any answer, denial, or objection thereto.
+
+(g) Signing of Disclosures, Discovery Requests, Responses, and Objections.
+
+(1) Signature Required; Effect of Signature. Every disclosure and report made under Rules 16.1, 16.2, and 16.205, other than reports prepared and signed by an expert witness, and every discovery request, response, or objection must be signed by at least one attorney of record in the attorney’s own name—or by the party personally, if self-represented—and must, when available, state the signer’s physical and email addresses, and telephone number. By signing, an attorney or party certifies that to the best of the person’s knowledge, information, and belief formed after a reasonable inquiry:
+
+(A) with respect to a disclosure, it is complete and correct as of the time it is made; and
+
+(B) with respect to a discovery request, response, or objection, it is:
+
+(i) consistent with these rules and warranted by existing law or by a nonfrivolous argument for extending, modifying, or reversing existing law, or for establishing new law;
+
+(ii) not interposed for any improper purpose, such as to harass, cause unnecessary delay, or needlessly increase the cost of litigation; and
+
+(iii) neither unreasonable nor unduly burdensome or expensive, considering the needs of the case, prior discovery in the case, the amount in controversy, and the importance of the issues at stake in the action.
+
+(2) Failure to Sign. Other parties have no duty to act on an unsigned disclosure, request, response, or objection until it is signed, and the court must strike it unless a signature is promptly supplied after the omission is called to the attorney’s or party’s attention.
+
+(3) Sanction for Improper Certification. If a certification violates this rule without substantial justification, the court, on motion or on its own, must impose an appropriate sanction on the signer, the party on whose behalf the signer was acting, or both. The sanction may include an order to pay the reasonable expenses, including attorney fees, caused by the violation.
+
+(h) Demand for Prior Discovery. If a party makes a written demand for disclosures or discovery that took place before the demanding party became a party to the action, whether under Rule 16.1 or 26, each party who has previously made disclosures or responded to a request for admission or production or answered interrogatories must make available to the demanding party each document in which the disclosures and responses to discovery are contained for inspection and copying, or furnish the demanding party a list identifying each such document by title. Upon further demand from the demanding party, at the expense of the demanding party, the recipient of such demand must furnish a copy of any listed discovery disclosure or response specified in the demand or, in the case of document disclosure or request for production, must make available for inspection by the demanding party all documents and things previously produced. Further, each party who has taken a deposition must make a copy of the transcript available to the demanding party at its expense.
+
+[Amended; effective March 1, 2019.]

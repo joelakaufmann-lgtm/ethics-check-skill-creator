@@ -1,5 +1,7 @@
 # South Korea — Disciplinary and court decisions index
 
+**20 December 2026.** [Updated publication check](publication-check.md). The access observations below describe the initial collection.
+
 <!-- MATERIALS STATUS (2026-12-18): index only for court decisions (full texts name counsel and stay in the private collection); KBA casebook decisions are indexed here and bundled verbatim in decisions-full*.md because the KBA publishes them anonymised -->
 
 **Source.** Rows are built by script from files saved on 2026-12-18: (1) Korean Bar Association 징계사례집 제5집-제8집 (PDF, https://www.koreanbar.or.kr/pages/common/fileDown.asp?types=1&seq=5166, seq=8800, seq=10146, seq=13392), decision headers and 주문 lines as printed; (2) court decisions from the National Law Information Center 판례 service (https://www.law.go.kr/LSW/precSc.do, searches "변호사법", "변호사 징계" and "변호사징계결정"), bracket line and first line of 주문 as printed; (3) Constitutional Court decisions from law.go.kr 헌재결정례 (https://www.law.go.kr/LSW/detcSc.do, searches including "변호사 광고" and "변호사법"). Method: automated download; HTML converted by tag strip, PDF by pdftotext -layout. Rights: no permission obtained; publisher terms not reviewed for redistribution. Names of the lawyers concerned are not included. Court search results were capped at 300 documents per run, so this index is not a complete list; many court rows are criminal 변호사법위반 cases against non-lawyers.

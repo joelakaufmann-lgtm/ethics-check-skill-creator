@@ -3,15 +3,15 @@ type: Checklist
 title: New Mexico
 description: Verify the withdrawal history behind empty rule headings.
 tags: [ethics, us, complete, nm]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-nm-build-notes
+  - id: example-skills-ethics-check-nm-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-nm/BUILD-NOTES.md
     title: New Mexico build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 8ddf3ddfbb33fd9821c32ac5a216c6d751f3b661df4026fe9661dba26045e592
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 76be54f19b1e1120ac9496fabfc57fe12d56dd705c5c851199e18aa08f5393bb
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: New Mexico
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-nm](../../example-skills/ethics-check-nm/SKILL.md) · [Build notes](../../example-skills/ethics-check-nm/BUILD-NOTES.md)
 
 Three judicial opinions address private practice. The separate directory has 102 number and link pairs. State Ethics Commission opinions 2023-07 and 2024-01 remain external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Order S-1-RCR-2026-00196](https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2026/10/Rule-16-804-NMRA.pdf) — Rule 16-804(G) adds military status on December 31, 2026. The October 30 approval date does not control earlier conduct.
+
+**Source basis.** Rebuilt the five archived NMOneSource compilations after direct retrieval failed. The court’s approval PDF was retrieved separately. It supplements the archived conduct rule for the stated transition only.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-nm/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -73,3 +81,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Confidentiality, privilege and conflicts](../topics/confidentiality-and-conflicts.md)
 
 [Texas](tx.md) · [Utah](ut.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Order S-1-RCR-2026-00196](https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2026/10/Rule-16-804-NMRA.pdf#page=1) — The October 30 approval of Rule 16-804(G) lists December 31, 2026 as its effective date. Check the addition of military status for later conduct. Exclude the new language for December 20. Keep withdrawn 16-202, 16-300 and 16-704 through 16-707 historical.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-nm/BUILD-NOTES.md#december-20-2026-source-review)

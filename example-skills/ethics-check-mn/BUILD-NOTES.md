@@ -41,3 +41,23 @@ Method: each rule is its own page; 184 pages were downloaded one at a time with 
 - Opinions: 26 index rows, 26 sections in `opinions-full.md`; repeal dates come from each opinion page.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text by search.
 - Not done: comparison with Supreme Court orders; reading every page by eye.
+
+## December 20, 2026 source review
+
+**Comparison.** [Board opinion register](https://lprb.mncourts.gov/lawyers-professional-responsibility-board-opinions/) — The Board lists 1, 8, 13, 17, 19, 20 and 22–26 outside the repeal group. The other 15 numbers are repeal records, including the entry labeled Option 15. Never count those records as operative texts.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 359 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 445 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 981 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Evidence Rule 502](https://www.revisor.mn.gov/court_rules/ev/id/502/pdf/) — For accidental production, establish privilege first. Apply Rule 502 to waiver and Civil Rule 26.02(f)(2) to what follows notice.
+
+Reprocessed 194 Revisor pages. The conduct extract includes 59 rules. The specialist certification source groups numbered subsections under four main sections. The Board table includes 15 repeal entries among 26 numbers.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Document prevention, detection, notice and corrective steps. Distinguish the reach of an agreement between parties from the effect of a court order. Check current Board status before using an opinion.

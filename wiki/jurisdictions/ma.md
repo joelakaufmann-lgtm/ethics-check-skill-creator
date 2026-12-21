@@ -3,15 +3,15 @@ type: Checklist
 title: Massachusetts
 description: Check historical state ethics rulings on public lawyers moving to private practice.
 tags: [ethics, us, complete, ma]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ma-build-notes
+  - id: example-skills-ethics-check-ma-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ma/BUILD-NOTES.md
     title: Massachusetts build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 9f997a946e16cfd37476640c0520e266de2c191231de6a877c7a76ecfe945b3c
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: cfae8c2e469f30256b2a79380ebc912a74f6112b709af12c3c313426abd63b99
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Massachusetts
 document_kind: research-guide
@@ -28,7 +28,17 @@ opinions: Texts
 
 **Complete** · [ethics-check-ma](../../example-skills/ethics-check-ma/SKILL.md) · [Build notes](../../example-skills/ethics-check-ma/BUILD-NOTES.md)
 
-Check the Trial Court Law Libraries compilation, including changes effective August 1, 2026, against the official publications. Three historical public employment opinions are included. The separate Board of Bar Overseers rules and association guidance remain external. [Library entry](../../example-skills/README.md)
+Check the Trial Court Law Libraries compilation, including changes effective August 1, 2026, against the official publications. Three historical public employment opinions are included. The Board of Bar Overseers rules are included. Association guidance remains external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Board rules](https://bbopublic.massbbo.org/web/f/BBORules.pdf) — Check §§ 2.11–2.12 and 3.15 separately. The index states December 1, 2024. Page 1 retains a 2022 heading. Confirm later orders before calculating time.
+
+**Source basis.** Refetched court compilation, three historical rulings and 121 Board sections.
+
+[Board rules](../../example-skills/ethics-check-ma/references/board-rules.md) · [All state rebuilds](../rebuild/index.md)
+
+> **Open question.** Resolve the Board’s 2022 heading and 2024 index dates against amendment orders for the relevant period.
 
 ## What to verify
 
@@ -64,3 +74,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [New Hampshire](nh.md)
+
+## December 20, 2026 source review
+
+**Publication.** [SJC Rule 1.15](https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-115-safekeeping-property) — The individual safekeeping page dates the January 11, 2024 amendment to September 1, 2024. A later update to the collection does not date every rule. Verify later court orders and the rule in force on the transaction date.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ma/BUILD-NOTES.md#december-20-2026-source-review)

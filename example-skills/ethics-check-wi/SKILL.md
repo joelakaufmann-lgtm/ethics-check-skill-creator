@@ -18,6 +18,12 @@ description: >
 
 # Wisconsin Legal Ethics Analyst (ethics-check-wi)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Pending Supreme Court petitions](https://www.wicourts.gov/scrules/pending/) — Petition 26-05 concerns the bar-examination requirement in SCR 40.04(1)(b). Check for a disposing order before treating the petition as an amendment.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Court trust account program](https://www.wicourts.gov/services/attorney/trust.htm) — For electronic transactions check the July 1, 2023 changes to SCR 20:1.0, 20:1.5(g) and 20:1.15 together. Identify fiduciary versus trust accounts and overdraft arrangements before applying an exception. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Wisconsin Formal Ethics Opinion EF-21-02, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check State v. Dorgay, court discussion of EF-20-01 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

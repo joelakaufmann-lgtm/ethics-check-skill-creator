@@ -1,5 +1,7 @@
 # United Arab Emirates (onshore): professional conduct rules for advocates and legal consultants (status note)
 
+**20 December 2026.** [Updated publication check](publication-check.md). The access observations below describe the initial collection.
+
 <!-- MATERIALS STATUS (2026-12-18): status note only; nothing usable on disk; every official URL tried was refused by an access control. No legal text is reproduced in this file. -->
 
 Source: none retrieved. Retrieval attempted 2026-12-18 by automated download; no original was saved, so there is no SHA-256. Rights: not applicable (no text reproduced).

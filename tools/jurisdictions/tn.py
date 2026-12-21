@@ -23,7 +23,7 @@ The Court's published rules were captured on December 16, 2026. The history in R
 
 ## Determine the weight of an opinion
 
-Search `references/opinions-index.md` for the subject and number. Read candidates in `references/opinions-full.md` including the listed status. The Board listed 204 entries on December 9, 2026. Some opinions predate the January 1, 2011 replacement of Rule 8. Compare the governing edition and check for withdrawal, vacatur or supersession. **2017-F-163 was vacated.** Both entries concern the same vacated opinion, even though one lacks a status label. Follow the Court decision linked in the index.
+Search `references/opinions-index.md` for the subject and number. Read candidates in `references/opinions-full.md` including the listed status. The Board listed 204 entries on December 9, 2026. Some opinions predate the January 1, 2011 replacement of Rule 8. Compare the governing edition and check for withdrawal, vacatur or supersession. **2017-F-163 was vacated.** Both entries concern the same vacated opinion, even though one lacks a status label. Read `references/prosecutor-disclosure.md`, especially the qualifications on page 14, alongside RPC 3.8(d).
 
 Apply Rule 9 § 5.4(a) to a valid formal opinion issued and distributed by the Board. It binds the Board and requester and offers guidance to others. Check § 5.4(b) for written requests and the pending-matter certification. Distinguish § 5.4(c) confidential advisory opinions from Disciplinary Counsel, which do not bind the Board.
 

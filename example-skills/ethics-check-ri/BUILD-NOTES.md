@@ -19,7 +19,7 @@ All from the Rhode Island Judiciary, `https://www.courts.ri.gov`, retrieved 2026
 | `references/rpc.md` | `/Courts/SupremeCourt/Documents/Supreme-Rules-Article5.pdf` | "Revised October 2023" on every page | Article V: preamble, scope, 61 rule headings (1.0 to 9.2), commentary |
 | `references/disciplinary-procedure.md` | `/Courts/SupremeCourt/Documents/Supreme-Rules-Article3.pdf`; `/Courts/SupremeCourt/Documents/Supreme-Rules-DisciplinaryBoard.pdf` | "Revised November 2023"; "Revised October 2023" | Article III, 24 rules; Disciplinary Board Rules of Procedure, 3 sections |
 | `references/admission-discipline.md` | `/Courts/SupremeCourt/Documents/Supreme-Rules-Article2.pdf`; `/Courts/SupremeCourt/Documents/Supreme-Rules-Article4-2.pdf` | "Revised January 6, 2026"; "Revised March 11, 2026" and "Revised March 16, 2026" | Article II, 13 rules; Article IV, 3 rules |
-| `references/opinions-index.md` | `/attorney-resources/Documents/EthicsIndex.pdf`; `/Courts/SupremeCourt/Documents/Supreme-Rules-EthicsAdvisoryPanel.pdf`; list page `/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx` | "Revised November 12, 2026"; "Revised June 2024" | Table of 8 General Informational Opinions; Subject Index of Opinions (numbers by topic); Panel Rules 1 to 8 |
+| `references/opinions-index.md` | `/attorney-resources/Documents/EthicsIndex.pdf`; `/Courts/SupremeCourt/Documents/Supreme-Rules-EthicsAdvisoryPanel.pdf`; list page `/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx` | "Revised December 10, 2026"; "Revised June 2024" | Table of 8 General Informational Opinions; Subject Index of Opinions (numbers by topic); Panel Rules 1 to 8 |
 | `references/opinions-full.md` | `/attorney-resources/Documents/Ethics_General_Opinion<N>.pdf`, N = 1, 2, 3, 4, 6, 7, 8, 9 | dates printed on each opinion (1990 to 2023) | 8 General Informational Opinions, full text |
 
 Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page revision stamps removed; markers added. The Ethics Advisory Panel page links a second copy of Article V (`/attorney-resources/Documents/Supreme-Rules-Article5_oct 2023.pdf`); it is byte-identical to the one used.
@@ -51,3 +51,23 @@ Method: embedded PDF text via `pdftotext -layout`; page numbers and per-page rev
 ## December 16, 2026 source check
 
 [Panel general opinions](https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx) — General Opinion 5 is withdrawn. Keep general and numbered opinions separate. Reconcile the listing and signed date for 2025-15 and obtain earlier numbered texts from the Panel.
+
+## December 20, 2026 source review
+
+**Publication.** [Panel directory](https://www.courts.ri.gov/attorney-resources/Pages/Ethics-Advisory-Panel-default.aspx) — The court provides separate numbered, general and subject indexes. Search the 29 entries in numbered-2025-26.md as well as the eight general entries. Verify the series and issuer before treating two matching numbers as the same opinion.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 997 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1191 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 2671 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Panel subject index](https://www.courts.ri.gov/attorney-resources/Documents/EthicsIndex.pdf) — The December 10 index adds 2026-13 and 2026-14 under CLIENT FILE/PROPERTY. Read the two numbered texts before drawing a Rule 1.16 conclusion.
+
+Rebuilt from six judiciary rule publications and the revised index. The 29 numbered opinions and eight general informational opinions remain separate series. Subject labels identify leads only.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Compare a former client’s file request with the actual facts and limits in numbered-2025-26.md. For a production dispute read Superior Court Civil Rule 26 with Evidence Rules 501 and 502. Establish underlying privilege separately.

@@ -61,3 +61,23 @@ The limited reuse basis for these official rulings or court enactments is the go
 ## Advisory opinion review
 
 [Wisconsin Ethics Commission 2017 ETH 01](https://ethics.wi.gov/Resources/17-01ImproperUseOfOffice.pdf) — Compare a firm advertisement with a résumé listing public office. Separately examine an of-counsel arrangement under 2010 GAB 01 and check current Commission guidance, client duties and statutory reliance. Both rulings concern public service. State Bar texts remain external.
+
+## December 20, 2026 source review
+
+**Publication.** [Court trust account program](https://www.wicourts.gov/services/attorney/trust.htm) — For electronic transactions check the July 1, 2023 changes to SCR 20:1.0, 20:1.5(g) and 20:1.15 together. Identify fiduciary versus trust accounts and overdraft arrangements before applying an exception.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [SCR 20:1.6](references/rpc.md) · line 1311 |
+| Current clients | [SCR 20:1.7](references/rpc.md) · line 1610 |
+| Safekeeping | [SCR 20:1.15](references/rpc.md) · line 3198 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Pending Supreme Court petitions](https://www.wicourts.gov/scrules/pending/) — Petition 26-05 concerns the bar-examination requirement in SCR 40.04(1)(b). Check for a disposing order before treating the petition as an amendment.
+
+Eleven court publications cover both parts of SCR 20 and nine additional chapters. All 62 conduct headings matched the contents. The pending matters list is a dated research lead.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For an applicant, identify the qualifying route and examination date. Read Chapter 40 first and check the docket for a signed order. Petition 26-08 concerns State Bar officers and has a different scope.

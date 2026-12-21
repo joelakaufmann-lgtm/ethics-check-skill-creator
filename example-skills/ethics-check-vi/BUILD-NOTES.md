@@ -74,3 +74,15 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Coverage reconciliation
 
 [U.S. DOJ, Office of Legal Counsel, 77-31, 1 Op. O.L.C. 123 (1977)](https://www.justice.gov/olc/opinion/applicability-hatch-act-service-united-states-attorney-and-assistants-delegates-virgin) — OLC answered the U.S. Attorney for the Virgin Islands about a nonpartisan delegate election, interference with official duties and leave. Footnote 1 contrasts a party-nominated contest. Check the post-1993 Hatch Act, DOJ policy and Rule 211 independently. The 1980 jurisdiction opinion is separate.
+
+## December 20, 2026 source review
+
+**Comparison.** [Supreme Court discipline page](https://supreme.vicourts.org/offices_of_the_court/office_of_disciplinary_counsel/attorney_discipline) — The Court names the Board on Professional Responsibility and assigns complaint investigation to Disciplinary Counsel. A general Judiciary page uses different terminology. Use Rule 207 for procedure and Rule 211 for lawyer conduct. Resolve the disciplinary body and current filing route with the Judiciary before directing a complaint. The federal prosecutor opinion has a different scope.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 211.1.6](references/rpc.md) · line 160 |
+| Current clients | [Rule 211.1.7](references/rpc.md) · line 181 |
+| Safekeeping | [Rule 211.1.15 through 1.15-6](references/rpc.md) · lines 460, 489, 541, 592, 676, 695, 829 |
+
+Check the applicable edition and later amendments.

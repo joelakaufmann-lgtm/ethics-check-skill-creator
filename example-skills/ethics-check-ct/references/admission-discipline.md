@@ -6,7 +6,7 @@
 
 This file holds the chapter's section list and Sections 2-1 through 2-28B: bar admission and the Bar Examining Committee, attorneys of other jurisdictions, authorized house counsel, appearing pro hac vice (Sec. 2-16), foreign legal consultants, notices by attorneys, clients' funds and attorney registration (Sec. 2-27), minimum continuing legal education (Sec. 2-27A), overdraft notification (Sec. 2-28), and attorney advertising filings and advisory opinions (Secs. 2-28A and 2-28B). Sections 2-29 through 2-83 (grievance procedure, discipline, inactive status, client security fund) are in `disciplinary-procedure.md`. The split into two files is this skill's; the Practice Book prints Chapter 2 as one chapter.
 
-**Not on file:** the regulations of the Connecticut Bar Examining Committee, the rest of the Practice Book, and the General Statutes.
+**Separate sources.** See [the Bar Examining Committee regulations](bar-examiners.md) for admissions, character review and dated changes. Obtain the remaining Practice Book sections and General Statutes separately.
 
 ---
 

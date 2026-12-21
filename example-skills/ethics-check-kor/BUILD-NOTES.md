@@ -26,7 +26,9 @@ Opening a page confirms only that it returned content during review. It may be a
 
 ## Coverage and reuse
 
-Source texts collected on 2026-12-18 are bundled as listed below. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
+Source texts collected on 2026-12-18 and updated on 2026-12-20 are bundled as listed below.
+
+**2026-12-20 update.** Converted the Ministry’s search-service guidance and four historic disciplinary volumes for private research. The court attachment was a press release. Check separate client-money rules. Earlier access results describe the original review. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
 
 | Bundled file | Category | Publisher | Edition as printed | Status | Rights |
 |---|---|---|---|---|---|
@@ -48,6 +50,7 @@ Source texts collected on 2026-12-18 are bundled as listed below. Each file reco
 | [법제처 법령해석례 (29 interpretations retrieved by search)](references/opinions-full.md) | opinions · all | Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr) | per interpretation (bracket line as printed) | bundled | no permission obtained; publisher terms not reviewed for redistribution |
 | [Index of 법제처 법령해석례 retrieved; KBA 질의회신 status](references/opinions-index.md) | opinions · all | Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr) | not applicable | index-only | no permission obtained; publisher terms not reviewed for redistribution |
 | [South Korea — Confidentiality, attorney-client privilege (ACP) and anti-money-laundering (9 documents)](references/privilege-aml.md) | privilege-aml · attorneys | Ministry of Government Legislation (법제처), National Law Information Center (국가법령정보센터, law.go.kr), Korean Bar Association (대한변호사협회) | stated for each document in the file | bundled | no permission obtained; publisher terms not reviewed for redistribution |
+| [South Korea · Ministry guidance and disciplinary volumes](references/publication-check.md) | source-review · attorneys and foreign legal consultants | Ministry of Justice and Korean Bar Association | Locator checked 20 December 2026 | index-only | Original research note and official links only |
 
 Not bundled:
 
@@ -55,10 +58,9 @@ Not bundled:
 - privilege-aml · attorneys: Adopted KBA ACP guideline (only the 2026-12-09 hearing draft exists on disk) Published at: https://www.koreanbar.or.kr/pages/board/list.asp?types=9
 - ai · attorneys: KBA guideline on attorneys' use of (generative) AI: no adopted or draft text found in public KBA boards on 2026-12-18/19 Published at: https://www.koreanbar.or.kr/pages/news/list.asp?types=1
 - ai · attorneys: Seoul Bar Association AI-use guideline text presented at the 2024-12-04 seminar (no attachment on the notice pages) Published at: https://www.seoulbar.or.kr/cop/bbs/selectBoardList.do?nttId=32762&bbsId=BBSMSTR_000000000041&menuId=139&menuSide=4
-- ai · all: 법원행정처 AI-use guideline (2025) and the full 「법관을 위한 AI 가이드북」 not located in the court press-release list Published at: https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=6
-- guidance · attorneys: 「변호사검색서비스 운영 가이드라인」 text (MOJ annex 481571, HWP 5 binary saved but not converted) Published at: https://www.moj.go.kr/bbs/moj/182/595589/artclView.do
+- ai · all: The 1 September 2025 court release documents a judicial discussion. Obtain the separate AI guideline and judicial guidebook. Published at: https://www.scourt.go.kr/portal/news/NewsListAction.work?gubun=6
+- guidance · attorneys: Compare the extracted 20 articles against the HWP layout and verify later amendments and reuse before adding a copy. Published at: https://www.moj.go.kr/bbs/moj/182/595589/artclView.do
 - client-money · all: No dedicated client-money / trust-account instrument identified; KBA 법규집 attachment list pages 2-10 not opened Published at: https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3
-- decisions · attorneys: KBA 징계사례집 제1집-제4집 (1993-2005), HWP only, not converted Published at: https://www.koreanbar.or.kr/pages/board/list.asp?types=9
 - decisions · attorneys: Court decisions beyond the 300-document cap per search (law.go.kr reported 648 hits for 변호사법 and 1,986 for 변호사 징계) Published at: https://www.law.go.kr/LSW/precSc.do
 - decisions · flc: No foreign legal consultant disciplinary decisions found (KBA FLC disclosure pages returned no data) Published at: https://www.koreanbar.or.kr/
 - opinions · attorneys: KBA 변호사법 질의회신 and 변호사 광고 질의회신 (members-only databases; not accessed) Published at: https://biz.koreanbar.or.kr/pages/question/list.asp
@@ -69,4 +71,4 @@ Not bundled:
 - code · attorneys: No English translation of the 변호사법 editions after 2021 (including 제26조의2) Published at: https://www.law.go.kr/LSW/eng/engLsInfoR.do?lsiSeq=228089&efYd=20210105
 - admission-discipline · attorneys: About 150 other KBA 회규 (for example 변호사신분증규칙 and committee rules) are in the 2026 법규집 but not bundled; superseded versions not collected Published at: https://www.koreanbar.or.kr/pages/board/law_list.asp?category=3
 
-No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. Third-party text remains the property of its publisher and is outside the library licence. Disciplinary decisions that name individuals are indexed without their text.
+Check each source for an open licence or statutory exclusion. No individual permissions are recorded. The project owner decided on 2026-12-18 to include these texts in a free public research library and to seek permissions afterwards. The library licence does not restrict reuse of legislation or third-party works. Disciplinary decisions that name individuals are indexed without their text.

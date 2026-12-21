@@ -1,6 +1,6 @@
 # Pennsylvania Rules of Professional Conduct (204 Pa. Code Chapter 81)
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE in full (94 sections). -->
+<!-- MATERIALS STATUS (2026-12-09): ARCHIVED PUBLICATION (94 sections). -->
 
 **Source:** Pennsylvania Code, Title 204, Chapter 81, https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/204/chapter81/chap81toc.html&d=reduce, retrieved 2026-12-09. The site states that it reflects Pennsylvania Code changes effective through 56 Pa.B. 6640 (October 3, 2026). The Pennsylvania Code is the Commonwealth's official codification. Converted from the chapter page to plain text, one paragraph per block; `##` markers added at each section heading; the "Source" history notes after each section are kept. Nothing reworded.
 

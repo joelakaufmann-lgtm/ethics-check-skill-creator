@@ -23,7 +23,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Guam](../jurisdictions/gu.md) | `gu` | Complete | Texts | Check the 2011 CLE order against its scan and later amendments. |
 | [Hawaiʻi](../jurisdictions/hi.md) | `hi` | Complete | Texts | Check competing Board dates, opinion status and the missing accounting rules. |
 | [Idaho](../jurisdictions/id.md) | `id` | Complete | Texts | Check opinion scans against page images, particularly the missing page in Opinion 81. |
-| [Illinois](../jurisdictions/il.md) | `il` | Complete | Texts | Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately. |
+| [Illinois](../jurisdictions/il.md) | `il` | Complete | Texts | Check ARDC and ISBA sources separately and limit the Cook County volunteer opinion to its local scope. |
 | [Indiana](../jurisdictions/in.md) | `in` | Complete | Texts | Match all 13 Commission opinions and distinguish the separate ISBA series. |
 | [Iowa](../jurisdictions/ia.md) | `ia` | Complete | Texts | Compare a 1925 county attorney conflict advisory with current client duties. |
 | [Kansas](../jurisdictions/ks.md) | `ks` | Complete | Texts | Trace older references to Rule 226 through the renumbering record. |
@@ -38,12 +38,12 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Missouri](../jurisdictions/mo.md) | `mo` | Complete | Texts | Compare the unconfirmed Rule 4 sequence with the court’s contents and forms. |
 | [Montana](../jurisdictions/mt.md) | `mt` | Complete | Texts | Check the vintage of three county attorney advisories and the discipline rules. |
 | [Nebraska](../jurisdictions/ne.md) | `ne` | Complete | Texts | Check both versions of Opinion 81-1 against their different index descriptions. |
-| [Nevada](../jurisdictions/nv.md) | `nv` | Complete | Texts | Compare historical NRPC and SCR editions and resolve conflicting IOLTA references. |
+| [Nevada](../jurisdictions/nv.md) | `nv` | Complete | Texts | Check trust account records, admissions and remote practice against Nevada orders. |
 | [New Hampshire](../jurisdictions/nh.md) | `nh` | Complete | Texts | Verify unconfirmed discipline and admission copies against the court’s rules. |
 | [New Jersey](../jurisdictions/nj.md) | `nj` | Complete | Texts | Trace ACPE 735 through its supplement and verify the court rules. |
 | [New Mexico](../jurisdictions/nm.md) | `nm` | Complete | Texts | Verify the withdrawal history behind empty rule headings. |
 | [New York](../jurisdictions/ny.md) | `ny` | Complete | Texts | Read historical NYCLA answers separately from modern rules and association guidance. |
-| [North Carolina](../jurisdictions/nc.md) | `nc` | Complete | Texts | Search 48 adopted opinions and check admission and discipline provisions separately. |
+| [North Carolina](../jurisdictions/nc.md) | `nc` | Complete | Texts | Search 49 adopted opinions and check admission and discipline provisions separately. |
 | [North Dakota](../jurisdictions/nd.md) | `nd` | Complete | Texts | Match 359 topic references to 226 distinct opinion links. |
 | [Northern Mariana Islands](../jurisdictions/mp.md) | `mp` | Complete | Texts | Separate adoption of Rule 5(d) from the missing order and compare the signed Rule 3 and Guam orders. |
 | [Ohio](../jurisdictions/oh.md) | `oh` | Complete | Texts | Separate the status list cutoff from the date of an advisory opinion. |
@@ -58,7 +58,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [Texas](../jurisdictions/tx.md) | `tx` | Complete | Texts | Search the committee series by number to catch entries without topic tags. |
 | [U.S. Virgin Islands](../jurisdictions/vi.md) | `vi` | Complete | Texts | Separate federal election restrictions for prosecutors from territorial Rules 207 and 211. |
 | [Utah](../jurisdictions/ut.md) | `ut` | Complete | Texts | Check Standing Order 15 and the first page of advisory opinion listings. |
-| [Vermont](../jurisdictions/vt.md) | `vt` | Complete | Texts | Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition. |
+| [Vermont](../jurisdictions/vt.md) | `vt` | Complete | Texts | Compare historical conduct rules and Administrative Order 9 with later orders and the 2027 admission transition. |
 | [Virginia](../jurisdictions/va.md) | `va` | Complete | Texts | Trace LEO approvals, amendments and vacatur by order date. |
 | [Washington](../jurisdictions/wa.md) | `wa` | Complete | Texts | Inspect the 1,492 advisory opinion sections for missing text and status flags. |
 | [West Virginia](../jurisdictions/wv.md) | `wv` | Complete | Texts | Search 488 OCR pages and verify vacaturs against the Board scans. |
@@ -83,7 +83,7 @@ Choose a jurisdiction to see its files. “Texts” means at least some opinion 
 | [England and Wales (United Kingdom)](../jurisdictions/gbr-ew.md) | `gbr-ew` | 2 | 4 | Identify the individual, firm or counsel and trace later orders in the tribunal record. |
 | [France](../jurisdictions/fra.md) | `fra` | 1 | 0 | Reconcile the national decree, RIN and local barreau and CARPA sources. |
 | [Germany](../jurisdictions/deu.md) | `deu` | 1 | 4 | Identify the chamber and professional status before applying local or cross-border materials. |
-| [Hong Kong (SAR of China)](../jurisdictions/hkg.md) | `hkg` | 2 | 7 | Separate solicitor and barrister sources. Bundled texts have no publisher permission. |
+| [Hong Kong (SAR of China)](../jurisdictions/hkg.md) | `hkg` | 2 | 7 | Distinguish solicitor and barrister materials and check reuse restrictions on texts bundled without publisher permission. |
 | [India](../jurisdictions/ind.md) | `ind` | 1 | 0 | Identify the advocate's State Bar Council roll, the forum and any court-conferred status (Supreme Court Advocate-on-Record or Senior Advocate). |
 | [Ireland](../jurisdictions/irl.md) | `irl` | 2 | 0 | Identify the branch (solicitor or barrister), practising status, any Law Library membership, and whether the person practises through a firm, LLP or legal partnership. |
 | [Japan](../jurisdictions/jpn.md) | `jpn` | 1 | 0 | Use the Japanese original and check local deposit rules and registration class. |

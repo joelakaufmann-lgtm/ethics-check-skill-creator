@@ -1,0 +1,223 @@
+{
+  "ak": {
+    "check": "Identify the client, representative and recipient of each communication. Compare confidentiality under Rule 1.6 with the parties and dispute covered by Rule 503(d). Use the separate family procedure for divorce and separation disclosures.",
+    "checks": {},
+    "finding": "[Evidence Rule 503](https://courts.alaska.gov/rules/docs/ev.pdf) — For a joint representation, test the joint-client exception before claiming privilege. Check Civil Rule 26 separately for discovery and expert material.",
+    "name": "Alaska",
+    "scope": "The two court compilations yielded all 58 conduct and 77 bar headings. The additional extracts read each PDF column in sequence. The 144 opinion records remain a separate search aid."
+  },
+  "al": {
+    "check": "For email copied to a third party, identify that person’s role and the reason for disclosure. Check the definitions and exceptions in Rule 502 before assessing waiver. Follow Rule 26 for the production dispute.",
+    "checks": {},
+    "finding": "[Evidence Rule 502](https://judicial.alabama.gov/docs/library/rules/ev502.pdf) — Separate a lawyer’s duty of confidentiality from evidentiary privilege and the procedure for claiming protection after production under Civil Rule 26.",
+    "name": "Alabama",
+    "scope": "Rebuilt from three judicial library indexes and 114 PDFs, including forms and appendices. The two additional rules end before the advisory and committee notes. The 141 opinion records do not establish the status of a particular opinion."
+  },
+  "ar": {
+    "check": "Distinguish client data and sealed information from internal court data. Assess retention and reuse, the type of system and who has access. Read the exception for approved research before relying on it.",
+    "checks": {},
+    "finding": "[Administrative Order 25](https://opinions.arcourts.gov/ark/ao/en/item/16691/index.do#!fragment/zoupio-_Toc220582557) — For generative AI, apply the awareness provisions in section 1 and then identify who has internal CourtConnect access before applying section 2.",
+    "name": "Arkansas",
+    "scope": "Six saved judicial rule PDFs and their index pages were rebuilt after the publisher declined direct downloads. The new order is a connector transcription with an adoption history dated December 11, 2025. Check subsequent court orders."
+  },
+  "de": {
+    "check": "Read (b)(3)(A)–(B) in the signed order. Check contingent repayment, contractual control and the limited categories sought. Then address work product, privilege, client consent and professional independence separately. Use the markup in the original for old and new numbering.",
+    "checks": {
+      "de-civil": "Superior Court · September 30, 2026"
+    },
+    "finding": "[Superior Court Rule 26(b) order](https://courts.delaware.gov/forms/download.aspx?id=345478) — For litigation funding from September 30, 2026, check repayment and control together. The order also renumbers the discovery protections.",
+    "name": "Delaware",
+    "scope": "Eight primary sources cover conduct, discipline, court rules and related bar authorities. The September 30 amendment concerns Superior Court civil discovery. Two named DSBA records still lack links in the recovered index."
+  },
+  "ia": {
+    "check": "Establish the basis of privilege independently. For a production error, separate the steps taken to prevent it, the notice timeline and the recipient’s response. Evaluate professional obligations under chapter 32 independently.",
+    "checks": {},
+    "finding": "[Evidence rules, chapter 5](https://www.legis.iowa.gov/docs/ACO/CourtRulesChapter/5.pdf) — For an unintended disclosure, start with 5.501 and the source of the privilege. Read 5.502 with Civil Rule 1.503(5)(b) for waiver and notice.",
+    "name": "Iowa",
+    "scope": "Ten official chapters rebuilt the core rules. The separate commission regulations and opinion sources retain their own editions. Selections add Civil Rule 1.503 and the privilege article of chapter 5."
+  },
+  "id": {
+    "check": "For a client with decision-making concerns, select the conduct date before reading Rule 1.14. The same order covers IBCR 202, 218, 219 and 226. A second order changes 217(j) on February 1, 2027. The 402 and 404 order applies from January 1, 2028 to each full three-year reporting period thereafter. Read the signed markup before quoting.",
+    "checks": {
+      "id-217": "IBCR 217 · February 1, 2027",
+      "id-402": "IBCR 402 and 404 · January 1, 2028",
+      "id-rpc": "Admission and conduct amendments · February 1, 2027"
+    },
+    "finding": "[Supreme Court amendments](https://isb.idaho.gov/wp-content/uploads/Amendments-IBCR-202218219226-and-IRPCs.pdf) — The December 17 amendments to IRPC 1.2, 1.4, 1.14, 1.16 and 7.2 take effect February 1, 2027. Check the separate 2028 CLE transition.",
+    "name": "Idaho",
+    "scope": "Rebuilt both bar compilations and checked the effective clauses on the last page of each of the three signed orders. The 136 archived opinions retain their publication dates."
+  },
+  "il": {
+    "check": "Identify the registration year and check the self-assessment and pro bono reporting provisions against both editions. The publisher uses the same PDF address for successive versions. The copy below is from the archived November 19 edition. The file disciplinary-procedure.md contains the December 16 compilation.",
+    "checks": {},
+    "finding": "[Supreme Court Rules](https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf) — The December 16 compilation prints the January 1, 2027 version of Rule 756. Use the preserved November 19 text to check registration issues in late 2026.",
+    "name": "Illinois",
+    "scope": "Regenerated Articles VII and VIII from the newer court PDF and preserved the earlier Rule 756 through its amendment history. The ARDC rules and ISBA texts remain external. The local Cook County opinion has separate scope."
+  },
+  "in": {
+    "check": "Separate the effect of a private agreement from an agreement incorporated into a court order. Verify the effective date of the forum’s rule and the underlying privilege before assuming any protection.",
+    "checks": {},
+    "finding": "[Indiana Trial Rule 26](https://rules.incourts.gov/Content/trial/rule26/current.htm) — For an accidental production, use Trial Rule 26(B)(5)(b) with Evidence Rule 502(b). Record the preventive steps and how quickly the error was corrected.",
+    "name": "Indiana",
+    "scope": "Replayed the saved court pages and Commission materials. Court-site terms remain unresolved for automated collection. The additional discovery and evidence texts are Descrybe transcriptions of the published rules. Check the originals for quotations."
+  },
+  "ks": {
+    "check": "Identify the communication, client and any exceptions. Record who received the information, where the disclosure occurred and what was done to correct an inadvertent disclosure. Check subsequent court-rule orders separately.",
+    "checks": {},
+    "finding": "[K.S.A. 60-426a](https://ksrevisor.gov/statutes/chapters/ch60/060_004_0026a.html) — Read the privilege in 60-426 before applying the waiver provisions in 60-426a. Check the scope of a party agreement and any court order.",
+    "name": "Kansas",
+    "scope": "The fresh 712-page 2026 court rulebook reproduced the saved extracts. The compilation ends January 1, 2026. The additional two Revisor sections include the statutory history and exclude annotations."
+  },
+  "me": {
+    "check": "Confirm who received the communication and in what capacity. For disclosure during discovery, record notice, preservation and return steps before assessing waiver. The November 1, 2026 evidence amendment reviewed here addresses Rule 902.",
+    "checks": {
+      "me-amendment": "2026-MR-04 · separate Rule 902 amendment"
+    },
+    "finding": "[Maine Evidence Rule 502](https://www.courts.maine.gov/rules/text/mr_evid_only_2018-06-29.pdf) — For shared communications, check the persons covered by Rule 502 and the exceptions. Civil Rule 26 separately addresses inadvertent production.",
+    "name": "Maine",
+    "scope": "Rebuilt the conduct, bar and admission compilations and retained the Board opinion archive. The separately recovered Opinion 221 and vacatur checks remain necessary. The old review dates printed on the compilations still matter."
+  },
+  "mi": {
+    "check": "For a fee deposit compare the governing 1.5, 1.15 and 1.15A with the proposal, including proposed additions 1.15B and 1.15C. For client records sought in litigation use the separate disclosure and protection provisions of MCR 2.302.",
+    "checks": {
+      "mi-proposal": "ADM 2022-19 · proposal only"
+    },
+    "finding": "[ADM 2022-19](https://www.courts.michigan.gov/4af649/siteassets/rules-instructions-administrative-orders/proposed-and-recently-adopted-orders-on-admin-matters/proposed-orders/2022-19_2026-12-16_formor_propamdiolta.pdf) — The December 16, 2026 trust-account changes are proposals. Check the docket after the April 1, 2027 comment deadline before relying on a final text.",
+    "name": "Michigan",
+    "scope": "The four primary sources yielded 60 conduct rules, 74 chapter 9 rules, State Bar rules and examiner rules. The 396 opinion records use the earlier saved publications. The additional discovery text comes from chapter 2 updated December 16."
+  },
+  "mn": {
+    "check": "Document prevention, detection, notice and corrective steps. Distinguish the reach of an agreement between parties from the effect of a court order. Check current Board status before using an opinion.",
+    "checks": {},
+    "finding": "[Evidence Rule 502](https://www.revisor.mn.gov/court_rules/ev/id/502/pdf/) — For accidental production, establish privilege first. Apply Rule 502 to waiver and Civil Rule 26.02(f)(2) to what follows notice.",
+    "name": "Minnesota",
+    "scope": "Reprocessed 194 Revisor pages. The conduct extract includes 59 rules. The specialist certification source groups numbered subsections under four main sections. The Board table includes 15 repeal entries among 26 numbers."
+  },
+  "mo": {
+    "check": "For a dispute involving client funds identify the account under 4-1.145 and then check the duties and records in 4-1.15. For testimony and discovery, check judicial treatment of the statute independently.",
+    "checks": {
+      "mo-terms": "Mo. Sup. Ct. R. 4-1.145 · comparison",
+      "mo-trust": "Mo. Sup. Ct. R. 4-1.15 · comparison"
+    },
+    "finding": "[RSMo 491.060](https://revisor.mo.gov/main/OneSection.aspx?section=491.060) — For attorney testimony start with subdivision (3), then check client consent and the precise exceptions. Evaluate the separate duty of confidentiality under Rule 4-1.6.",
+    "name": "Missouri",
+    "scope": "Rebuilt the archived connector text of Rule 4. A separate retrieval of all 16 chunks for 4-1.145 and 4-1.15 matched after whitespace normalization. The additional statute is from the Revisor. These checks do not establish a fresh edition of all court rules."
+  },
+  "ms": {
+    "check": "Document the notice and the basis asserted. Verify the forum’s privilege and waiver rules separately before concluding the protection survives. Check return, sequestration and sealed submission against the court PDF.",
+    "checks": {},
+    "finding": "[Mississippi Civil Rule 26](https://courts.ms.gov/research/rules/msrulesofcourt/2026-07-01%20Rules%20of%20Civil%20Procedure%20with%20Advisory%20Committee%20Notes%20(with%20Forms%206-8%20attached).pdf) — For withheld material use 26(b)(6)(A). If production has already occurred, follow the notice, retrieval and preservation provisions in (B).",
+    "name": "Mississippi",
+    "scope": "Rebuilt the three previously saved court compilations. The judiciary site presented an access challenge. Only the identified discovery subsection from Descrybe is included. The surrounding commentary in the connector was fragmented."
+  },
+  "mt": {
+    "check": "Identify the expert’s role, what the lawyer supplied, whether testimony is expected and which exceptions govern. For discipline check the dated orders in AF 06-0628 before relying on the typeset text.",
+    "checks": {},
+    "finding": "[Civil Rule 26](https://courts.mt.gov/external/rules/civ_proc.pdf) — Check discovery protections for drafts and communications with experts separately from a conduct-rule confidentiality analysis.",
+    "name": "Montana",
+    "scope": "Rebuilt from six court publications and the typeset enforcement rules. The 59 conduct and 35 enforcement headings do not resolve differences between the typeset source and scanned orders."
+  },
+  "nd": {
+    "check": "Identify the client, sender and intended recipient. Match the communications to the specific exception claimed. For a production dispute check notice, preservation and court submission under Rule 26.",
+    "checks": {},
+    "finding": "[Evidence Rule 502](https://www.ndcourts.gov/legal-resources/rules/ndrev/502) — Check the organizational client and representative definitions before assessing privilege. Civil Rule 26 separately governs discovery and trial preparation.",
+    "name": "North Dakota",
+    "scope": "Four indexes and 125 court pages cover conduct, discipline, sanctions and admissions. The separate topical opinion list contains repeat references to the same PDFs. Follow the identified document and check its treatment."
+  },
+  "ne": {
+    "check": "For an unexpected document, distinguish a recipient’s own knowledge from receipt of a formal notice. Compare the withholding and waiver provisions with Neb. Rev. Stat. § 27-503. The separate 81-1 opinion indexing issue remains open.",
+    "checks": {},
+    "finding": "[Nebraska discovery rule](https://nebraskajudicial.gov/supreme-court-rules/chapter-6-trial-courts/article-3-nebraska-court-rules-discovery-civil-cases-effective-january-1-2025/%C2%A7-6-326-general-provisions-governing-discovery) — Use the current court page for § 6-326(b)(4)–(5). The older print export stops at 2022 and omits the 2025 privilege and production provisions.",
+    "name": "Nebraska",
+    "scope": "Six fresh Chapter 3 exports rebuilt the core rules. The discipline text corrects the spelling of Attorney Services. The discovery selection uses the page showing the September 3, 2025 amendment. The privilege statute ends before the annotations."
+  },
+  "nm": {
+    "check": "The selection preserves the bracketed deletion on page 1. Underlining is lost in text extraction. Compare the PDF for insertions and the separate committee commentary. Use the predecessor text in rpc.md to research earlier dates.",
+    "checks": {},
+    "finding": "[Order S-1-RCR-2026-00196](https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2026/10/Rule-16-804-NMRA.pdf) — Rule 16-804(G) adds military status on December 31, 2026. The October 30 approval date does not control earlier conduct.",
+    "name": "New Mexico",
+    "scope": "Rebuilt the five archived NMOneSource compilations after direct retrieval failed. The court’s approval PDF was retrieved separately. It supplements the archived conduct rule for the stated transition only."
+  },
+  "oh": {
+    "check": "Distinguish the September 30 publication from the effective date. For inadvertently produced materials, read Civ.R. 26(B)(6)(b) and check the governing privilege and waiver law independently.",
+    "checks": {
+      "oh-order": "2026-Ohio-3835 · future amendment"
+    },
+    "finding": "[2026-Ohio-3835](https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-Ohio-3835.pdf) — Gov.Bar VI(4)(D) was adopted in August 2026 for July 1, 2027. The action did not approve the accompanying proposal for (C).",
+    "name": "Ohio",
+    "scope": "Both Supreme Court compilations were rebuilt. The civil selection retains the separately identified staff notes. The archive still lacks the texts for 1987-02 and 2017-08."
+  },
+  "ok": {
+    "check": "For a public client, identify the investigation, claim or action and the judicial finding required. Check Rules 1.6 and 1.7 directly at OSCN before advising on disclosure or conflicts. Both professional rules remain external.",
+    "checks": {},
+    "finding": "[Title 12, section 2502](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os12.pdf) — Check the public agency exception in subsection D and the waiver conditions in E. Keep the evidence statute separate from professional confidentiality.",
+    "name": "Oklahoma",
+    "scope": "The saved Foundation trust rule, examiner materials and Title 5 locator inputs were replayed. The legislative Title 12 PDF supplies the separate privilege section. This rebuild does not supply the outstanding full conduct or discipline compilation."
+  },
+  "or": {
+    "check": "Identify the practitioner and any representative. Examine confidentiality and the privilege holder under Rule 503, then the specific communication and admissibility protections of 503-1. Check subsequent session laws.",
+    "checks": {},
+    "finding": "[ORS chapter 40](https://www.oregonlegislature.gov/bills_laws/ors/ors040.html) — Read ORS 40.225 and 40.227 together for law practitioner communications, exceptions and evidence obtained without the client’s consent.",
+    "name": "Oregon",
+    "scope": "Four Bar rule publications cover conduct, procedure, admissions and licensure. The evidence text comes from the Legislature. Historical opinions from the earlier series require an independent replacement and withdrawal check."
+  },
+  "ri": {
+    "check": "Compare a former client’s file request with the actual facts and limits in numbered-2025-26.md. For a production dispute read Superior Court Civil Rule 26 with Evidence Rules 501 and 502. Establish underlying privilege separately.",
+    "checks": {},
+    "finding": "[Panel subject index](https://www.courts.ri.gov/attorney-resources/Documents/EthicsIndex.pdf) — The December 10 index adds 2026-13 and 2026-14 under CLIENT FILE/PROPERTY. Read the two numbered texts before drawing a Rule 1.16 conclusion.",
+    "name": "Rhode Island",
+    "scope": "Rebuilt from six judiciary rule publications and the revised index. The 29 numbered opinions and eight general informational opinions remain separate series. Subject labels identify leads only."
+  },
+  "sd": {
+    "check": "Determine whether the intermediary fits a defined role, who holds the privilege and which exception may apply. For discovery identify the nature and purpose of the material requested.",
+    "checks": {},
+    "finding": "[Evidence chapter 19-19](https://sdlegislature.gov/api/Statutes/Statute/19-19) — For communications through an intermediary, read SDCL 19-19-502 with 15-6-26(b). Separate evidentiary protection from the professional duty of confidentiality.",
+    "name": "South Dakota",
+    "scope": "Five legislative records cover chapters 16-16 through 16-19 and the conduct appendix. Two further records supply the selected evidence and discovery provisions. Check subsequent Supreme Court orders."
+  },
+  "ut": {
+    "check": "For a payment to another lawyer, identify the date, the work performed and any referral-only compensation. Compare Rules 1.5, 5.4 and 5.8 and the terminology in 1.0. Verify any separate authorization under the innovation program.",
+    "checks": {
+      "ut-order": "Utah Supreme Court · November 1, 2026"
+    },
+    "finding": "[Supreme Court order](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rules-1.0-1.4-1.5-5.4-new-rule-5.8-and-8.4-effective-11-1-26-signed.pdf) — The November 1, 2026 amendments include new Rule 5.8. Use the corrected 3-1.0(r) referral fee and (s) screened definitions when checking cross-references.",
+    "name": "Utah",
+    "scope": "Rebuilt three chapters, checked the individual terminology page and index, and retained Standing Order 15. The corrected version also places writing at (v). The signed order sets the effective date."
+  },
+  "va": {
+    "check": "Identify the proposed start of practice and verify the operative admission rule and any replacement order before advising on eligibility. The vacated copy is included only as a dated research lead.",
+    "checks": {
+      "va-order": "Rule 1A:8 · order marked vacated"
+    },
+    "finding": "[Rule 1A:8 order](https://www.vacourts.gov/static/courts/scv/amendments/rule_1a_8.pdf) — The court marks the July 17 military-spouse order vacated September 4, 2026. Do not use its printed September 15 date as authority for admission.",
+    "name": "Virginia",
+    "scope": "Both VSB PDFs rebuilt the 61 conduct headings and 32 paragraph 13 sections. The separate admission supplement and opinion records keep their earlier dates. This comparison does not supply a replacement Rule 1A:8."
+  },
+  "vt": {
+    "check": "Identify the recipient, purpose and date of the initial inquiry. Read the signed redline, then evaluate confidentiality and prospective-client duties independently. The Reporter’s Notes are advisory.",
+    "checks": {
+      "vt-evidence": "VRE 502 · effective January 1, 2026"
+    },
+    "finding": "[VRE 502 order](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATED--VRE502--STAMPED.pdf) — From January 1, 2026 check the referral and information service provisions of Rule 502(a) and (b). Analyze formation of a lawyer-client relationship separately.",
+    "name": "Vermont",
+    "scope": "The 12 court publications include compiled rules and orders with distinct effective dates. Keep the 2027 admissions change separate. The evidence order is supplied as a link to preserve its insertions and deletions."
+  },
+  "wi": {
+    "check": "For an applicant, identify the qualifying route and examination date. Read Chapter 40 first and check the docket for a signed order. Petition 26-08 concerns State Bar officers and has a different scope.",
+    "checks": {
+      "wi-orders": "Pending petitions · check for disposition"
+    },
+    "finding": "[Pending Supreme Court petitions](https://www.wicourts.gov/scrules/pending/) — Petition 26-05 concerns the bar-examination requirement in SCR 40.04(1)(b). Check for a disposing order before treating the petition as an amendment.",
+    "name": "Wisconsin",
+    "scope": "Eleven court publications cover both parts of SCR 20 and nine additional chapters. All 62 conduct headings matched the contents. The pending matters list is a dated research lead."
+  },
+  "wv": {
+    "check": "For admission on motion check whether use of an out-of-state score was requested and timely notice given. Keep Board discretion separate from the examination route. Verify the effective date for transition cases.",
+    "checks": {
+      "wv-order": "No. 25-810 · approved amendments"
+    },
+    "finding": "[No. 25-810](https://www.courtswv.gov/sites/default/pubfilesmnt/2026-07/25-810%20Approval%20Order.pdf) — The June 26 order and clean admission rules both show 36 months. Rule 3.2(d) measures from the general exam and Rule 4.4 from the motion application.",
+    "name": "West Virginia",
+    "scope": "Rebuilt the three court collections for conduct, admission and lawyer discipline. The clean text resolves the deleted 25-month wording in the order. State Bar bylaws and administrative rules remain separate."
+  }
+}

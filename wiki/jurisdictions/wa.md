@@ -3,15 +3,15 @@ type: Checklist
 title: Washington
 description: Inspect the 1,492 advisory opinion sections for missing text and status flags.
 tags: [ethics, us, complete, wa]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-wa-build-notes
+  - id: example-skills-ethics-check-wa-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-wa/BUILD-NOTES.md
     title: Washington build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 807a07d2cb768125b488e632c169e61472587906e18f9ac56b8872ad23e1d4d0
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: b97cbacccb9570e8d6840bf1a147ea900d6cd6df3a64fa10f2ec1316d50c8938
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Washington
 document_kind: research-guide
@@ -28,7 +28,15 @@ opinions: Texts
 
 **Complete** · [ethics-check-wa](../../example-skills/ethics-check-wa/SKILL.md) · [Build notes](../../example-skills/ethics-check-wa/BUILD-NOTES.md)
 
-The RPC, APR and ELC files cover editions through September 1, 2025. The 1,492 WSBA entries include records with no opinion text. [Library entry](../../example-skills/README.md)
+Compare the RPC, APR and ELC base files with the September 1, 2026 amendments. The 1,492 WSBA entries include records with no opinion text. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Washington Supreme Court orders](https://www.courts.wa.gov/court_rules/?fa=court_rules.ruleorderpage) — Use the September 1, 2026 amendments to RPC 1.16, RPC 1.5 comment 6, APR 6, APR 15P and ELC 9.2 for the appropriate dates. Order 25700-A-1716 seeks comment on AI proposals. Verify adoption separately. The 1,492 WSBA records include withdrawn and blank entries.
+
+**Source basis.** Refetched 254 court rule PDFs. Added separate 2026 orders and discovery materials. Opinion gaps remain.
+
+[Discovery](../../example-skills/ethics-check-wa/references/discovery.md) · [Orders](../../example-skills/ethics-check-wa/references/orders.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -50,3 +58,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Check similar skill codes](../topics/skill-codes.md) · [Confidentiality, privilege and conflicts](../topics/confidentiality-and-conflicts.md)
 
 [Maine](me.md) · [Minnesota](mn.md) · [Ohio](oh.md) · [Western Australia (Australia)](aus-wa.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [WSBA status guidance](https://wsba.org/for-legal-professionals/ethics/about-advisory-opinions) — The local entries for 1719 and 1845 have no text. Neither is evidence of a holding. Search the issuer by number, distinguish a missing body from withdrawal, and check pre-2006 citations against the applicable RPC.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-wa/BUILD-NOTES.md#december-20-2026-source-review)

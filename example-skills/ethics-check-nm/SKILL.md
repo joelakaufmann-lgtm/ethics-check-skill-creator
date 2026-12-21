@@ -18,6 +18,12 @@ description: >
 
 # New Mexico Legal Ethics Analyst (ethics-check-nm)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Order S-1-RCR-2026-00196](https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2026/10/Rule-16-804-NMRA.pdf) — Rule 16-804(G) adds military status on December 31, 2026. The October 30 approval date does not control earlier conduct.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Order S-1-RCR-2026-00196](https://supremecourt.nmcourts.gov/wp-content/uploads/sites/2/2026/10/Rule-16-804-NMRA.pdf#page=1) — The October 30 approval of Rule 16-804(G) lists December 31, 2026 as its effective date. Check the addition of military status for later conduct. Exclude the new language for December 20. Keep withdrawn 16-202, 16-300 and 16-704 through 16-707 historical. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving New Mexico Ethics Advisory Opinion 2000-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check New Mexico Advisory Opinion 1988-8 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

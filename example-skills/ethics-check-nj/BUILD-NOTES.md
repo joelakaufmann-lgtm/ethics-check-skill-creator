@@ -60,3 +60,26 @@ Two [Supreme Court decisions](references/court-review.md) address Opinion 635 an
 ## Authority and scope review
 
 [New Jersey ACPE Opinion 735 Supplement](https://dspace.njstatelib.org/server/api/core/bitstreams/7c6986cb-65ab-4e9d-af56-1cd31c518fbd/content) — The December 2025 Supplement explains the Court’s May modification on paid keyword searches and landing-page disclosure. Read both with the June 2019 original. Four published ACPE rulings and one supplement are included as official determinations under Rule 1:19-6. Confirm the 32 additional court rule documents and the conduct rules against the Judiciary.
+
+## December 20, 2026 source review
+
+**Publication.** [ACPE 745](https://www.njcourts.gov/sites/default/files/notices/2024/03/ACPEOpinion745Referral%20Fees.pdf#page=1) — For referral fees start with Opinion 745, dated March 7, 2024. Keep 735 and its supplement separate. This committee publication cannot authenticate the connector’s RPC text or establish later amendments.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [RPC 1.6](references/rpc.md) · line 256 |
+| Current clients | [RPC 1.7](references/rpc.md) · line 304 |
+| Safekeeping | [RPC 1.15](references/rpc.md) · line 545 |
+
+Unconfirmed connector text.
+
+## U.S. rebuild
+
+[State Library ACPE 747](https://dspace.njstatelib.org/server/api/core/bitstreams/44da9c08-f5e9-4842-bd44-eeb85aced2a4/content) — The quoted RPC 1.15(b)–(c) matches the connector text. Read [747 and 748](references/acpe-747.md) together for disputed funds and liens. The court rules remain unconfirmed. Verify the applicable edition, later opinions and court review.
+
+### December 20, 2026
+
+- Regenerated 57 RPC entries including reserved 2.2, ten sets of Official Comments, 32 Part I documents, five earlier ACPE publications with their index and two court decisions from captures. All six prior files reproduced exactly. The [Judiciary page](https://www.njcourts.gov/attorneys/rules-of-court) again returned 403. The passage comparison with the committee opinion cannot establish the current rule. Check the stray number in 1.15(a), mandatory disclosures in 1.6(b), and the public-entity limit in 1.7(b)(1) directly with the court.
+- Added both September 17, 2024 publications from the State Library, ten PDF pages total. Apply the dispute analysis in 747 separately from entitlement under 748. Obtain current Rule 4:57 before considering court deposit. Verify Rule 1:19-6 and subsequent treatment. Check the 735 modification and Supplement above. The court [vacated 745](https://www.njcourts.gov/system/files/court-opinions/2025/a_44_23.pdf). For later research check [amended 746](https://dspace.njstatelib.org/server/api/core/bitstreams/6080d796-7355-4451-aaac-4d941b7980c4/content) on self-representation and [749](https://dspace.njstatelib.org/server/api/core/bitstreams/bf0605a2-2316-44f1-8e9b-9dbbe93c6ec1/content) with the [A-40-25 review order](https://www.njcourts.gov/system/files/cases/briefs/a_40_25_order_granting_petition_for_review.pdf). Verify the disposition before relying on 749.
+- ACPE 746 quotes only parts of RPC 4.2. The omission includes the litigation control group language. Both quoted fragments matched. ACPE 749 page 3 quotes RPC 1.7(a)(2) and former 1.8(k). The words matched after apostrophe normalization, but the connector places the latter text at 1.8(l). Its history reports renumbering former (k) and (l) to (l) and (m) effective September 1, 2026. Confirm the July 23 order independently before using these numbers. These two publications were used for comparison only.
+- Reproduce offline with Poppler and Python using `python3 -I tools/build_atlantic_refresh.py nj INPUTS example-skills/ethics-check-nj/references --check`. Use the original `rpc_*.json`, Part I `r*.json`, five State Library `nj*-0.pdf` files, court captures `c2282530.pdf` and `c2089316.pdf`, and the four linked State Library PDFs as `nj746.pdf` through `nj749.pdf`. Replace the destination and flag with a new directory to write the seven files.

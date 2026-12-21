@@ -12,7 +12,7 @@ Choose an analyst skill, international guide or creator workflow and test a gap.
 
 Separate representation, disclosure and evidence questions using local search terms.
 
-[British Columbia (Canada)](../jurisdictions/can-bc.md) · [Germany](../jurisdictions/deu.md) · [Nevada](../jurisdictions/nv.md) · [New Mexico](../jurisdictions/nm.md) · [Puerto Rico](../jurisdictions/pr.md) · [Tasmania (Australia)](../jurisdictions/aus-tas.md) · [Texas](../jurisdictions/tx.md) · [Washington](../jurisdictions/wa.md)
+[Alabama](../jurisdictions/al.md) · [Alaska](../jurisdictions/ak.md) · [British Columbia (Canada)](../jurisdictions/can-bc.md) · [Germany](../jurisdictions/deu.md) · [Indiana](../jurisdictions/in.md) · [Iowa](../jurisdictions/ia.md) · [Kansas](../jurisdictions/ks.md) · [Minnesota](../jurisdictions/mn.md) · [Mississippi](../jurisdictions/ms.md) · [Nebraska](../jurisdictions/ne.md) · [Nevada](../jurisdictions/nv.md) · [New Mexico](../jurisdictions/nm.md) · [Puerto Rico](../jurisdictions/pr.md) · [Rhode Island](../jurisdictions/ri.md) · [Tasmania (Australia)](../jurisdictions/aus-tas.md) · [Texas](../jurisdictions/tx.md) · [Washington](../jurisdictions/wa.md)
 
 ## [Finding an ethics opinion you can verify](../topics/opinions.md)
 
@@ -42,7 +42,7 @@ Identify the forum, regulator and professional role across overlapping systems.
 
 Match an event to the rule compilation and later orders using a worked example.
 
-[California](../jurisdictions/ca.md) · [Colorado](../jurisdictions/co.md) · [Kentucky](../jurisdictions/ky.md) · [Maryland](../jurisdictions/md.md) · [Nevada](../jurisdictions/nv.md) · [New York](../jurisdictions/ny.md) · [Northern Mariana Islands](../jurisdictions/mp.md) · [Vermont](../jurisdictions/vt.md) · [Wyoming](../jurisdictions/wy.md)
+[California](../jurisdictions/ca.md) · [Colorado](../jurisdictions/co.md) · [Hawaiʻi](../jurisdictions/hi.md) · [Idaho](../jurisdictions/id.md) · [Illinois](../jurisdictions/il.md) · [Kentucky](../jurisdictions/ky.md) · [Maryland](../jurisdictions/md.md) · [Michigan](../jurisdictions/mi.md) · [Nevada](../jurisdictions/nv.md) · [New York](../jurisdictions/ny.md) · [Northern Mariana Islands](../jurisdictions/mp.md) · [Pennsylvania](../jurisdictions/pa.md) · [Vermont](../jurisdictions/vt.md) · [Virginia](../jurisdictions/va.md) · [Wyoming](../jurisdictions/wy.md)
 
 ## [Which skill code should I use?](../topics/skill-codes.md)
 

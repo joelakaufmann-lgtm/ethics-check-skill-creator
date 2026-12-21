@@ -7,12 +7,12 @@
 **What is here.**
 
 1. Part 1: a table of the General Informational Opinions listed on https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx (8 opinions; the court marks No. 5 withdrawn). Their full text is in `opinions-full.md`.
-2. Part 2: the court's "Subject Index of Opinions", https://www.courts.ri.gov/attorney-resources/Documents/EthicsIndex.pdf, every page stamped "Revised November 12, 2026". It lists opinion numbers under topics. It gives no dates, titles or holdings.
+2. Part 2: the court's "Subject Index of Opinions", https://www.courts.ri.gov/attorney-resources/Documents/EthicsIndex.pdf, refreshed December 20, 2026 with every page stamped "Revised December 10, 2026". It lists opinion numbers under topics. It gives no dates, titles or holdings.
 3. Part 3: the "Rules of the Rhode Island Supreme Court Ethics Advisory Panel", https://www.courts.ri.gov/Courts/SupremeCourt/Documents/Supreme-Rules-EthicsAdvisoryPanel.pdf, every page stamped "Revised June 2024".
 
-All retrieved 2026-12-09 by direct download; text extracted with `pdftotext -layout`; page numbers and per-page stamps removed. Nothing reworded.
+Original retrieval 2026-12-09, subject index refreshed 2026-12-20 by direct download; text extracted with `pdftotext -layout`; page numbers and per-page stamps removed. Nothing reworded.
 
-**Numbered series.** Search `numbered-2025-26.md` separately, including 2026-13 and 2026-14, which postdate this index. For earlier opinions use the [court search](https://www.courts.ri.gov/Pages/ood.aspx) and select Ethics Advisory Panel. Read the full text before stating a holding.
+**Numbered series.** Search `numbered-2025-26.md` separately, including 2026-13 and 2026-14, now also listed under CLIENT FILE/PROPERTY. For earlier opinions use the [court search](https://www.courts.ri.gov/Pages/ood.aspx) and select Ethics Advisory Panel. Read the full text before stating a holding.
 
 ---
 
@@ -31,7 +31,7 @@ All retrieved 2026-12-09 by direct download; text extracted with `pdftotext -lay
 
 ---
 
-# Part 2: Subject Index of Opinions (court's index, revised November 12, 2026)
+# Part 2: Subject Index of Opinions (court's index, revised December 10, 2026)
 
                                     SUBJECT INDEX
                              RHODE ISLAND SUPREME COURT
@@ -156,9 +156,10 @@ CLIENT COSTS                                    93-05
 
 CLIENT DISABILITY                               92-16, 94-11, 96-05
 
-CLIENT FILE                                     89-13, 90-19, 90-38, 91-02, 92-88, 93-76,
+CLIENT FILE/PROPERTY                            89-13, 90-19, 90-38, 91-02, 92-88, 93-76,
                                                 93-84, 94-41, 96-35, 2000-6, 2000-7, 2010-06,
-                                                2016-04, 2023-08, 2026-01, 2026-04, 2026-08
+                                                2016-04, 2023-08, 2026-01, 2026-04, 2026-08,
+                                                2026-13, 2026-14
    G.L. 1956 § 8-14-2                           94-09, 2026-01
 
 CLIENT FUNDS                                    90-21, 91-32, 91-37

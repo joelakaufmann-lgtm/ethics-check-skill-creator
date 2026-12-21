@@ -3,15 +3,15 @@ type: Checklist
 title: Victoria (Australia)
 description: Look up the Victorian application Act before using a uniform rule or policy.
 tags: [ethics, international, text-edition, aus-vic]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-aus-vic-build-notes
+  - id: example-skills-ethics-check-aus-vic-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-aus-vic/BUILD-NOTES.md
     title: Victoria (Australia) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 1440397860c560a36be4b68e8d6f61d6acf0cd3ea6e5026a0728907ff895fe35
-    last_checked: 2026-12-18
+    sha256: 8dc66281f241b978ef85b55577192146ce1c72641568f673051ff45bc05b45b8
+    last_checked: 2026-12-20
   - id: references-international-aus-vic
     kind: authorised-local
     resource: ../references/international/aus-vic.md
@@ -53,11 +53,11 @@ Look up the Victorian application Act before using a uniform rule or policy. [Sc
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** Added NSW register copies of three Uniform Rules. Verify their local operation against Victorian enactments for the conduct date. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Legal Profession Uniform Law Application Act 2014 (Vic) incl. Schedule 1 Legal Profession Uniform Law (Victoria)](../../example-skills/ethics-check-aus-vic/references/admission-discipline.md) · admission-discipline · all
 - [VLSB+C AI guidance (joint AI statement, AI for lawyers pages, AI checklists)](../../example-skills/ethics-check-aus-vic/references/ai.md) · ai · all
-- [Legal Profession Uniform Conduct (Barristers) Rules 2015 - status note](../../example-skills/ethics-check-aus-vic/references/barristers-code.md) · code · barristers · status note, no text
+- [Legal Profession Uniform Conduct (Barristers) Rules 2015](../../example-skills/ethics-check-aus-vic/references/barristers-code.md) · code · barristers
 - [Victorian Bar: Policy Against Discrimination; Ethics Committee Grievance Protocol](../../example-skills/ethics-check-aus-vic/references/barristers-guidance.md) · guidance · barristers
 - [Uniform Law (Victoria) Part 4.2 Trust money and trust accounts; VLSB+C Policy - Grant of Trust Authorisation](../../example-skills/ethics-check-aus-vic/references/client-money.md) · client-money · solicitors
 - [VLSB+C Register of Disciplinary Action entries and non-lawyer disqualification orders (index, names omitted)](../../example-skills/ethics-check-aus-vic/references/decisions-index.md) · decisions · all
@@ -65,8 +65,10 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Ethics opinions and rulings - status note](../../example-skills/ethics-check-aus-vic/references/opinions-index.md) · opinions · all · status note, no text
 - [Evidence Act 2008 (Vic) Authorised Version No. 027; Legal Services Council AML/CTF-related amendments to uniform rules](../../example-skills/ethics-check-aus-vic/references/privilege-aml.md) · privilege-aml · all
 - [Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015 (as at 1 July 2026, WA register copy)](../../example-skills/ethics-check-aus-vic/references/solicitors-code.md) · code · solicitors
+- [Legal Profession Uniform Admission Rules 2015](../../example-skills/ethics-check-aus-vic/references/uniform-admission.md) · admission-discipline · solicitors and barristers
+- [Legal Profession Uniform General Rules 2015](../../example-skills/ethics-check-aus-vic/references/uniform-general.md) · client-money · solicitors and barristers
 
-**Not bundled.** 11 items are listed in the [build notes](../../example-skills/ethics-check-aus-vic/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
+**Not bundled.** 8 items are listed in the [build notes](../../example-skills/ethics-check-aus-vic/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

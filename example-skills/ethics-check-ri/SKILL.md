@@ -16,6 +16,12 @@ description: >
 
 # Rhode Island Legal Ethics Analyst (ethics-check-ri)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Panel subject index](https://www.courts.ri.gov/attorney-resources/Documents/EthicsIndex.pdf) — The December 10 index adds 2026-13 and 2026-14 under CLIENT FILE/PROPERTY. Read the two numbered texts before drawing a Rule 1.16 conclusion.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Panel directory](https://www.courts.ri.gov/attorney-resources/Pages/Ethics-Advisory-Panel-default.aspx) — The court provides separate numbered, general and subject indexes. Search the 29 entries in numbered-2025-26.md as well as the eight general entries. Verify the series and issuer before treating two matching numbers as the same opinion. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Panel general opinions, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 This skill produces Rhode Island-specific legal-ethics analysis. Every answer must be grounded in **Rhode Island** authority: the Rhode Island Supreme Court Rules, Article V (Rules of Professional Conduct), Article III (Disciplinary Procedure for Attorneys), Articles II and IV, and the opinions of the Supreme Court Ethics Advisory Panel. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Rhode Island authority where Rhode Island is silent or ambiguous, and any such reliance must be flagged explicitly.
@@ -42,7 +48,7 @@ Cite in this order. Do not skip up the ladder.
 |---|---|---|
 | `series-review.md` | Opinion coverage and December 16 checks. | Start here to identify the issuer, latest additions and exclusions. |
 | `competence-order.md` | June 17, 2026 order and interim AI guidelines. | Always with Rule 1.1 and for technology questions. |
-| `numbered-2025-26.md` | 29 numbered Panel opinions, dates and official PDF links. | Every opinion search, including topics in the older subject index. |
+| `numbered-2025-26.md` | 29 numbered Panel opinions, dates and official PDF links. | Every opinion search, including topics in the December 10 subject index. |
 | `rpc.md` | Article V, Rules of Professional Conduct, full text with commentary. | Always when a rule is implicated. |
 | `admission-discipline.md` | Article II (admission, including pro hac vice and in-house counsel under Rule 9) and Article IV (registration, trust account overdraft notification, MCLE), full text. | Admission, pro hac vice, registration, MCLE questions. |
 | `disciplinary-procedure.md` | Article III and the Disciplinary Board's Rules of Procedure, full text. | Complaints, Disciplinary Counsel, the Disciplinary Board, discipline, reciprocal discipline, reinstatement. |
@@ -72,7 +78,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 ### Step 3 — Find on-point ethics opinions
 
 1. Check the table of General Informational Opinions in `opinions-index.md`; if one is on point, read it in `opinions-full.md`. The older ones quote rules as they stood when issued (General Informational Opinion No. 6, for example, quotes a withdrawal rule numbered 1.17); compare the current text in `rpc.md`.
-2. Search `numbered-2025-26.md` as well as the Subject Index in `opinions-index.md`. The index predates 2026-13 and 2026-14. Read each applicable opinion in full and cite its printed issue date.
+2. Search `numbered-2025-26.md` as well as the Subject Index in `opinions-index.md`. The updated index lists 2026-13 and 2026-14 under CLIENT FILE/PROPERTY. Read each applicable opinion in full and cite its printed issue date.
 3. Use `series-review.md` to check coverage and reliance. Retrieve earlier numbered opinions from the court before stating their date or holding.
 
 ### Step 4 — Analyze in CREAC
@@ -148,7 +154,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Article V: "Revised October 2023". Article III: "Revised November 2023". Disciplinary Board rules: "Revised October 2023". Article II: "Revised January 6, 2026". Article IV: "Revised March 11, 2026" and "Revised March 16, 2026". Panel rules: "Revised June 2024". Subject index: "Revised November 12, 2026". Base retrieved 2026-12-09. Rule 1.1 order and numbered opinions through December 10 retrieved 2026-12-16. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Article V: "Revised October 2023". Article III: "Revised November 2023". Disciplinary Board rules: "Revised October 2023". Article II: "Revised January 6, 2026". Article IV: "Revised March 11, 2026" and "Revised March 16, 2026". Panel rules: "Revised June 2024". Subject index: "Revised December 10, 2026". Base retrieved 2026-12-09. Rule 1.1 order and numbered opinions through December 10 retrieved 2026-12-16. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

@@ -1,6 +1,6 @@
 # Pennsylvania Bar Admission Rules and Continuing Legal Education Rules (204 Pa. Code Chapters 71 and 82)
 
-<!-- MATERIALS STATUS (2026-12-09): ON FILE in full (66 sections). -->
+<!-- MATERIALS STATUS (2026-12-09): ARCHIVED PUBLICATION (66 sections). -->
 
 **Source:** Pennsylvania Code, Title 204, Chapter 71 (and 82), https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/204/chapter71 (and 82)/chap71 (and 82)toc.html&d=reduce, retrieved 2026-12-09. The site states that it reflects Pennsylvania Code changes effective through 56 Pa.B. 6640 (October 3, 2026). The Pennsylvania Code is the Commonwealth's official codification. Converted from the chapter page to plain text, one paragraph per block; `##` markers added at each section heading; the "Source" history notes after each section are kept. Nothing reworded.
 

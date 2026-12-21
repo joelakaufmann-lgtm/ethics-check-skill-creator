@@ -1,28 +1,28 @@
 ---
 type: Checklist
-title: "South Korea (Republic of Korea)"
-description: "Identify whether the person is a Korean attorney-at-law (변호사) or a foreign legal consultant (외국법자문사), and whether the work is done through a 법무법인, 법무법인(유한), 법무조합, a foreign legal consultant office or a joint venture law firm (합작법무법인)."
+title: South Korea (Republic of Korea)
+description: Identify whether the person is a Korean attorney-at-law (변호사) or a foreign legal consultant (외국법자문사), and whether the work is done through a 법무법인, 법무법인(유한), 법무조합, a foreign legal consultant office or a joint venture law firm (합작법무법인).
 tags: [ethics, international, text-edition, kor]
-generated: { by: Claude, at: 2026-12-18T00:00:00Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-kor-build-notes
+  - id: example-skills-ethics-check-kor-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-kor/BUILD-NOTES.md
-    title: "South Korea (Republic of Korea) build notes"
+    title: South Korea (Republic of Korea) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 72e89979a58fcd4e49074b61aff057e70e011f788565fd820749e8ae224a3fda
-    last_checked: 2026-12-18
+    sha256: 111931a5946570838af2171e444696580bf414fb34c0faf44259ca4f2eb3b868
+    last_checked: 2026-12-20
   - id: references-international-kor
     kind: authorised-local
     resource: ../references/international/kor.md
-    title: "South Korea (Republic of Korea) profile"
+    title: South Korea (Republic of Korea) profile
     pinpoint: Scope and professional references
     sha256: 634673352b95968dc36fdfcfa367260c3dbd83c3983fd0db10a31d190f948d99
     last_checked: 2026-12-18
 practice_area: professional-responsibility
-jurisdiction: "South Korea (Republic of Korea)"
+jurisdiction: South Korea (Republic of Korea)
 document_kind: research-guide
-trigger: "Identify whether the person is a Korean attorney-at-law (변호사) or a foreign legal consultant (외국법자문사), and whether the work is done through a 법무법인, 법무법인(유한), 법무조합, a foreign legal consultant office or a joint venture law firm (합작법무법인)."
+trigger: Identify whether the person is a Korean attorney-at-law (변호사) or a foreign legal consultant (외국법자문사), and whether the work is done through a 법무법인, 법무법인(유한), 법무조합, a foreign legal consultant office or a joint venture law firm (합작법무법인).
 origin: seeded
 code: kor
 coverage: Text edition
@@ -51,7 +51,7 @@ Identify whether the person is a Korean attorney-at-law (변호사) or a foreign
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** Converted the Ministry’s search-service guidance and four historic disciplinary volumes for private research. The court attachment was a press release. Check separate client-money rules. Check the dated publication and its reuse terms before relying on a copy.
 
 - [South Korea — Artificial intelligence: court and bar statements (5 documents)](../../example-skills/ethics-check-kor/references/ai.md) · ai · all
 - [South Korea — Attorneys-at-law: admission, registration, firms, training and discipline (24 documents)](../../example-skills/ethics-check-kor/references/attorneys-admission-discipline.md) · admission-discipline · attorneys
@@ -71,8 +71,9 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [법제처 법령해석례 (29 interpretations retrieved by search)](../../example-skills/ethics-check-kor/references/opinions-full.md) · opinions · all
 - [Index of 법제처 법령해석례 retrieved; KBA 질의회신 status](../../example-skills/ethics-check-kor/references/opinions-index.md) · opinions · all
 - [South Korea — Confidentiality, attorney-client privilege (ACP) and anti-money-laundering (9 documents)](../../example-skills/ethics-check-kor/references/privilege-aml.md) · privilege-aml · attorneys
+- [South Korea · Ministry guidance and disciplinary volumes](../../example-skills/ethics-check-kor/references/publication-check.md) · source-review · attorneys and foreign legal consultants
 
-**Not bundled.** 17 items are listed in the [build notes](../../example-skills/ethics-check-kor/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
+**Not bundled.** 16 items are listed in the [build notes](../../example-skills/ethics-check-kor/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

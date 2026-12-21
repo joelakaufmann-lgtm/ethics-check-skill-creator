@@ -2537,6 +2537,8 @@ Executive Officer: Legal Practice Council
                      Mr Priyesh Daya, Adv. Brenton Joseph SC, Mr Pritzman Busani Mabunda, Executive Officer: Ms. Charity Nzuza
 ```
 
+**20 December 2026.** The [Gazette check](publication-check.md) corrects selected OCR punctuation, Part and clause numbers, and dropped letters below. Original collection notes describe the first extraction. Verify other wording against each page image.
+
 ## Notice 1230 of 2022: amendment of Clause 9.9
 
 **Source.** Publisher: Government Printing Works (Government Gazette), notice issued by the South African Legal Practice Council. Title: “NOTICE 1230 OF 2022: NOTICE IN TERMS OF SECTION 36(3) & 36(4) OF THE LEGAL PRACTICE ACT, 28 OF 2014”. URL: https://drive.google.com/file/d/1PmyPppCEQSyApohplQ6sGCzW01hd0ucJ/view?usp=drive_link (linked from https://lpc.org.za/legal-practitioners/rules-regulation/; fetched through the public Drive download endpoint). Edition / in-force date as printed: Staatskoerant / Government Gazette No. 46739, 18 August 2022 (as read by OCR); signed 10 August 2022. Retrieved: 2026-12-18. Method: automated download; scanned PDF converted with tesseract OCR (machine output, not verified against the page image). SHA-256 of original: b866a3e0ce8ab6ba49205f2eaf3de11c5b07b7d2b157223a3318794c9c9e3042. Rights: no permission obtained; publisher terms not reviewed for redistribution. Status: final amendment of the Code.
@@ -2570,7 +2572,7 @@ opinion and shall not pander to a client's whims or desires. However, in any mat
 adverse to the prospects of success, the legal practitioner may upon client's insistence place before a court the client's case
 for the adjudicating officer to decide the matter and the legal practitioner shall advance that case as best as circumstances
 
-allow,
+allow.
 
 Signed at Midrand on 10 August 2022
 
@@ -2607,16 +2609,16 @@ THE SOUTH AFRICAN LEGAL PRACTICE COUNCIL
 NOTICE IN TERMS OF SECTION 36(3) & 36(4) OF THE LEGAL PRACTICE ACT, 28 OF 2014.
 
 Notice is hereby given that the Council amends the Code of Conduct made under the authority of sections 36(1) of the Legal
-Practice Act, 28 of 2014 (as amended) by deleting the existing Clause 21 “Misconduct” in Part Ill of the Code of Conduct and
-inserting a new Clause 2A “Misconduct” under Part | of the Code of Conduct.
+Practice Act, 28 of 2014 (as amended) by deleting the existing Clause 21 “Misconduct” in Part III of the Code of Conduct and
+inserting a new Clause 2A “Misconduct” under Part I of the Code of Conduct.
 
-Insertion of Clause 2A “Misconduct” in Part | of the Legal Practice Council Code of Conduct.
+Insertion of Clause 2A “Misconduct” in Part I of the Legal Practice Council Code of Conduct.
 
 Misconduct
 Misconduct on the part of a legal practitioner, candidate legal practitioner or juristic entity will include (without limiting the
 generality of these Rules)-
 
-2A-1 a breach of the Act or of the code or of any of the rules, or a failure to comply with the Act or the code or any rule with
+2A.1 a breach of the Act or of the code or of any of the rules, or a failure to comply with the Act or the code or any rule with
 which it is the legal practitioner's, candidate legal practitioner's or juristic entity's duty to comply;
 
 2A.2 any conduct which would reasonably be considered as misconduct on the part of a legal practitioner, candidate legal
@@ -2669,7 +2671,7 @@ notarial work without having passed the prescribed examination and without being
 
 conveyancer and/or notary; and
 
-9.11.2 in the case of ajuristic entity as defined, advertise, offer, or promote conveyancing and/or notarial services to the public
+9.11.2 in the case of a juristic entity as defined, advertise, offer, or promote conveyancing and/or notarial services to the publicc
 
 without having in its employ a conveyancer and/or notary duly qualified and admitted to undertake such work.
 

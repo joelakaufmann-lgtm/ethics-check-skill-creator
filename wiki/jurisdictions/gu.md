@@ -3,15 +3,15 @@ type: Checklist
 title: Guam
 description: Check the 2011 CLE order against its scan and later amendments.
 tags: [ethics, us, complete, gu]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
 sources:
-  - id: example-skills-ethics-check-gu-build-notes
+  - id: example-skills-ethics-check-gu-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-gu/BUILD-NOTES.md
     title: Guam build notes
     pinpoint: Sources, edition and coverage
-    sha256: 310410cbb6c81f0704921dd20a8397dedc5de98871bc3c4988d504156107703f
-    last_checked: 2026-12-17
+    sha256: 587feae39745c98433c9333cef7990395c43bc30dd4d46815f19ccb789f082fe
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Guam
 document_kind: research-guide
@@ -75,3 +75,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Mississippi](ms.md) · [North Dakota](nd.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Order 11-004-01](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — The CLE publication includes the 2011 promulgation order. Verify the image, later amendments and member class before calculating compliance. Check Rule 5(c) of the disciplinary rules separately for advisory authority.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-gu/BUILD-NOTES.md#december-20-2026-source-review)

@@ -7,12 +7,16 @@ description: >
   candor, contact with represented persons, supervision, advertising,
   reporting misconduct, admission, pro hac vice, unauthorized practice,
   alternative business structures, legal paraprofessionals or discipline.
-  Includes historical court text for three Ethical Rules and a number and
+  Includes dated order extracts, three historical rules and a number and
   year index for 297 historical opinions. Verify the governing Arizona
   sources before applying a rule or describing an advisory opinion.
 ---
 
 # Arizona lawyer ethics research
+
+**[U.S. rebuild](BUILD-NOTES.md)** · [Arizona Supreme Court order R-23-0006](https://www.azcourts.gov/Portals/0/20/2023%20Rules/R-23-0006%20Final%20Rules%20Order.PDF?ver=ngfyu21SSvVoO1nCRz8u4g%3D%3D#page=3) — The historical ER 1.15 stops at (f). Read (g), ER 2.4(c) and Rule 43 for advance funds paid to neutrals or experts from January 1, 2024. The orders provide selected amendments. Obtain the full current rules separately.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Court committee proposals](https://www.azcourts.gov/cld/Ethics-Advisory-Committee/Proposed-Ethics-Opinions) — The court describes a 90-day comment period under Rule 42.1(h). Verify adoption before treating a proposal as committee advice. The historical ER 1.15 selection cannot answer a current trust question on its own. Check the topic table and applicable edition before quoting.
 
 **Complete by category, with selected and historical texts.** Begin with the proposed action and the date it would occur. For past conduct, use the authorities in force on that date. The three imported Ethical Rules have no verified edition date. The only included opinion is historical public-lawyer advice. Verify current practice authorization, admission and disciplinary rules separately.
 
@@ -32,6 +36,7 @@ Use the [Arizona Court Rules Forum](https://www.azcourts.gov/rules) to check Cur
 
 | Reference | What it supplies |
 |---|---|
+| [Conduct orders](references/conduct-orders.md) | Selected amendments to ERs 1.4, 1.7, 1.15, 1.16, 2.4, 4.2, 8.3 and 8.5, Rule 43(a), committee procedure and ten committee file checks. Two orders print different text under ER 1.4(d). Check the current numbering. |
 | [Ethical Rules](references/rpc.md) | Issue prompts and historical text of ERs 1.0, 1.5 and 1.15. Check all provisions against the court edition. |
 | [Admission and related duties](references/admission-discipline.md) | Questions for practice authority, membership, continuing education and trust accounts. |
 | [Disciplinary procedure](references/disciplinary-procedure.md) | Procedural stages, decision makers and checks for time-sensitive work. |

@@ -18,6 +18,10 @@ description: >
 
 # Georgia Legal Ethics Analyst (ethics-check-ga)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Final copy, 325 Ga. 195](https://www.gasupreme.gov/wp-content/uploads/2026/08/s26u0157.pdf) — Use August 11, 2026 for FAO 24-1. The new court supplement covers four decisions. Read the scanned 16-2 attachment at the court. For 13-1 only the research copy is on file.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Issued FAO 24-1](https://www.gabar.org/docs/default-source/office-of-general-counsel/faos/fao-no-24-1_issued.pdf) — The issued document reports Supreme Court approval August 11, 2026. Use that approval date rather than the June header on the research copy. Confirm the official reporter and treatment of the remaining appendices. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Supreme Court register for S26U0157, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 This skill produces Georgia-specific legal-ethics analysis. Every answer must be grounded in **Georgia** authority: the Georgia Rules of Professional Conduct and the other Rules of the State Bar of Georgia, which the Supreme Court of Georgia may amend on motion of the State Bar (Rule 5-101). ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Georgia authority where Georgia is silent or ambiguous, and any such reliance must be flagged explicitly.
@@ -47,6 +51,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | State Bar rules Parts I, II, V to XII, XIV to XVI: membership status, practice by nonresidents, license fees, fee arbitration, Lawyer Assistance Program, CLE, professionalism, Clients' Security Fund, unlicensed practice of law rules, IOLTA. | Membership, CLE, fee disputes, unlicensed practice, IOLTA questions. |
 | `disciplinary-procedure.md` | Rules 4-103 to 4-111 and Part IV Chapters 2 to 4. | Grievances, State Disciplinary Board, Special Masters, Review Board, Notice of Discipline, voluntary discipline, receiverships, advisory-opinion procedure. |
 | `opinions-index.md` | List of Formal Advisory Opinions by number as the Handbook lists them. No summaries. | To see whether a numbered opinion exists; then read it at the source. |
+| `opinion-status.md` | Three final court copies and the 2018 revision. | Read first for 24-1, 22-1, 20-1 and 16-2. |
 | `opinions-full.md` | Five Supreme Court decisions and attached opinions. | Check final copies, corrections and later action before citing. |
 
 ## Workflow
@@ -71,7 +76,7 @@ For admission read `admission-rules.md` and the separate Bar provisions in `admi
 
 ### Step 3 — Find on-point ethics opinions
 
-Check `opinions-index.md` for identifiers and `opinions-full.md` for 13-1 (closing), 16-2 (child counsel), 20-1 (former employees), 22-1 (remote practice) and 24-1 (document vendors). Read the judicial action with its appendix and Rule 4-403. Flag the retraction of 10-2, the revised 16-2, the modification of 20-1 and the conflicting dates on 24-1 as applicable. Check the final court version independently before quoting or advising. State when an opinion is missing and obtain the original.
+Start with the court publications in `opinion-status.md`. Read the scanned 16-2 attachment directly. Check `opinions-index.md` for identifiers and `opinions-full.md` for 13-1 (closing), 16-2 (child counsel), 20-1 (former employees), 22-1 (remote practice) and 24-1 (document vendors). Read the judicial action with its appendix and Rule 4-403. Flag the retraction of 10-2, the revised 16-2, the modification of 20-1 and the conflicting dates on 24-1 as applicable. Check the final court version independently before quoting or advising. State when an opinion is missing and obtain the original.
 
 ### Step 4 — Analyze in CREAC
 

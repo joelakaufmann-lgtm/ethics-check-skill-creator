@@ -8,7 +8,9 @@ description: >
 
 # South Africa professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-18 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-18 source review.
+
+**2026-12-20 update.** Added R. 3779 and checked three conduct amendments and the AML commencement proclamation against Gazette images. See the amendment table before reading the 2019 code. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -34,16 +36,18 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [South Africa: index of LPC notices, LSSA advisories and Risk Alert Bulletins](references/opinions-index.md) · opinions · attorneys; advocates · South African Legal Practice Council; Law Society of South Africa; Legal Practitioners' Fidelity Fund and Legal Practitioners' Indemnity Insurance Fund NPC · listings as at 2026-12-18
 - [South Africa: Anti-money laundering (FIC Act) and legal professional privilege (part 1)](references/privilege-aml-1.md) · privilege-aml · attorneys; advocates · Financial Intelligence Centre; South African Government (gov.za), Government Gazette · as amended by Act 33 of 2004, Act 11 of 2008, Act 11 of 2013, Act 1 of 2017 and Act 9 of 2017 (as printed); does not incorporate Act 22 of 2022
 - [South Africa: Anti-money laundering (FIC Act) and legal professional privilege (part 2)](references/privilege-aml-2.md) · privilege-aml · attorneys; advocates · Financial Intelligence Centre; Law Society of South Africa; South African Legal Practice Council · Government Gazette (2026 upload)
+- [Legal Practice Act · Amendment of Regulations, R. 3779](references/regulations-3779.md) · admission-discipline · attorneys and advocates · Department of Justice and Constitutional Development · Government Gazette 49104, 11 August 2023, pp. 20–30
+- [South Africa · Amendments to read with the original instruments](references/publication-check.md) · source-review · attorneys and advocates · Legal Practice Council, Department of Justice and Constitutional Development and the Presidency · Locator checked 20 December 2026
 
 Not bundled:
 
-- code · attorneys; advocates: No official consolidated Code of Conduct incorporating the 2021 to 2024 amendments; the 2022 (Notice 1230), 2023 (Notice 2235) and 2024 (Notice 2847) amendment notices were scans and are bundled as OCR text only. Published at: https://lpc.org.za/legal-practitioners/rules-regulation/
-- admission-discipline · attorneys; advocates: No consolidated text of the Act, the section 109 Regulations or the LPC Rules; the amendment of the Regulations by GN R. 3779 (Government Gazette 49104, 11 August 2023), cited in the LPC bookkeeping guide, was not retrieved; commencement notices were not fetched. Published at: https://www.gov.za/documents/legal-practice-act
+- code · attorneys; advocates: Obtain a consolidated code and check later amendments. The 2022–24 changes are mapped to the Gazette pages in the publication check. Published at: https://lpc.org.za/legal-practitioners/rules-regulation/
+- admission-discipline · attorneys; advocates: Obtain consolidated legislation, section 109 regulations, LPC Rules and remaining commencement notices. R. 3779 amends R. 921 and is included separately. Published at: https://www.gov.za/documents/legal-practice-act
 - client-money · attorneys; advocates: LPFF notices listing loads by script and was not captured; the LPFF practitioners page returned 404; no standalone LPFF rules or determinations were found. Published at: https://www.fidfund.co.za/trust-accounts/
 - opinions · advocates: No General Council of the Bar or society-of-advocates ethics rulings retrieved: gcb.org.za returned an expired TLS certificate and an error page. Published at: https://www.gcb.org.za/
 - decisions · attorneys; advocates: LPC disciplinary committee findings are not published as a series; the LPC struck-off and disciplinary-hearing pages are built by script and returned no list; Constitutional Court files CCT 256/23 and CCT 50/24 are scans without a text layer; full texts of decisions naming practitioners are kept in the private collection only. Published at: https://lpc.org.za/judgements/all-judgements/
 - guidance · attorneys; advocates: LPC PVT coursework guides a, c to h, j, k and m (court practice and practice-area guides) were not fetched. Published at: https://lpc.org.za/legal-practitioners/practical-vocational-training/
-- privilege-aml · attorneys; advocates: No official consolidation of the FIC Act 38 of 2001 incorporating Act 22 of 2022; no commencement proclamation for Act 22 of 2022 found; legal professional privilege is common law and no separate official text was retrieved; FIC Directive 3A draft file had no text layer. Published at: https://www.fic.gov.za/accountable-institut/legal-practitioners/
+- privilege-aml · attorneys; advocates: Verify the consolidated FIC Act, privilege authorities, remaining commencement exceptions and Directive 3A. Proclamation 109 is now indexed by section group. Published at: https://www.fic.gov.za/accountable-institut/legal-practitioners/
 - ai · attorneys; advocates: No binding AI rule, LPC directive or court practice direction found; the LSSA AI guidelines announced in August 2026 were not yet published; the Mavundla (KZP) and Northbound Processing (case 2025-072038) judgments were not found on judiciary.org.za. Published at: https://lpc.org.za/publications/notice-advisory/
 
 Disciplinary decisions that name individuals are indexed without their text.

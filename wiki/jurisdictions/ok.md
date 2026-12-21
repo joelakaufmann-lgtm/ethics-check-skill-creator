@@ -3,22 +3,22 @@ type: Checklist
 title: Oklahoma
 description: Check earmarked funds, the Rule Five admission change and duplicate Bar opinion numbers.
 tags: [ethics, us, complete, ok]
-generated: { by: Codex, at: 2026-12-17T08:13:37Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ok-build-notes
+  - id: example-skills-ethics-check-ok-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/BUILD-NOTES.md
     title: Oklahoma build notes
-    pinpoint: Coverage, editions and verification limits
-    sha256: 161b0aa5e9a97ca37617e41bc2e9fbbdecded6e8f073ec153f662490321fcb1c
-    last_checked: 2026-12-17
-  - id: example-skills-ethics-check-ok-skill
+    pinpoint: U.S. rebuild and edition checks
+    sha256: b04f3ecf9ab125009ee0b4376d2e962230aa7ce8bdfe3ba96771454eacb4e78f
+    last_checked: 2026-12-20
+  - id: example-skills-ethics-check-ok-skill-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ok/SKILL.md
     title: Oklahoma skill
     pinpoint: Local authority and research workflow
-    sha256: be63b32a4dfae52785588f472ce028eab3fb973ee06b83d02dde82c2dafb0954
-    last_checked: 2026-12-17
+    sha256: cf608a7753ac3e5b645253bd8723817e088ffd88861d90697dbf6abfb1ab2707
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Oklahoma
 document_kind: research-guide
@@ -38,6 +38,14 @@ opinions: Texts
 Check the Rule 1.15 working copy, historical Rule 8.2 and May 2025 admission compilation against later orders. Two selected judicial advisories and 2023 procedure extracts have narrow coverage. The Bar series remains external. [Library entry](../../example-skills/README.md)
 
 > **Open question.** Two Oklahoma Bar pages use 242 and 242-2 for different subjects. Match the actual question and original opinion before treating a suffix as a revision.
+
+## U.S. rebuild
+
+[Title 12, section 2502](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os12.pdf) — Check the public agency exception in subsection D and the waiver conditions in E. Keep the evidence statute separate from professional confidentiality.
+
+**Source basis.** The saved Foundation trust rule, examiner materials and Title 5 locator inputs were replayed. The legislative Title 12 PDF supplies the separate privilege section. This rebuild does not supply the outstanding full conduct or discipline compilation.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ok/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -77,3 +85,9 @@ The checks below describe earlier searches. See the [latest review](../advisorie
 [Client funds](../topics/client-funds.md) · [Rule editions](../topics/editions.md) · [Opinion checks](../topics/opinions.md) · [Source collection plan](../../docs/us-completion-plan.md)
 
 [Maryland](md.md) · [South Carolina](sc.md) · [U.S. Virgin Islands](vi.md) · [Vermont](vt.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [OSCN Rule 1.15](https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=493000) — Paragraphs (a)–(g) matched the Foundation copy after normalizing spacing and apostrophes. Check (f) for restricted funds. The court history lists 2022 OK 82 effective January 1, 2023. Paragraphs (h) onward and the two full appendices still need comparison.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ok/BUILD-NOTES.md#december-20-2026-source-review)

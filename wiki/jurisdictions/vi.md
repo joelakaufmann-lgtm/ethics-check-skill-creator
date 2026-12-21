@@ -3,22 +3,22 @@ type: Checklist
 title: U.S. Virgin Islands
 description: Separate federal election restrictions for prosecutors from territorial Rules 207 and 211.
 tags: [ethics, us, complete, vi]
-generated: { by: Codex, at: 2026-12-17T15:02:24Z }
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
 sources:
-  - id: example-skills-ethics-check-vi-build-notes
+  - id: example-skills-ethics-check-vi-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-vi/BUILD-NOTES.md
     title: U.S. Virgin Islands build notes
     pinpoint: Coverage, editions and verification limits
-    sha256: 7f513d8113f8632c8d51bd7eab5b6ea5ba769a08730cedd8e56e52287ad69716
-    last_checked: 2026-12-17
-  - id: example-skills-ethics-check-vi-skill
+    sha256: b744d90294a33d48e2ed3121dcd77fc4d9693b84ce5838fa9a388847e504d072
+    last_checked: 2026-12-20
+  - id: example-skills-ethics-check-vi-skill-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-vi/SKILL.md
     title: U.S. Virgin Islands skill
     pinpoint: Local authority and research workflow
-    sha256: 5924c7159f9faca4135729de45845a3ffd2fbf5f60daa2244ee72ca4567c99cb
-    last_checked: 2026-12-17
+    sha256: b95e9e47b78eead30d07dccf0515444aaf08b1feaac7dd1f981464a52cf44d72
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: U.S. Virgin Islands
 document_kind: research-guide
@@ -87,3 +87,9 @@ The following checks record earlier searches. [Review all five updated skills](.
 [Client funds](../topics/client-funds.md) · [Rule editions](../topics/editions.md) · [Opinion checks](../topics/opinions.md) · [Source collection plan](../../docs/us-completion-plan.md)
 
 [Maryland](md.md) · [Oklahoma](ok.md) · [South Carolina](sc.md) · [Vermont](vt.md) · [British Virgin Islands](vgb.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Supreme Court discipline page](https://supreme.vicourts.org/offices_of_the_court/office_of_disciplinary_counsel/attorney_discipline) — The Court names the Board on Professional Responsibility and assigns complaint investigation to Disciplinary Counsel. A general Judiciary page uses different terminology. Use Rule 207 for procedure and Rule 211 for lawyer conduct. Resolve the disciplinary body and current filing route with the Judiciary before directing a complaint. The federal prosecutor opinion has a different scope.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-vi/BUILD-NOTES.md#december-20-2026-source-review)

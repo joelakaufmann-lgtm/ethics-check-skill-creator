@@ -44,7 +44,13 @@ def members(root):
         paths += [root / 'scripts' / name for name in ('build_ethics_skill.sh', 'package_skill.py',
                                                         'international.py')]
         paths += [root / 'tools' / 'README.md', root / 'tools' / 'fetch.sh']
-        paths += [root / 'tools' / name for name in ('common.py', 'verify.py', 'replay.py', 'stubs_data.py')]
+        # Bundle the public inputs used by the shipped builders. Keep the list
+        # explicit so local captures and private inventories stay outside the ZIP.
+        paths += [root / 'tools' / name for name in (
+            'common.py', 'verify.py', 'replay.py', 'stubs_data.py',
+            'rebuild_us.py', 'us_review.py', 'us-rebuild.csv', 'us-rebuild.json',
+            'maine-attachments.csv', 'maine-marks.json', 'oregon-notice.md',
+        )]
         paths += sorted((root / 'tools').glob('build_*.py'))
         paths += sorted((root / 'tools/jurisdictions').glob('*.py'))
     else:

@@ -3,15 +3,15 @@ type: Checklist
 title: France
 description: Reconcile the national decree, RIN and local barreau and CARPA sources.
 tags: [ethics, international, text-edition, fra]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-fra-build-notes
+  - id: example-skills-ethics-check-fra-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-fra/BUILD-NOTES.md
     title: France build notes
     pinpoint: Sources, edition and coverage
-    sha256: 733cee62d8f364690004a1b937a7ee636c955d04ecee9d7060f0f088ebd68e99
-    last_checked: 2026-12-18
+    sha256: 4d4ee0526cdc8d7265b7ee401487b39cd2221328bf64acade4f8caa12c934913
+    last_checked: 2026-12-20
   - id: references-international-fra
     kind: authorised-local
     resource: ../references/international/fra.md
@@ -51,7 +51,7 @@ Reconcile the national decree, RIN and local barreau and CARPA sources. [Scope a
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The 2020 CNB guide is indexed separately from the later edition. Private OCR covers 1 PDF. Check the dated publication and its reuse terms before relying on a copy.
 
 - [France - artificial intelligence: rules, recommendations and guidance for avocats and avocats aux Conseils (11 documents)](../../example-skills/ethics-check-fra/references/ai.md) · ai · all
 - [France - avocats: admission and discipline (loi 71-1130, décret 91-1197, décret 2025-77 and related texts) (13 documents)](../../example-skills/ethics-check-fra/references/avocats-admission-discipline.md) · admission-discipline · avocats
@@ -69,6 +69,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [France - avocats: CNB and Paris bar guidance on professional secrecy and anti-money-laundering (7 documents)](../../example-skills/ethics-check-fra/references/avocats-privilege-aml.md) · privilege-aml · avocats
 - [Index of lawyer disciplinary and related decisions on disk](../../example-skills/ethics-check-fra/references/decisions-index.md) · decisions · all
 - [France - professional secrecy and anti-money-laundering legislation (both professions) (5 documents)](../../example-skills/ethics-check-fra/references/privilege-aml.md) · privilege-aml · all
+- [Scanned sources and page references](../../example-skills/ethics-check-fra/references/scan-index.md) · source-review · see individual records
 
 **Not bundled.** 18 items are listed in the [build notes](../../example-skills/ethics-check-fra/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

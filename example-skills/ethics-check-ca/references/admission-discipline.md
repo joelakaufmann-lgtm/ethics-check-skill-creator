@@ -1,12 +1,12 @@
 # California · Admission, license status and client funds
 
-The State Bar of California · December 16, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
+The State Bar of California · December 20, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
 
 Selected divisions. Also check [Title 9](rules-of-court-title-9.md), the [State Bar Act](state-bar-act.md), [disciplinary procedure](disciplinary-procedure.md) and [the other State Bar rules](https://www.calbar.ca.gov/legal-professionals/rules/rules-state-bar). Verify forms and fees separately.
 
 ## Title 4, Division 1 · Admission to practice
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title4_Div1-Adm-Prac-Law.pdf) · PDF pages 1–33 · retrieved December 16, 2026 · original SHA-256 `03fc150e52163629db42f3fb4de151d4aa2d45f66ed093abe2e40fef4c7ab587`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title4_Div1-Adm-Prac-Law.pdf) · PDF pages 1–33 · retrieved December 20, 2026 · original SHA-256 `03fc150e52163629db42f3fb4de151d4aa2d45f66ed093abe2e40fef4c7ab587`
 
 **PDF page 1**
 
@@ -1652,7 +1652,7 @@ Rule 4.92 adopted effective December 21, 2025.
 
 ## Title 2, Division 1.5 · Client Trust Account Protection Program
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title2_Div.1.5-CTAPP.pdf) · PDF pages 1–8 · retrieved December 16, 2026 · original SHA-256 `07e84214397973ee75163ecde174feae318d81b4d0059c9b02b9082bbc098b68`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title2_Div.1.5-CTAPP.pdf) · PDF pages 1–8 · retrieved December 20, 2026 · original SHA-256 `07e84214397973ee75163ecde174feae318d81b4d0059c9b02b9082bbc098b68`
 
 **PDF page 1**
 
@@ -2067,7 +2067,7 @@ Rule 2.6 adopted effective February 21, 2025.
 
 ## Title 2, Division 5 · Trust accounts
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title2_Div5-Trust-Accts.pdf) · PDF pages 1–5 · retrieved December 16, 2026 · original SHA-256 `c2e473c237f9ce3b8399a011b96407ed0e073ca7a611ba303851b23d0a979208`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title2_Div5-Trust-Accts.pdf) · PDF pages 1–5 · retrieved December 20, 2026 · original SHA-256 `c2e473c237f9ce3b8399a011b96407ed0e073ca7a611ba303851b23d0a979208`
 
 **PDF page 1**
 
@@ -2282,7 +2282,7 @@ Rule 2.131 adopted effective January 12, 2008.
 
 ## Title 2, Division 3 · License status
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title2_Div3-Licensee-Status.pdf) · PDF pages 1–6 · retrieved December 16, 2026 · original SHA-256 `9633540e7fd7588cfb84676e25c5f715d95e017eddc19a8acf7f9a11508122a3`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules_Title2_Div3-Licensee-Status.pdf) · PDF pages 1–6 · retrieved December 20, 2026 · original SHA-256 `9633540e7fd7588cfb84676e25c5f715d95e017eddc19a8acf7f9a11508122a3`
 
 **PDF page 1**
 
@@ -2595,7 +2595,7 @@ Rule 2.46 adopted effective May 18, 2018; amended effective January 25, 2019.
 
 ## Title 2, Division 4 · Continuing legal education
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/2025-09/Rules_Title2_Div4-MCLE.pdf) · PDF pages 1–10 · retrieved December 16, 2026 · original SHA-256 `99baa4e216513f6134e2a5bf04c7b48705a9b1a1fe5ee1e86204c598150a5a67`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/2025-09/Rules_Title2_Div4-MCLE.pdf) · PDF pages 1–10 · retrieved December 20, 2026 · original SHA-256 `99baa4e216513f6134e2a5bf04c7b48705a9b1a1fe5ee1e86204c598150a5a67`
 
 **PDF page 1**
 

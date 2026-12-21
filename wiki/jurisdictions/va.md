@@ -3,15 +3,15 @@ type: Checklist
 title: Virginia
 description: Trace LEO approvals, amendments and vacatur by order date.
 tags: [ethics, us, complete, va]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-va-build-notes
+  - id: example-skills-ethics-check-va-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-va/BUILD-NOTES.md
     title: Virginia build notes
-    pinpoint: Sources, edition and coverage
-    sha256: fda2b5d94fd6c21d1b74af79873b196ca4916699be2c6ed2b1e2f854f270378b
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 98af18871f54e6fd3ba670b806c9a04a6917106cf9e889823bbacffb7e1d95c0
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Virginia
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-va](../../example-skills/ethics-check-va/SKILL.md) · [Build notes](../../example-skills/ethics-check-va/BUILD-NOTES.md)
 
 Conduct rules, Paragraph 13, Part One A and 23 Supreme Court LEO orders indexed. Text for 21 orders includes selected opinions and amendments. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Rule 1A:8 order](https://www.vacourts.gov/static/courts/scv/amendments/rule_1a_8.pdf) — The court marks the July 17 military-spouse order vacated September 4, 2026. Do not use its printed September 15 date as authority for admission.
+
+**Source basis.** Both VSB PDFs rebuilt the 61 conduct headings and 32 paragraph 13 sections. The separate admission supplement and opinion records keep their earlier dates. This comparison does not supply a replacement Rule 1A:8.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-va/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -54,3 +62,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [North Carolina](nc.md) · [Louisiana](la.md)
+
+## December 20, 2026 source review
+
+**Publication.** [State Bar adoption list](https://vsb.org/IP/Site/news/RulesFiltered/rule-changes-typefilter-leo-adopt.aspx) — The listing for LEO 1901 records Supreme Court approval November 24, 2025 on fees and generative AI. The heading retains the word proposed. Verify the approval order and later status before citing it.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-va/BUILD-NOTES.md#december-20-2026-source-review)

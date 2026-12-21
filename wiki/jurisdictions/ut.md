@@ -3,15 +3,15 @@ type: Checklist
 title: Utah
 description: Check Standing Order 15 and the first page of advisory opinion listings.
 tags: [ethics, us, complete, ut]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ut-build-notes
+  - id: example-skills-ethics-check-ut-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ut/BUILD-NOTES.md
     title: Utah build notes
-    pinpoint: Sources, edition and coverage
-    sha256: e68b347c6757ec76dd71cbcabb038ec84d541a00a2ea966d29a488384ee7b8ee
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 3ef86462aa4327b6d5277bb9ee4797b8419f2997feb78ed57f65f2a281c8511c
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Utah
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ut](../../example-skills/ethics-check-ut/SKILL.md) · [Build notes](../../example-skills/ethics-check-ut/BUILD-NOTES.md)
 
 Read the signed order and clean Rule 5.8 effective November 1, 2026 alongside the earlier rules. The two judicial opinions address lawyers serving in a second role. No State Bar opinion texts are included. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Supreme Court order](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rules-1.0-1.4-1.5-5.4-new-rule-5.8-and-8.4-effective-11-1-26-signed.pdf) — The November 1, 2026 amendments include new Rule 5.8. Use the corrected 3-1.0(r) referral fee and (s) screened definitions when checking cross-references.
+
+**Source basis.** Rebuilt three chapters, checked the individual terminology page and index, and retained Standing Order 15. The corrected version also places writing at (v). The signed order sets the effective date.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ut/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -68,3 +76,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Texas](tx.md) · [New Mexico](nm.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Standing order list](https://legacy.utcourts.gov/rules/urap-scso.php) — The list describes Order 15 as a pilot and shows a September 21, 2022 amendment. Verify later program orders and the provider’s actual authorization. Participation cannot be inferred from a business model.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ut/BUILD-NOTES.md#december-20-2026-source-review)

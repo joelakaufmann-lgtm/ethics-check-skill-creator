@@ -1,18 +1,12 @@
-# California Rules of Court, Title 9: Rules on Law Practice, Attorneys, and Judges
+# California Rules of Court · Title 9
 
-<!-- MATERIALS STATUS (2026-12-09): Title 9 ON FILE, 49 rules as listed in the Judicial Council's Title 9 table of contents. -->
+[Judicial Council](https://courts.ca.gov/cms/rules/index/nine) · 49 individual 2026 pages retrieved December 20, 2026. Paragraph spacing normalized. Each link leads to the source for that heading. Check later changes and dates in [the build notes](../BUILD-NOTES.md).
 
-**Source:** Judicial Council of California, California Rules of Court (2026), Title 9, https://courts.ca.gov/cms/rules/index/nine, each rule page retrieved 2026-12-09. Page text saved without rewording; site navigation removed; `## Rule` markers added. Division and chapter headings from the table of contents are not reproduced; use the rule numbers.
-
-Covers, among other things: the roll of attorneys and oath (9.7, 9.8), client trust account reporting (9.8.5), State Bar Court authority and review (9.10 to 9.19), duties of disbarred, resigned or suspended attorneys (9.20), MCLE (9.31), and practice by attorneys not admitted in California (9.40 to 9.48). Confirm against the official page before relying on a rule for a live matter; the Judicial Council amends Title 9 from time to time.
-
-**Listed but not retrievable:** the table of contents links a page for rule 9.24, which returned "403 Access Denied" on 2026-12-09; no text for it is included.
-
-See also the 2026 State Bar Act, selected State Bar rules and the November 2026 procedural rules in the companion files.
-
----
+The HTML contents omit 9.24. Its text comes from the [Title 9 PDF](https://courts.ca.gov/system/files?file=file%2Froc-title-9.pdf), checked against [Order 2025-11-19-01](https://courts.ca.gov/system/files/rules-court/2025-11-19-rules-effective-12-01-2025.pdf). The PDF omits the newer [Rule 9.81](https://courts.ca.gov/system/files/file/2026-06-17-rules-effective-08-01-2026.pdf), included here from its HTML page. Both sources are needed.
 
 ## Rule 9.0
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_0)
 
 Rule 9.0. Title and source
 
@@ -29,6 +23,8 @@ Rule 9.0 amended and renumbered effective January 1, 2018; adopted as rule 9.1 e
 42
 
 ## Rule 9.1
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_1)
 
 Rule 9.1. Definitions
 
@@ -56,11 +52,15 @@ Rule 9.1 amended effective October 1, 2025; adopted as rule 950 effective Decemb
 
 ## Rule 9.2
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_2)
+
 Rule 9.2. Interim Special Regulatory Assessment for Attorney Discipline [Repealed]
 
 Rule 9.2 repealed effective October 1, 2025; adopted as rule 9.9 effective November 16, 2016; previously renumbered effective January 1, 2018; previously amended effective January 1, 2019..
 
 ## Rule 9.3
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_3)
 
 Rule 9.3. Inherent power of Supreme Court
 
@@ -77,6 +77,8 @@ Nothing in this chapter may be construed as affecting the power of the Supreme C
 Rule 9.3 amended effective October 1, 2025; adopted effective January 1, 2018; previously amended effective January 1, 2019.
 
 ## Rule 9.4
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_4)
 
 Rule 9.4. Nomination and appointment of members to the Committee of Bar Examiners
 
@@ -105,6 +107,8 @@ Rule 9.4. Nomination and appointment of members to the Committee of Bar Examiner
 Rule 9.4 amended effective October 1, 2025; adopted effective January 1, 2018; previously amended effective January 1, 2019.
 
 ## Rule 9.5
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_5)
 
 Rule 9.5. Authority of the Committee of Bar Examiners
 
@@ -137,6 +141,8 @@ The Committee of Bar Examiners may delegate its duties described in this rule an
 Rule 9.5 amended effective October 1, 2025; adopted effective January 1, 2018; previously amended effective January 1, 2019.
 
 ## Rule 9.6
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_6)
 
 Rule 9.6. The California bar examination
 
@@ -194,6 +200,8 @@ Rule 9.6 amended effective October 1, 2025; adopted effective January 1, 2018; p
 
 ## Rule 9.7
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_7)
+
 Rule 9.7. Oath required when admitted to practice law
 
 Rule 9.7. Attorney oath and annual declaration
@@ -223,6 +231,8 @@ The State Bar has the authority to set and collect appropriate fees and penaltie
 Rule 9.7 amended effective October 1, 2025; adopted as rule 9.4 effective May 27, 2014; previously renumbered as rule 9.7 effective January 1, 2018.
 
 ## Rule 9.8
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_8)
 
 Rule 9.8. Roll of attorneys admitted to practice
 
@@ -276,6 +286,8 @@ Rule 9.8 amended effective January 1, 2019; adopted as rule 950.5 by the Supreme
 
 ## Rule 9.8.5
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_8_5)
+
 Rule 9.8.5. State Bar Client Trust Account Protection Program
 
 (a) Client trust account protection program requirements
@@ -311,6 +323,8 @@ The State Bar has the authority to set and collect appropriate fees and penaltie
 Rule 9.8.5. adopted effective January 1, 2023.
 
 ## Rule 9.9
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_9)
 
 Rule 9.9. Online reporting by attorneys
 
@@ -382,6 +396,8 @@ Rule 9.9 amended effective January 1, 2024; adopted as rule 9.7 effective Februa
 
 ## Rule 9.9.5
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_9_5)
+
 Rule 9.9.5. Fingerprinting of applicants and licensees
 
 (a) Fingerprinting of applicants for admission or reinstatement
@@ -435,6 +451,8 @@ Any information obtained by the State Bar as a result of fingerprint submission 
 Rule 9.9.5 amended effective December 1, 2025; adopted effective June 1, 2018; amended effective October 1, 2025.
 
 ## Rule 9.10
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_10)
 
 Rule 9.10. Authority of the State Bar Court
 
@@ -504,6 +522,8 @@ Rule 9.10 amended effective December 1, 2025; adopted as rule 951 effective Dece
 
 ## Rule 9.11
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_11)
+
 Rule 9.11. State Bar Court judges
 
 (a) Applicant Evaluation and Nomination Committee
@@ -564,6 +584,8 @@ Rule 9.11 amended effective December 1, 2023; adopted as rule 961 effective Dece
 
 ## Rule 9.12
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_12)
+
 Rule 9.12. Standard of review for State Bar Court Review Department
 
 In reviewing the decisions, orders, or rulings of a hearing judge under rule 301 of the Rules of Procedure of the State Bar of California or such other rule as may be adopted governing the review of any decisions, orders, or rulings by a hearing judge that fully disposes of an entire proceeding, the Review Department of the State Bar Court must independently review the record and may adopt findings, conclusions, and a decision or recommendation different from those of the hearing judge.
@@ -573,6 +595,8 @@ Rule 9.12 amended and renumbered effective January 1, 2007; adopted as rule 951.
 42
 
 ## Rule 9.13
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_13)
 
 Rule 9.13. Petitions for review by licensees of State Bar Court decisions and review of other State Bar decisions
 
@@ -628,6 +652,8 @@ Rule 9.13 amended effective October 1, 2025; adopted as rule 59 by the Supreme C
 
 ## Rule 9.14
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_14)
+
 Rule 9.14. Petitions for review by the Chief Trial Counsel of State Bar Court decisions
 
 (a) Time for filing a petition
@@ -659,6 +685,8 @@ All petitions, briefs, reply briefs, and other pleadings filed by the Chief Tria
 Rule 9.14 amended effective October 1, 2025; adopted as rule 952.5 effective March 15, 1991; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2019.
 
 ## Rule 9.15
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_15)
 
 Rule 9.15. Petitions for review by State Bar in moral character proceedings
 
@@ -692,6 +720,8 @@ Rule 9.15 amended effective October 1, 2025; adopted as rule 952.6 by the Suprem
 
 ## Rule 9.16
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_16)
+
 Rule 9.16. Grounds for review of State Bar Court decisions in the Supreme Court
 
 (a) Grounds
@@ -722,6 +752,8 @@ Rule 9.16 amended and renumbered effective January 1, 2007; adopted as rule 954 
 
 ## Rule 9.16.1
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_16_1)
+
 Rule 9.16.1. Briefs by parties following grant of review by the Supreme Court
 
 (a) Parties’ briefs; time to file
@@ -739,6 +771,8 @@ All briefs, reply briefs, and other pleadings filed by a licensee under this rul
 Rule 9.16.1 adopted effective October 1, 2025.
 
 ## Rule 9.16.2
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_16_2)
 
 Rule 9.16.2. Requesting depublication of published State Bar Court opinion
 
@@ -774,6 +808,8 @@ Rule 9.16.2 adopted effective October 1, 2025.
 
 ## Rule 9.17
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_17)
+
 Rule 9.17. Remand with instructions
 
 The Supreme Court may at any time remand a matter filed under this chapter to the State Bar Court or the State Bar with instructions to take such further actions or conduct such further proceedings as the Supreme Court deems necessary.
@@ -783,6 +819,8 @@ Rule 9.17 amended effective January 1, 2019; adopted as rule 953.5 effective Feb
 42
 
 ## Rule 9.18
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_18)
 
 Rule 9.18. Effective date of disciplinary orders and decisions
 
@@ -810,6 +848,8 @@ Rule 9.18 amended effective January 1, 2019; adopted as rule 953 effective March
 
 ## Rule 9.19
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_19)
+
 Rule 9.19. Conditions attached to reprovals
 
 (a) Attachment of conditions to reprovals
@@ -829,6 +869,8 @@ Rule 9.19 amended effective January 1, 2019; previously amended and renumbered e
 42
 
 ## Rule 9.20
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_20)
 
 Rule 9.20. Duties of disbarred, resigned, or suspended attorneys
 
@@ -869,6 +911,8 @@ Rule 9.20 amended effective January 1, 2019; previously amended and renumbered e
 42
 
 ## Rule 9.21
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_21)
 
 Rule 9.21. Resignations of licensees of the State Bar with disciplinary charges pending
 
@@ -928,6 +972,8 @@ Rule 9.21 amended effective January 1, 2021; adopted as rule 960 by the Supreme 
 
 ## Rule 9.22
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_22)
+
 Rule 9.22. Suspension of licensees of the State Bar for failure to comply with judgment or order for child or family support
 
 (a) State Bar recommendation for suspension of delinquent licensees
@@ -964,6 +1010,8 @@ Rule 9.22 amended effective October 1, 2025; adopted as rule 962 effective Janua
 
 ## Rule 9.23
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_23)
+
 Rule 9.23. Enforcement as money judgment disciplinary orders directing the payment of costs and disciplinary orders requiring reimbursement of the Client Security Fund
 
 (a) Authority to obtain money judgment
@@ -998,7 +1046,25 @@ Nothing in this rule may be construed as affecting the power of the Supreme Cour
 
 Rule 9.23 amended effective April 1, 2022; adopted by the Supreme Court effective April 1, 2007; previously amended effective January 1, 2019.
 
+## Rule 9.24
+
+[Court order](https://courts.ca.gov/system/files/rules-court/2025-11-19-rules-effective-12-01-2025.pdf)
+
+Rule 9.24. Professional Responsibility Examination
+
+(a) Professional Responsibility Examination following suspension
+
+Any order suspending a licensee from the practice of law, or any order in which suspension is stayed and the licensee is placed on probation, may further require the licensee to demonstrate that they know, understand, and can apply the principles of legal ethics by passing a professional responsibility examination.
+
+(b) Inherent jurisdiction over practice of law
+
+Nothing in this rule may be construed as affecting the power of the Supreme Court to exercise its inherent jurisdiction over the practice of law in this state.
+
+Rule 9.24 adopted effective December 1, 2025.
+
 ## Rule 9.30
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_30)
 
 Rule 9.30. Law school study in schools other than those accredited by the Committee of Bar Examiners
 
@@ -1078,6 +1144,8 @@ Rule 9.30 amended effective October 1, 2025; adopted as rule 957 by the Supreme 
 
 ## Rule 9.31
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_31)
+
 Rule 9.31. Minimum continuing legal education
 
 (a) Statutory authorization
@@ -1142,6 +1210,8 @@ Rule 9.31 amended effective October 1, 2025; adopted as rule 958 effective Decem
 
 ## Rule 9.32
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_32)
+
 Rule 9.32. New Attorney Training
 
 (a) State Bar New Attorney Training
@@ -1169,6 +1239,8 @@ The State Bar has the authority to set and collect appropriate fees and penaltie
 Rule 9.32 amended effective October 1, 2025; adopted effective January 1, 2024.
 
 ## Rule 9.35
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_35)
 
 Rule 9.35. Certified legal specialists
 
@@ -1211,6 +1283,8 @@ Rule 9.35 amended effective January 1, 2019; adopted as rule 983.5 effective Jan
 42
 
 ## Rule 9.40
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_40)
 
 Rule 9.40. Counsel pro hac vice
 
@@ -1298,6 +1372,8 @@ Rule 9.40 amended effective October 1, 2025; adopted as rule 983 by the Supreme 
 
 ## Rule 9.41
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_41)
+
 Rule 9.41. Appearances by military counsel
 
 (a) Permission to appear
@@ -1337,6 +1413,8 @@ Rule 9.41 amended effective October 1, 2025; adopted as rule 983.1 by the Suprem
 42
 
 ## Rule 9.41.1
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_41_1)
 
 Rule 9.41.1. Registered servicemember attorney and registered servicemember spouse attorney
 
@@ -1461,6 +1539,8 @@ Nothing in this rule limits the scope of activities permissible under existing l
 Rule 9.41.1 amended effective November 5, 2025; adopted by the Supreme Court effective March 1, 2019.
 
 ## Rule 9.42
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_42)
 
 Rule 9.42. Certified law students
 
@@ -1602,6 +1682,8 @@ Rule 9.42 amended effective June 1, 2026; adopted as rule 983.2 by the Supreme C
 
 ## Rule 9.43
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_43)
+
 Rule 9.43. Out-of-state attorney arbitration counsel
 
 (a) Definition
@@ -1655,6 +1737,8 @@ Nothing in this rule may be construed as affecting the power of the Supreme Cour
 Rule 9.43 amended effective October 1, 2025; adopted as rule 983.4 by the Supreme Court effective July 1, 1999; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2019, and July 24, 2024.
 
 ## Rule 9.44
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_44)
 
 Rule 9.44. Registered foreign legal consultant
 
@@ -1739,6 +1823,8 @@ Rule 9.44 amended effective October 1, 2025; adopted as rule 988 effective Decem
 42
 
 ## Rule 9.45
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_45)
 
 Rule 9.45. Registered legal aid attorneys
 
@@ -1866,6 +1952,8 @@ Rule 9.45 amended effective October 1, 2025; adopted as rule 964 by the Supreme 
 
 ## Rule 9.46
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_46)
+
 Rule 9.46. Registered in-house counsel
 
 (a) Definitions
@@ -1980,6 +2068,8 @@ Rule 9.46 amended effective October 1, 2025; adopted as rule 965 by the Supreme 
 
 ## Rule 9.47
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_47)
+
 Rule 9.47. Attorneys practicing law temporarily in California as part of litigation
 
 (a) Definitions
@@ -2076,6 +2166,8 @@ Rule 9.47; amended effective October 1, 2025; adopted as rule 966 by the Supreme
 
 ## Rule 9.48
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_48)
+
 Rule 9.48. Nonlitigating attorneys temporarily in California to provide legal services
 
 (a) Definitions
@@ -2171,6 +2263,8 @@ Rule 9.48 amended effective October 1, 2025; adopted as rule 967 by the Supreme 
 42
 
 ## Rule 9.49
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_49)
 
 Rule 9.49. Provisional Licensure
 
@@ -2376,6 +2470,8 @@ Rule 9.49 amended effective September 1, 2025; adopted effective November 17, 20
 
 ## Rule 9.49.1
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_49_1)
+
 Rule 9.49.1 Provisional Licensure with Pathway to Full Licensure for Certain Individuals
 
 (a) Expansion of the Provisional Licensure Program
@@ -2466,6 +2562,8 @@ Rule 9.49.1 amended effective December 21, 2022; adopted effective February 1, 2
 
 ## Rule 9.60
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_60)
+
 Rule 9.60. Review of determinations by the Commission on Judicial Performance
 
 (a) Time for petition for review to Supreme Court
@@ -2516,6 +2614,8 @@ Rule 9.60 amended and renumbered effective January 1, 2007; adopted as rule 935 
 
 ## Rule 9.61
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_61)
+
 Rule 9.61. Proceedings involving private or public admonishment, censure, removal, retirement, or disqualification of a judge of the Supreme Court
 
 (a) Selection of appellate tribunal
@@ -2537,6 +2637,8 @@ Division 6, Judicial Ethics Opinions, adopted effective July 1, 2009.
 42
 
 ## Rule 9.80
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_80)
 
 Rule 9.80. Committee on Judicial Ethics Opinions
 
@@ -2674,6 +2776,8 @@ Rule 9.80 amended effective January 1, 2021; adopted effective July 1, 2009; pre
 
 ## Rule 9.81
 
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_81)
+
 Rule 9.81. Supreme Court Advisory Committee on the Code of Judicial Ethics
 
 (a) Purpose
@@ -2725,6 +2829,8 @@ Upon the request of the Supreme Court or on its own initiative, the committee ma
 Rule 9.81 adopted effective August 1, 2026.
 
 ## Rule 9.90
+
+[Judicial Council page](https://courts.ca.gov/cms/rules/index/nine/rule9_90)
 
 Rule 9.90. Nominations and appointments of State Bar trustees
 

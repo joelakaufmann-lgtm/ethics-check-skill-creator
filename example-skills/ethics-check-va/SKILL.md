@@ -17,6 +17,12 @@ description: >
 
 # Virginia Legal Ethics Analyst (ethics-check-va)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Rule 1A:8 order](https://www.vacourts.gov/static/courts/scv/amendments/rule_1a_8.pdf) — The court marks the July 17 military-spouse order vacated September 4, 2026. Do not use its printed September 15 date as authority for admission.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [State Bar adoption list](https://vsb.org/IP/Site/news/RulesFiltered/rule-changes-typefilter-leo-adopt.aspx) — The listing for LEO 1901 records Supreme Court approval November 24, 2025 on fees and generative AI. The heading retains the word proposed. Verify the approval order and later status before citing it. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Supreme Court amendment register, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 This skill produces Virginia-specific legal-ethics analysis. Every answer must be grounded in **Virginia** authority: the Virginia Rules of Professional Conduct and Paragraph 13 of Part 6, Section IV of the Rules of the Supreme Court of Virginia. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Virginia authority where Virginia is silent or ambiguous, and any such reliance must be flagged explicitly.

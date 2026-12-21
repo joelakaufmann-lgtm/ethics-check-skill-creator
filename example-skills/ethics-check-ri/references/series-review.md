@@ -10,7 +10,7 @@ Read [the June 17, 2026 Supreme Court order and attachments](competence-order.md
 
 - The [court's general opinion list](https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx) marks General Informational Opinion No. 5 withdrawn. The other eight, Nos. 1–4 and 6–9, appear in `opinions-full.md`. Match older citations to the rule in force at the relevant time.
 - The [court's numbered opinion results](https://www.courts.ri.gov/Pages/ood.aspx?k=(RIJCourt:%22Ethics%20Advisory%20Panel%22)) include 15 for 2025 and 14 for 2026 through December 16. [Read all 29 here](numbered-2025-26.md). The listing uses December 15 for 2025-15. The opinion text gives December 12, 2025 as its issue date. Some single-digit numbers appear without a leading zero in the text. Use the court's filenames to match them.
-- Search both the numbered supplement and the November 12 subject index in `opinions-index.md`. The latter predates 2026-13 and 2026-14. Earlier numbered texts remain external. Retrieve them before attributing any conclusion to the Panel.
+- Search both the numbered supplement and the December 10 subject index in `opinions-index.md`. The revised index now includes 2026-13 and 2026-14. Earlier numbered texts remain external. Retrieve them before attributing any conclusion to the Panel.
 
 ## Example · Who wants a copy of the file?
 

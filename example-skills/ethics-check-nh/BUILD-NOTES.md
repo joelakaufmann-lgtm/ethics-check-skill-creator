@@ -71,7 +71,7 @@ Run `python3 -I tools/build_east33.py nh CAPTURES STAGE` on document-order JSONs
 
 ## December 16, 2026 · Additional sources and reuse
 
-The [Bar post sitemap](https://www.nhbar.org/post-sitemap.xml), listed in the [access file](https://www.nhbar.org/robots.txt), supplied 163 matching path occurrences including one exact repeat. The [offline builder](../../tools/build_east26.py) generated [162 candidate links](references/opinion-locators.md) grouped under 159 number strings. They are leads only. Check the printed number, revision and status of each original. Three groups point to more than one path and several older paths contain only a number. No summaries or Bar texts were copied. No general reproduction permission was verified.
+The [Bar post sitemap](https://www.nhbar.org/post-sitemap.xml), listed in the [access file](https://www.nhbar.org/robots.txt), supplied 163 matching path occurrences including one exact repeat. The [offline builder](https://github.com/joelakaufmann-lgtm/ethics-check-skill-creator/blob/a3d259b5b40f9f3e5bcd39c4bce84bd29e5247a0/tools/build_east26.py) generated [162 candidate links](references/opinion-locators.md) grouped under 159 number strings. They are leads only. Check the printed number, revision and status of each original. Three groups point to more than one path and several older paths contain only a number. No summaries or Bar texts were copied. No general reproduction permission was verified.
 
 ## Advisory opinion review
 
@@ -88,3 +88,26 @@ When rebuilding, preserve the manually checked advisory in place of the original
 ## Opinion source review
 
 [New Hampshire Attorney General · Letter to Justice Gage (1913)](https://archive.org/download/annualreports19142newh/annualreports19142newh.pdf#page=341) — Historical judicial advice only. Check current judicial rules, Rule 1.12A and any prosecutorial role independently. NHBA Formal Opinion 1983-4/5 remains external. Confirm the eight discipline and admission extracts with the court.
+
+## December 20, 2026 source review
+
+**Publication.** [Attorney Discipline Office, 2024 report](https://www.nhattyreg.org/2024%20Annual%20Report.pdf#page=2) — The historical report describes an oath requirement under Rules 37 and 37A. The court text remained inaccessible for comparison. For a discipline inquiry open both Rule 37 and 37A in court-rules.md. Withhold a deadline until the applicable procedure, service event and amendments are confirmed. Treat the admission extracts the same way.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 319 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 339 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 591 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[General Court RSA 311](https://gc.nh.gov/rsa/html/XXX/311/311-mrg.htm) — The publication marks January 1, 2030 for repeal of § 2-a. Check later legislation, supervision and court rules. The court copies remain undated.
+
+### December 20, 2026
+
+- Reassembled all 115 conduct and 23 trust-account chunks from the December archive with individual and whole-text digest checks. This reproduces 62 conduct rules and Rules 50 and 50-A. The court site again returned 403. Rebuilt the eight additional court rules from connector captures. Their text remains unconfirmed.
+- The official [statutory file](references/chapter-311.md) adds all 24 Chapter 311 entries and source notes. Four entries are repealed. Section 2-a separately shows repeal of paragraph II. Confirm later enactments. Check Rule 5.3 for supervision, 5.5 for authorization, and compare the statutory lien in § 13 to the handling of disputed funds under 1.15 and Rule 50. Verify restrictions before relying on statutory admission or corporate-practice language. Check duties to current clients and confidentiality under 1.7 and 1.6 independently.
+- The re-fetched [NHBA sitemap](https://www.nhbar.org/post-sitemap.xml) reproduced the same 162 candidate locators. The 1913 advice and 1985 court material remain separate historical files. No new opinion text or status verification. The legislature’s statutory text and histories were treated as government edicts. Bar opinions remain external.
+- Run `python3 -I tools/build_northeast_refresh.py nh INPUTS example-skills/ethics-check-nh/references --check` with Python 3.10+. Supply the two archived folders `rpc` and `r50`, eight `nhNN.json` files as named in `tools/build_east33.py`, `nhbar.xml` from the Bar sitemap and `ch311.html` from the legislature. Replace the destination and flag with a new directory to generate six files.

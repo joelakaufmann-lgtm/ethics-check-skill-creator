@@ -1,12 +1,8 @@
-# Washington Admission and Practice Rules (APR) — Full Text
+# Washington Admission and Practice Rules (APR)
 
-> **Source and provenance.** Text below was downloaded on 2026-09-27 from the Washington Courts official court-rules site (https://www.courts.wa.gov/court_rules/), one PDF per rule, and extracted from the PDFs' embedded text layer with `pdftotext -layout`. **No OCR was required**; no text was reflowed, paraphrased, or edited (form-feed page breaks and trailing whitespace were removed). Each rule block cites its source PDF. Bracketed amendment histories (e.g., "[Amended effective September 1, 2025.]") are part of the official text and should be preserved when quoting.
->
-> **Always confirm currency** against the source URL before relying on a rule in a filing: the Washington Supreme Court amends these rules by order, typically effective September 1 or on the date stated in the rule's bracketed history.
+[Washington Courts](https://www.courts.wa.gov/court_rules/?fa=court_rules.list&group=ga&set=APR) · 54 PDFs retrieved December 20, 2026. Text layer in PDF reading order. Check original formatting, rule histories and [subsequent orders](orders.md).
 
-> **What this file covers.** The APR govern admission to practice (APR 1–5, 20–25), limited licenses and non-member practice including pro hac vice and in-house counsel (APR 8), licensed legal interns (APR 9), mandatory continuing legal education (APR 11), limited practice officers (APR 12), address-of-record and signing requirements (APR 13), foreign law consultants (APR 14), the Client Protection Fund (APR 15 and its procedural regulations), administrative suspension (APR 17), character and fitness (APR 20–24), reinstatement after disbarment (APR 25), malpractice insurance disclosure (APR 26), disaster-related practice (APR 27), and limited license legal technicians (APR 28). Trust-account and IOLTA substantive duties are in **RPC 1.15A/1.15B** (see `rpc.md`); trust-account examinations, overdraft notification, and the Legal Foundation of Washington are in **ELC Title 15** (see `disciplinary-procedure.md`).
-
-## Table of Contents
+## Table of contents
 
 - APR 1 — In General; Supreme Court; Prerequisites to the Practice of Law; Communications to the Bar; Confidentiality; Definitions
 - APR 2 — Board of Governors
@@ -19,14 +15,14 @@
 - APR 9 — Licensed Legal Interns
 - APR 10 — Reserved
 - APR 11 — Mandatory Continuing Legal Education (MCLE)
-- APR 11 Regulations (Regulations of the Washington State Continuing Legal Education Board — Deleted) — Regulations of the Washington State Continuing Legal Education Board - Deleted
+- APR Regs — Regulations of the Washington State Continuing Legal Education Board - Deleted
 - APR 12 — Limited Practice Rule for Limited Practice Officers
-- APR 12 Regulations of the Limited Practice Board (RESERVED) — Regulations of the APR 12 Limited Practice Board (RESERVED)
-- APR 12 Disciplinary Regulations Applicable to ELPOC Title 15 (DELETED) — Disciplinary Regulations Applicable to ELPOC Title 15 (DELETED)
+- APR LP_REGS — Regulations of the APR 12 Limited Practice Board (RESERVED)
+- APR LP_DIS_REGS — Disciplinary Regulations Applicable to ELPOC Title 15 (DELETED)
 - APR 13 — Signing of Pleadings and Other Papers; Address of Record; Electronic Mail Address; Notice of Change of Address, Telephone Number, or Name
 - APR 14 — Limited Practice Rule for Foreign Law Consultants
 - APR 15 — Client Protection Fund
-- APR 15 Procedural Regulations (Client Protection Fund) — Client Protection Fund (APR 15) Procedural Regulations
+- APR 15P — Client Protection Fund (APR 15) Procedural Regulations
 - APR 16 — Reserved
 - APR 17 — Administrative Suspension from Practice
 - APR 18 — Reserved
@@ -62,8 +58,6 @@
 - APR 26 — Insurance Disclosure
 - APR 27 — Provision of Legal Services Following Determination of Major Disaster
 - APR 28 — Limited Practice Rule for Limited License Legal Technicians
-
----
 
 ## APR 1 — In General; Supreme Court; Prerequisites to the Practice of Law; Communications to the Bar; Confidentiality; Definitions
 
@@ -1907,7 +1901,7 @@ for creating or marketing CLE products.
 September 1, 2022; June 27, 2023; September 1, 2023.]
 ```
 
-## APR 11 Regulations (Regulations of the Washington State Continuing Legal Education Board — Deleted) — Regulations of the Washington State Continuing Legal Education Board - Deleted
+## APR Regs — Regulations of the Washington State Continuing Legal Education Board - Deleted
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/APR/GA_APR_11_REGS%20101-112.pdf
 
@@ -2245,7 +2239,7 @@ September 13, 1985; December 9, 1995; July 1, 2002; January 1, 2009; March 1, 20
 September 1, 2017; January 1, 2023.]
 ```
 
-## APR 12 Regulations of the Limited Practice Board (RESERVED) — Regulations of the APR 12 Limited Practice Board (RESERVED)
+## APR LP_REGS — Regulations of the APR 12 Limited Practice Board (RESERVED)
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/APR/GA_APR_12%20RegulationsLPO.pdf
 
@@ -2261,7 +2255,7 @@ January 3, 2006; January 1, 2009; January 1, 2014; December 22, 2015; Reserved e
 September 1, 2017.]
 ```
 
-## APR 12 Disciplinary Regulations Applicable to ELPOC Title 15 (DELETED) — Disciplinary Regulations Applicable to ELPOC Title 15 (DELETED)
+## APR LP_DIS_REGS — Disciplinary Regulations Applicable to ELPOC Title 15 (DELETED)
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/APR/GA_APR_12_%20Applicable%20Disciplinary%20Regulations.pdf
 
@@ -2272,6 +2266,8 @@ Source PDF: https://www.courts.wa.gov/court_rules/pdf/APR/GA_APR_12_%20Applicabl
                                       [RESCINDED]
 
 [Rescinded effective December 5, 2017.]
+
+
 
 
 Page 1
@@ -2574,7 +2570,7 @@ January 2, 2008; January 13, 2009; December 1, 2009; January 1, 2014; September 
 January 1, 2023.]
 ```
 
-## APR 15 Procedural Regulations (Client Protection Fund) — Client Protection Fund (APR 15) Procedural Regulations
+## APR 15P — Client Protection Fund (APR 15) Procedural Regulations
 
 Source PDF: https://www.courts.wa.gov/court_rules/pdf/APR/GA_APR_15_Client%20Protection%20Fund%20Procedural%20Regulations.pdf
 

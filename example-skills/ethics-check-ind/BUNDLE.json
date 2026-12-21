@@ -155,6 +155,38 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution.",
    "status": "bundled",
    "bytes": 230180
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://www.barcouncilofgujarat.org/images/ActAndRule/BCI-Cert.-and-Place-of-PracticeVerification-Rules-2015.PDF",
+   "language": "English index",
+   "sha256_original": "0d568c7e241f6f5d202f5f73fb347aad0ae654c0657e429893843b53c1503165",
+   "bytes": 906,
+   "sha256_file": "a8e1a869abf92a8d112b97b30fc6182b44e06cf7529b7aee5c3185f9ded9adea"
+  },
+  {
+   "file": "references/foreign-lawyers-2025.md",
+   "category": "admission-discipline",
+   "profession": "foreign lawyers and foreign law firms",
+   "title": "Registration and regulation of foreign lawyers and foreign law firms · BCI:D: 3335/2025",
+   "publisher": "Bar Council of India",
+   "url": "https://egazette.gov.in/WriteReadData/2025/263082.pdf",
+   "edition": "Gazette of India, Extraordinary, Part III, section 4, No. 361, 13 May 2025, pp. 34–65",
+   "language": "English",
+   "sha256_original": "1d4391975dddedaf73483671afc1409d6ba0ae6b17351ff52b04effea84a7e94",
+   "rights": "Official Gazette notification · Copyright Act 1957, s 52(1)(q)(i)",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "e0bcf9a768575fa1c03dedac40ca77af346afa35d943d8bdcdd35d3c86450a6e",
+   "bytes": 119476,
+   "sha256_file": "5bdb627b4d7ebabe5fca3237640fe5addca2dba6b86538f350cd3b24a957efde"
   }
  ],
  "gaps": [
@@ -173,20 +205,14 @@
   {
    "category": "admission-discipline",
    "profession": "advocates",
-   "what": "Authoritative India Code text of the Advocates Act, 1961 (script-only shell returned); a State Bar Council reproduction is bundled instead",
-   "where": "https://indiacode.gov.in/"
+   "what": "The India Code Act record and file identifier were located. Obtain a verified full consolidation and compare the State Bar Council copy.",
+   "where": "https://www.indiacode.nic.in/indiacode/handle/123456789/1631?view_type=browse"
   },
   {
    "category": "admission-discipline",
    "profession": "advocates",
-   "what": "Bar Council of India Certificate and Place of Practice (Verification) Rules, 2015 - downloaded but image-only, no text extracted",
+   "what": "Certificate and Place of Practice (Verification) Rules 2015. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://www.barcouncilofgujarat.org/images/ActAndRule/BCI-Cert.-and-Place-of-PracticeVerification-Rules-2015.PDF"
-  },
-  {
-   "category": "admission-discipline",
-   "profession": "advocates",
-   "what": "Reported 2025 amendment of the Bar Council of India Rules for Registration and Regulation of Foreign Lawyers and Foreign Law Firms in India; no Gazette identifier located",
-   "where": "https://egazette.gov.in/"
   },
   {
    "category": "admission-discipline",
@@ -248,5 +274,7 @@
    "what": "No separate client-account or accounts-inspection rules for advocates were retrieved; only BCI Rules Part VI Chapter II Section II (bundled)",
    "where": "https://www.barcouncilofindia.org/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Added the May 2025 foreign-lawyer notification, including its English forms. The 2015 verification rules have a private OCR index. Domestic professional conduct amendments still need checking."
 }

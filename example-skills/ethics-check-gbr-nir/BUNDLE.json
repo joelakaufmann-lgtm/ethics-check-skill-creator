@@ -155,67 +155,82 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 65591
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors-Conflict-of-Interest-Practice-Regulations-1993.pdf ; https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors_Advertising_and_Public_Relations_and_Marketing_Practice_Regulations_1997_as_amended2006_PDF.pdf ; https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Sols-Incorporated-Practice-Regs-2007.pdf ; https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors_Practice_Assistant_Solicitor_Regulations_2007_1.pdf ; https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Cross-Border-Code-of-Conduct-Regs-2006.pdf ; https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Amendment-Regulations-1994.pdf ; https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Amendment-Regulations-2008.pdf ; https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Mutual-Recognition-Regulations-1990.pdf ; https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Overseas-Practice-Regulations-1989.pdf ; https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Training-Practice-Management-Course-Regulations-1995.pdf ; https://lawsoc-ni.org/assets/general/files/regulations-and-standards/solicitorsaccountsregs_20141.pdf ; https://lawsoc-ni.org/assets/general/files/regulations-and-standards/SMLR2007.pdf",
+   "language": "English index",
+   "sha256_original": "e987454d686b54c84a54f36e050e30a0528ab5f6e39c1df4711d3f133db4b079 ; 2c2b26060b0f8d854291f6f1891ecdf3709d22bc99e87d9d93a163eae6214e53 ; 796f4747f8148840a08cc31821acbc2d1e79b8b577f04e8a550128d5e6000af0 ; a83f5af3525c72ab76eeb8f2a068e0e0375bd8084f732a382e4452fb7afab90e ; 49b9e3e3f35eca9e8520e95c3136555e040d5db38608a8e4a784b02583614f13 ; 31c0d4157a62b71e890fbb89be6383bfe048f60f3805760c75d729d712be2ee6 ; ec1c21bec0233e56a82d0be39dd6e1a4309c4b51ac33728daf7a1b53d0e7974f ; 9fcf626ffa40693421bb196f0155a4a44f26c92623c7811c897944cca8c34915 ; 81d18a8e6e64a613a082fcbbae1d063918d3f01653d1a04495036d36ebacafd7 ; 67643dee7a8575d7e0764a9fc9faddd43c503474cd256c8dde5d185beea0f0cf ; 6be1f8121ce4ac126c851495645258373ef7e1331a294245220374be694d71b3 ; 5c0bf4b15f093c65c407b29f198578024e503c2513a7850ce266461bb98da074",
+   "bytes": 4002,
+   "sha256_file": "812625a4f94e57a8d10dfd059dffbab48f2d59a6394979c0502175e36a561fea"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "solicitors",
-   "what": "Solicitors (Conflict of Interest) Practice Regulations 1993: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "what": "Solicitors (Conflict of Interest) Practice Regulations 1993. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors-Conflict-of-Interest-Practice-Regulations-1993.pdf"
   },
   {
    "category": "code",
    "profession": "solicitors",
-   "what": "Solicitors Advertising Practice Regulations 1989 and Solicitors (Advertising and Public Relations and Marketing) Practice Regulations 1997 as amended 2006: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "what": "Solicitors Advertising Practice Regulations 1989 and Solicitors (Advertising and Public Relations and Marketing) Practice Regulations 1997 as amended 2006. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors_Advertising_and_Public_Relations_and_Marketing_Practice_Regulations_1997_as_amended2006_PDF.pdf"
   },
   {
    "category": "code",
    "profession": "solicitors",
-   "what": "Solicitors Incorporated Practice Regulations 2007: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "what": "Solicitors Incorporated Practice Regulations 2007. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Sols-Incorporated-Practice-Regs-2007.pdf"
   },
   {
    "category": "code",
    "profession": "solicitors",
-   "what": "Solicitors Practice (Assistant Solicitor) Regulations 2007: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "what": "Solicitors Practice (Assistant Solicitor) Regulations 2007. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Solicitors_Practice_Assistant_Solicitor_Regulations_2007_1.pdf"
   },
   {
    "category": "code",
    "profession": "solicitors",
-   "what": "Cross-Border Code of Conduct Regulations 2006: downloaded but the PDF is an image-only scan; no text layer, not OCRed, not bundled",
+   "what": "Cross-Border Code of Conduct Regulations 2006. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/Cross-Border-Code-of-Conduct-Regs-2006.pdf"
   },
   {
    "category": "admission-discipline",
    "profession": "solicitors",
-   "what": "Solicitors Admission and Training (Amendment) Regulations 1994: image-only PDF, no text layer, not OCRed, not bundled",
+   "what": "Solicitors Admission and Training (Amendment) Regulations 1994. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Amendment-Regulations-1994.pdf"
   },
   {
    "category": "admission-discipline",
    "profession": "solicitors",
-   "what": "Solicitors Admission and Training (Amendment) Regulations 2008: image-only PDF, no text layer, not OCRed, not bundled",
+   "what": "Solicitors Admission and Training (Amendment) Regulations 2008. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Amendment-Regulations-2008.pdf"
   },
   {
    "category": "admission-discipline",
    "profession": "solicitors",
-   "what": "Solicitors Admission and Training (Mutual Recognition) Regulations 1990: image-only PDF, no text layer, not OCRed, not bundled",
+   "what": "Solicitors Admission and Training (Mutual Recognition) Regulations 1990. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Admission-and-Training-Mutual-Recognition-Regulations-1990.pdf"
   },
   {
    "category": "admission-discipline",
    "profession": "solicitors",
-   "what": "Solicitors Overseas Practice Regulations 1989: image-only PDF, no text layer, not OCRed, not bundled",
+   "what": "Solicitors Overseas Practice Regulations 1989. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Overseas-Practice-Regulations-1989.pdf"
   },
   {
    "category": "admission-discipline",
    "profession": "solicitors",
-   "what": "Solicitors Training (Practice Management Course) Regulations 1995: image-only PDF, no text layer, not OCRed, not bundled",
+   "what": "Solicitors Training (Practice Management Course) Regulations 1995. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/Becoming-A-Solicitor/Solicitors-Training-Practice-Management-Course-Regulations-1995.pdf"
   },
   {
@@ -227,7 +242,7 @@
   {
    "category": "client-money",
    "profession": "solicitors",
-   "what": "Solicitors' Accounts Regulations 2014 (current accounts rules): image-only 45-page scan, no text layer, not OCRed",
+   "what": "Solicitors’ Accounts Regulations 2014. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/solicitorsaccountsregs_20141.pdf"
   },
   {
@@ -251,7 +266,7 @@
   {
    "category": "privilege-aml",
    "profession": "solicitors",
-   "what": "Solicitors' Money Laundering Compliance Regulations 2007: image-only PDF, not OCRed",
+   "what": "Solicitors' Money Laundering Compliance Regulations 2007. Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://lawsoc-ni.org/assets/general/files/regulations-and-standards/SMLR2007.pdf"
   },
   {
@@ -263,8 +278,8 @@
   {
    "category": "ai",
    "profession": "solicitors",
-   "what": "Full text of the Law Society of Northern Ireland \"Guidance on the Responsible Use of AI\" (members-only area; redirects to a login form; not accessed)",
-   "where": "https://lawsoc-ni.org/members/practice-careers/practice-information-support/artificial-intelligence"
+   "what": "The public announcement links to members-only AI guidance. Obtain authorized access and confirm reuse separately.",
+   "where": "https://lawsoc-ni.org/news/new-ai-guidance-provides-support-for-solicitors-in-northern-ireland"
   },
   {
    "category": "ai",
@@ -302,5 +317,7 @@
    "what": "Professional Conduct Committee advice and guidance circulated to barristers is not public",
    "where": "https://barofni.com/governance-regulation/professional-conduct-committee"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The scan index includes conflicts, admissions, accounts and money laundering regulations. Private OCR covers 12 PDFs."
 }

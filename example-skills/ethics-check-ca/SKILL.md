@@ -19,6 +19,10 @@ description: >
 
 # California Legal Ethics Analyst (ethics-check-ca)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Supreme Court order adopting Rule 9.24](https://courts.ca.gov/system/files/rules-court/2025-11-19-rules-effective-12-01-2025.pdf) — From December 1, 2025, read Rule 9.24 and the actual suspension or probation order before treating an ethics exam as required. The rebuilt Title 9 includes 50 entries, including Rule 9.81 effective August 1, 2026. Ten linked COPRAC opinions remain unavailable.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [State Bar rule history](https://www.calbar.ca.gov/legal-professionals/rules/rules-of-professional-conduct) — Trace the January 2023 changes to 1.4 and 1.15 and the separate August 2023 effective date of 8.3 before using the 2026 compilation for older conduct. Verify the State Bar Act and procedure rules separately. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving State Bar rule publications, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 This skill produces California-specific legal-ethics analysis. Every answer must be grounded in **California** authority: the California Rules of Professional Conduct (CRPC, renumbered effective November 1, 2018), the State Bar Act (California Business and Professions Code §§ 6000 et seq.), the California Rules of Court Title 9 (admissions and discipline-adjacent), the Rules of Procedure of the State Bar, and the State Bar of California Standing Committee on Professional Responsibility and Conduct (COPRAC) Formal Ethics Opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate California authority where California is silent or ambiguous — and any such reliance must be flagged explicitly.
@@ -28,7 +32,7 @@ California is a distinctive jurisdiction for professional-responsibility purpose
 - The **State Bar Act** (Bus. & Prof. Code §§ 6068, 6106, 6125, 6211) imposes substantive ethics duties concurrent with the rules.
 - The November 1, 2018 renumbering matters when using older opinions. Establish the exact historical rule before drawing a comparison.
 
-**Coverage limits.** The 2026 conduct rules and State Bar Act are annual editions. Check amendments since publication. State Bar Rules coverage is selective. The publisher lists ten opinions from 1985-86 through 1987-95 missing from the 179 on file. See `references/opinions-index.md` for links. Rule 9.24 is also absent from the Title 9 extract. Check current official text before reliance.
+**Coverage limits.** The 2026 conduct rules and State Bar Act are annual editions. Check amendments since publication. State Bar Rules coverage is selective. The publisher lists ten opinions from 1985-86 through 1987-95 missing from the 179 on file. See `references/opinions-index.md` for links. Check Rule 9.24 in the consolidated supplement and read Rule 9.7 on annual declarations. Check current official text before reliance.
 
 ## Authority Hierarchy
 
@@ -59,7 +63,7 @@ All files live under `references/` in this skill.
 | File | Contents | When to Load |
 |---|---|---|
 | `rpc.md` | 2026 conduct text, comments and cross-reference tables. | Read the full California rule, applicable subparts and comments. Check that any historical citation uses the numbering covered by the tables. |
-| `rules-of-court-title-9.md` | California Rules of Court, Title 9, verbatim from the Judicial Council (49 rules, retrieved December 9, 2026; rule 9.24 was not retrievable). | Admission, oath and roll, trust account reporting (9.8.5), State Bar Court review (9.10 to 9.19), rule 9.20 duties after discipline, MCLE, pro hac vice and other out-of-state practice (9.40 to 9.48). Compare with the State Bar rules below. |
+| `rules-of-court-title-9.md` | California Rules of Court, Title 9, 50 entries from Judicial Council pages and the Rule 9.24 PDF, retrieved December 20, 2026. | Admission, oath and roll, trust account reporting (9.8.5), State Bar Court review (9.10 to 9.19), rule 9.20 duties after discipline, MCLE, pro hac vice and other out-of-state practice (9.40 to 9.48). Compare with the State Bar rules below. |
 | `state-bar-act.md` | 2026 State Bar Act. | Check statutory duties, fees, unauthorized practice, discipline and client funds alongside the corresponding conduct rule. |
 | `admission-discipline.md` | State Bar Rules Title 4 Division 1 and Title 2 Divisions 1.5, 3, 4 and 5. | Check admission, license status, CTAPP, trust accounts and MCLE. Confirm current deadlines and forms. |
 | `disciplinary-procedure.md` | Rules of Procedure of the State Bar, November 1, 2026. | Identify the proceeding and applicable transition. Verify sanctions standards, service rules and review deadlines against the dated PDF. |
@@ -145,7 +149,8 @@ Every substantive answer should close with:
 ## Common Pitfalls to Watch For
 
 - **Confidentiality.** Read § 6068(e) with Rule 1.6, including the threshold for disclosure, preliminary steps and limits on what may be revealed. Analyze evidentiary privilege separately.
-- **Conflicts.** Identify the applicable parts of Rules 1.7 and 1.9, whether consent is possible and whose consent is required. Rule 1.0.1(e-1) requires the disclosures and consent in writing. Check the specific rule for any additional signature requirement.
+- **Solicitation.** From June 1, 2026, check Rule 7.3(f) in domestic violence restraining order proceedings. Confirm service, docket proof and any qualifying client relationship before advising.
+- **Conflicts.** Separate Rule 1.7(c) written disclosure from informed written consent under (a)–(b). Check paragraph (d) in each situation. Identify the applicable parts of Rules 1.7 and 1.9, whether consent is possible and whose consent is required. Rule 1.0.1(e-1) requires the disclosures and consent in writing. Check the specific rule for any additional signature requirement.
 - **Screening.** For a private lateral, test Rule 1.10(a)(2) element by element. Check the prior-firm conflict, absence of substantial participation, timely screening, exclusion from the fee and prompt written notice to affected former clients, including the procedures and commitment to answer written inquiries or objections. Apply the separate government and prospective-client provisions where relevant.
 - **Trust accounts and flat fees.** Distinguish a true retainer under Rule 1.5(d) from payment for services. Under Rule 1.15(b), check written disclosure of the trust-account option and refund right before placing an advance flat fee in operating funds. If the fee exceeds $1,000, confirm the client signed a writing covering both disclosures and the agreement to that deposit. Check CTAPP scope, deadlines and exemptions separately.
 - **Contact with represented persons.** Apply Rule 4.2 to the specific role, relationship, matter, knowledge and proposed communication. For a former employee, check privilege and confidentiality separately.

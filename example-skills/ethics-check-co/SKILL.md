@@ -19,6 +19,12 @@ description: >
 
 # Colorado Legal Ethics Analyst (ethics-check-co)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Colorado Supreme Court adopted orders](https://www.coloradojudicial.gov/supreme-court/adopted-proposed-rule-changes?status_rule_change=adopted) — Use ten conduct orders with the 2023 volume. Rule Change 2026(16) covers recording proceedings from January 15, 2027. Chapter 18 still uses the archived March compilation plus 2026(15).
+
+Check the [court order comparison](references/order-review.md) for effective dates and differences between editions.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Rule Change 2025(29)](https://www.coloradojudicial.gov/node/15429) — The court adopted this change December 18, 2025 with effect January 1, 2026. Select amendments by effective date. For client funds read 1.15A–E and Rule Change 2024(18) alongside the historical volume. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Colorado Bar Formal Opinions 148 and 115, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Colorado Formal Opinions 65 and 66 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

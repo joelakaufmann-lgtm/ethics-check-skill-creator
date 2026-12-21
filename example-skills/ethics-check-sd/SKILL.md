@@ -19,6 +19,12 @@ description: >
 
 # South Dakota Legal Ethics Analyst (ethics-check-sd)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Evidence chapter 19-19](https://sdlegislature.gov/api/Statutes/Statute/19-19) — For communications through an intermediary, read SDCL 19-19-502 with 15-6-26(b). Separate evidentiary protection from the professional duty of confidentiality.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Codified appendix 16-18-A](https://sdlegislature.gov/api/Statutes/Statute/16-18-A) — The Legislature’s JSON matched the archived input byte for byte. Compare the statutory appendix with later orders. For counseling on state-authorized conduct check the qualification in 1.2(e) and federal exposure. The saved appendix lacks separate commentary. Do not reconstruct comments from ABA material. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Supreme Court Rule 25-06, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check South Dakota Ethics Committee 2023-05 and 2023-03 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

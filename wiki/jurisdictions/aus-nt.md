@@ -3,15 +3,15 @@ type: Checklist
 title: Northern Territory (Australia)
 description: Check the local Act and the profession’s rules against the original page images.
 tags: [ethics, international, text-edition, aus-nt]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-aus-nt-build-notes
+  - id: example-skills-ethics-check-aus-nt-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-aus-nt/BUILD-NOTES.md
     title: Northern Territory (Australia) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 8d3fa70d3cbfd51544f9797bdae1a6b92fe1b33916540588b9d22e40e06665e9
-    last_checked: 2026-12-18
+    sha256: 14adf21da890ea54259558a1b1dc7227e4a85e2d3dfa92b1849175e738da6824
+    last_checked: 2026-12-20
   - id: references-international-aus-nt
     kind: authorised-local
     resource: ../references/international/aus-nt.md
@@ -53,7 +53,7 @@ Check the local Act and the profession’s rules against the original page image
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The scan index locates the continuation after barristers’ rule 67. The transcription is unverified. Private OCR covers 1 PDF. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Legal Profession Act 2006 (NT); Legal Profession Admission Rules 2007 (NT)](../../example-skills/ethics-check-aus-nt/references/admission-discipline.md) · admission-discipline · all
 - [AI selection and use checklist For Legal Practitioners](../../example-skills/ethics-check-aus-nt/references/ai.md) · ai · all
@@ -66,6 +66,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Evidence (National Uniform Legislation) Act 2011 (NT)](../../example-skills/ethics-check-aus-nt/references/privilege-aml-1.md) · privilege-aml · all
 - [Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth)](../../example-skills/ethics-check-aus-nt/references/privilege-aml-2.md) · privilege-aml · all
 - [Australian Solicitors Conduct Rules (NT); Australian Solicitors Conduct Rules (NT) - version made 15 August 2025 (superseded)](../../example-skills/ethics-check-aus-nt/references/solicitors-code.md) · code · solicitors
+- [Scanned sources and page references](../../example-skills/ethics-check-aus-nt/references/scan-index.md) · source-review · see individual records
 
 **Not bundled.** 8 items are listed in the [build notes](../../example-skills/ethics-check-aus-nt/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

@@ -24,3 +24,29 @@ Use tools/build_la.py with la_rpc.pdf, lsba_eth.html, ops/*.pdf and court-202612
 ## December 16, 2026 source check
 
 [Supreme Court Rule XIX](https://www.lasc.org/Supreme_Court_Rules?p=RuleXIX) — Start with the specific Rule XIX proceeding and its appendix. Confirm any later orders against the May 2023 conduct edition and check the citation and date of each advisory opinion.
+
+## December 20, 2026 source review
+
+**Publication.** [Rule XIX order](https://www.lasc.org/rules/orders/2019/RULE_XIX_%C2%A7%C2%A7_15A_24E%283%29.pdf#page=1) — The 2019 order amends §§ 15A and 24E(3) and ties operation to signature. For a reinstatement question check the applicable section and later modifying orders before using the historical order.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 349 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 391 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 886 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Court order on Appendix A Rule 9(e)](https://www.lasc.org/rules/orders/2026/Rule_XIX_Appx_A_Rule_9%28e%29.pdf) — The text matches the discipline compilation but the signature and day are blank. Confirm timing independently. The Rule 1.15(d) order also matches its compilation. Check later changes after the 2023 conduct edition.
+
+### Publication checks · December 20, 2026
+
+- A fresh Board download matched the May 10, 2023 conduct file. The 62 headings match the contents. Rule 1.6(c) addresses disclosure safeguards. Rule 1.7(a) distinguishes direct adversity and material limitation. The [court’s Rule 1.15(d) publication](https://www.lasc.org/rules/orders/2022/ROPC_RULE1.15%C2%A7%28d%29.pdf) matches the third-party interest provision after spacing and apostrophe normalization. Its page 2 specifies December 1, 2022. The signature line is blank.
+- Rebuilt Rules XVII, XVIII, XIX and XXX, including the Rule XIX appendices, from the December 16 archive. The [two court texts](references/amendment-orders.md) now accompany the rules. Rule 9(e) matches page 1 of the order, which specifies effectiveness on signature. September 30, 2026 comes from the consolidated page. Inspect the execution record before relying on that day for a disputed filing. The separate service certificate in 9(f) also matters.
+- Rebuilt all 22 opinion entries using the fresh LSBA directory and archived PDFs. Both the index and full texts reproduce byte for byte. Keep the publisher’s 21-LSBA-RPCC-22 identifier distinct from 21-RPCC-22 on the original. No complete withdrawal history or later-treatment check. Existing reuse limitations remain. Only the court’s published orders and original notes were added.
+
+### Reproduction
+
+Run `python3 -I tools/build_southern_refresh.py la SOURCE STAGE` with the source layout above. Use the December 20 lsba_eth.html capture and add the court PDFs as rule1-15.pdf and order.pdf respectively. The input and collection hashes are pinned. Replace STAGE with the references directory and add `--check` to compare all six outputs. No exhaustive search of subsequent amending orders was performed.

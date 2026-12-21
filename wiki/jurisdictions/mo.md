@@ -3,15 +3,15 @@ type: Checklist
 title: Missouri
 description: Compare the unconfirmed Rule 4 sequence with the court’s contents and forms.
 tags: [ethics, us, complete, mo]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-mo-build-notes
+  - id: example-skills-ethics-check-mo-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-mo/BUILD-NOTES.md
     title: Missouri build notes
-    pinpoint: Sources, edition and coverage
-    sha256: a770bf2818aaedab23c08ee2fe0ea2cdaf9685259f2c69536c71e622a1759091
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 608ae9b233b90fdc98f62e435d9f2c757e0a896782924092236ab05f850fa9cd
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Missouri
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-mo](../../example-skills/ethics-check-mo/SKILL.md) · [Build notes](../../example-skills/ethics-check-mo/BUILD-NOTES.md)
 
 Eight formal committee opinions accompany conduct rules and 48 admission and discipline records from Descrybe. Compare all rule copies with the court before relying on them. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[RSMo 491.060](https://revisor.mo.gov/main/OneSection.aspx?section=491.060) — For attorney testimony start with subdivision (3), then check client consent and the precise exceptions. Evaluate the separate duty of confidentiality under Rule 4-1.6.
+
+**Source basis.** Rebuilt the archived connector text of Rule 4. A separate retrieval of all 16 chunks for 4-1.145 and 4-1.15 matched after whitespace normalization. The additional statute is from the Revisor. These checks do not establish a fresh edition of all court rules.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-mo/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -68,3 +76,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Tennessee](tn.md) · [Kentucky](ky.md) · [New Jersey](nj.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Formal opinion directory](https://mo-legal-ethics.org/formal-opinions-search/) — All 13 formal identifiers match the directory, 115 and 117–128. No 116 entry appeared. The directory does not validate the connector’s Rule 4 sequence. Verify the court text before quoting.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-mo/BUILD-NOTES.md#december-20-2026-source-review)

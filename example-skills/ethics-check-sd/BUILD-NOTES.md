@@ -74,3 +74,23 @@ The additional basis for including the ruling is the Attorney General’s formal
 ## Opinion source review
 
 [South Dakota Attorney General Official Opinion 24-01](https://atg.sd.gov/OfficialOpinions/Official%20Opinion%2024-01.pdf) — Page 1 switches between §§ 7-16-9 and 7-16-19. Read the full-time restriction in § 19, then check the client, forum, proceeding and independent professional duties. This administrative guidance cannot guarantee immunity.
+
+## December 20, 2026 source review
+
+**Comparison.** [Codified appendix 16-18-A](https://sdlegislature.gov/api/Statutes/Statute/16-18-A) — The Legislature’s JSON matched the archived input byte for byte. Compare the statutory appendix with later orders. For counseling on state-authorized conduct check the qualification in 1.2(e) and federal exposure. The saved appendix lacks separate commentary. Do not reconstruct comments from ABA material.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 333 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 357 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 569 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Evidence chapter 19-19](https://sdlegislature.gov/api/Statutes/Statute/19-19) — For communications through an intermediary, read SDCL 19-19-502 with 15-6-26(b). Separate evidentiary protection from the professional duty of confidentiality.
+
+Five legislative records cover chapters 16-16 through 16-19 and the conduct appendix. Two further records supply the selected evidence and discovery provisions. Check subsequent Supreme Court orders.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Determine whether the intermediary fits a defined role, who holds the privilege and which exception may apply. For discovery identify the nature and purpose of the material requested.

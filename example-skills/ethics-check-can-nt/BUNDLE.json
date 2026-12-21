@@ -113,6 +113,21 @@
    "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
    "status": "bundled",
    "bytes": 295873
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://www.nwtcourts.ca/en/files/notices-and-directives/sc/Use%20of%20Artificial%20Intelligence%20in%20Court%20Proceeding.October%2029%2C%202025.pdf",
+   "language": "English index",
+   "sha256_original": "656840c2dcfc2ba3b27c9fe7123ec608bfff5992b107861a475aeeb909ee9c16",
+   "bytes": 1124,
+   "sha256_file": "f982d0cb0b6ff352ea843ad5f275341d42428e4462e9dd2e6ead83ef8ba9db81"
   }
  ],
  "gaps": [
@@ -131,7 +146,7 @@
   {
    "category": "ai",
    "profession": "lawyers",
-   "what": "Supreme Court of the NWT AI practice direction retrieved only as a scanned image without a text layer; text not reproduced (no OCR)",
+   "what": "Supreme Court · AI practice direction (October 2025). Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://www.nwtcourts.ca/en/files/notices-and-directives/sc/Use%20of%20Artificial%20Intelligence%20in%20Court%20Proceeding.October%2029%2C%202025.pdf"
   },
   {
@@ -158,5 +173,7 @@
    "what": "No NWT-specific instrument on solicitor-client privilege retrieved (Code s.3.3 confidentiality is in code.md)",
    "where": "https://lawsociety.nt.ca/for-lawyers/regulations/act-rules-policies/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The court’s AI direction is indexed with a pinpoint for the filing declaration. Private OCR covers 1 PDF."
 }

@@ -126,7 +126,7 @@ Article II's rule titles: 1 Admission on Examination; 2 Temporary Attorney Admis
 le, se = load('ri_eap_rules', r'Revised June 2024')
 assert se == {'Revised June 2024'}
 te, ne = mark(le, r'^\s*Rule (\d+)\. [A-Z]', 'Panel Rule')
-li, si = load('ri_ethics_index', r'Revised November 12, 2026\s+Page \d+ of \d+')
+li, si = load('ri_ethics_index', r'Revised December 10, 2026\s+Page \d+ of \d+')
 assert len(si) == 15, si
 ti = '\n'.join(li).strip('\n') + '\n'
 gio = []
@@ -147,12 +147,12 @@ open(f'{out}/opinions-index.md', 'w').write(f"""# Rhode Island Supreme Court Eth
 **What is here.**
 
 1. Part 1: a table of the General Informational Opinions listed on https://www.courts.ri.gov/attorney-resources/Pages/EthicsAdvisoryGeneralOpinions.aspx ({len(gio)} opinions; the court marks No. 5 withdrawn). Their full text is in `opinions-full.md`.
-2. Part 2: the court's "Subject Index of Opinions", {A}EthicsIndex.pdf, every page stamped "Revised November 12, 2026". It lists opinion numbers under topics. It gives no dates, titles or holdings.
+2. Part 2: the court's "Subject Index of Opinions", {A}EthicsIndex.pdf, refreshed December 20, 2026 with every page stamped "Revised December 10, 2026". It lists opinion numbers under topics. It gives no dates, titles or holdings.
 3. Part 3: the "Rules of the Rhode Island Supreme Court Ethics Advisory Panel", {C}Supreme-Rules-EthicsAdvisoryPanel.pdf, every page stamped "Revised June 2024".
 
-All retrieved {RET} by direct download; text extracted with `pdftotext -layout`; page numbers and per-page stamps removed. Nothing reworded.
+Original retrieval {RET}, subject index refreshed 2026-12-20 by direct download; text extracted with `pdftotext -layout`; page numbers and per-page stamps removed. Nothing reworded.
 
-**Numbered series.** Search `numbered-2025-26.md` separately, including 2026-13 and 2026-14, which postdate this index. For earlier opinions use the [court search](https://www.courts.ri.gov/Pages/ood.aspx) and select Ethics Advisory Panel. Read the full text before stating a holding.
+**Numbered series.** Search `numbered-2025-26.md` separately, including 2026-13 and 2026-14, now also listed under CLIENT FILE/PROPERTY. For earlier opinions use the [court search](https://www.courts.ri.gov/Pages/ood.aspx) and select Ethics Advisory Panel. Read the full text before stating a holding.
 
 ---
 
@@ -164,7 +164,7 @@ All retrieved {RET} by direct download; text extracted with `pdftotext -layout`;
 
 ---
 
-# Part 2: Subject Index of Opinions (court's index, revised November 12, 2026)
+# Part 2: Subject Index of Opinions (court's index, revised December 10, 2026)
 
 """ + ti + '\n---\n\n# Part 3: Rules of the Rhode Island Supreme Court Ethics Advisory Panel (revised June 2024)\n\n' + te)
 

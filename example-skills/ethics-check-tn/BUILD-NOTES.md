@@ -24,3 +24,30 @@ Use tools/build_tn.py with tbpr_feo.html, ops/NNN.html in list order and court-2
 ## December 16, 2026 source check
 
 [Board opinion archive](https://www.tbpr.org/for-legal-professionals/formal-ethics-opinions) — The Board entries for 2017-F-163 disagree on status. The Supreme Court vacated the opinion in M2018-01932-SC-BAR-BP. Both records now flag that action. Check later Rule 9 orders before calculating a deadline.
+
+## December 20, 2026 source review
+
+**Comparison.** [Supreme Court disposition](https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf#page=1) — The court vacated 2017-F-163 on August 23, 2019. A search hit is historical. Check the applicable prosecutor disclosure rule and subsequent orders independently.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [RPC 1.6](references/rpc.md) · line 405 |
+| Current clients | [RPC 1.7](references/rpc.md) · line 517 |
+| Safekeeping | [RPC 1.15](references/rpc.md) · line 1205 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Supreme Court decision, p. 14](https://docs.tbpr.org/pub/inre-petition-to-stay-the-effectiveness-of-formal-ethics-opn%202017-f-163.pdf#page=14) — The full decision now accompanies both vacated 2017-F-163 entries. Check its qualifications on prosecutor disclosure. The Board archive stops in 2025.
+
+### Publication checks · December 20, 2026
+
+- Rebuilt all five earlier references byte for byte, including 59 RPC headings, six court publications and 204 entries. The Board marked 41 vacated or withdrawn. Check the withdrawal of 2025-F-172 on April 21, 2025 separately from the two records of 2017-F-163. The live list could not be downloaded directly.
+- Added the [14-page judicial decision](references/prosecutor-disclosure.md) from the Board’s court PDF. The verification checks the docket, page count, both archived records, vacatur and qualified conclusion. Read the Court’s discussion of timing and scope on pp. 11–14 with RPC 3.8(d). The 2019 decision does not resolve subsequent changes.
+
+### Reproduction
+
+Use the six archived texts in `court-20261216/`, `tbpr_feo.html`, `ops/001.html` through `ops/204.html` and the linked Supreme Court decision as `vacatur.pdf`.
+
+Use a dedicated input folder containing those sources only. The builder checks the SHA-256 inventory of relative filenames and file digests. Run `python3 -I tools/build_southeast_refresh.py tn INPUT example-skills/ethics-check-tn/references --check` with Poppler available. To stage a new copy, omit `--check` and supply a new destination.

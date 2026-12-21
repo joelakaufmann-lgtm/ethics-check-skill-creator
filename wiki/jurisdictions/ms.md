@@ -3,15 +3,15 @@ type: Checklist
 title: Mississippi
 description: Reconcile the 56-item list with 57 conduct headings.
 tags: [ethics, us, complete, ms]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ms-build-notes
+  - id: example-skills-ethics-check-ms-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ms/BUILD-NOTES.md
     title: Mississippi build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 4c2d72866aea2005676ae1b3ca41bae7f0c4d8e4d526bb934ed0ef074a05dd6a
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: b534747f8f50eb814d3c4ad0a00ada2f3805ba0dd2a260abd89a2ad104239808
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Mississippi
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ms](../../example-skills/ethics-check-ms/SKILL.md) · [Build notes](../../example-skills/ethics-check-ms/BUILD-NOTES.md)
 
 Conduct, discipline and admission materials now include three Commission rulings on public duties. The separate Bar series remains external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Mississippi Civil Rule 26](https://courts.ms.gov/research/rules/msrulesofcourt/2026-07-01%20Rules%20of%20Civil%20Procedure%20with%20Advisory%20Committee%20Notes%20(with%20Forms%206-8%20attached).pdf) — For withheld material use 26(b)(6)(A). If production has already occurred, follow the notice, retrieval and preservation provisions in (B).
+
+**Source basis.** Rebuilt the three previously saved court compilations. The judiciary site presented an access challenge. Only the identified discovery subsection from Descrybe is included. The surrounding commentary in the connector was fragmented.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ms/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -68,3 +76,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Guam](gu.md) · [North Dakota](nd.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Court PDF, p. 74](https://courts.ms.gov/research/rules/msrulesofcourt/rules_of_professional_conduct.pdf#page=74) — Rule 2.4 on third-party neutrals occurs in the court text and explains the 57 body headings against 56 table entries. Include 2.4 in neutral-role research and check later amendments independently.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ms/BUILD-NOTES.md#december-20-2026-source-review)

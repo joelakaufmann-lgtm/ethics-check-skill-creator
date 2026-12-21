@@ -74,3 +74,15 @@ The repository’s `tools/build_public_ethics.py` records input digests and extr
 ## Opinion source review
 
 [U.S. Office of Legal Counsel, 20 Op. O.L.C. 326 (1996)](https://www.justice.gov/sites/default/files/olc/opinions/1996/09/31/op-olc-v020-p0326_0.pdf) — A former Navy lawyer proposed representing Guam in the same maritime litigation. Check participation and Guam’s status under 18 U.S.C. § 207. This federal opinion does not interpret Guam’s conduct rules. Read 2024 Guam 18 separately for conflicts within the territorial government.
+
+## December 20, 2026 source review
+
+**Publication.** [Order 11-004-01](https://guamcourts.gov/sites/default/files/Rule_re_Mandatory_Continuing_Legal_Education.pdf) — The CLE publication includes the 2011 promulgation order. Verify the image, later amendments and member class before calculating compliance. Check Rule 5(c) of the disciplinary rules separately for advisory authority.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 394 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 412 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 666 |
+
+Check the applicable edition and later amendments.

@@ -8,7 +8,9 @@ description: >
 
 # France professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review.
+
+**2026-12-20 update.** The 2020 CNB guide is indexed separately from the later edition. Private OCR covers 1 PDF. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -38,6 +40,7 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [France - avocats: CNB and Paris bar guidance on professional secrecy and anti-money-laundering (7 documents)](references/avocats-privilege-aml.md) · privilege-aml · avocats · Conseil national des barreaux (CNB), Ordre des avocats au barreau de Paris · stated for each document in the file
 - [Index of lawyer disciplinary and related decisions on disk](references/decisions-index.md) · decisions · all · DILA (Cour de cassation and Conseil d'État open data); Ordre des avocats au barreau de Paris · archives dated 2026-11-08 plus daily increments to 2026-12-18
 - [France - professional secrecy and anti-money-laundering legislation (both professions) (5 documents)](references/privilege-aml.md) · privilege-aml · all · Direction de l'information légale et administrative (DILA), Légifrance open data (LEGI database) · stated for each document in the file
+- [Scanned sources and page references](references/scan-index.md) · source-review · see individual records · See individual source links · Index updated 20 December 2026
 
 Not bundled:
 
@@ -56,7 +59,7 @@ Not bundled:
 - decisions · all: Judilibre (courdecassation.fr) returned a JavaScript bot-mitigation shell and Légifrance returned HTTP 403; decisions were taken from DILA bulk archives by keyword filter, so the set is not a complete list of lawyer-discipline decisions Published at: https://www.courdecassation.fr/recherche-judilibre
 - decisions · avocats-conseils: Individual decisions of the Cour nationale de discipline auprès de l'Ordre des avocats au Conseil d'État et à la Cour de cassation: the Ordre page lists annual reports only (bundled in avocats-conseils-guidance.md), no decisions Published at: https://www.ordre-avocats-cassation.fr/la-cour-nationale-de-discipline-aupres-de-lordre-des-avocats-au-conseil-detat-et-la-cour-de
 - client-money · avocats-conseils: No client-money instrument specific to avocats au Conseil d'État et à la Cour de cassation was retrieved; their règlement professionnel (avocats-conseils-code.md) is the only text on disk Published at: https://www.ordre-avocats-cassation.fr/les-avocats-aux-conseils/deontologie-et-honoraires
-- guidance · avocats: CNB guide « Activité commerciale dérogatoire » (2020): PDF has no text layer (about 28 characters extracted), not OCRed; the 2023 guide on the same subject is bundled Published at: https://cnb.avocat.fr/guides-pratiques
+- guidance · avocats: CNB · Activité commerciale dérogatoire (2020). Scan indexed. Verify the private OCR against the original and review reuse before adding text. The 2023 guide is bundled separately. Published at: https://cnb.avocat.fr/guides-pratiques
 - opinions · all: No official English translation of any French rule, decree or opinion was found; only two CNB English explanatory web pages are bundled Published at: https://cnb.avocat.fr/en/professional-regulations-obligations
 - decisions · avocats: Full text of 304 court decisions from the DILA open data is withheld. A check found lawyers named in decisions carrying the publisher’s pseudonymisation marker. The decisions are listed in decisions-index.md. Published at: https://www.legifrance.gouv.fr/
 

@@ -16,13 +16,17 @@ description: >
 
 # North Carolina Legal Ethics Analyst (ethics-check-nc)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [2026 FEO 3](https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/ethics-opinions/opinions/proposed-2026-formal-ethics-opinion-3/) — Adopted July 24 despite its “proposed” URL. Search the 48-entry index and the new supplement for 49 adopted texts. The two versions of FEO 2 remain outside that selection.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Proposed 2026 FEO 2](https://www.ncbar.gov/for-lawyers/ethics-and-governing-rules/ethics-opinions/opinions/proposed-2026-formal-ethics-opinion-2/) — The State Bar marks the proposed fee dispute and non-disparagement opinion withdrawn. Exclude it from the adopted series. The bundled 2026 FEO 1 addresses a different subject. Verify any later reissue. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving North Carolina State Bar discipline rule .0127, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check North Carolina State Bar reprint permission and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
 This skill produces North Carolina-specific legal-ethics analysis. Every answer must be grounded in **North Carolina** authority: the North Carolina Rules of Professional Conduct. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate North Carolina authority where North Carolina is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: the Rules of Professional Conduct with comments and history notes (67 rule pages). Also on file are 48 adopted Formal Ethics Opinions, 27 NCAC 1B on discipline and 1C, 1F and 1H on admission and related practice. **Not on file:** other opinion series, separate examiner regulations, remaining State Bar rules in 27 N.C. Admin. Code Chapter 1, Chapter 84 of the General Statutes, and case law.
+**Materials status.** On file in full: the Rules of Professional Conduct with comments and history notes (67 rule pages). Also on file are 49 selected adopted Formal Ethics Opinions, 27 NCAC 1B on discipline and 1C, 1F and 1H on admission and related practice. **Not on file:** other opinion series, separate examiner regulations, remaining State Bar rules in 27 N.C. Admin. Code Chapter 1, Chapter 84 of the General Statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -31,7 +35,7 @@ Cite in this order. Do not skip up the ladder.
 1. **North Carolina Supreme Court and Court of Appeals** decisions, and Disciplinary Hearing Commission orders, interpreting the rules. None are bundled; verify before citing.
 2. **North Carolina Rules of Professional Conduct.** Full text with comments: `references/rpc.md`.
 3. **State Bar discipline and disability rules, admission rules, and N.C. Gen. Stat. Chapter 84.** Read `references/disciplinary-procedure.md` and `references/admission-discipline.md`. Obtain examiner regulations and statutes separately.
-4. **North Carolina State Bar ethics opinions.** For 48 selected FEOs see `references/opinions-index.md`.
+4. **North Carolina State Bar ethics opinions.** For 49 selected FEOs see `references/opinions-index.md` and `references/opinions-2026.md`.
 5. **ABA Model Rules and comments** — interpretive only, and only where North Carolina is silent or ambiguous.
 6. **Other jurisdictions and secondary authority** — last resort; disclose the extrajurisdictional nature.
 
@@ -45,6 +49,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | 27 NCAC 1C, 1F and 1H. | Admission questions. |
 | `disciplinary-procedure.md` | 27 NCAC 1B. | Grievance and discipline procedure. |
 | `opinions-index.md` | Adoption dates, links, subjects and rule leads. | When an opinion might exist. |
+| `opinions-2026.md` | Adopted 2026 FEO 3 and proposal statuses. | Editable files, metadata and competing FEO 2 versions. |
 | `opinions-full.md` | 48 adopted FEOs from 2016–26. | Match the identifying year and number, then check adoption and later action. |
 
 ## Workflow
@@ -69,7 +74,7 @@ Read 1B .0100 and .0200 in `disciplinary-procedure.md` for grievances, hearings 
 
 ### Step 3 — Find on-point ethics opinions
 
-Use `opinions-index.md` to search the adopted Formal Ethics Opinions. Check the identifying year as well as adoption date. Read the full entry in `opinions-full.md`, verify treatment and compare the applicable rule edition. For example, check 2024 FEO 1 on AI and 2026 FEO 1 on title insurance referrals. Obtain any missing opinion at the Bar before describing its conclusions. Separate proposals, withdrawn opinions, CPRs and RPCs.
+Use `opinions-index.md` and `opinions-2026.md` to search the adopted Formal Ethics Opinions. Check the identifying year as well as adoption date. Read the full entry in `opinions-full.md` or the 2026 supplement, verify treatment and compare the applicable rule edition. For example, check 2024 FEO 1 on AI and 2026 FEO 1 on title insurance referrals. Obtain any missing opinion at the Bar before describing its conclusions. Separate proposals, withdrawn opinions, CPRs and RPCs.
 
 ### Step 4 — Analyze in CREAC
 
@@ -140,7 +145,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-Rules of Professional Conduct: as published by the State Bar on December 9, 2026 (see each rule's History Note). Administrative rules and opinion collection retrieved December 16, 2026. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+Rules of Professional Conduct: as published by the State Bar on December 9, 2026 (see each rule's History Note). Administrative rules and original opinion collection retrieved December 16, 2026. Additional FEO status review and 2026 FEO 3 retrieved December 20. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

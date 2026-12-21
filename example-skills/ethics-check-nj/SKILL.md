@@ -7,7 +7,7 @@ description: >
   connector on 2026-12-09, not from the official njcourts.gov page, and is
   unconfirmed: it was not compared against the official text and no
   effective-date check was run. Includes selected unconfirmed Part I rules and
-  five ACPE texts including the 735 Supplement. Does not treat ABA Model Rules
+  seven ACPE texts including the 735 Supplement. Does not treat ABA Model Rules
   as primary New Jersey authority. TRIGGERS: New Jersey ethics, NJ RPC, Rules of
   Professional Conduct, RPC 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.13 litigation
   control group, 1.15, 1.18, 3.3, 4.2, 4.4, 5.5, 7.1, 7.3, 7.5, 8.3, 8.4,
@@ -17,6 +17,10 @@ description: >
 
 # New Jersey Legal Ethics Analyst (ethics-check-nj)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [State Library ACPE 747](https://dspace.njstatelib.org/server/api/core/bitstreams/44da9c08-f5e9-4842-bd44-eeb85aced2a4/content) — The quoted RPC 1.15(b)–(c) matches the connector text. Read [747 and 748](references/acpe-747.md) together for disputed funds and liens. The court rules remain unconfirmed. Verify the applicable edition, later opinions and court review.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [ACPE 745](https://www.njcourts.gov/sites/default/files/notices/2024/03/ACPEOpinion745Referral%20Fees.pdf#page=1) — For referral fees start with Opinion 745, dated March 7, 2024. Keep 735 and its supplement separate. This committee publication cannot authenticate the connector’s RPC text or establish later amendments. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving New Jersey Supreme Court review of ACPE Opinion 745, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check New Jersey Supreme Court review of Opinion 745 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
@@ -25,7 +29,7 @@ description: >
 
 This skill produces New Jersey-specific legal-ethics analysis. Every answer must be grounded in **New Jersey** authority: the New Jersey Rules of Professional Conduct (RPC), in a copy obtained through the Descrybe legal research connector and not yet confirmed against the official page. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate New Jersey authority where New Jersey is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through the Descrybe legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Complete by category only.** December 16 additions include 32 similarly unconfirmed Part I documents, four ACPE opinions and one supplement. Verify subsequent orders and all omitted rules.
+**Materials status.** On file: the New Jersey Rules of Professional Conduct, 57 rule documents (RPC 1.0 through RPC 8.5), with history notes and the Official Comments that accompany 10 of them. **The text was obtained through the Descrybe legal research connector on 2026-12-09 because the official page, https://www.njcourts.gov/attorneys/rules-of-court , refuses scripted access. It was not compared against the official page and no effective-date check was run. Confirm the wording at that address before quoting any rule, and say so in every answer that quotes one.** **Complete by category only.** December 16 additions include 32 similarly unconfirmed Part I documents, four ACPE opinions and one supplement. The December 20 supplement adds ACPE 747 and 748 on disputed funds and liens. Verify subsequent orders and all omitted rules.
 
 ## Authority Hierarchy
 
@@ -48,6 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | R. 1:19-6, 1:21-1, 1:21-6 and 1:24-1 through -4, unconfirmed. | Admission, practice, recordkeeping and trust-account questions. |
 | `disciplinary-procedure.md` | R. 1:20 glossary and 24 discipline rule documents, unconfirmed. | Grievance and discipline questions. |
 | `court-review.md` | Supreme Court review of Opinion 635 and Docket 22-95. | Read the two court modifications together and check the distinction between endorsement and fee deduction. |
+| `acpe-747.md` | September 17, 2024 committee opinions on disputed funds and liens. | Read with RPC 1.15(b)–(c) and verify Rule 4:57 and later treatment. |
 | `opinions-index.md` | Five entries from the State Library, including the December 2025 Supplement. | When an opinion might exist. |
 | `opinions-full.md` | ACPE 735, 735 Supplement, 740, 741 and 742. | Keyword ads, referrals, UPL and remote work. |
 
@@ -73,7 +78,7 @@ Load `admission-discipline.md` for admission, trust-account, CLE and pro hac vic
 
 ### Step 3 — Find on-point ethics opinions
 
-For Opinion 635 and Docket 22-95 use `court-review.md` to check what the Supreme Court modified, vacated or sustained. Verify the reporter independently. Read the two court modifications together and check the distinction between endorsement and fee deduction. For the later opinions open `opinions-index.md` and `opinions-full.md`. Verify the effect of published ACPE opinions under Rule 1:19-6 and check court review separately. Never rely on the original Opinion 735 without its May 2025 court modification and December 2025 Supplement. Identify the landing page and required disclosure. Check later orders for all joint opinions.
+For Opinion 635 and Docket 22-95 use `court-review.md` to check what the Supreme Court modified, vacated or sustained. Verify the reporter independently. Read the two court modifications together and check the distinction between endorsement and fee deduction. For disputed funds and liens read `acpe-747.md` and check subsequent treatment. For the other opinions open `opinions-index.md` and `opinions-full.md`. Verify the effect of published ACPE opinions under Rule 1:19-6 and check court review separately. Never rely on the original Opinion 735 without its May 2025 court modification and December 2025 Supplement. Identify the landing page and required disclosure. Check later orders for all joint opinions.
 
 ### Step 4 — Analyze in CREAC
 
@@ -127,7 +132,7 @@ Each point below is a pointer to text in `rpc.md`. Read the text before stating 
 - **RPC 1.5(b)** requires the basis or rate of the fee to be "communicated in writing to the client"; its history note records an amendment effective April 1, 2025.
 - **RPC 1.6(b)** says a lawyer "shall reveal" information to the proper authorities in the listed cases; paragraph (d) lists permissive disclosures; paragraph (e) defines reasonable belief for the rule. Two Official Comments follow.
 - **Public entities.** RPC 1.7(b)(1) says "a public entity cannot consent to any such representation"; RPC 1.8(m) and RPC 1.9(d) have similar sentences.
-- **RPC 1.8(k)** (sexual relations with a client) is recorded as added July 23, 2026 to be effective September 1, 2026; RPC 1.8(l) covers lawyers employed by a public entity.
+- **RPC 1.8(k)** (sexual relations with a client) is recorded as added July 23, 2026 to be effective September 1, 2026; RPC 1.8(l) covers lawyers employed by a public entity. Check the July 23 order before using older public-sector citations. ACPE 749 uses the former paragraph letters.
 - **Screening.** "Screened" is defined in RPC 1.0(l) by reference to RPC 1.10(f); see RPC 1.10(c), RPC 1.9(b), RPC 1.11(c), RPC 1.12(b) and RPC 1.18(c).
 - **Litigation control group.** RPC 1.13(a) defines it; RPC 4.2 and RPC 4.3 apply it, with Official Comments to RPC 4.2.
 - **RPC 1.15** requires records to be preserved "for a period of seven years" and compliance with R. 1:21-6 ("Recordkeeping"), in `admission-discipline.md`.

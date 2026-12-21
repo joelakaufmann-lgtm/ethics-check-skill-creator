@@ -58,3 +58,31 @@ Each entry's HTML body was converted to plain text by `tools/build_ga.py`. Words
 ## December 16, 2026 source check
 
 [Supreme Court register for S26U0157](https://www.gasupreme.gov/2026-opinions/) — Check the final published version of 24-1. The research copy’s header says June 16 while the decision says August 11, 2026. Verify substitute and corrected decisions for 16-2 and 20-1. The remaining 85 identifiers have no text here.
+
+## December 20, 2026 source review
+
+**Comparison.** [Issued FAO 24-1](https://www.gabar.org/docs/default-source/office-of-general-counsel/faos/fao-no-24-1_issued.pdf) — The issued document reports Supreme Court approval August 11, 2026. Use that approval date rather than the June header on the research copy. Confirm the official reporter and treatment of the remaining appendices.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 660 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 759 |
+| Safekeeping | [Rule 1.15(I) through 1.15(III)](references/rpc.md) · lines 1203, 1242, 1309 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Final copy, 325 Ga. 195](https://www.gasupreme.gov/wp-content/uploads/2026/08/s26u0157.pdf) — Use August 11, 2026 for FAO 24-1. The new court supplement covers four decisions. Read the scanned 16-2 attachment at the court. For 13-1 only the research copy is on file.
+
+### Publication checks · December 20, 2026
+
+- Rebuilt all six earlier files byte for byte. The December 9 Handbook produces 65 numbered conduct headings, including Rule 2.4 which the contents omit, 65 discipline headings, 179 other headings and 90 advisory identifiers. The fresh Handbook request failed certificate verification. The [admission PDF](https://www.gabaradmissions.org/getpdfform.action?id=200) matched the archived November 1, 2022 revision. Verify later changes.
+- The [court copies](references/opinion-status.md) add three final texts, 325 Ga. 195, 319 Ga. 306 and 313 Ga. 803, plus the first two pages of the revised 16-2. Verified the [May 6, 2022 correction](https://www.gasupreme.gov/2022-opinions/) and [December 2017 substitution and April 2018 revision](https://www.gasupreme.gov/2017-opinions/) in the court registers. The latter decision retracts 10-2. Read the court’s Rule 1.14(c) note alongside the Rule 1.6 discussion. Compare Rule 4-403(e) before assigning weight. The other 85 Handbook entries remain identifiers only.
+- Court opinions and rules are judicial publications. No additional Bar website opinion text was copied. Court PDF pages and digests accompany the new texts.
+
+### Reproduction
+
+Use the archived `handbook.html`, the five `gaorder{0,1,2,3,7}.pdf` research copies and `gaadm.pdf` from the earlier passes. Save the four new Supreme Court PDFs linked in the supplement with the filenames from their URLs.
+
+Use a dedicated input folder containing those sources only. The builder checks the SHA-256 inventory of relative filenames and file digests. Run `python3 -I tools/build_southeast_refresh.py ga INPUT example-skills/ethics-check-ga/references --check` with Poppler available. To stage a new copy, omit `--check` and supply a new destination.

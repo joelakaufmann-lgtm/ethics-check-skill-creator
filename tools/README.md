@@ -51,6 +51,19 @@ Older collections may contain only search pages for a later build. Full replay r
 
 The five imported examples (AZ, CA, NV, NY, WA) have separate histories. See their build notes.
 
+### December 20 U.S. review
+
+For Nevada save the four [Legislature publications](../example-skills/ethics-check-nv/BUILD-NOTES.md) as `rpc.html`, `scr.html`, `nrs049.html` and `nrcp.html` in a private input directory. Keep the original bytes. Compare a changed file by provision and effective date before revising its digest in `build_nv.py`. To include the December 3 remote-practice supplement, save ADKT 633 and both clean exhibits as `633.pdf`, `633A.pdf` and `633B.pdf` under ORDERS. Use Poppler pdftotext. Omit `--orders ORDERS` for the two base rulebooks and privilege and discovery selection only.
+
+```bash
+python3 -I tools/build_nv.py INPUTS STAGING --orders ORDERS
+python3 -I tools/build_nv.py INPUTS example-skills/ethics-check-nv/references --check --orders ORDERS
+python3 -I tools/us_review.py
+python3 -m unittest discover -s tests -p 'test_us_review.py'
+```
+
+Each December 20 section in BUILD-NOTES.md contains a dated finding and local starting lines. Confirm the headings and any limitations before changing a table. Keep the generated instructions and corresponding wiki note in sync. Run `python3 -I tools/us_review.py --write` to regenerate the [report](../docs/us-source-review.md) after review. Use a new dated section for subsequent research. The report checks the recorded findings offline and does not fetch source updates.
+
 ### December 17 primary sources and archives
 
 [Source recovery](../wiki/recovery/index.md) · [Maine opinion archive](../wiki/maine/index.md)
@@ -165,6 +178,50 @@ For each source folder save the retrieval date as `YYYY-MM-DD` in `retrieved.txt
 - **Northern Mariana Islands.** Use permitted manual saves of `court_rule-r07-u72.pdf` and `Rules of Admission. 2025.08.04.pdf`, plus the April 2, 2026 order as `nextgen-order.pdf`. The Title IX builder checks the 27-page edition against its contents. Keep the scoring order separate and preserve its citations. The [2015 discipline edition](../example-skills/ethics-check-mp/BUILD-NOTES.md) omits the later Rule 5(d). Review the warnings and tests when adding a new order or replacing an edition.
 
 For local sources under `outputs/us-sources/`, run `python3 -I tools/replay.py outputs/us-sources hi mp`. Generate the instructions separately using `python3 -I -B tools/build_skillmd.py outputs/staging hi mp`. Both modules supply a custom body to preserve their different authority rules.
+
+## December 20 state rebuilds
+
+Open the [state register](../wiki/rebuild/index.md) for the scope and legal limits of each build. The [first review](../docs/us-source-review.md) includes six other U.S. jurisdictions. Keep the retrieved files outside Git. All commands below are local and take saved inputs. The public checkout alone can run the manifest, edition and wiki tests.
+
+### Reproduce the 28 state comparisons
+
+Start with a separate working copy of the archive described below, including the saved opinion sources. Apply the files in [us-rebuild.csv](us-rebuild.csv) inside each state’s replay input folder. Most use `CODE/src`, Mississippi uses `ms/browser` and Missouri uses `mo-descrybe/src`. Paths beginning with `comparisons/` go under the same folder. Preserve the prior edition and the new download when the URL was reused. Illinois needs the November 19 PDF as `comparisons/il-previous.pdf` and the December 16 PDF as `il_rules_full.pdf`. The earlier archive by itself cannot reproduce the updated Illinois, Nebraska, Rhode Island and Utah outputs.
+
+The manifest records the filename, role, SHA-256 and publication address. Rows marked `archive` use saved sources. Rows marked `primary` identify the downloads for the rulebook comparison. Descrybe entries identify the version and chunk count. The text file contains only the source chunks in document order joined by two newlines and a final newline. Exclude connector summaries. For each state the set digest covers the ordered primary or archive rows as UTF-8 filename, one space, lowercase digest and LF. Older opinion inputs and specialist supplements outside the manifest retain their own provenance.
+
+```sh
+python3 -I tools/rebuild_us.py /path/to/working-archive
+python3 -I tools/rebuild_us.py /path/to/working-archive il ri ut
+```
+
+The script checks input hashes, runs the base builders in isolation and compares the resulting files and [supplement selections](us-rebuild.json) with the library. Add `--output /path/to/empty-folder` to stage the comparison files while still checking the base files. Review new or changed dates and the full text between the specified headings before changing the manifest. Recheck scans, columns, annotations, strikeouts and source-site reuse restrictions at the publisher.
+
+### Reproduce the remaining state builds
+
+Use the source layout and edition in each skill’s build notes. For the regional scripts in the table run `python3 -I tools/SCRIPT CODE INPUTS example-skills/ethics-check-CODE/references --check`, replacing each uppercase parameter. Arizona takes no code. Without `--check`, supply a new staging directory as the destination. The scripts compare the files they produce. Independent publications and previously validated historical imports can remain outside a given script.
+
+| Script | States | Inputs and scope |
+|---|---|---|
+| `build_nv.py` | NV | Run `python3 -I tools/build_nv.py INPUTS example-skills/ethics-check-nv/references --orders ORDERS --check` for the pilot and its remote-practice supplement. |
+| `build_pacific_refresh.py` | CA, WA | State publication directory with rules, orders and index material. |
+| `build_arizona_refresh.py` | AZ | State source directory. Reproduces the selected orders supplement. |
+| `build_western_refresh.py` | CO, HI, WY | State source directory. Compare base outputs separately with `replay.py`. |
+| `build_atlantic_refresh.py` | CT, NJ, NY | Shared regional source folder with the three state directories. |
+| `build_northeast_refresh.py` | MA, MD, NH, PA | State directory with archived inputs and new authorities. |
+| `build_southern_refresh.py` | FL, LA, TX | State directory with rule, opinion and order inputs. |
+| `build_southeast_refresh.py` | GA, KY, NC, SC, TN | State directory with individual captures and supplements. |
+
+### Check a release
+
+Keep the original December 20 source review in each skill. The first paragraph under `## U.S. rebuild` supplies the later finding in generated instructions and the wiki. Update the matching jurisdiction page, its source record and relevant topic pages before refreshing navigation. The [wiki maintenance guide](../wiki/AGENTS.md) describes how to preserve the history.
+
+```sh
+python3 -I tools/us_review.py
+python3 -I tools/verify.py
+python3 tools/ethics_wiki.py refresh
+python3 tools/ethics_wiki.py check
+python3 -m unittest discover -s tests
+```
 
 ## Generating a jurisdiction entry
 

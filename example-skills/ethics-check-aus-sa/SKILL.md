@@ -8,7 +8,9 @@ description: >
 
 # South Australia (Australia) professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-12 source review.
+
+**2026-12-20 update.** The Law Society confirms the June 2026 adoption and explains the separate Part A and Part B tests. The existing extraction still needs checking. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -31,10 +33,11 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [Law Society of South Australia: Ethical Guidance; SALPCR web page. South Australian Bar Association: limited liability disclosure fact sheet; Professional Standards Scheme 2022](references/guidance.md) · guidance · all · The Law Society of South Australia; South Australian Bar Association · not stated (web pages retrieved 2026-12-18); Professional Standards Scheme commencing 1 July 2022
 - [Ethics opinions - none retrieved](references/opinions-index.md) · opinions · all · The Law Society of South Australia · status note, no text
 - [Evidence Act 1929 (SA)](references/privilege-aml.md) · privilege-aml · all · South Australian Legislation · Version: 3.12.2026
+- [South Australia · Which part applies?](references/publication-check.md) · source-review · legal practitioners · Law Society of South Australia · Locator checked 20 December 2026
 
 Not bundled:
 
-- code · all: A clean text layer of the 1 June 2026 Conduct Rules: the SABA-hosted PDF drops words containing apostrophes; the Law Society of South Australia "Download the current Rules" resource returned a script viewer shell Published at: https://www.lawsocietysa.asn.au/resource?resource=132
+- code · all: Obtain a clean version of the 1 June 2026 rules. Compare missing apostrophe words in the SABA copy against the Law Society download. Published at: https://www.lawsocietysa.asn.au/site/for-legal-practitioners/working-as-a-legal-practitioner/south-australian-legal-practitioners-conduct-rules.aspx
 - admission-discipline · all: Legal Practitioners Disciplinary Tribunal Rules (register page returned a navigation shell with no PDF link) Published at: https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fr%2Flegal%20practitioners%20disciplinary%20tribunal%20rules
 - admission-discipline · all: Supreme Court of South Australia admission rules / practice material (not searched in this run) Published at: https://www.courts.sa.gov.au/rules-forms-fees/rules/
 - opinions · all: Law Society of South Australia Ethics and Practice member resources and any ethics-opinion series (sign-in required) Published at: https://www.lawsocietysa.asn.au/site/for-legal-practitioners/practitioner-services-and-support/ethical-guidance.aspx

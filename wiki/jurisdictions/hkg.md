@@ -1,9 +1,9 @@
 ---
 type: Checklist
 title: Hong Kong (SAR of China)
-description: Separate solicitor and barrister sources. Bundled texts have no publisher permission.
+description: Distinguish solicitor and barrister materials and check reuse restrictions on texts bundled without publisher permission.
 tags: [ethics, international, text-edition, hkg]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-21T17:52:43Z }
 sources:
   - id: example-skills-ethics-check-hkg-build-notes
     kind: authorised-local
@@ -22,7 +22,7 @@ sources:
 practice_area: professional-responsibility
 jurisdiction: Hong Kong (SAR of China)
 document_kind: research-guide
-trigger: Separate solicitor and barrister sources. Bundled texts have no publisher permission.
+trigger: Distinguish solicitor and barrister materials and check reuse restrictions on texts bundled without publisher permission.
 origin: seeded
 code: hkg
 coverage: Text edition

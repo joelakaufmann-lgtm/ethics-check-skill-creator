@@ -3,15 +3,15 @@ type: Checklist
 title: North Dakota
 description: Match 359 topic references to 226 distinct opinion links.
 tags: [ethics, us, complete, nd]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-nd-build-notes
+  - id: example-skills-ethics-check-nd-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-nd/BUILD-NOTES.md
     title: North Dakota build notes
-    pinpoint: Sources, edition and coverage
-    sha256: f860a537b2d9388cd1e37d16af6e04fdb8d070a4f2ceddac7d2eea9e13bdc518
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 4da73769d4c6c246b263ba897006e152ba86e46641f3602fe7b7c1b312d09671
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: North Dakota
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-nd](../../example-skills/ethics-check-nd/SKILL.md) · [Build notes](../../example-skills/ethics-check-nd/BUILD-NOTES.md)
 
 Three Attorney General opinions address public lawyers’ statutory duties. The separate SBAND index maps 359 topic references to 226 distinct links. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Evidence Rule 502](https://www.ndcourts.gov/legal-resources/rules/ndrev/502) — Check the organizational client and representative definitions before assessing privilege. Civil Rule 26 separately governs discovery and trial preparation.
+
+**Source basis.** Four indexes and 125 court pages cover conduct, discipline, sanctions and admissions. The separate topical opinion list contains repeat references to the same PDFs. Follow the identified document and check its treatment.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-nd/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -69,3 +77,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Mississippi](ms.md) · [Guam](gu.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Court Rule 1.15](https://www.ndcourts.gov/legal-resources/rules/ndrprofconduct/1-15) — The April 1, 2026 date and paragraph (a) match the local text. Follow (f) for accounts and (h) for records. The 359 topical references resolve to 226 distinct PDF addresses. Group repeated links before counting advice and check the original heading and date before translating a rule number. File identity alone cannot establish opinion status.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-nd/BUILD-NOTES.md#december-20-2026-source-review)

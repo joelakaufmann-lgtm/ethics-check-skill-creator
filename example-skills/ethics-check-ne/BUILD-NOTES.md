@@ -40,3 +40,23 @@ Method: rules converted from the site's printer-friendly page markup with `tools
 - Opinions: 290 list rows = 267 text sections + 18 scanned + 5 without a file; all 285 file downloads returned HTTP 200.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison with the court's amendment orders; reading each opinion for later withdrawal or modification.
+
+## December 20, 2026 source review
+
+**Comparison.** [Opinion 81-1, first PDF](https://nebraskajudicial.gov/sites/default/files/opinions/81-1_0.pdf) — This PDF and the [second file](https://nebraskajudicial.gov/sites/default/files/opinions/81-1_1.pdf) both address membership in a nonprofit. The foreclosure summary is mismatched. Do not attribute it to either file. Of 290 rows, 267 have text, 18 lack a text layer and five lack a PDF.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [§ 3-501.6](references/rpc.md) · line 374 |
+| Current clients | [§ 3-501.7](references/rpc.md) · line 441 |
+| Safekeeping | [§ 3-501.15](references/rpc.md) · line 997 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Nebraska discovery rule](https://nebraskajudicial.gov/supreme-court-rules/chapter-6-trial-courts/article-3-nebraska-court-rules-discovery-civil-cases-effective-january-1-2025/%C2%A7-6-326-general-provisions-governing-discovery) — Use the current court page for § 6-326(b)(4)–(5). The older print export stops at 2022 and omits the 2025 privilege and production provisions.
+
+Six fresh Chapter 3 exports rebuilt the core rules. The discipline text corrects the spelling of Attorney Services. The discovery selection uses the page showing the September 3, 2025 amendment. The privilege statute ends before the annotations.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For an unexpected document, distinguish a recipient’s own knowledge from receipt of a formal notice. Compare the withholding and waiver provisions with Neb. Rev. Stat. § 27-503. The separate 81-1 opinion indexing issue remains open.

@@ -13,7 +13,7 @@
 7. **Blank fields.** A few active records have no year, no RPC citation, or no text in the database (flagged in the Status column). Report the gap rather than filling it in.
 8. **Currency.** The database changes continuously. For any high-stakes question, re-check https://ao.wsba.org/ by opinion number.
 
-## Master table — active opinions (1492)
+## Master table — default-search records (1492)
 
 | Opinion | Year | RPC(s) as published | Subject as published | Status | Topics (machine-assigned) |
 |---|---|---|---|---|---|

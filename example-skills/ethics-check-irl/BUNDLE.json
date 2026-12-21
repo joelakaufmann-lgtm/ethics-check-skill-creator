@@ -295,19 +295,49 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 626978
+  },
+  {
+   "file": "references/scan-index.md",
+   "category": "source-review",
+   "profession": "see individual records",
+   "title": "Scanned sources and page references",
+   "publisher": "See individual source links",
+   "edition": "Index updated 20 December 2026",
+   "status": "index-only",
+   "rights": "Bibliographic index only. No scan or OCR reproduced.",
+   "url": "https://www.lsra.ie/wp-content/uploads/2024/09/Code-of-practice-barristers-2024.pdf",
+   "language": "English index",
+   "sha256_original": "8c49fd47bba95a8ea4b0ae56dce603b72d9e11e3f2fae2543a1bcc6259dd2699",
+   "bytes": 1052,
+   "sha256_file": "b8bd220de37f26a8ea9d085548c5c142e2339c8e97757e7c5fe7a59719fd785e"
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "barristers",
+   "title": "Bar of Ireland · 2024 code and commencement",
+   "publisher": "The Bar of Ireland",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://www.lawlibrary.ie/about/governance/code-of-conduct/ ; https://www.lawlibrary.ie/app/uploads/2024/10/9.-Code-of-Conduct-Amended-by-AGM-22.7.24-Updated.pdf",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 943,
+   "sha256_file": "22e9d1dab9fafde6424d10d9079435ffa9e6df8f048444b29804d9afb1555c73"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "barristers",
-   "what": "Bar of Ireland Code of Conduct (Law Library; PDF named 'Code of Conduct Amended by AGM 24.7.23'), Disciplinary Code (July 2010) and Rules of Membership (June 2022): lawlibrary.ie returned HTTP 403 Cloudflare challenge; no text obtained",
+   "what": "The Law Library links to the Bar code adopted 22 July 2024. Verify commencement rule by rule and obtain the separate Disciplinary Code and Rules of Membership.",
    "where": "https://www.lawlibrary.ie/about/governance/code-of-conduct/"
   },
   {
    "category": "code",
    "profession": "barristers",
-   "what": "LSRA Code of Practice for Practising Barristers (signed 26 September 2024): official PDF downloaded but it is a scan with no text layer; not OCRed, so no text bundled",
+   "what": "LSRA Code of Practice for Practising Barristers (2024). Scan indexed. Verify the private OCR against the original and review reuse before adding text.",
    "where": "https://www.lsra.ie/wp-content/uploads/2024/09/Code-of-practice-barristers-2024.pdf"
   },
   {
@@ -361,7 +391,7 @@
   {
    "category": "client-money",
    "profession": "barristers",
-   "what": "No separate barrister client-money rules; King's Inns Professional Code of Conduct para 28 (bundled in barristers-code.md) prohibits handling client funds; the LSRA Code of Practice for Practising Barristers (2024) Part 3 section \"Client moneys\" is in a scanned PDF with no text layer, not bundled",
+   "what": "Compare the separate King’s Inns code, paragraph 28, with LSRA paragraph 3.19 (PDF p. 8). Confirm current scope and any additional client-money rules.",
    "where": "https://www.lsra.ie/wp-content/uploads/2024/09/Code-of-practice-barristers-2024.pdf"
   },
   {
@@ -370,5 +400,7 @@
    "what": "Legal Services Regulation Act 2015 enacted English text not retrieved separately; bundled English text is the Law Reform Commission revised (administrative consolidation); the enacted official Irish translation is bundled",
    "where": "https://data.oireachtas.ie/ie/oireachtas/act/2015/65/gle/enacted/a6515i.pdf"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "LSRA barristers’ code now indexed with client-money and conflicts pinpoints. The Law Library links to the 2024 Bar code. Private OCR covers 1 PDF."
 }

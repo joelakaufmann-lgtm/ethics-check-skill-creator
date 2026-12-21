@@ -5,18 +5,22 @@ description: >
   of Professional Conduct (Pa.R.P.C., 204 Pa. Code Chapter 81, with the IOLTA
   rules), the Pennsylvania Rules of Disciplinary Enforcement (Pa.R.D.E., Chapter
   83), the Pennsylvania Bar Admission Rules (Pa.B.A.R., Chapter 71) and the CLE
-  rules (Chapter 82), all from the Pennsylvania Code as current through October
-  3, 2026. Bar association ethics opinions are not bundled; the skill points to
-  them. Does not treat ABA Model Rules as primary Pennsylvania authority.
-  TRIGGERS: Pennsylvania ethics, Pa.R.P.C., Pa.R.D.E., Disciplinary Board,
-  Office of Disciplinary Counsel, Rule 1.5, 1.6, 1.7, 1.9, 1.10, 1.15 IOLTA,
-  1.18, 1.19 lobbyist, 3.3, 3.10 subpoena to lawyer, 4.2, 5.5, 5.8, 7.3, 8.3,
-  8.4, Rule 217 formerly admitted attorney, Rule 219 annual registration,
-  confidentiality, conflict of interest, trust account, fee agreement,
-  advertising, pro hac vice, reciprocal discipline, reinstatement.
+  rules (Chapter 82), all from the Pennsylvania Code dated October 3, 2026.
+  Chapter 83 has gaps. Check No. 266. Bar association ethics opinions are not
+  bundled; the skill points to them. Does not treat ABA Model Rules as primary
+  Pennsylvania authority. TRIGGERS: Pennsylvania ethics, Pa.R.P.C., Pa.R.D.E.,
+  Disciplinary Board, Office of Disciplinary Counsel, Rule 1.5, 1.6, 1.7, 1.9,
+  1.10, 1.15 IOLTA, 1.18, 1.19 lobbyist, 3.3, 3.10 subpoena to lawyer, 4.2, 5.5,
+  5.8, 7.3, 8.3, 8.4, Rule 217 formerly admitted attorney, Rule 219 annual
+  registration, confidentiality, conflict of interest, trust account, fee
+  agreement, advertising, pro hac vice, reciprocal discipline, reinstatement.
 ---
 
 # Pennsylvania Legal Ethics Analyst (ethics-check-pa)
+
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Supreme Court No. 266](https://www.pacourts.us/assets/opinions/Supreme/out/Order%20Entered%20-%20106677180346758148.pdf?cb=1) — The archived Chapter 83 omits Rule 222. Read the new judicial-service rule and verify related changes to 102, 201 and 219 before relying on that chapter.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Rule 403 history](https://www.pacodeandbulletin.gov/secure/pacode/data/204/chapter83/s403.html) — The emeritus rule was adopted May 9, 2018 and the July 2023 amendment took effect September 1, 2023. An older reservation cannot answer a later application. Check (i) and Pa.R.C.L.E. 105(d) for education requirements. Check the topic table and applicable edition before quoting.
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Pennsylvania and Philadelphia Joint Formal Opinion 2024-200, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
@@ -30,7 +34,7 @@ description: >
 
 This skill produces Pennsylvania-specific legal-ethics analysis. Every answer must be grounded in **Pennsylvania** authority: the Pennsylvania Rules of Professional Conduct, the Pennsylvania Rules of Disciplinary Enforcement, the Pennsylvania Bar Admission Rules and the Pennsylvania Rules for Continuing Legal Education. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Pennsylvania authority where Pennsylvania is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: 204 Pa. Code Chapter 81 (Rules of Professional Conduct with comments, and the IOLTA rules), Chapter 83 (Rules of Disciplinary Enforcement), Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). **Historical advice:** the 1917 Attorney General’s letter on a state lawyer defending a prosecution. **Index only:** PBA 2020-300, Joint Formal Opinion 2024-200 and four Philadelphia municipal sources. **Not on file:** bar and municipal opinion texts, the Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, and case law.
+**Materials status.** Archived copies of 204 Pa. Code Chapter 81 (Rules of Professional Conduct with comments, and the IOLTA rules), Chapter 83 (Rules of Disciplinary Enforcement), Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). **Chapter 83 gap.** Read the separate Rule 222 and check amendments to Rules 102, 201 and 219 in No. 266. **Historical advice:** the 1917 Attorney General’s letter on a state lawyer defending a prosecution. **Index only:** PBA 2020-300, Joint Formal Opinion 2024-200 and four Philadelphia municipal sources. **Not on file:** bar and municipal opinion texts, the Disciplinary Board Rules and Procedures (204 Pa. Code Chapters 85 to 93), statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -38,7 +42,7 @@ Cite in this order. Do not skip up the ladder.
 
 1. **Supreme Court of Pennsylvania** decisions in disciplinary matters and other decisions interpreting the rules. None are bundled; verify before citing.
 2. **Pennsylvania Rules of Professional Conduct (Pa.R.P.C.).** Full text with comments: `references/rpc.md`.
-3. **Pennsylvania Rules of Disciplinary Enforcement (Pa.R.D.E.).** Full text: `references/disciplinary-procedure.md`. The Disciplinary Board's own rules are not on file.
+3. **Pennsylvania Rules of Disciplinary Enforcement (Pa.R.D.E.).** Use `references/disciplinary-procedure.md` with `references/court-orders.md`. The Disciplinary Board's own rules are not on file.
 4. **Pennsylvania Bar Admission Rules (Pa.B.A.R.) and Rules for Continuing Legal Education (Pa.R.C.L.E.).** Full text: `references/admission-discipline.md`.
 5. **Bar ethics opinions.** See `references/opinions-index.md` for PBA 2020-300 and Joint Formal Opinion 2024-200. Treat this guidance as advisory.
 6. **ABA Model Rules and comments** — interpretive only, and only where Pennsylvania is silent or ambiguous.
@@ -53,6 +57,7 @@ Cite in this order. Do not skip up the ladder.
 | `rpc.md` | 204 Pa. Code Chapter 81: Rules of Professional Conduct with comments; IOLTA rules and related regulations. | Always when a rule is implicated. |
 | `admission-discipline.md` | Chapter 71 (Bar Admission Rules) and Chapter 82 (CLE). | Admission, reciprocity, pro hac vice (Pa.B.A.R. 301), in-house counsel license, CLE. |
 | `disciplinary-procedure.md` | Chapter 83, Rules of Disciplinary Enforcement. | Complaints, discipline types, procedure, convictions, reciprocal discipline, formerly admitted attorneys, reinstatement, annual registration, client security fund. |
+| `court-orders.md` | Five Supreme Court orders and Pa.R.D.E. 222. | Judicial service, registration, emeritus, client security, RPC 5.5 and 1.15. |
 | `opinions-index.md` | PBA 2020-300, Joint Formal Opinion 2024-200 and four city opinions. | Remote work, AI and Philadelphia lawyers in government. |
 | `opinions-full.md` | 1917 Attorney General’s letter. | Historical public employment conflict only. |
 
@@ -150,7 +155,7 @@ Each point below is a pointer to text in the reference files. Read the text befo
 
 ## Currency
 
-All four chapters: Pennsylvania Code as posted December 9, 2026, stated by the site to reflect changes effective through 56 Pa.B. 6640 (October 3, 2026). One historical public advisory, February 20, 1917, verified December 17, 2026. Bar and municipal guidance remains external. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
+All four chapters: Pennsylvania Code as posted December 9, 2026, stated by the site to reflect changes effective through 56 Pa.B. 6640 (October 3, 2026). The Chapter 83 capture omits Rule 222. One historical public advisory, February 20, 1917, verified December 17, 2026. Bar and municipal guidance remains external. Rules and opinions change. For any high-stakes question, confirm the current text at the official source before relying on this skill's copy.
 
 ## Scope Limits
 

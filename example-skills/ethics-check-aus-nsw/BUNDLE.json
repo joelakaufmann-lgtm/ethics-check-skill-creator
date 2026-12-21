@@ -169,26 +169,116 @@
    "rights": "Rights: no permission obtained. The Law Society of NSW Terms of Use (https://www.lawsociety.com.au/terms/index.htm, saved 2026-12-18) state that users may not copy, distribute or republish its content except as authorised by the website, permitted under the Copyright Act, or authorised in writing by the Law Society.; Rights: no permission obtained; publisher terms not reviewed for redistribution. Hosted on the Law Society of NSW website, whose Terms of Use restrict republication (https://www.lawsociety.com.au/terms/index.htm).",
    "status": "index-only",
    "bytes": 15121
+  },
+  {
+   "file": "references/barristers-code.md",
+   "category": "code",
+   "profession": "barristers",
+   "title": "Legal Profession Uniform Conduct (Barristers) Rules 2015",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243",
+   "edition": "Version from 4 March 2022",
+   "language": "English",
+   "sha256_original": "c12f1f6596364534550e379c62318adee3567d3e5e977dd7388217a0785f73a7",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "1748055f0e0b2b7d92d7caa667707de190c7bf27f954828cff38acf9a1d9995f",
+   "bytes": 66260,
+   "sha256_file": "604cb1a72c96e4bdcbccf1e5c9e6a2da1e6d6f1f147d180b49fdb6274edbd23d"
+  },
+  {
+   "file": "references/solicitors-code-nsw.md",
+   "category": "code",
+   "profession": "solicitors",
+   "title": "Legal Profession Uniform Law Australian Solicitors’ Conduct Rules 2015",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0244",
+   "edition": "Version from 1 July 2026",
+   "language": "English",
+   "sha256_original": "d0d2e3bca7937c624454ed69fd4712c2a17e9943365fa13628c7119e3c0805fd",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "ae41ff6e55db1d47cc117c6a52828a599cc5f142fe4dd9a2dfa70cdeef57590e",
+   "bytes": 63799,
+   "sha256_file": "0af7bf7dec1663581003c43e1b05ca47f21e0097dfe5245a6d1bb8c230573d1a"
+  },
+  {
+   "file": "references/uniform-admission.md",
+   "category": "admission-discipline",
+   "profession": "solicitors and barristers",
+   "title": "Legal Profession Uniform Admission Rules 2015",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0240",
+   "edition": "Version from 31 October 2025",
+   "language": "English",
+   "sha256_original": "abb4c36f101097b09374493f2a29aa868fbe2a083eed46bd5e2f71912b17d67d",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "2a4937f000f3712700107c02115b1ce1df235d8a247a72cd4568acd87d75d6db",
+   "bytes": 122037,
+   "sha256_file": "859d4fbf89f7730aaf62cf7826518a6900557e21b72213c843bd31deee507398"
+  },
+  {
+   "file": "references/uniform-general.md",
+   "category": "client-money",
+   "profession": "solicitors and barristers",
+   "title": "Legal Profession Uniform General Rules 2015",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0246",
+   "edition": "Version from 6 October 2023",
+   "language": "English",
+   "sha256_original": "a77a4f0b191aaf0d8e7bf35fc31fb1bbd0651ed8126d0357845977d566671776",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "6522b1588740b8566623aaac385230d3c4fc7b00616df9670d45d89299eb1bfc",
+   "bytes": 140115,
+   "sha256_file": "89d6d55ead7200e01b6434e64138a610e55b18dbc1d728b47a759ca845307b85"
+  },
+  {
+   "file": "references/evidence-act-nsw.md",
+   "category": "privilege-aml",
+   "profession": "solicitors and barristers",
+   "title": "Evidence Act 1995 No 25",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-1995-025",
+   "edition": "Version from 25 December 2022",
+   "language": "English",
+   "sha256_original": "66a9173acd70d33fe30022bf701aadb79d44147f9d71ac106bbdfc456d0f6a40",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "4f98c4370861ae2035dd83ba63a66384b756a02445c185812b4b6c3280b4b4c9",
+   "bytes": 264769,
+   "sha256_file": "748a3272cb4ba831571fdeb2cb2df1790bace1cfa5d8f9c31eb71029e27f631b"
+  },
+  {
+   "file": "references/application-regulation.md",
+   "category": "admission-discipline",
+   "profession": "solicitors and barristers",
+   "title": "Legal Profession Uniform Law Application Regulation 2025",
+   "publisher": "NSW Parliamentary Counsel’s Office",
+   "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-12-20/sl-2025-0453",
+   "edition": "Version from 6 December 2025",
+   "language": "English",
+   "sha256_original": "cee6e2feafa9a92e2d5476f8a998486c0120fbf4a5b45edf10fa7886e635cfca",
+   "rights": "© State of New South Wales · CC BY 4.0 for covered material",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "4f1c07cd72e450f1398db91c78e3927cf2c5c8b98e7275813fd6719089c456f5",
+   "bytes": 88400,
+   "sha256_file": "aa3a81bd083443f6d2ab739c965fc71fad19ab3e8ba57d536f63114b6923cf39"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "solicitors",
-   "what": "NSW legislation register copy of the Legal Profession Uniform Law Australian Solicitors' Conduct Rules 2015 (HTTP 403 bot challenge; WA register copy and Law Council compilation bundled instead)",
-   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0244"
-  },
-  {
-   "category": "code",
-   "profession": "solicitors",
    "what": "Current text of the Legal Profession Uniform Legal Practice (Solicitors) Rules 2015 and Uniform Continuing Professional Development (Solicitors) Rules 2015 (only the 2015 booklet is on disk)",
    "where": "https://www.legislation.nsw.gov.au/"
-  },
-  {
-   "category": "code",
-   "profession": "barristers",
-   "what": "Current in-force text of the Legal Profession Uniform Conduct (Barristers) Rules 2015 (NSW register and NSW Bar Association both returned HTTP 403 bot challenges; only a 2019 print is bundled)",
-   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0243"
   },
   {
    "category": "code",
@@ -199,13 +289,13 @@
   {
    "category": "admission-discipline",
    "profession": "solicitors; barristers",
-   "what": "Legal Profession Uniform Law Application Act 2014 (NSW) No 16 (HTTP 403 bot challenge)",
+   "what": "The Application Act page displayed 25 December 2026, later than retrieval. Obtain the version effective on the conduct date before applying it.",
    "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/act-2014-016"
   },
   {
    "category": "admission-discipline",
    "profession": "solicitors; barristers",
-   "what": "Legal Profession Uniform Admission Rules 2015, Uniform Regulations and other Uniform Rules on the NSW register (sl-2015-0240 to sl-2015-0246 all returned HTTP 403 bot challenges)",
+   "what": "Check remaining Uniform Regulations and Uniform Rules separately. The admission, general and two conduct texts are now available.",
    "where": "https://legalservicescouncil.org.au/uniform-framework/uniform-rules/admission-rules.html"
   },
   {
@@ -213,18 +303,6 @@
    "profession": "solicitors; barristers",
    "what": "Current (post-1 July 2022) consolidation of the Legal Profession Uniform Law; the bundled Victorian authorised version is as at 1 July 2022",
    "where": "https://www.legislation.vic.gov.au/in-force/acts/legal-profession-uniform-law-application-act-2014"
-  },
-  {
-   "category": "client-money",
-   "profession": "solicitors; barristers",
-   "what": "Legal Profession Uniform General Rules 2015, Part 4.2 trust money rules (NSW register HTTP 403 bot challenge on HTML and PDF routes)",
-   "where": "https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2015-0246"
-  },
-  {
-   "category": "privilege-aml",
-   "profession": "solicitors; barristers",
-   "what": "Evidence Act 1995 (NSW), Part 3.10 Division 1 client legal privilege (not obtained; Commonwealth Act bundled as stand-in)",
-   "where": "https://www.legislation.nsw.gov.au/"
   },
   {
    "category": "privilege-aml",
@@ -286,5 +364,7 @@
    "what": "Full text of decisions not bundled because they name the lawyers concerned or carry publication restrictions (kept in the private collection)",
    "where": "https://www.caselaw.nsw.gov.au/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Use the NSW register editions for conduct, admission, trust accounts, privilege and the Application Regulation. The Application Act date remains unresolved."
 }

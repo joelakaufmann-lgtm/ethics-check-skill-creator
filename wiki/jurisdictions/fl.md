@@ -3,15 +3,15 @@ type: Checklist
 title: Florida
 description: Compare three court-approved unlicensed practice opinions with the separate Bar series.
 tags: [ethics, us, complete, fl]
-generated: { by: Codex, at: 2026-12-17T06:34:46Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-fl-build-notes
+  - id: example-skills-ethics-check-fl-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-fl/BUILD-NOTES.md
     title: Florida build notes
-    pinpoint: Sources, edition and coverage
-    sha256: ce482a7f33ef2093ee7bd5cbbb02edfe17ba33a12cb939a0ff40b3ca6de81754
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: a94639aef1e0e4736332c4a9a2731ec523062c19f4db155f05309af80c03435a
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Florida
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-fl](../../example-skills/ethics-check-fl/SKILL.md) · [Build notes](../../example-skills/ethics-check-fl/BUILD-NOTES.md)
 
 The October 2026 rules and admissions material accompany three court-approved unlicensed practice opinions. Bar professional ethics opinions and sanctions standards remain external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[SC2026-0249](https://flcourts-media.flcourts.gov/content/download/2497137/opinion/Opinion_SC2026-0249.pdf) — The December 21, 2026 change moves the Rule 4-46 early notice threshold from 7 to 14 days. Read the new comparison for all twelve changed rules. The eight Bar chapters were rebuilt from archive. Verify later amendments and individual advisory status.
+
+**Source basis.** Eight saved Bar chapters, court admission materials, three unlicensed practice opinions and two dated orders.
+
+[Admission orders](../../example-skills/ethics-check-fl/references/admission-orders.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -60,3 +68,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Georgia](ga.md) · [Illinois](il.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Proposed opinions page](https://www.floridabar.org/ethics/etprop-advisory/) — The proposal page listed no pending opinions when reviewed. That does not establish the absence of adopted advice. Rule 4-1.15 refers to the separate trust rules. Keep the unlicensed practice opinions separate from general ethics advice.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-fl/BUILD-NOTES.md#december-20-2026-source-review)

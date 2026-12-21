@@ -72,3 +72,23 @@ Rebuild this supplement separately with `python3 -I tools/build_west26.py SOURCE
 ## Advisory opinion review
 
 [Utah Ethics Advisory Committee, Informal Opinion 07-2](https://www.utcourts.gov/en/court-records-publications/publications/judicial-ethics-opinions/ethics-opinions/2007/07-2.html) — Identify the judicial role, court and type of law practiced before applying 07-2 or 96-1. Compliance with an informal judicial opinion is evidence of good faith under UCJA 3-109(9). Check the separate lawyer opinion process under Rule 1-522.
+
+## December 20, 2026 source review
+
+**Publication.** [Standing order list](https://legacy.utcourts.gov/rules/urap-scso.php) — The list describes Order 15 as a pilot and shows a September 21, 2022 amendment. Verify later program orders and the provider’s actual authorization. Participation cannot be inferred from a business model.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 3-1.6](references/rpc.md) · line 419 |
+| Current clients | [Rule 3-1.7](references/rpc.md) · line 501 |
+| Safekeeping | [Rule 3-1.15](references/rpc.md) · line 1047 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Supreme Court order](https://legacy.utcourts.gov/utc/rules-approved/wp-content/uploads/sites/4/2026/10/RPC-Rules-1.0-1.4-1.5-5.4-new-rule-5.8-and-8.4-effective-11-1-26-signed.pdf) — The November 1, 2026 amendments include new Rule 5.8. Use the corrected 3-1.0(r) referral fee and (s) screened definitions when checking cross-references.
+
+Rebuilt three chapters, checked the individual terminology page and index, and retained Standing Order 15. The corrected version also places writing at (v). The signed order sets the effective date.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For a payment to another lawyer, identify the date, the work performed and any referral-only compensation. Compare Rules 1.5, 5.4 and 5.8 and the terminology in 1.0. Verify any separate authorization under the innovation program.

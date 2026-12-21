@@ -3,15 +3,15 @@ type: Checklist
 title: New Jersey
 description: Trace ACPE 735 through its supplement and verify the court rules.
 tags: [ethics, us, complete, nj]
-generated: { by: Codex, at: 2026-12-17T07:38:05Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-nj-build-notes
+  - id: example-skills-ethics-check-nj-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-nj/BUILD-NOTES.md
     title: New Jersey build notes
-    pinpoint: Sources, edition and coverage
-    sha256: e2e23a30e95995b5c907d12fb8859a25ad6bcb65cdbdf42cb2324a26491f0ffe
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: eb5984c34bdd2fdf55ead609cc89603727593039c67b491a264ae5c9eefa11bf
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: New Jersey
 document_kind: research-guide
@@ -28,7 +28,15 @@ opinions: Texts
 
 **Complete** · [ethics-check-nj](../../example-skills/ethics-check-nj/SKILL.md) · [Build notes](../../example-skills/ethics-check-nj/BUILD-NOTES.md)
 
-Four ACPE opinions and the supplement to 735 accompany two court reviews. Check the 57 conduct rules and 32 Part I research copies from Descrybe against official versions. [Library entry](../../example-skills/README.md)
+Six ACPE opinions and the supplement to 735 accompany two court reviews. Check the 57 conduct rules and 32 Part I research copies from Descrybe against official versions. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[State Library ACPE 747](https://dspace.njstatelib.org/server/api/core/bitstreams/44da9c08-f5e9-4842-bd44-eeb85aced2a4/content) — The quoted RPC 1.15(b)–(c) matches the connector text. Read [747 and 748](../../example-skills/ethics-check-nj/references/acpe-747.md) together for disputed funds and liens. The court rules remain unconfirmed. Verify the applicable edition, later opinions and court review.
+
+**Source basis.** Saved connector and court sources. Four State Library checks including two additional texts.
+
+[All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -65,3 +73,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Tennessee](tn.md) · [Missouri](mo.md) · [Kentucky](ky.md)
+
+## December 20, 2026 source review
+
+**Publication.** [ACPE 745](https://www.njcourts.gov/sites/default/files/notices/2024/03/ACPEOpinion745Referral%20Fees.pdf#page=1) — For referral fees start with Opinion 745, dated March 7, 2024. Keep 735 and its supplement separate. This committee publication cannot authenticate the connector’s RPC text or establish later amendments.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-nj/BUILD-NOTES.md#december-20-2026-source-review)

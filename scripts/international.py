@@ -160,11 +160,17 @@ Source review on {review} by web search of official publications and inspection 
 Access and reproduction rights have not been cleared for copying any publisher’s text. This build contains {contents}. Check each publisher’s terms, access restrictions and attribution requirements before collecting or redistributing material. Record any later verification separately for each source and language."""
     if bundle is not None:
         built = bundle['built']
+        collection = f'on {built}'
+        update = ''
+        if bundle.get('updated'):
+            date = datetime.date.fromisoformat(bundle['updated'])
+            collection = f'on {built} and updated on {date}'
+            update = f"\n\n**{date} update.** {bundle['update_note']} Earlier access results describe the original review."
         listing, table, gaps = bundle_sections(bundle, refs)
         open_items = '\n'.join(gaps) or '- None recorded.'
         swaps = [
             (f'**Source guide only.** This skill contains official publication leads and research instructions.{decision_note} It includes no rule text or decisions. [Build notes](BUILD-NOTES.md) record the limits of the {review} source review.',
-             f'**Text edition.** This skill bundles source texts collected on {built}, with publication leads and research instructions.{decision_note} Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the {review} source review.'),
+             f'**Text edition.** This skill bundles source texts collected {collection}, with publication leads and research instructions.{decision_note} Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the {review} source review.{update}'),
             ('If offline without verified primary text, give only the scope, missing sources and research steps. Withhold conclusions until the relevant authority is available.',
              'Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.'),
             ('\n## Research and answer\n',
@@ -178,8 +184,8 @@ Access and reproduction rights have not been cleared for copying any publisher�
         lead = 'These are research leads. No source text was retrieved for redistribution.'
         refs = {name: body.replace(lead, 'These are research leads. Bundled texts are listed in the skill instructions.')
                 for name, body in refs.items()}
-        disclosure = f'It includes source texts collected on {built}, which may be incomplete or out of date.'
-        reuse = f"""Source texts collected on {built} are bundled as listed below. Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
+        disclosure = f'It includes source texts collected {collection}, which may be incomplete or out of date.'
+        reuse = f"""Source texts collected {collection} are bundled as listed below.{update} Each file records its publisher, address, edition as printed, retrieval date, method and the SHA-256 of the original. Collection was automated and the text was converted mechanically. Compare any passage with the official publication before relying on it. An instrument year, consolidation or announcement does not establish the applicable edition or commencement.
 
 | Bundled file | Category | Publisher | Edition as printed | Status | Rights |
 |---|---|---|---|---|---|
@@ -190,6 +196,12 @@ Not bundled:
 {open_items}
 
 No publisher permission has been obtained for a bundled text unless its file quotes an open licence. The project owner decided on {built} to include these texts in a free public research library and to seek permissions afterwards. Third-party text remains the property of its publisher and is outside the library licence. Disciplinary decisions that name individuals are indexed without their text."""
+        if update:
+            reuse = reuse.replace(
+                'No publisher permission has been obtained for a bundled text unless its file quotes an open licence.',
+                'Check each source for an open licence or statutory exclusion. No individual permissions are recorded.')
+            reuse = reuse.replace('Third-party text remains the property of its publisher and is outside the library licence.',
+                                  'The library licence does not restrict reuse of legislation or third-party works.')
     files = {
         'SKILL.md': skill,
         **refs,

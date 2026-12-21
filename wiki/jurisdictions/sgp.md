@@ -3,15 +3,15 @@ type: Checklist
 title: Singapore
 description: Check registration, type of work and the account holder before selecting sources.
 tags: [ethics, international, text-edition, sgp]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-sgp-build-notes
+  - id: example-skills-ethics-check-sgp-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-sgp/BUILD-NOTES.md
     title: Singapore build notes
     pinpoint: Sources, edition and coverage
-    sha256: 4bea3a950651a38331352cf939c6811d5b0a11b5ffc079a7a68a35105b3816d2
-    last_checked: 2026-12-18
+    sha256: f345f63ebb550559486de3314971eab6cc5a3cd387627086d036aae5de332c17
+    last_checked: 2026-12-20
   - id: references-international-sgp
     kind: authorised-local
     resource: ../references/international/sgp.md
@@ -55,7 +55,7 @@ Check registration, type of work and the account holder before selecting sources
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The official conduct rules opened in the browser. Use the new rule references and recheck the publisher’s conditions before collecting a copy. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Singapore: admission and discipline of legal practitioners (18 documents)](../../example-skills/ethics-check-sgp/references/admission-discipline.md) · admission-discipline · practitioners
 - [Singapore: rules and guidance on lawyers' use of artificial intelligence (9 documents)](../../example-skills/ethics-check-sgp/references/ai.md) · ai · practitioners
@@ -67,6 +67,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Singapore: Law Society Council rulings and ethics-guidance digests (full text) (4 documents)](../../example-skills/ethics-check-sgp/references/opinions-full.md) · opinions · practitioners
 - [Index of Law Society Council rulings and Professional Ethics Digests](../../example-skills/ethics-check-sgp/references/opinions-index.md) · opinions · practitioners
 - [Singapore: privilege, confidentiality and anti-money-laundering obligations (19 documents)](../../example-skills/ethics-check-sgp/references/privilege-aml.md) · privilege-aml · practitioners
+- [Legal Profession (Professional Conduct) Rules 2015 · S 706/2015](../../example-skills/ethics-check-sgp/references/publication-check.md) · source-review · practitioners
 
 **Not bundled.** 19 items are listed in the [build notes](../../example-skills/ethics-check-sgp/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

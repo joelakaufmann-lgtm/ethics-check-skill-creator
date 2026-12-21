@@ -66,3 +66,23 @@ The limited reuse basis for these official rulings or court enactments is the go
 ## Advisory opinion review
 
 [Mississippi Ethics Commission 20-050-E](https://www.ms.gov/msec/ethics/Opinion/Document/20050.pdf) — Three statutory rulings concern public legal work, contracting authority and financial interests. Read the redacted facts in each original before using the analysis. Section II is omitted from the research copies. Bar opinions remain external.
+
+## December 20, 2026 source review
+
+**Comparison.** [Court PDF, p. 74](https://courts.ms.gov/research/rules/msrulesofcourt/rules_of_professional_conduct.pdf#page=74) — Rule 2.4 on third-party neutrals occurs in the court text and explains the 57 body headings against 56 table entries. Include 2.4 in neutral-role research and check later amendments independently.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 940 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1220 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 2342 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Mississippi Civil Rule 26](https://courts.ms.gov/research/rules/msrulesofcourt/2026-07-01%20Rules%20of%20Civil%20Procedure%20with%20Advisory%20Committee%20Notes%20(with%20Forms%206-8%20attached).pdf) — For withheld material use 26(b)(6)(A). If production has already occurred, follow the notice, retrieval and preservation provisions in (B).
+
+Rebuilt the three previously saved court compilations. The judiciary site presented an access challenge. Only the identified discovery subsection from Descrybe is included. The surrounding commentary in the connector was fragmented.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Document the notice and the basis asserted. Verify the forum’s privilege and waiver rules separately before concluding the protection survives. Check return, sequestration and sealed submission against the court PDF.

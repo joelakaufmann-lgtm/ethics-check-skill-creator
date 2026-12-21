@@ -18,6 +18,12 @@ description: >
 
 # West Virginia Legal Ethics Analyst (ethics-check-wv)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [No. 25-810](https://www.courtswv.gov/sites/default/pubfilesmnt/2026-07/25-810%20Approval%20Order.pdf) — The June 26 order and clean admission rules both show 36 months. Rule 3.2(d) measures from the general exam and Rule 4.4 from the motion application.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Board directory](https://wvodc.org/Legal-Ethics-Opinion) — Under the Board’s explanation of Rule 2.16, distinguish the effect on the hearing panel in a subsequent proceeding involving the requesting lawyer from the advisory role before the Supreme Court of Appeals. Use the chronological and subject indexes to locate the same record. Confirm the text from the scan and check later vacatur before quoting. Historical citations may point to a different rule edition. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Disciplinary Counsel opinion scans, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 This skill produces West Virginia-specific legal-ethics analysis. Every answer must be grounded in **West Virginia** authority: the West Virginia Rules of Professional Conduct, the Rules of Lawyer Disciplinary Procedure and the Rules for Admission to the Practice of Law. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate West Virginia authority where West Virginia is silent or ambiguous, and any such reliance must be flagged explicitly.

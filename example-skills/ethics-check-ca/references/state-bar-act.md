@@ -1,12 +1,12 @@
 # California · Business and Professions Code
 
-The State Bar of California · December 16, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
+The State Bar of California · December 20, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
 
 Two-column text is in reading order. Contents pages omitted. Distinguish statutory language from amendment and publisher notes. Verify current statutes at the [Legislature](https://leginfo.legislature.ca.gov/).
 
 ## State Bar Act · 2026 annual publication
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/State_Bar_Act.pdf) · PDF pages 15–148 · retrieved December 16, 2026 · original SHA-256 `da7f4a8b5e7d0c97f75560669012fdc993195f04963b0836e0df60840f83708c`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/State_Bar_Act.pdf) · PDF pages 15–148 · retrieved December 20, 2026 · original SHA-256 `da7f4a8b5e7d0c97f75560669012fdc993195f04963b0836e0df60840f83708c`
 
 **PDF page 15**
 

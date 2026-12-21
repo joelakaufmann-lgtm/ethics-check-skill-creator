@@ -1,5 +1,7 @@
 # South Korea — Regulator and bar guidance
 
+**20 December 2026.** [Updated publication check](publication-check.md). The access observations below describe the initial collection.
+
 <!-- MATERIALS STATUS (2026-12-18): verbatim MOJ and KBA guidance texts bundled; MOJ 변호사검색서비스 운영 가이드라인 annex (HWP) not converted; KBA material bundled without permission -->
 
 **Source.** This file bundles regulator and bar guidance retrieved on 2026-12-18: two Ministry of Justice (법무부) press releases (https://www.moj.go.kr/bbs/moj/182/artclList.do; each marked "공공누리 2유형" on its page), four Korean Bar Association press releases or statements (https://www.koreanbar.or.kr/pages/news/list.asp?types=3) and two KBA English explanatory publications. Method: automated download; HWPX text extracted from XML, PDF converted with pdftotext -layout, HTML by tag strip. Each section gives its own URL, date as printed and SHA-256. Binding KBA regulations (advertising, specialties, registration, discipline) are in attorneys-code.md and attorneys-admission-discipline.md. Rights: no permission obtained; publisher terms not reviewed for redistribution unless a section quotes a licence notice.

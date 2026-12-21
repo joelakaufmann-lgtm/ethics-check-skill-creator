@@ -3,15 +3,15 @@ type: Checklist
 title: Rhode Island
 description: Compare 29 numbered Panel opinions with the separate general series.
 tags: [ethics, us, complete, ri]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-ri-build-notes
+  - id: example-skills-ethics-check-ri-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-ri/BUILD-NOTES.md
     title: Rhode Island build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 016a6aee091a110bb21a1d37a15ab296dc541985b9a710e680158a59a04234c3
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 954bd9013863136308572b6a83fad8b9b9eaae7d1ace3e15819ab31b371d0ab0
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Rhode Island
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-ri](../../example-skills/ethics-check-ri/SKILL.md) · [Build notes](../../example-skills/ethics-check-ri/BUILD-NOTES.md)
 
 Conduct, admission and discipline, competence amendment, eight general opinions and 29 numbered opinions from 2025–26. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Panel subject index](https://www.courts.ri.gov/attorney-resources/Documents/EthicsIndex.pdf) — The December 10 index adds 2026-13 and 2026-14 under CLIENT FILE/PROPERTY. Read the two numbered texts before drawing a Rule 1.16 conclusion.
+
+**Source basis.** Rebuilt from six judiciary rule publications and the revised index. The 29 numbered opinions and eight general informational opinions remain separate series. Subject labels identify leads only.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-ri/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -59,3 +67,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [District of Columbia](dc.md) · [Michigan](mi.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Panel directory](https://www.courts.ri.gov/attorney-resources/Pages/Ethics-Advisory-Panel-default.aspx) — The court provides separate numbered, general and subject indexes. Search the 29 entries in numbered-2025-26.md as well as the eight general entries. Verify the series and issuer before treating two matching numbers as the same opinion.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-ri/BUILD-NOTES.md#december-20-2026-source-review)

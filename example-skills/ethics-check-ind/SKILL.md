@@ -8,7 +8,9 @@ description: >
 
 # India professional conduct
 
-**Text edition.** This skill bundles source texts collected on 2026-12-18, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-18 source review. Use anonymised hypotheticals only.
+**Text edition.** This skill bundles source texts collected on 2026-12-18 and updated on 2026-12-20, with publication leads and research instructions. Each bundled file states its publisher, edition, retrieval date and rights status. A bundled text is a dated copy. It does not establish the law in force. [Build notes](BUILD-NOTES.md) record coverage, gaps and the limits of the 2026-12-18 source review.
+
+**2026-12-20 update.** Added the May 2025 foreign-lawyer notification, including its English forms. The 2015 verification rules have a private OCR index. Domestic professional conduct amendments still need checking. Earlier access results describe the original review. Use anonymised hypotheticals only.
 
 Quote a bundled text with its edition and retrieval date, and check the official publication for later changes before giving a conclusion. Where a category is not bundled, give only the scope, missing sources and research steps.
 
@@ -33,14 +35,15 @@ Establish the conduct date, location, forum, licence, capacity, regulator, clien
 - [India (advocates) - Bar Council circulars and notices (full text) (4 documents)](references/opinions-full.md) · opinions · advocates · several publishers, each named in the file · stated for each document in the file
 - [Index of Bar Council circulars and notices](references/opinions-index.md) · opinions · advocates · Bar Council of India; Bar Council of Delhi · not applicable
 - [India (advocates) - Privilege and anti-money laundering (2 documents)](references/privilege-aml.md) · privilege-aml · advocates · Financial Intelligence Unit - India (FIU-IND), Ministry of Finance, Ministry of Finance (Department of Revenue); PDF hosted by FIU-IND · stated for each document in the file
+- [Scanned sources and page references](references/scan-index.md) · source-review · see individual records · See individual source links · Index updated 20 December 2026
+- [Registration and regulation of foreign lawyers and foreign law firms · BCI:D: 3335/2025](references/foreign-lawyers-2025.md) · admission-discipline · foreign lawyers and foreign law firms · Bar Council of India · Gazette of India, Extraordinary, Part III, section 4, No. 361, 13 May 2025, pp. 34–65
 
 Not bundled:
 
 - code · advocates: Official Bar Council of India text of the Bar Council of India Rules (Part VI, Chapter II) and all amendments after 30 September 2009; barcouncilofindia.org returned HTTP 403 and Gazette of India PDFs (egazette.gov.in) timed out Published at: https://www.barcouncilofindia.org/
 - code · advocates: Gazette of India notifications amending the Bar Council of India Rules (six WriteReadData PDFs could not be reached) Published at: https://egazette.gov.in/
-- admission-discipline · advocates: Authoritative India Code text of the Advocates Act, 1961 (script-only shell returned); a State Bar Council reproduction is bundled instead Published at: https://indiacode.gov.in/
-- admission-discipline · advocates: Bar Council of India Certificate and Place of Practice (Verification) Rules, 2015 - downloaded but image-only, no text extracted Published at: https://www.barcouncilofgujarat.org/images/ActAndRule/BCI-Cert.-and-Place-of-PracticeVerification-Rules-2015.PDF
-- admission-discipline · advocates: Reported 2025 amendment of the Bar Council of India Rules for Registration and Regulation of Foreign Lawyers and Foreign Law Firms in India; no Gazette identifier located Published at: https://egazette.gov.in/
+- admission-discipline · advocates: The India Code Act record and file identifier were located. Obtain a verified full consolidation and compare the State Bar Council copy. Published at: https://www.indiacode.nic.in/indiacode/handle/123456789/1631?view_type=browse
+- admission-discipline · advocates: Certificate and Place of Practice (Verification) Rules 2015. Scan indexed. Verify the private OCR against the original and review reuse before adding text. Published at: https://www.barcouncilofgujarat.org/images/ActAndRule/BCI-Cert.-and-Place-of-PracticeVerification-Rules-2015.PDF
 - admission-discipline · advocates: Supreme Court Advocate-on-Record registers, examination notices and lists (about 240 PDFs) kept in the private collection because they list individuals; not bundled Published at: https://www.sci.gov.in/advocate-on-record/
 - decisions · advocates: Disciplinary committee decisions of State Bar Councils and the Bar Council of India, and Supreme Court section 38 appeals; judgment searches are CAPTCHA-gated and no published series was found Published at: https://www.sci.gov.in/judgements-case-no/
 - opinions · advocates: Bar Council of India circulars, resolutions and press releases list (HTTP 403); Bar Council of Delhi circular of 08.12.2026 on promotional content on social media (HTTP 403) Published at: https://www.barcouncilofindia.org/

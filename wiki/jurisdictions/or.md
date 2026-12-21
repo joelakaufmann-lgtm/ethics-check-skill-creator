@@ -3,15 +3,15 @@ type: Checklist
 title: Oregon
 description: Check the status and reuse terms of 194 formal opinion texts.
 tags: [ethics, us, complete, or]
-generated: { by: Codex, at: 2026-12-17T06:40:25Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-or-build-notes
+  - id: example-skills-ethics-check-or-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-or/BUILD-NOTES.md
     title: Oregon build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 6401fde1301d28448b80cd5bf8968cee40d279aeca465ed242feefeba441be97
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 42225bdf202679e25638616ee8041722b93a578e1c6813e84e3b0a50bb73b323
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Oregon
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-or](../../example-skills/ethics-check-or/SKILL.md) · [Build notes](../../example-skills/ethics-check-or/BUILD-NOTES.md)
 
 The skill includes conduct, procedure, admission and licensure rules, 194 formal opinion texts and 15 withdrawn or superseded listings. Keep the full notice with each copy for informational, noncommercial use only. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[ORS chapter 40](https://www.oregonlegislature.gov/bills_laws/ors/ors040.html) — Read ORS 40.225 and 40.227 together for law practitioner communications, exceptions and evidence obtained without the client’s consent.
+
+**Source basis.** Four Bar rule publications cover conduct, procedure, admissions and licensure. The evidence text comes from the Legislature. Historical opinions from the earlier series require an independent replacement and withdrawal check.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-or/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -58,3 +66,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [South Dakota](sd.md) · [Montana](mt.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Bar publication history](https://www.osbar.org/ethics/ethicsops.html) — The publisher withdrew the 1991–2004 series as formal authority on issuing the 2005 replacements. Match the conduct date, then check the individual PDF for later revisions or withdrawal. Preserve the full publisher notice and noncommercial limits.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-or/BUILD-NOTES.md#december-20-2026-source-review)

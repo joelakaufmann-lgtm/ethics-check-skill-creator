@@ -12,6 +12,12 @@ description: >
 
 # Hawaiʻi Legal Ethics Analyst (ethics-check-hi)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Disciplinary Board order DB No. 25-8001](https://dbhawaii.org/wp-content/uploads/250712-Order-Amending-DB-Rules-22-and-8b.pdf) — The order gives June 26, 2025 for Rules 8(b) and 22. The compilation gives October 23. Check the governing date and the strikeout on page 4. Court texts remain the December 12 browser editions.
+
+Check the [court order comparison](references/order-review.md) for effective dates and differences between editions.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Trust accounting Rule 4(c)](https://www.courts.state.hi.us/wp-content/uploads/2024/09/rgta_ada.pdf#page=5) — The separate court publication measures six years from the later of completion of employment or the last account transaction. Check its record categories and amendments alongside HRPC 1.15 and RSCH 11. The separate publication remains external. Check the topic table and applicable edition before quoting.
+
 Use the Hawaiʻi Supreme Court’s rules, orders and controlling decisions for the conduct date and forum. This December 12, 2026 snapshot covers all four core categories. Separate Rules Governing Trust Accounting, Board of Bar Examiners procedures, later orders, statutes and decisions require outside verification.
 
 ## Frame the question

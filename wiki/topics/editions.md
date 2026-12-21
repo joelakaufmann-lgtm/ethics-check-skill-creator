@@ -3,15 +3,15 @@ type: Checklist
 title: Which rule edition is in the skill?
 description: Match an event to the rule compilation and later orders using a worked example.
 tags: [ethics, research, editions]
-generated: { by: Codex, at: 2026-12-18T05:02:51Z }
+generated: { by: Codex, at: 2026-12-21T17:50:08Z }
 sources:
-  - id: example-skills-downloads-needed
+  - id: example-skills-downloads-needed-20261220-release
     kind: authorised-local
     resource: ../example-skills/DOWNLOADS-NEEDED.md
     title: Outstanding U.S. sources
     pinpoint: Orders and newer compilations
-    sha256: cf6a966889e6f63b8e63f64feb2e99f4efcf788c1734c914f6a15f2e3142f863
-    last_checked: 2026-12-17
+    sha256: 039a697d1f0455e220b3bf9a9bb1d2d9935d3604367e920d32025a7d8fcf5f4f
+    last_checked: 2026-12-20
   - id: example-skills-ethics-check-md-disciplinary-procedure
     kind: authorised-local
     resource: ../example-skills/ethics-check-md/references/disciplinary-procedure.md
@@ -53,7 +53,7 @@ Which files would you open to research an event on September 15, 2026?
 |---|---|---|
 | [Colorado](../jurisdictions/co.md) | The [conduct reference](../../example-skills/ethics-check-co/references/rpc.md) lists Rule Change 2026(14) for Rule 6.5 with adoption on September 10 and an effective date of October 1. | September 15 falls between those dates. Start with Part 2’s 2023 text, trace the relevant orders in Part 1 and confirm the version then in force. The [build notes](../../example-skills/ethics-check-co/BUILD-NOTES.md) explain why coverage between the volume and the first listed order remains uncertain. |
 | [New York](../jurisdictions/ny.md) | The [July 1, 2026 rules](../../example-skills/ethics-check-ny/references/rpc.md) replace the older copy with conflicting dates. Check Rule 1.16, the advertising rules and Rule 8.4(g) against the [joint orders](../../example-skills/ethics-check-ny/references/joint-orders.md). | For September 15, check intervening amendments and the relevant department. The [2018 discipline compilation](../../example-skills/ethics-check-ny/references/disciplinary-procedure.md) omits § 1240.18(f), effective April 8, 2021. |
-| [Nevada](../jurisdictions/nv.md) | The [May 2026 build](../../example-skills/ethics-check-nv/BUILD-NOTES.md) contains [conduct rules](../../example-skills/ethics-check-nv/references/nrpc.md) through January 12, 2024 and [Supreme Court rules](../../example-skills/ethics-check-nv/references/scr.md) through August 5, 2024. | Both editions predate the event. The December source review located newer compilations. Check each publication and later orders separately, including the [trust account citations](client-funds.md). |
+| [Nevada](../jurisdictions/nv.md) | The [December rebuild](../../example-skills/ethics-check-nv/BUILD-NOTES.md) includes [conduct rules](../../example-skills/ethics-check-nv/references/nrpc.md) through October 31, 2025 and [Supreme Court rules](../../example-skills/ethics-check-nv/references/scr.md) through January 20, 2026. | Both cutoffs precede September 2026. Check intervening orders and [trust account citations](client-funds.md). The [December 3 remote practice supplement](../../example-skills/ethics-check-nv/references/remote-practice.md) and December 2027 versions postdate the event. |
 
 ## Publication and effective dates
 
@@ -74,3 +74,15 @@ The [Northern Mariana Islands](../jurisdictions/mp.md) illustrate two reasons to
 - **Conflicting citations.** Paragraph 3 of the April 2026 scoring order in the [admission reference](../../example-skills/ethics-check-mp/references/admission-discipline.md) cites 71-1(d)(2) for local essays. The 2025 compilation puts that provision at 72-1(d)(2). Retain both locators and [check for a correction](../../example-skills/ethics-check-mp/BUILD-NOTES.md).
 
 For a reusable research note, record the event date, the affected paragraph, the source edition, the orders reviewed and what remains unverified. Preserve the historical copy so the comparison can be repeated.
+
+## Check the effective clause
+
+| What changed? | Where to look |
+|---|---|
+| A compilation prints a future rule | [Illinois](../jurisdictions/il.md) preserves both versions of Rule 756. Compare the registration year with January 1, 2027. |
+| A signed order was vacated | [Virginia](../jurisdictions/va.md) flags the September 4 vacatur before the printed September 15 date. |
+| A proposal has a comment deadline | [Michigan](../jurisdictions/mi.md) separates the December 16 proposal from the governing rules on fees and trust accounts. |
+| Separate orders have different start dates | [Idaho](../jurisdictions/id.md) separates February 2027 from the full reporting periods covered by the 2028 CLE order. |
+| A publisher’s date conflicts with its own text | [Pennsylvania](../jurisdictions/pa.md) supplies Rule 222 from the adoption order. [Hawaiʻi](../jurisdictions/hi.md) preserves the conflicting dates for Board Rules 8(b) and 22. |
+
+[Compare all 50 states](../rebuild/index.md)

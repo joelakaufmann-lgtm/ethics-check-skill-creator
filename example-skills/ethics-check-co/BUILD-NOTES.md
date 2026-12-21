@@ -73,3 +73,25 @@ Rebuild this supplement separately with `python3 -I tools/build_west26.py SOURCE
 ## Advisory opinion review
 
 [Colorado Judicial Ethics Advisory Board 2025-02](https://www.coloradojudicial.gov/sites/default/files/2025-07/C.J.E.A.B.%20Ad.%20Op.%202025-02.pdf) — Compare 2025-02 and 2023-01 for prosecutorial work in the same and adjoining districts and 2022-04 for former-client assistance. These opinions apply the judicial code. A written opinion can support good faith. Verify lawyer conflicts independently.
+
+## December 20, 2026 source review
+
+**Publication.** [Rule Change 2025(29)](https://www.coloradojudicial.gov/node/15429) — The court adopted this change December 18, 2025 with effect January 1, 2026. Select amendments by effective date. For client funds read 1.15A–E and Rule Change 2024(18) alongside the historical volume.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 3311 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 3792 |
+| Safekeeping | [Rule 1.15A through 1.15E](references/rpc.md) · lines 6078, 6248, 6346, 6368, 6435 |
+
+Read subsequent orders ahead of the 2023 volume.
+
+## U.S. rebuild
+
+[Colorado Supreme Court adopted orders](https://www.coloradojudicial.gov/supreme-court/adopted-proposed-rule-changes?status_rule_change=adopted) — Use ten conduct orders with the 2023 volume. Rule Change 2026(16) covers recording proceedings from January 15, 2027. Chapter 18 still uses the archived March compilation plus 2026(15).
+
+On December 20, 2026 the primary builder matched four files byte for byte, including the original association pointer. Fresh inputs included the 2023 court rules and 17 orders. Fourteen orders feed the conduct, discipline and admission references. The [order review](references/order-review.md) also records Chapter 18 change 2026(04), Rule 255 change 2025(14) and the public access change 2026(16). The regulator returned HTTP 403 for Chapter 18, so the December 9 copy was used. The adopted list check covered the first page for later changes. It does not establish a complete join or resolve the commercial consolidation.
+
+The new table links the 67 conduct headings to their starting lines. Check Rule 1.7 against 2025(07) and Rules 1.15A and B against 2024(18). The original opinion pointer covers the Colorado Bar Association. The three later court board opinions concern judicial roles. The three fresh court opinion PDFs reproduced the combined opinion file byte for byte using the separately pinned inputs in `tools/build_west26.py`. The association series remains external.
+
+Run `python3 tools/replay.py ARCHIVE co` with the named inputs under `ARCHIVE/co/src`, then `python3 tools/build_western_refresh.py co ARCHIVE/co/src example-skills/ethics-check-co/references --check`. Keep both the dated adopted list and the archived regulator file for comparisons.

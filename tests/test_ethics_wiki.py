@@ -37,6 +37,39 @@ class EthicsWiki(unittest.TestCase):
             if note['coverage'] == 'Stub':
                 self.assertNotIn('/SKILL.md)', note['body'])
 
+    def test_history_agrees_with_published_notes_and_snapshots(self):
+        # Keep this check independent of the optional local wiki editor.
+        sidecar = wiki.WIKI / '.wiki'
+        latest = {}
+        snapshots = {}
+        for path in (sidecar / 'versions').glob('*/*.mdv'):
+            header, text = path.read_text(encoding='utf-8').split('\n', 1)
+            name = re.fullmatch(r'# wiki-version: (.+) @ \S+', header)
+            self.assertIsNotNone(name, path)
+            snapshots[path.relative_to(sidecar).as_posix()] = (name[1], sha256(text.encode()).hexdigest())
+        available = set(snapshots.values())
+        previous = None
+        for seq, line in enumerate((sidecar / 'history.jsonl').read_text(encoding='utf-8').splitlines(), 1):
+            record = json.loads(line)
+            self.assertEqual(record['seq'], seq)
+            self.assertEqual(record['prev_checksum'], previous)
+            previous = record.pop('checksum')
+            data = json.dumps(record, sort_keys=True, separators=(',', ':'), ensure_ascii=False)
+            self.assertEqual(sha256(data.encode()).hexdigest(), previous, seq)
+            name = record['note']
+            if record.get('version_file'):
+                self.assertEqual(snapshots[record['version_file']], (name, record['prior_content_sha256']))
+            if record['op'] in ('create_note', 'update_note'):
+                if name in latest:
+                    self.assertIn((name, latest[name]), available, f'Missing earlier version of {name}')
+                latest[name] = record['content_sha256']
+            else:
+                self.fail(f"Extend the history check for {record['op']}")
+        self.assertEqual(latest.keys(), self.notes.keys())
+        for name, expected in latest.items():
+            content = (wiki.WIKI / name).read_text(encoding='utf-8')
+            self.assertEqual(sha256(content.encode()).hexdigest(), expected, f'Unrecorded wiki edit to {name}')
+
     def test_broken_link_and_orphan(self):
         for path, expected in [('topics/missing.md', 'broken link'),
                                ('topics/orphan.md', 'Unreachable pages')]:
@@ -220,7 +253,15 @@ class EthicsWiki(unittest.TestCase):
                     with ZipFile(file) as archive:
                         names = archive.namelist()
                         required = ['SKILL.md', 'LICENSE.md', 'DISCLAIMER.md']
-                        if source != ROOT:
+                        if source == ROOT:
+                            required.extend([
+                                'tools/rebuild_us.py', 'tools/us_review.py',
+                                'tools/us-rebuild.csv', 'tools/us-rebuild.json',
+                                'tools/maine-attachments.csv', 'tools/maine-marks.json',
+                                'tools/oregon-notice.md',
+                            ])
+                            self.assertFalse(any(name.startswith(f'{source.name}/outputs/') for name in names))
+                        else:
                             required.append('BUILD-NOTES.md')
                         for name in required:
                             self.assertIn(f'{source.name}/{name}', names)
@@ -246,6 +287,12 @@ class EthicsWiki(unittest.TestCase):
                 self.assertIn('#/jurisdictions/nv.md', payload['index.md']['html'])
                 self.assertIn(root + 'example-skills/ethics-check-nv/SKILL.md',
                               payload['jurisdictions/nv.md']['html'])
+                for code in (n['code'] for n in self.notes.values() if len(n.get('code', '')) == 2):
+                    self.assertIn(root + f'example-skills/ethics-check-{code}/BUILD-NOTES.md#december-20-2026-source-review',
+                                  payload[f'jurisdictions/{code}.md']['html'])
+                self.assertIn('BUILD-NOTES.md#orders-and-conflicting-dates', payload['jurisdictions/nv.md']['html'])
+                self.assertIn('value="International"', html)
+                self.assertIn("international(pages[current])?'INTERNATIONAL-REVIEW.md'", html)
                 for page in payload.values():
                     for link in re.findall(r'href="([^"]+)"', page['html']):
                         if link.startswith('#/'):

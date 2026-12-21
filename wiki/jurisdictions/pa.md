@@ -3,15 +3,15 @@ type: Checklist
 title: Pennsylvania
 description: Distinguish the historical Rule 403 reservation from the later emeritus rule.
 tags: [ethics, us, complete, pa]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-pa-build-notes
+  - id: example-skills-ethics-check-pa-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-pa/BUILD-NOTES.md
     title: Pennsylvania build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 860b505f4da2acca56b7cdf7c894ecf319db571821b17d26d46ba7d1ae9d5fe6
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: a0c5ab90cf9af1ae39a1db9fa50b2a6b29d8d704407e87998b4f085a35c43210
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Pennsylvania
 document_kind: research-guide
@@ -28,7 +28,17 @@ opinions: Texts
 
 **Complete** · [ethics-check-pa](../../example-skills/ethics-check-pa/SKILL.md) · [Build notes](../../example-skills/ethics-check-pa/BUILD-NOTES.md)
 
-Chapters 71, 81, 82 and 83 of 204 Pa. Code cover conduct, IOLTA, discipline, admission and CLE through October 3, 2026. Historical advice from 1917 is included. Two Bar and four municipal opinions remain external. [Library entry](../../example-skills/README.md)
+Chapters 71, 81, 82 and 83 of 204 Pa. Code cover conduct, IOLTA, discipline, admission and CLE in a snapshot labeled October 3, 2026 with omissions. Historical advice from 1917 is included. Two Bar and four municipal opinions remain external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Supreme Court No. 266](https://www.pacourts.us/assets/opinions/Supreme/out/Order%20Entered%20-%20106677180346758148.pdf?cb=1) — The archived Chapter 83 omits Rule 222. Read the new judicial-service rule and verify related changes to 102, 201 and 219 before relying on that chapter.
+
+**Source basis.** Archived code, five court orders and a new Rule 222 attachment. Historical opinion checked separately.
+
+[Court orders](../../example-skills/ethics-check-pa/references/court-orders.md) · [All state rebuilds](../rebuild/index.md)
+
+> **Open question.** Does a later consolidation incorporate all the related amendments? Compare Rules 102, 201 and 219 with the orders.
 
 ## What to verify
 
@@ -72,3 +82,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Connecticut](ct.md) · [Wisconsin](wi.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Rule 403 history](https://www.pacodeandbulletin.gov/secure/pacode/data/204/chapter83/s403.html) — The emeritus rule was adopted May 9, 2018 and the July 2023 amendment took effect September 1, 2023. An older reservation cannot answer a later application. Check (i) and Pa.R.C.L.E. 105(d) for education requirements.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-pa/BUILD-NOTES.md#december-20-2026-source-review)

@@ -132,3 +132,30 @@ The [Kentucky Judicial Ethics Committee](https://www.kycourts.gov/Courts/Judicia
 ## Source recovery
 
 [Kentucky Supreme Court Order 2009-05, § XXII, p. 75](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/200905.pdf#page=75) — The order deleted SCR 3.130(2.2). A March 2024 quotation supplies the five paragraphs of Rule 1.15. Verify that edition and the separate Rule 5.8 copy before applying either. Keep the scheduled July 2027 renumbering separate.
+
+## December 20, 2026 source review
+
+**Publication.** [Order 2026-42](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=71) — Check the transition from SCR 3.130 to 3.06 before citing 5.8. The order uses future numbering for July 1, 2027. Until then keep the 2024 quotation of 1.15 separate from the undated connector extracts. The court compilation remains unconfirmed.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [SCR 3.130(1.6)](references/rpc.md) · line 206 |
+| Current clients | [SCR 3.130(1.7)](references/rpc.md) · line 224 |
+| Safekeeping | [SCR 3.130(1.15)](references/safekeeping.md) · line 3 |
+
+Connector text for 1.6 and 1.7. Dated quotation for 1.15.
+
+## U.S. rebuild
+
+[Order 2026-42, p. 36](https://www.kycourts.gov/Courts/Supreme-Court/Supreme%20Court%20Orders/202642.pdf#page=36) — The July 2027 order moves definitions to 3.01.030 while using 3.06(1.0) for general material. Check the 66-rule table before renumbering. Current connector texts remain unconfirmed.
+
+### Publication checks · December 20, 2026
+
+- All nine earlier references rebuilt byte for byte. The [transition table](references/transition.md) maps every item 20–85 in the court order to the 64 numbered conduct records and the two separate texts for 1.15 and 5.8. Item 19, pp. 31–32, deals with the general material separately. Confirmed the definitions heading on the published page 36. Check the order’s July 1, 2027 effective date and any intervening orders before using a destination.
+- The build also checks seven selected admission and five discipline records. It retains 385 Bar links, judicial review of E-423 and E-435, historical judicial ethics advice and the JE-101 recusal decision. The connector omits Commentary. Check safekeeping against the current compilation and court action before treating any Bar opinion as current.
+
+### Reproduction
+
+Use the 65 `3.130_*.json` originals, the twelve `ky*.json` rule inputs of `build_central26.py`, `5.8.json`, `e458.pdf`, `202642.pdf`, `c2127431.pdf`, `c5444615.pdf`, `kentucky.json` and `kyje101.pdf`. The existing `build_practice12.py` generator reads `as104.html.txt`, `parisi.html.txt` and `pene.html.txt` before yielding the Kentucky decision. Retain these three archived support inputs. No territorial text is included.
+
+Use a dedicated input folder containing those sources only. The builder checks the SHA-256 inventory of relative filenames and file digests. Run `python3 -I tools/build_southeast_refresh.py ky INPUT example-skills/ethics-check-ky/references --check` with Poppler available. To stage a new copy, omit `--check` and supply a new destination.

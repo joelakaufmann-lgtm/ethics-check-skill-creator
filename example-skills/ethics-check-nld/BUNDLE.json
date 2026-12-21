@@ -155,14 +155,29 @@
    "rights": "Rights: no permission obtained; publisher terms not reviewed for redistribution.",
    "status": "bundled",
    "bytes": 466034
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "advocaten",
+   "title": "Gedragsregel 3 · Confidentiality commentary",
+   "publisher": "Nederlandse orde van advocaten",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://www.advocatenorde.nl/nieuws/toelichting-bij-gedragsregel-3-vertrouwelijkheid-wijzigt-1-januari-2025",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 711,
+   "sha256_file": "8c5713efd2c352a3868ec9853c3a8ecb228b4abbb8e360fae61d9cb02dc8d4aa"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "advocaten",
-   "what": "Amended toelichting to Gedragsregel 3 (Vertrouwelijkheid) and Gedragsregel 9 (kenbare hoedanigheid), in force 1 January 2025: linked PDFs returned HTTP 404",
-   "where": "https://www.advocatenorde.nl/voor-advocaten/wet-en-regelgeving/gedragsregels/gedragsregels-advocatuur"
+   "what": "Obtain the complete revised explanations to rules 3 and 9. The Dutch Bar announcement supplies a locator for rule 3.",
+   "where": "https://www.advocatenorde.nl/nieuws/toelichting-bij-gedragsregel-3-vertrouwelijkheid-wijzigt-1-januari-2025"
   },
   {
    "category": "privilege-aml",
@@ -200,5 +215,7 @@
    "what": "wetten.overheid.nl refused automated access (browser challenge); Advocatenwet, Wwft and others were taken from the official BWB repository instead",
    "where": "https://wetten.overheid.nl/BWBR0002093/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The Dutch Bar announcement identifies the revised explanation to rule 3 and its effective date. The full amendments remain outstanding."
 }

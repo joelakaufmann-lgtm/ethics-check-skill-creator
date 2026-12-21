@@ -1,28 +1,28 @@
 ---
 type: Checklist
-title: "South Africa"
-description: "Since 1 November 2018 the South African Legal Practice Council (LPC) has regulated attorneys and advocates under the Legal Practice Act 28 of 2014."
+title: South Africa
+description: Since 1 November 2018 the South African Legal Practice Council (LPC) has regulated attorneys and advocates under the Legal Practice Act 28 of 2014.
 tags: [ethics, international, text-edition, zaf]
-generated: { by: Claude, at: 2026-12-18T00:00:00Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-zaf-build-notes
+  - id: example-skills-ethics-check-zaf-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-zaf/BUILD-NOTES.md
-    title: "South Africa build notes"
+    title: South Africa build notes
     pinpoint: Sources, edition and coverage
-    sha256: 100c32dbba8310960f672f37ad24ac41747cfb1bbae925b3792a13f6f2a8a8ba
-    last_checked: 2026-12-18
+    sha256: cbb266fbf842f88f831126eaf8bc8c32457c93342d337f7bace619e4b6d10343
+    last_checked: 2026-12-20
   - id: references-international-zaf
     kind: authorised-local
     resource: ../references/international/zaf.md
-    title: "South Africa profile"
+    title: South Africa profile
     pinpoint: Scope and professional references
     sha256: 34567c2ce465f038a28177e1187a3bb5255c86da5c2d73c6b7b05b07df57b07e
     last_checked: 2026-12-18
 practice_area: professional-responsibility
-jurisdiction: "South Africa"
+jurisdiction: South Africa
 document_kind: research-guide
-trigger: "Since 1 November 2018 the South African Legal Practice Council (LPC) has regulated attorneys and advocates under the Legal Practice Act 28 of 2014."
+trigger: Since 1 November 2018 the South African Legal Practice Council (LPC) has regulated attorneys and advocates under the Legal Practice Act 28 of 2014.
 origin: seeded
 code: zaf
 coverage: Text edition
@@ -51,7 +51,7 @@ Since 1 November 2018 the South African Legal Practice Council (LPC) has regulat
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** Added R. 3779 and checked three conduct amendments and the AML commencement proclamation against Gazette images. See the amendment table before reading the 2019 code. Check the dated publication and its reuse terms before relying on a copy.
 
 - [South Africa: Legal Practice Act, Regulations and LPC Rules (admission, enrolment, discipline)](../../example-skills/ethics-check-zaf/references/admission-discipline.md) · admission-discipline · attorneys; advocates
 - [South Africa: Artificial intelligence and legal practice](../../example-skills/ethics-check-zaf/references/ai.md) · ai · attorneys; advocates
@@ -64,6 +64,8 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [South Africa: index of LPC notices, LSSA advisories and Risk Alert Bulletins](../../example-skills/ethics-check-zaf/references/opinions-index.md) · opinions · attorneys; advocates
 - [South Africa: Anti-money laundering (FIC Act) and legal professional privilege (part 1)](../../example-skills/ethics-check-zaf/references/privilege-aml-1.md) · privilege-aml · attorneys; advocates
 - [South Africa: Anti-money laundering (FIC Act) and legal professional privilege (part 2)](../../example-skills/ethics-check-zaf/references/privilege-aml-2.md) · privilege-aml · attorneys; advocates
+- [Legal Practice Act · Amendment of Regulations, R. 3779](../../example-skills/ethics-check-zaf/references/regulations-3779.md) · admission-discipline · attorneys and advocates
+- [South Africa · Amendments to read with the original instruments](../../example-skills/ethics-check-zaf/references/publication-check.md) · source-review · attorneys and advocates
 
 **Not bundled.** 8 items are listed in the [build notes](../../example-skills/ethics-check-zaf/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

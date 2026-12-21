@@ -12,6 +12,12 @@ description: >
 
 # Oklahoma Legal Ethics Analyst (ethics-check-ok)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Title 12, section 2502](https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os12.pdf) — Check the public agency exception in subsection D and the waiver conditions in E. Keep the evidence statute separate from professional confidentiality.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [OSCN Rule 1.15](https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=493000) — Paragraphs (a)–(g) matched the Foundation copy after normalizing spacing and apostrophes. Check (f) for restricted funds. The court history lists 2022 OK 82 effective January 1, 2023. Paragraphs (h) onward and the two full appendices still need comparison. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Oklahoma Supreme Court amendment to Rule 6.2A, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Oklahoma Legal Ethics Advisory Panel rules and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

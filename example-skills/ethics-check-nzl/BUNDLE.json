@@ -34,29 +34,35 @@
    "file": "references/client-money.md",
    "category": "client-money",
    "profession": "lawyers",
-   "title": "Trust account provisions and Law Society trust account guidance — not retrieved",
-   "publisher": "Parliamentary Counsel Office (New Zealand Legislation); New Zealand Law Society",
-   "url": "https://www.legislation.govt.nz/act/public/2006/0001/latest/whole.html ; https://www.lawsociety.org.nz/professional-practice/legal-practice/trust-account-management/",
-   "edition": "not stated",
+   "title": "Lawyers and Conveyancers Act (Trust Account) Regulations 2008",
+   "publisher": "New Zealand Parliamentary Counsel Office",
+   "url": "https://legislation.govt.nz/secondary-legislation/pco-drafted/2008/183/en/latest/",
+   "edition": "Version as at 1 July 2022",
    "language": "English",
-   "sha256_original": "none",
-   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
-   "status": "status-note",
-   "bytes": 2670
+   "sha256_original": "84bc7f19936c6429320254045962cb1deb41af0eb317572b80a70073cee9995c",
+   "rights": "NZ legislation · Copyright Act 1994, s 27",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "ff3fd4344553e87bb14c7194b942bd8f907c30b33ef414420cfc854bf42e636c",
+   "bytes": 56959,
+   "sha256_file": "2d4589b488d2eb4169467dedf49f1da7a3ceaf5ed177fbdbe26bdbbe18b273af"
   },
   {
    "file": "references/code.md",
    "category": "code",
    "profession": "lawyers",
-   "title": "Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008 — not retrieved",
-   "publisher": "Parliamentary Counsel Office (New Zealand Legislation); New Zealand Law Society",
-   "url": "https://www.legislation.govt.nz/regulation/public/2008/0214/latest/whole.html",
-   "edition": "not stated",
+   "title": "Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008",
+   "publisher": "New Zealand Parliamentary Counsel Office",
+   "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/latest/",
+   "edition": "Reprint as at 1 July 2021",
    "language": "English",
-   "sha256_original": "none",
-   "rights": "no permission obtained; publisher terms not reviewed for redistribution",
-   "status": "status-note",
-   "bytes": 2404
+   "sha256_original": "7160d6d4001a0b06983a7d43dc44d465cbdc6464279fc460c3fd0eab741a6d34",
+   "rights": "NZ legislation · Copyright Act 1994, s 27",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "beff4185131f522f5729171a429c114d200f24f19e7eb1efac2b540a437245da",
+   "bytes": 121266,
+   "sha256_file": "f0337b2244bf3da4ff4f343e97ad8978e7a1f1197c957077723b67107d77ea22"
   },
   {
    "file": "references/decisions-full-1.md",
@@ -267,15 +273,94 @@
    "rights": "no permission obtained; publisher terms not reviewed for redistribution",
    "status": "bundled",
    "bytes": 530202
+  },
+  {
+   "file": "references/lawyers-act.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Lawyers and Conveyancers Act 2006",
+   "publisher": "New Zealand Parliamentary Counsel Office",
+   "url": "https://www.legislation.govt.nz/act/public/2006/1/en/latest/",
+   "edition": "Version as at 1 October 2026",
+   "language": "English",
+   "sha256_original": "7c0990affcefc06829733981aa27faa4b78fcf978e251424c01cdfeebb469444",
+   "rights": "NZ legislation · Copyright Act 1994, s 27",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "80b1e0ed53d3220a9e1557e12c912d3b4b03fb5822eb39af57304e8b1d5fd71e",
+   "bytes": 631641,
+   "sha256_file": "52cba7eb88f267bad39a9993f632023cc8042a772d3478d699b19a2a8da73235"
+  },
+  {
+   "file": "references/practice-rules.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008",
+   "publisher": "New Zealand Parliamentary Counsel Office",
+   "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/188/en/latest/",
+   "edition": "Version as at 1 March 2023",
+   "language": "English",
+   "sha256_original": "2352fed955f6f90c485444fa21153dd57717dfd83b03b0ce8ec951444671e0d7",
+   "rights": "NZ legislation · Copyright Act 1994, s 27",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "f4fb841cad23e2e2dbead1d3ea1b5c5e4936a01559499e09d6d645227d971904",
+   "bytes": 32856,
+   "sha256_file": "f3ac9053c43593da29bec181ab0a306f23a6f2495ad0d9d4dc2ef0df0c77b431"
+  },
+  {
+   "file": "references/aml-act.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Anti-Money Laundering and Countering Financing of Terrorism Act 2009",
+   "publisher": "New Zealand Parliamentary Counsel Office",
+   "url": "https://www.legislation.govt.nz/act/public/2009/35/en/latest/",
+   "edition": "Version as at 1 July 2026",
+   "language": "English",
+   "sha256_original": "d5fcd90aac99241fe9f9250fec9a78e2681e83d4229e340d43c6c7ddc7a68365",
+   "rights": "NZ legislation · Copyright Act 1994, s 27",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "a3009dbfcdae91f97063ac0f58f61b44963861bd1363b6b07c306aa1c09ac665",
+   "bytes": 368580,
+   "sha256_file": "9dd05caa9b29e3f799cfe75637ef6a3e3b46148851e836afddb38807b9db557e"
+  },
+  {
+   "file": "references/evidence-act.md",
+   "category": "privilege-aml",
+   "profession": "lawyers",
+   "title": "Evidence Act 2006",
+   "publisher": "New Zealand Parliamentary Counsel Office",
+   "url": "https://www.legislation.govt.nz/act/public/2006/69/en/latest/",
+   "edition": "Version as at 23 September 2026",
+   "language": "English",
+   "sha256_original": "304e39976d4ec25822d2d6e47d01d18e88eaccbeb79a0aa699d809787e410db5",
+   "rights": "NZ legislation · Copyright Act 1994, s 27",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "e8bbd7f6db10812a3909bd61b51af1f6917ffead7835abc48ab1d48ff3aa5b18",
+   "bytes": 339276,
+   "sha256_file": "7b5d07e05709136f1f4b4cab3f0e7067d6e0a01faa97ac47cd026e69606a3dc4"
+  },
+  {
+   "file": "references/complaints-regulations.md",
+   "category": "admission-discipline",
+   "profession": "lawyers",
+   "title": "Lawyers and Conveyancers Act (Lawyers: Complaints Service and Standards Committees) Regulations 2008",
+   "publisher": "New Zealand Parliamentary Counsel Office",
+   "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/186/en/latest/",
+   "edition": "Version as at 10 July 2026",
+   "language": "English",
+   "sha256_original": "6ade8febc73157bb3e097e30e41cff6525fc5ce8b255f0bb34dce2acd43975e6",
+   "rights": "NZ legislation · Copyright Act 1994, s 27",
+   "status": "bundled",
+   "retrieved": "2026-12-20",
+   "sha256_text": "da3fc9647aed7df855cbfe3b20369d1d46cb1705fd6d69d8e2db6c6598228dbb",
+   "bytes": 25207,
+   "sha256_file": "58693e187ba569e328fc16e1acfbdb49cda31243b9b5d31efd084a4fa90323cf"
   }
  ],
  "gaps": [
-  {
-   "category": "code",
-   "profession": "lawyers",
-   "what": "Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008, full text (legislation.govt.nz returned HTTP 202 with an empty body)",
-   "where": "https://www.legislation.govt.nz/regulation/public/2008/0214/latest/whole.html"
-  },
   {
    "category": "code",
    "profession": "lawyers",
@@ -285,8 +370,8 @@
   {
    "category": "admission-discipline",
    "profession": "lawyers",
-   "what": "Lawyers and Conveyancers Act 2006 full text (HTTP 202 empty body); Practice Rules, Complaints Service and Standards Committees Regulations and Disciplinary Tribunal regulations (no official URL seen in saved pages)",
-   "where": "https://www.legislation.govt.nz/act/public/2006/0001/latest/whole.html"
+   "what": "Obtain the separate Disciplinary Tribunal regulations. The Standards Committees regulations address a different stage.",
+   "where": "https://www.legislation.govt.nz/regulation/public/2008/0184/latest/versions.aspx"
   },
   {
    "category": "admission-discipline",
@@ -299,12 +384,6 @@
    "profession": "lawyers",
    "what": "LCDT annual reports before 2024 and LCRO annual reports before 2024 (listed on the LCDT page; earlier guessed URLs returned 404; not downloaded)",
    "where": "https://www.justice.govt.nz/tribunals/lawyers-and-conveyancers/lc-disciplinary-tribunal/about/"
-  },
-  {
-   "category": "client-money",
-   "profession": "lawyers",
-   "what": "Trust account provisions of the Lawyers and Conveyancers Act 2006 and the Lawyers and Conveyancers Act (Trust Account) Regulations 2008 (HTTP 202 empty body; no regulations URL seen)",
-   "where": "https://www.legislation.govt.nz/act/public/2006/0001/latest/whole.html"
   },
   {
    "category": "client-money",
@@ -357,8 +436,8 @@
   {
    "category": "privilege-aml",
    "profession": "lawyers",
-   "what": "Evidence Act 2006 privilege provisions; AML/CFT Act 2009 and regulations; 2026 amending Acts (legislation.govt.nz returned HTTP 202 with an empty body)",
-   "where": "https://www.legislation.govt.nz/act/public/2009/0035/latest/DLM2140720.html"
+   "what": "Check separate AML/CFT regulations and the commencement of 2026 amending Acts against both bundled Acts.",
+   "where": "https://www.legislation.govt.nz/"
   },
   {
    "category": "privilege-aml",
@@ -383,5 +462,7 @@
    "what": "The texts of [2023] NZLCRO 027 and [2023] NZLCRO 081 (LCRO 42/2022), which name the lawyer, are withheld. Both are listed in decisions-index.md.",
    "where": "https://www.justice.govt.nz/tribunals/lawyers-and-conveyancers/legal-complaints-review-officer/"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "Seven official texts now cover conduct, trust accounts, the principal Act, practice, complaints, evidence and AML/CFT. Check the separate implementing regulations."
 }

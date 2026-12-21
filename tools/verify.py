@@ -250,7 +250,10 @@ for d in skills:
             fail(f'{d}: {error}')
         continue
     required = ['opinions-index.md', 'opinions-full.md', 'disciplinary-procedure.md']
-    required += ['nrpc.md', 'scr.md'] if d == 'ethics-check-nv' else ['rpc.md', 'admission-discipline.md']
+    if d == 'ethics-check-nv':
+        required += ['nrpc.md', 'scr.md', 'privilege.md', 'remote-practice.md', 'resources.md']
+    else:
+        required += ['rpc.md', 'admission-discipline.md']
     for name in required:
         path = os.path.join(ref, name)
         if not os.path.isfile(path) or not Path(path).read_text(encoding='utf-8').strip():

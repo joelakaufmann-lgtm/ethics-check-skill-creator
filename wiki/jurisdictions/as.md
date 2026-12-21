@@ -3,15 +3,15 @@ type: Checklist
 title: American Samoa
 description: Separate HCR 104 and the incorporated ABA edition from LSC restrictions on funded work.
 tags: [ethics, us, complete, as]
-generated: { by: Codex, at: 2026-12-17T15:02:24Z }
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
 sources:
-  - id: example-skills-ethics-check-as-build-notes
+  - id: example-skills-ethics-check-as-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-as/BUILD-NOTES.md
     title: American Samoa build notes
     pinpoint: Sources, edition and coverage
-    sha256: ffb089b5bbe61b77c0698005e660e8ef69d646819f385a554912187600a01c7d
-    last_checked: 2026-12-17
+    sha256: 650e4659f78162b5d95652e74117f1df1d71d3b070c5907e5a4885b5d584d48a
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: American Samoa
 document_kind: research-guide
@@ -77,3 +77,9 @@ The following checks record earlier searches. [Review all five updated skills](.
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Northern Mariana Islands](mp.md)
+
+## December 20, 2026 source review
+
+**Publication.** [High Court Rule 104](https://asbar.org/high-court-rules/) — The published text names the ABA Model Rules without a dated edition. Check the incorporating authority for the event date. Legal Services Corporation advice on a funded program does not resolve the local edition.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-as/BUILD-NOTES.md#december-20-2026-source-review)

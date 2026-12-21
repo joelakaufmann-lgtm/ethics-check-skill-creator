@@ -32,3 +32,23 @@ Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_oh.py`, `tools/
 - Opinion sections: 465; index rows: 467 (the two extra are the opinions with no text).
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: a line-by-line comparison of extracted text against the PDFs. Layout extraction can misplace footnotes and multi-column text; read the official PDF when exact wording matters.
+
+## December 20, 2026 source review
+
+**Publication.** [Board status list](https://ohioadvop.org/advisory-opinion-status/) — The list remains dated April 30, 2025. It treats 87-002 as former judicial code material and links withdrawal of 93-009 to 2017-8. Neither missing opinion has a verified body here. Do not infer present status from a missing flag.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 1410 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1750 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 3756 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[2026-Ohio-3835](https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-Ohio-3835.pdf) — Gov.Bar VI(4)(D) was adopted in August 2026 for July 1, 2027. The action did not approve the accompanying proposal for (C).
+
+Both Supreme Court compilations were rebuilt. The civil selection retains the separately identified staff notes. The archive still lacks the texts for 1987-02 and 2017-08.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Distinguish the September 30 publication from the effective date. For inadvertently produced materials, read Civ.R. 26(B)(6)(b) and check the governing privilege and waiver law independently.

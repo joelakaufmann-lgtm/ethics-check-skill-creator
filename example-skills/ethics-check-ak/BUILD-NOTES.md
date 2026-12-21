@@ -87,3 +87,23 @@ The Bar’s reserved rights remain unresolved. This check used the preserved lin
 ## Opinion source review
 
 [Alaska Commission on Judicial Conduct 2019-01](https://acjc.alaska.gov/docs/WEBav2019-01.pdf) — Distinguish personal representation from agency affiliation when a public defender joins the bench. Compare 2004-01 on pro bono recruitment. Rule 19 protects the requesting judge in Commission proceedings under specific conditions.
+
+## December 20, 2026 source review
+
+**Comparison.** [Court rules, pp. 33–34](https://courts.alaska.gov/rules/docs/prof.pdf#page=33) — Rule 1.15(a) matches the saved five-year period after termination. Opinion coverage remains a separate question. The four unmatched topical labels are 2001-1, 2022-1, 2023-1 and 76-4. Preserve the exact spelling until the original PDFs resolve possible numbering variants. The 148 topical labels do not establish four additional issued texts.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 1299 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1779 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 4036 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Evidence Rule 503](https://courts.alaska.gov/rules/docs/ev.pdf) — For a joint representation, test the joint-client exception before claiming privilege. Check Civil Rule 26 separately for discovery and expert material.
+
+The two court compilations yielded all 58 conduct and 77 bar headings. The additional extracts read each PDF column in sequence. The 144 opinion records remain a separate search aid.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Identify the client, representative and recipient of each communication. Compare confidentiality under Rule 1.6 with the parties and dispute covered by Rule 503(d). Use the separate family procedure for divorce and separation disclosures.

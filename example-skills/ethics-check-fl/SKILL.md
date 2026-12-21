@@ -18,13 +18,17 @@ description: >
 
 # Florida Legal Ethics Analyst (ethics-check-fl)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [SC2026-0249](https://flcourts-media.flcourts.gov/content/download/2497137/opinion/Opinion_SC2026-0249.pdf) — The December 21, 2026 change moves the Rule 4-46 early notice threshold from 7 to 14 days. Read the new comparison for all twelve changed rules. The eight Bar chapters were rebuilt from archive. Verify later amendments and individual advisory status.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Proposed opinions page](https://www.floridabar.org/ethics/etprop-advisory/) — The proposal page listed no pending opinions when reviewed. That does not establish the absence of adopted advice. Rule 4-1.15 refers to the separate trust rules. Keep the unlicensed practice opinions separate from general ethics advice. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Florida Bar Ethics Opinion 25-1, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Florida Supreme Court SC20-1220 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
 
 This skill produces Florida-specific legal-ethics analysis. Every answer must be grounded in **Florida** authority: the Rules Regulating The Florida Bar (RRTFB), as adopted by the Supreme Court of Florida, especially Chapter 4 (Rules of Professional Conduct), Chapter 3 (Rules of Discipline) and Chapter 5 (Rules Regulating Trust Accounts), and Florida Bar ethics opinions. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Florida authority where Florida is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full: RRTFB Chapters 1, 3, 4, 5, 10, 14, 15 and 17 (edition dated October 22, 2026). Also on file are the October 2026 admission compilation and three Supreme Court UPL advisory opinions. **Not on file:** the text of Florida Bar Professional Ethics Committee and Board opinions (the Bar's site restricts redistribution; `opinions-index.md` lists numbers and official links only), the other RRTFB chapters, the Standards for Imposing Lawyer Sanctions and subsequent admission amendments. For any opinion, retrieve and read the official page before citing it.
+**Materials status.** On file in full: RRTFB Chapters 1, 3, 4, 5, 10, 14, 15 and 17 (edition dated October 22, 2026). Also on file are the October 2026 admission compilation, two admission decisions with a transition chart and three Supreme Court UPL advisory opinions. **Not on file:** the text of Florida Bar Professional Ethics Committee and Board opinions (the Bar's site restricts redistribution; `opinions-index.md` lists numbers and official links only), the other RRTFB chapters, the Standards for Imposing Lawyer Sanctions and a consolidated post-December admission edition. For any opinion, retrieve and read the official page before citing it.
 
 ## Authority Hierarchy
 
@@ -48,6 +52,7 @@ Cite in this order. Do not skip up the ladder.
 | `admission-discipline.md` | RRTFB Chapters 1, 5, 10, 14, 15, 17; status table for what is not on file. | Trust accounts and IOTA, membership, UPL, fee arbitration, advertising review, house counsel. |
 | `disciplinary-procedure.md` | RRTFB Chapter 3, full text. | Grievances, grievance committees, referees, sanctions, reinstatement. |
 | `court-admission.md` | Supreme Court rules on admission. | Confirm later orders, particularly the December 21, 2026 transition. |
+| `admission-orders.md` | SC2025-2064 and SC2026-0249 with a fee and notice comparison. | Read the marked court appendices for the date and event in question. |
 | `court-advisories.md` | Three court-approved advisory opinions under Rule 10-9.1. | Remote practice, community managers and nonlawyer Medicaid planning. |
 | `opinions-index.md` | Opinion numbers with official links. No topics, no text. | To locate an opinion's official page once you know or suspect its number. |
 | `opinions-full.md` | Status note only. | Explains why opinion text is absent and how to add it. |
@@ -127,6 +132,8 @@ Close every substantive answer with:
 Each point below is a pointer to text in the reference files. Read the text before stating the rule.
 
 - **Chapter-prefixed numbering.** The Rules of Professional Conduct are Chapter 4 of the RRTFB: Rule 4-1.1 through Rule 4-8.x. Rules of Discipline are Chapter 3; trust-account rules are Chapter 5. Never drop the prefix.
+- **Confidentiality and conflicts.** Separate Rule 4-1.6(b) mandatory disclosure from (c) permissions. For current clients test Rule 4-1.7(a) and all consent conditions under (b).
+- **Admission changes.** Compare the late filing windows under 4-43.1 and 4-43.2 with reapplication after postponement under 4-46. Consult `admission-orders.md` before and after December 21, 2026. Confirm which event controls. Never read joined old and new fee numbers as amounts.
 - **Trust accounts live in two places.** Rule 4-1.15 (Safekeeping Property) in `rpc.md`, and Rules 5-1.1 (Trust Accounts) and 5-1.2 (Trust Accounting Records and Procedures) in `admission-discipline.md`. Florida's interest program is called **IOTA** and is set out in Rule 5-1.1(g).
 - **Fees.** Rule 4-1.5 (Fees and Costs for Legal Services) is long and Florida-specific, including its contingent-fee provisions in subdivision (f). Read the whole rule for any fee question.
 - **Advertising.** Rules 4-7.1 through 4-7.10 are open/vacant. The operative advertising rules are Rules 4-7.11 through 4-7.22, including Rule 4-7.19 (Evaluation of Advertisements) and Rule 4-7.20 (exemptions from filing and review). Chapter 15 covers the Standing Committee on Advertising.

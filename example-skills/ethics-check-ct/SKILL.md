@@ -18,6 +18,10 @@ description: >
 
 # Connecticut Legal Ethics Analyst (ethics-check-ct)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Bar Examining Committee regulations](https://ctbaradmissions.jud.ct.gov/regulations) — Use the new [regulations file](references/bar-examiners.md) with the 2026 Practice Book. Check the August 17, 2026 education amendment and separate the January 1, 2027 discipline changes from the March 1, 2027 examination changes. The Practice Book was rebuilt from an archive.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Office of State Ethics 2025-3](https://portal.ct.gov/-/media/ethics/advisory_opinions/2025/advisory-opinion-no-2025-3.pdf?hash=E1BFCBC386C0797A0B0A1B9C30994EC0&rev=9dceed3d7cfa416692fc584758aee8d8#page=1) — The September 18, 2025 date and subjects of private mediation and drafting agree with the index. Use the saved 2026 Practice Book and check the later publication notices. For outside work separate Rules 1.7 and 1.11 from state public ethics rulings 2013-2, 2014-7 and 2025-3. The court compilation could not be reconfirmed online. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Connecticut Bar Informal Opinion 25-4, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Connecticut Bar Informal Opinion 24-1 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.
@@ -26,7 +30,7 @@ description: >
 
 This skill produces Connecticut-specific legal-ethics analysis. Every answer must be grounded in **Connecticut** authority: the Connecticut Rules of Professional Conduct and Chapter 2 (Attorneys) of the Superior Court rules, both as printed in the Official 2026 Connecticut Practice Book. ABA Model Rules, Restatement sections, and other states' authorities are used only to illuminate Connecticut authority where Connecticut is silent or ambiguous, and any such reliance must be flagged explicitly.
 
-**Materials status.** On file in full, from the Official 2026 Connecticut Practice Book: the Rules of Professional Conduct with Preamble, Scope and Commentaries; Practice Book Chapter 2, Sections 2-1 through 2-83. Amendments to Sections 2-36, 2-38 and 2-47 adopted June 11, 2026, to take effect January 1, 2027, are not shown. **Public-service opinions only.** Three Citizens’ Ethics Advisory Board rulings on government lawyers, representation and outside practice. **Not on file:** bar-association opinions and advertising opinions, the Bar Examining Committee's regulations, the rest of the Practice Book, the General Statutes, and case law.
+**Materials status.** On file in full, from the Official 2026 Connecticut Practice Book: the Rules of Professional Conduct with Preamble, Scope and Commentaries; Practice Book Chapter 2, Sections 2-1 through 2-83. Amendments to Sections 2-36, 2-38 and 2-47 adopted June 11, 2026, to take effect January 1, 2027, are not shown. **Admissions.** Read the separate Bar Examining Committee regulations and distinguish the March 2027 changes. **Public-service opinions only.** Three Citizens’ Ethics Advisory Board rulings on government lawyers, representation and outside practice. **Not on file:** bar-association opinions and advertising opinions, the rest of the Practice Book, the General Statutes, and case law.
 
 ## Authority Hierarchy
 
@@ -48,6 +52,7 @@ Cite in this order. Do not skip up the ladder.
 |---|---|---|
 | `rpc.md` | Rules of Professional Conduct, full text with Preamble, Scope, history notes and Commentaries. | Always when a rule is implicated. |
 | `admission-discipline.md` | Practice Book Chapter 2 section list and Secs. 2-1 through 2-28B. | Admission, pro hac vice (Sec. 2-16), authorized house counsel (Sec. 2-15A), registration and clients' funds (Sec. 2-27), MCLE (Sec. 2-27A), advertising filings (Secs. 2-28A, 2-28B). |
+| `bar-examiners.md` | Bar Examining Committee Articles I–X and dated notices. | Read Article VI with Chapter 2 for character and fitness. Verify amendments and effective dates. |
 | `disciplinary-procedure.md` | Practice Book Secs. 2-29 through 2-83. | Complaints, grievance panels, Statewide Grievance Committee, sanctions, presentments, interim suspension, reinstatement, client security fund. |
 | `opinions-index.md` | Three public-service rulings, sources and reliance limits. | Government practice or transitions. |
 | `opinions-full.md` | Three Citizens’ Ethics Advisory Board rulings on government lawyers, representation and outside practice. | Check the public ethics statute and the published decision before reliance. |

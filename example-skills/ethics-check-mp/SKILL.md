@@ -17,6 +17,8 @@ description: >
 
 # Northern Mariana Islands Legal Ethics Analyst (ethics-check-mp)
 
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Judiciary adoption notice](https://www.nmijudiciary.gov/news/supreme-court-issues-new-rule-on-lawyer-assistance-program) — The Judiciary reports adoption of Rule 5(d) in February 2026. The 2015 text stops at (c). Verify the signed order before describing the scope of lawyer assistance confidentiality. Rule 3(1) requires a separate incorporation check. Check the topic table and applicable edition before quoting.
+
 **Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for Legal Services Corporation, Office of Legal Affairs 2013-007. Check the scope, dates and remaining gaps before citing the material.
 
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Northern Mariana Islands Rule 5(d) adoption notice, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.

@@ -3,15 +3,15 @@ type: Checklist
 title: Indiana
 description: Match all 13 Commission opinions and distinguish the separate ISBA series.
 tags: [ethics, us, complete, in]
-generated: { by: Codex, at: 2026-12-17T05:58:45Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-in-build-notes
+  - id: example-skills-ethics-check-in-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-in/BUILD-NOTES.md
     title: Indiana build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 752e192b07a2c5e742ebb9cd7b33638a010bcb835a0b961806b440e02b902037
-    last_checked: 2026-12-16
+    pinpoint: U.S. rebuild and edition checks
+    sha256: f05ee8caf2a32c02a73798b6ca90538c6f825c570c00353c811059375615d738
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Indiana
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-in](../../example-skills/ethics-check-in/SKILL.md) · [Build notes](../../example-skills/ethics-check-in/BUILD-NOTES.md)
 
 Conduct, admission, discipline and all 13 Commission opinion identifiers matched to texts. Separate State Bar series excluded. Review publication terms. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Indiana Trial Rule 26](https://rules.incourts.gov/Content/trial/rule26/current.htm) — For an accidental production, use Trial Rule 26(B)(5)(b) with Evidence Rule 502(b). Record the preventive steps and how quickly the error was corrected.
+
+**Source basis.** Replayed the saved court pages and Commission materials. Court-site terms remain unresolved for automated collection. The additional discovery and evidence texts are Descrybe transcriptions of the published rules. Check the originals for quotations.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-in/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -55,3 +63,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Idaho](id.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Commission directory](https://secure.in.gov/courts/ojar/attorney-resources/opinions) — All 13 Commission numbers match the local index, from 1-18 through 2-25. Look up flat fee arrangements under 2-25. Preserve the Commission’s advisory status and keep the ISBA and judicial series separate.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-in/BUILD-NOTES.md#december-20-2026-source-review)

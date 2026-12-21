@@ -38,3 +38,23 @@ Method. The two rule PDFs are set in two columns. `pdftotext -layout` interleave
 - Opinions: 136 list rows, numbers 1-136 with no gaps; 136 PDFs downloaded, each with a text layer; 136 sections in `opinions-full.md`.
 - Every jurisdiction-specific statement in `SKILL.md` was checked against the bundled text.
 - Not done: comparison against Idaho Supreme Court rule orders; proofreading of the opinion text against the page images.
+
+## December 20, 2026 source review
+
+**Comparison.** [Formal Opinion 81](https://isb.idaho.gov/wp-content/uploads/bc_fo_081.pdf#page=1) — The opinion and [conduct rules](https://isb.idaho.gov/wp-content/uploads/IRPC-acc.pdf) PDFs matched the archived files byte for byte. The opinion PDF jumps from printed page 2 to page 4. The local OCR cannot establish the missing reasoning. Obtain page 3 before relying on the conclusion and check the remaining scans individually.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 1129 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1469 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 3439 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Supreme Court amendments](https://isb.idaho.gov/wp-content/uploads/Amendments-IBCR-202218219226-and-IRPCs.pdf) — The December 17 amendments to IRPC 1.2, 1.4, 1.14, 1.16 and 7.2 take effect February 1, 2027. Check the separate 2028 CLE transition.
+
+Rebuilt both bar compilations and checked the effective clauses on the last page of each of the three signed orders. The 136 archived opinions retain their publication dates.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · For a client with decision-making concerns, select the conduct date before reading Rule 1.14. The same order covers IBCR 202, 218, 219 and 226. A second order changes 217(j) on February 1, 2027. The 402 and 404 order applies from January 1, 2028 to each full three-year reporting period thereafter. Read the signed markup before quoting.

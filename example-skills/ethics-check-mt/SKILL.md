@@ -19,6 +19,12 @@ description: >
 
 # Montana Legal Ethics Analyst (ethics-check-mt)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Civil Rule 26](https://courts.mt.gov/external/rules/civ_proc.pdf) — Check discovery protections for drafts and communications with experts separately from a conduct-rule confidentiality analysis.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Supreme Court rule history](https://courts.mt.gov/courts/rules/Supreme) — The court identifies AF 06-0628 and orders on July 28 and 31, 2026. Check both images and their operative dates before relying on the saved discipline reprint. No conclusion about their effect follows from docket dates. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Montana advisory opinion 001029, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check State v. Landis, 2002 MT 45, paragraph 45 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

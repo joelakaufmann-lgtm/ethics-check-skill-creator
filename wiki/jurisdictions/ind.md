@@ -1,28 +1,28 @@
 ---
 type: Checklist
-title: "India"
-description: "Identify the advocate's State Bar Council roll, the forum and any court-conferred status (Supreme Court Advocate-on-Record or Senior Advocate)."
+title: India
+description: Identify the advocate's State Bar Council roll, the forum and any court-conferred status (Supreme Court Advocate-on-Record or Senior Advocate).
 tags: [ethics, international, text-edition, ind]
-generated: { by: Claude, at: 2026-12-18T00:00:00Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-ind-build-notes
+  - id: example-skills-ethics-check-ind-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-ind/BUILD-NOTES.md
-    title: "India build notes"
+    title: India build notes
     pinpoint: Sources, edition and coverage
-    sha256: 3e2c99b25f7b38fc7fd1dd8e3322c497cbc28f44bfe7f78b518afcf5655b6c93
-    last_checked: 2026-12-18
+    sha256: 088f15ea71187f3fac736d563479aeded4ef7decb0cf881760f4f9baf531485c
+    last_checked: 2026-12-20
   - id: references-international-ind
     kind: authorised-local
     resource: ../references/international/ind.md
-    title: "India profile"
+    title: India profile
     pinpoint: Scope and professional references
     sha256: 69792f21d14e175916097b8495ed4545fd7f4c79a5df23b748493c083c893644
     last_checked: 2026-12-18
 practice_area: professional-responsibility
-jurisdiction: "India"
+jurisdiction: India
 document_kind: research-guide
-trigger: "Identify the advocate's State Bar Council roll, the forum and any court-conferred status (Supreme Court Advocate-on-Record or Senior Advocate)."
+trigger: Identify the advocate's State Bar Council roll, the forum and any court-conferred status (Supreme Court Advocate-on-Record or Senior Advocate).
 origin: seeded
 code: ind
 coverage: Text edition
@@ -49,7 +49,7 @@ Identify the advocate's State Bar Council roll, the forum and any court-conferre
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** Added the May 2025 foreign-lawyer notification, including its English forms. The 2015 verification rules have a private OCR index. Domestic professional conduct amendments still need checking. Check the dated publication and its reuse terms before relying on a copy.
 
 - [India (advocates) - Admission and discipline, part 1: Advocates Act 1961, BCI disciplinary rules, enrolment and foreign lawyers (5 documents)](../../example-skills/ethics-check-ind/references/admission-discipline-1.md) · admission-discipline · advocates
 - [India (advocates) - Admission and discipline, part 2: Supreme Court Rules, senior designation and State Bar Council rules (8 documents)](../../example-skills/ethics-check-ind/references/admission-discipline-2.md) · admission-discipline · advocates
@@ -62,8 +62,10 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [India (advocates) - Bar Council circulars and notices (full text) (4 documents)](../../example-skills/ethics-check-ind/references/opinions-full.md) · opinions · advocates
 - [Index of Bar Council circulars and notices](../../example-skills/ethics-check-ind/references/opinions-index.md) · opinions · advocates
 - [India (advocates) - Privilege and anti-money laundering (2 documents)](../../example-skills/ethics-check-ind/references/privilege-aml.md) · privilege-aml · advocates
+- [Scanned sources and page references](../../example-skills/ethics-check-ind/references/scan-index.md) · source-review · see individual records
+- [Registration and regulation of foreign lawyers and foreign law firms · BCI:D: 3335/2025](../../example-skills/ethics-check-ind/references/foreign-lawyers-2025.md) · admission-discipline · foreign lawyers and foreign law firms
 
-**Not bundled.** 15 items are listed in the [build notes](../../example-skills/ethics-check-ind/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
+**Not bundled.** 14 items are listed in the [build notes](../../example-skills/ethics-check-ind/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 
 ## Compare
 

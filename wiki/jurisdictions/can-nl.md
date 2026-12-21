@@ -3,15 +3,15 @@ type: Checklist
 title: Newfoundland and Labrador (Canada)
 description: Match the June 2024 Code with the Society’s amendment notice and Benchers’ Rules.
 tags: [ethics, international, text-edition, can-nl]
-generated: { by: Codex, at: 2026-12-17T04:16:39Z }
+generated: { by: Codex, at: 2026-12-20T07:07:43Z }
 sources:
-  - id: example-skills-ethics-check-can-nl-build-notes
+  - id: example-skills-ethics-check-can-nl-build-notes-20261220
     kind: authorised-local
     resource: ../example-skills/ethics-check-can-nl/BUILD-NOTES.md
     title: Newfoundland and Labrador (Canada) build notes
     pinpoint: Sources, edition and coverage
-    sha256: 9558300fa6a13f5218caed661e4490192d77c807fce2444c11c26eb4c43c504a
-    last_checked: 2026-12-18
+    sha256: a6ecbd55cfdd5c98c323d11a17d3cca656980fe3849356efbf566ebf8425e224
+    last_checked: 2026-12-20
   - id: references-international-can-nl
     kind: authorised-local
     resource: ../references/international/can-nl.md
@@ -51,7 +51,7 @@ Match the June 2024 Code with the Society’s amendment notice and Benchers’ R
 
 ## Bundled texts
 
-Collected 2026-12-18. Each file states its publisher, edition as printed and rights status. No publisher permission has been obtained unless a file quotes an open licence. Compare a passage with the official publication before relying on it.
+Initial collection 2026-12-18. **2026-12-20 update.** The land titles committee report is indexed for page review. Private OCR covers 1 PDF. Check the dated publication and its reuse terms before relying on a copy.
 
 - [Law Society Act, 1999, SNL1999 c L-9.1 ; Law Society Rules ; Student Admission (web page) ; Bar Admission Course (web page) ; Discipline (process overview) (web page) ; Counsels and Cautions (index page) (web page)](../../example-skills/ethics-check-can-nl/references/admission-discipline.md) · admission-discipline · lawyers
 - [Supreme Court of NL Notice: Ensuring the Integrity of Court Submissions When Using Large Language Models ; Artificial Intelligence in Legal Practice: A Practice Resource for Members](../../example-skills/ethics-check-can-nl/references/ai.md) · ai · lawyers
@@ -62,6 +62,7 @@ Collected 2026-12-18. Each file states its publisher, edition as printed and rig
 - [Practice Resources (hub page, including disclaimer) (web page) ; Practice Resources - Ethics (web page) ; Practice Resources - Clients (web page) ; Practice Resources - Managing Money (web page) ; Practice Resources - Communication (web page) ; Practice Resources - Law Office Organization and Administration (web page) ; Practice Resources - Complaints (web page) ; Practice Resources - Relationship with the Law Society (web page) ; Practice Resources - Real Estate Transactions (web page)](../../example-skills/ethics-check-can-nl/references/guidance.md) · guidance · lawyers
 - [Ethics opinions - status note](../../example-skills/ethics-check-can-nl/references/opinions-index.md) · opinions · lawyers · status note, no text
 - [Law Society Rules, Parts XV and XVI ; Anti-Money Laundering and Client Identification and Verification (web page) ; Anti-Money Laundering and Terrorist Financing Guidance to the Legal Profession: Your Professional Responsibility to Avoid Facilitating or Participating in Money Laundering and Terrorist Financing ; Risk Assessment and Compliance ; Guidance on Politically Exposed Persons/Heads of International Organizations ; Red Flags Quick Reference Guide ; Red Flag Guidance on the Source of Funds ; Guidance on Monitoring Obligations ; Guidance on Using an Agent ; Risk Advisories for the Legal Profession ; Risk Assessment Case Studies for the Legal Profession ; The role of legal professionals: Canada's Sanctions Regime ; Notice to the Profession: Title Insurers are Reporting Entities for the Purposes of Anti-Money Laundering as of October 1, 2025 ; Client Identification and Verification (for use where client, beneficiary or principal is an individual) - sample form ; Client Identification and Verification (for use where client, beneficiary or principal is an organization) - sample form](../../example-skills/ethics-check-can-nl/references/privilege-aml.md) · privilege-aml · lawyers
+- [Scanned sources and page references](../../example-skills/ethics-check-can-nl/references/scan-index.md) · source-review · see individual records
 
 **Not bundled.** 5 items are listed in the [build notes](../../example-skills/ethics-check-can-nl/BUILD-NOTES.md). Disciplinary decisions that name individuals are indexed without their text.
 

@@ -1,0 +1,59 @@
+# wiki-version: jurisdictions/tx.md @ 20261220T073137Z
+---
+type: Checklist
+title: Texas
+description: Search the committee series by number to catch entries without topic tags.
+tags: [ethics, us, complete, tx]
+generated: { by: Codex, at: 2026-12-20T06:37:19Z }
+sources:
+  - id: example-skills-ethics-check-tx-build-notes-20261220
+    kind: authorised-local
+    resource: ../example-skills/ethics-check-tx/BUILD-NOTES.md
+    title: Texas build notes
+    pinpoint: Sources, edition and coverage
+    sha256: 521635f772287e3b88e4933687068e98431974a3dd39c6785230b10f452f3a5a
+    last_checked: 2026-12-20
+practice_area: professional-responsibility
+jurisdiction: Texas
+document_kind: research-guide
+trigger: Search the committee series by number to catch entries without topic tags.
+origin: seeded
+code: tx
+coverage: Complete
+opinions: Texts
+---
+
+# Texas
+
+[All jurisdictions](index.md) · [Wiki home](../index.md) · [Review queue](../review/index.md)
+
+**Complete** · [ethics-check-tx](../../example-skills/ethics-check-tx/SKILL.md) · [Build notes](../../example-skills/ethics-check-tx/BUILD-NOTES.md)
+
+TDRPC (Mar. 7, 2025), TRDP, admission rules, Professional Ethics Committee Opinions 1-710. State Bar Act and State Bar Rules not on file. [Library entry](../../example-skills/README.md)
+
+## What to verify
+
+Search the master table by opinion number as well as topic. The automated tagging left 84 opinions without a topic, and the local copies of 642 and 644 are revised versions. [Source record](../../example-skills/ethics-check-tx/BUILD-NOTES.md)
+
+## Where to search
+
+Conduct search terms follow this order — confidentiality, current-client conflicts and client property. Check the full version and later amendments.
+
+| Subject | Local starting point |
+|---|---|
+| [Conduct](../../example-skills/ethics-check-tx/references/rpc.md) | 1.05 · 1.06 · 1.15 |
+| [Admission and related materials](../../example-skills/ethics-check-tx/references/admission-discipline.md) | Local rules and coverage notes |
+| [Discipline](../../example-skills/ethics-check-tx/references/disciplinary-procedure.md) | Procedure and source notes |
+| [Opinion leads](../../example-skills/ethics-check-tx/references/opinions-index.md) · [Text file](../../example-skills/ethics-check-tx/references/opinions-full.md) | Check status and omissions |
+
+## Compare
+
+[Confidentiality, privilege and conflicts](../topics/confidentiality-and-conflicts.md)
+
+[New Mexico](nm.md) · [Utah](ut.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Supreme Court order 26-9042, ¶ 2](https://www.txcourts.gov/media/1462880/269042.pdf#page=1) — The June 12 final order sets January 1, 2027 for the Article XII amendments. Do not apply them to a 2026 event. Use 1.05 for confidentiality and 1.06 for current conflicts. The Bar publication and [Government Code chapter 81](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=GV&Value=81) could not be authenticated in full. Verify the edition and the applicable article directly before advising on MCLE or administration.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-tx/BUILD-NOTES.md#december-20-2026-source-review)

@@ -1,12 +1,12 @@
 # California · Rules of Professional Conduct
 
-The State Bar of California · December 16, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
+The State Bar of California · December 20, 2026 research snapshot. Check the original pages, amendments, operative dates and transitions separately. Page labels use the PDF count. Layout, indentation and tables are approximate. The original controls.
 
 Read each body page down the left column, then the right. The publisher uses an asterisk for terms defined in Rule 1.0.1. See the charts at the end for former numbering. Confirm table alignment against the PDF.
 
 ## 2026 Rules of Professional Conduct
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules-of-Professional-Conduct.pdf) · PDF pages 12–71 · retrieved December 16, 2026 · original SHA-256 `6b604db5c547b4ef4e0c6ba6365a2a123d4bbfcb951c63bd10ff1458b5f16ba6`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules-of-Professional-Conduct.pdf) · PDF pages 12–71 · retrieved December 20, 2026 · original SHA-256 `6b604db5c547b4ef4e0c6ba6365a2a123d4bbfcb951c63bd10ff1458b5f16ba6`
 
 **PDF page 12**
 
@@ -2761,8 +2761,7 @@ accounts labeled “Trust Account” or words of similar
 import, maintained in the State of California, or, with
 written* consent of the client, in any other jurisdiction
 where there is a substantial* relationship between the
-client or the client’s b
-usiness and the other jurisdiction.
+client or the client’s business and the other jurisdiction.
 
 (b) Notwithstanding paragraph (a), a flat fee paid in
 advance for legal services may be deposited in a
@@ -3378,8 +3377,7 @@ Business and Professions Code section 6068,
 subdivision (e) and rule 1.6 that is material to the
 matter, except as provided in paragraph (d). If a lawyer
 is prohibited from representation under this paragraph,
-no lawyer in a firm* with which that lawyer i
-s associated may knowingly* undertake or continue
+no lawyer in a firm* with which that lawyer is associated may knowingly* undertake or continue
 representation in such a matter, except as provided in
 paragraph (d).
 
@@ -6522,7 +6520,7 @@ subject to discipline in California for the same conduct.
 
 ## Publisher contents and cross-reference charts
 
-[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules-of-Professional-Conduct.pdf) · PDF pages 2–10 · retrieved December 16, 2026 · original SHA-256 `6b604db5c547b4ef4e0c6ba6365a2a123d4bbfcb951c63bd10ff1458b5f16ba6`
+[Official PDF](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules-of-Professional-Conduct.pdf) · PDF pages 2–10 · retrieved December 20, 2026 · original SHA-256 `6b604db5c547b4ef4e0c6ba6365a2a123d4bbfcb951c63bd10ff1458b5f16ba6`
 
 **PDF page 2**
 

@@ -74,8 +74,28 @@ The pair was requested concurrently before the archived Bar access record was co
 
 The project treats the identified rulings as official texts under the [Copyright Office Compendium § 313.6(C)(2)](https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf). This limited assessment does not grant a licence to the issuing site, other opinions, editorial material or private bar guidance. Consult the original before quoting and verify current law and subsequent treatment.
 
-The [offline builder](../../tools/build_east26.py) checks the PDF editions. Verify all OCR, especially numbers, punctuation and omissions at redactions. The stage omits signature graphics. No attempt was made to identify requesters.
+The [offline builder](https://github.com/joelakaufmann-lgtm/ethics-check-skill-creator/blob/a3d259b5b40f9f3e5bcd39c4bce84bd29e5247a0/tools/build_east26.py) checks the PDF editions. Verify all OCR, especially numbers, punctuation and omissions at redactions. The stage omits signature graphics. No attempt was made to identify requesters.
 
 ## Advisory opinion review
 
 [Vermont Judicial Ethics Committee Opinion 32](https://www.vtcourts.gov/media/18627) — Compare serving as deputy prosecutor in another county with criminal defense association membership under Opinion 30. The advice concerns practicing probate judges. Reliance gives no immunity under Administrative Order 35. The Bar texts remain external and rule compilations are historical.
+
+## December 20, 2026 source review
+
+**Publication.** [Promulgated orders](https://www.vtcourts.gov/attorneys/rules/promulgated) — For screening dismissals check the Rule 12.D amendment effective July 1, 2025 and intervening orders. Separately apply the A.O. 9 electronic filing changes effective July 1, 2026 to panel proceedings. Keep the January 2027 admission changes prospective for 2026 events.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 213 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 247 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 553 |
+
+Historical base with later order notes.
+
+## U.S. rebuild
+
+[VRE 502 order](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATED--VRE502--STAMPED.pdf) — From January 1, 2026 check the referral and information service provisions of Rule 502(a) and (b). Analyze formation of a lawyer-client relationship separately.
+
+The 12 court publications include compiled rules and orders with distinct effective dates. Keep the 2027 admissions change separate. The evidence order is supplied as a link to preserve its insertions and deletions.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Identify the recipient, purpose and date of the initial inquiry. Read the signed redline, then evaluate confidentiality and prospective-client duties independently. The Reporter’s Notes are advisory.

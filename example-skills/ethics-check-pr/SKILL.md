@@ -18,6 +18,8 @@ description: >
 
 # Puerto Rico Legal Ethics Analyst (ethics-check-pr)
 
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Tribunal Supremo notice](https://poderjudicial.pr/tribunal-supremo-aprueba-las-nuevas-reglas-de-conducta-profesional-para-la-abogacia-y-la-notaria-en-puerto-rico/) — The court places the transition from the 1970 code to the new rules on January 1, 2026. Keep the Spanish text and check later orders. Identify whether the person acted as abogado or notario before applying the rule. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Puerto Rico ER-2025-02 special education requirement, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check In re Santiago Maldonado, 2024 TSPR 118 and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

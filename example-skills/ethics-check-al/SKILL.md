@@ -18,6 +18,12 @@ description: >
 
 # Alabama Legal Ethics Analyst (ethics-check-al)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [Evidence Rule 502](https://judicial.alabama.gov/docs/library/rules/ev502.pdf) — Separate a lawyer’s duty of confidentiality from evidentiary privilege and the procedure for claiming protection after production under Civil Rule 26.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Comparison.** [Bar Opinion 2008-03](https://www.alabar.org/assets/2019/02/2008-03-1.pdf#page=3) — The indexed PDF addresses holding advance flat fees in IOLTA until earned. Verify later treatment before applying it. The 141 formal entries are locators. The two informal letters reproduced in court materials belong to a different series. Require the actual formal document and later treatment before stating its advice. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Alabama State Bar Formal Opinion 2026-01, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Fuston, 343 So. 3d 1118 (Ala. 2021) and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

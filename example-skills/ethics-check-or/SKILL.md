@@ -18,6 +18,12 @@ description: >
 
 # Oregon Legal Ethics Analyst (ethics-check-or)
 
+**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · [ORS chapter 40](https://www.oregonlegislature.gov/bills_laws/ors/ors040.html) — Read ORS 40.225 and 40.227 together for law practitioner communications, exceptions and evidence obtained without the client’s consent.
+
+Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.
+
+**[December 20 review](BUILD-NOTES.md)** · **Publication.** [Bar publication history](https://www.osbar.org/ethics/ethicsops.html) — The publisher withdrew the 1991–2004 series as formal authority on issuing the 2005 replacements. Match the conduct date, then check the individual PDF for later revisions or withdrawal. Preserve the full publisher notice and noncommercial limits. Check the topic table and applicable edition before quoting.
+
 **Source check.** Read [the build notes](BUILD-NOTES.md) for coverage and edition limits. For questions involving Oregon Formal Opinion 2025-205, follow the December 16 source check and verify the original text and subsequent changes. State which materials you could not verify.
 
 **Opinion coverage.** Check Oregon State Bar copyright notice and the opinion reuse review in [the build notes](BUILD-NOTES.md). Identify the issuer, date and status. Distinguish advisory text from court rulings and index entries. Check reuse terms before reproducing text.

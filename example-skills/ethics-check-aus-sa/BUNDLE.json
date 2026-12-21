@@ -113,14 +113,29 @@
    "status": "bundled",
    "file": "references/privilege-aml.md",
    "bytes": 339905
+  },
+  {
+   "file": "references/publication-check.md",
+   "category": "source-review",
+   "profession": "legal practitioners",
+   "title": "South Australia · Which part applies?",
+   "publisher": "Law Society of South Australia",
+   "edition": "Locator checked 20 December 2026",
+   "status": "index-only",
+   "rights": "Original research note and official links only",
+   "url": "https://www.lawsocietysa.asn.au/site/for-legal-practitioners/working-as-a-legal-practitioner/south-australian-legal-practitioners-conduct-rules.aspx ; https://www.lawsocietysa.asn.au/resource?resource=132",
+   "language": "English note",
+   "sha256_original": "No publisher text copied",
+   "bytes": 913,
+   "sha256_file": "4117467a0217599134f31343c2389db7a406d9c6d407dadda664a0907a178383"
   }
  ],
  "gaps": [
   {
    "category": "code",
    "profession": "all",
-   "what": "A clean text layer of the 1 June 2026 Conduct Rules: the SABA-hosted PDF drops words containing apostrophes; the Law Society of South Australia \"Download the current Rules\" resource returned a script viewer shell",
-   "where": "https://www.lawsocietysa.asn.au/resource?resource=132"
+   "what": "Obtain a clean version of the 1 June 2026 rules. Compare missing apostrophe words in the SABA copy against the Law Society download.",
+   "where": "https://www.lawsocietysa.asn.au/site/for-legal-practitioners/working-as-a-legal-practitioner/south-australian-legal-practitioners-conduct-rules.aspx"
   },
   {
    "category": "admission-discipline",
@@ -158,5 +173,7 @@
    "what": "Full text of disciplinary decisions not bundled (they name practitioners); 10 saved decision PDFs are image-only scans; 87 register links to older decision files were not downloaded",
    "where": "https://lpcc.sa.gov.au/consumers/disciplinary-register"
   }
- ]
+ ],
+ "updated": "2026-12-20",
+ "update_note": "The Law Society confirms the June 2026 adoption and explains the separate Part A and Part B tests. The existing extraction still needs checking."
 }

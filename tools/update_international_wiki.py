@@ -36,6 +36,15 @@ def bundled(code):
              f'Collected {data["built"]}. Each file states its publisher, edition as printed and rights status. '
              'No publisher permission has been obtained unless a file quotes an open licence. '
              'Compare a passage with the official publication before relying on it.', '']
+    if data.get('updated'):
+        lines[2] = (f"Initial collection {data['built']}. **{data['updated']} update.** {data['update_note']} "
+                    "Check the dated publication and its reuse terms before relying on a copy.")
+        questions = {
+            'are-onshore': 'Article 4 includes a month in Arabic and omits it in English. The portal gives 15 March 2025. Confirm the text in Gazette 793 and any corrections.',
+            'aus-nsw': 'The Application Act page returned 25 December 2026 before that date. Confirm the version for the conduct date against the register history and commencement instruments.',
+        }
+        if code in questions:
+            lines.extend(['> **Open question.** ' + questions[code], ''])
     for row in data['files']:
         scope = ' · '.join(international.cell(row[k]) for k in ('category', 'profession') if row.get(k))
         note = ' · status note, no text' if row.get('status') == 'status-note' else ''

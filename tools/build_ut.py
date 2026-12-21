@@ -50,7 +50,7 @@ def head(title, status, c, what, extra):
 
 <!-- MATERIALS STATUS ({RET}): {status} -->
 
-**Source:** Utah State Courts, Supreme Court Rules of Professional Practice, {what}, {U.format(c=c)}, retrieved {RET} by direct download. The page states "Only currently active rules are being displayed. Renumbered, repealed, reserved, and superseded rules are not shown." The site prints an "Effective" date for each rule; it is kept on the line after each heading. Converted from the page to plain text, one paragraph per block; `##` markers added at each rule heading; the site's "Rule printed on ..." notice removed. Nothing reworded.
+**Source:** Utah State Courts, Supreme Court Rules of Professional Practice, {what}, {U.format(c=c)}, retrieved 2026-12-20 by direct download. The page states "Only currently active rules are being displayed. Renumbered, repealed, reserved, and superseded rules are not shown." The site prints an "Effective" date for each rule; it is kept on the line after each heading. Converted from the page to plain text, one paragraph per block; `##` markers added at each rule heading; the site's "Rule printed on ..." notice removed. Nothing reworded.
 
 {extra}
 

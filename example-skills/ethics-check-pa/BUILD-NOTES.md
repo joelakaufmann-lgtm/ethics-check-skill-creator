@@ -1,6 +1,6 @@
 # ethics-check-pa — Build Notes
 
-Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pa.py`, `tools/jurisdictions/pa.py`). **Status: Complete by category.** Conduct, discipline, admission and CLE rules are on file in full. One historical public advisory is on file. Two bar opinions and four Philadelphia municipal opinions are indexed only.
+Built 2026-12-09 with `ethics-check-skill-creator` (`tools/build_pa.py`, `tools/jurisdictions/pa.py`). **Status: Complete by category.** Archived conduct, discipline, admission and CLE chapters are on file. Read the December 20 supplement for the Rule 222 omission. One historical public advisory is on file. Two bar opinions and four Philadelphia municipal opinions are indexed only.
 
 ## Sources
 
@@ -61,3 +61,26 @@ The 1921 Pennsylvania publication is [in the U.S. public domain by expiration](h
 ## Opinion source review
 
 [Pennsylvania Attorney General · Attorneys at Law (1917)](https://www.attorneygeneral.gov/wp-content/uploads/1917_1918_AG_Brown_opinions.pdf#page=355) — Historical advice only. Check current Rules 1.7 and 1.11, agency restrictions and the government client’s role before considering private defense. Bar and Philadelphia opinions remain external.
+
+## December 20, 2026 source review
+
+**Publication.** [Rule 403 history](https://www.pacodeandbulletin.gov/secure/pacode/data/204/chapter83/s403.html) — The emeritus rule was adopted May 9, 2018 and the July 2023 amendment took effect September 1, 2023. An older reservation cannot answer a later application. Check (i) and Pa.R.C.L.E. 105(d) for education requirements.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 533 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 637 |
+| Safekeeping | [Rule 1.15](references/rpc.md) · line 1157 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Supreme Court No. 266](https://www.pacourts.us/assets/opinions/Supreme/out/Order%20Entered%20-%20106677180346758148.pdf?cb=1) — The archived Chapter 83 omits Rule 222. Read the new judicial-service rule and verify related changes to 102, 201 and 219 before relying on that chapter.
+
+### December 20, 2026
+
+- Rebuilt all 216 headings from four archived Code chapters. The Code site restricts automated access to its chapter display. The October 3 coverage label does not guarantee inclusion of every order. No. 266 adds Rule 222 effective in 30 days and amends three related rules. The chapter still contains older Rule 219(j) text. Use the [order supplement](references/court-orders.md) with the [published amendments](https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-9/286.html). Check the complete redline before advising on judge status or reinstatement.
+- Fetched five orders and the No. 266 attachment. July 16, 2026 immediate effectiveness in No. 272 matches the RPC 5.5 history. March 23, 2026 in No. 267 matches Rule 514 history. For 403 distinguish the old reservation from the operative emeritus text. No. 235 separately delays the 219(c) form changes. Compare No. 206 with current assessment provisions before using RPC 1.15. Check 1.6, 1.7 and trust-account regulations for independent duties.
+- Retrieved the historical Attorney General volume again. Compared the text layer on PDF pp. 355–356 to the checked transcription. Five differences in letter sequences and a running header remain after ignoring punctuation, digits and case. Kept the image-checked transcription and recorded the two normalized digests independently. Its 1917 advice remains historical. Bar opinions and municipal texts remain external. Only court edicts were added. Keep the Code republication limits above.
+- Run `python3 -I tools/build_northeast_refresh.py pa INPUTS example-skills/ethics-check-pa/references --check` with Poppler and Python 3.10+. Supply archived `pa71.html`, `pa81.html`, `pa82.html`, `pa83.html` and the five linked orders in supplement order as `2026-07.pdf`, `2026-03.pdf`, `2026-02.pdf`, `2023-07.pdf`, `order.pdf`. Use `222.pdf` for the February attachment and `ags.pdf` for the Attorney General volume. Replace the destination and flag with a new directory to generate four files.

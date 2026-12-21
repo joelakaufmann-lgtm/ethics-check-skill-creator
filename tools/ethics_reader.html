@@ -128,7 +128,7 @@ footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:v
 <body>
 <header>
 <a href="#/index.md" class="brand"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#ebd2a1" stroke-width="1.6" aria-hidden="true"><path d="M2 6q6-2 13 2 7-4 13-2v18q-6-2-13 2-7-4-13-2zM15 8v18M5 10q3-1 7 1m-7 4q3-1 7 1m6-5q4-2 7-1m-7 6q4-2 7-1"/></svg>Ethics library</a>
-<nav aria-label="Sections"><a href="#/jurisdictions/index.md">Jurisdictions</a><a href="#/topics/index.md">Research topics</a><a href="#/review/index.md">Open questions</a><a href="#/sources/index.md">Sources</a><a href="#/log.md">History</a></nav>
+<nav aria-label="Sections"><a href="#/jurisdictions/index.md">Jurisdictions</a><a href="#/rebuild/index.md">State rebuilds</a><a href="#/topics/index.md">Research topics</a><a href="#/review/index.md">Open questions</a><a href="#/sources/index.md">Sources</a><a href="#/log.md">History</a></nav>
 <button id="toggle" aria-expanded="false" aria-controls="browse">Search &amp; browse</button>
 </header>
 <div class="layout">
@@ -136,7 +136,7 @@ footer{border-top:1px solid var(--line);padding-top:17px;margin-top:40px;color:v
 <div class="controls">
 <label class="find"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.5 12.5 6 6"/></svg><input type="search" id="query" aria-label="Search all notes" placeholder="Search places, codes, topics" autocomplete="off"><kbd>/</kbd></label>
 <select id="scope" aria-label="Filter notes">
-<option value="">All notes</option><option value="Topic">Research topics</option><option value="US">U.S. jurisdictions</option><option>Complete</option><option>Partial</option><option>Stub</option><option value="Source guide">International guides</option><option value="Texts">Some opinion text</option><option value="Index only">Opinions indexed only</option><option value="No texts">No opinion texts</option>
+<option value="">All notes</option><option value="Topic">Research topics</option><option value="US">U.S. jurisdictions</option><option>Complete</option><option>Partial</option><option>Stub</option><option value="International">International guides</option><option value="Texts">Some opinion text</option><option value="Index only">Opinions indexed only</option><option value="No texts">No opinion texts</option>
 </select>
 <div class="stats"><span id="count" aria-live="polite"></span><button id="reset">Clear filters</button></div>
 </div>
@@ -158,9 +158,12 @@ const notes=Object.entries(pages).filter(([,n])=>n.note).map(([id,n])=>{
  const body=textFromHTML(n.html).replace(/\s+/g,' ');
  return {...n,id,body,titleKey:normal(n.title),index:normal([n.title,n.code,n.category,n.summary,body].join(' '))};
 }).sort((a,b)=>a.title.localeCompare(b.title));
+const international=n=>n.category==='Source guide'||n.category==='Text edition';
+const matchesScope=(n,f)=>!f||n.category===f||n.opinions===f||
+ (f==='US'&&n.code.length===2)||(f==='International'&&international(n));
 for(const option of Array.from(scope.options)){
  const f=option.value;
- if(f&&f!=='US'&&!notes.some(n=>n.category===f||n.opinions===f))option.remove();
+ if(!notes.some(n=>matchesScope(n,f)))option.remove();
 }
 let current='';
 function drawer(show){
@@ -172,7 +175,7 @@ function drawer(show){
 function search(){
  const key=normal(query.value.trim()),words=key.split(/\s+/),f=scope.value;
  const rank=n=>n.code===key||n.titleKey===key?0:n.titleKey.startsWith(key)?1:n.titleKey.includes(key)?2:3;
- const list=notes.filter(n=>(!f||n.category===f||n.opinions===f||(f==='US'&&n.code.length===2))&&words.every(w=>n.index.includes(w)));
+ const list=notes.filter(n=>matchesScope(n,f)&&words.every(w=>n.index.includes(w)));
  if(key)list.sort((a,b)=>rank(a)-rank(b));
  byId('count').textContent=list.length===notes.length?notes.length+' notes':list.length+' of '+notes.length+' notes';
  reset.disabled=!key&&!f;
@@ -220,12 +223,13 @@ function filterSources(archive){
  const rows=Array.from(page.querySelectorAll('tbody tr'));
  const update=()=>{
    const q=normal(filter.value.trim());
+   const exact=!archive&&q.length===2&&rows.some(row=>row.querySelector('a')?.hash==='#/jurisdictions/'+q+'.md');
    const number=archive&&q.match(/^(?:opinion\s*)?#?([0-9]+)$/);
    for(const row of rows){
      const first=row.querySelector('a');
      const code=first?.hash.split('/').pop().replace('.md','');
      row.hidden=number?first.textContent!=='#'+number[1]:
-       !(q===code||normal(row.textContent).includes(q));
+       exact?q!==code:!normal(row.textContent).includes(q);
    }
    total.textContent=rows.filter(row=>!row.hidden).length+' of '+rows.length+(archive?' entries':' jurisdictions');
    for(const table of page.querySelectorAll('table')){
@@ -238,10 +242,10 @@ function filterSources(archive){
  };
  filter.oninput=update;
  const panel=document.createElement('div');panel.className='coverage-filter';
- panel.append(filter,total);page.querySelector('h2').before(panel);update();
+ panel.append(filter,total);page.querySelector('h2,table').before(panel);update();
 }
 function downloadControls(){
- const review=['coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md','provenance/index.md','reconciliation/index.md','recovery/index.md'].includes(current);
+ const review=['rebuild/index.md','us-review/index.md','coverage/index.md','reuse/index.md','authority/index.md','advisories/index.md','provenance/index.md','reconciliation/index.md','recovery/index.md'].includes(current);
  const directory=review||current==='jurisdictions/index.md',home=current==='index.md';
  const lsc=['as','mp','wy'];
  const limits={
@@ -355,6 +359,7 @@ function downloadControls(){
      if(limits[pages[current].code])addLimit(note,pages[current].code);
      if(creator)note.append('Build and maintain jurisdiction skills. ');
      else if(pages[current].category==='Source guide')note.append('Research guide only. Check the original publications live. ');
+     else if(pages[current].category==='Text edition')note.append('Check the publisher’s terms before sharing. Some texts have no redistribution permission on file. ');
      else note.append('Check the edition and omissions in the build notes. ');
    }
    const license=document.createElement('a');license.href=sourceRoot+(creator?'':'example-skills/')+'LICENSE.md';
@@ -363,7 +368,7 @@ function downloadControls(){
    note.append(document.createElement('br'),license);
    if(!creator){
      const terms=document.createElement('a');
-     terms.href=sourceRoot+'example-skills/'+(pages[current].category==='Source guide'?'INTERNATIONAL-REVIEW.md':'TERMS-AUDIT.md');
+     terms.href=sourceRoot+'example-skills/'+(international(pages[current])?'INTERNATIONAL-REVIEW.md':'TERMS-AUDIT.md');
      terms.textContent='Reuse limits';
      note.append(' · ',terms);
    }

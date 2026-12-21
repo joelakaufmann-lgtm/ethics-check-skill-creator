@@ -1,21 +1,21 @@
 ---
 type: Checklist
 title: Illinois
-description: Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
+description: Check ARDC and ISBA sources separately and limit the Cook County volunteer opinion to its local scope.
 tags: [ethics, us, complete, il]
-generated: { by: Codex, at: 2026-12-17T08:12:41Z }
+generated: { by: Codex, at: 2026-12-21T17:52:42Z }
 sources:
-  - id: example-skills-ethics-check-il-build-notes
+  - id: example-skills-ethics-check-il-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-il/BUILD-NOTES.md
     title: Illinois build notes
-    pinpoint: Sources, edition and coverage
-    sha256: 4b86e9a519fe2901c5c1c0702257d71c12ce64f71f0ac1accc91f7f1e1da49a2
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 07378fd597a419d72511af861ac935a4dd4b40efac9fddc9dc9d77db48c328f2
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Illinois
 document_kind: research-guide
-trigger: Use the Cook County volunteer opinion only within its local scope. Check ARDC and ISBA sources separately.
+trigger: Check ARDC and ISBA sources separately and limit the Cook County volunteer opinion to its local scope.
 origin: seeded
 code: il
 coverage: Complete
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-il](../../example-skills/ethics-check-il/SKILL.md) · [Build notes](../../example-skills/ethics-check-il/BUILD-NOTES.md)
 
 Articles VII and VIII accompany a 2013 Cook County opinion on volunteer legal work. Confirm the ordinance, employment role and any later change. ISBA opinion texts remain external. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Supreme Court Rules](https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf) — The December 16 compilation prints the January 1, 2027 version of Rule 756. Use the preserved November 19 text to check registration issues in late 2026.
+
+**Source basis.** Regenerated Articles VII and VIII from the newer court PDF and preserved the earlier Rule 756 through its amendment history. The ARDC rules and ISBA texts remain external. The local Cook County opinion has separate scope.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-il/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -68,3 +76,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Finding an ethics opinion you can verify](../topics/opinions.md)
 
 [Florida](fl.md) · [Georgia](ga.md)
+
+## December 20, 2026 source review
+
+**Publication.** [ISBA committee](https://www.isba.org/committees/professionalconduct) — ISBA describes an advisory function. Check professional conduct rules and ARDC discipline separately. The Cook County volunteer opinion is limited to its own local context. For records also read 1.15A–C.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-il/BUILD-NOTES.md#december-20-2026-source-review)

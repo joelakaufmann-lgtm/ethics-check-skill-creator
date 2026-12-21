@@ -1,28 +1,28 @@
 ---
 type: Checklist
 title: Vermont
-description: Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
+description: Compare historical conduct rules and Administrative Order 9 with later orders and the 2027 admission transition.
 tags: [ethics, us, complete, vt]
-generated: { by: Codex, at: 2026-12-17T08:07:05Z }
+generated: { by: Codex, at: 2026-12-21T17:52:43Z }
 sources:
-  - id: example-skills-ethics-check-vt-build-notes
+  - id: example-skills-ethics-check-vt-build-notes-20261220-rebuild-release
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/BUILD-NOTES.md
     title: Vermont build notes
-    pinpoint: Coverage, editions and verification limits
-    sha256: 468361982f64d90279faab93e0c5e5b5537f827fca7c835abe5702e2594a4ca1
-    last_checked: 2026-12-17
-  - id: example-skills-ethics-check-vt-skill
+    pinpoint: U.S. rebuild and edition checks
+    sha256: bbd2362552c22cd20351a58fc1a2a87cd2a5852428c0510a9801933018c9e0ed
+    last_checked: 2026-12-21
+  - id: example-skills-ethics-check-vt-skill-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-vt/SKILL.md
     title: Vermont skill
     pinpoint: Local authority and research workflow
-    sha256: 7c352979c7edaa0cf1da1ac929b9eb05a503cc3c079559f3cfab6518138f68d3
-    last_checked: 2026-12-17
+    sha256: 946321ff3129460b80020003cd2acf108ed01b18dae46b86975f82be818f46db
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: Vermont
 document_kind: research-guide
-trigger: Compare historical conduct rules and A.O. 9 with later orders and the 2027 admission transition.
+trigger: Compare historical conduct rules and Administrative Order 9 with later orders and the 2027 admission transition.
 origin: seeded
 code: vt
 coverage: Complete
@@ -38,6 +38,14 @@ opinions: Texts
 Historical rules and later orders include the July 2026 admission publication. The two advisory texts cover probate judges’ criminal practice. The Bar’s conflict opinions remain links. [Library entry](../../example-skills/README.md)
 
 > **Open question.** Which edition governed the event? Check the 2022 confidentiality and pooled-account changes and the 2026 changes to A.O. 9. Keep the January 1, 2027 admission changes separate until effective.
+
+## U.S. rebuild
+
+[VRE 502 order](https://www.vtcourts.gov/sites/default/files/documents/PROMULGATED--VRE502--STAMPED.pdf) — From January 1, 2026 check the referral and information service provisions of Rule 502(a) and (b). Analyze formation of a lawyer-client relationship separately.
+
+**Source basis.** The 12 court publications include compiled rules and orders with distinct effective dates. Keep the 2027 admissions change separate. The evidence order is supplied as a link to preserve its insertions and deletions.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-vt/references/source-review.md) · [All state rebuilds](../rebuild/index.md)
 
 ## What to verify
 
@@ -77,3 +85,9 @@ The checks below describe earlier searches. See the [latest review](../advisorie
 [Client funds](../topics/client-funds.md) · [Rule editions](../topics/editions.md) · [Opinion checks](../topics/opinions.md) · [Source collection plan](../../docs/us-completion-plan.md)
 
 [Maryland](md.md) · [Oklahoma](ok.md) · [South Carolina](sc.md) · [U.S. Virgin Islands](vi.md)
+
+## December 20, 2026 source review
+
+**Publication.** [Promulgated orders](https://www.vtcourts.gov/attorneys/rules/promulgated) — For screening dismissals check the Rule 12.D amendment effective July 1, 2025 and intervening orders. Separately apply the A.O. 9 electronic filing changes effective July 1, 2026 to panel proceedings. Keep the January 2027 admission changes prospective for 2026 events.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-vt/BUILD-NOTES.md#december-20-2026-source-review)

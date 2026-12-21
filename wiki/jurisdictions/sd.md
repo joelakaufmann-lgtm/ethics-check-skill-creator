@@ -3,15 +3,15 @@ type: Checklist
 title: South Dakota
 description: Check the codified appendix against later orders and account for omitted comments.
 tags: [ethics, us, complete, sd]
-generated: { by: Codex, at: 2026-12-17T14:40:02Z }
+generated: { by: Codex, at: 2026-12-20T07:31:30Z }
 sources:
-  - id: example-skills-ethics-check-sd-build-notes
+  - id: example-skills-ethics-check-sd-build-notes-20261220-rebuild
     kind: authorised-local
     resource: ../example-skills/ethics-check-sd/BUILD-NOTES.md
     title: South Dakota build notes
-    pinpoint: Sources, edition and coverage
-    sha256: ccf651af25bef94b8210c2ced622bdbf6b1b496aa158d1d9cc3a2b4b0736a0d1
-    last_checked: 2026-12-17
+    pinpoint: U.S. rebuild and edition checks
+    sha256: 24664af38989b1190f5e631d31c3bf0c66d0f49a616edaceefe61d2effe8fd53
+    last_checked: 2026-12-20
 practice_area: professional-responsibility
 jurisdiction: South Dakota
 document_kind: research-guide
@@ -29,6 +29,14 @@ opinions: Texts
 **Complete** · [ethics-check-sd](../../example-skills/ethics-check-sd/SKILL.md) · [Build notes](../../example-skills/ethics-check-sd/BUILD-NOTES.md)
 
 The skill covers conduct, discipline and admission. The Attorney General addresses outside practice by full-time prosecutors. Check the separate 148 State Bar listings at the source. [Library entry](../../example-skills/README.md)
+
+## U.S. rebuild
+
+[Evidence chapter 19-19](https://sdlegislature.gov/api/Statutes/Statute/19-19) — For communications through an intermediary, read SDCL 19-19-502 with 15-6-26(b). Separate evidentiary protection from the professional duty of confidentiality.
+
+**Source basis.** Five legislative records cover chapters 16-16 through 16-19 and the conduct appendix. Two further records supply the selected evidence and discovery provisions. Check subsequent Supreme Court orders.
+
+[Source comparison and supplementary texts](../../example-skills/ethics-check-sd/references/source-review.md) · [All state rebuilds](../rebuild/index.md) · [Privilege and discovery](../topics/confidentiality-and-conflicts.md)
 
 ## What to verify
 
@@ -73,3 +81,9 @@ Conduct search terms follow this order — confidentiality, current-client confl
 [Which rule edition is in the skill?](../topics/editions.md)
 
 [Montana](mt.md) · [Oregon](or.md)
+
+## December 20, 2026 source review
+
+**Comparison.** [Codified appendix 16-18-A](https://sdlegislature.gov/api/Statutes/Statute/16-18-A) — The Legislature’s JSON matched the archived input byte for byte. Compare the statutory appendix with later orders. For counseling on state-authorized conduct check the qualification in 1.2(e) and federal exposure. The saved appendix lacks separate commentary. Do not reconstruct comments from ABA material.
+
+[Find the local rules and review limits](../../example-skills/ethics-check-sd/BUILD-NOTES.md#december-20-2026-source-review)

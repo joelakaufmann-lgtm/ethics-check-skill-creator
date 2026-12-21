@@ -8,7 +8,7 @@ A comparison of two historical approaches to the county board conflict. No permi
 
 | Reference file | Source | Method | Contents |
 |---|---|---|---|
-| `references/rpc.md` | Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current November 19, 2026" (linked from https://www.illinoiscourts.gov/rules/supreme-court-rules) | Embedded PDF text via `pdftotext -layout`; no OCR; page numbers removed | Article VIII, Illinois Rules of Professional Conduct of 2010, with comments and amendment histories; 59 rule headings marked |
+| `references/rpc.md` | Illinois Supreme Court Rules, official compilation digitally signed by the Reporter of Decisions, "Current December 16, 2026" (linked from https://www.illinoiscourts.gov/rules/supreme-court-rules) | Embedded PDF text via `pdftotext -layout`; no OCR; page numbers removed | Article VIII, Illinois Rules of Professional Conduct of 2010, with comments and amendment histories; 59 rule headings marked |
 | `references/admission-discipline.md` | Same | Same | Article VII, Parts A (admission), C (MCLE), D (Commission on Professionalism) |
 | `references/disciplinary-procedure.md` | Same | Same | Article VII, Part B (registration and discipline) |
 | `references/opinions-index.md` | Illinois State Bar Association, "Browse Ethics Opinions by Year", https://www.isba.org/ethics/years | Link list only | 389 opinion identifiers with official addresses; no titles, topics or text |
@@ -69,3 +69,23 @@ The local ruling is included as an official administrative determination under t
 ## Advisory opinion review
 
 [Cook County Board of Ethics 13 A 0006](https://opendocs.cookcountyil.gov/ethics/advisory-opinions/13-A-0006-ADVISORY-OPINION-Providing-Volunteer-Legal-Services-to-Persons-in-Chicago-Policy-Custody-Redacted-for-Publication.pdf) — Check whether the County employee volunteers without pay, enters an appearance or continues after custody. Rule 4.11 limits reliance on this Cook County opinion. Analyze professional duties and office policy separately. ISBA opinions remain external.
+
+## December 20, 2026 source review
+
+**Publication.** [ISBA committee](https://www.isba.org/committees/professionalconduct) — ISBA describes an advisory function. Check professional conduct rules and ARDC discipline separately. The Cook County volunteer opinion is limited to its own local context. For records also read 1.15A–C.
+
+| Topic | Local starting line |
+|---|---|
+| Confidentiality | [Rule 1.6](references/rpc.md) · line 920 |
+| Current clients | [Rule 1.7](references/rpc.md) · line 1218 |
+| Safekeeping | [Rule 1.15 through 1.15C](references/rpc.md) · lines 2563, 2677, 2749, 2965 |
+
+Check the applicable edition and later amendments.
+
+## U.S. rebuild
+
+[Supreme Court Rules](https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/7ae8a196-2a43-4484-9666-43098da60282/S_Ct_Rules_full.pdf) — The December 16 compilation prints the January 1, 2027 version of Rule 756. Use the preserved November 19 text to check registration issues in late 2026.
+
+Regenerated Articles VII and VIII from the newer court PDF and preserved the earlier Rule 756 through its amendment history. The ARDC rules and ISBA texts remain external. The local Cook County opinion has separate scope.
+
+[December 20 comparison and supplementary sources](references/source-review.md) · Identify the registration year and check the self-assessment and pro bono reporting provisions against both editions. The publisher uses the same PDF address for successive versions. The copy below is from the archived November 19 edition. The file disciplinary-procedure.md contains the December 16 compilation.

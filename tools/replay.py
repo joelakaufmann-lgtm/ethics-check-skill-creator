@@ -24,25 +24,34 @@ MANUAL = {
 # Other builders take separate inputs for publications recovered later.
 SUPPLEMENTS = {
     'as': {'trial-orders.md', 'multiple-clients.md', 'practice.md'}, 'gu': {'imputation.md', 'public-service.md', 'executive.md'},
-    'ok': {'title-5.md', 'candidate.md'}, 'md': {'public-advisories.md'}, 'de': {'public-advisories.md'},
-    'sc': {'state-ethics.md'}, 'nh': {'court-rules.md', 'opinion-locators.md', 'court-review.md'},
-    **{code: {'opinion-locators.md'} for code in ('ak', 'co', 'nd', 'nm', 'sd')},
+    'ok': {'title-5.md', 'candidate.md'}, 'md': {'public-advisories.md', 'statutes.md'}, 'de': {'public-advisories.md'},
+    'sc': {'state-ethics.md', 'amendment-orders.md'}, 'nh': {'chapter-311.md', 'court-rules.md', 'opinion-locators.md', 'court-review.md'},
+    **{code: {'opinion-locators.md'} for code in ('ak', 'nd', 'nm', 'sd')},
     'al': {'ogc-letters.md'},
-    'fl': {'court-advisories.md', 'court-admission.md'},
+    'fl': {'court-advisories.md', 'court-admission.md', 'admission-orders.md'},
+    'ct': {'bar-examiners.md'},
+    'la': {'amendment-orders.md'},
+    'tx': {'state-bar-rules.md', 'state-bar-act.md', 'amendment-orders.md'},
     'dc': {'upl-scans.md', 'rule-xi-2008.md', 'conduct-orders.md',
            'discipline-2016.md', 'conduct-2015.md'},
-    'nj': {'court-review.md'},
+    'nj': {'court-review.md', 'acpe-747.md'},
     'mp': {'amendments.md', 'legal-aid-governance.md', 'screening.md', 'postemployment.md', 'ethics-ruling.md', 'discipline-2019.md'},
     'pr': {'servicio-publico.md', 'ethics-ruling.md', 'discipline-2026.md'},
     'vi': {'federal-prosecutors.md', 'multijurisdictional.md', 'ethics-ruling.md', 'territorial-rule.md'},
     'vt': {'ethics-ruling.md', 'public-advisories.md'},
-    'ga': {'admission-rules.md', 'opinions-full.md'},
+    'ga': {'admission-rules.md', 'opinions-full.md', 'opinion-status.md'},
+    'nc': {'opinions-2026.md'},
+    'tn': {'prosecutor-disclosure.md'},
+    'ma': {'board-rules.md'},
+    'pa': {'court-orders.md'},
+    'co': {'opinion-locators.md', 'order-review.md'},
+    'hi': {'order-review.md'},
     'in': {'series-review.md'},
     'mi': {'series-review.md', 'temporary-admission.md'},
     'ri': {'series-review.md', 'numbered-2025-26.md', 'competence-order.md'},
     'ia': {'commission-regulations.md'},
-    'ky': {'safekeeping.md', 'future-order-2027.md', 'court-review.md', 'recusal.md'},
-    'wy': {'county-client.md', 'public-defense.md'},
+    'ky': {'safekeeping.md', 'future-order-2027.md', 'court-review.md', 'recusal.md', 'transition.md'},
+    'wy': {'county-client.md', 'public-defense.md', 'order-review.md'},
     'me': {'opinion-221.md', 'opinion-updates.md', 'assistance.md', 'client-protection.md'},
     'ar': {'advisory-leads.md'},
 }
@@ -108,6 +117,11 @@ def compare(code, archive, work):
             cmd.append(work / 'probe')
         subprocess.run(cmd, cwd=work, check=True, stdout=subprocess.DEVNULL, timeout=180)
     expected = {p.name for p in refs.glob('*.md')}
+    # The release comparison report is rebuilt separately from its pinned source records.
+    if 'source-review.md' in expected:
+        import json
+        if code in json.loads((TOOLS / 'us-rebuild.json').read_text(encoding='utf8')):
+            expected.remove('source-review.md')
     expected -= SUPPLEMENTS.get(code, set())
     if code in MANUAL:
         expected -= MANUAL[code] | {'opinions-full.md', 'opinions-index.md'}

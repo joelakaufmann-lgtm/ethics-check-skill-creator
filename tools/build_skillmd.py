@@ -136,6 +136,15 @@ def wrap(text, width=78, indent='  '):
         else: cur = (cur + ' ' + w).strip()
     lines.append(cur); return '\n'.join(indent + l for l in lines)
 
+def dated_review(text):
+    record = re.search(r'^## December 20, 2026 source review\n\n(.+)$', text, re.M)
+    if not record:
+        return ''
+    # Put the actual limitation before older snapshots, including on offline installs.
+    return ('**[December 20 review](BUILD-NOTES.md)** · ' + record[1]
+            + ' Check the topic table and applicable edition before quoting.\n\n')
+
+
 def source_check(xx):
     # Include only the reviewed publication label, keeping the URL and
     # verification notes together in the packaged build record.
@@ -146,6 +155,13 @@ def source_check(xx):
     review = re.search(r'^## Coverage reconciliation\n\n\[([^\]\n]+)\]\(https://', text, re.M)
     scope = (f'**Coverage reconciliation.** Read [the build notes](BUILD-NOTES.md) for {review[1]}. '
              'Check the scope, dates and remaining gaps before citing the material.\n\n' if review else '')
+    rebuild = re.search(r'^## U.S. rebuild\n\n(.+)$', text, re.M)
+    current = ('**[U.S. rebuild](BUILD-NOTES.md#us-rebuild)** · ' + rebuild[1] + '\n\n') if rebuild else ''
+    if rebuild and (notes.parent / 'references/source-review.md').is_file():
+        current += 'Read [source comparisons and supplements](references/source-review.md) for edition limits, original documents and date checks.\n\n'
+    if rebuild and (notes.parent / 'references/order-review.md').is_file():
+        current += 'Check the [court order comparison](references/order-review.md) for effective dates and differences between editions.\n\n'
+    scope = current + dated_review(text) + scope
     match = re.search(r'^## December 16, 2026 source check\n\n\[([^\]\n]+)\]\(https://', text, re.M)
     if not match:
         return scope

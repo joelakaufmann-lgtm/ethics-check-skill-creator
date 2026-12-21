@@ -122,6 +122,31 @@ def render_indexes(notes):
     provenance = checks('Opinion source review')
     reconciled = checks('Coverage reconciliation')
     recovery = checks('Source recovery')
+    december = checks('December 20, 2026 source review')
+    state_checks = checks('U.S. rebuild')
+    home.extend(['**[50-state rebuilds](rebuild/index.md)** · [First-pass review of all 56 U.S. skills](us-review/index.md)', '',
+                 'Compare rule editions, publication dates and the remaining limits for each state.', ''])
+    rebuilds = ['# U.S. state rebuilds · December 20, 2026', '',
+                '[Home](../index.md) · [First pass](../us-review/index.md) · '
+                '[Choosing an edition](../topics/editions.md) · [How to reproduce the builds](../../tools/README.md)', '',
+                'Start with Nevada, then choose a state. The middle column identifies the sources used. '
+                'A rebuild can combine a freshly downloaded rulebook, a saved edition, selected orders and older opinions. '
+                'Check amendments, the forum and the conduct date before citing any provision.', '',
+                'The District of Columbia and the five territories remain in the [first-pass review](../us-review/index.md).', '',
+                '| State | Rebuild scope | Finding and next check |', '|---|---|---|']
+    for note, point in sorted(state_checks, key=lambda x: (x[0]['code'] != 'nv', x[0]['title'])):
+        basis = re.search(r'^\*\*Source basis\.\*\* (.+)$', note['body'], re.M)
+        if not basis:
+            raise ValueError(f"{note['code']}: missing rebuild scope")
+        rebuilds.append(f'| {entry(note)} | {basis[1]} | {point} |')
+    review_us = ['# U.S. source review · December 20, 2026', '',
+                 '[Home](../index.md) · [Nevada](../jurisdictions/nv.md) · [Review methods](../../docs/us-source-review.md)', '',
+                 'Rebuild identifies regenerated sources. Comparison identifies a specific match or discrepancy. '
+                 'Publication identifies a targeted publisher check. Open each skill’s build notes for local rule locations. '
+                 'Verify later orders and the dates in question before relying on a provision.', '',
+                 '| Jurisdiction | Finding and next check |', '|---|---|']
+    review_us[2] += ' · [Later state rebuilds](../rebuild/index.md)'
+    review_us.extend(f"| {entry(n)} | {point} |" for n, point in december)
     home.extend(['**[Source recovery](recovery/index.md)** · [Search Maine’s opinion archive](maine/index.md)', '',
                  'Read the recovered text of Opinion 221, trace the adoption of Rule 5(d) in the '
                  'Northern Mariana Islands or check Kentucky’s rules on client property.', '',
@@ -307,6 +332,7 @@ def render_indexes(notes):
         'coverage/index.md':coverage, 'reuse/index.md':reuse, 'authority/index.md':scope,
         'advisories/index.md':latest,
         'provenance/index.md':source_review, 'reconciliation/index.md':reconciliation,
+        'us-review/index.md':review_us, 'rebuild/index.md':rebuilds,
         'recovery/index.md':recovered, 'maine/index.md':archive, 'review/index.md':review,
         'sources/index.md':sources, 'log.md':change_log(notes)}.items()}
 
@@ -424,6 +450,9 @@ def reader(notes, pages, source_root, downloads):
                 link = '#/' + link
             elif link.startswith('../'):
                 link = source_root + quote(link[3:])
+                fragment = urlsplit(m[2]).fragment
+                if fragment:
+                    link += '#' + fragment
             return f'[{m[1]}]({link})'
         return LINK.sub(replace, META.sub('', body)).strip()
 

@@ -223,6 +223,22 @@ python3 tools/ethics_wiki.py check
 python3 -m unittest discover -s tests
 ```
 
+## Wiki history recovery
+
+The [recovery table](wiki-history-recovery.csv) records edits made in Git between
+[a3d259b](https://github.com/joelakaufmann-lgtm/ethics-check-skill-creator/commit/a3d259b5b40f9f3e5bcd39c4bce84bd29e5247a0)
+and [05e7b04](https://github.com/joelakaufmann-lgtm/ethics-check-skill-creator/commit/05e7b0433281cacf26fc4f06f35a10a940746064)
+that preceded history entries 418–419 and 426–446. Each row gives the next
+sequence number and the SHA-256 of the exact note bytes in each commit. The
+five blank fields denote new guides. For the other 18 notes the earlier text
+was recovered from Git and saved in the version archive. The next history
+entry for each note already preserved its intervening version.
+
+The separate 26 outstanding edits were recorded in entries 502–527. The
+original log remains intact. The wiki test compares every transition with the
+archived text and this fixed table, even in a checkout without Git history.
+Record new changes through the [wiki workflow](../wiki/AGENTS.md).
+
 ## Generating a jurisdiction entry
 
 ```bash

@@ -1,5 +1,6 @@
 """Offline wiki checks. Rendering tests run when Pandoc is available."""
 from copy import deepcopy
+import csv
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -48,6 +49,11 @@ class EthicsWiki(unittest.TestCase):
             self.assertIsNotNone(name, path)
             snapshots[path.relative_to(sidecar).as_posix()] = (name[1], sha256(text.encode()).hexdigest())
         available = set(snapshots.values())
+        # These edits landed in Git between recorded versions. Require the exact
+        # two snapshots, including the first appearance of five new guides.
+        with (ROOT / 'tools' / 'wiki-history-recovery.csv').open(encoding='utf-8') as stream:
+            recovered = list(csv.reader(stream))[1:]
+        transitions = []
         previous = None
         for seq, line in enumerate((sidecar / 'history.jsonl').read_text(encoding='utf-8').splitlines(), 1):
             record = json.loads(line)
@@ -57,14 +63,20 @@ class EthicsWiki(unittest.TestCase):
             data = json.dumps(record, sort_keys=True, separators=(',', ':'), ensure_ascii=False)
             self.assertEqual(sha256(data.encode()).hexdigest(), previous, seq)
             name = record['note']
-            if record.get('version_file'):
-                self.assertEqual(snapshots[record['version_file']], (name, record['prior_content_sha256']))
-            if record['op'] in ('create_note', 'update_note'):
-                if name in latest:
-                    self.assertIn((name, latest[name]), available, f'Missing earlier version of {name}')
-                latest[name] = record['content_sha256']
+            prior = record['prior_content_sha256']
+            if record['op'] == 'update_note':
+                self.assertEqual(snapshots[record['version_file']], (name, prior))
+                if prior != latest.get(name):
+                    transitions.append([str(seq), name, latest.get(name, ''), prior])
+                    if name in latest:
+                        self.assertIn((name, latest[name]), available, f'Missing earlier version of {name}')
+            elif record['op'] == 'create_note':
+                self.assertNotIn(name, latest)
+                self.assertIsNone(prior)
             else:
                 self.fail(f"Extend the history check for {record['op']}")
+            latest[name] = record['content_sha256']
+        self.assertEqual(transitions, recovered, 'Unaccounted change between recorded wiki versions')
         self.assertEqual(latest.keys(), self.notes.keys())
         for name, expected in latest.items():
             content = (wiki.WIKI / name).read_text(encoding='utf-8')
